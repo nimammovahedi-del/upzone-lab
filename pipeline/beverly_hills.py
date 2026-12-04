@@ -11,7 +11,7 @@ from pyproj import Transformer
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.arcgis import features, get
 from upzone.sb79 import standard, homes_allowed, Assumptions, site_meets_half_test
-from upzone.local_bh import local_density
+from upzone.local_bh import local_density, sb79_eligible
 
 SCAG_STOPS = "https://rdp.scag.ca.gov/mapping/rest/services/SB79/SB79/MapServer/0"
 PARCELS = "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0"
@@ -91,7 +91,8 @@ for r in rows:
         r["condo_records"] = 1; merged[k] = r
 rows = list(merged.values())
 
-in_zone = [r for r in rows if r.get("tier")]
+in_zone = [r for r in rows if r.get("tier") and sb79_eligible(r["zone"])]
+not_eligible = [r for r in rows if r.get("tier") and not sb79_eligible(r["zone"])]
 def tally(rs):
     enc = [r for r in rs if r.get("local_homes") is not None]
     return dict(lots=len(rs), acres=round(sum(r["lot_sf"] for r in rs) / 43560, 1),
@@ -103,6 +104,7 @@ def tally(rs):
                 sb79_homes_same_lots=round(sum(r["sb79_homes_density_only"] for r in enc)),
                 lots_meeting_half_density=sum(1 for r in enc if r.get("meets_half")))
 summary = dict(lots=len(rows), lots_in_tod_zone=len(in_zone), totals=tally(in_zone),
+               excluded_not_eligible=tally(not_eligible) if not_eligible else None,
                by_zone_detail={z: tally([r for r in in_zone if str(r["zone"]) == z])
                                for z in sorted({str(r["zone"]) for r in in_zone}) if z != "None"},
                city_reference={"source": "Beverly Hills Amended TODAP Sites Inventory 2026-06-03",
