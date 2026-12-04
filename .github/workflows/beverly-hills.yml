@@ -1,0 +1,17 @@
+name: Beverly Hills SB 79 run
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["pipeline/**", "upzone/**", ".github/workflows/beverly-hills.yml"]
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install shapely pyproj pytest && python -m pytest -q tests
+      - run: python pipeline/beverly_hills.py
+      - uses: actions/upload-artifact@v4
+        with: { name: beverly-hills, path: out/ }

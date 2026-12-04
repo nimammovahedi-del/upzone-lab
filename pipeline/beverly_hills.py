@@ -1,0 +1,85 @@
+"""SB 79 capacity for Beverly Hills, parcel by parcel (first city).
+
+Sources: SCAG official SB 79 stop map, LA County assessor parcels, City of Beverly Hills zoning.
+Writes out/bh_parcels.csv and out/bh_summary.json.
+"""
+import csv, json, os, sys, collections
+from shapely.geometry import shape, Point
+from shapely.ops import transform
+from shapely.strtree import STRtree
+from pyproj import Transformer
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from pipeline.arcgis import features, get
+from upzone.sb79 import standard, homes_allowed, Assumptions
+
+SCAG_STOPS = "https://rdp.scag.ca.gov/mapping/rest/services/SB79/SB79/MapServer/0"
+PARCELS = "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0"
+BH_ZONING = "https://gis.beverlyhills.org/arcgis/rest/services/Zoning/FeatureServer"
+CITY_POP = 32701          # 2020 Census; under 35,000, so only the 1/4 mile band applies
+ENVELOPE = (-118.44, 34.04, -118.36, 34.11)
+to_ft = Transformer.from_crs(4326, 2229, always_xy=True).transform   # CA State Plane V, US feet
+
+os.makedirs("out", exist_ok=True)
+log = {}
+
+stops = []
+for f in features(SCAG_STOPS, envelope=ENVELOPE):
+    a = f["properties"]
+    tier = {"T1": 1, "T2": 2}.get((a.get("SB79_TIER") or "").strip())
+    if tier:
+        stops.append((tier, transform(to_ft, shape(f["geometry"])), a.get("STOP_NAME"), a.get("CITY")))
+log["stops_in_area"] = collections.Counter(f"T{t} {c}" for t, _, _, c in stops)
+
+zsvc = get(BH_ZONING, f="json")
+log["zoning_layers"] = [(l["id"], l["name"]) for l in zsvc.get("layers", [])]
+zlayer = f"{BH_ZONING}/{zsvc['layers'][0]['id']}"
+zmeta = get(zlayer, f="json")
+log["zoning_fields"] = [x["name"] for x in zmeta.get("fields", [])]
+zones = features(zlayer)
+zgeoms = [transform(to_ft, shape(z["geometry"])) for z in zones if z.get("geometry")]
+zprops = [z["properties"] for z in zones if z.get("geometry")]
+ztree = STRtree(zgeoms)
+zone_field = next((k for k in ["ZONE", "Zone", "ZONING", "Zoning", "ZONE_CODE", "ZoneCode", "ZONE_CLASS"]
+                   if zprops and k in zprops[0]), None)
+log["zone_field_used"] = zone_field
+log["zone_sample"] = zprops[:3]
+
+parcels = features(PARCELS, where="TaxRateCity = 'BEVERLY HILLS'",
+                   out_fields="AIN,SitusAddress,UseType,UseDescription,UseCode,YearBuilt1,Units1,Units2,Units3,Units4,Units5,SQFTmain1,Roll_LandValue,Roll_ImpValue")
+a = Assumptions()
+rows = []
+for p in parcels:
+    if not p.get("geometry"):
+        continue
+    g = transform(to_ft, shape(p["geometry"]))
+    pr = p["properties"]
+    best = None
+    for tier, pt, name, _ in stops:
+        d = g.distance(pt)                      # edge of parcel to access point, feet
+        std = standard(tier, d, CITY_POP)
+        if std and (best is None or std[1] > best[1][1]):
+            best = (tier, std, name, d)
+    zi = ztree.query(g.representative_point(), predicate="within")
+    zone = zprops[zi[0]].get(zone_field) if len(zi) and zone_field else None
+    units = sum(int(pr.get(f"Units{i}") or 0) for i in range(1, 6))
+    row = dict(ain=pr["AIN"], address=pr.get("SitusAddress"), use=pr.get("UseType"), use_desc=pr.get("UseDescription"),
+               zone=zone, lot_sf=round(g.area), existing_units=units, year_built=pr.get("YearBuilt1"),
+               land_value=pr.get("Roll_LandValue"), imp_value=pr.get("Roll_ImpValue"))
+    if best:
+        tier, (h, dens, far), name, d = best
+        row.update(tier=tier, stop=name, dist_ft=round(d), sb79_height=h, sb79_density=dens, sb79_far=far,
+                   sb79_homes=round(homes_allowed(g.area, dens, far, a), 1))
+    rows.append(row)
+
+in_zone = [r for r in rows if r.get("tier")]
+summary = dict(parcels=len(rows), parcels_in_tod_zone=len(in_zone),
+               sb79_homes_all_in_zone=round(sum(r["sb79_homes"] for r in in_zone)),
+               existing_units_in_zone=sum(r["existing_units"] for r in in_zone),
+               by_zone=collections.Counter(r["zone"] for r in in_zone).most_common(40),
+               by_use=collections.Counter(r["use"] for r in in_zone).most_common(),
+               by_stop=collections.Counter(r["stop"] for r in in_zone).most_common(), **log)
+json.dump(summary, open("out/bh_summary.json", "w"), indent=1, default=str)
+with open("out/bh_parcels.csv", "w", newline="") as fh:
+    keys = sorted({k for r in rows for k in r})
+    w = csv.DictWriter(fh, keys); w.writeheader(); w.writerows(rows)
+print(json.dumps(summary, indent=1, default=str))
