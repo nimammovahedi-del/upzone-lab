@@ -10,7 +10,8 @@ from shapely.strtree import STRtree
 from pyproj import Transformer
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.arcgis import features, get
-from upzone.sb79 import standard, homes_allowed, Assumptions
+from upzone.sb79 import standard, homes_allowed, Assumptions, site_meets_half_test
+from upzone.local_bh import local_density
 
 SCAG_STOPS = "https://rdp.scag.ca.gov/mapping/rest/services/SB79/SB79/MapServer/0"
 PARCELS = "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0"
@@ -60,22 +61,52 @@ for p in parcels:
         if std and (best is None or std[1] > best[1][1]):
             best = (tier, std, name, d)
     zi = ztree.query(g.representative_point(), predicate="within")
-    zone = zprops[zi[0]].get(zone_field) if len(zi) and zone_field else None
+    zp = zprops[zi[0]] if len(zi) else {}
+    zone = zp.get(zone_field) if zone_field else None
+    muo = str(zp.get('MU_OVERLAY', 'No')).strip().lower() not in ('no', '', 'none')
     units = sum(int(pr.get(f"Units{i}") or 0) for i in range(1, 6))
     row = dict(ain=pr["AIN"], address=pr.get("SitusAddress"), use=pr.get("UseType"), use_desc=pr.get("UseDescription"),
                zone=zone, lot_sf=round(g.area), existing_units=units, year_built=pr.get("YearBuilt1"),
-               land_value=pr.get("Roll_LandValue"), imp_value=pr.get("Roll_ImpValue"))
+               land_value=pr.get("Roll_LandValue"), imp_value=pr.get("Roll_ImpValue"), mixed_use_overlay=muo,
+               footprint=(round(g.centroid.x), round(g.centroid.y), round(g.area)))
     if best:
         tier, (h, dens, far), name, d = best
         row.update(tier=tier, stop=name, dist_ft=round(d), sb79_height=h, sb79_density=dens, sb79_far=far,
-                   sb79_homes=round(homes_allowed(g.area, dens, far, a), 1))
+                   sb79_homes=round(homes_allowed(g.area, dens, far, a), 1),
+                   sb79_homes_density_only=round(g.area / 43560 * dens, 1))
+        ld = local_density(zone, muo)
+        row["local_density"] = ld
+        if ld is not None:
+            row["local_homes"] = round(g.area / 43560 * ld, 1)
+            row["meets_half"] = site_meets_half_test(ld, far, dens, far)  # FAR test pending local FAR data
     rows.append(row)
 
+# Condominiums: LA County gives every unit its own parcel with the same footprint. Merge them.
+merged = {}
+for r in rows:
+    k = r.pop("footprint")
+    if k in merged:
+        merged[k]["existing_units"] += r["existing_units"]; merged[k]["condo_records"] += 1
+    else:
+        r["condo_records"] = 1; merged[k] = r
+rows = list(merged.values())
+
 in_zone = [r for r in rows if r.get("tier")]
-summary = dict(parcels=len(rows), parcels_in_tod_zone=len(in_zone),
-               sb79_homes_all_in_zone=round(sum(r["sb79_homes"] for r in in_zone)),
-               existing_units_in_zone=sum(r["existing_units"] for r in in_zone),
-               by_zone=collections.Counter(r["zone"] for r in in_zone).most_common(40),
+def tally(rs):
+    enc = [r for r in rs if r.get("local_homes") is not None]
+    return dict(lots=len(rs), acres=round(sum(r["lot_sf"] for r in rs) / 43560, 1),
+                sb79_homes=round(sum(r["sb79_homes"] for r in rs)),
+                sb79_homes_density_only=round(sum(r["sb79_homes_density_only"] for r in rs)),
+                existing=sum(r["existing_units"] for r in rs),
+                lots_with_local_rule=len(enc),
+                local_homes=round(sum(r["local_homes"] for r in enc)),
+                sb79_homes_same_lots=round(sum(r["sb79_homes_density_only"] for r in enc)),
+                lots_meeting_half_density=sum(1 for r in enc if r.get("meets_half")))
+summary = dict(lots=len(rows), lots_in_tod_zone=len(in_zone), totals=tally(in_zone),
+               by_zone_detail={z: tally([r for r in in_zone if str(r["zone"]) == z])
+                               for z in sorted({str(r["zone"]) for r in in_zone}) if z != "None"},
+               city_reference={"source": "Beverly Hills Amended TODAP Sites Inventory 2026-06-03",
+                               "sb79_baseline_units": 22484.5, "existing_units": 2935},
                by_use=collections.Counter(r["use"] for r in in_zone).most_common(),
                by_stop=collections.Counter(r["stop"] for r in in_zone).most_common(), **log)
 json.dump(summary, open("out/bh_summary.json", "w"), indent=1, default=str)
