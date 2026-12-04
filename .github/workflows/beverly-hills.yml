@@ -15,12 +15,18 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install shapely pyproj pytest && python -m pytest -q tests
       - run: python pipeline/beverly_hills.py
-      - uses: actions/upload-artifact@v4
-        with: { name: beverly-hills, path: out/ }
+      - run: python pipeline/build_site.py
+      - name: Deploy test page to Cloudflare Pages (unvault)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 605419df56f382e24ff5b0e9f69da85f
+        run: |
+          npx --yes wrangler@4 pages project create densable --production-branch=main || true
+          npx --yes wrangler@4 pages deploy site --project-name=densable --branch=main --commit-dirty=true
       - name: Publish outputs to the runs branch
         run: |
           git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
-          mkdir -p /tmp/o && cp out/* /tmp/o/
+          mkdir -p /tmp/o && cp out/* site/index.html /tmp/o/
           git fetch origin runs || true
           git checkout --orphan runs-tmp && git rm -rfq . && cp /tmp/o/* . && git add -A
           git commit -qm "Beverly Hills run ${GITHUB_SHA::7}" && git push -f origin runs-tmp:runs

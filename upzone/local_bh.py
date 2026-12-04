@@ -21,3 +21,10 @@ def local_density(zone: str | None, mixed_use_overlay: bool = False) -> float | 
     if z.startswith("C-3") or z.startswith("C-"):
         return 0.0       # commercial without the overlay: no housing by right
     return None          # specific plans, S (school), PRG etc.: not encoded yet
+
+# Zones where SB 79 does not apply because neither housing nor commercial use is allowed
+# (S = school district land, PRG = parks/recreation). Specific plans are kept (BH Gardens SP).
+NOT_ELIGIBLE = {"S", "PRG"}
+
+def sb79_eligible(zone: str | None) -> bool:
+    return (zone or "").upper() not in NOT_ELIGIBLE
