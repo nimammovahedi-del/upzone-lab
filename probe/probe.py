@@ -32,32 +32,46 @@ def item_layers(item_id):
     svc = get(base, f="json")
     return base, [(l["id"], l["name"]) for l in svc.get("layers", [])]
 
-for key, item in {"scag_tod_zones": "975d625cde984281bc2a08ebaee5a52b",
-                  "scag_tod_stops": "c976b6aa41ce48e6a35869d1912cbace"}.items():
-    @step(key)
-    def _(item=item):
-        base, layers = item_layers(item)
-        return {"service": base, "layers": layers,
-                "summaries": [layer_summary(f"{base}/{lid}") for lid, _ in layers[:4]]}
-
-@step("la_county_parcels_gis")
+SCAG = "https://rdp.scag.ca.gov/mapping/rest/services/SB79/SB79/MapServer"
+@step("scag_sb79_service")
 def _():
-    return layer_summary("https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
-                         where="SitusCity like 'BEVERLY HILLS%'")
+    svc = get(SCAG, f="json")
+    return [(l["id"], l["name"]) for l in svc.get("layers", [])]
 
-@step("la_county_assessor_roll_socrata")
-def _():
-    rows = get("https://data.lacounty.gov/resource/9trm-uz8i.json", **{"$limit": 2})
-    return {"fields": sorted(rows[0].keys()) if rows else [], "sample": rows}
+for lid in range(0, 6):
+    @step(f"scag_layer_{lid}")
+    def _(lid=lid):
+        return layer_summary(f"{SCAG}/{lid}")
 
-@step("arcgis_search_beverly_hills_zoning")
+@step("scag_stops_near_beverly_hills")
 def _():
-    r = get("https://www.arcgis.com/sharing/rest/search", q='"Beverly Hills" zoning', num=10, f="json")
-    return [(x["title"], x["type"], x.get("owner"), x.get("url")) for x in r.get("results", [])]
+    r = get(f"{SCAG}/0/query", where="1=1", outFields="*", returnGeometry="false", f="json",
+            geometry="-118.43,34.05,-118.37,34.09", geometryType="esriGeometryEnvelope", inSR=4326,
+            spatialRel="esriSpatialRelIntersects")
+    return [f["attributes"] for f in r.get("features", [])]
 
-@step("arcgis_search_la_city_zoning")
+@step("bh_parcels_by_tax_city")
 def _():
-    r = get("https://www.arcgis.com/sharing/rest/search", q='Los Angeles City zoning owner:LACityPlanning OR title:"Zoning" "City of Los Angeles"', num=10, f="json")
-    return [(x["title"], x["type"], x.get("owner"), x.get("url")) for x in r.get("results", [])]
+    s = layer_summary("https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+                      where="TaxRateCity = 'BEVERLY HILLS'")
+    s.pop("fields"); return s
+
+@step("bh_gis_catalog")
+def _():
+    root = "https://gis.beverlyhills.org/arcgis/rest/services"
+    cat = get(root, f="json"); found = []
+    for fo in [""] + cat.get("folders", []):
+        c = get(f"{root}/{fo}" if fo else root, f="json")
+        for sv in c.get("services", []):
+            found.append(f"{sv['name']} ({sv['type']})")
+    return found
+
+@step("arcgis_search_zoning_layers")
+def _():
+    res = {}
+    for q in ['title:zoning "Beverly Hills"', 'title:zoning owner:cbhgisagol', 'title:zoning "City of Los Angeles"', 'title:"Zoning" LA GeoHub']:
+        r = get("https://www.arcgis.com/sharing/rest/search", q=q + ' type:"Feature Service"', num=8, f="json")
+        res[q] = [(x["title"], x.get("owner"), x.get("url")) for x in r.get("results", [])]
+    return res
 
 json.dump(out, open("probe_results.json", "w"), indent=1)
