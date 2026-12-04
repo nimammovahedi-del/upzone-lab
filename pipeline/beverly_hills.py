@@ -32,15 +32,15 @@ log["stops_in_area"] = collections.Counter(f"T{t} {c}" for t, _, _, c in stops)
 
 zsvc = get(BH_ZONING, f="json")
 log["zoning_layers"] = [(l["id"], l["name"]) for l in zsvc.get("layers", [])]
-zlayer = f"{BH_ZONING}/{zsvc['layers'][0]['id']}"
+zlayer = f"{BH_ZONING}/" + str(next(l['id'] for l in zsvc['layers'] if l['name'].strip().upper() == 'ZONING'))
 zmeta = get(zlayer, f="json")
 log["zoning_fields"] = [x["name"] for x in zmeta.get("fields", [])]
 zones = features(zlayer)
 zgeoms = [transform(to_ft, shape(z["geometry"])) for z in zones if z.get("geometry")]
 zprops = [z["properties"] for z in zones if z.get("geometry")]
 ztree = STRtree(zgeoms)
-zone_field = next((k for k in ["ZONE", "Zone", "ZONING", "Zoning", "ZONE_CODE", "ZoneCode", "ZONE_CLASS"]
-                   if zprops and k in zprops[0]), None)
+zone_field = next((k for k in ["ZONE_", "ZONECODE", "ZONE_CODE_", "ZONING_", "ZONE", "Zone", "ZONING", "Zoning", "ZONE_CODE", "ZoneCode", "ZONE_CLASS"]
+                   if zprops and k in zprops[0]), None) or next((k for k in (zprops[0] if zprops else {}) if "ZON" in k.upper()), None)
 log["zone_field_used"] = zone_field
 log["zone_sample"] = zprops[:3]
 
