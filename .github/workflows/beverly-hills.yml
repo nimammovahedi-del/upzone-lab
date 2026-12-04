@@ -4,6 +4,8 @@ on:
     branches: ["claude/**"]
     paths: ["pipeline/**", "upzone/**", ".github/workflows/beverly-hills.yml"]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -15,3 +17,10 @@ jobs:
       - run: python pipeline/beverly_hills.py
       - uses: actions/upload-artifact@v4
         with: { name: beverly-hills, path: out/ }
+      - name: Publish outputs to the runs branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p /tmp/o && cp out/* /tmp/o/
+          git fetch origin runs || true
+          git checkout --orphan runs-tmp && git rm -rfq . && cp /tmp/o/* . && git add -A
+          git commit -qm "Beverly Hills run ${GITHUB_SHA::7}" && git push -f origin runs-tmp:runs
