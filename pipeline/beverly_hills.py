@@ -65,10 +65,11 @@ for p in parcels:
     zone = zp.get(zone_field) if zone_field else None
     muo = str(zp.get('MU_OVERLAY', 'No')).strip().lower() not in ('no', '', 'none')
     units = sum(int(pr.get(f"Units{i}") or 0) for i in range(1, 6))
+    geom_ll = shape(p["geometry"]).simplify(0.00001)
     row = dict(ain=pr["AIN"], address=pr.get("SitusAddress"), use=pr.get("UseType"), use_desc=pr.get("UseDescription"),
                zone=zone, lot_sf=round(g.area), existing_units=units, year_built=pr.get("YearBuilt1"),
                land_value=pr.get("Roll_LandValue"), imp_value=pr.get("Roll_ImpValue"), mixed_use_overlay=muo,
-               footprint=(round(g.centroid.x), round(g.centroid.y), round(g.area)))
+               footprint=(round(g.centroid.x), round(g.centroid.y), round(g.area)), _geom=geom_ll)
     if best:
         tier, (h, dens, far), name, d = best
         row.update(tier=tier, stop=name, dist_ft=round(d), sb79_height=h, sb79_density=dens, sb79_far=far,
@@ -112,6 +113,17 @@ summary = dict(lots=len(rows), lots_in_tod_zone=len(in_zone), totals=tally(in_zo
                by_use=collections.Counter(r["use"] for r in in_zone).most_common(),
                by_stop=collections.Counter(r["stop"] for r in in_zone).most_common(), **log)
 json.dump(summary, open("out/bh_summary.json", "w"), indent=1, default=str)
+from shapely.geometry import mapping
+near = [r for r in rows if r.get("tier") or r["_geom"].distance(Point(-118.383, 34.0665)) < 0.02]
+fc = {"type": "FeatureCollection", "features": [
+    {"type": "Feature", "geometry": mapping(r["_geom"]),
+     "properties": {k: r.get(k) for k in ("ain", "zone", "existing_units", "sb79_homes", "local_homes", "tier", "dist_ft", "meets_half")}
+                   | {"eligible": bool(r.get("tier")) and sb79_eligible(r["zone"])}} for r in near]}
+json.dump(fc, open("out/bh_parcels.geojson", "w"), separators=(",", ":"), default=str)
+json.dump([{"name": n, "tier": t, "lon": round(transform(Transformer.from_crs(2229, 4326, always_xy=True).transform, pt).x, 6),
+            "lat": round(transform(Transformer.from_crs(2229, 4326, always_xy=True).transform, pt).y, 6)} for t, pt, n, _ in stops],
+          open("out/stops.json", "w"))
+for r in rows: r.pop("_geom", None)
 with open("out/bh_parcels.csv", "w", newline="") as fh:
     keys = sorted({k for r in rows for k in r})
     w = csv.DictWriter(fh, keys); w.writeheader(); w.writerows(rows)
