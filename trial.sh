@@ -1,11 +1,12 @@
 set -x
+sudo mkdir -p /mnt/e
 df -h /
 sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
 df -h /
 URL="https://fileshare.eoir.justice.gov/EOIR%20Case%20Data.zip"
 curl -sSIL -m 60 -A "Mozilla/5.0" "$URL"
 curl -sSIL -m 60 "https://huggingface.co/datasets/Nason/eoir-database/resolve/main/eoir.duckdb" | grep -iE "HTTP/|content-length|x-linked-size|last-modified|location"
-mkdir -p /mnt/e results; sudo chmod 777 /mnt/e; df -h /mnt
+sudo mkdir -p /mnt/e; sudo chmod 777 /mnt/e; mkdir -p results; df -h /mnt/e
 start=$(date +%s)
 curl -sSL -A "Mozilla/5.0" --retry 3 -o /mnt/e/eoir.zip "$URL"
 echo "download seconds: $(( $(date +%s) - start ))"
