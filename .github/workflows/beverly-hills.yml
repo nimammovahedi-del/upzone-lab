@@ -15,6 +15,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install shapely pyproj pytest && python -m pytest -q tests
       - run: python pipeline/beverly_hills.py
+      - name: Pull the latest cities run
+        run: |
+          git fetch origin runs-cities && mkdir -p out/cities && git archive FETCH_HEAD | tar -x -C out/cities || echo "no cities run yet"
       - run: python web/build.py out site
       - name: Deploy test page to Cloudflare Pages (unvault)
         env:
