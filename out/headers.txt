@@ -1,0 +1,4 @@
+++ unzip -Z1 /mnt/e/eoir.zip
+++ grep -iE '\.(csv|txt)$'
+++ tr ' ' '?'
+zipinfo:  cannot find or open /mnt/e/eoir.zip, /mnt/e/eoir.zip.zip or /mnt/e/eoir.zip.ZIP.
