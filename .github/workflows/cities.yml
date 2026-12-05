@@ -1,0 +1,26 @@
+name: LA County cities SB 79 run
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["pipeline/cities.py", ".github/workflows/cities.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 10 * * 1"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install shapely pyproj
+      - run: python pipeline/cities.py
+      - name: Publish outputs to the runs-cities branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          cp -r out/cities /tmp/cities
+          git checkout --orphan rc-tmp && git rm -rfq . && git clean -fdxq && cp -r /tmp/cities/* . && git add -A
+          git commit -qm "Cities run ${GITHUB_SHA::7}" && git push -f origin rc-tmp:runs-cities
