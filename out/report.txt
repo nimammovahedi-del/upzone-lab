@@ -1,0 +1,1864 @@
++ sudo mkdir -p /mnt/e
++ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   58G   87G  40% /
++ sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
++ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   39G  106G  27% /
++ URL=https://fileshare.eoir.justice.gov/EOIR%20Case%20Data.zip
++ curl -sSIL -m 60 -A Mozilla/5.0 https://fileshare.eoir.justice.gov/EOIR%20Case%20Data.zip
+HTTP/2 200 
+date: Sat, 05 Dec 2026 17:38:14 GMT
+content-type: application/x-zip-compressed
+content-length: 4640147601
+last-modified: Mon, 02 Nov 2026 13:35:41 GMT
+accept-ranges: bytes
+etag: "d2b2e0dcf6add1:0"
+server: cloudflare
+x-powered-by: ASP.NET
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+age: 3305
+expires: Sat, 05 Dec 2026 21:38:14 GMT
+cache-control: public, max-age=14400
+cf-cache-status: HIT
+x-content-type-options: nosniff
+set-cookie: __cf_bm=pk_35MCxrpuv1fO_NR2A4E0eGoyKZwH4DcTeNlS0xbY-1796492294.157906-1.0.1.1-004rfOd5oZtg.6B4qcKoXlK3PHjih_idw.iCr5Q8y_4hO7AOzOgjzQA21GizlUytJvOpzPPUrDBD8xzOf79y8U_EvrvK9yp6.SH0YxG5sphUG0Ay7ITDnzeRWJwC7ipU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=eoir.justice.gov; Expires=Sat, 05 Dec 2026 18:08:14 GMT
+cf-ray: a654d2c67d145e53-IAD
+
++ curl -sSIL -m 60 https://huggingface.co/datasets/Nason/eoir-database/resolve/main/eoir.duckdb
++ grep -iE 'HTTP/|content-length|x-linked-size|last-modified|location'
+HTTP/2 302 
+content-length: 1014
+location: https://us.aws.cdn.hf.co/xet-bridge-us/69a9c53856b56b82a395725c/29d939c7c23a35bd6cf7ab79048887a69f823286776bc6930ca0c6874aa593ed?xip=pixiWw5ePMA&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27eoir.duckdb%3B+filename%3D%22eoir.duckdb%22%3B&X-Xet-Cas-Uid=public&user_id=public&Expires=1796495894&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNjlhOWM1Mzg1NmI1NmI4MmEzOTU3MjVjLzI5ZDkzOWM3YzIzYTM1YmQ2Y2Y3YWI3OTA0ODg4N2E2OWY4MjMyODY3NzZiYzY5MzBjYTBjNjg3NGFhNTkzZWRcXD94aXA9cGl4aVd3NWVQTUEmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN2VvaXIuZHVja2RiJTNCK2ZpbGVuYW1lJTNEJTIyZW9pci5kdWNrZGIlMjIlM0ImWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NjQ5NTg5NH19fV19&Signature=MEUCIQDXCXnAH5sSbyk271vkE-Sxl39g5bNQuCX1jn8IgSVUzwIgcbdKCXk%7EwNf37mvPCaI%7EdtFo3qOmGF3FKkSXm8QWlEA_&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256
+access-control-expose-headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy
+x-linked-size: 4725420032
+HTTP/2 200 
+content-length: 4725420032
++ sudo mkdir -p /mnt/e
++ sudo chmod 777 /mnt/e
++ mkdir -p results
++ df -h /mnt/e
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   39G  106G  27% /
+++ date +%s
++ start=1796492294
++ curl -sSL -A Mozilla/5.0 --retry 3 -o /mnt/e/eoir.zip https://fileshare.eoir.justice.gov/EOIR%20Case%20Data.zip
+++ date +%s
++ echo 'download seconds: 16'
+download seconds: 16
++ ls -la /mnt/e/eoir.zip
+-rw-r--r-- 1 runner runner 4640147601 Dec  5 17:38 /mnt/e/eoir.zip
++ unzip -l /mnt/e/eoir.zip
++ tee results/zip-listing.txt
+Archive:  /mnt/e/eoir.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-11-02 08:22   EOIR Case Data 2026-1101/EOIR Case Data/
+1914465551  2026-11-02 07:37   EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv
+ 54968711  2026-11-02 07:37   EOIR Case Data 2026-1101/EOIR Case Data/A_TblCaseIdentifier.csv
+751021560  2026-11-02 07:23   EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv
+3558940187  2026-11-02 07:41   EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv
+377508462  2026-11-02 07:41   EOIR Case Data 2026-1101/EOIR Case Data/D_TblAssociatedBond.csv
+ 10505975  2026-11-02 07:41   EOIR Case Data 2026-1101/EOIR Case Data/tbl_CasePriorityHistory.csv
+938381885  2026-11-02 07:42   EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv
+2161547509  2026-11-02 07:44   EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Motions.csv
+300125738  2026-11-02 07:44   EOIR Case Data 2026-1101/EOIR Case Data/tbl_CustodyHistory.csv
+ 42021307  2026-11-02 07:44   EOIR Case Data 2026-1101/EOIR Case Data/tbl_EOIR_Attorney.csv
+193409537  2026-11-02 07:44   EOIR Case Data 2026-1101/EOIR Case Data/tbl_JuvenileHistory.csv
+270406363  2026-11-02 07:44   EOIR Case Data 2026-1101/EOIR Case Data/tbl_Lead_Rider.csv
+2274067028  2026-11-02 07:25   EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv
+10126412203  2026-11-02 07:35   EOIR Case Data 2026-1101/EOIR Case Data/tbl_schedule.csv
+193704417  2026-11-02 07:45   EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv
+ 31409926  2026-11-02 07:45   EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal2.csv
+  7384942  2026-11-02 07:45   EOIR Case Data 2026-1101/EOIR Case Data/tblAppealFedCourts.csv
+ 15275531  2026-11-02 07:45   EOIR Case Data 2026-1101/EOIR Case Data/tblProBono.csv
+  3658192  2026-11-02 07:45   EOIR Case Data 2026-1101/EOIR Case Data/tblThreeMbrReferrals.csv
+        0  2026-11-02 08:22   EOIR Case Data 2026-1101/Lookup/
+      909  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tbl_br_DeductCodes.csv
+    11027  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblAdjournmentcodes.csv
+    10784  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblBarCodeType.csv
+      655  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblDecCode.csv
+   392972  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblInmateHousing.csv
+     6406  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblINSoffice.csv
+    52330  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLanguage.csv
+     4703  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv
+    12763  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookup_BIACluster.csv
+      624  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookup_CasePriority.csv
+      465  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tbllookup_Category.csv
+      777  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv
+      547  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookup_Juvenile.csv
+      636  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookup3MbrReferredReason.csv
+    18138  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupAlienNat.csv
+      367  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookUpAllegationStmt.csv
+    19201  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupAppealIssues.csv
+     1642  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tbllookupAppealType.csv
+    23708  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupBaseCity.csv
+    61704  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupBIA.csv
+     4484  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupBIADecision.csv
+      364  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupBIADecisionType.csv
+     2012  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupBoardMotions.csv
+     1526  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tbllookupCal_Type.csv
+     3091  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupCallup_Reasons.csv
+     9970  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookUpCaseIdentifier.csv
+      904  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv
+    30193  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv
+      236  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupClaimedIssue.csv
+      540  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupCommentTypeBoard.csv
+      228  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupComponents.csv
+      280  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupConsultedWith.csv
+      863  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupContactChange.csv
+    17646  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupCountry.csv
+      990  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupCourtAppDecisions.csv
+    15057  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupCourtDecision.csv
+      182  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupCustodyStatus.csv
+     1603  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookUpDDDecisionTypes.csv
+    26881  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupDistrictLocation.csv
+      350  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtDecision.csv
+      193  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtRemandTo.csv
+      386  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFeeStatus.csv
+      297  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFeeType.csv
+      578  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFiledBy.csv
+      305  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method.csv
+      595  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method_Party.csv
+      339  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupFinalDisposition.csv
+   278806  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupHloc.csv
+     3090  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupHoldReason.csv
+    47462  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupHolidays.csv
+   836145  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupInmate.csv
+   208078  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookUpINSAddress.csv
+    76018  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupINSLOC.csv
+   584043  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupINSTA.csv
+     4931  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupInTrPr.csv
+      603  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrAgenda.csv
+      970  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupIntrPrLang.csv
+      226  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrLangGroup.csv
+   178611  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupJudge.csv
+  1635094  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupJudgeBaseCity.csv
+     7712  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupMotionType.csv
+    15319  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupNationality.csv
+    38021  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupNOTICE.csv
+      292  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupOAResponse.csv
+    23886  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupOfficeLocation.csv
+     1301  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupPriority.csv
+      163  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupRegion.csv
+     2002  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tbllookupSchedule_Type.csv
+      413  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupService_Method.csv
+      144  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupSex.csv
+     3360  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupSpecialIssue.csv
+     2686  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupState.csv
+     1248  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupTranscribers.csv
+      448  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblLookupVote.csv
+     1182  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblPanels.csv
+   223118  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblResponsibleParty.csv
+     2374  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblTeams.csv
+      475  2026-11-02 07:45   EOIR Case Data 2026-1101/Lookup/tblTortureConvID.csv
+     3422  2025-07-01 14:44   EOIR Case Data 2026-1101/Readme.txt
+        0  2026-11-02 08:23   EOIR Case Data 2026-1101/Schema_Related/
+      786  2026-11-02 08:25   EOIR Case Data 2026-1101/Schema_Related/Count.txt
+    44959  2026-08-03 09:12   EOIR Case Data 2026-1101/Schema_Related/EOIRDB_Schema.csv
+---------                     -------
+23230182863                     103 files
++ tee results/headers.txt
+++ unzip -Z1 /mnt/e/eoir.zip
+++ tr ' ' '?'
+++ grep -iE '\.(csv|txt)$'
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/A_TblCase.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv'
++ head -c 3000
++ head -4
+IDNCASE	ALIEN_CITY	ALIEN_STATE	ALIEN_ZIPCODE	UPDATED_ZIPCODE	UPDATED_CITY	NAT	LANG	CUSTODY	SITE_TYPE	E_28_DATE	ATTY_NBR	CASE_TYPE	UPDATE_SITE	LATEST_HEARING	LATEST_TIME	LATEST_CAL_TYPE	UP_BOND_DATE	UP_BOND_RSN	CORRECTIONAL_FAC	RELEASE_MONTH	RELEASE_YEAR	INMATE_HOUSING	DATE_OF_ENTRY	C_ASY_TYPE	C_BIRTHDATE	C_RELEASE_DATE	UPDATED_STATE	ADDRESS_CHANGEDON	ZBOND_MRG_FLAG	Sex	DATE_DETAINED	DATE_RELEASED	LPR	DETENTION_DATE	DETENTION_LOCATION	DCO_LOCATION	DETENTION_FACILITY_TYPE	CASEPRIORITY_CODE
+5204149	TUCSON	AZ	85706			MX	SP	D	 		00	RMV	TUC	2005-04-21 00:00:00.000	0200	M		 	 	 	 	 	2004-08-01 00:00:00.000	 														N/A
+5204150	TUCSON	AZ	85706			MX	SP	D	 		00	RMV	TUC	2005-04-21 00:00:00.000	0200	M		 	 	 	 	 	2005-03-20 00:00:00.000	 														N/A
+5204151	TUCSON	AZ	85706			MX	SP	D	 		00	RMV	TUC	2005-04-21 00:00:00.000	0200	M		 	 	 	 	 	2005-04-14 00:00:00.000	 														N/A
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv'
+++ wc -l
++ echo 'lines: 12917290'
+lines: 12917290
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/A_TblCaseIdentifier.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/A_TblCaseIdentifier.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/A_TblCaseIdentifier.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/A_TblCaseIdentifier.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/A_TblCaseIdentifier.csv'
++ head -c 3000
++ head -4
+IDNCASEID	IDNCASE	CASE_ID
+198607	5716149	SR
+198608	5716151	SR
+198609	5713103	EM
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/A_TblCaseIdentifier.csv'
+++ wc -l
++ echo 'lines: 2712750'
+lines: 2712750
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/B_TblProceedCharges.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv
++ head -c 3000
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv'
++ head -4
+IDNPRCDCHG	IDNCASE	IDNPROCEEDING	CHARGE	CHG_STATUS
+1	2047228	1	212a20       	 
+2	2047228	1	212a26       	 
+3	2047232	2	212a06Ai     	O
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv'
+++ wc -l
++ echo 'lines: 19360287'
+lines: 19360287
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/B_TblProceeding.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv'
++ head -4
++ head -c 3000
+IDNPROCEEDING	IDNCASE	OSC_DATE	INPUT_DATE	BASE_CITY_CODE	HEARING_LOC_CODE	IJ_CODE	TRANS_IN_DATE	PREV_HEARING_LOC	PREV_HEARING_BASE	PREV_IJ_CODE	TRANS_NBR	HEARING_DATE	HEARING_TIME	DEC_TYPE	DEC_CODE	DEPORTED_1	DEPORTED_2	OTHER_COMP	APPEAL_RSVD	APPEAL_NOT_FILED	COMP_DATE	ABSENTIA	VENUE_CHG_GRANTED	TRANSFER_TO	DATE_APPEAL_DUE_STATUS	TRANSFER_STATUS	CUSTODY	CASE_TYPE	NAT	LANG	SCHEDULED_HEAR_LOC	CORRECTIONAL_FAC	CRIM_IND	IHP	AGGRAVATE_FELON	DATE_DETAINED	DATE_RELEASED
+16725160	14231344	2024-06-16 00:00:00.000	2025-12-03 00:00:00.000	SLC	SLC	DCA	2026-09-21 00:00:00.000	ORL	ORL	RHC	01	2026-10-19 00:00:00.000	1230													C	N	RMV	HA	SP			N		0		
+16725161	15273313	2025-12-03 00:00:00.000	2025-12-15 00:00:00.000	BLM	BLM	SM1						2025-12-23 00:00:00.000	1000														R	RMV	GT	SP			N		0	2025-12-03 00:00:00.000	2026-01-22 00:00:00.000
+16725162	15273314	2025-12-03 00:00:00.000	2025-12-09 00:00:00.000	MIA	MIA	MEG						2026-02-13 00:00:00.000	0830														N	RMV	CU	SP			N		0		
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv'
+++ wc -l
++ echo 'lines: 16977750'
+lines: 16977750
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/D_TblAssociatedBond.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/D_TblAssociatedBond.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/D_TblAssociatedBond.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/D_TblAssociatedBond.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/D_TblAssociatedBond.csv'
++ head -c 3000
++ head -4
+IDNASSOCBOND	IDNPROCEEDING	IDNCASE	OSC_DATE	REC_TYPE	GENERATION	SUB_GENERATION	UPDATE_DATE	UPDATE_TIME	INPUT_DATE	INPUT_TIME	BASE_CITY_CODE	BASE_CITY_NAME	HEARING_LOC_CODE	IJ_CODE	DEC	COMP_DATE	INITIAL_BOND	REL_CON	INS_TA	BOND_HEARING_TELEPHONIC	BOND_HEAR_REQ_DATE	NEW_BOND	APPEAL_REVD	APPEAL_NOT_FILED	DATE_APPEAL_DUE	E_28_DATE	BOND_TYPE	FILING_METHOD	FILING_PARTY	DECISION_DUE_DATE
+2	5	2047244	1900-01-01 00:00:00.000	B	99	99	2019-10-11 00:02:00.000	0002	2001-01-04 11:40:00.000	1140	ATD	ATLANTA	ATD	GMR	C	2001-01-26 00:00:00.000		 	   	 	2000-12-20 00:00:00.000	10000.00	 	 		2001-01-04 00:00:00.000	BD			
+3	23	2047301	1900-01-01 00:00:00.000	B	99	99	2004-10-21 13:59:00.000	1359	1999-02-19 17:19:00.000	1719	LVG	LAS VEGAS           	LVG	RLM	C	1999-02-23 00:00:00.000	4500.00	 	BAC	 	1999-02-19 00:00:00.000	2000.00	 	 	1999-03-25 00:00:00.000	1999-02-19 00:00:00.000	BD			
+4	36	2047348	1900-01-01 00:00:00.000	B	99	99	2006-12-02 09:01:00.000	0901	1996-07-22 12:54:00.000	1254	FLO	FLORENCE	FLO	SMJ	C	1996-07-29 00:00:00.000	10000.00	 	DIS	P	1996-07-22 00:00:00.000	1000.00	 	 		1996-07-29 00:00:00.000	BD			
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/D_TblAssociatedBond.csv'
+++ wc -l
++ echo 'lines: 1664930'
+lines: 1664930
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_CasePriorityHistory.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_CasePriorityHistory.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_CasePriorityHistory.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_CasePriorityHistory.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_CasePriorityHistory.csv'
++ head -4
++ head -c 3000
+idnCasePriHistory	casePriority_code	idnCase	DATCREATEDON	DATMODIFIEDON
+103	N/A	7482576	2014-08-06 09:08:43.337	2014-08-06 09:08:43.337
+111	N/A	7482584	2014-08-06 09:21:33.140	2014-08-06 09:21:33.140
+130	RBC/D	7482220	2014-08-06 09:31:27.287	2014-08-06 09:31:27.287
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_CasePriorityHistory.csv'
+++ wc -l
++ echo 'lines: 151294'
+lines: 151294
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_Court_Appln.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv'
++ head -c 3000
++ head -4
+IDNPROCEEDINGAPPLN	IDNPROCEEDING	IDNCASE	APPL_CODE	APPL_RECD_DATE	APPL_DEC
+56037	328073	3232519	ASYL	1993-11-19 00:00:00.000	D
+56038	328074	3232519	ASYL	1993-10-19 00:00:00.000	O
+56041	338277	2222558	ASYL	1987-08-13 00:00:00.000	D
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv'
+++ wc -l
++ echo 'lines: 16550327'
+lines: 16550327
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_Court_Motions.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Motions.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Motions.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Motions.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Motions.csv'
++ head -c 3000
++ head -4
+IDNMOTION	IDNPROCEEDING	IDNCASE	OSC_DATE	REC_TYPE	GENERATION	SUB_GENERATION	UPDATE_DATE	UPDATE_TIME	INPUT_DATE	INPUT_TIME	REJ_Remove	BASE_CITY_CODE	HEARING_LOC_CODE	IJ_CODE	IJ_NAME_Remove	DEC	COMP_DATE	MOTION_RECD_DATE	DATMOTIONDUE	WU_MSG_Remove	APPEAL_RSVD	APPEAL_NOT_FILED	RESP_DUE_DATE	STAY_GRANT	JURISDICTION	DATE_APPEAL_DUE	DATE_TO_BIA	DECISION_RENDERED_Remove	DATE_MAILED_TO_IJ	DATE_RECD_FROM_BIA	DATE_TO_BIA_UPDATE_Remove	STRFILINGPARTY	STRFILINGMETHOD	STRCERTOFSERVICECODE	E_28_RECPTFLAG_Remove	E_28_DATE	O_CLOCK_OPTION	SCHEDULED_HEAR_LOC_Remove	BLNDELETED_Remove	strDJScenario
+20	41	2047365	1968-10-24 00:00:00.000	SA	99	99	1989-08-16 08:53:00.000	0853	1989-02-22 15:07:00.000	1507	 	WAS	WAS	JVC	JOAN V. CHURCHILL   	G	1989-08-14 00:00:00.000	1988-02-18 00:00:00.000		  	 	 		 	IJ 						0000000000						 	WAS	  	0		
+21	43	2047370	1957-07-25 00:00:00.000	SA	99	99	1990-03-07 12:00:00.000	1200	1990-03-07 12:00:00.000	1200	 	WLA	WLA	RTG	ROBERT T. GRIFFIN   	G	1986-08-20 00:00:00.000	1986-08-20 00:00:00.000		  	 	 	1986-08-20 00:00:00.000	 	IJ 						0000000000					1988-12-02 00:00:00.000	 	LOS	  	0		
+22	66	2047480	1995-11-13 00:00:00.000	C	99	99	1996-03-12 13:56:00.000	1356	1996-03-12 13:56:00.000	1356	 	CHI	STA	RS 	RENETTA SMITH       	G	1996-03-11 00:00:00.000																					STA		0		
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Motions.csv'
+++ wc -l
++ echo 'lines: 9323788'
+lines: 9323788
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_CustodyHistory.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_CustodyHistory.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_CustodyHistory.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_CustodyHistory.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_CustodyHistory.csv'
++ head -c 3000
++ head -4
+IDNCUSTODY	IDNCASE	CUSTODY	DATDETAINED	DATRELEASED
+29	2433318	N		
+30	2433319	N		
+31	2433320	N		
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_CustodyHistory.csv'
+++ wc -l
++ echo 'lines: 10338875'
+lines: 10338875
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_EOIR_Attorney.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_EOIR_Attorney.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_EOIR_Attorney.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_EOIR_Attorney.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_EOIR_Attorney.csv'
++ head -c 3000
++ head -4
+EOIRAttorneyID	OldAttorneyID	BaseCityCode	blnAttorneyActive	Source_Flag	datCreatedOn	datModifiedOn
+D10A1B8A-732F-44AF-A801-0000371C7F67			0	eReg	2022-08-26 19:05:34.737	2024-03-19 16:31:41.700
+DD44C3BA-C222-4794-A666-00004CB91B7A			1	eReg	2023-07-04 11:55:50.033	2023-07-04 12:00:47.857
+16B197E6-CAA8-4494-91FE-000096230347			0	eReg	2025-03-24 23:06:39.133	2025-03-24 23:06:39.133
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_EOIR_Attorney.csv'
+++ wc -l
++ echo 'lines: 413072'
+lines: 413072
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_JuvenileHistory.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_JuvenileHistory.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_JuvenileHistory.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_JuvenileHistory.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_JuvenileHistory.csv'
++ head -c 3000
++ head -4
+idnJuvenileHistory	idnCase	idnProceeding	idnJuvenile	DATCREATEDON	DATMODIFIEDON
+5	2046990	3200129	1	2014-09-06 19:24:46.373	
+6	2047179	3199488	1	2014-09-06 19:24:46.373	
+7	2047179	3199489	1	2014-09-06 19:24:46.373	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_JuvenileHistory.csv'
+++ wc -l
++ echo 'lines: 3189165'
+lines: 3189165
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_Lead_Rider.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_Lead_Rider.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_Lead_Rider.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_Lead_Rider.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_Lead_Rider.csv'
++ head -4
++ head -c 3000
+idnLeadRider	idnLeadCase	idnRiderCase	datCreatedOn	datModifiedOn	datSeveredOn	idnLeadProceedingStart	idnLeadProceedingEnd	idnRiderProceedingStart	idnRiderProceedingEnd	blnActive
+1	2046939	2046938	2011-01-15 07:55:41.720	2011-01-15 07:55:41.720		3200073		3200072		1
+2	2047056	2047071	2011-01-15 07:55:41.720	2011-01-15 07:55:41.720		3200008		3200023		1
+3	2047056	2047072	2011-01-15 07:55:41.720	2011-01-15 07:55:41.720		3200008		3200024		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_Lead_Rider.csv'
+++ wc -l
++ echo 'lines: 2688804'
+lines: 2688804
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_RepsAssigned.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv'
++ head -4
++ head -c 3000
+IDNREPSASSIGNED	IDNCASE	STRATTYLEVEL	STRATTYTYPE	PARENT_TABLE	PARENT_IDN	BASE_CITY_CODE	INS_TA_DATE_ASSIGNED	E_27_DATE	E_28_DATE	BLNPRIMEATTY
+5945062	2047751	COURT	ALIEN	A_Tblcase	2047751	WAS			2004-04-06 00:00:00.000	1
+5945065	2052183	COURT	ALIEN	A_Tblcase	2052183	WAS			2004-04-15 00:00:00.000	1
+5945066	2052595	COURT	ALIEN	A_Tblcase	2052595	WAS			1987-07-21 00:00:00.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv'
+++ wc -l
++ echo 'lines: 27312599'
+lines: 27312599
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tbl_schedule.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tbl_schedule.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_schedule.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tbl_schedule.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_schedule.csv'
++ head -c 3000
++ head -4
+IDNSCHEDULE	IDNPROCEEDING	IDNCASE	OSC_DATE	GENERATION	SUB_GENERATION	REC_TYPE	LANG	HEARING_LOC_CODE	BASE_CITY_CODE	IJ_CODE	INTERPRETER_CODE	INPUT_DATE	INPUT_TIME	UPDATE_DATE	UPDATE_TIME	ASSIGNMENT_PATH	CAL_TYPE	ADJ_DATE	ADJ_TIME_START	ADJ_TIME_STOP	ADJ_RSN	ADJ_MEDIUM	ADJ_MSG	ADJ_ELAP_DAYS	LNGSESSNID	SCHEDULE_TYPE	NOTICE_CODE	BLNCLOCKOVERRIDE	EOIRAttorneyID
+41644048	9878778	9835425	2021-06-22 00:00:00.000	99		X	RMY	SMO	SMO	WDN		2022-05-24 00:00:00.000	1815	2022-08-05 18:23:26.780	1823		M	2022-09-01 00:00:00.000	1300	1330	9B	H		0000	15129137	MR	T1	0	
+41644049	9878794	9835437	2021-06-22 00:00:00.000	99		X	RMY	SMO	SMO	WDN		2022-05-24 00:00:00.000	1815	2022-08-05 18:23:26.937	1823		M	2022-09-01 00:00:00.000	1300	1330	9B	H		0000	15129137	MR	T1	0	
+41644050	9878808	9835445	2021-06-22 00:00:00.000	99		X	RMY	SMO	SMO	WDN		2022-05-24 00:00:00.000	1815	2022-08-05 18:23:27.127	1823		M	2022-09-01 00:00:00.000	1300	1330	9B	H		0000	15129137	MR	T1	0	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tbl_schedule.csv'
+++ wc -l
++ echo 'lines: 48896350'
+lines: 48896350
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tblAppeal.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv'
++ head -c 3000
++ head -4
+idnAppeal	idncase	idnProceeding	strAppealCategory	strAppealType	datAppealFiled	strFiledBy	datAttorneyE27	datBIADecision	strBIADecision	strBIADecisionType	strCaseType	strLang	strNat	strProceedingIHP	strCustody	strProbono
+5173725	8310833	7816197	IJ	Bond Appeal	2018-03-15 00:00:00.000	A		2018-08-09 00:00:00.000	MBD	R	RMV	ENG	MX		R	
+5173726	7383156	6439113	IJ	Case Appeal	2018-03-16 00:00:00.000	A	2018-03-16 00:00:00.000	2019-09-24 00:00:00.000	DIS	R	RMV	SP	ES		N	
+5173727	7558259	7274111	IJ	Case Appeal	2018-03-16 00:00:00.000	A	2018-03-15 14:37:25.413	2019-10-18 00:00:00.000	DIS	R	RMV	SP	GT		N	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv'
+++ wc -l
++ echo 'lines: 1599714'
+lines: 1599714
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tblAppeal2.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal2.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal2.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal2.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal2.csv'
++ head -4
++ head -c 3000
+idnAppeal	idncase	idnProceeding
+1	2068887	130236
+2	2078964	147893
+3	2078964	147894
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal2.csv'
+++ wc -l
++ echo 'lines: 1294455'
+lines: 1294455
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tblAppealFedCourts.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tblAppealFedCourts.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tblAppealFedCourts.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tblAppealFedCourts.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblAppealFedCourts.csv'
++ head -4
++ head -c 3000
+idnAppealFedCourts	lngAppealID	datRequestedByOIL	strFedCourtDecision
+1491870	4901311	2011-11-10 00:00:00.000	
+1491871	4932983	2011-11-14 00:00:00.000	
+1491875	4932324	2011-11-14 00:00:00.000	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblAppealFedCourts.csv'
+++ wc -l
++ echo 'lines: 184373'
+lines: 184373
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tblProBono.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tblProBono.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tblProBono.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tblProBono.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblProBono.csv'
++ head -c 3000
++ head -4
+Case_type	DEC_212C	DEC_245	NBR_OF_CHGS	Other_dec1	Other_dec2	P_EOIR42A_DEC	P_EOIR42B_DEC	VD_DEC	WD_DEC	strCorFacility	datTranscriptServedAlien	strProceedingIHP	strFiledby	strNat	strLang	blnOARequestedbyAlien	blnOARequestedbyINS	blnOARequestedbyAmicus	Charge_1	Charge_2	Charge_3	Charge_4	Charge_5	Charge_6	recd_212C	recd_245	VD_recd	WD_recd	P_EOIR42A_Recd	P_EOIR42B_Recd	Dec_Code	other_comp	CRIM_IND	strA1	strA2	strA3	strAlienRegion	strAlienSex	strINSStatus	strPossibility	datROPreview	blnSelectedbyCoordinator	blnSelectedbyScreener	OptionA	DCO_Location	CaseID	Date_Of_Entry	Inmate_Housing	datmailedtoNGO	idnAppeal	datBriefCurrentlyDueAlien	idnRepl	blnIntrpr	strIntrprLang	ScreenerIdn	strDCAddress1	strDCAddress2	strDCCity	strDCState	strDCZip	blnProcessed	datCreatedOn	datModifiedOn	strCustody
+RMV			02	D						F	2011-11-16 00:00:00.000	F	A	MEXICO	SP	0	0	0	237a02Aiii	237a02Aiii											X	 	N									0	0	-1	F			RVS		4963319	2011-12-07 00:00:00.000	21739	0	 							0	2011-11-22 21:30:28.747		D
+RMV			01	D							2011-11-22 00:00:00.000		A	HONDURAS	SP	0	0	0	212a06Ai												X	 	N				 	 	 			0	0	-1			2011-04-08 00:00:00.000	 		4963818	2011-12-13 00:00:00.000	21740	0	 	0	 	 	 	 	 	0	2011-11-22 21:30:28.747	2011-11-29 00:00:00.000	D
+RMV			01				D	G			2011-11-16 00:00:00.000		A	MEXICO	SP	0	0	0	212a06Ai								X			X	V	 	N									0	0	-1				 		4963074	2011-12-07 00:00:00.000	21741	0	 							0	2011-11-22 21:30:28.747		D
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblProBono.csv'
+++ wc -l
++ echo 'lines: 68737'
+lines: 68737
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/EOIR?Case?Data/tblThreeMbrReferrals.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/EOIR Case Data/tblThreeMbrReferrals.csv'
++ echo '=== EOIR Case Data 2026-1101/EOIR Case Data/tblThreeMbrReferrals.csv'
+=== EOIR Case Data 2026-1101/EOIR Case Data/tblThreeMbrReferrals.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblThreeMbrReferrals.csv'
++ head -4
++ head -c 3000
+idn3MemberReferral	lngAppealID	datReferredTo3Member	datRemovedFromReferral
+1	4525403	2002-10-02 00:00:00.000	
+2	4466357	2002-10-03 00:00:00.000	2002-12-20 00:00:00.000
+3	4419042	2002-10-03 00:00:00.000	2002-10-03 00:00:00.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/EOIR Case Data/tblThreeMbrReferrals.csv'
+++ wc -l
++ echo 'lines: 85207'
+lines: 85207
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tbl_br_DeductCodes.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tbl_br_DeductCodes.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tbl_br_DeductCodes.csv'
+=== EOIR Case Data 2026-1101/Lookup/tbl_br_DeductCodes.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbl_br_DeductCodes.csv'
++ head -c 3000
++ head -4
+DeductCode	DeductDescription	idnRepl
+D1	Late arrival at window, present in Courtroom	1
+D2	Late arrival at window, not present in Courtroom	2
+D3	Timely arrival at window, late in Courtroom	3
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbl_br_DeductCodes.csv'
+++ wc -l
++ echo 'lines: 16'
+lines: 16
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblAdjournmentcodes.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblAdjournmentcodes.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblAdjournmentcodes.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblAdjournmentcodes.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblAdjournmentcodes.csv'
++ head -4
++ head -c 3000
+idnAdjCode	strcode	strDesciption	Regd_By	datCreatedOn	datModifiedOn	blnActive	asy_clk_stat
+1	01	Respondent to seek representation	A	2003-08-10 11:22:13.740		1	S
+2	02	Preparation - respondent/attorney/representative	A	2003-08-10 11:22:13.740		1	S
+3	03	Preparation - DHS	I	2003-08-10 00:00:00.000	2003-09-24 00:00:00.000	1	R
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblAdjournmentcodes.csv'
+++ wc -l
++ echo 'lines: 125'
+lines: 125
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblBarCodeType.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblBarCodeType.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblBarCodeType.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblBarCodeType.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblBarCodeType.csv'
++ head -c 3000
++ head -4
+idnBarCodeType	strBarCodeTypeID	strBarCodeTypeDescription	blnActive	datCreatedOn	datModifiedOn	lngGroupID
+100001	Tape Bag 1	Tape Transmittal Bag 1	1	1997-06-06 17:18:20.000	1997-06-09 09:47:04.140	200
+100007	Tape Bag 2	Tape Transmittal Bag 2	1	1997-06-09 08:48:57.967	1997-06-09 09:47:30.687	200
+100008	Tape Bag 3	Tape Transmittal Bag 3	1	1997-06-09 09:48:05.200		200
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblBarCodeType.csv'
+++ wc -l
++ echo 'lines: 142'
+lines: 142
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblDecCode.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblDecCode.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblDecCode.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblDecCode.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblDecCode.csv'
++ head -c 3000
++ head -4
+idnDecCode	strCode	strDescription	datCreatedOn	datModifiedOn	blnActive
+1	A	LEGALLY ADMITTED	2003-08-10 11:22:47.617		1
+2	C	CONDITIONAL GRANT	2003-08-10 11:22:47.617		1
+3	D	DEPORTED	2003-08-10 11:22:47.617		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblDecCode.csv'
+++ wc -l
++ echo 'lines: 13'
+lines: 13
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblInmateHousing.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblInmateHousing.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblInmateHousing.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblInmateHousing.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblInmateHousing.csv'
++ head -4
++ head -c 3000
+idnInmate	Strcity	Strcode	Strdescription	datCreatedOn	datModifiedOn	blnActive
+1	AGA	GUA	DEPARTMENT OF CORRECTIONS	2003-08-10 11:23:16.927		1
+1634	ATL	AIK	AIKEN CORRECTIONAL CENTER                         	2005-03-05 14:50:58.890		1
+2	ATL	ALA	KILBY CORRECTIONS FACILITY	2003-08-10 11:23:16.927		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblInmateHousing.csv'
+++ wc -l
++ echo 'lines: 4731'
+lines: 4731
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblINSoffice.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblINSoffice.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblINSoffice.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblINSoffice.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblINSoffice.csv'
++ head -4
++ head -c 3000
+idnINSOffice	strCode	strDescription	datCreatedOn	datModifiedOn	blnActive
+9	AAA	TESTTEST	2004-10-12 08:51:52.000	2004-10-25 10:49:48.000	0
+65	ADL	DHS/ICE - OFFICE OF THE PRINCIPAL LEGAL ADVISOR	2013-05-20 09:25:40.000	2023-07-13 17:12:57.000	1
+21	AR1	DHS/CBP/ Admissibility Review Office - Herndon, VA	2007-10-17 11:36:59.000	2007-10-17 11:36:59.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblINSoffice.csv'
+++ wc -l
++ echo 'lines: 76'
+lines: 76
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLanguage.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLanguage.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLanguage.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLanguage.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLanguage.csv'
++ head -4
++ head -c 3000
+idnLang	strCode	strDescription	datCreatedOn	datModifiedOn	blnActive
+48	BYE	BYELORUSSIAN	2003-08-10 11:23:36.240		0
+69	DIO	DYULA	2003-08-10 11:23:36.240		0
+70	DIU	DIOULA	2003-08-10 11:23:36.240		0
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLanguage.csv'
+++ wc -l
++ echo 'lines: 748'
+lines: 748
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookUp_Appln.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv'
++ head -c 3000
++ head -4
+idnAppln	strcode	strdescription	strAllowedCaseTypes	strAllowedDecisionCodes	APL_casetype_1	APL_casetype_2	APL_casetype_3	APL_casetype_4	APL_casetype_5	APL_casetype_6	APL_casetype_7	datCreatedOn	datModifiedOn	blnActive
+1	202	NACARA ADJUSTMENT	DEP,EXC,RMV	A,D,G,O,W,S,T,M,I,P	D	E	M					2003-08-07 00:00:00.000		1
+2	209c	WAIVER OF INADMISSIBILITY OF A REFUGEE	DEP,EXC,RMV	A,D,G,O,W,S,T,M,I,P	D	E	M					2003-08-07 00:00:00.000		1
+42	2129	WAIVER FOR PRESENCE AFTER PREVIOUS IMMIGRATION VIOLATION UNDER 212(a)(9)(C)(iii)	RMV,AOC,EXC,DEP,WHO,NAC	A,S,T,D,G,O,W,M,I,P	 	 	 	 	 	 	 	2017-09-30 08:27:31.657	2017-09-30 08:27:31.657	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv'
+++ wc -l
++ echo 'lines: 41'
+lines: 41
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookup_BIACluster.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookup_BIACluster.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookup_BIACluster.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookup_BIACluster.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_BIACluster.csv'
++ head -c 3000
++ head -4
+idnLookupCluster	Report_Classification	Region_Name	Cluster_Name	Cluster_Subgroup	idnBaseCity	Sort_Start	Sort_End
+906	MOTIONS		Cluster 3		75	000000000	999999999
+926	PCM_REPORT		Cluster 1		10	000000000	999999999
+976	PCM_REPORT		Cluster 1		73	000000000	999999999
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_BIACluster.csv'
+++ wc -l
++ echo 'lines: 245'
+lines: 245
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookup_CasePriority.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookup_CasePriority.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookup_CasePriority.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookup_CasePriority.csv
++ head -c 3000
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_CasePriority.csv'
++ head -4
+idnCasePriority	strCode	strDescription	strDays	DATCREATEDON	DATMODIFIEDON	blnActive	blnBypasscal
+2	AWC/ATD	Adults With Children-Release on ATD	28	2014-08-05 23:00:42.520	2017-03-10 14:10:31.000	0	1
+3	AWC/D	Adults With Children-Detained	0	2014-08-05 23:00:42.520	2017-03-10 14:10:46.000	0	0
+6	CR	Custody Review 	0	2017-09-30 09:59:29.000	2017-09-30 09:59:29.000	1	0
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_CasePriority.csv'
+++ wc -l
++ echo 'lines: 7'
+lines: 7
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tbllookup_Category.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tbllookup_Category.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tbllookup_Category.csv'
+=== EOIR Case Data 2026-1101/Lookup/tbllookup_Category.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookup_Category.csv'
++ head -4
++ head -c 3000
+strcategory	strDescription	datCreatedOn	datModifiedOn	blnActive	idnCategory
+1	235(c) Security	2003-08-07 00:00:00.000		1	1
+2	VWPP Visa Waiver Pilot Project	2003-08-07 00:00:00.000		1	2
+3	Stowaway	2003-08-07 00:00:00.000		1	3
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookup_Category.csv'
+++ wc -l
++ echo 'lines: 8'
+lines: 8
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv'
++ head -c 3000
++ head -4
+idnClEnSt	INS_Clock_Entry_Status_Code	INS_Clock_Entry_Status_Desc	datCreatedOn	datModifiedOn	blnActive
+1	A	ABC case - No Clock	2003-02-05 12:46:14.123		1
+7	B	Failure To Complete Biometrics - Clock Has Stopped	2018-08-17 22:59:06.767	2018-08-17 22:59:06.767	1
+5	D	Previously issued/unfiled NTA - Clock Is Running	2018-08-17 22:59:06.690	2018-08-17 22:59:06.690	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv'
+++ wc -l
++ echo 'lines: 9'
+lines: 9
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookup_Juvenile.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookup_Juvenile.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookup_Juvenile.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookup_Juvenile.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_Juvenile.csv'
++ head -c 3000
++ head -4
+idnJuvenile	strCode	strDescription	DATCREATEDON	DATMODIFIEDON
+1	J	Juvenile Case	2014-09-06 11:03:55.993	2017-04-07 21:42:18.000
+2	J1	Juvenile has been released to guardian or has turned 18	2014-09-06 11:03:56.033	2017-04-07 21:42:34.000
+3	J2	Unaccompanied Juvenile - Asylum	2014-09-06 11:03:56.033	2017-04-07 21:42:41.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup_Juvenile.csv'
+++ wc -l
++ echo 'lines: 7'
+lines: 7
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookup3MbrReferredReason.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookup3MbrReferredReason.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookup3MbrReferredReason.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookup3MbrReferredReason.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup3MbrReferredReason.csv'
++ head -4
++ head -c 3000
+idnReason	strReason	blnActive	datCreatedOn	datModifiedOn
+1	Inconsistency Among Judges	1	2002-09-13 16:28:05.483	2002-09-13 16:28:05.483
+2	Need For Precedent	1	2002-09-13 16:28:24.293	2002-09-13 16:28:24.293
+3	Not in Conformity with Law	1	2002-09-13 16:28:41.233	2002-09-13 16:28:41.233
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookup3MbrReferredReason.csv'
+++ wc -l
++ echo 'lines: 8'
+lines: 8
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupAlienNat.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupAlienNat.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupAlienNat.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupAlienNat.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupAlienNat.csv'
++ head -c 3000
++ head -4
+idnNat	strCode	strDescription	Nacara	blnActive	datCreatedOn	datModifiedOn
+252	<A>	<All>		0	2003-08-02 00:00:00.000	
+262	??	UNKNOWN NATIONALITY		0	2003-10-07 00:00:00.000	2019-10-05 18:31:32.000
+1	AB	ARUBA	N	1	2003-08-02 00:00:00.000	1994-05-03 16:21:00.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupAlienNat.csv'
+++ wc -l
++ echo 'lines: 257'
+lines: 257
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookUpAllegationStmt.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookUpAllegationStmt.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookUpAllegationStmt.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookUpAllegationStmt.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpAllegationStmt.csv'
++ head -c 3000
++ head -4
+idnAllegStmt	strcode	strDescription	datCreatedOn	datModifiedOn	blnActive
+1	A1	You are an arriving alien	2003-08-07 00:00:00.000		1
+2	A2	You are an alien in the United States who has not been admitted or paroled	2003-08-07 00:00:00.000		1
+3	A3	You have been admitted to the United States, but are deportable for the reasons stated below	2003-08-07 00:00:00.000		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpAllegationStmt.csv'
+++ wc -l
++ echo 'lines: 4'
+lines: 4
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupAppealIssues.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupAppealIssues.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupAppealIssues.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupAppealIssues.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupAppealIssues.csv'
++ head -4
++ head -c 3000
+idnAppealIssues	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+92	??	INITIAL DEFUALT	0	1991-06-10 08:00:00.000	2009-10-20 15:17:04.000
+93	01	ABANDONMENT	1	1991-06-10 00:00:00.000	2010-05-05 11:22:50.000
+94	02	ABSENTIA	1	1991-06-10 00:00:00.000	2003-10-07 00:00:00.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupAppealIssues.csv'
+++ wc -l
++ echo 'lines: 249'
+lines: 249
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tbllookupAppealType.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tbllookupAppealType.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tbllookupAppealType.csv'
+=== EOIR Case Data 2026-1101/Lookup/tbllookupAppealType.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupAppealType.csv'
++ head -4
++ head -c 3000
+idnAppealType	strApplCode	strApplDescription	datCreatedOn	datModifiedOn	blnActive	blnDDAppeal
+11	AMSA Appeal	APPEAL OF MOTION TO SET ASIDE	2002-11-08 11:21:38.000	2020-06-30 11:24:55.000	1	0
+2	Appeal of IJ MTR	Appeal of IJ MTR	2002-11-08 11:21:38.000	2010-05-05 11:23:08.000	1	0
+3	Bond Appeal	Bond Appeal	2002-11-08 11:21:38.000	2002-11-08 11:21:38.000	1	0
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupAppealType.csv'
+++ wc -l
++ echo 'lines: 20'
+lines: 20
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupBaseCity.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupBaseCity.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupBaseCity.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupBaseCity.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBaseCity.csv'
++ head -c 3000
++ head -4
+idnBaseCity	BASE_CITY_CODE	BASE_CITY_NAME	BaseAutomated	BASE_ST_ADDRESS	BASE_CITY	BASE_STATE	BASE_ZIP_1	BASE_ZIP_2	BASE_PHONE_NO	strRegion	BaseEoir1Flag	BaseEoir1Code	BaseEoir1Suba	BaseEoir1Subb	BaseEoir1Subc	BaseEoir1Subd	BaseEoir1Sube	BaseEoir1Subf	BaseEoir2Flag	BaseEoir2Code	BaseEoir2Suba	BaseEoir2Subb	BaseEoir2Subc	BaseEoir2Subd	BaseEoir2Sube	BaseEoir2Subf	BaseEoir5Flag	BaseEoir5Code	BaseEoir5Suba	BaseEoir5Subb	BaseEoir5Subc	BaseEoir5Subd	BaseEoir5Sube	BaseEoir5Subf	BaseEoir6Flag	BaseEoir6Code	BaseEoir6Suba	BaseEoir6Subb	BaseEoir6Subc	BaseEoir6Subd	BaseEoir6Sube	BaseEoir6Subf	BaseEoir7Flag	BaseEoir7Code	BaseEoir7Suba	BaseEoir7Subb	BaseEoir7Subc	BaseEoir7Subd	BaseEoir7Sube	BaseEoir7Subf	BaseEoir34Flag	BaseEoir34Code	BaseEoir34Suba	BaseEoir34Subb	BaseEoir34Subc	BaseEoir34Subd	BaseEoir34Sube	BaseEoir34Subf	BaseEoir35Flag	BaseEoir35Code	BaseEoir35Suba	BaseEoir35Subb	BaseEoir35Subc	BaseEoir35Subd	BaseEoir35Sube	BaseEoir35Subf	BaseEoir36Flag	BaseEoir36Code	BaseEoir36Suba	BaseEoir36Subb	BaseEoir36Subc	BaseEoir36Subd	BaseEoir36Sube	BaseEoir36Subf	BaseEoir39Flag	BaseEoir39Code	BaseEoir39Suba	BaseEoir39Subb	BaseEoir39Subc	BaseEoir39Subd	BaseEoir39Sube	BaseEoir39Subf	I122Flag	I122Code	I122Suba	I122Subb	I122Subc	I122Subd	I122Sube	I122Subf	RopDefault	RopPrtClass	BaseSplPrtClass	datCreatedOn	datModifiedOn	blnActive	blnBCIS
+2	AGA	IMMIGRATION COURT	M	203 ASPINALL AVENUE	HAGATNA	GU	96910	0	6714727528	Western																																																																																				2004-09-12 23:35:21.247	2020-09-22 17:13:07.000	1	0
+3	ATL	IMMIGRATION COURT	M	401 W PEACHTREE ST, STE 2600	ATLANTA	GA	30308	0	4045549400	Eastern																																																																																				2004-09-12 23:35:21.247	2019-09-05 07:36:47.000	1	1
+4	BAL	IMMIGRATION COURT	M	31 HOPKINS PLAZA, ROOM 440	BALTIMORE	MD	21201	0	4109623092	Eastern																																																																																				2004-09-12 23:35:21.247	2019-10-02 15:15:54.000	1	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBaseCity.csv'
+++ wc -l
++ echo 'lines: 98'
+lines: 98
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupBIA.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupBIA.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupBIA.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupBIA.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBIA.csv'
++ head -4
++ head -c 3000
+idnBIA	strCode	strGroup	blnActive	datCreatedOn	datModifiedOn	strTeam	strPanel	blnSLStatus
+669	***	co	0	2019-06-20 15:54:51.000	2021-10-02 09:19:10.000	w		1
+702	000	BM	0	2020-03-09 16:27:06.000	2020-06-02 14:37:24.000	BM	0	1
+703	999	BM	0	2020-03-09 16:39:14.000	2020-06-02 14:37:40.000	BM	0	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBIA.csv'
+++ wc -l
++ echo 'lines: 907'
+lines: 907
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupBIADecision.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupBIADecision.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupBIADecision.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupBIADecision.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBIADecision.csv'
++ head -4
++ head -c 3000
+idnBIAdec	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+3	ABC	American Baptist Church Settlement	1	1996-07-12 11:57:42.000	2008-09-18 11:26:21.000
+50	ACR	ROP Returned to Court to correct deficiency 	1	2018-10-13 16:55:25.000	2018-10-13 16:55:25.000
+45	ADM	Administratively Closed	1	2012-02-10 22:59:07.133	2021-08-13 21:13:50.220
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBIADecision.csv'
+++ wc -l
++ echo 'lines: 56'
+lines: 56
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupBIADecisionType.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupBIADecisionType.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupBIADecisionType.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupBIADecisionType.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBIADecisionType.csv'
++ head -c 3000
++ head -4
+idnBIAdecType	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	A	American Baptist Church Settlement	1	2003-08-07 00:00:00.000	
+2	L	Legalization Case	1	2003-08-07 00:00:00.000	
+3	P	Percuriam Case	1	2003-08-07 00:00:00.000	2002-05-07 14:12:16.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBIADecisionType.csv'
+++ wc -l
++ echo 'lines: 6'
+lines: 6
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupBoardMotions.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupBoardMotions.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupBoardMotions.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupBoardMotions.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBoardMotions.csv'
++ head -c 3000
++ head -4
+idnBoardMotion	strBoardMotionCode	strBoardMotionDescription	datCreatedOn	datModifiedOn	blnActive	strHelp	strAllowedDecisions	intMandatoryResponseDueByDays	intMandatoryIJDecisionByDays
+26	AN	AAF Non-Payment Order	2026-07-29 20:31:58.377	2026-07-29 20:31:58.377	1	AAF Non-Payment Order	GRN,DEN	30	10
+25	AP	AAF Order to Pay	2026-07-29 20:31:58.370	2026-07-29 20:31:58.370	1	AAF Order to Pay	GRN,DEN	30	10
+11	FR	FEDERAL COURT REMANDS	2003-08-07 00:00:00.000	2003-10-10 00:00:00.000	0	Federal court	GRN,DEN	30	10
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupBoardMotions.csv'
+++ wc -l
++ echo 'lines: 19'
+lines: 19
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tbllookupCal_Type.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tbllookupCal_Type.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tbllookupCal_Type.csv'
+=== EOIR Case Data 2026-1101/Lookup/tbllookupCal_Type.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupCal_Type.csv'
++ head -4
++ head -c 3000
+idnCalType	strCalTypeCode	strCalTypeDescription	datCreatedOn	datModifiedOn	blnActive
+1	*	Non-Work	2002-11-21 12:46:14.360		1
+21	A	Administrative	2002-11-21 12:46:14.360		1
+2	A	Attorney Discipline	2002-11-21 12:46:14.360		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupCal_Type.csv'
+++ wc -l
++ echo 'lines: 30'
+lines: 30
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupCallup_Reasons.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupCallup_Reasons.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupCallup_Reasons.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupCallup_Reasons.csv
++ head -c 3000
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCallup_Reasons.csv'
++ head -4
+idnCalTypeReason	strcode	strDesciption	Regd_By	datCreatedOn	datModifiedOn	blnActive
+1	AB	Respondent/Attorney/Representative to file brief (not appeal)	A	2003-08-07 00:00:00.000	2021-05-14 21:11:34.063	1
+30	AF	AAF Due - Annual Asylum Fee	A	2026-01-07 15:11:58.310	2026-01-07 15:11:58.310	1
+2	AS	ALIEN/ATTORNEY/REP. TO FILE AN ASYLUM APPLICATION	A	2003-08-07 00:00:00.000	2020-12-09 09:03:32.000	0
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCallup_Reasons.csv'
+++ wc -l
++ echo 'lines: 31'
+lines: 31
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookUpCaseIdentifier.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookUpCaseIdentifier.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookUpCaseIdentifier.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookUpCaseIdentifier.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpCaseIdentifier.csv'
++ head -c 3000
++ head -4
+idnCaseIdentifier	strcode	strDescription	datCreatedOn	datModifiedOn	blnActive
+63	4M	NTA not filed within 120 days of EPRD	2005-06-20 16:45:00.000	2005-06-20 16:45:00.000	1
+1	AC	Miami Airport Court	2003-08-07 00:00:00.000	2014-07-23 13:34:41.000	0
+79	ACD	Not Used - 3 characters	2014-07-17 14:35:34.000	2014-07-23 13:18:58.000	0
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpCaseIdentifier.csv'
+++ wc -l
++ echo 'lines: 123'
+lines: 123
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupCaseType.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv'
++ head -4
++ head -c 3000
+idnCaseType	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn	strAnsirCode
+2	AOC	Asylum Only Case	1	2003-08-07 00:00:00.000	1998-10-31 12:34:31.000	A
+1	CDR	Continued Detention Review	1	2003-08-07 00:00:00.000	2001-12-01 12:03:05.000	
+7	CFR	Credible Fear Review	1	2003-08-07 00:00:00.000		F
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv'
+++ wc -l
++ echo 'lines: 14'
+lines: 14
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tbllookupCharges.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv'
+=== EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv'
++ head -c 3000
++ head -4
+idnCharges	strCode	strCodeString	strCodeDescription	applicable_case_type1	applicable_case_type2	applicable_case_type3	criminal_flag	aggravate_felon	DatCreatedOn	DatModifiedOn	blnActive
+234	(212)(a)(03)(E)(i  )(   )	(212)(a)(03)(E)(i  )(   )	Commission of Acts of Torture or Extrajudicial Killings	d			0	0	2005-02-14 00:00:00.000	2005-02-14 10:25:21.000	0
+235	(212)(a)(03)(E)(iii)(   )	(212)(a)(03)(E)(iii)(   )	Commission of Acts of Torture or Extrajudicial Killings	E	R	M	1	0	2005-02-14 00:00:00.000	2005-02-14 10:42:17.000	0
+236	(212)(a)(06)(i)(   )(   )	(212)(a)(06)(i)(   )(   )	None	E			1	0	2005-02-14 00:00:00.000	2005-02-14 10:42:31.000	0
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv'
+++ wc -l
++ echo 'lines: 253'
+lines: 253
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupClaimedIssue.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupClaimedIssue.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupClaimedIssue.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupClaimedIssue.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupClaimedIssue.csv'
++ head -4
++ head -c 3000
+idnClaimedIssue	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+2	A	Asylee	1	2002-11-17 09:12:13.263	
+4	C	U.S.Citizen	1	2002-11-17 09:12:13.280	
+1	L	Lpr	1	2002-11-17 09:12:13.250	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupClaimedIssue.csv'
+++ wc -l
++ echo 'lines: 5'
+lines: 5
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupCommentTypeBoard.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupCommentTypeBoard.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupCommentTypeBoard.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupCommentTypeBoard.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCommentTypeBoard.csv'
++ head -c 3000
++ head -4
+idnCommBrd	strcode	strDescription	datCreatedOn	datModifiedOn	blnActive
+1	APU	APU Screen	2003-08-07 00:00:00.000		1
+7	Archive	Archived Suspense	2007-08-04 10:31:09.700		1
+6	CU	CU Screen	2003-08-07 00:00:00.000		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCommentTypeBoard.csv'
+++ wc -l
++ echo 'lines: 10'
+lines: 10
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupComponents.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupComponents.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupComponents.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupComponents.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupComponents.csv'
++ head -c 3000
++ head -4
+idnComp	strCompCode	strCompDescription	datCreatedOn	datModifiedOn	blnActive
+2	B	Board	2003-08-07 00:00:00.000		1
+1	C	Court	2003-08-07 00:00:00.000		1
+4	G	OGC	2010-12-04 08:17:06.527		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupComponents.csv'
+++ wc -l
++ echo 'lines: 5'
+lines: 5
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupConsultedWith.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupConsultedWith.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupConsultedWith.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupConsultedWith.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupConsultedWith.csv'
++ head -c 3000
++ head -4
+idnConsultedWith	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+2	A	Attorney	1	2002-11-17 09:04:47.437	
+1	F	Friend	1	2002-11-17 09:04:30.873	
+5	N	None	1	2002-11-17 09:05:49.140	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupConsultedWith.csv'
+++ wc -l
++ echo 'lines: 6'
+lines: 6
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupContactChange.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupContactChange.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupContactChange.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupContactChange.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupContactChange.csv'
++ head -c 3000
++ head -4
+idnContactChange	strContactChangeCode	strContactChangeDesc	blnActive	datCreatedOn	datModifiedOn
+6	26-BOARD	New EOIR 26 Form - Board	1	2017-04-12 14:23:47.000	2017-04-12 14:23:47.000
+5	33-BOARD	New EOIR 33 Form - Board	1	2006-09-09 11:24:25.060	
+9	33-BOARD (Electronic)	EOIR 33 Form - Board (Electronic)	1	2021-11-19 22:13:03.920	2021-11-19 22:13:03.920
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupContactChange.csv'
+++ wc -l
++ echo 'lines: 10'
+lines: 10
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupCountry.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupCountry.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupCountry.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupCountry.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCountry.csv'
++ head -c 3000
++ head -4
+idnCountry	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+252	??	UNKNOWN NATIONALITY	0	2010-07-16 00:00:00.000	2019-10-05 18:35:30.000
+1	AB	ARUBA	1	1994-05-03 16:21:00.000	1994-05-03 16:21:00.000
+2	AC	ANTIQUA AND BARBUDA	1	1991-06-10 08:00:00.000	1995-11-08 10:24:00.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCountry.csv'
+++ wc -l
++ echo 'lines: 255'
+lines: 255
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupCourtAppDecisions.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupCourtAppDecisions.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupCourtAppDecisions.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupCourtAppDecisions.csv
++ head -c 3000
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCourtAppDecisions.csv'
++ head -4
+idnCourtApplnDec	strCourtApplnDecCode	strCourtApplnDecDesc	blnActive	datCreatedOn	datModifiedOn	Comments
+5	A	ABANDONMENT	1	2003-01-31 00:00:00.000	2003-12-18 00:00:00.000	
+6	C	CONDITIONAL GRANT	0	2003-01-31 09:28:10.390		
+2	D	DENY	1	2003-01-31 09:27:26.903		
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCourtAppDecisions.csv'
+++ wc -l
++ echo 'lines: 15'
+lines: 15
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupCourtDecision.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupCourtDecision.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupCourtDecision.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupCourtDecision.csv
++ head -c 3000
++ head -4
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCourtDecision.csv'
+idnCourtDecision	strCaseType	strDecCode	strDecDescription	strDecType	strFinalDisposition	blnActive	datCreatedOn	datModifiedOn
+69	AOC	A	Abandonment	C	 	1	2002-11-30 09:43:47.920	
+63	AOC	A	Administrative Closing - Other	O	 	0	2002-11-30 09:43:47.920	
+140	AOC	B	Administrative closing - Failure to Appear	O	 	0		2004-01-16 00:00:00.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCourtDecision.csv'
+++ wc -l
++ echo 'lines: 218'
+lines: 218
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupCustodyStatus.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupCustodyStatus.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupCustodyStatus.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupCustodyStatus.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCustodyStatus.csv'
++ head -4
++ head -c 3000
+idnCustodyStatus	strCode	strSelecBoxVal	strDescription	blnActive	datCreatedOn	datModifiedOn
+2	D	D	Detained	1		2002-05-07 13:24:31.000
+1	N	N	Never Detained	1		
+3	R	R	Released	1		
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupCustodyStatus.csv'
+++ wc -l
++ echo 'lines: 4'
+lines: 4
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookUpDDDecisionTypes.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookUpDDDecisionTypes.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookUpDDDecisionTypes.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookUpDDDecisionTypes.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpDDDecisionTypes.csv'
++ head -4
++ head -c 3000
+idnDDDecType	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn	strDecsription	strFinalDisp
+23	ACR	ROP Returned to Court to correct deficiency 	1	2018-10-13 11:25:41.000	2018-10-13 11:25:41.000		
+1	ADR	Administrative Return	0	2003-08-07 00:00:00.000	2004-10-19 09:21:40.000		
+2	CON	Continued	0	2003-08-07 00:00:00.000			
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpDDDecisionTypes.csv'
+++ wc -l
++ echo 'lines: 24'
+lines: 24
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupDistrictLocation.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupDistrictLocation.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupDistrictLocation.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupDistrictLocation.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupDistrictLocation.csv'
++ head -4
++ head -c 3000
+idnDestLoc	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+11	AAO	ARLINGTON ASYLUM OFFICE, ARLINGTON	0	1996-12-04 00:00:00.000	2021-05-04 17:48:57.000
+295	ABQ	DHS/CIS - ALBUQUERQUE FIELD OFFICE, NM	1	2025-06-11 09:26:50.000	2025-06-11 09:29:27.000
+161	ACH	DHS/CIS - ANCHORAGE FIELD OFFICE, AK	1	2012-03-05 13:32:01.000	2025-06-09 11:50:26.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupDistrictLocation.csv'
+++ wc -l
++ echo 'lines: 291'
+lines: 291
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFedCourtDecision.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtDecision.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtDecision.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtDecision.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtDecision.csv'
++ head -4
++ head -c 3000
+idnFedCourt	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	DIS	Dismiss	1	1996-10-30 16:05:04.000	2002-05-07 14:31:55.000
+2	FCD	Federal Court Decision #1	0	1996-06-24 03:33:19.000	1996-06-24 03:33:19.000
+3	REM	Remand	1	1996-10-30 16:05:33.000	1996-10-30 16:05:33.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtDecision.csv'
+++ wc -l
++ echo 'lines: 5'
+lines: 5
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFedCourtRemandTo.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtRemandTo.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtRemandTo.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtRemandTo.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtRemandTo.csv'
++ head -c 3000
++ head -4
+idnFedCourtRem	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	BIA	Remand to BIA	1	2003-08-10 11:29:13.817	2002-05-07 14:20:56.000
+2	IJ	Remand to IJ	1	2003-08-10 11:29:13.817	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtRemandTo.csv'
+++ wc -l
++ echo 'lines: 3'
+lines: 3
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFeeStatus.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFeeStatus.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFeeStatus.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFeeStatus.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFeeStatus.csv'
++ head -4
++ head -c 3000
+idnFee	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	D	Waiver Request Denied	0	2003-08-07 00:00:00.000	
+2	G	Waiver Granted	1	2003-08-07 00:00:00.000	
+3	N	No Waiver Requested	1	2003-08-07 00:00:00.000	1996-12-04 09:30:11.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFeeStatus.csv'
+++ wc -l
++ echo 'lines: 6'
+lines: 6
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFeeType.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFeeType.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFeeType.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFeeType.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFeeType.csv'
++ head -c 3000
++ head -4
+idnFeeType	strCode	strDescription	curAmount	blnActive	datCreatedOn	datModifiedOn
+1	212 Application	212 Application	50.0000	1	2003-08-07 00:00:00.000	
+2	Adjustment Fee	Adjustment Fee	30.0000	1	2003-08-07 00:00:00.000	
+3	Appeal Application	Appeal Application	110.0000	1	2003-08-07 00:00:00.000	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFeeType.csv'
+++ wc -l
++ echo 'lines: 4'
+lines: 4
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFiledBy.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFiledBy.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFiledBy.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFiledBy.csv
++ head -c 3000
++ head -4
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFiledBy.csv'
+idnFiled	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	A	Alien	1	2003-08-07 00:00:00.000	2004-06-28 12:46:02.000
+2	B	Both	1	2003-08-07 00:00:00.000	
+7	C	Carrier	1	2018-08-18 17:06:27.000	2018-08-18 17:06:27.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFiledBy.csv'
+++ wc -l
++ echo 'lines: 10'
+lines: 10
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFiling_Method.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method.csv'
++ head -c 3000
++ head -4
+idnFilingMethod	strFilingMethodCode	strFilingMethodDesc	datCreatedOn	datModifiedOn	blnActive
+3	6	EOIR Form 6	2003-08-07 00:00:00.000		0
+4	7	EOIR Form 7	2003-08-07 00:00:00.000		0
+1	O	Oral	2003-08-07 00:00:00.000	2004-01-31 00:00:00.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method.csv'
+++ wc -l
++ echo 'lines: 5'
+lines: 5
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFiling_Method_Party.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method_Party.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method_Party.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method_Party.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method_Party.csv'
++ head -4
++ head -c 3000
+idnFilingParty	strFilingPartyCode	strFilingPartyDesc	datCreatedOn	datModifiedOn	blnActive
+1	A	Attorney / Alien	2002-11-05 12:16:54.147		1
+8	B	Joint Filing	2002-11-06 13:55:04.893		1
+9	E	EOIR	2003-06-16 13:24:16.170		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method_Party.csv'
+++ wc -l
++ echo 'lines: 11'
+lines: 11
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupFinalDisposition.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupFinalDisposition.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupFinalDisposition.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupFinalDisposition.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFinalDisposition.csv'
++ head -c 3000
++ head -4
+idnFinDisp	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+2	N	Alien not deported or excluded	1	2003-08-07 00:00:00.000	1996-06-24 05:23:33.000
+3	V	Alien Ordered Voluntary Departure	1	2003-08-07 00:00:00.000	
+4	Y	Alien has removal order	1	2003-08-07 00:00:00.000	2002-05-07 15:33:50.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupFinalDisposition.csv'
+++ wc -l
++ echo 'lines: 5'
+lines: 5
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupHloc.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupHloc.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupHloc.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupHloc.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupHloc.csv'
++ head -c 3000
++ head -4
+idnHloc	HEARING_LOC_CODE	HEARING_LOC_NAME	HEARING_CORR_TITLE	HEARING_ST_ADDRESS	HEARING_CITY	HEARING_STATE	HEARING_ZIP	HEARING_PHONE_NO	HEARING_BASE_CITY	Hear_Admin_Hear_Loc	Hear_Trans_COV_City	Hear_Det_Type	Hear_Active_Flg	datCreatedOn	datModifiedOn	blnActive	ROPLoc	intCalDetainDays	intCalINSAsyPDays	intCalINSAsyMDays	intCalINSDays	intCalEOIRDays	intCalCFRDays	intCalCDRDays	CircuitCourt	blnPrnWksOnAdd	blnPrnRopOnAdd
+1045	1AC	TACOMA - CFR/RFR	IMMIGRATION COURT	1623 EAST J STREET, SUITE 3	TACOMA	WA	98421	2537796020	TAC	TAC	CAF		Y	2024-11-07 20:16:27.007	2025-01-16 13:58:14.503	1	TAC	0	1	1	1	1	1	0	9	0	0
+1046	1AI	SAIPAN - DET - CFR/RFR	IMMIGRATION COURT	MARINA HEIGHTS II, SUITE 301	SAIPAN	MP	96950	6703220601	SAI	SAI	CAF		Y	2024-11-07 20:16:27.007	2025-01-16 13:48:10.160	1	SAI	0	1	1	1	1	1	0	9	0	0
+1047	1AJ	GUAYNABO - DET - CFR/RFR	IMMIGRATION COURT	#7 TABONUCO STREET, ROOM 401	GUAYNABO	PR	009684605	7877494386	SAJ	SAJ	CAF		Y	2024-11-07 20:16:27.007	2025-01-15 16:29:08.270	1	SAJ	0	1	1	1	1	1	0	1	0	0
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupHloc.csv'
+++ wc -l
++ echo 'lines: 1388'
+lines: 1388
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupHoldReason.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupHoldReason.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupHoldReason.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupHoldReason.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupHoldReason.csv'
++ head -4
++ head -c 3000
+strCode	strDescription	blnActive	datCreatedOn	datModifiedOn	idnRepl
+St. Cyr Not Guilty	St. Cyr Not Guilty-Pending Reg	0	2002-01-18 12:27:05.000	2003-03-24 13:13:18.000	13
+BP	UPCOMING BOARD PRECEDENT	1	2003-03-24 12:48:04.000	2004-11-12 15:49:43.000	14
+FP	UPCOMING FED.CT.PRECEDENT	1	2003-03-24 12:48:28.000	2003-03-24 13:18:39.000	15
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupHoldReason.csv'
+++ wc -l
++ echo 'lines: 38'
+lines: 38
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupHolidays.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupHolidays.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupHolidays.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupHolidays.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupHolidays.csv'
++ head -c 3000
++ head -4
+idnHoliday	datHoliday	strHoliday	Holiday_Day	blnActive	datCreatedOn	datModifiedOn
+173	1990-01-01 00:00:00.000	New Year's		0	2003-01-28 10:57:39.590	
+1	1991-01-01 00:00:00.000	NEW YEARS DAY	TUESDAY	1	2003-01-28 10:57:39.590	
+2	1991-01-21 00:00:00.000	MARTIN LUTHER KINGS BIRHTDAY	MONDAY	1	2003-01-28 10:57:39.590	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupHolidays.csv'
+++ wc -l
++ echo 'lines: 614'
+lines: 614
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupInmate.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupInmate.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupInmate.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupInmate.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInmate.csv'
++ head -c 3000
++ head -4
+ID	INMATE_BASE	INMATE_CODE	INMATE_NAME	INMATE_ADDRESS	INMATE_CITY	INMATE_ST	INMATE_ZIP	INMATE_PHONE	datCreatedOn	datModifiedOn	blnActive
+1	AGA	GUA	DEPARTMENT OF CORRECTIONS                         	P.O. BOX 3236                 	HAGATNA        	GU	969320000		2007-01-13 10:47:53.060	2007-01-13 10:47:53.060	1
+2	ATL	AIK	AIKEN CORRECTIONAL CENTER	P. O. BOX 2249	AIKEN	SC	298010000	1111111111	2007-07-14 12:59:52.060	2011-11-28 17:23:56.000	1
+3	ATL	ALA	KILBY CORRECTIONS FACILITY                        	P. O. BOX 125                 	MT. MEIGS      	AL	360570000	1111111111	2007-07-14 12:59:52.060	2007-07-14 12:59:52.060	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInmate.csv'
+++ wc -l
++ echo 'lines: 4852'
+lines: 4852
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookUpINSAddress.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookUpINSAddress.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookUpINSAddress.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookUpINSAddress.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpINSAddress.csv'
++ head -c 3000
++ head -4
+idnLookupINSAddress	strCode	strName	strAddress	strCity	strState	strZip	datCreatedOn	datModifiedOn	blnActive
+1023	1AC	DHS/ICE OFFICE OF CHIEF COUNSEL - TAC	1623 EAST J STREET, STE. 2	TACOMA	WA	98421	2026-08-07 10:17:24.000	2026-08-07 10:17:24.000	1
+1026	1AI	DHS/ICE OFFICE OF CHIEF COUNSEL - SAI	300 ALA MOANA BLVD., SUITE 7-220	HONOLULU	HI	96850	2026-08-07 10:19:26.000	2026-08-07 10:19:26.000	1
+1028	1AJ	DHS/ICE OFFICE OF CHIEF COUNSEL - SAJ	7 TABONUCO ST., SUITE 300 (RM 313)	GUAYNABO	PR	00968	2026-08-07 10:21:36.000	2026-08-07 10:21:36.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookUpINSAddress.csv'
+++ wc -l
++ echo 'lines: 1471'
+lines: 1471
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupINSLOC.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupINSLOC.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupINSLOC.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupINSLOC.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupINSLOC.csv'
++ head -c 3000
++ head -4
+ID	INSLOC_CODE	INSLOC_INFO	INSLOC_ASY	datCreatedOn	datModifiedOn	blnActive
+783	AAO	ARLINGTON ASYLUM OFFICE, ARLINGTON	N	2003-08-07 00:00:00.000		0
+1	ABE	ABERDEEN, WASHINGTON - PORT OF ENTRY	N	2003-08-07 00:00:00.000		1
+2	ABG	ALBURG, VERMONT - PORT OF ENTRY	N	2003-08-07 00:00:00.000		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupINSLOC.csv'
+++ wc -l
++ echo 'lines: 1021'
+lines: 1021
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupINSTA.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupINSTA.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupINSTA.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupINSTA.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupINSTA.csv'
++ head -c 3000
++ head -4
+ID	INSTA_BASE	datCreatedOn	datModifiedOn	blnActive
+12303	ADL	2026-09-09 12:06:23.000	2026-09-09 12:06:23.000	1
+4321	ADL	2007-10-24 00:00:00.000	2013-05-11 00:02:00.000	1
+12067	ADL	2026-06-12 13:49:59.000	2026-06-12 13:49:59.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupINSTA.csv'
+++ wc -l
++ echo 'lines: 9745'
+lines: 9745
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupInTrPr.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupInTrPr.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupInTrPr.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupInTrPr.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInTrPr.csv'
++ head -4
++ head -c 3000
+IDNIntrpr	Inhouse_Flag	IntrCode	Base_city	IntrHloc	datCreatedOn	datModifiedOn	blnActive
+1	Y	001	TUC	TUC	2003-05-14 16:01:21.577		1
+82	Y	010	WAS	000	2003-07-30 13:44:21.000	2003-07-30 13:44:21.000	1
+83	Y	020	WAS	000	2003-07-30 13:45:22.000	2003-07-30 13:45:22.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInTrPr.csv'
+++ wc -l
++ echo 'lines: 95'
+lines: 95
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupInTrPrAgenda.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrAgenda.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrAgenda.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrAgenda.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrAgenda.csv'
++ head -4
++ head -c 3000
+idnIntrPrAgenda	IntrCode	Base_city	LanguageWorkday	LanguageCode	IntrHloc	StartTime	EndTime	BreakStartTime	BreakEndTime	datCreatedOn	datModifiedOn	blnActive
+362	DB	BCM	1	FR	BCM	0800	1130	1100	1130	2004-07-12 14:51:51.000	2004-07-12 15:00:00.000	1
+361	DB	BCM	1	SP	BCM	1300	1400	 	 	2004-07-12 14:50:04.000	2004-07-12 14:55:19.000	1
+363	JYB	BCM	1	SP	BCM	0800	1000	0945	1000	2004-07-14 09:58:01.000	2004-07-14 09:58:32.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrAgenda.csv'
+++ wc -l
++ echo 'lines: 6'
+lines: 6
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupIntrPrLang.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupIntrPrLang.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupIntrPrLang.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupIntrPrLang.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupIntrPrLang.csv'
++ head -c 3000
++ head -4
+idnintrprLang	IntrCode	Base_city	LanguageCode	DATCREATEDON	DATMODIFIEDON
+112	BAL	BAL	AFR	2004-07-12 07:58:27.000	2004-07-12 07:58:27.000
+128	DB	BCM	FR	2004-07-13 10:32:36.000	2004-07-13 10:32:36.000
+129	DB	BCM	SP	2004-07-13 10:32:36.000	2004-07-13 10:32:36.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupIntrPrLang.csv'
+++ wc -l
++ echo 'lines: 15'
+lines: 15
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupInTrPrLangGroup.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrLangGroup.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrLangGroup.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrLangGroup.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrLangGroup.csv'
++ head -4
++ head -c 3000
+idnIntrLangGroup	LanguageCode	Base_city	MasterGroupFlag	IndivGroupFlag	DATCREATEDON	DATMODIFIEDON
+32	PAL	WIK	Y	Y	2004-07-12 12:02:25.000	2004-07-12 12:02:25.000
+31	SP	WAS	Y	Y	2004-07-12 12:02:02.000	2004-07-12 12:02:02.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrLangGroup.csv'
+++ wc -l
++ echo 'lines: 3'
+lines: 3
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupJudge.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupJudge.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupJudge.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupJudge.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupJudge.csv'
++ head -4
++ head -c 3000
+idnJudge	JUDGE_CODE	JUDGE_NAME	JUDGE_ST_ADDRESS	JUDGE_CITY	JUDGE_STATE	JUDGE_ZIP_1	JUDGE_ZIP_2	JUDGE_PHONE_NO	datCreatedOn	datModifiedOn	blnActive	blnSkippedOnWheel	blnLastOnWheel	blnSkippedOnWheelMA	blnLastOnWheelMA	intOrderMA	intOrderMM
+126	AA	Atenaide, Anthony							2003-08-10 11:31:57.427	2011-02-10 10:40:22.000	0	1	0	1	0	507	505
+127	AAA	<All Judges>							2003-08-10 11:31:57.427		0	1	0	1	0	1	1
+1319	AAB	Batko-Taylor, Abby Anna.							2022-12-29 14:56:44.630	2023-03-20 19:51:07.870	1	1	0	1	0	1	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupJudge.csv'
+++ wc -l
++ echo 'lines: 1882'
+lines: 1882
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupJudgeBaseCity.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupJudgeBaseCity.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupJudgeBaseCity.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupJudgeBaseCity.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupJudgeBaseCity.csv'
++ head -4
++ head -c 3000
+idnJudgeCity	BASE_CITY_CODE	JUDGE_CODE	JUDGE_NAME	JUDGE_ST_ADDRESS	JUDGE_CITY	JUDGE_STATE	JUDGE_ZIP	JUDGE_PHONE_NO	JUBOOKFACT	JUDATE	JUTIME	JULOC	JULOC2	JULOC3	JULOC4	JUCOURTROOM	JUCOURTROOM2	JUCOURTROOM3	JUCOURTROOM4	JUINDATE	JUINTIME	JUMODDATE	JUMODTIME	datCreatedOn	datModifiedOn	blnActive
+7254	ADL	AAK	KHAN, AMIENA A.																					2018-09-12 15:07:28.000	2018-09-12 15:07:28.000	1
+16385	ADL	AAN	Anderson, Amelia																					2026-04-08 15:04:36.223	2026-04-08 15:04:36.223	1
+5791	ADL	AAT	TABADDOR, A. ASHLEY																					2017-02-27 13:16:01.000	2017-02-27 13:16:01.000	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupJudgeBaseCity.csv'
+++ wc -l
++ echo 'lines: 13028'
+lines: 13028
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupMotionType.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupMotionType.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupMotionType.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupMotionType.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupMotionType.csv'
++ head -c 3000
++ head -4
+idnMotionType	strMotionCode	strMotionType	strMotionDesc	strMotionSummary	strFilingPartyCodes	strLegacyCode	datCreatedOn	datModifiedOn	blnActive	blnFilePriortoIJDecision	blnFileAfterIJDecision	intMandatoryIJDecisionByDays	blnFeeRequired	blnFileOrally	blnHearingRequiredtoFile	blnAdminCompleteReq	blnIJGrantPriorToHearing	blnCertServiceReqd	blnAsylClockAffected	blnAsylClockAffectedStart	IntMandatoryResponseDueByDaysDefault
+1	AC	M	Motion for Administrative Closure		ALL			2004-03-26 00:00:00.000	1	1	0	0	0	0	0	0	0	0	0	0	10
+2	AI	M	Motion to Apologize to the Court for Improper Conduct, Court Actions, Comments, and Appearances		ALL				0	1	0	90	0	0	0	0	0	0	0	0	10
+3	AN	M	Motion to Correct an A-Number		A,R,I			2003-11-03 00:00:00.000	0	1	0	90	0	0	0	0	0	0	0	0	10
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupMotionType.csv'
+++ wc -l
++ echo 'lines: 73'
+lines: 73
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupNationality.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupNationality.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupNationality.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupNationality.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupNationality.csv'
++ head -c 3000
++ head -4
+ID	NAT_CODE	NAT_NAME	NAT_COUNTRY_NAME	NAT_NACARA_COUNTRY	datCreatedOn	datModifiedOn	blnActive
+1	??	UNKNOWN NATIONALITY	UNKNOWN COUNTRY	N	2003-08-07 00:00:00.000	2019-08-05 13:01:21.000	0
+2	AB	ARUBA	ARUBA	N	2003-08-07 00:00:00.000		1
+3	AC	ANTIGUA AND BARBUDA	ANTIGUA AND BARBUDA	N	2003-08-07 00:00:00.000		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupNationality.csv'
+++ wc -l
++ echo 'lines: 252'
+lines: 252
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupNOTICE.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupNOTICE.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupNOTICE.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupNOTICE.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupNOTICE.csv'
++ head -c 3000
++ head -4
+IDNNOTORD	Notice_Code	Notice_Disp	datCreatedOn	datModifiedOn	blnActive	strNoticeOrder
+1	#Q	RELIEF FROM EXCLUSION ABANDONED - DEPORT			0	N
+2	$Q	RELIEF FROM DEPORT ABANDONED - DEPORT			0	N
+3	&F	ORDER ON MOTION TO REOPEN BOND PROCEEDINGS		2005-10-08 11:09:08.310	0	N
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupNOTICE.csv'
+++ wc -l
++ echo 'lines: 599'
+lines: 599
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupOAResponse.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupOAResponse.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupOAResponse.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupOAResponse.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupOAResponse.csv'
++ head -c 3000
++ head -4
+idnOAResp	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	N	NO SHOW	1	1996-06-24 00:00:00.000	2004-10-19 10:49:37.000
+2	S	SHOW	1	1996-06-24 03:35:26.000	2004-10-25 10:54:15.000
+3	W	WAIVE	1	1996-06-24 03:35:26.000	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupOAResponse.csv'
+++ wc -l
++ echo 'lines: 5'
+lines: 5
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupOfficeLocation.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupOfficeLocation.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupOfficeLocation.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupOfficeLocation.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupOfficeLocation.csv'
++ head -c 3000
++ head -4
+idnOffLoc	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+263	ABQ	DHS/CIS - ALBUQUERQUE FIELD OFFICE, NM	1	2025-06-11 09:28:19.000	2025-06-11 09:29:52.000
+130	ACH	DHS/CIS - ANCHORAGE FIELD OFFICE, AK	1	2012-02-29 14:30:19.000	2025-06-10 11:38:03.000
+102	ALB	DHS/CIS - Albuquerque, NM	0	2008-09-09 10:58:38.000	2021-04-20 12:14:20.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupOfficeLocation.csv'
+++ wc -l
++ echo 'lines: 267'
+lines: 267
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupPriority.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupPriority.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupPriority.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupPriority.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupPriority.csv'
++ head -4
++ head -c 3000
+idnPriority	strCode	strDescription	strDays	blnActive	datCreatedOn	datModifiedOn
+1	Asylum	Asylum	7	1	2003-08-10 11:33:27.897	2002-05-07 16:04:37.000
+2	CAP	CAP	2	1	1996-11-12 15:10:29.000	1999-02-17 15:44:09.000
+3	CIR CRT REMAND	Circuit Court Remand	7	1	1998-02-02 11:04:59.000	1998-02-02 11:04:59.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupPriority.csv'
+++ wc -l
++ echo 'lines: 17'
+lines: 17
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupRegion.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupRegion.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupRegion.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupRegion.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupRegion.csv'
++ head -4
++ head -c 3000
+idnRegion	strcode	strDescription	datCreatedOn	datModifiedOn	blnActive
+1	Eastern	Eastern	2003-06-25 11:59:07.373		1
+2	Western	Western	2003-06-25 11:59:07.390		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupRegion.csv'
+++ wc -l
++ echo 'lines: 3'
+lines: 3
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tbllookupSchedule_Type.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tbllookupSchedule_Type.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tbllookupSchedule_Type.csv'
+=== EOIR Case Data 2026-1101/Lookup/tbllookupSchedule_Type.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupSchedule_Type.csv'
++ head -c 3000
++ head -4
+idnSchType	strCode	strDescription	datCreatedOn	datModifiedOn	strSchedType	blnActive	blnSubsequent
+1	**	Non-Work	2002-11-21 12:46:14.360		N	1	1
+29	--	UNKNOWN	2007-10-18 08:26:28.770	2007-10-18 08:26:28.770	-	0	1
+23	AA	Administrative			N	1	1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tbllookupSchedule_Type.csv'
+++ wc -l
++ echo 'lines: 37'
+lines: 37
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupService_Method.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupService_Method.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupService_Method.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupService_Method.csv
++ head -4
++ head -c 3000
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupService_Method.csv'
+idnCertificateOfServiceMeth	strCertificateOfServiceMethCode	strCertificateOfServiceMethDesc	datCreatedOn	datModifiedOn	blnActive
+2	C	CERTIFIED MAIL	2003-08-07 00:00:00.000		1
+6	E	ELECTRONIC SERVICE	2023-01-25 15:39:27.000	2023-01-25 15:39:27.000	1
+5	N	NONE	2003-08-07 00:00:00.000		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupService_Method.csv'
+++ wc -l
++ echo 'lines: 7'
+lines: 7
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupSex.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupSex.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupSex.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupSex.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupSex.csv'
++ head -c 3000
++ head -4
+idnSex	strcode	strDescription	datCreatedOn	datModifiedOn	blnActive
+2	F	Female	2003-08-07 00:00:00.000		1
+1	M	Male	2003-08-07 00:00:00.000		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupSex.csv'
+++ wc -l
++ echo 'lines: 3'
+lines: 3
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupSpecialIssue.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupSpecialIssue.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupSpecialIssue.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupSpecialIssue.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupSpecialIssue.csv'
++ head -c 3000
++ head -4
+idnSpecIssue	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+42	AGC	AG CERTIFICATION/REMAND	1	2021-09-21 12:27:10.000	2021-09-21 12:27:10.000
+1	ANG	ANGOLA TPS 6-15-01	0	2001-06-20 00:00:00.000	2021-05-29 10:42:23.000
+2	ASY	ASYLUM CASE	0	1999-12-17 10:09:40.000	2021-05-29 10:42:34.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupSpecialIssue.csv'
+++ wc -l
++ echo 'lines: 44'
+lines: 44
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupState.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupState.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupState.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupState.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupState.csv'
++ head -c 3000
++ head -4
+idnState	state_code	state_name	datCreatedOn	datModifiedOn	blnActive
+58	<A>	<All>	2002-12-17 15:51:36.687		1
+1	AK	ALASKA	2003-08-10 11:34:19.630		1
+2	AL	ALABAMA	2003-08-10 11:34:19.630		1
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupState.csv'
+++ wc -l
++ echo 'lines: 60'
+lines: 60
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupTranscribers.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupTranscribers.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupTranscribers.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupTranscribers.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupTranscribers.csv'
++ head -c 3000
++ head -4
+idnTranscribers	intTAT	curCostPerPageTrans	blnActive	datCreatedOn	datModifiedOn	curCostPerPageDecision	curCostPerPageReprint	curCostPerPageRetype	curCostTransPriority	curCostDecisionPriority
+1	0	1.7100	0	1997-03-23 00:00:00.000	1997-03-03 16:20:23.000	1.7100	.0000	.2100	1.9700	1.9700
+2	0	1.6300	0	1997-03-23 00:00:00.000	2004-10-25 11:27:39.000	1.6300	.0000	.5000	1.7300	1.7300
+3	0	2.5000	0	2006-10-13 08:03:20.000	2006-10-13 08:03:20.000	2.5000	.0000		3.7500	3.7500
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupTranscribers.csv'
+++ wc -l
++ echo 'lines: 15'
+lines: 15
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblLookupVote.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblLookupVote.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblLookupVote.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblLookupVote.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupVote.csv'
++ head -c 3000
++ head -4
+idnVote	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	Concur	Concur	1	2003-08-10 11:34:45.693	2004-10-25 11:29:52.000
+2	Concur/Dissent	Concur/Dissent	1	1996-07-29 17:06:05.000	1996-07-29 17:06:39.000
+3	Dissent	Dissent	1	2003-08-10 11:34:45.693	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblLookupVote.csv'
+++ wc -l
++ echo 'lines: 8'
+lines: 8
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblPanels.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblPanels.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblPanels.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblPanels.csv
++ head -c 3000
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblPanels.csv'
++ head -4
+idnPanel	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+1	6	Panel #6	0	2001-09-12 16:40:43.000	2023-03-21 13:31:22.000
+2	M	Management	1		
+3	1	Panel #1	1		2002-05-07 11:00:30.000
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblPanels.csv'
+++ wc -l
++ echo 'lines: 21'
+lines: 21
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblResponsibleParty.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblResponsibleParty.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblResponsibleParty.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblResponsibleParty.csv
++ head -c 3000
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblResponsibleParty.csv'
++ head -4
+idnResponsibleParty	strResponsiblePartyDescription	blnActive	datCreatedOn	datModifiedOn	lngLocationTypeID
+103132		0	2011-11-14 08:29:03.000	2012-05-30 14:22:00.000	100529
+103133		1	2011-12-08 16:17:04.000	2011-12-08 16:17:04.000	101553
+103134		0	2012-01-05 16:46:37.000	2013-01-10 15:26:52.000	101502
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblResponsibleParty.csv'
+++ wc -l
++ echo 'lines: 3382'
+lines: 3382
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblTeams.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblTeams.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblTeams.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblTeams.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblTeams.csv'
++ head -4
++ head -c 3000
+idnTeam	strCode	strDescription	blnActive	datCreatedOn	datModifiedOn
+5	A	Team A	1	2011-11-11 02:44:32.040	2002-05-07 11:13:33.000
+33	AO	Team AAO	0	2014-01-15 15:08:18.000	2016-10-18 09:58:02.000
+6	B	Team B	1	2011-11-11 02:44:32.040	
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblTeams.csv'
+++ wc -l
++ echo 'lines: 38'
+lines: 38
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Lookup/tblTortureConvID.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Lookup/tblTortureConvID.csv'
++ echo '=== EOIR Case Data 2026-1101/Lookup/tblTortureConvID.csv'
+=== EOIR Case Data 2026-1101/Lookup/tblTortureConvID.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblTortureConvID.csv'
++ head -c 3000
++ head -4
+idnTorConv	strcode	strDescription	datCreatedOn	datModifiedOn	blnActive
+1	1A	CREDIBLE FEAR	2003-08-10 11:35:19.020		
+2	3A	ASYLUM ONLY	2003-08-10 11:35:19.020		
+3	3B	ASYLUM WITHHOLDING	2003-08-10 11:35:19.020		
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Lookup/tblTortureConvID.csv'
+++ wc -l
++ echo 'lines: 9'
+lines: 9
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Readme.txt'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Readme.txt'
++ echo '=== EOIR Case Data 2026-1101/Readme.txt'
+=== EOIR Case Data 2026-1101/Readme.txt
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Readme.txt'
++ head -c 3000
++ head -4
+EOIR Case Data Read Me Text File Details 
+Updated: Friday, April 30, 2025
+
+Overview
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Readme.txt'
+++ wc -l
++ echo 'lines: 64'
+lines: 64
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Schema_Related/Count.txt'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Schema_Related/Count.txt'
++ echo '=== EOIR Case Data 2026-1101/Schema_Related/Count.txt'
+=== EOIR Case Data 2026-1101/Schema_Related/Count.txt
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Schema_Related/Count.txt'
++ head -c 3000
++ head -4
+TableName	Content
+A_TblCase	12917289 rows copied.
+A_TblCaseIdentifier	2712739 rows copied.
+B_TblProceedCharges	19360286 rows copied.
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Schema_Related/Count.txt'
+++ wc -l
++ echo 'lines: 20'
+lines: 20
++ for f in $(unzip -Z1 /mnt/e/eoir.zip | grep -iE '\.(csv|txt)$' | tr ' ' '?')
+++ echo 'EOIR?Case?Data?2026-1101/Schema_Related/EOIRDB_Schema.csv'
+++ tr '?' ' '
++ g='EOIR Case Data 2026-1101/Schema_Related/EOIRDB_Schema.csv'
++ echo '=== EOIR Case Data 2026-1101/Schema_Related/EOIRDB_Schema.csv'
+=== EOIR Case Data 2026-1101/Schema_Related/EOIRDB_Schema.csv
++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Schema_Related/EOIRDB_Schema.csv'
++ head -c 3000
++ head -4
+table_name	field_name	name	Constraints  (PK/NULL)
+A_TblCase	IDNCASE	int	NO
+A_TblCase	ALIEN_CITY	varchar	YES
+A_TblCase	ALIEN_STATE	varchar	YES
+++ unzip -p /mnt/e/eoir.zip 'EOIR Case Data 2026-1101/Schema_Related/EOIRDB_Schema.csv'
+++ wc -l
++ echo 'lines: 1052'
+lines: 1052
++ df -h /mnt
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   44G  102G  30% /
