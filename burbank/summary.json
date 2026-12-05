@@ -1,0 +1,141 @@
+{
+ "slug": "burbank",
+ "name": "Burbank",
+ "population": 107337,
+ "half_mile": true,
+ "totals": {
+  "lots": 5072,
+  "acres": 1377.5,
+  "sb79_homes": 121789,
+  "existing": 17975
+ },
+ "excluded": {
+  "lots": 124,
+  "acres": 168.1,
+  "sb79_homes": 16162,
+  "existing": 321
+ },
+ "by_station": [
+  {
+   "station": "Olive/Riverside (WB)",
+   "lots": 985,
+   "acres": 388.8,
+   "sb79_homes": 34954,
+   "existing": 3276,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Olive/Lake (EB)",
+   "lots": 758,
+   "acres": 180.8,
+   "sb79_homes": 15857,
+   "existing": 1942,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Olive/Verdugo (EB)",
+   "lots": 1009,
+   "acres": 182.8,
+   "sb79_homes": 15727,
+   "existing": 1585,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Olive/Verdugo (WB)",
+   "lots": 962,
+   "acres": 155.3,
+   "sb79_homes": 13403,
+   "existing": 1396,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glenaoks/Alameda (WB)",
+   "lots": 565,
+   "acres": 134.2,
+   "sb79_homes": 12095,
+   "existing": 2990,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Olive/San Fernando (EB)",
+   "lots": 490,
+   "acres": 129.0,
+   "sb79_homes": 11299,
+   "existing": 5247,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Burbank",
+   "lots": 146,
+   "acres": 97.0,
+   "sb79_homes": 8656,
+   "existing": 780,
+   "tier": 2,
+   "line": "AV; VC; PS"
+  },
+  {
+   "station": "Glenaoks/Alameda (EB)",
+   "lots": 81,
+   "acres": 59.1,
+   "sb79_homes": 5092,
+   "existing": 183,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Olive/San Fernando (WB)",
+   "lots": 76,
+   "acres": 50.4,
+   "sb79_homes": 4706,
+   "existing": 576,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 4036,
+   "acres": 729.1,
+   "sb79_homes": 61899,
+   "existing": 15569
+  },
+  {
+   "use": "Commercial",
+   "lots": 714,
+   "acres": 305.0,
+   "sb79_homes": 28196,
+   "existing": 2259
+  },
+  {
+   "use": "Industrial",
+   "lots": 291,
+   "acres": 241.1,
+   "sb79_homes": 22895,
+   "existing": 147
+  },
+  {
+   "use": "Unknown",
+   "lots": 16,
+   "acres": 70.9,
+   "sb79_homes": 6125,
+   "existing": 0
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 15,
+   "acres": 31.4,
+   "sb79_homes": 2674,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 5072
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "inglewood",
+ "name": "Inglewood",
+ "population": 107762,
+ "half_mile": true,
+ "totals": {
+  "lots": 3243,
+  "acres": 838.7,
+  "sb79_homes": 72830,
+  "existing": 9173
+ },
+ "excluded": {
+  "lots": 123,
+  "acres": 452.9,
+  "sb79_homes": 42949,
+  "existing": 394
+ },
+ "by_station": [
+  {
+   "station": "Downtown Inglewood Station",
+   "lots": 1166,
+   "acres": 314.2,
+   "sb79_homes": 27668,
+   "existing": 4976,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Westchester / Veterans Station",
+   "lots": 428,
+   "acres": 179.8,
+   "sb79_homes": 15572,
+   "existing": 1220,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Fairview Heights Station",
+   "lots": 941,
+   "acres": 134.0,
+   "sb79_homes": 11799,
+   "existing": 1511,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Crenshaw Station",
+   "lots": 611,
+   "acres": 130.2,
+   "sb79_homes": 10897,
+   "existing": 935,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "LAX / Metro Transit Center",
+   "lots": 58,
+   "acres": 63.2,
+   "sb79_homes": 5505,
+   "existing": 299,
+   "tier": 2,
+   "line": "C; K"
+  },
+  {
+   "station": "Hawthorne / Lennox Station",
+   "lots": 39,
+   "acres": 17.3,
+   "sb79_homes": 1388,
+   "existing": 232,
+   "tier": 2,
+   "line": "C"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 2493,
+   "acres": 434.9,
+   "sb79_homes": 37069,
+   "existing": 7792
+  },
+  {
+   "use": "Commercial",
+   "lots": 454,
+   "acres": 210.3,
+   "sb79_homes": 18575,
+   "existing": 636
+  },
+  {
+   "use": "Industrial",
+   "lots": 259,
+   "acres": 162.4,
+   "sb79_homes": 14173,
+   "existing": 743
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 29,
+   "acres": 18.2,
+   "sb79_homes": 1818,
+   "existing": 2
+  },
+  {
+   "use": "Unknown",
+   "lots": 8,
+   "acres": 12.9,
+   "sb79_homes": 1194,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 3243
+ }
+}

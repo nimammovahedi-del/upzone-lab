@@ -1,0 +1,69 @@
+{
+ "slug": "south-pasadena",
+ "name": "South Pasadena",
+ "population": 26943,
+ "half_mile": false,
+ "totals": {
+  "lots": 556,
+  "acres": 111.1,
+  "sb79_homes": 11396,
+  "existing": 1283
+ },
+ "excluded": {
+  "lots": 13,
+  "acres": 8.2,
+  "sb79_homes": 868,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "South Pasadena Station",
+   "lots": 556,
+   "acres": 111.1,
+   "sb79_homes": 11396,
+   "existing": 1283,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 445,
+   "acres": 81.6,
+   "sb79_homes": 8178,
+   "existing": 1224
+  },
+  {
+   "use": "Commercial",
+   "lots": 77,
+   "acres": 19.1,
+   "sb79_homes": 2052,
+   "existing": 49
+  },
+  {
+   "use": "Industrial",
+   "lots": 16,
+   "acres": 5.0,
+   "sb79_homes": 579,
+   "existing": 8
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 9,
+   "acres": 3.6,
+   "sb79_homes": 408,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 9,
+   "acres": 1.8,
+   "sb79_homes": 179,
+   "existing": 2
+  }
+ ],
+ "tiers": {
+  "T2": 556
+ }
+}

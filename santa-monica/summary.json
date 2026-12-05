@@ -1,0 +1,132 @@
+{
+ "slug": "santa-monica",
+ "name": "Santa Monica",
+ "population": 93076,
+ "half_mile": true,
+ "totals": {
+  "lots": 3460,
+  "acres": 980.5,
+  "sb79_homes": 87628,
+  "existing": 22446
+ },
+ "excluded": {
+  "lots": 200,
+  "acres": 275.3,
+  "sb79_homes": 25468,
+  "existing": 416
+ },
+ "by_station": [
+  {
+   "station": "26th Street / Bergamot Station",
+   "lots": 888,
+   "acres": 326.8,
+   "sb79_homes": 29683,
+   "existing": 4573,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "17th Street / SMC Station",
+   "lots": 1084,
+   "acres": 266.5,
+   "sb79_homes": 23433,
+   "existing": 4495,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Downtown Santa Monica Station",
+   "lots": 459,
+   "acres": 140.3,
+   "sb79_homes": 12694,
+   "existing": 5930,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Expo / Bundy Station",
+   "lots": 351,
+   "acres": 80.3,
+   "sb79_homes": 6537,
+   "existing": 902,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Santa Monica / 4th",
+   "lots": 310,
+   "acres": 72.8,
+   "sb79_homes": 6498,
+   "existing": 3165,
+   "tier": 2,
+   "line": "Metro 20/720 and 4"
+  },
+  {
+   "station": "Santa Monica / 3rd St Promenade",
+   "lots": 141,
+   "acres": 38.3,
+   "sb79_homes": 3629,
+   "existing": 1079,
+   "tier": 2,
+   "line": "Metro 33 and 4"
+  },
+  {
+   "station": "SANTA MONICA EB & 4TH FS",
+   "lots": 146,
+   "acres": 35.7,
+   "sb79_homes": 3166,
+   "existing": 1275,
+   "tier": 2,
+   "line": "SM BBB 1 and 7"
+  },
+  {
+   "station": "Broadway / Ocean",
+   "lots": 81,
+   "acres": 19.8,
+   "sb79_homes": 1989,
+   "existing": 1027,
+   "tier": 2,
+   "line": "Metro 33"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Commercial",
+   "lots": 981,
+   "acres": 390.1,
+   "sb79_homes": 36727,
+   "existing": 5375
+  },
+  {
+   "use": "Residential",
+   "lots": 2173,
+   "acres": 426.2,
+   "sb79_homes": 35245,
+   "existing": 16427
+  },
+  {
+   "use": "Industrial",
+   "lots": 254,
+   "acres": 110.3,
+   "sb79_homes": 10994,
+   "existing": 644
+  },
+  {
+   "use": "Unknown",
+   "lots": 29,
+   "acres": 28.9,
+   "sb79_homes": 2336,
+   "existing": 0
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 23,
+   "acres": 24.9,
+   "sb79_homes": 2326,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 3460
+ }
+}

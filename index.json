@@ -1,0 +1,92 @@
+[
+ {
+  "slug": "glendale",
+  "name": "Glendale",
+  "population": 196543,
+  "lots": 8844,
+  "acres": 2159.9,
+  "sb79_homes": 190289,
+  "existing": 41867,
+  "stations": 19
+ },
+ {
+  "slug": "pasadena",
+  "name": "Pasadena",
+  "population": 138699,
+  "lots": 5271,
+  "acres": 1670.4,
+  "sb79_homes": 145389,
+  "existing": 23828,
+  "stations": 6
+ },
+ {
+  "slug": "long-beach",
+  "name": "Long Beach",
+  "population": 466742,
+  "lots": 7496,
+  "acres": 1634.1,
+  "sb79_homes": 143220,
+  "existing": 37737,
+  "stations": 14
+ },
+ {
+  "slug": "burbank",
+  "name": "Burbank",
+  "population": 107337,
+  "lots": 5072,
+  "acres": 1377.5,
+  "sb79_homes": 121789,
+  "existing": 17975,
+  "stations": 9
+ },
+ {
+  "slug": "santa-monica",
+  "name": "Santa Monica",
+  "population": 93076,
+  "lots": 3460,
+  "acres": 980.5,
+  "sb79_homes": 87628,
+  "existing": 22446,
+  "stations": 8
+ },
+ {
+  "slug": "inglewood",
+  "name": "Inglewood",
+  "population": 107762,
+  "lots": 3243,
+  "acres": 838.7,
+  "sb79_homes": 72830,
+  "existing": 9173,
+  "stations": 6
+ },
+ {
+  "slug": "west-hollywood",
+  "name": "West Hollywood",
+  "population": 35757,
+  "lots": 3523,
+  "acres": 682.0,
+  "sb79_homes": 59297,
+  "existing": 22018,
+  "stations": 4
+ },
+ {
+  "slug": "culver-city",
+  "name": "Culver City",
+  "population": 40779,
+  "lots": 1996,
+  "acres": 455.6,
+  "sb79_homes": 39034,
+  "existing": 2939,
+  "stations": 4
+ },
+ {
+  "slug": "south-pasadena",
+  "name": "South Pasadena",
+  "population": 26943,
+  "lots": 556,
+  "acres": 111.1,
+  "sb79_homes": 11396,
+  "existing": 1283,
+  "stations": 1
+ }
+]

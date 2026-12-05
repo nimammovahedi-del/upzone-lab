@@ -1,0 +1,96 @@
+{
+ "slug": "culver-city",
+ "name": "Culver City",
+ "population": 40779,
+ "half_mile": true,
+ "totals": {
+  "lots": 1996,
+  "acres": 455.6,
+  "sb79_homes": 39034,
+  "existing": 2939
+ },
+ "excluded": {
+  "lots": 64,
+  "acres": 57.3,
+  "sb79_homes": 4991,
+  "existing": 294
+ },
+ "by_station": [
+  {
+   "station": "Culver City Station",
+   "lots": 879,
+   "acres": 196.2,
+   "sb79_homes": 17021,
+   "existing": 1445,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Venice / Overland",
+   "lots": 581,
+   "acres": 138.5,
+   "sb79_homes": 12471,
+   "existing": 992,
+   "tier": 2,
+   "line": "Metro 33"
+  },
+  {
+   "station": "La Cienega / Jefferson Station",
+   "lots": 425,
+   "acres": 100.9,
+   "sb79_homes": 7972,
+   "existing": 332,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "VENICE EB & OVERLAND FS",
+   "lots": 111,
+   "acres": 20.0,
+   "sb79_homes": 1570,
+   "existing": 170,
+   "tier": 2,
+   "line": "SM BBB Rapid 12"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1446,
+   "acres": 195.8,
+   "sb79_homes": 16103,
+   "existing": 2719
+  },
+  {
+   "use": "Industrial",
+   "lots": 195,
+   "acres": 137.2,
+   "sb79_homes": 12227,
+   "existing": 32
+  },
+  {
+   "use": "Commercial",
+   "lots": 334,
+   "acres": 101.0,
+   "sb79_homes": 8759,
+   "existing": 188
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 18,
+   "acres": 17.5,
+   "sb79_homes": 1480,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 3,
+   "acres": 4.1,
+   "sb79_homes": 465,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1996
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "west-hollywood",
+ "name": "West Hollywood",
+ "population": 35757,
+ "half_mile": true,
+ "totals": {
+  "lots": 3523,
+  "acres": 682.0,
+  "sb79_homes": 59297,
+  "existing": 22018
+ },
+ "excluded": {
+  "lots": 51,
+  "acres": 39.8,
+  "sb79_homes": 3942,
+  "existing": 26
+ },
+ "by_station": [
+  {
+   "station": "San Vicente/Santa Monica",
+   "lots": 1451,
+   "acres": 289.5,
+   "sb79_homes": 24911,
+   "existing": 9218,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Fairfax/Santa Monica",
+   "lots": 1248,
+   "acres": 239.4,
+   "sb79_homes": 21032,
+   "existing": 9323,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Santa Monica/La Brea",
+   "lots": 325,
+   "acres": 81.0,
+   "sb79_homes": 7386,
+   "existing": 2170,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "La Cienega/Beverly",
+   "lots": 499,
+   "acres": 72.1,
+   "sb79_homes": 5968,
+   "existing": 1307,
+   "tier": 2,
+   "line": "K to Hollywood"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 2813,
+   "acres": 483.4,
+   "sb79_homes": 41534,
+   "existing": 19312
+  },
+  {
+   "use": "Commercial",
+   "lots": 652,
+   "acres": 172.8,
+   "sb79_homes": 15407,
+   "existing": 2696
+  },
+  {
+   "use": "Industrial",
+   "lots": 30,
+   "acres": 16.9,
+   "sb79_homes": 1575,
+   "existing": 10
+  },
+  {
+   "use": "Unknown",
+   "lots": 25,
+   "acres": 5.9,
+   "sb79_homes": 466,
+   "existing": 0
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 3,
+   "acres": 3.1,
+   "sb79_homes": 316,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 3523
+ }
+}

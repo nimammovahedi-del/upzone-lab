@@ -1,0 +1,231 @@
+{
+ "slug": "glendale",
+ "name": "Glendale",
+ "population": 196543,
+ "half_mile": true,
+ "totals": {
+  "lots": 8844,
+  "acres": 2159.9,
+  "sb79_homes": 190289,
+  "existing": 41867
+ },
+ "excluded": {
+  "lots": 217,
+  "acres": 342.7,
+  "sb79_homes": 31881,
+  "existing": 261
+ },
+ "by_station": [
+  {
+   "station": "Glenoaks/Grandview (EB)",
+   "lots": 856,
+   "acres": 204.7,
+   "sb79_homes": 17502,
+   "existing": 1029,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glenoaks/Pacific (WB)",
+   "lots": 1027,
+   "acres": 174.4,
+   "sb79_homes": 14943,
+   "existing": 2969,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Broadway/Glendale (EB)",
+   "lots": 785,
+   "acres": 152.6,
+   "sb79_homes": 13250,
+   "existing": 4046,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Broadway/Verdugo (WB)",
+   "lots": 748,
+   "acres": 146.8,
+   "sb79_homes": 12958,
+   "existing": 3236,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glendale",
+   "lots": 429,
+   "acres": 137.8,
+   "sb79_homes": 12654,
+   "existing": 1587,
+   "tier": 2,
+   "line": "AV; VC; PS"
+  },
+  {
+   "station": "Glenoaks/Western (EB)",
+   "lots": 520,
+   "acres": 142.0,
+   "sb79_homes": 12459,
+   "existing": 1591,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glenoaks/Western (WB)",
+   "lots": 630,
+   "acres": 136.5,
+   "sb79_homes": 12159,
+   "existing": 2614,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glenoaks/Pacific (EB)",
+   "lots": 409,
+   "acres": 136.3,
+   "sb79_homes": 12080,
+   "existing": 4461,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glenoaks/Grandview (WB)",
+   "lots": 570,
+   "acres": 130.5,
+   "sb79_homes": 11525,
+   "existing": 1279,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Broadway/Verdugo (EB)",
+   "lots": 474,
+   "acres": 128.5,
+   "sb79_homes": 11050,
+   "existing": 2835,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Broadway/Brand (WB)",
+   "lots": 349,
+   "acres": 118.8,
+   "sb79_homes": 10967,
+   "existing": 2305,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Central/Lexington (WB)",
+   "lots": 273,
+   "acres": 118.3,
+   "sb79_homes": 10784,
+   "existing": 4429,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Central/Lexington (EB)",
+   "lots": 530,
+   "acres": 104.5,
+   "sb79_homes": 9346,
+   "existing": 2923,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glenaoks/Alameda (EB)",
+   "lots": 477,
+   "acres": 85.6,
+   "sb79_homes": 7708,
+   "existing": 1478,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Colorado/Broadway (WB)",
+   "lots": 106,
+   "acres": 82.7,
+   "sb79_homes": 6619,
+   "existing": 683,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Broadway/Glendale (WB)",
+   "lots": 290,
+   "acres": 72.7,
+   "sb79_homes": 6420,
+   "existing": 1790,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Broadway/Brand (EB)",
+   "lots": 251,
+   "acres": 65.3,
+   "sb79_homes": 5963,
+   "existing": 2377,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Glenaoks/Alameda (WB)",
+   "lots": 116,
+   "acres": 19.1,
+   "sb79_homes": 1683,
+   "existing": 233,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Colorado/Broadway (EB)",
+   "lots": 4,
+   "acres": 2.8,
+   "sb79_homes": 220,
+   "existing": 2,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 7239,
+   "acres": 1442.5,
+   "sb79_homes": 125030,
+   "existing": 38224
+  },
+  {
+   "use": "Commercial",
+   "lots": 1249,
+   "acres": 502.3,
+   "sb79_homes": 46475,
+   "existing": 3528
+  },
+  {
+   "use": "Industrial",
+   "lots": 319,
+   "acres": 153.8,
+   "sb79_homes": 13086,
+   "existing": 114
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 21,
+   "acres": 27.1,
+   "sb79_homes": 2937,
+   "existing": 1
+  },
+  {
+   "use": "Unknown",
+   "lots": 16,
+   "acres": 34.2,
+   "sb79_homes": 2760,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 8844
+ }
+}

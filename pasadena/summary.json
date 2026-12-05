@@ -1,0 +1,114 @@
+{
+ "slug": "pasadena",
+ "name": "Pasadena",
+ "population": 138699,
+ "half_mile": true,
+ "totals": {
+  "lots": 5271,
+  "acres": 1670.4,
+  "sb79_homes": 145389,
+  "existing": 23828
+ },
+ "excluded": {
+  "lots": 190,
+  "acres": 329.1,
+  "sb79_homes": 28924,
+  "existing": 555
+ },
+ "by_station": [
+  {
+   "station": "Lake Station",
+   "lots": 1246,
+   "acres": 344.6,
+   "sb79_homes": 29246,
+   "existing": 6820,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Allen Station",
+   "lots": 1601,
+   "acres": 341.1,
+   "sb79_homes": 28945,
+   "existing": 3625,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Sierra Madre Villa Station",
+   "lots": 561,
+   "acres": 289.8,
+   "sb79_homes": 25490,
+   "existing": 1348,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Fillmore Station",
+   "lots": 937,
+   "acres": 290.7,
+   "sb79_homes": 25326,
+   "existing": 2614,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Del Mar Station",
+   "lots": 443,
+   "acres": 215.7,
+   "sb79_homes": 19464,
+   "existing": 5895,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Memorial Park Station",
+   "lots": 483,
+   "acres": 188.6,
+   "sb79_homes": 16918,
+   "existing": 3526,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 3902,
+   "acres": 933.5,
+   "sb79_homes": 79143,
+   "existing": 19099
+  },
+  {
+   "use": "Commercial",
+   "lots": 1117,
+   "acres": 561.8,
+   "sb79_homes": 50140,
+   "existing": 4147
+  },
+  {
+   "use": "Industrial",
+   "lots": 171,
+   "acres": 78.1,
+   "sb79_homes": 7419,
+   "existing": 582
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 52,
+   "acres": 50.5,
+   "sb79_homes": 4694,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 29,
+   "acres": 46.6,
+   "sb79_homes": 3993,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 5271
+ }
+}
