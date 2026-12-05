@@ -1,0 +1,653 @@
+[
+ {
+  "url": "https://123d.one/charts",
+  "name": "00-charts",
+  "title": "Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Charts 9"
+  ],
+  "svgs": 1,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/",
+  "name": "01-home",
+  "title": "123done | Optimize your design process",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(154, 158, 178)",
+   "rgb(37, 40, 51)",
+   "rgb(50, 89, 232)",
+   "rgb(33, 63, 192)"
+  ],
+  "headings": [
+   "Optimize your\ndesign process"
+  ],
+  "svgs": 7,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/design-system",
+  "name": "02-design-system",
+  "title": "Universal Design System | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace",
+   "Manrope, monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgba(11, 11, 15, 0.95)",
+   "rgb(50, 89, 232)",
+   "rgb(37, 40, 51)",
+   "",
+   "rgb(18, 19, 26)",
+   "rgb(235, 236, 242)",
+   "rgb(244, 245, 250)",
+   "rgb(27, 29, 38)",
+   "rgb(124, 126, 145)",
+   "rgb(58, 61, 77)",
+   "rgb(33, 63, 192)"
+  ],
+  "headings": [
+   "Powerful Figma Design System for creating websites",
+   "Everything you need to design interfaces in Figma, all in one place.",
+   "From creation to presentation",
+   "Design like never before. 10x faster",
+   "Everything you need for a quick start",
+   "Flexible customization",
+   "Present like a Pro",
+   "All in one file",
+   "Unlimited power",
+   "Get Universal Design System",
+   "$227 $149",
+   "$307 $229",
+   "$5,999",
+   "$681 $447",
+   "$921 $667",
+   "$5,999",
+   "Need help?"
+  ],
+  "svgs": 30,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/icon-set",
+  "name": "03-icon-set",
+  "title": "Universal Icon Set | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace",
+   "Manrope, monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgba(11, 11, 15, 0.95)",
+   "rgb(50, 89, 232)",
+   "rgb(37, 40, 51)",
+   "",
+   "rgb(235, 236, 242)",
+   "rgb(18, 19, 26)",
+   "rgb(124, 126, 145)",
+   "rgb(58, 61, 77)",
+   "rgb(245, 246, 250)",
+   "rgb(216, 218, 229)",
+   "rgb(33, 63, 192)",
+   "rgb(0, 122, 255)",
+   "rgb(186, 189, 204)"
+  ],
+  "headings": [
+   "2 757 high-quality vector icons",
+   "21 popular categories",
+   "All icons are drawn on a pixel-based grid",
+   "Consistent design principles",
+   "Choose the style that suits you best",
+   "Change the color of the details",
+   "Get all file formats",
+   "Perfect for your project",
+   "Get Universal Icon Set",
+   "$35",
+   "$105 $69",
+   "Need help?"
+  ],
+  "svgs": 50,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/products/design-system-book",
+  "name": "04-products-design-system-book",
+  "title": "Dive into UI Design Systems: theory and practice | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace",
+   "Manrope, monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgb(50, 89, 232)",
+   "rgb(37, 40, 51)",
+   "rgb(235, 236, 242)",
+   "rgb(18, 19, 26)",
+   "rgb(245, 246, 250)",
+   "rgb(33, 63, 192)"
+  ],
+  "headings": [
+   "Dive into UI Design Systems: theory and practice",
+   "Mastering Design Systems: From Theory to Practice",
+   "Using my Figma file, you'll learn everything faster",
+   "Hey there!",
+   "Grab your copy",
+   "$0",
+   "$29",
+   "$49"
+  ],
+  "svgs": 5,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/components",
+  "name": "05-components",
+  "title": "Components | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Components 25"
+  ],
+  "svgs": 1,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/lib",
+  "name": "06-lib",
+  "title": "Library | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgb(18, 19, 26)"
+  ],
+  "headings": [
+   "Library"
+  ],
+  "svgs": 5,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/line-graph",
+  "name": "07-charts-line-graph",
+  "title": "Line Graph | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(58, 61, 77)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Line Graph",
+   "Preview in Figma"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/donut-chart",
+  "name": "08-charts-donut-chart",
+  "title": "Donut Chart | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(58, 61, 77)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Donut Chart"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/pie-chart",
+  "name": "09-charts-pie-chart",
+  "title": "Pie Chart | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(58, 61, 77)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Pie Chart"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/bar-chart-vr",
+  "name": "10-charts-bar-chart-vr",
+  "title": "Bar Chart (Vertical) | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(58, 61, 77)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Bar Chart (Vertical)"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/bar-chart-hr",
+  "name": "11-charts-bar-chart-hr",
+  "title": "Bar Chart (Horizontal) | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(58, 61, 77)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Bar Chart (Horizontal)"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/heat-map",
+  "name": "12-charts-heat-map",
+  "title": "Heat Map | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(58, 61, 77)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Heat Map"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/metric",
+  "name": "13-charts-metric",
+  "title": "Metric | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Metric"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/street",
+  "name": "14-charts-street",
+  "title": "Street | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Street"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/charts/world-map",
+  "name": "15-charts-world-map",
+  "title": "World Map | Charts | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "World Map"
+  ],
+  "svgs": 2,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/lib/design-systems",
+  "name": "16-lib-design-systems",
+  "title": "Design Systems | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgb(18, 19, 26)"
+  ],
+  "headings": [
+   "Design Systems 32"
+  ],
+  "svgs": 47,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/lib/resources",
+  "name": "17-lib-resources",
+  "title": "Resources | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgb(18, 19, 26)"
+  ],
+  "headings": [
+   "Resources 15"
+  ],
+  "svgs": 16,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/lib/tools",
+  "name": "18-lib-tools",
+  "title": "Tools | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(30, 190, 165)",
+   "rgba(30, 190, 165, 0.2)"
+  ],
+  "headings": [
+   "Tools 19"
+  ],
+  "svgs": 20,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/lib/assets",
+  "name": "19-lib-assets",
+  "title": "Design Assets | 123done",
+  "bg": "rgb(11, 11, 15)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "\"Roboto Mono\", monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(11, 11, 15)",
+   "rgb(255, 255, 255)",
+   "rgba(255, 255, 255, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(30, 190, 165)",
+   "rgba(30, 190, 165, 0.2)"
+  ],
+  "headings": [
+   "Design Assets 11"
+  ],
+  "svgs": 12,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/license",
+  "name": "20-license",
+  "title": "123done | License",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(33, 63, 192)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "License"
+  ],
+  "svgs": 1,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/affiliate",
+  "name": "21-affiliate",
+  "title": "123done | Affiliate Program",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif",
+   "Manrope, monospace"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(50, 89, 232)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "Earn 30% Commission on Affiliate Sales"
+  ],
+  "svgs": 1,
+  "canvases": 0
+ },
+ {
+  "url": "https://123d.one/faq",
+  "name": "22-faq",
+  "title": "FAQs | 123done",
+  "bg": "rgb(255, 255, 255)",
+  "fonts": [
+   "Manrope, sans-serif"
+  ],
+  "colors": [
+   "rgb(0, 0, 0)",
+   "rgba(0, 0, 0, 0)",
+   "rgb(105, 108, 128)",
+   "rgb(255, 255, 255)",
+   "rgb(244, 245, 250)",
+   "rgba(0, 0, 0, 0.9)",
+   "rgba(0, 0, 0, 0.5)",
+   "rgb(18, 19, 26)",
+   "rgb(33, 63, 192)",
+   "rgb(11, 11, 15)"
+  ],
+  "headings": [
+   "FAQs"
+  ],
+  "svgs": 1,
+  "canvases": 0
+ }
+]
