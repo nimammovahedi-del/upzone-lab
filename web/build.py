@@ -43,7 +43,15 @@ for s in STOPS:
     if nm in seen or not (lon0 < s["lon"] < lon1 and lat0 < s["lat"] < lat1): continue
     seen.add(nm); x, y = pt(s["lon"], s["lat"])
     stations.append(dict(name=nm, x=round(x, 1), y=round(y, 1), r=round(1320 / ft_lat / (lat1 - lat0) * H, 1)))
+def sb_homes(l):
+    n = min(l["a"] / 43560 * l["dn"], l["a"] * l["fr"] * .85 / 800)
+    return n if n >= 5 else 0
+SB_TOTAL = sum(sb_homes(l) for l in lots)
+T["sb79_homes"] = round(SB_TOTAL)
+T["sb79_homes_same_lots"] = round(sum(sb_homes(l) for l in lots if l["ld"] is not None))
+T["local_homes"] = round(sum(l["a"] / 43560 * l["ld"] for l in lots if l["ld"] is not None))
 os.makedirs(f"{DST}/data", exist_ok=True)
+shutil.copy(f"{SRC}/bh_parcels.csv", f"{DST}/data/beverly-hills-lots.csv")
 json.dump(dict(w=W, h=H, ctx=ctx, lots=lots, stations=stations, ref=REF), open(f"{DST}/data/beverly-hills.json", "w"), separators=(",", ":"))
 for fn in ("style.css", "city.js"): shutil.copy(f"{HERE}/{fn}", f"{DST}/{fn}")
 
@@ -71,6 +79,7 @@ def page(title, desc, body, nav_on="", light=False, depth=0):
 <link rel="stylesheet" href="{up}style.css"></head><body>
 <header class="nav{' light' if light else ''}"><div class="wrap"><a class="brand" href="{up or './'}"><span class="mark"></span>Densable</a><nav class="links">{links}</nav></div></header>
 {body}
+<script>(()=>{{const n=document.querySelector('.nav');const f=()=>n.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',f,{{passive:true}});f()}})()</script>
 <footer><div class="wrap"><div class="fcols"><div><a class="brand" href="{up or './'}"><span class="mark"></span>Densable</a><p class="fnote" style="margin-top:14px">What California's transit housing law really allows, lot by lot.</p></div>
 <div><h4>Cities</h4><a href="{up}cities/beverly-hills/">Beverly Hills</a><a href="{up}#cities">Coming next</a></div>
 <div><h4>Method</h4><a href="{up}method/">How it works</a><a href="{up}method/#sources">Data sources</a><a href="{up}method/#limits">Limits</a></div>
@@ -84,15 +93,15 @@ home = f"""<div class="dark"><div class="wrap">
 <h1 class="h-hero">How many homes does California's transit law really allow?</h1>
 <p class="lead">Densable applies SB 79 to every lot near a qualifying station, compares it with what each city's zoning allows today, and checks the city's response against the law's own tests.</p>
 <div class="cta"><a class="btn blue" href="cities/beverly-hills/">Explore Beverly Hills</a><a class="btn dark" href="method/">How it works</a></div>
-<div class="showcase">{hero_svg}</div></div>
+<div class="showcase">{hero_svg}<div class="cap">Beverly Hills · lots inside SB 79 zones <span><i style="background:#22306b"></i>fewer</span><span><i style="background:#9EBCFF"></i>more homes added</span></div></div></div>
 <div class="bento">
-<div class="bx c5"><span class="label" style="color:var(--mute-d)">Beverly Hills, first city</span><div class="big blue" style="margin:18px 0 8px">{fmt(T['sb79_homes'])}</div><p>homes SB 79 requires the city to allow on {T['lots']} lots near its two subway stations.</p></div>
+<div class="bx c5"><span class="label" style="color:var(--mute-d)">Beverly Hills, first city</span><div class="big blue" style="margin:18px 0 8px">{fmt(T['sb79_homes'])}</div><p>homes SB 79 requires the city to allow on {T['lots']} lots near its two subway stations.</p><a class="foot" href="cities/beverly-hills/" style="color:#9EBCFF;font-weight:600;text-decoration:none">Open the city →</a></div>
 <div class="bx c7"><div class="flow"><span class="st">Lot</span><span class="ar">→</span><span class="st">SB 79 minimum</span><span class="ar">→</span><span class="st hi">vs city zoning</span></div>
 <h3>Three numbers for every lot</h3><p>What the law requires, what the city allows today, and how many homes are there now. Totals add up by zone, station and city.</p></div>
-<div class="bx c7"><h3>The rules, as written</h3><table class="tiers"><tr><th>Tier</th><th>Distance</th><th style="text-align:right">Height</th><th style="text-align:right">Homes/acre</th><th style="text-align:right">FAR</th></tr>
+<div class="bx c7"><h3>The rules, as written</h3><table class="tiers"><tr><th>Tier</th><th>Distance</th><th style="text-align:right">Height</th><th style="text-align:right">Homes/acre</th><th style="text-align:right"><abbr title="Floor-area ratio: total floor space allowed divided by lot size">FAR</abbr></th></tr>
 <tr><td>1 · heavy rail</td><td>¼ mile</td><td class="n">75 ft</td><td class="n">120</td><td class="n">3.5</td></tr><tr><td>1</td><td>¼–½ mile</td><td class="n">65 ft</td><td class="n">100</td><td class="n">3.0</td></tr>
 <tr><td>2 · light rail, BRT</td><td>¼ mile</td><td class="n">65 ft</td><td class="n">100</td><td class="n">3.0</td></tr><tr><td>2</td><td>¼–½ mile</td><td class="n">55 ft</td><td class="n">80</td><td class="n">2.5</td></tr></table></div>
-<div class="bx c5"><span class="label" style="color:var(--mute-d)">Checked against the city</span><div class="big" style="margin:18px 0 8px">±{abs(round((T['sb79_homes'] / REF - 1) * 100))}%</div><p>Densable's total versus Beverly Hills' own SB 79 count of {fmt(REF)} homes.</p><div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><span class="tag">SCAG stop map</span><span class="tag">County parcels</span><span class="tag">City zoning</span></div></div>
+<div class="bx c5"><span class="label" style="color:var(--mute-d)">Checked against the city</span><div class="big" style="margin:18px 0 8px">±{abs(round((T['sb79_homes'] / REF - 1) * 100))}%</div><p>Densable's total versus Beverly Hills' own SB 79 count of {fmt(REF)} homes.</p><div class="foot" style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag">SCAG stop map</span><span class="tag">County parcels</span><span class="tag">City zoning</span></div></div>
 </div></div></div>
 <section><div class="wrap"><div class="sec-head"><span class="tag">Inside</span><h2 class="h2">From a state law to a number for every lot</h2><p class="lead">SB 79 sets minimum heights, densities and floor area near rail and bus rapid transit. Cities can pause or reshape it, but only within limits the state checks.</p></div>
 <div class="row2"><div class="txt"><h3 class="h3">What SB 79 requires</h3><p>Every lot within a quarter mile of a qualifying station entrance gets the law's minimum density and floor area, plus a bonus within 200 feet. Cities of 35,000 or more also get a half-mile ring.</p><ul class="checks"><li>Official station map</li><li>Edge-of-lot distance</li><li>Tier 1 and Tier 2</li><li>200-ft bonus</li></ul></div>
@@ -104,40 +113,41 @@ home = f"""<div class="dark"><div class="wrap">
 </div></section>
 <section class="band" id="cities"><div class="wrap"><div class="sec-head"><span class="tag">Cities</span><h2 class="h2">One city live, the region next</h2><p class="lead">Every city in the Los Angeles region shares the same official station map and county parcel data, so each new city reuses the same engine.</p></div>
 <div class="cities"><a class="city live" href="cities/beverly-hills/"><span class="tag" style="align-self:flex-start">Live</span><h3>Beverly Hills</h3><p>2 subway stations · {T['lots']} lots · quarter-mile rule</p><div class="num">{fmt(T['sb79_homes'])}<small>homes SB 79 requires</small></div><span class="go">Open city</span></a>
-<div class="city"><span class="tag" style="align-self:flex-start">Next</span><h3>Los Angeles</h3><p>Phased ordinance pauses most SB 79 sites until about 2030. The state's review is pending.</p><div class="num">—<small>in progress</small></div></div>
-<div class="city"><span class="tag" style="align-self:flex-start">Planned</span><h3>Bay Area cities</h3><p>San Francisco, San José, Oakland and others, using the regional MTC station map.</p><div class="num">—<small>planned</small></div></div></div></div></section>"""
+<div class="city"><span class="tag" style="align-self:flex-start">Next</span><h3>Los Angeles</h3><p>Phased ordinance pauses most SB 79 sites until about 2030. The state's review is pending.</p><div class="soon">Coming soon</div></div>
+<div class="city"><span class="tag" style="align-self:flex-start">Planned</span><h3>Bay Area cities</h3><p>San Francisco, San José, Oakland and others, using the regional MTC station map.</p><div class="soon">Planned</div></div></div></div></section>"""
 os.makedirs(DST, exist_ok=True)
 open(f"{DST}/index.html", "w").write(page("Densable · What California's SB 79 really allows", "Lot-by-lot housing capacity under California's SB 79 transit law, compared with city zoning.", home))
 
 # ---------- city page ----------
 city = f"""<div class="wrap"><div class="crumbs"><a href="../../">Densable</a> / <a href="../../#cities">Cities</a> / Beverly Hills</div>
-<div class="chead"><span class="tag">Tier 1 heavy rail · D Line</span><h1>SB 79 requires room for <b id="h-sb">{fmt(T['sb79_homes'])}</b> homes near Beverly Hills' subway. Its zoning allows <b id="h-lo">{fmt(T['local_homes'])}</b>.</h1>
+<div class="chead"><span class="tag">Tier 1 heavy rail · D Line</span><h1>SB 79 requires Beverly Hills to allow at least <b id="h-sb">{fmt(T['sb79_homes'])}</b> homes near its subway. Today's zoning allows <b id="h-lo">{fmt(T['local_homes'])}</b>.</h1>
 <p class="lead">Every lot within a quarter mile of the Wilshire/La Cienega and Wilshire/Beverly Drive station entrances. Move the assumptions and the numbers update.</p>
 <div class="chips"><span class="tag" id="c-lots">{T['lots']} lots · {T['acres']:.0f} acres</span><span class="tag">2 stations</span><span class="tag">Quarter-mile rule (city under 35,000 people)</span></div></div>
+<div class="guide"><div><b>1 · The law's minimum</b>SB 79 sets how many homes each lot near a station must be allowed to hold.</div><div><b>2 · Today's zoning</b>The city's current rules for the same lot, turned into homes.</div><div><b>3 · The gap</b>The difference, lot by lot, and whether the city meets the law's tests.</div></div>
 <div class="metrics"><div class="card met"><div class="l">SB 79 requires</div><div class="v" id="m-sb">{fmt(T['sb79_homes'])}</div><div class="d"><span class="dot up">↑</span><span id="m-x"></span></div></div>
 <div class="card met"><div class="l">City zoning allows</div><div class="v" id="m-lo">{fmt(T['local_homes'])}</div><div class="d"><span class="dot warn">!</span><span id="m-pct"></span></div></div>
-<div class="card met"><div class="l">Homes there today</div><div class="v" id="m-ex">{fmt(T['existing'])}</div><div class="d mono">County assessor roll, 2026</div></div>
+<div class="card met"><div class="l">Homes there today</div><div class="v" id="m-ex">{fmt(T['existing'])}</div><div class="d">From the 2026 county assessor roll</div></div>
 <div class="card met"><div class="l">City's own SB 79 count</div><div class="v">{fmt(REF)}</div><div class="d"><span class="dot up">✓</span><span id="m-ref"></span></div></div></div>
 <div class="lab" id="lab" data-src="../../data/beverly-hills.json">
-<div class="card mapcard"><div class="mapbar"><span class="label">Lots inside SB 79 zones</span><div class="seg"><button class="on" data-v="gap">Homes added</button><button data-v="zone">Half-density test</button></div></div>
-<svg id="map" role="img" aria-label="Map of lots near Beverly Hills subway stations"></svg>
+<div class="card mapcard"><div class="mapbar"><span class="label">Lots inside SB 79 zones</span><div class="seg" role="group" aria-label="Map view"><button class="on" aria-pressed="true" data-v="gap" data-hint="Darker blue means SB 79 adds more homes beyond what the city allows today.">Homes added</button><button aria-pressed="false" data-v="zone" data-hint="Grey lots already allow at least half of SB 79's homes per acre, which is one way a city can pause the law there.">Half-density test</button></div></div>
+<p class="modehint" id="modehint">Darker blue means SB 79 adds more homes beyond what the city allows today. Hover or tap a lot for details.</p><svg id="map" role="img" aria-label="Map of lots near Beverly Hills subway stations"></svg>
 <div class="legend" id="legend-gap"><span>Homes SB 79 adds beyond city zoning: fewer</span><span class="ramp"><i style="background:#CCDDFF"></i><i style="background:#9EBCFF"></i><i style="background:#739CFE"></i><i style="background:#4E7BFF"></i><i style="background:#3259E8"></i><i style="background:#213FC0"></i></span><span>more</span><span class="sw" style="background:#A2ABB8;margin-left:10px"></span><span>already allows half</span></div>
 <div class="legend" id="legend-zone" hidden><span class="sw" style="background:#739CFE"></span><span>below half of SB 79</span><span class="sw" style="background:#A2ABB8;margin-left:10px"></span><span>allows half or more</span><span class="sw" style="background:#C3C9D0;margin-left:10px"></span><span>zone not encoded</span></div></div>
 <div class="side"><div class="card check pad"><span class="label">Densable check</span><div class="hd">Most lots allow less than half of SB 79's density</div>
 <div class="r">Lots at half or more<b id="c-half"></b></div><div class="r">City zoning vs SB 79<b id="c-share"></b></div>
 <div class="r">City's alternative plan<b><span class="badge no">State: not compliant</span></b></div><div class="r">What applies now<b>SB 79 as written</b></div></div>
 <div class="card pad"><span class="label">Assumptions</span>
-<div class="ctl"><div class="t">Average home size<span id="v-home"></span></div><input id="s-home" type="range" min="500" max="1750" step="50" value="800" aria-label="Average home size"></div>
-<label class="tog"><span>Only lots likely to be rebuilt<small>Older buildings worth less than their land</small></span><span class="sw2"><input id="s-rebuild" type="checkbox"><span></span></span></label>
-<label class="tog"><span>Use floor area only<small>Ignore the homes-per-acre cap</small></span><span class="sw2"><input id="s-far" type="checkbox"><span></span></span></label>
+<div class="ctl"><div class="t">Average home size<span id="v-home"></span></div><small style="display:block;color:var(--mute);font-size:12.5px;margin:-4px 0 6px">Bigger homes mean fewer fit on a lot.</small><input id="s-home" type="range" min="500" max="1750" step="50" value="800" aria-label="Average home size"></div>
+<label class="tog"><span>Only lots likely to be rebuilt<small>Built before 2000, building worth less than the land, 2 homes or fewer</small></span><span class="sw2"><input id="s-rebuild" type="checkbox"><span></span></span></label>
+<label class="tog"><span>Use floor area only<small>Count homes by building size alone, ignoring the homes-per-acre limit</small></span><span class="sw2"><input id="s-far" type="checkbox"><span></span></span></label>
 <button class="reset" id="reset">Reset to defaults</button></div>
-<div class="card pad lotcard" id="lot" hidden></div></div></div>
+<div class="card pad lotcard" id="lot" hidden tabindex="-1" aria-live="polite"></div></div></div>
 <div class="card blk"><h2>By zone</h2><p class="lead">SB 79 <span class="sw" style="background:var(--blue)"></span> versus city zoning <span class="sw" style="background:var(--g1)"></span>, in homes.</p><div id="zones"></div></div>
-<div class="card blk"><h2>Biggest gaps</h2><p class="lead">Lots where SB 79 adds the most homes beyond city zoning. Click a row to find it on the map.</p>
+<div class="card blk"><h2>Biggest gaps</h2><p class="lead">Lots where SB 79 adds the most homes beyond city zoning. Select a row to see it on the map.</p><a class="dl" href="../../data/beverly-hills-lots.csv" download>Download all lots (CSV)</a>
 <div style="overflow-x:auto"><table class="lots"><thead><tr><th>Address</th><th>Zone</th><th>Lot sq ft</th><th>Today</th><th>City</th><th>SB 79</th></tr></thead><tbody id="lots"></tbody></table></div></div>
-<div class="card blk"><h2>The city and the state</h2><p class="lead">Beverly Hills tried an alternative plan. The state housing department found it out of compliance, so SB 79 applies as written.</p>
+<div class="card blk"><h2>The city and the state</h2><p class="lead">Beverly Hills adopted its own alternative to SB 79. The state housing department found it out of compliance, so SB 79 applies as written while the city works on a replacement.</p><p class="asof">Status as of December 2026</p>
 <div class="tl"><div class="t"><span class="mono">Oct 10, 2025</span><b>SB 79 signed</b>Statewide transit upzoning</div><div class="t"><span class="mono">May 8, 2026</span><b>State flags plan</b>Capacity and rent-stabilized sites</div>
-<div class="t"><span class="mono">Jul 1, 2026</span><b>SB 79 in force</b>Baseline applies</div><div class="t"><span class="mono">Sep 3, 2026</span><b>Not compliant</b>Existing homes not subtracted</div><div class="t on"><span class="mono">Oct 20, 2026</span><b>Repeal begins</b>Council directs staff</div></div></div>
+<div class="t"><span class="mono">Jul 1, 2026</span><b>SB 79 in force</b>Baseline applies</div><div class="t"><span class="mono">Sep 3, 2026</span><b>Not compliant</b>Existing homes not subtracted</div><div class="t on"><span class="mono">Oct 20, 2026</span><b>Repeal begins</b>Council moves to withdraw its plan</div></div></div>
 <p class="src" style="margin:24px 0 80px">Sources: <a href="https://scag.ca.gov/sb79">SCAG SB 79 map</a> · <a href="https://beverlyhills.org/DocumentCenter/View/15917/HCD---SB-79-Comment-Letter">HCD letter, May 8, 2026</a> · <a href="https://beverlyhills.org/DocumentCenter/View/16113/Amended-TODAP-Sites-Inventory_6-3-2026">City sites inventory</a> · LA County Assessor parcels · City zoning layer. See the <a href="../../method/">method</a>.</p></div>
 <div class="tip" id="tip"></div><script src="../../city.js" defer></script>"""
 os.makedirs(f"{DST}/cities/beverly-hills", exist_ok=True)
@@ -154,8 +164,8 @@ method = f"""<div class="dark"><div class="wrap"><div class="hero" style="paddin
 <div class="frame"><table class="mtable"><tr><th>Tier</th><th>Distance</th><th style="text-align:right">Min height</th><th style="text-align:right">Min homes/acre</th><th style="text-align:right">Min FAR</th></tr>
 <tr><td>1 · heavy rail, busy commuter rail</td><td>up to ¼ mile</td><td class="n">75 ft</td><td class="n">120</td><td class="n">3.5</td></tr><tr><td>1</td><td>¼ to ½ mile</td><td class="n">65 ft</td><td class="n">100</td><td class="n">3.0</td></tr>
 <tr><td>2 · light rail, bus rapid transit</td><td>up to ¼ mile</td><td class="n">65 ft</td><td class="n">100</td><td class="n">3.0</td></tr><tr><td>2</td><td>¼ to ½ mile</td><td class="n">55 ft</td><td class="n">80</td><td class="n">2.5</td></tr></table></div></div></section>
-<section><div class="wrap"><div class="row2"><div class="txt"><span class="tag">Homes per lot</span><h3 class="h3" style="margin-top:14px">The smaller of two limits</h3><p>Homes = the lower of (acres × homes per acre) and (lot area × FAR × 85% ÷ average home size). The default home size is 800 square feet; the city page lets you change it. Lots that would hold fewer than 5 homes count as zero.</p></div>
-<div class="frame"><table class="mtable"><tr><th>Check</th><th style="text-align:right">Densable</th><th style="text-align:right">City</th></tr><tr><td>SB 79 homes, Beverly Hills</td><td class="n">{fmt(T['sb79_homes'])}</td><td class="n">{fmt(REF)}</td></tr><tr><td>Lots in zones</td><td class="n">{T['lots']}</td><td class="n">—</td></tr><tr><td>Homes there today</td><td class="n">{fmt(T['existing'])}</td><td class="n">2,935</td></tr></table></div></div>
+<section><div class="wrap"><div class="row2"><div class="txt"><span class="tag">Homes per lot</span><h3 class="h3" style="margin-top:14px">The smaller of two limits</h3><p>Homes = the lower of (acres × homes per acre) and (lot area × FAR × 85% ÷ average home size). FAR, the floor-area ratio, is the total floor space allowed divided by the lot's size, so FAR 3.5 on a 10,000 sq ft lot allows 35,000 sq ft of building. The default home size is 800 square feet; the city page lets you change it. Lots that would hold fewer than 5 homes count as zero.</p></div>
+<div class="frame"><table class="mtable"><tr><th>Check</th><th style="text-align:right">Densable</th><th style="text-align:right">City's own count</th></tr><tr><td>SB 79 homes, Beverly Hills</td><td class="n">{fmt(T['sb79_homes'])}</td><td class="n">{fmt(REF)}</td></tr><tr><td>Lots in zones</td><td class="n">{T['lots']}</td><td class="n">—</td></tr><tr><td>Homes there today</td><td class="n">{fmt(T['existing'])}</td><td class="n">2,935</td></tr><tr><td colspan="3" class="src">The city counts existing homes only on sites it treats as eligible, so its figure is lower. Densable is checking the difference.</td></tr></table></div></div>
 <div class="row2" id="sources"><div class="txt"><span class="tag">Sources</span><h3 class="h3" style="margin-top:14px">Public records only</h3><ul class="checks" style="grid-template-columns:1fr"><li>SCAG SB 79 stops and tiers (2026)</li><li>Los Angeles County Assessor parcels (2026 roll)</li><li>City of Beverly Hills zoning layer</li><li>Beverly Hills 2021–2029 Housing Element, Appendix B</li><li>State housing department (HCD) letters</li></ul></div>
 <div class="txt" id="limits"><span class="tag">Limits</span><h3 class="h3" style="margin-top:14px">What this does not do yet</h3><ul class="checks" style="grid-template-columns:1fr"><li>City zone densities are a first pass</li><li>The floor-area half test needs city FAR data</li><li>State density bonus is not added</li><li>Condo buildings are merged into one lot</li><li>Not legal advice</li></ul></div></div></div></section>"""
 os.makedirs(f"{DST}/method", exist_ok=True)

@@ -54,7 +54,7 @@
   function select(i) {
     const l = D.lots[i]; if (!l) return;
     D.lots.forEach(x => x.el.classList.remove('sel')); l.el.classList.add('sel');
-    $('#lot').hidden = false;
+    $('#lot').hidden = false; $('#lot').focus({ preventScroll: true });
     $('#lot').innerHTML = `<span class="label">Selected lot</span><div class="hd">${l.ad || 'Lot ' + l.id}</div>
       <dl><dt>Zone</dt><dd>${l.z}</dd><dt>Lot size</dt><dd>${fmt(l.a)} sq ft</dd><dt>Nearest entrance</dt><dd>${fmt(l.di)} ft</dd>
       <dt>SB 79 minimum</dt><dd>${l.dn}/acre · FAR ${l.fr}</dd><dt>SB 79 homes</dt><dd>${l.on ? fmt(l.s) : '—'}</dd>
@@ -80,14 +80,15 @@
     $('#zones').innerHTML = rows.map(([k, v]) => `<div class="zr"><span class="z">${k}</span><div class="bars"><i style="width:${v.s / mx * 100}%;background:var(--blue)"></i><i style="width:${v.lo / mx * 100}%;background:var(--g1)"></i></div><span class="n">${fmt(v.s)}<em>${v.enc ? fmt(v.lo) : 'n/a'}</em></span></div>`).join('');
     // top lots
     const top = D.lots.filter(l => l.on).map((l, i) => [l, l.s - (l.lo || 0)]).sort((a, b) => b[1] - a[1]).slice(0, 12);
-    $('#lots').innerHTML = top.map(([l, gap]) => `<tr data-i="${D.lots.indexOf(l)}"><td>${l.ad || l.id}</td><td>${l.z}</td><td>${fmt(l.a)}</td><td>${l.ex}</td><td>${l.lo == null ? '—' : fmt(l.lo)}</td><td>${fmt(l.s)}</td></tr>`).join('');
+    $('#lots').innerHTML = top.map(([l, gap]) => `<tr tabindex="0" data-i="${D.lots.indexOf(l)}"><td>${l.ad || l.id}</td><td>${l.z}</td><td>${fmt(l.a)}</td><td>${l.ex}</td><td>${l.lo == null ? '—' : fmt(l.lo)}</td><td>${fmt(l.s)}</td></tr>`).join('');
     $('#v-home').textContent = S.home.toLocaleString() + ' sq ft';
   }
   $('#lots').addEventListener('click', e => { const tr = e.target.closest('tr'); if (tr) { select(+tr.dataset.i); D.lots[+tr.dataset.i].el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } });
+  $('#lots').addEventListener('keydown', e => { const tr = e.target.closest('tr'); if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); tr.click(); } });
   $('#s-home').addEventListener('input', e => { S.home = +e.target.value; render(); });
   $('#s-rebuild').addEventListener('change', e => { S.rebuild = e.target.checked; render(); });
   $('#s-far').addEventListener('change', e => { S.density = !e.target.checked; render(); });
-  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b)); S.view = b.dataset.v; $('#legend-gap').hidden = S.view !== 'gap'; $('#legend-zone').hidden = S.view !== 'zone'; render(); }));
+  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('.seg button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); $('#modehint').textContent = b.dataset.hint; S.view = b.dataset.v; $('#legend-gap').hidden = S.view !== 'gap'; $('#legend-zone').hidden = S.view !== 'zone'; render(); }));
   $('#reset').addEventListener('click', () => { Object.assign(S, DEF); $('#s-home').value = DEF.home; $('#s-rebuild').checked = false; $('#s-far').checked = false; render(); });
   render();
 })();
