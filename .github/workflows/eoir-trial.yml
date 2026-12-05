@@ -1,0 +1,21 @@
+name: EOIR trial download (Court Queue Lab scratch)
+on:
+  push:
+    branches: [claude/project-thread-kx4fif]
+    paths: [.github/workflows/eoir-trial.yml, trial.sh]
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run trial
+        run: bash trial.sh 2>&1 | tee report.txt
+      - name: Commit report
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          mkdir -p out; cp report.txt out/report.txt || true; cp -r results/* out/ 2>/dev/null || true
+          git add out; git commit -m "Trial report" || true; git push
