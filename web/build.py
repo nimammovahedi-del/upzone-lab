@@ -11,50 +11,69 @@ rows = {r["ain"]: r for r in csv.DictReader(open(f"{SRC}/bh_parcels.csv"))}
 T = S["totals"]; REF = S["city_reference"]["sb79_baseline_units"]
 fmt = lambda n: f"{round(n):,}"
 
-# ---------- map projection ----------
+# ---------- map projection (generic) ----------
 def rings(g):
     return [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
-el = [f for f in P if f["properties"]["eligible"] and f["geometry"]]
-xs = [c[0] for f in el for poly in rings(f["geometry"]) for c in poly[0]]
-ys = [c[1] for f in el for poly in rings(f["geometry"]) for c in poly[0]]
-lon0, lon1, lat0, lat1 = min(xs) - .0025, max(xs) + .0025, min(ys) - .0025, max(ys) + .0025
-k = math.cos(math.radians((lat0 + lat1) / 2)); W = 1000; H = round(W * (lat1 - lat0) / ((lon1 - lon0) * k))
-pt = lambda lon, lat: ((lon - lon0) / (lon1 - lon0) * W, (lat1 - lat) / (lat1 - lat0) * H)
-def path(g):
-    out = []
-    for poly in rings(g):
-        for ring in poly:
-            out.append("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in (pt(*c[:2]) for c in ring)) + "Z")
-    return "".join(out)
-inside = lambda f: any(lon0 < c[0] < lon1 and lat0 < c[1] < lat1 for poly in rings(f["geometry"]) for c in poly[0][:1])
-ctx = "".join(path(f["geometry"]) for f in P if f["geometry"] and not f["properties"]["eligible"] and inside(f))
 num = lambda v, t=float: None if v in (None, "", "None") else t(float(v))
-lots = []
-for f in el:
-    r = rows.get(f["properties"]["ain"], {})
-    lots.append(dict(id=f["properties"]["ain"], d=path(f["geometry"]), z=r.get("zone"), a=num(r.get("lot_sf")),
-                     ex=int(r.get("existing_units") or 0), dn=num(r.get("sb79_density")), fr=num(r.get("sb79_far")),
-                     di=num(r.get("dist_ft")), ld=num(r.get("local_density")), yb=num(r.get("year_built"), int),
-                     lv=num(r.get("land_value")), iv=num(r.get("imp_value")), ad=(r.get("address") or "").title()))
-stations, seen = [], set()
-ft_lat = 364000
-for s in STOPS:
-    nm = s["name"].split(" - ")[0].replace(" Station", "")
-    if nm in seen or not (lon0 < s["lon"] < lon1 and lat0 < s["lat"] < lat1): continue
-    seen.add(nm); x, y = pt(s["lon"], s["lat"])
-    stations.append(dict(name=nm, x=round(x, 1), y=round(y, 1), r=round(1320 / ft_lat / (lat1 - lat0) * H, 1)))
+FT_LAT = 364000
+
+def city_map(features, rowmap, stops, ref=None, zone_key="zone"):
+    el = [f for f in features if f["properties"]["eligible"] and f["geometry"] and f["properties"]["ain"] in rowmap]
+    xs = [c[0] for f in el for poly in rings(f["geometry"]) for c in poly[0]]
+    ys = [c[1] for f in el for poly in rings(f["geometry"]) for c in poly[0]]
+    lon0, lon1, lat0, lat1 = min(xs) - .0025, max(xs) + .0025, min(ys) - .0025, max(ys) + .0025
+    k = math.cos(math.radians((lat0 + lat1) / 2)); W = 1000; H = max(300, round(W * (lat1 - lat0) / ((lon1 - lon0) * k)))
+    if W * (lat1 - lat0) / ((lon1 - lon0) * k) < 300:   # very wide city: pad latitude so the map is not a sliver
+        mid = (lat0 + lat1) / 2; half = 300 * (lon1 - lon0) * k / W / 2; lat0, lat1 = mid - half, mid + half
+    pt = lambda lon, lat: ((lon - lon0) / (lon1 - lon0) * W, (lat1 - lat) / (lat1 - lat0) * H)
+    prec = 1 if len(el) < 3000 else 0
+    def path(g):
+        out = []
+        for poly in rings(g):
+            for ring in poly:
+                out.append("M" + "L".join(f"{x:.{prec}f},{y:.{prec}f}" for x, y in (pt(*c[:2]) for c in ring)) + "Z")
+        return "".join(out)
+    inside = lambda f: any(lon0 < c[0] < lon1 and lat0 < c[1] < lat1 for poly in rings(f["geometry"]) for c in poly[0][:1])
+    ctx = "".join(path(f["geometry"]) for f in features if f["geometry"] and not f["properties"]["eligible"] and inside(f))
+    lots = []
+    for f in el:
+        r = rowmap[f["properties"]["ain"]]
+        lots.append(dict(id=r["ain"], d=path(f["geometry"]), z=r.get(zone_key) or "Unknown", a=num(r.get("lot_sf")),
+                         ex=int(float(r.get("existing_units") or 0)), dn=num(r.get("sb79_density")), fr=num(r.get("sb79_far")),
+                         di=num(r.get("dist_ft")), ld=num(r.get("local_density")), yb=num(r.get("year_built"), int),
+                         lv=num(r.get("land_value")), iv=num(r.get("imp_value")), ad=(r.get("address") or "").title()))
+    stations, seen = [], set()
+    for st in stops:
+        nm = st["name"].split(" - ")[0].replace(" Station", "")
+        if nm in seen or not (lon0 < st["lon"] < lon1 and lat0 < st["lat"] < lat1): continue
+        seen.add(nm); x, y = pt(st["lon"], st["lat"])
+        stations.append(dict(name=nm, x=round(x, 1), y=round(y, 1), r=round(1320 / FT_LAT / (lat1 - lat0) * H, 1)))
+    return dict(w=W, h=H, ctx=ctx, lots=lots, stations=stations, ref=ref, local=any(l["ld"] is not None for l in lots))
+
 def sb_homes(l):
     n = min(l["a"] / 43560 * l["dn"], l["a"] * l["fr"] * .85 / 800)
     return n if n >= 5 else 0
-SB_TOTAL = sum(sb_homes(l) for l in lots)
-T["sb79_homes"] = round(SB_TOTAL)
+
+BH = city_map(P, rows, STOPS, REF)
+CDIR = sys.argv[3] if len(sys.argv) > 3 else os.path.join(SRC, "cities")
+OTHERS = []
+if os.path.exists(f"{CDIR}/index.json"):
+    for c in json.load(open(f"{CDIR}/index.json")):
+        d = f"{CDIR}/{c['slug']}"
+        cs = json.load(open(f"{d}/summary.json"))
+        crow = {r["ain"]: r for r in csv.DictReader(open(f"{d}/parcels.csv"))}
+        cs["_stops"] = json.load(open(f"{d}/stops.json"))
+        cm = city_map(json.load(open(f"{d}/parcels.geojson"))["features"], crow, cs["_stops"], zone_key="use")
+        cs["totals"]["sb79_homes"] = round(sum(sb_homes(l) for l in cm["lots"]))
+        OTHERS.append((c["slug"], cs, cm, f"{d}/parcels.csv"))
+lots, W, H, stations, ctx = BH["lots"], BH["w"], BH["h"], BH["stations"], BH["ctx"]
+T["sb79_homes"] = round(sum(sb_homes(l) for l in lots))
 T["sb79_homes_same_lots"] = round(sum(sb_homes(l) for l in lots if l["ld"] is not None))
 T["local_homes"] = round(sum(l["a"] / 43560 * l["ld"] for l in lots if l["ld"] is not None))
 os.makedirs(f"{DST}/data", exist_ok=True)
 shutil.copy(f"{SRC}/bh_parcels.csv", f"{DST}/data/beverly-hills-lots.csv")
-json.dump(dict(w=W, h=H, ctx=ctx, lots=lots, stations=stations, ref=REF), open(f"{DST}/data/beverly-hills.json", "w"), separators=(",", ":"))
+json.dump(BH, open(f"{DST}/data/beverly-hills.json", "w"), separators=(",", ":"))
 for fn in ("style.css", "city.js"): shutil.copy(f"{HERE}/{fn}", f"{DST}/{fn}")
-
 # static hero map (dark, for the home page showcase)
 RAMP = ["#22306b", "#2a3f95", "#3259E8", "#4E7BFF", "#739CFE", "#9EBCFF"]
 def dark_fill(l):
@@ -69,8 +88,8 @@ hero_svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Map of Beverly H
 FAV = "data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='5' fill='%23C3C9D0'/%3E%3Cpath d='M0 0h20L0 20z' fill='%233259E8'/%3E%3C/svg%3E"
 def page(title, desc, body, nav_on="", light=False, depth=0):
     up = "../" * depth
-    links = "".join(f'<a href="{up}{href}" class="{"on " if nav_on == key else ""}{"keep" if key == "bh" else ""}">{label}</a>'
-                    for key, href, label in [("cities", "#cities" if depth == 0 else f"{up}#cities", "Cities"), ("bh", "cities/beverly-hills/", "Beverly Hills"), ("method", "method/", "Method")])
+    links = "".join(f'<a href="{up}{href}" class="keep{" on" if nav_on == key else ""}">{label}</a>'
+                    for key, href, label in [("cities", "cities/", "Cities"), ("method", "method/", "Method")])
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="noindex">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><link rel="icon" href="{FAV}">
@@ -81,12 +100,20 @@ def page(title, desc, body, nav_on="", light=False, depth=0):
 {body}
 <script>(()=>{{const n=document.querySelector('.nav');const f=()=>n.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',f,{{passive:true}});f()}})()</script>
 <footer><div class="wrap"><div class="fcols"><div><a class="brand" href="{up or './'}"><span class="mark"></span>Densable</a><p class="fnote" style="margin-top:14px">What California's transit housing law really allows, lot by lot.</p></div>
-<div><h4>Cities</h4><a href="{up}cities/beverly-hills/">Beverly Hills</a><a href="{up}#cities">Coming next</a></div>
+<div><h4>Cities</h4><a href="{up}cities/">All cities</a><a href="{up}cities/beverly-hills/">Beverly Hills</a></div>
 <div><h4>Method</h4><a href="{up}method/">How it works</a><a href="{up}method/#sources">Data sources</a><a href="{up}method/#limits">Limits</a></div>
 <div><h4>Law</h4><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB79">SB 79 text</a><a href="https://scag.ca.gov/sb79">SCAG stop map</a></div></div>
 <p class="fnote">Sources: SCAG SB 79 transit-oriented development map, Los Angeles County Assessor parcels, City of Beverly Hills zoning and Housing Element, and letters from the California Department of Housing and Community Development. Not legal advice.</p></div></footer></body></html>"""
 
 pct = T["local_homes"] / T["sb79_homes_same_lots"] * 100
+ALL = [("beverly-hills", "Beverly Hills", T["sb79_homes"], T["existing"], T["lots"], len(stations), True, "Zoning encoded")] + \
+      [(slug, cs["name"], cs["totals"]["sb79_homes"], cs["totals"]["existing"], cs["totals"]["lots"], len(cm["stations"]), False, f"{len(cm['stations'])} stations") for slug, cs, cm, _ in OTHERS]
+ALL.sort(key=lambda c: -c[2])
+def city_cards(n, base):
+    out = []
+    for slug, name, sb, ex, nl, ns, live, note in sorted(ALL, key=lambda c: (not c[6], -c[2]))[:n]:
+        out.append(f'''<a class="city{' live' if live else ''}" href="{base}{slug}/"><span class="tag" style="align-self:flex-start">{"Zoning compared" if live else "SB 79 minimum"}</span><h3>{E(name)}</h3><p>{ns} station{"s" if ns != 1 else ""} · {fmt(nl)} lots</p><div class="num">{fmt(sb)}<small>homes SB 79 requires · {fmt(ex)} today</small></div><span class="go">Open city</span></a>''')
+    return f'<div class="cities">{"".join(out)}</div>'
 # ---------- home ----------
 home = f"""<div class="dark"><div class="wrap">
 <div class="hero"><span class="pill">SB 79 · in force since July 1, 2026</span>
@@ -111,15 +138,13 @@ home = f"""<div class="dark"><div class="wrap">
 <div class="row2"><div class="txt"><h3 class="h3">Does the city's response pass?</h3><p>A city can pause SB 79 on lots that already allow half of its density and floor area. Densable runs that test on every lot and shows the result next to the state's letters.</p><ul class="checks"><li>Half-density test</li><li>Zone totals</li><li>State letters</li><li>Timeline</li></ul></div>
 <div class="frame" style="background:var(--card-d);color:#fff;border:0"><span class="label" style="color:var(--mute-d)">Beverly Hills</span><div style="font-size:22px;font-weight:600;margin:10px 0 12px">{T['lots_meeting_half_density']} of {T['lots_with_local_rule']} lots already allow half of SB 79's density</div><span class="badge am">State: city plan not compliant</span></div></div>
 </div></section>
-<section class="band" id="cities"><div class="wrap"><div class="sec-head"><span class="tag">Cities</span><h2 class="h2">One city live, the region next</h2><p class="lead">Every city in the Los Angeles region shares the same official station map and county parcel data, so each new city reuses the same engine.</p></div>
-<div class="cities"><a class="city live" href="cities/beverly-hills/"><span class="tag" style="align-self:flex-start">Live</span><h3>Beverly Hills</h3><p>2 subway stations · {T['lots']} lots · quarter-mile rule</p><div class="num">{fmt(T['sb79_homes'])}<small>homes SB 79 requires</small></div><span class="go">Open city</span></a>
-<div class="city"><span class="tag" style="align-self:flex-start">Next</span><h3>Los Angeles</h3><p>Phased ordinance pauses most SB 79 sites until about 2030. The state's review is pending.</p><div class="soon">Coming soon</div></div>
-<div class="city"><span class="tag" style="align-self:flex-start">Planned</span><h3>Bay Area cities</h3><p>San Francisco, San José, Oakland and others, using the regional MTC station map.</p><div class="soon">Planned</div></div></div></div></section>"""
+<section class="band" id="cities"><div class="wrap"><div class="sec-head"><span class="tag">Cities</span><h2 class="h2">{len(OTHERS) + 1} cities near rail, one engine</h2><p class="lead">Every city in the Los Angeles region shares the same official station map and county parcel data. Beverly Hills also has its current zoning encoded; the others show SB 79's minimum for now.</p></div>
+{city_cards(3, "cities/")}<div style="margin-top:28px"><a class="btn out" href="cities/">See all cities</a></div></div></section>"""
 os.makedirs(DST, exist_ok=True)
 open(f"{DST}/index.html", "w").write(page("Densable · What California's SB 79 really allows", "Lot-by-lot housing capacity under California's SB 79 transit law, compared with city zoning.", home))
 
 # ---------- city page ----------
-city = f"""<div class="wrap"><div class="crumbs"><a href="../../">Densable</a> / <a href="../../#cities">Cities</a> / Beverly Hills</div>
+city = f"""<div class="wrap"><div class="crumbs"><a href="../../">Densable</a> / <a href="../">Cities</a> / Beverly Hills</div>
 <div class="chead"><span class="tag">Tier 1 heavy rail · D Line</span><h1>SB 79 requires Beverly Hills to allow at least <b id="h-sb">{fmt(T['sb79_homes'])}</b> homes near its subway. Today's zoning allows <b id="h-lo">{fmt(T['local_homes'])}</b>.</h1>
 <p class="lead">Every lot within a quarter mile of the Wilshire/La Cienega and Wilshire/Beverly Drive station entrances. Move the assumptions and the numbers update.</p>
 <div class="chips"><span class="tag" id="c-lots">{T['lots']} lots · {T['acres']:.0f} acres</span><span class="tag">2 stations</span><span class="tag">Quarter-mile rule (city under 35,000 people)</span></div></div>
@@ -151,7 +176,60 @@ city = f"""<div class="wrap"><div class="crumbs"><a href="../../">Densable</a> /
 <p class="src" style="margin:24px 0 80px">Sources: <a href="https://scag.ca.gov/sb79">SCAG SB 79 map</a> · <a href="https://beverlyhills.org/DocumentCenter/View/15917/HCD---SB-79-Comment-Letter">HCD letter, May 8, 2026</a> · <a href="https://beverlyhills.org/DocumentCenter/View/16113/Amended-TODAP-Sites-Inventory_6-3-2026">City sites inventory</a> · LA County Assessor parcels · City zoning layer. See the <a href="../../method/">method</a>.</p></div>
 <div class="tip" id="tip"></div><script src="../../city.js" defer></script>"""
 os.makedirs(f"{DST}/cities/beverly-hills", exist_ok=True)
-open(f"{DST}/cities/beverly-hills/index.html", "w").write(page("Beverly Hills · Densable", "What SB 79 requires near Beverly Hills' subway stations, lot by lot, versus city zoning.", city, "bh", light=True, depth=2))
+open(f"{DST}/cities/beverly-hills/index.html", "w").write(page("Beverly Hills · Densable", "What SB 79 requires near Beverly Hills' subway stations, lot by lot, versus city zoning.", city, "cities", light=True, depth=2))
+
+# ---------- cities index ----------
+mx = max(c[2] for c in ALL)
+rows_html = "".join(f'''<a class="cityrow" href="{slug}/"><span class="cn">{E(name)}{' <span class="tag">zoning compared</span>' if live else ''}</span><span class="cb"><i style="width:{sb / mx * 100:.1f}%"></i><i class="g" style="width:{ex / mx * 100:.1f}%"></i></span><span class="cv">{fmt(sb)}<em>{fmt(ex)} today</em></span><span class="cs">{ns}</span><span class="cl">{fmt(nl)}</span></a>''' for slug, name, sb, ex, nl, ns, live, note in ALL)
+total_sb = sum(c[2] for c in ALL); total_ex = sum(c[3] for c in ALL)
+cities_idx = f"""<div class="dark"><div class="wrap"><div class="hero" style="padding-bottom:80px"><span class="pill">Cities · Los Angeles County</span><h1 class="h-hero">{fmt(total_sb)} homes near rail, across {len(ALL)} cities</h1><p class="lead">The minimum SB 79 requires these cities to allow on lots near qualifying stations. About {fmt(total_ex)} homes stand on those lots today.</p></div></div></div>
+<section><div class="wrap"><div class="sec-head"><span class="tag">All cities</span><h2 class="h2">Ranked by homes SB 79 requires</h2><p class="lead">Blue is SB 79's minimum, grey is homes there today. Open a city for its map, stations and lots.</p></div>
+<div class="card citylist"><div class="cityrow head"><span>City</span><span></span><span class="cv">SB 79 homes</span><span class="cs">Stations</span><span class="cl">Lots</span></div>{rows_html}</div>
+<p class="src" style="margin-top:18px">Cities with 35,000 people or more get SB 79's half-mile ring; smaller cities get the quarter-mile ring only. Population: 2020 Census. Lots owned by government or used for parks and institutions are left out until each city's zoning is encoded.</p></div></section>"""
+os.makedirs(f"{DST}/cities", exist_ok=True)
+open(f"{DST}/cities/index.html", "w").write(page("Cities · Densable", "SB 79 housing capacity near rail across Los Angeles County cities.", cities_idx, "cities", depth=1))
+
+for slug, cs, cm, csvp in OTHERS:
+    ct = cs["totals"]; nm = cs["name"]; cs_stops = cs["_stops"]
+    os.makedirs(f"{DST}/cities/{slug}", exist_ok=True)
+    json.dump(cm, open(f"{DST}/data/{slug}.json", "w"), separators=(",", ":"))
+    shutil.copy(csvp, f"{DST}/data/{slug}-lots.csv")
+    MODES = {"HR": "subway", "LR": "light rail", "CR": "commuter rail", "BRT": "bus rapid transit", "FT_BUS_LN": "bus lanes"}
+    tiers = sorted({s_["tier"] for s_ in cs_stops if s_.get("tier")}); modes = []
+    for s_ in cs_stops:
+        m_ = MODES.get(s_.get("mode"), s_.get("mode") or "transit")
+        if m_ not in modes: modes.append(m_)
+    pill = " · ".join(["Tier " + " and ".join(str(t) for t in tiers)] if tiers else []) + (" · " if tiers else "") + ", ".join(sorted(modes, key=list(MODES.values()).index if all(m in MODES.values() for m in modes) else str))
+    smx = max(st["sb79_homes"] for st in cs["by_station"]) or 1
+    st_rows = "".join(f'<div class="zr"><span class="z">{E(st["station"][:22])}</span><div class="bars"><i style="width:{st["sb79_homes"] / smx * 100:.1f}%;background:var(--blue)"></i><i style="width:{st["existing"] / smx * 100:.1f}%;background:var(--g1)"></i></div><span class="n">{fmt(st["sb79_homes"])}<em>{fmt(st["existing"])}</em></span></div>' for st in cs["by_station"][:12])
+    ring = "Half-mile and quarter-mile rings (35,000+ people)" if cs["half_mile"] else "Quarter-mile ring only (under 35,000 people)"
+    body = f"""<div class="wrap"><div class="crumbs"><a href="../../">Densable</a> / <a href="../">Cities</a> / {E(nm)}</div>
+<div class="chead"><span class="tag">{E(pill)}</span><h1>SB 79 requires {E(nm)} to allow at least <b id="h-sb">{fmt(ct['sb79_homes'])}</b> homes near its stations. About <b>{fmt(ct['existing'])}</b> are there today.</h1>
+<p class="lead">Every lot within reach of a qualifying station entrance on the official SCAG map. City zoning is not encoded here yet, so this page shows the law's minimum and today's homes.</p>
+<div class="chips"><span class="tag" id="c-lots">{fmt(ct['lots'])} lots · {ct['acres']:.0f} acres</span><span class="tag">{len(cm['stations'])} stations</span><span class="tag">{ring}</span></div></div>
+<div class="metrics"><div class="card met"><div class="l">SB 79 requires</div><div class="v" id="m-sb">{fmt(ct['sb79_homes'])}</div><div class="d"><span class="dot up">↑</span><span id="m-x"></span></div></div>
+<div class="card met"><div class="l">Homes there today</div><div class="v" id="m-ex">{fmt(ct['existing'])}</div><div class="d">From the 2026 county assessor roll</div></div>
+<div class="card met"><div class="l">Lots in SB 79 zones</div><div class="v">{fmt(ct['lots'])}</div><div class="d">{ct['acres']:.0f} acres of land</div></div>
+<div class="card met"><div class="l">City zoning</div><div class="v" style="color:var(--mute)">Next</div><div class="d">Not yet encoded for {E(nm)}</div></div></div>
+<div class="lab" id="lab" data-src="../../data/{slug}.json">
+<div class="card mapcard"><div class="mapbar"><span class="label">Lots inside SB 79 zones</span><span class="mono" style="font-size:12.5px;color:var(--mute)">Zoom with + and − or pinch · drag to pan</span></div>
+<p class="modehint" id="modehint">Darker blue means SB 79 allows more homes on the lot. Hover or tap a lot for details.</p><svg id="map" role="img" aria-label="Map of lots near {E(nm)} stations"></svg>
+<div class="legend"><span>Homes SB 79 allows: fewer</span><span class="ramp"><i style="background:#CCDDFF"></i><i style="background:#9EBCFF"></i><i style="background:#739CFE"></i><i style="background:#4E7BFF"></i><i style="background:#3259E8"></i><i style="background:#213FC0"></i></span><span>more</span></div></div>
+<div class="side"><div class="card check pad"><span class="label">Status</span><div class="hd">SB 79's minimum, before any city changes</div>
+<div class="r">Ring rule<b>{"½ mile" if cs["half_mile"] else "¼ mile"}</b></div><div class="r">Population (2020)<b>{fmt(cs['population'])}</b></div><div class="r">City zoning compared<b><span class="badge am">Not yet</span></b></div></div>
+<div class="card pad"><span class="label">Assumptions</span>
+<div class="ctl"><div class="t">Average home size<span id="v-home"></span></div><small style="display:block;color:var(--mute);font-size:12.5px;margin:-4px 0 6px">Bigger homes mean fewer fit on a lot.</small><input id="s-home" type="range" min="500" max="1750" step="50" value="800" aria-label="Average home size"></div>
+<label class="tog"><span>Only lots likely to be rebuilt<small>Built before 2000, building worth less than the land, 2 homes or fewer</small></span><span class="sw2"><input id="s-rebuild" type="checkbox"><span></span></span></label>
+<label class="tog"><span>Use floor area only<small>Count homes by building size alone, ignoring the homes-per-acre limit</small></span><span class="sw2"><input id="s-far" type="checkbox"><span></span></span></label>
+<button class="reset" id="reset">Reset to defaults</button></div>
+<div class="card pad lotcard" id="lot" hidden tabindex="-1" aria-live="polite"></div></div></div>
+<div class="card blk"><h2>By station</h2><p class="lead">SB 79 <span class="sw" style="background:var(--blue)"></span> versus homes today <span class="sw" style="background:var(--g1)"></span>. Each lot counts toward its strongest station.</p>{st_rows}</div>
+<div class="card blk"><h2>By land use today</h2><p class="lead">What stands on these lots now, from the assessor roll.</p><div id="zones"></div></div>
+<div class="card blk"><h2>Biggest lots by SB 79 homes</h2><p class="lead">Select a row to see it on the map.</p><a class="dl" href="../../data/{slug}-lots.csv" download>Download all lots (CSV)</a>
+<div style="overflow-x:auto"><table class="lots"><thead><tr><th>Address</th><th>Use</th><th>Lot sq ft</th><th>Today</th><th>City</th><th>SB 79</th></tr></thead><tbody id="lots"></tbody></table></div></div>
+<p class="src" style="margin:24px 0 80px">Sources: <a href="https://scag.ca.gov/sb79">SCAG SB 79 map</a> · LA County Assessor parcels (2026 roll). See the <a href="../../method/">method</a>.</p></div>
+<div class="tip" id="tip"></div><script src="../../city.js" defer></script>"""
+    open(f"{DST}/cities/{slug}/index.html", "w").write(page(f"{nm} · Densable", f"What SB 79 requires near {nm}'s rail stations, lot by lot.", body, "cities", light=True, depth=2))
 
 # ---------- method ----------
 method = f"""<div class="dark"><div class="wrap"><div class="hero" style="padding-bottom:90px"><span class="pill">Method</span><h1 class="h-hero">How Densable counts homes</h1><p class="lead">Four steps, all from public records, rerun automatically whenever the data changes.</p></div></div></div>
