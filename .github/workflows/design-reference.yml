@@ -1,0 +1,22 @@
+name: screenshot design reference
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/shoot_reference.js", ".github/workflows/design-reference.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  shoot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i playwright@1 && npx playwright install --with-deps chromium
+      - run: node tools/shoot_reference.js
+      - name: Publish screenshots to the design-ref branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          cp -r ref /tmp/ref
+          git checkout --orphan ref-tmp && git rm -rfq . && rm -rf node_modules && cp -r /tmp/ref/* . && git add -A
+          git commit -qm "123d.one reference screenshots" && git push -f origin ref-tmp:design-ref
