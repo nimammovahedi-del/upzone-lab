@@ -1,0 +1,324 @@
+{
+ "lots": 8065,
+ "lots_in_tod_zone": 808,
+ "totals": {
+  "lots": 808,
+  "acres": 170.4,
+  "sb79_homes": 20760,
+  "sb79_homes_density_only": 20760,
+  "existing": 4314,
+  "lots_with_local_rule": 783,
+  "local_homes": 5403,
+  "sb79_homes_same_lots": 19663,
+  "lots_meeting_half_density": 101
+ },
+ "excluded_not_eligible": {
+  "lots": 6,
+  "acres": 44.6,
+  "sb79_homes": 5347,
+  "sb79_homes_density_only": 5347,
+  "existing": 0,
+  "lots_with_local_rule": 0,
+  "local_homes": 0,
+  "sb79_homes_same_lots": 0,
+  "lots_meeting_half_density": 0
+ },
+ "by_zone_detail": {
+  "BH Gardens SP": {
+   "lots": 4,
+   "acres": 2.5,
+   "sb79_homes": 300,
+   "sb79_homes_density_only": 300,
+   "existing": 1,
+   "lots_with_local_rule": 0,
+   "local_homes": 0,
+   "sb79_homes_same_lots": 0,
+   "lots_meeting_half_density": 0
+  },
+  "C-3": {
+   "lots": 211,
+   "acres": 64.8,
+   "sb79_homes": 8022,
+   "sb79_homes_density_only": 8022,
+   "existing": 633,
+   "lots_with_local_rule": 211,
+   "local_homes": 2888,
+   "sb79_homes_same_lots": 8022,
+   "lots_meeting_half_density": 98
+  },
+  "C-3T-3": {
+   "lots": 3,
+   "acres": 0.7,
+   "sb79_homes": 85,
+   "sb79_homes_density_only": 85,
+   "existing": 0,
+   "lots_with_local_rule": 3,
+   "local_homes": 56,
+   "sb79_homes_same_lots": 85,
+   "lots_meeting_half_density": 3
+  },
+  "N/A": {
+   "lots": 21,
+   "acres": 6.6,
+   "sb79_homes": 797,
+   "sb79_homes_density_only": 797,
+   "existing": 244,
+   "lots_with_local_rule": 0,
+   "local_homes": 0,
+   "sb79_homes_same_lots": 0,
+   "lots_meeting_half_density": 0
+  },
+  "R-1": {
+   "lots": 199,
+   "acres": 29.6,
+   "sb79_homes": 3548,
+   "sb79_homes_density_only": 3548,
+   "existing": 200,
+   "lots_with_local_rule": 199,
+   "local_homes": 178,
+   "sb79_homes_same_lots": 3548,
+   "lots_meeting_half_density": 0
+  },
+  "R-1.5X": {
+   "lots": 25,
+   "acres": 4.1,
+   "sb79_homes": 490,
+   "sb79_homes_density_only": 490,
+   "existing": 25,
+   "lots_with_local_rule": 25,
+   "local_homes": 25,
+   "sb79_homes_same_lots": 490,
+   "lots_meeting_half_density": 0
+  },
+  "R-1.5X2": {
+   "lots": 44,
+   "acres": 6.1,
+   "sb79_homes": 735,
+   "sb79_homes_density_only": 735,
+   "existing": 44,
+   "lots_with_local_rule": 44,
+   "local_homes": 35,
+   "sb79_homes_same_lots": 735,
+   "lots_meeting_half_density": 0
+  },
+  "R-1.8X": {
+   "lots": 65,
+   "acres": 11.9,
+   "sb79_homes": 1432,
+   "sb79_homes_density_only": 1432,
+   "existing": 1062,
+   "lots_with_local_rule": 65,
+   "local_homes": 70,
+   "sb79_homes_same_lots": 1432,
+   "lots_meeting_half_density": 0
+  },
+  "R-4": {
+   "lots": 224,
+   "acres": 39.3,
+   "sb79_homes": 4786,
+   "sb79_homes_density_only": 4786,
+   "existing": 1847,
+   "lots_with_local_rule": 224,
+   "local_homes": 1925,
+   "sb79_homes_same_lots": 4786,
+   "lots_meeting_half_density": 0
+  },
+  "R-4-P": {
+   "lots": 2,
+   "acres": 0.4,
+   "sb79_homes": 42,
+   "sb79_homes_density_only": 42,
+   "existing": 0,
+   "lots_with_local_rule": 2,
+   "local_homes": 17,
+   "sb79_homes_same_lots": 42,
+   "lots_meeting_half_density": 0
+  },
+  "R-4X2": {
+   "lots": 6,
+   "acres": 1.0,
+   "sb79_homes": 124,
+   "sb79_homes_density_only": 124,
+   "existing": 27,
+   "lots_with_local_rule": 6,
+   "local_homes": 50,
+   "sb79_homes_same_lots": 124,
+   "lots_meeting_half_density": 0
+  },
+  "RMCP": {
+   "lots": 4,
+   "acres": 3.3,
+   "sb79_homes": 399,
+   "sb79_homes_density_only": 399,
+   "existing": 231,
+   "lots_with_local_rule": 4,
+   "local_homes": 160,
+   "sb79_homes_same_lots": 399,
+   "lots_meeting_half_density": 0
+  }
+ },
+ "city_reference": {
+  "source": "Beverly Hills Amended TODAP Sites Inventory 2026-06-03",
+  "sb79_baseline_units": 22484.5,
+  "existing_units": 2935
+ },
+ "by_use": [
+  [
+   "Residential",
+   576
+  ],
+  [
+   "Commercial",
+   222
+  ],
+  [
+   "Government",
+   5
+  ],
+  [
+   "Institutional",
+   2
+  ],
+  [
+   "Recreational",
+   2
+  ],
+  [
+   "Industrial",
+   1
+  ]
+ ],
+ "by_stop": [
+  [
+   "Beverly Dr - Stairs",
+   421
+  ],
+  [
+   "Wilshire / La Cienega Station - Main Entrance",
+   377
+  ],
+  [
+   "Beverly Dr - Elevator",
+   6
+  ],
+  [
+   "Beverly Dr - Escalator",
+   2
+  ],
+  [
+   "Wilshire / La Cienega Station - Main Escalators",
+   1
+  ],
+  [
+   "Wilshire / La Cienega Station - Main Elevators",
+   1
+  ]
+ ],
+ "stops_in_area": {
+  "T1 Beverly Hills": 9,
+  "T1 Los Angeles": 9,
+  "T2 Los Angeles": 3,
+  "T2 West Hollywood": 2
+ },
+ "zoning_layers": [
+  [
+   0,
+   "OVERLAY"
+  ],
+  [
+   1,
+   "MIXED USE OVERLAY"
+  ],
+  [
+   2,
+   "ZONING"
+  ],
+  [
+   3,
+   "ZONING 2"
+  ]
+ ],
+ "zoning_fields": [
+  "OBJECTID",
+  "APN",
+  "LAND_ID",
+  "ZONE",
+  "ZONE_2",
+  "OVERLAY",
+  "MU_OVERLAY",
+  "GIS_LAND_ID",
+  "NOTE",
+  "created_user",
+  "created_date",
+  "last_edited_user",
+  "last_edited_date",
+  "EXCEPTION_FLAG",
+  "Flag2",
+  "Flag3",
+  "Flag4",
+  "Flag5"
+ ],
+ "zone_field_used": "ZONE",
+ "zone_sample": [
+  {
+   "OBJECTID": 31732,
+   "APN": "4319001902",
+   "LAND_ID": 5,
+   "ZONE": "S",
+   "ZONE_2": "No",
+   "OVERLAY": "No",
+   "MU_OVERLAY": "No",
+   "GIS_LAND_ID": null,
+   "NOTE": null,
+   "created_user": "LKEBEDE",
+   "created_date": 1459361587000,
+   "last_edited_user": "ABUCHWALD",
+   "last_edited_date": 1459875495000,
+   "EXCEPTION_FLAG": null,
+   "Flag2": null,
+   "Flag3": null,
+   "Flag4": null,
+   "Flag5": null
+  },
+  {
+   "OBJECTID": 31733,
+   "APN": "4319001900",
+   "LAND_ID": 5,
+   "ZONE": "S",
+   "ZONE_2": "No",
+   "OVERLAY": "No",
+   "MU_OVERLAY": "No",
+   "GIS_LAND_ID": null,
+   "NOTE": null,
+   "created_user": "LKEBEDE",
+   "created_date": 1459361587000,
+   "last_edited_user": "ABUCHWALD",
+   "last_edited_date": 1485475420000,
+   "EXCEPTION_FLAG": null,
+   "Flag2": null,
+   "Flag3": null,
+   "Flag4": null,
+   "Flag5": null
+  },
+  {
+   "OBJECTID": 31734,
+   "APN": "4319001901",
+   "LAND_ID": 5,
+   "ZONE": "S",
+   "ZONE_2": "No",
+   "OVERLAY": "No",
+   "MU_OVERLAY": "No",
+   "GIS_LAND_ID": null,
+   "NOTE": null,
+   "created_user": "LKEBEDE",
+   "created_date": 1459361587000,
+   "last_edited_user": "LKEBEDE",
+   "last_edited_date": 1459363548000,
+   "EXCEPTION_FLAG": null,
+   "Flag2": null,
+   "Flag3": null,
+   "Flag4": null,
+   "Flag5": null
+  }
+ ]
+}
