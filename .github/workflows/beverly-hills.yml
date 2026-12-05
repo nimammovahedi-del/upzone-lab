@@ -2,7 +2,7 @@ name: Beverly Hills SB 79 run
 on:
   push:
     branches: ["claude/**"]
-    paths: ["pipeline/**", "upzone/**", ".github/workflows/beverly-hills.yml"]
+    paths: ["pipeline/**", "upzone/**", "web/**", ".github/workflows/beverly-hills.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +15,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install shapely pyproj pytest && python -m pytest -q tests
       - run: python pipeline/beverly_hills.py
-      - run: python pipeline/build_site.py
+      - run: python web/build.py out site
       - name: Deploy test page to Cloudflare Pages (unvault)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -26,7 +26,7 @@ jobs:
       - name: Publish outputs to the runs branch
         run: |
           git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
-          mkdir -p /tmp/o && cp out/* site/index.html /tmp/o/
+          mkdir -p /tmp/o && cp out/* /tmp/o/
           git fetch origin runs || true
-          git checkout --orphan runs-tmp && git rm -rfq . && cp /tmp/o/* . && git add -A
+          git checkout --orphan runs-tmp && git rm -rfq . && git clean -fdxq && cp /tmp/o/* . && git add -A
           git commit -qm "Beverly Hills run ${GITHUB_SHA::7}" && git push -f origin runs-tmp:runs
