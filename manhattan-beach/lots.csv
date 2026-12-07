@@ -1,0 +1,50 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+4138027015,1600 ROSECRANS AVE,Industrial,"Motion Picture, Radio & Television",887481,0,1998,99000084,273520814,2,Douglas Station,K,1220,65,100,3.0,2037.4,yes
+4138018907,,Recreational,Golf Courses,884226,0,,0,0,2,Douglas Station,K,2023,55,80,2.5,1623.9,no (public or institutional use)
+4138027031,1701 MARINE AVE,Industrial,Heavy Manufacturing,653833,0,1968,14517517,38114597,2,Douglas Station,K,2395,55,80,2.5,1200.8,yes
+4138027028,3001 N AVIATION BLVD,Industrial,Heavy Manufacturing,438484,0,1982,9838875,20652787,2,Douglas Station,K,1821,55,80,2.5,805.3,yes
+4138018046,,Unknown,,327828,0,,0,0,2,Douglas Station,K,1288,65,100,3.0,752.6,yes
+4138027023,,Industrial,Parking Lots (Industrial Use Properties),369941,0,1968,30291552,153000,2,Douglas Station,K,2398,55,80,2.5,679.4,yes
+4138027027,3001 N AVAITION BLVD.,Industrial,"Warehousing, Distribution, Storage",331213,0,1997,26822532,357000,2,Douglas Station,K,2103,55,80,2.5,608.3,yes
+4138018908,,Recreational,Golf Courses,325635,0,1982,0,0,2,Douglas Station,K,2482,55,80,2.5,598.0,no (public or institutional use)
+4138027007,,Industrial,Heavy Manufacturing,300493,0,1974,24640956,50844960,2,Douglas Station,K,2429,55,80,2.5,551.9,yes
+4138018022,1440 ROSECRANS AVE,Commercial,Office Buildings,223739,0,1982,6072899,20126815,2,Douglas Station,K,2106,55,80,2.5,410.9,yes
+4138018902,1400 PARK VIEW AVE,Commercial,Hotel & Motels,218843,385,1986,0,0,2,Douglas Station,K,2125,55,80,2.5,401.9,yes
+4138017027,,Unknown,,168663,0,,0,0,2,Douglas Station,K,1223,65,100,3.0,387.2,yes
+4138018045,1500 ROSECRANS AVE,Commercial,Office Buildings,208872,0,1982,11298863,21849407,2,Douglas Station,K,1664,55,80,2.5,383.6,yes
+4138017024,1800 ROSECRANS AVE,Commercial,"Shopping Centers (Neighborhood, community)",118899,0,1999,4867498,9034926,2,Douglas Station,K,1310,65,100,3.0,273.0,yes
+4138017028,,Unknown,,126746,0,,0,0,2,Douglas Station,K,1562,55,80,2.5,232.8,yes
+4138017020,1800 ROSECRANS AVE,Commercial,"Shopping Centers (Neighborhood, community)",112052,0,1999,1983600,6850570,2,Douglas Station,K,1447,55,80,2.5,205.8,yes
+4138018039,1570 ROSECRANS AVE,Commercial,"Shopping Centers (Neighborhood, community)",106021,0,1990,4319347,1495146,2,Douglas Station,K,1596,55,80,2.5,194.7,yes
+4138027026,,Industrial,Parking Lots (Industrial Use Properties),79019,0,1968,1698891,33963,2,Douglas Station,K,1211,65,100,3.0,181.4,yes
+4138017019,1800 ROSECRANS AVE,Commercial,"Shopping Centers (Neighborhood, community)",79632,0,1999,1369573,2206096,2,Douglas Station,K,1381,55,80,2.5,146.2,yes
+4138017021,1888 ROSECRANS AVE,Commercial,Office Buildings,78100,0,1985,7578872,12985440,2,Douglas Station,K,1548,55,80,2.5,143.4,yes
+4138017025,1800 ROSECRANS AVE,Commercial,"Shopping Centers (Neighborhood, community)",76197,0,1999,3517980,2382942,2,Douglas Station,K,1725,55,80,2.5,139.9,yes
+4138027017,,Industrial,"Motion Picture, Radio & Television",62513,0,1998,6974223,86973,2,Douglas Station,K,2393,55,80,2.5,114.8,yes
+4138024179,,Commercial,Commercial,61639,0,,9,0,2,Douglas Station,K,2427,55,80,2.5,113.2,yes
+4138018904,,Government,Government Parcel,33784,0,,0,0,2,Douglas Station,K,1998,55,80,2.5,62.0,no (public or institutional use)
+4138018008,,Industrial,Mineral Processing,19463,0,,10,0,2,Douglas Station,K,1404,55,80,2.5,35.7,yes
+4138024180,,Commercial,Commercial,19359,0,,9,0,2,Douglas Station,K,2517,55,80,2.5,35.6,yes
+4138027025,,Industrial,Industrial,8664,0,,162491,0,2,Douglas Station,K,1821,55,80,2.5,15.9,yes
+4138018032,,Industrial,Industrial,4024,0,,10,0,2,Douglas Station,K,1181,65,100,3.0,9.2,yes
+4138024102,48 SAUSALITO CIR E,Residential,Single,4503,1,1987,286594,429905,2,Douglas Station,K,2432,55,80,2.5,8.3,yes
+4138018031,,Industrial,Industrial,3223,0,,10,0,2,Douglas Station,K,1260,65,100,3.0,7.4,yes
+4138024105,54 SAUSALITO CIR E,Residential,Single,3870,1,1987,1437267,287553,2,Douglas Station,K,2465,55,80,2.5,7.1,yes
+4138024108,60 SAUSALITO CIR E,Residential,Single,3553,1,1987,251882,377829,2,Douglas Station,K,2500,55,80,2.5,6.5,yes
+4138024104,52 SAUSALITO CIR E,Residential,Single,3394,1,1987,816431,376811,2,Douglas Station,K,2452,55,80,2.5,6.2,yes
+4138027029,1700 ROSECRANS AVE,Industrial,Industrial,2646,0,,59079,0,2,Douglas Station,K,1210,65,100,3.0,6.1,yes
+4138024112,23 TIBURON CT,Residential,Single,2794,1,1987,277219,415851,2,Douglas Station,K,2556,55,80,2.5,5.1,yes
+4138024097,21 SANTA ROSA CT,Residential,Single,2109,1,1987,732095,340545,2,Douglas Station,K,2614,55,80,2.5,0.0,yes
+4138024098,23 SANTA ROSA CT,Residential,Single,1981,1,1987,403927,938707,2,Douglas Station,K,2605,55,80,2.5,0.0,yes
+4138024099,25 SANTA ROSA CT,Residential,Single,1962,1,1987,1081276,441133,2,Douglas Station,K,2595,55,80,2.5,0.0,yes
+4138024100,27 SANTA ROSA CT,Residential,Single,1738,1,1987,367748,218559,2,Douglas Station,K,2589,55,80,2.5,0.0,yes
+4138024101,29 SANTA ROSA CT,Residential,Single,2243,1,1987,175697,351998,2,Douglas Station,K,2589,55,80,2.5,0.0,yes
+4138024103,50 SAUSALITO CIR E,Residential,Single,2582,1,1987,272533,408814,2,Douglas Station,K,2443,55,80,2.5,0.0,yes
+4138024106,56 SAUSALITO CIR E,Residential,Single,2430,1,1987,799048,462600,2,Douglas Station,K,2480,55,80,2.5,0.0,yes
+4138024107,58 SAUSALITO CIR E,Residential,Single,2429,1,1987,928557,1391243,2,Douglas Station,K,2490,55,80,2.5,0.0,yes
+4138024109,29 TIBURON CT,Residential,Single,2333,1,1987,768756,275387,2,Douglas Station,K,2581,55,80,2.5,0.0,yes
+4138024110,27 TIBURON CT,Residential,Single,1692,1,1987,849045,321668,2,Douglas Station,K,2571,55,80,2.5,0.0,yes
+4138024111,25 TIBURON CT,Residential,Single,1800,1,1987,741986,326617,2,Douglas Station,K,2561,55,80,2.5,0.0,yes
+4138024113,21 TIBURON CT,Residential,Single,1807,1,1987,968463,333709,2,Douglas Station,K,2579,55,80,2.5,0.0,yes
+4138024114,19 TIBURON CT,Residential,Single,1807,1,1987,287098,430663,2,Douglas Station,K,2603,55,80,2.5,0.0,yes
+4138024115,17 TIBURON CT,Residential,Single,2227,1,1987,335501,503255,2,Douglas Station,K,2627,55,80,2.5,0.0,yes

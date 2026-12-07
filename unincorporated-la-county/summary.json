@@ -1,0 +1,456 @@
+{
+ "slug": "unincorporated-la-county",
+ "name": "Unincorporated LA County",
+ "county": "Los Angeles",
+ "population": 1000000,
+ "half_mile": true,
+ "totals": {
+  "lots": 20959,
+  "acres": 3884.2,
+  "sb79_homes": 342852,
+  "existing": 36720
+ },
+ "excluded": {
+  "lots": 395,
+  "acres": 1271.4,
+  "sb79_homes": 132624,
+  "existing": 308
+ },
+ "by_station": [
+  {
+   "station": "Firestone Station",
+   "lots": 2343,
+   "acres": 335.9,
+   "sb79_homes": 28559,
+   "existing": 3176,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Florence Station",
+   "lots": 2061,
+   "acres": 319.5,
+   "sb79_homes": 27279,
+   "existing": 3418,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Atlantic/Whittier",
+   "lots": 2040,
+   "acres": 284.1,
+   "sb79_homes": 24467,
+   "existing": 3565,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  },
+  {
+   "station": "Universal / Studio City Station",
+   "lots": 22,
+   "acres": 191.1,
+   "sb79_homes": 24464,
+   "existing": 0,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Del Amo Station",
+   "lots": 69,
+   "acres": 256.2,
+   "sb79_homes": 23503,
+   "existing": 14,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Norwalk/Washington",
+   "lots": 1689,
+   "acres": 270.3,
+   "sb79_homes": 22734,
+   "existing": 2259,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  },
+  {
+   "station": "Willowbrook",
+   "lots": 808,
+   "acres": 186.6,
+   "sb79_homes": 16130,
+   "existing": 1806,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Indiana Station",
+   "lots": 1165,
+   "acres": 186.2,
+   "sb79_homes": 15821,
+   "existing": 2301,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Maravilla Station",
+   "lots": 1104,
+   "acres": 174.1,
+   "sb79_homes": 15416,
+   "existing": 1949,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Hawthorne / Lennox Station",
+   "lots": 1034,
+   "acres": 180.5,
+   "sb79_homes": 15190,
+   "existing": 2255,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Slauson Station",
+   "lots": 919,
+   "acres": 156.5,
+   "sb79_homes": 13682,
+   "existing": 1604,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Vermont/Athens (SB)",
+   "lots": 778,
+   "acres": 154.4,
+   "sb79_homes": 12973,
+   "existing": 2021,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Leimert Park Station",
+   "lots": 733,
+   "acres": 126.5,
+   "sb79_homes": 10847,
+   "existing": 777,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Vermont/Century (SB)",
+   "lots": 766,
+   "acres": 126.4,
+   "sb79_homes": 10823,
+   "existing": 1969,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Atlantic Station",
+   "lots": 761,
+   "acres": 115.8,
+   "sb79_homes": 10656,
+   "existing": 1085,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "East La Civic Center Station",
+   "lots": 680,
+   "acres": 109.1,
+   "sb79_homes": 9866,
+   "existing": 1198,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Aviation / Imperial Station",
+   "lots": 425,
+   "acres": 101.4,
+   "sb79_homes": 8844,
+   "existing": 1288,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Vermont/Manchester (SB)",
+   "lots": 568,
+   "acres": 92.3,
+   "sb79_homes": 7851,
+   "existing": 1454,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Sierra Madre Villa Station",
+   "lots": 414,
+   "acres": 82.8,
+   "sb79_homes": 6864,
+   "existing": 756,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Vermont/Century (NB)",
+   "lots": 424,
+   "acres": 70.2,
+   "sb79_homes": 5990,
+   "existing": 1023,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Avalon Station",
+   "lots": 270,
+   "acres": 66.8,
+   "sb79_homes": 5336,
+   "existing": 396,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Cal State LA",
+   "lots": 351,
+   "acres": 45.6,
+   "sb79_homes": 3714,
+   "existing": 386,
+   "tier": 2,
+   "line": "SB"
+  },
+  {
+   "station": "Atlantic/Pomona (relocation)",
+   "lots": 279,
+   "acres": 39.8,
+   "sb79_homes": 3617,
+   "existing": 368,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  },
+  {
+   "station": "Monrovia Station",
+   "lots": 196,
+   "acres": 34.8,
+   "sb79_homes": 2854,
+   "existing": 205,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Commerce/Citadel",
+   "lots": 298,
+   "acres": 31.4,
+   "sb79_homes": 2515,
+   "existing": 356,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  },
+  {
+   "station": "Slauson (Blue)",
+   "lots": 29,
+   "acres": 18.2,
+   "sb79_homes": 2267,
+   "existing": 3,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Lambert/Washington",
+   "lots": 187,
+   "acres": 25.3,
+   "sb79_homes": 2026,
+   "existing": 191,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  },
+  {
+   "station": "Vermont / Athens Station",
+   "lots": 111,
+   "acres": 21.8,
+   "sb79_homes": 1869,
+   "existing": 254,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Covina",
+   "lots": 120,
+   "acres": 22.2,
+   "sb79_homes": 1770,
+   "existing": 130,
+   "tier": 2,
+   "line": "SB"
+  },
+  {
+   "station": "Hyde Park Station",
+   "lots": 115,
+   "acres": 16.4,
+   "sb79_homes": 1307,
+   "existing": 147,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Harbor Freeway Station",
+   "lots": 81,
+   "acres": 15.5,
+   "sb79_homes": 1229,
+   "existing": 116,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Martin Luther King Jr Station",
+   "lots": 36,
+   "acres": 9.1,
+   "sb79_homes": 831,
+   "existing": 177,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "103rd Street / Watts Towers  Station",
+   "lots": 61,
+   "acres": 8.9,
+   "sb79_homes": 703,
+   "existing": 66,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Wilshire / Normandie Station",
+   "lots": 2,
+   "acres": 1.7,
+   "sb79_homes": 199,
+   "existing": 0,
+   "tier": 1,
+   "line": "D"
+  },
+  {
+   "station": "Vermont/Wilshire (SB)",
+   "lots": 1,
+   "acres": 1.2,
+   "sb79_homes": 171,
+   "existing": 0,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Artesia Station",
+   "lots": 4,
+   "acres": 2.1,
+   "sb79_homes": 162,
+   "existing": 0,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Wilshire / La Brea Station",
+   "lots": 3,
+   "acres": 0.8,
+   "sb79_homes": 93,
+   "existing": 0,
+   "tier": 1,
+   "line": "D"
+  },
+  {
+   "station": "Florence/Salt Lake",
+   "lots": 6,
+   "acres": 0.8,
+   "sb79_homes": 62,
+   "existing": 6,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Santa Monica",
+   "lots": 1,
+   "acres": 0.5,
+   "sb79_homes": 51,
+   "existing": 0,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "Fairfax/3rd",
+   "lots": 1,
+   "acres": 0.6,
+   "sb79_homes": 50,
+   "existing": 0,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Beverly Dr",
+   "lots": 2,
+   "acres": 0.3,
+   "sb79_homes": 31,
+   "existing": 1,
+   "tier": 1,
+   "line": "D Extension II"
+  },
+  {
+   "station": "Wilshire/Fairfax",
+   "lots": 1,
+   "acres": 0.2,
+   "sb79_homes": 21,
+   "existing": 0,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "APU / Citrus College Station",
+   "lots": 1,
+   "acres": 0.2,
+   "sb79_homes": 15,
+   "existing": 0,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 18954,
+   "acres": 2836.6,
+   "sb79_homes": 239685,
+   "existing": 34795
+  },
+  {
+   "use": "Industrial",
+   "lots": 345,
+   "acres": 538.3,
+   "sb79_homes": 56131,
+   "existing": 99
+  },
+  {
+   "use": "Commercial",
+   "lots": 1515,
+   "acres": 407.3,
+   "sb79_homes": 37422,
+   "existing": 1818
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 123,
+   "acres": 88.1,
+   "sb79_homes": 8367,
+   "existing": 1
+  },
+  {
+   "use": "Unknown",
+   "lots": 20,
+   "acres": 11.9,
+   "sb79_homes": 1052,
+   "existing": 6
+  },
+  {
+   "use": "Irrigated Farm",
+   "lots": 2,
+   "acres": 1.9,
+   "sb79_homes": 195,
+   "existing": 1
+  }
+ ],
+ "tiers": {
+  "T1": 30,
+  "T2": 20929
+ }
+}

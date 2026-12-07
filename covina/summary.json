@@ -1,0 +1,70 @@
+{
+ "slug": "covina",
+ "name": "Covina",
+ "county": "Los Angeles",
+ "population": 51268,
+ "half_mile": true,
+ "totals": {
+  "lots": 1521,
+  "acres": 321.4,
+  "sb79_homes": 27379,
+  "existing": 2320
+ },
+ "excluded": {
+  "lots": 47,
+  "acres": 80.8,
+  "sb79_homes": 7001,
+  "existing": 7
+ },
+ "by_station": [
+  {
+   "station": "Covina",
+   "lots": 1521,
+   "acres": 321.4,
+   "sb79_homes": 27379,
+   "existing": 2320,
+   "tier": 2,
+   "line": "SB"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1209,
+   "acres": 219.6,
+   "sb79_homes": 18645,
+   "existing": 2176
+  },
+  {
+   "use": "Commercial",
+   "lots": 252,
+   "acres": 76.5,
+   "sb79_homes": 6476,
+   "existing": 130
+  },
+  {
+   "use": "Industrial",
+   "lots": 43,
+   "acres": 17.7,
+   "sb79_homes": 1634,
+   "existing": 14
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 7,
+   "acres": 3.7,
+   "sb79_homes": 318,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 10,
+   "acres": 3.8,
+   "sb79_homes": 307,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1521
+ }
+}

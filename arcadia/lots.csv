@@ -1,0 +1,1233 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+5775024918,405 S SANTA ANITA AVE,Government,Government Parcel,7910589,0,1989,0,0,2,Arcadia Station,A,1266,65,100,3.0,18160.2,no (public or institutional use)
+5775026900,701 N SANTA ANITA AVE,Government,Government Parcel,369153,0,,0,0,2,Arcadia Station,A,1860,55,80,2.5,678.0,no (public or institutional use)
+5779001900,,Government,Government Parcel,285037,0,,0,0,2,Arcadia Station,A,2072,55,80,2.5,523.5,no (public or institutional use)
+5773015055,440 E HUNTINGTON DR,Commercial,Parking Lots (Commercial Use Properties),225599,1,1989,16495880,0,2,Arcadia Station,A,1523,55,80,2.5,414.3,yes
+5773009082,211 E HUNTINGTON DR,Commercial,Hotel & Motels,163019,194,1983,2668011,24588346,2,Arcadia Station,A,1055,65,100,3.0,374.2,yes
+5773009064,321 E HUNTINGTON DR,Commercial,Hotel & Motels,140563,40,1988,24864315,9749633,2,Arcadia Station,A,1040,65,100,3.0,322.7,yes
+5773008900,230 S 2ND AVE,Government,Government Parcel,137902,0,,0,0,2,Arcadia Station,A,1015,65,100,3.0,316.6,no (public or institutional use)
+5773009069,333 E HUNTINGTON DR,Commercial,Store Combination,163157,0,1990,16630062,13379069,2,Arcadia Station,A,1796,55,80,2.5,299.6,yes
+5773015936,207 BONITA ST,Government,Government Parcel,147097,0,,0,0,2,Arcadia Station,A,1470,55,80,2.5,270.2,no (public or institutional use)
+5775025023,55 W HUNTINGTON DR,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",140557,0,1960,5886673,7627180,2,Arcadia Station,A,1327,55,80,2.5,258.1,yes
+5775026905,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,137866,0,,0,0,2,Arcadia Station,A,1892,55,80,2.5,253.2,yes
+5775024022,130 W HUNTINGTON DR,Commercial,Commercial,130116,234,2020,28736411,19100596,2,Arcadia Station,A,2296,55,80,2.5,239.0,yes
+5775021902,,Government,Government Parcel,101077,0,,0,0,2,Arcadia Station,A,1274,65,100,3.0,232.0,no (public or institutional use)
+5773006927,,Government,Government Parcel,68842,0,,0,0,2,Arcadia Station,A,0,85,140,4.0,221.3,no (public or institutional use)
+5773008003,324 N 2ND AVE,Industrial,"Warehousing, Distribution, Storage",94225,0,2001,347570,6144726,2,Arcadia Station,A,1075,65,100,3.0,216.3,yes
+5775028901,,Residential,Single,114652,0,,0,0,2,Arcadia Station,A,1909,55,80,2.5,210.6,yes
+5772011900,,Government,Government Parcel,113108,0,,0,0,2,Arcadia Station,A,1892,55,80,2.5,207.7,no (public or institutional use)
+5773016900,120 S 3RD AVE,Institutional,Institutional,109970,0,,0,0,2,Arcadia Station,A,1949,55,80,2.5,202.0,no (public or institutional use)
+5773008011,401 E SANTA CLARA ST,Commercial,Hotel & Motels,101822,122,1998,6534005,9801010,2,Arcadia Station,A,1502,55,80,2.5,187.0,yes
+5773015026,444 E HUNTINGTON DR,Commercial,Office Buildings,97433,0,1985,7800000,3500000,2,Arcadia Station,A,2280,55,80,2.5,178.9,yes
+5775025037,25 N SANTA ANITA AVE,Commercial,Professional Buildings,72620,0,1958,20265274,80313,2,Arcadia Station,A,1004,65,100,3.0,166.7,yes
+5773009062,311 E HUNTINGTON DR,Commercial,Hotel & Motels,90012,131,1989,3604331,8905309,2,Arcadia Station,A,1371,55,80,2.5,165.3,yes
+5772010905,,Government,Government Parcel,89223,0,,0,0,2,Arcadia Station,A,1500,55,80,2.5,163.9,no (public or institutional use)
+5773009968,,Government,Government Parcel,74112,0,,0,0,2,Arcadia Station,A,1795,55,80,2.5,136.1,no (public or institutional use)
+5775026901,,Government,Government Parcel,73340,0,,0,0,2,Arcadia Station,A,2522,55,80,2.5,134.7,no (public or institutional use)
+5773006075,150 N SANTA ANITA AVE,Residential,Five or more apartments,58403,0,,13213080,18000000,2,Arcadia Station,A,523,65,100,3.0,134.1,yes
+5773006068,125 N FIRST AVE,Recreational,Athletic & Amusement Facilities,40953,0,2007,3592228,14972670,2,Arcadia Station,A,66,85,140,4.0,131.6,no (public or institutional use)
+5773009080,51 N 5TH AVE,Commercial,Professional Buildings,71672,0,2002,4003104,739606,2,Arcadia Station,A,2070,55,80,2.5,131.6,yes
+5773010037,99 N 2ND AVE,Commercial,Hotel & Motels,54842,0,,5879899,3927739,2,Arcadia Station,A,910,65,100,3.0,125.9,yes
+5773012901,,Government,Government Parcel,54713,0,,0,0,2,Arcadia Station,A,568,65,100,3.0,125.6,no (public or institutional use)
+5773011036,136 E SANTA CLARA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,53080,0,1978,3385597,2258923,2,Arcadia Station,A,421,65,100,3.0,121.9,yes
+5773006064,214 N SANTA ANITA AVE,Commercial,Stores,53011,0,1999,2201564,1675161,2,Arcadia Station,A,471,65,100,3.0,121.7,yes
+5773014051,166 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",50028,1,1995,2625130,936536,2,Arcadia Station,A,1089,65,100,3.0,114.8,yes
+5775025029,27 W HUNTINGTON DR,Recreational,"Clubs., Lodge Halls, Fraternal Organizations",49810,0,1927,360074,106860,2,Arcadia Station,A,1253,65,100,3.0,114.3,no (public or institutional use)
+5773006929,29 E SANTA CLARA ST,Government,Government Parcel,34521,0,2015,0,0,2,Arcadia Station,A,194,85,140,4.0,111.0,no (public or institutional use)
+5773010045,,Unknown,,47273,0,,0,0,2,Arcadia Station,A,522,65,100,3.0,108.5,yes
+5773012018,65 N 1ST AVE,Commercial,Professional Buildings,47044,0,1977,1410946,1406872,2,Arcadia Station,A,469,65,100,3.0,108.0,yes
+5775015029,123 W HUNTINGTON DR,Commercial,Hotel & Motels,58757,173,1978,3092846,4476576,2,Arcadia Station,A,2530,55,80,2.5,107.9,yes
+5773009081,488 E SANTA CLARA ST,Commercial,Office Buildings,58589,0,2002,3064024,7795459,2,Arcadia Station,A,1916,55,80,2.5,107.6,yes
+5773009070,233 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",58320,1,1927,1617500,1059740,2,Arcadia Station,A,1424,55,80,2.5,107.1,yes
+5773016127,339 CALIFORNIA ST,Residential,Single,57935,16,2000,680874,397781,2,Arcadia Station,A,2493,55,80,2.5,106.4,yes
+5773011057,199 N 2ND AVE,Commercial,Hotel & Motels,45882,0,,5094573,9016737,2,Arcadia Station,A,667,65,100,3.0,105.3,yes
+5773006067,223 N 1ST AVE,Commercial,Office Buildings,32377,0,2001,1931324,3855848,2,Arcadia Station,A,29,85,140,4.0,104.1,yes
+5773011058,199 N 2ND AVE,Commercial,Hotel & Motels,45079,124,1999,5055530,6010413,2,Arcadia Station,A,816,65,100,3.0,103.5,yes
+5772010904,,Government,Government Parcel,56009,0,,0,0,2,Arcadia Station,A,1379,55,80,2.5,102.9,no (public or institutional use)
+5775015028,123 W HUNTINGTON DR,Commercial,Hotel & Motels,55195,173,1978,2994096,2896605,2,Arcadia Station,A,2339,55,80,2.5,101.4,yes
+5775022046,333 N SANTA ANITA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,42854,10,1972,8489664,159181,2,Arcadia Station,A,1145,65,100,3.0,98.4,yes
+5773015052,420 E HUNTINGTON DR,Commercial,Office Buildings,52573,1,1989,2219449,5367836,2,Arcadia Station,A,1997,55,80,2.5,96.6,yes
+5775022045,,Commercial,Service Stations,40332,0,1971,612701,281588,2,Arcadia Station,A,1229,65,100,3.0,92.6,yes
+5775025039,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",40215,0,2017,2913382,32208766,2,Arcadia Station,A,1078,65,100,3.0,92.3,yes
+5775027031,501 N SANTA ANITA AVE   A,Residential,Single,49562,20,2020,470560,416232,2,Arcadia Station,A,1500,55,80,2.5,91.0,yes
+5773007033,225 N 2ND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,39150,0,1981,4469951,4574236,2,Arcadia Station,A,622,65,100,3.0,89.9,yes
+5775022050,21 W SANTA CLARA ST,Commercial,Office Buildings,37821,0,1966,7239715,11153,2,Arcadia Station,A,1023,65,100,3.0,86.8,yes
+5775023015,101 W HUNTINGTON DR,Commercial,Banks Savings & Loan,46394,0,1977,1075879,722375,2,Arcadia Station,A,1924,55,80,2.5,85.2,yes
+5773002036,433 N 1ST AVE   UNIT   H,Residential,Single,35647,16,1979,511925,368875,2,Arcadia Station,A,926,65,100,3.0,81.8,yes
+5773008014,225 E SANTA CLARA ST,Commercial,Office Buildings,35457,0,2001,802666,4007106,2,Arcadia Station,A,1034,65,100,3.0,81.4,yes
+5773009071,,Commercial,Commercial,43956,0,,1808217,0,2,Arcadia Station,A,1848,55,80,2.5,80.7,yes
+5773006074,150 N SANTA ANITA AVE,Commercial,Office Buildings,34321,0,1972,4486113,17640905,2,Arcadia Station,A,695,65,100,3.0,78.8,yes
+5772012900,,Government,Government Parcel,42608,0,,0,0,2,Arcadia Station,A,2164,55,80,2.5,78.3,no (public or institutional use)
+5773006070,57 WHEELER AVE,Commercial,Store Combination,34032,38,2019,10824321,31607018,2,Arcadia Station,A,261,65,100,3.0,78.1,yes
+5773008012,405 E SANTA CLARA ST,Industrial,"Warehousing, Distribution, Storage",41608,0,1999,4000000,2100000,2,Arcadia Station,A,1871,55,80,2.5,76.4,yes
+5773011062,108 E SANTA CLARA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,23587,0,1940,153804,491014,2,Arcadia Station,A,199,85,140,4.0,75.8,yes
+5773007036,125 E SANTA CLARA ST   C,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31821,0,1971,813248,458909,2,Arcadia Station,A,258,65,100,3.0,73.1,yes
+5773006065,288 N SANTA ANITA AVE,Commercial,Store Combination,31561,0,2022,3481755,19575561,2,Arcadia Station,A,558,65,100,3.0,72.5,yes
+5773009065,301 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",38953,1,1988,3185000,1715000,2,Arcadia Station,A,1634,55,80,2.5,71.5,yes
+5773006906,41 WHEELER AVE,Government,Government Parcel,30600,0,,0,0,2,Arcadia Station,A,322,65,100,3.0,70.2,no (public or institutional use)
+5775021037,41 W SANTA CLARA ST,Commercial,Office Buildings,30007,0,1966,298035,555763,2,Arcadia Station,A,1274,65,100,3.0,68.9,yes
+5773007035,214 N 1ST AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,21334,1,1960,1473760,1199102,2,Arcadia Station,A,75,85,140,4.0,68.6,yes
+5773006907,41 WHEELER AVE,Commercial,Parking Lots (Commercial Use Properties),28800,0,,0,0,2,Arcadia Station,A,228,65,100,3.0,66.1,yes
+5773008013,255 E SANTA CLARA ST,Commercial,Office Buildings,35984,1,2001,802666,3731908,2,Arcadia Station,A,1333,55,80,2.5,66.1,yes
+5772013036,916 N 1ST AVE   UNIT   A,Residential,Single,35998,9,1983,387328,239923,2,Arcadia Station,A,2563,55,80,2.5,66.1,yes
+5772013049,904 N 1ST AVE   NO A,Residential,Single,35955,10,1988,608788,219269,2,Arcadia Station,A,2433,55,80,2.5,66.0,yes
+5773010044,,Unknown,,28240,0,,0,0,2,Arcadia Station,A,707,65,100,3.0,64.8,yes
+5773016051,309 CALIFORNIA ST   UNIT A,Residential,Single,35192,20,1985,426672,198901,2,Arcadia Station,A,2336,55,80,2.5,64.6,yes
+5775022031,251 N SANTA ANITA AVE,Commercial,"Restaurants, Cocktail Lounges",27193,1,1965,799530,671604,2,Arcadia Station,A,936,65,100,3.0,62.4,yes
+5773010036,99 N 2ND AVE,Commercial,Hotel & Motels,26869,86,1999,2968392,1935422,2,Arcadia Station,A,725,65,100,3.0,61.7,yes
+5773015049,300 E HUNTINGTON DR,Commercial,Stores,33194,1,1988,4428534,6115597,2,Arcadia Station,A,1655,55,80,2.5,61.0,yes
+5775022035,305 N SANTA ANITA AVE,Commercial,Stores,26522,0,1957,831511,118312,2,Arcadia Station,A,977,65,100,3.0,60.9,yes
+5772007089,,Residential,Single,33173,0,,9,0,2,Arcadia Station,A,1815,55,80,2.5,60.9,yes
+5773015054,450 E HUNTINGTON DR,Commercial,Professional Buildings,32770,1,1988,8378729,11570627,2,Arcadia Station,A,2573,55,80,2.5,60.2,yes
+5773012022,55 E HUNTINGTON DR,Commercial,Office Buildings,25767,0,1988,1181835,4875114,2,Arcadia Station,A,647,65,100,3.0,59.2,yes
+5779001064,408 S SANTA ANITA AVE   1,Residential,Single,31720,16,1989,406349,221993,2,Arcadia Station,A,2552,55,80,2.5,58.3,yes
+5773013018,60 E HUNTINGTON DR,Commercial,Banks Savings & Loan,25232,0,1960,2865261,1922908,2,Arcadia Station,A,883,65,100,3.0,57.9,yes
+5773014038,102 E HUNTINGTON DR,Commercial,Service Stations,25092,1,1972,2451771,1838825,2,Arcadia Station,A,891,65,100,3.0,57.6,yes
+5773006053,13 E SANTA CLARA ST,Commercial,Parking Lots (Commercial Use Properties),24845,0,1999,560149,39963,2,Arcadia Station,A,518,65,100,3.0,57.0,yes
+5773015943,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,31006,0,,0,0,2,Arcadia Station,A,1857,55,80,2.5,56.9,yes
+5773006046,,Commercial,Parking Lots (Commercial Use Properties),17459,0,2001,1052781,17484,2,Arcadia Station,A,197,85,140,4.0,56.1,yes
+5773016188,407 CALIFORNIA ST   B,Residential,Single,30518,20,2018,535446,535446,2,Arcadia Station,A,2583,55,80,2.5,56.0,yes
+5775022049,325 N SANTA ANITA AVE,Institutional,Schools (Private),24053,0,1986,2708030,1308501,2,Arcadia Station,A,1070,65,100,3.0,55.2,no (public or institutional use)
+5773014041,135 ALTA ST   NO A,Residential,Single,23796,10,1990,593260,288550,2,Arcadia Station,A,1138,65,100,3.0,54.6,yes
+5773013048,19 ALTA ST   UNIT A,Residential,Single,23711,11,2012,314009,472273,2,Arcadia Station,A,1133,65,100,3.0,54.4,yes
+5775022047,400 ROLYN PL,Institutional,Schools (Private),29643,0,1964,3345216,2355304,2,Arcadia Station,A,1367,55,80,2.5,54.4,no (public or institutional use)
+5772007088,,Residential,Single,29506,0,,9,0,2,Arcadia Station,A,2070,55,80,2.5,54.2,yes
+5773003036,119 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,23579,0,1987,511250,1106848,2,Arcadia Station,A,793,65,100,3.0,54.1,yes
+5773012023,30 S SANTA ANITA AVE,Commercial,Parking Lots (Commercial Use Properties),23341,0,1968,2235762,0,2,Arcadia Station,A,819,65,100,3.0,53.6,yes
+5772010906,,Government,Government Parcel,29005,0,,0,0,2,Arcadia Station,A,1376,55,80,2.5,53.3,no (public or institutional use)
+5773008903,,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,28457,0,,0,0,2,Arcadia Station,A,1331,55,80,2.5,52.3,yes
+5773004028,126 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,22749,12,1976,610009,686266,2,Arcadia Station,A,597,65,100,3.0,52.2,yes
+5773016146,218 S 2ND AVE,Residential,Single,28417,10,2002,339769,299143,2,Arcadia Station,A,2066,55,80,2.5,52.2,yes
+5773005034,310 N SANTA ANITA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,22477,0,,528905,0,2,Arcadia Station,A,813,65,100,3.0,51.6,yes
+5773013034,10 S SANTA ANITA AVE,Commercial,Store Combination,22443,8,1988,1740876,1367018,2,Arcadia Station,A,1108,65,100,3.0,51.5,yes
+5773007038,140 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,22332,2,1982,418185,935977,2,Arcadia Station,A,488,65,100,3.0,51.3,yes
+5773002055,420 N SANTA ANITA AVE,Commercial,"Restaurants, Cocktail Lounges",22278,0,1980,632291,334401,2,Arcadia Station,A,1161,65,100,3.0,51.1,yes
+5773011924,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,22166,0,,0,0,2,Arcadia Station,A,257,65,100,3.0,50.9,yes
+5773014037,128 E HUNTINGTON DR,Commercial,Office Buildings,22044,2,1968,2653020,1942010,2,Arcadia Station,A,929,65,100,3.0,50.6,yes
+5773015053,440 E HUNTINGTON DR,Commercial,Office Buildings,27519,1,1990,7962107,10995292,2,Arcadia Station,A,2207,55,80,2.5,50.5,yes
+5779004029,302 S 2ND AVE,Residential,Five or more apartments,27113,12,1983,691356,1973764,2,Arcadia Station,A,2327,55,80,2.5,49.8,yes
+5773002035,401 N 1ST AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,21650,0,,139337,520672,2,Arcadia Station,A,753,65,100,3.0,49.7,yes
+5773014002,30 S 1ST AVE,Commercial,Banks Savings & Loan,21443,0,1949,2865261,1671402,2,Arcadia Station,A,1077,65,100,3.0,49.2,yes
+5773016173,209 S 3RD AVE   A,Residential,Single,26753,8,2005,613276,325875,2,Arcadia Station,A,2142,55,80,2.5,49.1,yes
+5773006926,,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14852,0,,0,0,2,Arcadia Station,A,8,85,140,4.0,47.7,yes
+5773016112,321 CALIFORNIA ST,Residential,Single,25365,7,2000,230535,367326,2,Arcadia Station,A,2422,55,80,2.5,46.6,yes
+8509011007,1020 ALTA VISTA AVE,Residential,Single,25335,2,1925,226485,227567,2,Monrovia Station,A,1925,55,80,2.5,46.5,yes
+5773011042,101 WHEELER AVE,Commercial,Office Buildings,20048,1,1978,3643465,2318568,2,Arcadia Station,A,278,65,100,3.0,46.0,yes
+5773016165,125 S 3RD AVE,Residential,Single,24909,8,2005,775354,312464,2,Arcadia Station,A,2003,55,80,2.5,45.7,yes
+5773004810,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,19599,0,,0,0,2,Arcadia Station,A,971,65,100,3.0,45.0,yes
+8509011008,1030 ALTA VISTA AVE,Residential,Two Units,24381,2,1924,779350,332305,2,Monrovia Station,A,2043,55,80,2.5,44.8,yes
+5773001058,45 E COLORADO BLVD,Residential,Single,19372,6,2001,596586,337319,2,Arcadia Station,A,1155,65,100,3.0,44.5,yes
+5773019024,210 S SANTA ANITA AVE,Residential,Five or more apartments,24193,18,1948,2009685,3014532,2,Arcadia Station,A,1800,55,80,2.5,44.4,yes
+5773019001,224 S SANTA ANITA AVE,Commercial,Professional Buildings,24094,14,1947,2817460,1207480,2,Arcadia Station,A,1969,55,80,2.5,44.2,yes
+5773018001,124 S SANTA ANITA AVE,Residential,Five or more apartments,23886,25,1935,903558,1439118,2,Arcadia Station,A,1599,55,80,2.5,43.9,yes
+5773019025,201 S 1ST AVE,Commercial,Store Combination,23319,0,1947,1160177,217526,2,Arcadia Station,A,1671,55,80,2.5,42.8,yes
+5775022048,325 N SANTA ANITA AVE,Institutional,Schools (Private),18533,1,1986,2082224,1854658,2,Arcadia Station,A,1220,65,100,3.0,42.5,no (public or institutional use)
+5773015947,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,23125,0,,0,0,2,Arcadia Station,A,2475,55,80,2.5,42.5,yes
+5779002050,166 CALIFORNIA ST   NO     A,Residential,Single,23129,11,1991,126052,221454,2,Arcadia Station,A,2232,55,80,2.5,42.5,yes
+5773004811,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,18425,0,,0,0,2,Arcadia Station,A,895,65,100,3.0,42.3,yes
+5773001045,610 N SANTA ANITA AVE,Commercial,Office Buildings,22906,1,1982,1777533,2010450,2,Arcadia Station,A,1720,55,80,2.5,42.1,yes
+5773016085,319 CALIFORNIA ST   A,Residential,Single,22318,7,1993,173354,270441,2,Arcadia Station,A,2378,55,80,2.5,41.0,yes
+5772005001,805 N 1ST AVE,Institutional,Churches,21988,0,1964,120016,327585,2,Arcadia Station,A,2099,55,80,2.5,40.4,no (public or institutional use)
+5775025008,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",21922,0,,1494200,0,2,Arcadia Station,A,1326,55,80,2.5,40.3,yes
+8509004041,1035 MAYFLOWER AVE,Residential,Single,21899,1,2002,826985,813078,2,Monrovia Station,A,2631,55,80,2.5,40.2,yes
+8509007001,1234 SHORT ST,Residential,Single,21643,1,1951,91170,210834,2,Monrovia Station,A,2203,55,80,2.5,39.7,yes
+5779002094,308 S 1ST AVE   A,Commercial,Stores,21553,8,2007,182049,426683,2,Arcadia Station,A,2071,55,80,2.5,39.6,yes
+5775027004,601 CORNELL DR,Residential,Five or more apartments,21516,12,1953,1734000,1428000,2,Arcadia Station,A,2284,55,80,2.5,39.5,yes
+5773017053,166 ALTA ST   A,Residential,Single,21254,11,1993,123943,236632,2,Arcadia Station,A,1520,55,80,2.5,39.0,yes
+5775022900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,16828,0,,0,0,2,Arcadia Station,A,1182,65,100,3.0,38.6,yes
+5773010038,157 E HUNTINGTON DR,Commercial,Store Combination,16808,0,1976,602468,844654,2,Arcadia Station,A,1033,65,100,3.0,38.6,yes
+8509003006,1102 EL NORTE AVE,Residential,Single,20785,1,2016,1886721,2198928,2,Monrovia Station,A,2623,55,80,2.5,38.2,yes
+5773004026,127 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,16488,0,1985,750632,750632,2,Arcadia Station,A,504,65,100,3.0,37.9,yes
+5772006036,681 N 1ST AVE,Residential,Single,20624,5,2017,616868,411462,2,Arcadia Station,A,1692,55,80,2.5,37.9,yes
+5775025051,33 W HUNTINGTON DR,Industrial,"Warehousing, Distribution, Storage",20519,0,1949,1372084,2253345,2,Arcadia Station,A,1407,55,80,2.5,37.7,yes
+8509004040,1033 MAYFLOWER AVE,Residential,Single,20451,1,2002,785473,697128,2,Monrovia Station,A,2585,55,80,2.5,37.6,yes
+5775022032,,Commercial,Parking Lots (Commercial Use Properties),16340,0,1976,5450045,16236,2,Arcadia Station,A,924,65,100,3.0,37.5,yes
+5773007037,125 E SANTA CLARA ST   B,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,16205,0,1971,160706,146550,2,Arcadia Station,A,458,65,100,3.0,37.2,yes
+5773013039,15 ALTA ST   A,Residential,Single,16115,8,2004,662511,385960,2,Arcadia Station,A,1196,65,100,3.0,37.0,yes
+5773015938,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,20095,0,,0,0,2,Arcadia Station,A,1444,55,80,2.5,36.9,yes
+5773005005,47 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15971,0,1949,1093262,1190287,2,Arcadia Station,A,386,65,100,3.0,36.7,yes
+5773003033,109 E COLORADO BLVD,Commercial,Office Buildings,16002,1,1981,602732,580127,2,Arcadia Station,A,1152,65,100,3.0,36.7,yes
+5773018036,50 ALTA ST   NO A,Residential,Single,15948,8,1989,610470,261630,2,Arcadia Station,A,1284,65,100,3.0,36.6,yes
+5773014039,143 ALTA ST,Residential,Five or more apartments,15954,10,1987,3820348,2653020,2,Arcadia Station,A,1204,65,100,3.0,36.6,yes
+5773005024,25 FLOWER ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15885,0,1953,530004,362074,2,Arcadia Station,A,497,65,100,3.0,36.5,yes
+5773007040,135 E SANTA CLARA ST,Industrial,"Warehousing, Distribution, Storage",15767,0,1976,137271,236257,2,Arcadia Station,A,560,65,100,3.0,36.2,yes
+5773016035,204 S 2ND AVE,Residential,Five or more apartments,19650,8,1955,508339,465975,2,Arcadia Station,A,1982,55,80,2.5,36.1,yes
+5773014059,121 ALTA ST   NO     A,Residential,Single,15595,6,2007,133969,119230,2,Arcadia Station,A,1090,65,100,3.0,35.8,yes
+5773005023,48 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15534,0,1974,1075657,389061,2,Arcadia Station,A,573,65,100,3.0,35.7,yes
+5775021035,317 ROLYN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,19369,0,1966,135253,272541,2,Arcadia Station,A,1422,55,80,2.5,35.6,yes
+5773003037,135 LA PORTE ST,Industrial,"Warehousing, Distribution, Storage",15431,0,1988,501626,537459,2,Arcadia Station,A,879,65,100,3.0,35.4,yes
+5773004027,134 LA PORTE ST,Industrial,"Warehousing, Distribution, Storage",15417,0,1986,736712,462583,2,Arcadia Station,A,706,65,100,3.0,35.4,yes
+5773008906,,Government,Government Parcel,19089,0,,0,0,2,Arcadia Station,A,1473,55,80,2.5,35.1,no (public or institutional use)
+5773002058,408 S SANTA ANITA AVE,Commercial,"Restaurants, Cocktail Lounges",15101,0,1970,1654236,957168,2,Arcadia Station,A,1066,65,100,3.0,34.7,yes
+5773002052,25 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15046,0,1982,77942,415372,2,Arcadia Station,A,878,65,100,3.0,34.5,yes
+5773005901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,15025,0,,0,0,2,Arcadia Station,A,563,65,100,3.0,34.5,yes
+5773005006,303 N 1ST AVE,Commercial,Office Buildings,14934,0,1956,1090526,604021,2,Arcadia Station,A,357,65,100,3.0,34.3,yes
+5773016094,329 CALIFORNIA ST   NO A,Residential,Single,18619,5,1997,509020,303087,2,Arcadia Station,A,2473,55,80,2.5,34.2,yes
+8509004039,1031 MAYFLOWER AVE,Residential,Single,18549,1,2002,1316633,642513,2,Monrovia Station,A,2543,55,80,2.5,34.1,yes
+5773014029,134 E HUNTINGTON DR,Commercial,Office Buildings,14840,0,1939,1256051,1666005,2,Arcadia Station,A,985,65,100,3.0,34.1,yes
+5773002061,26 E COLORADO BLVD   A,Residential,Single,14790,8,2020,540565,455269,2,Arcadia Station,A,1052,65,100,3.0,34.0,yes
+5773010900,,Government,Government Parcel,14768,0,,0,0,2,Arcadia Station,A,714,65,100,3.0,33.9,no (public or institutional use)
+5773001039,521 N 1ST AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14652,0,1979,1461282,947128,2,Arcadia Station,A,1275,65,100,3.0,33.6,yes
+5773006078,150 N SANTA ANITA AVE,Residential,Five or more apartments,14599,1,1987,3225240,5000000,2,Arcadia Station,A,429,65,100,3.0,33.5,yes
+5773007039,114 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14508,0,1950,2216052,1477368,2,Arcadia Station,A,216,65,100,3.0,33.3,yes
+5773011038,125 WHEELER AVE,Commercial,Office Buildings,14302,1,1980,948064,1037746,2,Arcadia Station,A,396,65,100,3.0,32.8,yes
+8509011013,924 ALTA VISTA AVE,Residential,Two Units,17783,2,1931,57735,33225,2,Monrovia Station,A,1778,55,80,2.5,32.7,yes
+5773004031,,Unknown,,14186,0,,0,0,2,Arcadia Station,A,544,65,100,3.0,32.6,yes
+5773017034,100 S 1ST AVE,Commercial,Banks Savings & Loan,14176,0,1957,723865,627842,2,Arcadia Station,A,1273,65,100,3.0,32.5,yes
+5773003032,424 N 1ST AVE,Commercial,Office Buildings,13986,0,1980,1045429,696950,2,Arcadia Station,A,981,65,100,3.0,32.1,yes
+5775022043,24 W SAINT JOSEPH ST,Commercial,Stores,13916,0,1965,479710,257437,2,Arcadia Station,A,1144,65,100,3.0,31.9,yes
+5773017064,127 S 2ND AVE   NO A,Residential,Five or more apartments,17384,12,1988,1646552,1496502,2,Arcadia Station,A,1649,55,80,2.5,31.9,yes
+5773001022,500 N SANTA ANITA AVE,Commercial,Service Stations,17326,1,1961,674648,633768,2,Arcadia Station,A,1342,55,80,2.5,31.8,yes
+5773012001,7 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",13757,1,1967,2290966,2925813,2,Arcadia Station,A,969,65,100,3.0,31.6,yes
+5775021004,101 SANTA YNEZ DR,Residential,Single,17190,1,1950,927001,231739,2,Arcadia Station,A,1803,55,80,2.5,31.6,yes
+5775022026,,Commercial,Parking Lots (Commercial Use Properties),16873,0,1971,176715,11749,2,Arcadia Station,A,1466,55,80,2.5,31.0,yes
+5772012019,815 N 2ND AVE,Residential,Single,16777,1,1944,89750,136095,2,Arcadia Station,A,2348,55,80,2.5,30.8,yes
+5775028902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,16737,0,,0,0,2,Arcadia Station,A,2364,55,80,2.5,30.7,yes
+5779005001,306 CALIFORNIA ST,Residential,Three Units (Any Combination),16517,3,1953,1475079,848966,2,Arcadia Station,A,2567,55,80,2.5,30.3,yes
+5779004025,326 S 2ND AVE,Residential,Four Units (Any Combination),16452,4,1960,1425020,610783,2,Arcadia Station,A,2627,55,80,2.5,30.2,yes
+5773007034,225 N 2ND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13112,0,1981,1659910,1555626,2,Arcadia Station,A,820,65,100,3.0,30.1,yes
+5773010906,,Industrial,Industrial,13008,0,,0,0,2,Arcadia Station,A,1026,65,100,3.0,29.9,yes
+5773001023,15 E COLORADO BLVD,Residential,Five or more apartments,13031,9,1962,334548,780639,2,Arcadia Station,A,1292,65,100,3.0,29.9,yes
+5773018056,11 BONITA ST   A,Residential,Single,16251,8,2003,217526,439408,2,Arcadia Station,A,1559,55,80,2.5,29.8,yes
+5773020060,138 BONITA ST   A,Residential,Single,16212,10,1989,74164,222508,2,Arcadia Station,A,1738,55,80,2.5,29.8,yes
+5779002076,125 DIAMOND ST   E,Residential,Single,16222,8,2002,650947,303865,2,Arcadia Station,A,2281,55,80,2.5,29.8,yes
+8509008017,1066 MAYFLOWER AVE,Residential,Two Units,16126,2,1945,549544,127038,2,Monrovia Station,A,2433,55,80,2.5,29.6,yes
+5773010905,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,12911,0,,0,0,2,Arcadia Station,A,755,65,100,3.0,29.6,yes
+5779002039,157 DIAMOND ST   NO A,Residential,Single,16142,10,1990,83048,166113,2,Arcadia Station,A,2367,55,80,2.5,29.6,yes
+5773019032,52 BONITA ST,Residential,Five or more apartments,16045,10,1988,478238,1923352,2,Arcadia Station,A,1676,55,80,2.5,29.5,yes
+5773019056,11 CALIFORNIA ST   NO A,Residential,Single,16049,10,1989,427320,178878,2,Arcadia Station,A,1937,55,80,2.5,29.5,yes
+5775025031,41 W HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",16087,0,1957,1485691,530604,2,Arcadia Station,A,1483,55,80,2.5,29.5,yes
+8509011005,1010 ALTA VISTA AVE,Residential,Single,16016,1,1928,44975,152132,2,Monrovia Station,A,1812,55,80,2.5,29.4,yes
+5773018045,45 BONITA ST   NO A,Residential,Single,15989,5,2002,218628,443179,2,Arcadia Station,A,1461,55,80,2.5,29.4,yes
+5773017040,141 BONITA ST,Residential,Five or more apartments,16001,8,1978,2139394,2122416,2,Arcadia Station,A,1546,55,80,2.5,29.4,yes
+5773017072,145 BONITA ST   A,Residential,Single,16001,10,1988,434566,301110,2,Arcadia Station,A,1583,55,80,2.5,29.4,yes
+5773020039,129 CALIFORNIA ST   UNIT   1,Residential,Single,15999,8,1973,77127,158615,2,Arcadia Station,A,1900,55,80,2.5,29.4,yes
+5773020052,141 CALIFORNIA ST   UNIT A,Residential,Single,15998,8,2002,260221,274688,2,Arcadia Station,A,1940,55,80,2.5,29.4,yes
+5779002062,118 CALIFORNIA ST   NO     A,Residential,Single,15984,8,1992,194990,292492,2,Arcadia Station,A,2082,55,80,2.5,29.4,yes
+5779001055,36 DIAMOND ST   A,Residential,Single,15930,8,1992,69050,225519,2,Arcadia Station,A,2503,55,80,2.5,29.3,yes
+5779002085,150 CALIFORNIA ST   A,Residential,Single,15928,8,2001,586093,348173,2,Arcadia Station,A,2180,55,80,2.5,29.3,yes
+5779003039,150 DIAMOND ST   NO     A,Residential,Single,15942,8,1991,252975,231149,2,Arcadia Station,A,2553,55,80,2.5,29.3,yes
+5773018004,21 BONITA ST   APT 0003,Residential,Five or more apartments,15922,13,1939,105487,259277,2,Arcadia Station,A,1525,55,80,2.5,29.2,yes
+5779003036,136 DIAMOND ST,Residential,Five or more apartments,15912,10,1988,3433320,2601000,2,Arcadia Station,A,2511,55,80,2.5,29.2,yes
+5779003047,122 DIAMOND ST   A,Residential,Single,15893,8,1991,513292,253802,2,Arcadia Station,A,2489,55,80,2.5,29.2,yes
+5772006024,,Commercial,Parking Lots (Commercial Use Properties),15889,0,,129079,0,2,Arcadia Station,A,1954,55,80,2.5,29.2,yes
+5773012011,43 E HUNTINGTON DR,Commercial,Office Buildings,12688,0,1955,533754,440557,2,Arcadia Station,A,688,65,100,3.0,29.1,yes
+5773019046,21 CALIFORNIA ST   NO A,Residential,Single,15852,10,1988,145999,169056,2,Arcadia Station,A,1910,55,80,2.5,29.1,yes
+5773019067,45 CALIFORNIA ST   A,Residential,Single,15853,5,2000,655466,315242,2,Arcadia Station,A,1860,55,80,2.5,29.1,yes
+5773018034,12 ALTA ST,Recreational,"Clubs., Lodge Halls, Fraternal Organizations",15785,0,1965,87784,164026,2,Arcadia Station,A,1439,55,80,2.5,29.0,no (public or institutional use)
+5773001049,31 E COLORADO BLVD   NO     A,Residential,Single,12611,8,1986,49820,121256,2,Arcadia Station,A,1231,65,100,3.0,29.0,yes
+5773005032,26 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12590,0,1974,625803,455129,2,Arcadia Station,A,723,65,100,3.0,28.9,yes
+5773019036,31 CALIFORNIA ST   NO A,Residential,Single,15732,10,1988,100405,147417,2,Arcadia Station,A,1889,55,80,2.5,28.9,yes
+5773005028,,Industrial,Lumber Yards,12443,0,,295693,0,2,Arcadia Station,A,690,65,100,3.0,28.6,yes
+5775027026,513 N SANTA ANITA AVE,Residential,Five or more apartments,15506,10,1953,388315,722885,2,Arcadia Station,A,1578,55,80,2.5,28.5,yes
+5773018011,125 S 1ST AVE,Commercial,Store Combination,15394,6,1951,1658678,969952,2,Arcadia Station,A,1506,55,80,2.5,28.3,yes
+5775021038,401 ROLYN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15363,0,1980,1294000,855000,2,Arcadia Station,A,1544,55,80,2.5,28.2,yes
+5779004040,218 CALIFORNIA ST,Residential,Single,15353,4,1991,500316,366016,2,Arcadia Station,A,2408,55,80,2.5,28.2,yes
+5772013061,1001 WIGWAM AVE,Residential,Single,15225,1,1953,747847,186953,2,Arcadia Station,A,2622,55,80,2.5,28.0,yes
+5773017097,118 ALTA STREET   A,Residential,Single,12005,6,2020,611573,613738,2,Arcadia Station,A,1301,65,100,3.0,27.6,yes
+5779004026,324 S 2ND AVE,Residential,Four Units (Any Combination),15013,4,1960,1425020,610783,2,Arcadia Station,A,2569,55,80,2.5,27.6,yes
+5775021024,311 ROLYN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14952,0,1949,84492,119290,2,Arcadia Station,A,1378,55,80,2.5,27.5,yes
+5775023007,118 SAN MIGUEL DR,Residential,Single,14952,1,1948,956601,499820,2,Arcadia Station,A,1910,55,80,2.5,27.5,yes
+8509007002,1232 SHORT ST,Residential,Two Units,14915,2,1942,927426,266397,2,Monrovia Station,A,2323,55,80,2.5,27.4,yes
+5775021020,208 SAN MIGUEL DR,Residential,Single,14786,1,1950,1193186,298287,2,Arcadia Station,A,1475,55,80,2.5,27.2,yes
+8509011006,1012 ALTA VISTA AVE,Residential,Two Units,14572,2,1951,43471,42724,2,Monrovia Station,A,1868,55,80,2.5,26.8,yes
+5772022013,201 E HAVEN AVE,Residential,Single,14614,1,1940,1130577,282643,2,Arcadia Station,A,2074,55,80,2.5,26.8,yes
+5775015005,123 SANTA CRUZ RD,Residential,Single,14302,1,1948,942539,235628,2,Arcadia Station,A,2498,55,80,2.5,26.3,yes
+5775022042,311 N SANTA ANITA AVE,Commercial,Professional Buildings,11475,0,1988,2500000,1068000,2,Arcadia Station,A,1033,65,100,3.0,26.3,yes
+5779004027,320 S 2ND AVE,Residential,Four Units (Any Combination),14339,4,1960,1425020,610783,2,Arcadia Station,A,2514,55,80,2.5,26.3,yes
+5772012016,825 N 2ND AVE,Residential,Single,14297,1,1947,1021020,437580,2,Arcadia Station,A,2477,55,80,2.5,26.3,yes
+5779004028,314 S 2ND AVE,Residential,Four Units (Any Combination),14281,4,1954,1672767,716904,2,Arcadia Station,A,2460,55,80,2.5,26.2,yes
+8509007008,1114 MAYFLOWER AVE,Residential,Single,14202,1,1959,1104829,276261,2,Monrovia Station,A,2584,55,80,2.5,26.1,yes
+5779002001,324 S 1ST AVE,Recreational,"Clubs., Lodge Halls, Fraternal Organizations",14115,0,1931,87489,39976,2,Arcadia Station,A,2306,55,80,2.5,25.9,no (public or institutional use)
+5773007031,220 N 1ST AVE,Commercial,Commercial,11236,0,,2000000,0,2,Arcadia Station,A,202,65,100,3.0,25.8,yes
+5773005031,21 FLOWER ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,11188,1,1958,648560,434647,2,Arcadia Station,A,610,65,100,3.0,25.7,yes
+5775015006,129 SANTA CRUZ RD,Residential,Single,13904,1,1948,760359,347595,2,Arcadia Station,A,2543,55,80,2.5,25.5,yes
+5773007011,205 N 2ND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,11080,0,1946,2757060,104040,2,Arcadia Station,A,808,65,100,3.0,25.4,yes
+8509008003,934 MAYFLOWER AVE,Residential,Single,13787,1,2001,442938,660013,2,Monrovia Station,A,2114,55,80,2.5,25.3,yes
+5775021018,218 SAN MIGUEL DR,Residential,Single,13737,1,1950,1444828,361206,2,Arcadia Station,A,1477,55,80,2.5,25.2,yes
+5772026020,227 E COLORADO BLVD,Residential,Single,13731,1,1940,645705,161423,2,Arcadia Station,A,1732,55,80,2.5,25.2,yes
+5775023006,122 SAN MIGUEL DR,Residential,Single,13572,1,1948,54735,65297,2,Arcadia Station,A,1831,55,80,2.5,24.9,yes
+8509007018,1210 SHORT ST,Residential,Single,13496,1,1946,855807,93324,2,Monrovia Station,A,2483,55,80,2.5,24.8,yes
+5775021019,212 SAN MIGUEL DR,Residential,Single,13464,1,1950,540682,240613,2,Arcadia Station,A,1475,55,80,2.5,24.7,yes
+5775015003,111 SANTA CRUZ RD,Residential,Single,13410,1,2013,2150649,1509320,2,Arcadia Station,A,2394,55,80,2.5,24.6,yes
+8509007030,1259 MAGNOLIA CT,Residential,Single,13319,1,2006,1489655,732087,2,Monrovia Station,A,2459,55,80,2.5,24.5,yes
+5773020048,207 S 2ND AVE,Residential,Single,13317,2,1986,478297,204980,2,Arcadia Station,A,1890,55,80,2.5,24.5,yes
+5775028012,606 SAN LUIS REY RD,Residential,Single,13360,1,1951,606131,262973,2,Arcadia Station,A,2611,55,80,2.5,24.5,yes
+5772029058,306 N 4TH AVE,Residential,Single,13262,1,1979,607349,232576,2,Arcadia Station,A,2089,55,80,2.5,24.4,yes
+5773016020,119 S 3RD AVE,Residential,Four Units (Any Combination),13207,4,1954,358178,175881,2,Arcadia Station,A,1954,55,80,2.5,24.3,yes
+5773016036,212 BONITA ST,Residential,Five or more apartments,13217,8,1958,349546,1201390,2,Arcadia Station,A,1909,55,80,2.5,24.3,yes
+5775025047,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",10523,0,,714453,0,2,Arcadia Station,A,941,65,100,3.0,24.2,yes
+8509008001,922 MAYFLOWER AVE,Residential,Single,13111,1,1948,75735,113625,2,Monrovia Station,A,2053,55,80,2.5,24.1,yes
+8509008002,926 MAYFLOWER AVE,Residential,Single,13119,1,2014,1713039,1390160,2,Monrovia Station,A,2083,55,80,2.5,24.1,yes
+5775015004,117 SANTA CRUZ RD,Residential,Single,13150,1,2008,957356,1172717,2,Arcadia Station,A,2448,55,80,2.5,24.1,yes
+8509008030,931 ALTA VISTA AVE,Residential,Single,13047,1,2003,894517,616970,2,Monrovia Station,A,1905,55,80,2.5,24.0,yes
+5772029034,315 N 5TH AVE,Residential,Single,13041,1,1946,211768,112020,2,Arcadia Station,A,2279,55,80,2.5,24.0,yes
+5773016080,220 S 3RD AVE   UNIT A,Residential,Single,13085,4,1992,248073,211320,2,Arcadia Station,A,2414,55,80,2.5,24.0,yes
+8509008029,929 ALTA VISTA AVE,Residential,Single,13031,1,2003,1502374,442760,2,Monrovia Station,A,1873,55,80,2.5,23.9,yes
+8509008031,933 ALTA VISTA AVE,Residential,Single,13041,1,2003,690297,647663,2,Monrovia Station,A,1940,55,80,2.5,23.9,yes
+8509008032,935 ALTA VISTA AVE,Residential,Single,13040,1,2003,1298839,335197,2,Monrovia Station,A,1975,55,80,2.5,23.9,yes
+5773015051,430 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",13006,0,1991,1581616,2275988,2,Arcadia Station,A,2165,55,80,2.5,23.9,yes
+5773011923,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,7315,0,,0,0,2,Arcadia Station,A,112,85,140,4.0,23.5,yes
+5779005118,312 CALIFORNIA AVE   UNIT A,Residential,Single,12780,5,2020,760000,520000,2,Arcadia Station,A,2639,55,80,2.5,23.5,yes
+5775025032,19 W HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",10174,0,1944,2933636,606781,2,Arcadia Station,A,1294,65,100,3.0,23.4,yes
+5773017065,167 BONITA ST,Residential,Single,12677,3,1998,247845,324599,2,Arcadia Station,A,1734,55,80,2.5,23.3,yes
+5775023008,112 SAN MIGUEL DR,Residential,Single,12556,1,2015,1489641,1952490,2,Arcadia Station,A,2014,55,80,2.5,23.1,yes
+5775021010,326 SAN MIGUEL DR,Residential,Single,12528,1,1950,152137,196258,2,Arcadia Station,A,1594,55,80,2.5,23.0,yes
+5772012017,819 N 2ND AVE,Residential,Two Units,12498,2,1950,252337,162023,2,Arcadia Station,A,2428,55,80,2.5,23.0,yes
+8509003007,1111 EL NORTE AVE,Residential,Single,12466,1,1926,1286700,63300,2,Monrovia Station,A,2568,55,80,2.5,22.9,yes
+8509008004,940 MAYFLOWER AVE,Residential,Single,12440,1,1940,1188552,297138,2,Monrovia Station,A,2149,55,80,2.5,22.8,yes
+8509003008,1114 EL NORTE AVE,Residential,Single,12364,1,1966,42471,77236,2,Monrovia Station,A,2513,55,80,2.5,22.7,yes
+5775023001,150 SAN MIGUEL DR,Residential,Single,12375,1,2010,596819,656450,2,Arcadia Station,A,1525,55,80,2.5,22.7,yes
+5773007022,130 E SAINT JOSEPH ST,Residential,Four Units (Any Combination),9910,4,1953,816000,579360,2,Arcadia Station,A,429,65,100,3.0,22.7,yes
+5775015007,133 SANTA CRUZ RD,Residential,Single,12294,1,1948,113638,209111,2,Arcadia Station,A,2582,55,80,2.5,22.6,yes
+8509008016,1054 MAYFLOWER AVE,Residential,Single,12238,1,1949,61989,94849,2,Monrovia Station,A,2341,55,80,2.5,22.5,yes
+5775027005,531 CORNELL DR,Residential,Five or more apartments,12277,6,1957,928847,397159,2,Arcadia Station,A,2196,55,80,2.5,22.5,yes
+5775015009,143 SANTA CRUZ RD,Residential,Single,12159,1,1947,358158,110291,2,Arcadia Station,A,2639,55,80,2.5,22.3,yes
+5773015050,400 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",12137,1,1988,1506301,2167605,2,Arcadia Station,A,2054,55,80,2.5,22.3,yes
+5775025038,5 W HUNTINGTON DR,Commercial,Service Stations,9676,1,1992,2385547,524079,2,Arcadia Station,A,1153,65,100,3.0,22.2,yes
+5772029035,310 N 4TH AVE,Residential,Single,12112,1,1946,32474,75892,2,Arcadia Station,A,2128,55,80,2.5,22.2,yes
+5773011052,,Commercial,Parking Lots (Commercial Use Properties),9678,0,1978,1766527,0,2,Arcadia Station,A,332,65,100,3.0,22.2,yes
+8509011019,904 ALTA VISTA AVE,Residential,Single,12017,1,1932,675215,178658,2,Monrovia Station,A,1691,55,80,2.5,22.1,yes
+5775021005,414 SAN MIGUEL DR,Residential,Single,12056,1,1950,59737,201873,2,Arcadia Station,A,1739,55,80,2.5,22.1,yes
+5775021021,200 SAN MIGUEL DR,Residential,Single,12036,1,1950,1197601,299399,2,Arcadia Station,A,1479,55,80,2.5,22.1,yes
+5773017044,138 ALTA ST   NO A,Residential,Single,12008,8,1989,474675,207742,2,Arcadia Station,A,1368,55,80,2.5,22.1,yes
+8509008015,1050 MAYFLOWER AVE,Residential,Single,11918,1,1945,315298,242343,2,Monrovia Station,A,2306,55,80,2.5,21.9,yes
+5775015008,137 SANTA CRUZ RD,Residential,Single,11901,1,1948,894122,236461,2,Arcadia Station,A,2614,55,80,2.5,21.9,yes
+5773016047,225 CALIFORNIA ST   # A,Residential,Single,11947,4,1985,270014,142835,2,Arcadia Station,A,2261,55,80,2.5,21.9,yes
+5770007029,810 TINDALO RD,Residential,Single,11930,1,1947,319804,65548,2,Arcadia Station,A,2451,55,80,2.5,21.9,yes
+5775021012,316 SAN MIGUEL DR,Residential,Single,11881,1,1950,864747,216184,2,Arcadia Station,A,1550,55,80,2.5,21.8,yes
+5775028013,600 SAN LUIS REY RD,Residential,Single,11647,1,1951,381400,191147,2,Arcadia Station,A,2552,55,80,2.5,21.4,yes
+8509008021,1027 ALTA VISTA AVE,Residential,Single,11575,1,1952,228407,315628,2,Monrovia Station,A,2179,55,80,2.5,21.3,yes
+5773005021,20 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9296,0,1953,847680,562086,2,Arcadia Station,A,802,65,100,3.0,21.3,yes
+5772029041,412 N 4TH AVE,Residential,Single,11607,1,1946,35226,192378,2,Arcadia Station,A,2259,55,80,2.5,21.3,yes
+5775015002,107 SANTA CRUZ RD,Residential,Single,11539,1,1948,241364,284211,2,Arcadia Station,A,2337,55,80,2.5,21.2,yes
+5775023005,128 SAN MIGUEL DR,Residential,Single,11544,1,1948,53729,37727,2,Arcadia Station,A,1758,55,80,2.5,21.2,yes
+5779004005,230 CALIFORNIA ST,Residential,Single,11516,0,,1209355,437245,2,Arcadia Station,A,2488,55,80,2.5,21.2,yes
+5772029054,311 N 4TH AVE,Residential,Single,11494,1,1947,696349,179888,2,Arcadia Station,A,1913,55,80,2.5,21.1,yes
+5775021016,230 SAN MIGUEL DR,Residential,Single,11447,1,2015,1683722,1671814,2,Arcadia Station,A,1492,55,80,2.5,21.0,yes
+8509008022,1021 ALTA VISTA AVE,Residential,Single,11401,1,1947,39225,127017,2,Monrovia Station,A,2143,55,80,2.5,20.9,yes
+5775019002,202 SAN ANTONIO RD,Residential,Single,11363,1,1997,1262625,614309,2,Arcadia Station,A,2021,55,80,2.5,20.9,yes
+5775023002,144 SAN MIGUEL DR,Residential,Single,11362,1,1948,53233,50726,2,Arcadia Station,A,1581,55,80,2.5,20.9,yes
+5773009967,,Government,Government Parcel,11372,0,,0,0,2,Arcadia Station,A,1707,55,80,2.5,20.9,no (public or institutional use)
+8509008009,1007 ALTA VISTA AVE,Residential,Single,11346,2,1950,839100,525483,2,Monrovia Station,A,2040,55,80,2.5,20.8,yes
+8509008010,1011 ALTA VISTA AVE,Residential,Single,11345,1,1949,970542,389193,2,Monrovia Station,A,2073,55,80,2.5,20.8,yes
+8509008011,1015 ALTA VISTA AVE,Residential,Single,11346,1,1948,345878,60087,2,Monrovia Station,A,2107,55,80,2.5,20.8,yes
+5773005033,2 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9076,0,1948,389026,97240,2,Arcadia Station,A,914,65,100,3.0,20.8,yes
+5773005900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,9049,0,,0,0,2,Arcadia Station,A,874,65,100,3.0,20.8,yes
+5775021014,306 SAN MIGUEL DR,Residential,Single,11350,1,1950,973777,376907,2,Arcadia Station,A,1516,55,80,2.5,20.8,yes
+8509011002,908 ALTA VISTA AVE,Residential,Single,11251,1,1947,200273,82700,2,Monrovia Station,A,1749,55,80,2.5,20.7,yes
+5773011060,124 N 1ST AVE,Commercial,Office Buildings,6449,0,1992,537657,661802,2,Arcadia Station,A,153,85,140,4.0,20.7,yes
+5773016031,219 CALIFORNIA ST,Residential,Five or more apartments,11268,8,1958,1854854,2782282,2,Arcadia Station,A,2217,55,80,2.5,20.7,yes
+8509008013,1008 MAYFLOWER AVE,Residential,Single,11157,1,1952,1103240,145239,2,Monrovia Station,A,2211,55,80,2.5,20.5,yes
+8509008025,1012 MAYFLOWER AVE,Residential,Single,11159,1,1941,191173,145773,2,Monrovia Station,A,2241,55,80,2.5,20.5,yes
+8509008026,1018 MAYFLOWER AVE,Residential,Single,11166,1,1971,798745,295102,2,Monrovia Station,A,2273,55,80,2.5,20.5,yes
+5773005020,11 FLOWER ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8930,0,1965,472196,278196,2,Arcadia Station,A,738,65,100,3.0,20.5,yes
+8509003031,939 MAYFLOWER AVE,Residential,Single,11127,1,1935,304973,73063,2,Monrovia Station,A,2392,55,80,2.5,20.4,yes
+8509008008,1003 ALTA VISTA AVE,Residential,Single,11105,1,2001,1237084,458578,2,Monrovia Station,A,2008,55,80,2.5,20.4,yes
+5773003035,407 N 2ND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8886,0,1975,337941,418847,2,Arcadia Station,A,1140,65,100,3.0,20.4,yes
+8509007003,1226 SHORT ST,Residential,Single,11047,1,1977,973980,243493,2,Monrovia Station,A,2372,55,80,2.5,20.3,yes
+8509007004,1222 SHORT ST,Residential,Single,11052,1,1988,656799,375302,2,Monrovia Station,A,2408,55,80,2.5,20.3,yes
+8509007005,1218 SHORT ST,Residential,Single,11030,1,1941,381400,428593,2,Monrovia Station,A,2446,55,80,2.5,20.3,yes
+8509003012,935 MAYFLOWER AVE,Residential,Single,11021,1,1949,34980,78989,2,Monrovia Station,A,2368,55,80,2.5,20.2,yes
+8509008012,1004 MAYFLOWER AVE,Residential,Single,10998,1,2017,1321586,1158876,2,Monrovia Station,A,2181,55,80,2.5,20.2,yes
+5772029028,409 N 5TH AVE,Residential,Single,10976,1,1946,298218,94302,2,Arcadia Station,A,2399,55,80,2.5,20.2,yes
+5773009054,,Commercial,Commercial,10986,0,,358168,0,2,Arcadia Station,A,1752,55,80,2.5,20.2,yes
+5772003003,56 E FLORAL AVE,Residential,Single,10917,1,2015,1992329,1328217,2,Arcadia Station,A,2433,55,80,2.5,20.1,yes
+5773015942,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,10914,0,,0,0,2,Arcadia Station,A,1933,55,80,2.5,20.0,yes
+5775021008,400 SAN MIGUEL DR,Residential,Single,10853,1,1950,1299853,324960,2,Arcadia Station,A,1649,55,80,2.5,19.9,yes
+5775021015,300 SAN MIGUEL DR,Residential,Single,10811,1,1950,1265616,162384,2,Arcadia Station,A,1503,55,80,2.5,19.9,yes
+5772003026,908 N SANTA ANITA AVE   A,Residential,Single,10848,4,2014,543646,372736,2,Arcadia Station,A,2516,55,80,2.5,19.9,yes
+5772029014,315 JOYCE AVE,Residential,Single,10770,1,1947,361557,162858,2,Arcadia Station,A,1983,55,80,2.5,19.8,yes
+8509007028,1235 MAGNOLIA CT,Residential,Single,10735,1,2006,1512327,1071712,2,Monrovia Station,A,2600,55,80,2.5,19.7,yes
+5772011015,,Residential,Single,10724,0,,10,0,2,Arcadia Station,A,1882,55,80,2.5,19.7,yes
+5772029040,406 N 4TH AVE,Residential,Single,10654,1,1946,355136,118303,2,Arcadia Station,A,2232,55,80,2.5,19.6,yes
+5773004009,139 E SAINT JOSEPH ST,Residential,Four Units (Any Combination),8516,4,1959,326975,287041,2,Arcadia Station,A,619,65,100,3.0,19.6,yes
+8509008024,1035 ALTA VISTA AVE,Residential,Single,10614,1,1948,42471,210219,2,Monrovia Station,A,2216,55,80,2.5,19.5,yes
+5773006076,150 N SANTA ANITA AVE,Residential,Five or more apartments,8500,0,1961,1872720,2800000,2,Arcadia Station,A,525,65,100,3.0,19.5,yes
+5773011054,144 E SANTA CLARA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8493,0,1962,1353040,957952,2,Arcadia Station,A,618,65,100,3.0,19.5,yes
+5773013016,25 S 1ST AVE,Commercial,Stores,8514,0,1948,546409,345868,2,Arcadia Station,A,1104,65,100,3.0,19.5,yes
+5775021011,320 SAN MIGUEL DR,Residential,Single,10570,1,1950,615044,234178,2,Arcadia Station,A,1572,55,80,2.5,19.4,yes
+5775021013,312 SAN MIGUEL DR,Residential,Single,10586,1,1950,558278,213208,2,Arcadia Station,A,1532,55,80,2.5,19.4,yes
+5773011053,150 E SANTA CLARA ST,Commercial,Store Combination,8453,0,1987,1276642,1450730,2,Arcadia Station,A,667,65,100,3.0,19.4,yes
+5773006922,45 E SANTA CLARA ST,Government,Government Parcel,6017,0,,0,0,2,Arcadia Station,A,197,85,140,4.0,19.3,no (public or institutional use)
+5775016019,219 SAN LUIS REY RD,Residential,Single,10502,1,1946,369692,273610,2,Arcadia Station,A,2335,55,80,2.5,19.3,yes
+5772029009,316 E COLORADO BLVD,Residential,Single,10520,1,1952,943879,235969,2,Arcadia Station,A,2048,55,80,2.5,19.3,yes
+5772029055,210 JOYCE AVE,Residential,Single,10485,1,1970,833154,214926,2,Arcadia Station,A,1517,55,80,2.5,19.3,yes
+5773007028,,Commercial,Parking Lots (Commercial Use Properties),6016,0,1971,1100000,0,2,Arcadia Station,A,148,85,140,4.0,19.3,yes
+5773010031,153 E HUNTINGTON DR,Commercial,Commercial,8397,0,,197111,0,2,Arcadia Station,A,980,65,100,3.0,19.3,yes
+8509007029,1239 MAGNOLIA CT,Residential,Single,10442,1,2006,1263294,1213156,2,Monrovia Station,A,2547,55,80,2.5,19.2,yes
+5775025045,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",8344,0,,387611,0,2,Arcadia Station,A,1077,65,100,3.0,19.2,yes
+5772029013,321 JOYCE AVE,Residential,Single,10438,1,1951,390873,97705,2,Arcadia Station,A,2049,55,80,2.5,19.2,yes
+5773004802,157 E SAINT JOSEPH ST,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,8364,0,,0,0,2,Arcadia Station,A,837,65,100,3.0,19.2,yes
+5775021006,410 SAN MIGUEL DR,Residential,Single,10427,1,1950,637093,131752,2,Arcadia Station,A,1707,55,80,2.5,19.1,yes
+5775022003,15 W SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8310,0,1957,420197,627883,2,Arcadia Station,A,1159,65,100,3.0,19.1,yes
+5775023010,102 SAN MIGUEL DR,Residential,Single,10416,1,1953,105647,183836,2,Arcadia Station,A,2145,55,80,2.5,19.1,yes
+5775021009,330 SAN MIGUEL DR,Residential,Single,10353,1,1950,1332426,166974,2,Arcadia Station,A,1624,55,80,2.5,19.0,yes
+5775022901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,10346,0,,0,0,2,Arcadia Station,A,1516,55,80,2.5,19.0,yes
+5775023004,136 SAN MIGUEL DR,Residential,Single,10328,1,2001,510809,682591,2,Arcadia Station,A,1697,55,80,2.5,19.0,yes
+5773004011,145 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8261,1,1988,361183,402852,2,Arcadia Station,A,704,65,100,3.0,19.0,yes
+5773016161,200 S 3RD AVE   NO A,Residential,Single,10303,3,2004,345274,269680,2,Arcadia Station,A,2232,55,80,2.5,18.9,yes
+5772004011,41 E FOREST AVE,Residential,Single,10280,1,1937,1016234,254113,2,Arcadia Station,A,2314,55,80,2.5,18.9,yes
+5773013012,45 ALTA ST,Residential,Four Units (Any Combination),8172,4,,40468,54979,2,Arcadia Station,A,1074,65,100,3.0,18.8,yes
+5775021017,224 SAN MIGUEL DR,Residential,Single,10216,1,1950,978742,244679,2,Arcadia Station,A,1484,55,80,2.5,18.8,yes
+5773007023,126 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8185,1,1985,828060,552040,2,Arcadia Station,A,382,65,100,3.0,18.8,yes
+5772029037,322 N 4TH AVE,Residential,Single,10185,1,1945,975117,243720,2,Arcadia Station,A,2166,55,80,2.5,18.7,yes
+5773004001,308 N 1ST AVE,Commercial,Office Buildings,8125,0,1946,561816,62424,2,Arcadia Station,A,405,65,100,3.0,18.7,yes
+5773004004,119 E SAINT JOSEPH ST,Commercial,Office Buildings,8133,0,2000,1591812,848966,2,Arcadia Station,A,439,65,100,3.0,18.7,yes
+5773007025,118 E SAINT JOSEPH ST,Industrial,"Warehousing, Distribution, Storage",8132,0,2005,1285743,1096275,2,Arcadia Station,A,292,65,100,3.0,18.7,yes
+5773013036,37 ALTA ST   A,Residential,Single,8085,2,2000,769653,455873,2,Arcadia Station,A,1100,65,100,3.0,18.6,yes
+5773018064,42 ALTA ST   A,Residential,Single,8116,3,2003,624437,330196,2,Arcadia Station,A,1301,65,100,3.0,18.6,yes
+5775016020,215 SAN LUIS REY RD,Residential,Single,10155,1,1946,147907,254502,2,Arcadia Station,A,2310,55,80,2.5,18.6,yes
+5775016021,211 SAN LUIS REY RD,Residential,Single,10104,1,1946,815439,203853,2,Arcadia Station,A,2275,55,80,2.5,18.6,yes
+5772029017,305 JOYCE AVE,Residential,Single,10155,1,1961,242705,125963,2,Arcadia Station,A,1863,55,80,2.5,18.6,yes
+5772029039,400 N 4TH AVE,Residential,Single,10128,1,1945,654013,672162,2,Arcadia Station,A,2208,55,80,2.5,18.6,yes
+5772029059,305 N 5TH AVE,Residential,Single,10125,1,1979,401253,261909,2,Arcadia Station,A,2264,55,80,2.5,18.6,yes
+5773003034,407 N 2ND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8120,0,1987,319692,410212,2,Arcadia Station,A,1065,65,100,3.0,18.6,yes
+5773015939,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,10123,0,,0,0,2,Arcadia Station,A,1450,55,80,2.5,18.6,yes
+5770030008,30 W FOREST AVE,Residential,Single,10114,1,1952,643981,160992,2,Arcadia Station,A,2558,55,80,2.5,18.6,yes
+5772026021,219 E COLORADO BLVD,Residential,Single,10144,1,1951,742845,191017,2,Arcadia Station,A,1676,55,80,2.5,18.6,yes
+5773005004,45 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8040,0,1956,568707,393451,2,Arcadia Station,A,434,65,100,3.0,18.5,yes
+5773005025,33 FLOWER ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8043,0,1953,338814,255892,2,Arcadia Station,A,464,65,100,3.0,18.5,yes
+5773013011,41 ALTA ST,Residential,Four Units (Any Combination),8049,4,1962,969000,765000,2,Arcadia Station,A,1086,65,100,3.0,18.5,yes
+5772029046,316 JOYCE AVE,Residential,Single,10061,1,1947,346564,86627,2,Arcadia Station,A,1913,55,80,2.5,18.5,yes
+5773003012,143 LA PORTE ST,Residential,Three Units (Any Combination),8043,3,1947,275234,1610,2,Arcadia Station,A,934,65,100,3.0,18.5,yes
+5772022014,200 E FOREST AVE,Residential,Single,10083,1,1940,353656,51268,2,Arcadia Station,A,2191,55,80,2.5,18.5,yes
+5772026001,200 E NEWMAN AVE,Residential,Single,10048,1,2007,215380,498688,2,Arcadia Station,A,1636,55,80,2.5,18.5,yes
+5773013003,9 ALTA ST,Residential,Five or more apartments,8008,8,1953,68740,130256,2,Arcadia Station,A,1248,65,100,3.0,18.4,yes
+5773018068,36 ALTA STREET   A,Residential,Single,8036,3,2007,401926,442124,2,Arcadia Station,A,1312,65,100,3.0,18.4,yes
+5775021007,406 SAN MIGUEL DR,Residential,Single,10034,1,1950,204986,409789,2,Arcadia Station,A,1679,55,80,2.5,18.4,yes
+5775023003,138 SAN MIGUEL DR,Residential,Single,9998,1,1948,658975,164734,2,Arcadia Station,A,1641,55,80,2.5,18.4,yes
+5775023009,106 SAN MIGUEL DR,Residential,Single,10005,1,1948,662007,165492,2,Arcadia Station,A,2083,55,80,2.5,18.4,yes
+5772029007,302 E COLORADO BLVD,Residential,Single,9993,1,1951,753629,188401,2,Arcadia Station,A,1931,55,80,2.5,18.4,yes
+5772029033,321 N 5TH AVE,Residential,Single,9999,1,1946,263185,65782,2,Arcadia Station,A,2299,55,80,2.5,18.4,yes
+5773017029,126 ALTA ST,Residential,Four Units (Any Combination),8003,4,1972,40468,192783,2,Arcadia Station,A,1319,65,100,3.0,18.4,yes
+5773017032,100 S 1ST AVE   Z,Commercial,Parking Lots (Commercial Use Properties),8001,0,1957,413632,7371,2,Arcadia Station,A,1291,65,100,3.0,18.4,yes
+5773006029,100 N SANTA ANITA AVE,Commercial,"Restaurants, Cocktail Lounges",7979,0,1972,2009679,760991,2,Arcadia Station,A,795,65,100,3.0,18.3,yes
+5773013002,5 ALTA ST,Residential,Five or more apartments,7983,8,1953,68740,130256,2,Arcadia Station,A,1276,65,100,3.0,18.3,yes
+5773013009,33 ALTA ST,Residential,Five or more apartments,7963,5,1962,358446,358446,2,Arcadia Station,A,1116,65,100,3.0,18.3,yes
+5772029036,314 N 4TH AVE,Residential,Single,9948,1,1945,99899,363960,2,Arcadia Station,A,2148,55,80,2.5,18.3,yes
+5773003009,129 LA PORTE ST,Industrial,"Warehousing, Distribution, Storage",7974,0,1987,248911,392006,2,Arcadia Station,A,853,65,100,3.0,18.3,yes
+5773003015,153 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7954,1,1987,255706,190686,2,Arcadia Station,A,1029,65,100,3.0,18.3,yes
+5773004003,115 E SAINT JOSEPH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7967,0,1968,546742,437344,2,Arcadia Station,A,412,65,100,3.0,18.3,yes
+5773004005,125 E SAINT JOSEPH ST,Residential,Five or more apartments,7966,6,1948,918000,777750,2,Arcadia Station,A,470,65,100,3.0,18.3,yes
+5773007009,153 E SANTA CLARA ST,Commercial,Commercial,7973,0,,361183,0,2,Arcadia Station,A,709,65,100,3.0,18.3,yes
+5773016023,207 S 3RD AVE,Residential,Five or more apartments,9941,7,1957,1761605,1061208,2,Arcadia Station,A,2103,55,80,2.5,18.3,yes
+5772004012,45 E FOREST AVE,Residential,Single,9981,1,1998,347626,523845,2,Arcadia Station,A,2306,55,80,2.5,18.3,yes
+5773013013,51 ALTA ST   APT 000B,Residential,Four Units (Any Combination),7935,4,,40468,66734,2,Arcadia Station,A,1065,65,100,3.0,18.2,yes
+5775016009,140 SANTA CRUZ RD,Residential,Single,9922,1,1947,361557,193801,2,Arcadia Station,A,2425,55,80,2.5,18.2,yes
+5772029030,401 N 5TH AVE,Residential,Single,9901,1,1945,805907,201475,2,Arcadia Station,A,2354,55,80,2.5,18.2,yes
+5773004012,149 E SAINT JOSEPH ST,Industrial,"Warehousing, Distribution, Storage",7937,0,1987,381218,296837,2,Arcadia Station,A,748,65,100,3.0,18.2,yes
+5773004807,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,7912,0,,0,0,2,Arcadia Station,A,929,65,100,3.0,18.2,yes
+5773007024,122 E SAINT JOSEPH ST,Residential,Single,7916,1,1949,979200,244800,2,Arcadia Station,A,337,65,100,3.0,18.2,yes
+5773008907,,Government,Government Parcel,9886,0,,0,0,2,Arcadia Station,A,1614,55,80,2.5,18.2,no (public or institutional use)
+5772003018,44 E FLORAL AVE,Residential,Single,9888,1,1927,186448,233472,2,Arcadia Station,A,2440,55,80,2.5,18.2,yes
+5772026017,243 E COLORADO BLVD,Residential,Single,9902,1,1940,933198,137802,2,Arcadia Station,A,1907,55,80,2.5,18.2,yes
+5775015024,123 W HUNTINGTON DR,Commercial,Hotel & Motels,9832,173,1979,493733,65823,2,Arcadia Station,A,2304,55,80,2.5,18.1,yes
+5775016026,146 SANTA CRUZ RD,Residential,Single,9867,1,1947,340214,85036,2,Arcadia Station,A,2442,55,80,2.5,18.1,yes
+5772029051,235 N 5TH AVE,Residential,Single,9864,1,1976,142766,292032,2,Arcadia Station,A,2254,55,80,2.5,18.1,yes
+5773013001,16 S SANTA ANITA AVE,Residential,Three Units (Any Combination),7856,3,1958,179211,179211,2,Arcadia Station,A,1305,65,100,3.0,18.0,yes
+5773013014,55 ALTA ST,Commercial,Parking Lots (Commercial Use Properties),7846,0,1946,636724,10612,2,Arcadia Station,A,1059,65,100,3.0,18.0,yes
+5775016022,205 SAN LUIS REY RD,Residential,Single,9803,1,1947,404910,105600,2,Arcadia Station,A,2232,55,80,2.5,18.0,yes
+5772029038,328 N 4TH AVE,Residential,Single,9782,1,2017,1159134,960348,2,Arcadia Station,A,2187,55,80,2.5,18.0,yes
+5773003005,115 LA PORTE ST,Industrial,"Warehousing, Distribution, Storage",7842,0,1990,260937,382942,2,Arcadia Station,A,778,65,100,3.0,18.0,yes
+5773004008,133 E SAINT JOSEPH ST,Commercial,Office Buildings,7831,0,2008,710274,832798,2,Arcadia Station,A,580,65,100,3.0,18.0,yes
+5773004010,141 E SAINT JOSEPH ST,Industrial,"Warehousing, Distribution, Storage",7824,0,1986,698749,1299435,2,Arcadia Station,A,662,65,100,3.0,18.0,yes
+5773007008,141 E SANTA CLARA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7858,0,1947,2262870,1222470,2,Arcadia Station,A,659,65,100,3.0,18.0,yes
+5773014054,151 ALTA ST   A,Residential,Single,7856,2,2001,557579,401271,2,Arcadia Station,A,1257,65,100,3.0,18.0,yes
+5773005015,40 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7779,0,1968,195221,312371,2,Arcadia Station,A,641,65,100,3.0,17.9,yes
+5773005016,34 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7784,0,1951,195221,312371,2,Arcadia Station,A,669,65,100,3.0,17.9,yes
+5773013021,46 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",7783,0,1927,239846,418946,2,Arcadia Station,A,910,65,100,3.0,17.9,yes
+5773018017,54 ALTA ST,Commercial,Parking Lots (Commercial Use Properties),7792,0,1953,369316,7371,2,Arcadia Station,A,1278,65,100,3.0,17.9,yes
+5775015001,101 SANTA CRUZ RD,Residential,Single,9754,1,1946,394953,63819,2,Arcadia Station,A,2276,55,80,2.5,17.9,yes
+5772029021,217 JOYCE AVE,Residential,Single,9745,1,1951,346924,117706,2,Arcadia Station,A,1670,55,80,2.5,17.9,yes
+5772029029,405 N 5TH AVE,Residential,Single,9734,1,1946,531606,126086,2,Arcadia Station,A,2376,55,80,2.5,17.9,yes
+5772029032,325 N 5TH AVE,Residential,Single,9734,1,1946,367636,91896,2,Arcadia Station,A,2316,55,80,2.5,17.9,yes
+5773003013,149 LA PORTE ST   NO 22,Industrial,Parking Lots (Industrial Use Properties),7777,1,1986,593364,76541,2,Arcadia Station,A,965,65,100,3.0,17.9,yes
+5773005007,,Commercial,Parking Lots (Commercial Use Properties),7785,0,1956,531594,0,2,Arcadia Station,A,462,65,100,3.0,17.9,yes
+5773007010,157 E SANTA CLARA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7813,0,1956,65950,122511,2,Arcadia Station,A,759,65,100,3.0,17.9,yes
+5773010011,137 E HUNTINGTON DR,Commercial,Store Combination,7801,2,1926,955773,785100,2,Arcadia Station,A,839,65,100,3.0,17.9,yes
+5773010023,26 N 1ST AVE,Commercial,Stores,7803,0,1941,227458,176740,2,Arcadia Station,A,526,65,100,3.0,17.9,yes
+5773014005,125 ALTA ST,Commercial,Parking Lots (Commercial Use Properties),7794,0,1954,1061208,53060,2,Arcadia Station,A,1120,65,100,3.0,17.9,yes
+5773014013,157 ALTA ST,Residential,Two Units,7809,2,1905,288582,234467,2,Arcadia Station,A,1314,65,100,3.0,17.9,yes
+5772028013,136 E NEWMAN AVE,Residential,Single,9732,1,1960,20469,77995,2,Arcadia Station,A,1418,55,80,2.5,17.9,yes
+8509011015,1004 ALTA VISTA AVE,Residential,Two Units,9717,2,1925,602146,257510,2,Monrovia Station,A,1845,55,80,2.5,17.8,yes
+5773005014,44 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7774,0,1960,65950,79686,2,Arcadia Station,A,615,65,100,3.0,17.8,yes
+5775019014,223 SAN MIGUEL DR,Residential,Single,9678,1,1950,423810,177880,2,Arcadia Station,A,1717,55,80,2.5,17.8,yes
+5773004002,314 N 1ST AVE,Commercial,Stores,7750,0,1928,1000298,286682,2,Arcadia Station,A,467,65,100,3.0,17.8,yes
+5773004014,148 LA PORTE ST,Residential,Three Units (Any Combination),7753,3,1947,591667,147915,2,Arcadia Station,A,811,65,100,3.0,17.8,yes
+5773007013,215 N 2ND AVE,Commercial,Parking Lots (Commercial Use Properties),7740,0,1991,1935144,0,2,Arcadia Station,A,811,65,100,3.0,17.8,yes
+5773014001,30 S 1ST AVE,Commercial,Parking Lots (Commercial Use Properties),7767,0,1984,663255,318362,2,Arcadia Station,A,1056,65,100,3.0,17.8,yes
+5773014012,153 ALTA ST,Residential,Two Units,7735,2,1924,132580,170749,2,Arcadia Station,A,1285,65,100,3.0,17.8,yes
+5775028018,500 SAN LUIS REY RD,Residential,Single,9675,1,2018,910865,814232,2,Arcadia Station,A,2385,55,80,2.5,17.8,yes
+5772012032,906 WIGWAM AVE,Residential,Single,9691,1,1968,63909,152509,2,Arcadia Station,A,2584,55,80,2.5,17.8,yes
+5775016011,120 SANTA CRUZ RD,Residential,Single,9642,1,1947,590911,339769,2,Arcadia Station,A,2356,55,80,2.5,17.7,yes
+5775016012,112 SANTA CRUZ RD,Residential,Single,9649,1,1947,585001,146243,2,Arcadia Station,A,2322,55,80,2.5,17.7,yes
+5773003014,149 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7707,0,1968,593364,114828,2,Arcadia Station,A,997,65,100,3.0,17.7,yes
+5773004013,150 LA PORTE ST,Residential,Two Units,7704,2,1950,766646,209077,2,Arcadia Station,A,850,65,100,3.0,17.7,yes
+5773004018,132 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7709,0,1988,331491,497246,2,Arcadia Station,A,675,65,100,3.0,17.7,yes
+5773007004,113 E SANTA CLARA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7708,0,1947,423180,387397,2,Arcadia Station,A,209,65,100,3.0,17.7,yes
+5773016041,201 CALIFORNIA ST,Residential,Single,9634,3,1980,91025,197219,2,Arcadia Station,A,2208,55,80,2.5,17.7,yes
+5775027006,520 CORNELL DR,Residential,Four Units (Any Combination),9645,5,1957,1164696,291173,2,Arcadia Station,A,1968,55,80,2.5,17.7,yes
+5775028019,501 SAN LUIS REY RD,Residential,Single,9662,1,1951,414358,103583,2,Arcadia Station,A,2577,55,80,2.5,17.7,yes
+5773005011,54 LA PORTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7686,0,1948,46978,102495,2,Arcadia Station,A,558,65,100,3.0,17.6,yes
+5772029031,329 N 5TH AVE,Residential,Single,9608,1,1946,574984,143740,2,Arcadia Station,A,2334,55,80,2.5,17.6,yes
+5773004030,114 1/2 LA PORTE ST,Residential,Single,7679,1,1946,783335,22308,2,Arcadia Station,A,577,65,100,3.0,17.6,yes
+5773014016,21 S 2ND AVE,Residential,Three Units (Any Combination),9563,3,1954,984917,110090,2,Arcadia Station,A,1344,55,80,2.5,17.6,yes
+8509003023,1117 BUNGALOW PL,Residential,Single,9523,1,1956,34980,66378,2,Monrovia Station,A,2550,55,80,2.5,17.5,yes
+5772029016,309 JOYCE AVE,Residential,Single,9548,1,1954,420136,105023,2,Arcadia Station,A,1925,55,80,2.5,17.5,yes
+5772006032,705 N 1ST AVE,Residential,Single,9523,2,1991,583636,333401,2,Arcadia Station,A,1801,55,80,2.5,17.5,yes
+5772026024,201 E COLORADO BLVD,Residential,Single,9506,2,1951,659134,325000,2,Arcadia Station,A,1542,55,80,2.5,17.5,yes
+5773013023,38 E HUNTINGTON DR,Commercial,Stores,7592,0,1947,1530000,693600,2,Arcadia Station,A,940,65,100,3.0,17.4,yes
+5775019003,206 SAN ANTONIO RD,Residential,Single,9466,1,1942,52728,89498,2,Arcadia Station,A,1963,55,80,2.5,17.4,yes
+5775019019,123 SAN MIGUEL DR,Residential,Single,9489,1,1948,1024412,256102,2,Arcadia Station,A,1884,55,80,2.5,17.4,yes
+5772029008,310 E COLORADO BLVD,Residential,Single,9463,1,1978,295019,102436,2,Arcadia Station,A,1991,55,80,2.5,17.4,yes
+5772029010,320 E COLORADO BLVD,Residential,Single,9496,1,1952,800237,200052,2,Arcadia Station,A,2112,55,80,2.5,17.4,yes
+5773002017,411 N 1ST AVE,Residential,Two Units,7561,2,1940,42474,37219,2,Arcadia Station,A,853,65,100,3.0,17.4,yes
+5773003023,124 E COLORADO BLVD,Residential,Three Units (Any Combination),7561,3,1979,825248,550161,2,Arcadia Station,A,978,65,100,3.0,17.4,yes
+5772023024,304 E FOREST AVE,Residential,Single,9473,1,1940,460899,183409,2,Arcadia Station,A,2606,55,80,2.5,17.4,yes
+5772025002,306 E HAVEN AVE,Residential,Single,9453,1,2010,1358034,1034885,2,Arcadia Station,A,2379,55,80,2.5,17.4,yes
+5773002006,23 LA PORTE ST,Residential,Five or more apartments,7528,7,1959,2916882,972293,2,Arcadia Station,A,934,65,100,3.0,17.3,yes
+5773002011,43 LA PORTE ST,Residential,Four Units (Any Combination),7516,4,1952,149950,222145,2,Arcadia Station,A,812,65,100,3.0,17.3,yes
+5773002012,45 LA PORTE ST,Commercial,Office Buildings,7530,0,1990,591897,686598,2,Arcadia Station,A,795,65,100,3.0,17.3,yes
+5773002013,51 LA PORTE ST,Residential,Five or more apartments,7553,7,1960,127153,299607,2,Arcadia Station,A,780,65,100,3.0,17.3,yes
+5773013024,32 E HUNTINGTON DR,Commercial,Stores,7517,0,1923,59981,75990,2,Arcadia Station,A,959,65,100,3.0,17.3,yes
+5775019011,201 SAN MIGUEL DR,Residential,Single,9446,1,2017,1555410,1036559,2,Arcadia Station,A,1733,55,80,2.5,17.3,yes
+5772029001,224 E COLORADO BLVD,Residential,Single,9417,1,1951,151226,350383,2,Arcadia Station,A,1656,55,80,2.5,17.3,yes
+5772029044,212 E COLORADO BLVD,Residential,Single,9395,1,1951,382349,171379,2,Arcadia Station,A,1499,55,80,2.5,17.3,yes
+5773004808,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,7516,0,,0,0,2,Arcadia Station,A,889,65,100,3.0,17.3,yes
+5773005008,323 N 1ST AVE,Commercial,Stores,7533,0,1923,429053,576160,2,Arcadia Station,A,538,65,100,3.0,17.3,yes
+5773013017,21 S 1ST AVE,Commercial,Stores,7533,0,1938,290709,290709,2,Arcadia Station,A,1051,65,100,3.0,17.3,yes
+5773002004,15 LA PORTE ST,Commercial,Parking Lots (Commercial Use Properties),7500,0,1986,243077,13534,2,Arcadia Station,A,996,65,100,3.0,17.2,yes
+5773002005,19 LA PORTE ST,Industrial,"Warehousing, Distribution, Storage",7514,0,1986,243077,783485,2,Arcadia Station,A,964,65,100,3.0,17.2,yes
+5773002009,39 LA PORTE ST,Residential,Five or more apartments,7488,7,1960,590911,546591,2,Arcadia Station,A,854,65,100,3.0,17.2,yes
+5773002010,41 LA PORTE ST,Residential,Four Units (Any Combination),7502,4,1953,650182,433453,2,Arcadia Station,A,832,65,100,3.0,17.2,yes
+5773013028,16 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",7512,0,1950,1775188,1174438,2,Arcadia Station,A,1051,65,100,3.0,17.2,yes
+5773013029,14 E HUNTINGTON DR,Commercial,"Shopping Centers (Neighborhood, community)",7472,0,1988,580291,696349,2,Arcadia Station,A,1079,65,100,3.0,17.2,yes
+5775022028,420 ROLYN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9350,0,1963,992588,363696,2,Arcadia Station,A,1665,55,80,2.5,17.2,yes
+5772029047,322 JOYCE AVE,Residential,Single,9341,1,1947,208456,52098,2,Arcadia Station,A,1980,55,80,2.5,17.2,yes
+5773003020,128 E COLORADO BLVD,Residential,Five or more apartments,7497,8,,1267843,845228,2,Arcadia Station,A,1014,65,100,3.0,17.2,yes
+5773010014,145 E HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",7507,0,1923,236145,420024,2,Arcadia Station,A,907,65,100,3.0,17.2,yes
+5772024018,231 E NEWMAN AVE,Residential,Single,9344,1,2013,1281134,1779785,2,Arcadia Station,A,2023,55,80,2.5,17.2,yes
+5772025006,326 E HAVEN AVE,Residential,Single,9366,1,1941,807568,201880,2,Arcadia Station,A,2555,55,80,2.5,17.2,yes
+5773013027,20 E HUNTINGTON DR,Commercial,Professional Buildings,7438,0,1969,512466,448405,2,Arcadia Station,A,1025,65,100,3.0,17.1,yes
+5773005009,325 N 1ST AVE,Commercial,Store Combination,7445,0,1923,429053,281948,2,Arcadia Station,A,591,65,100,3.0,17.1,yes
+5775027023,605 N SANTA ANITA AVE,Residential,Four Units (Any Combination),9322,4,1953,43735,88744,2,Arcadia Station,A,1809,55,80,2.5,17.1,yes
+5772024025,201 E NEWMAN AVE,Residential,Single,9299,1,1941,625848,579286,2,Arcadia Station,A,1796,55,80,2.5,17.1,yes
+8509004027,1015 MAYFLOWER AVE,Residential,Two Units,9251,2,1926,57653,104539,2,Monrovia Station,A,2479,55,80,2.5,17.0,yes
+5773002025,30 E COLORADO BLVD,Residential,Two Units,7395,2,1938,235455,491848,2,Arcadia Station,A,1029,65,100,3.0,17.0,yes
+5773002029,12 E COLORADO BLVD   APT 000C,Residential,Five or more apartments,7395,6,1952,795834,530554,2,Arcadia Station,A,1131,65,100,3.0,17.0,yes
+5773002056,18 E COLORADO BLVD   A,Residential,Single,7395,2,2005,468055,361409,2,Arcadia Station,A,1103,65,100,3.0,17.0,yes
+5773003024,122 E COLORADO BLVD,Residential,Five or more apartments,7409,5,,832320,728280,2,Arcadia Station,A,963,65,100,3.0,17.0,yes
+5773003025,116 E COLORADO BLVD,Residential,Two Units,7397,2,1928,37219,39976,2,Arcadia Station,A,951,65,100,3.0,17.0,yes
+5773004015,142 LA PORTE ST,Residential,Single,7425,1,1924,856800,212160,2,Arcadia Station,A,776,65,100,3.0,17.0,yes
+5773010015,149 E HUNTINGTON DR,Commercial,Stores,7394,0,1924,936105,278431,2,Arcadia Station,A,943,65,100,3.0,17.0,yes
+5775027024,601 N SANTA ANITA AVE,Residential,Four Units (Any Combination),9255,4,1953,495129,212183,2,Arcadia Station,A,1764,55,80,2.5,17.0,yes
+5775027025,523 N SANTA ANITA AVE,Residential,Four Units (Any Combination),9247,4,1953,947424,405104,2,Arcadia Station,A,1659,55,80,2.5,17.0,yes
+5775028014,522 SAN LUIS REY RD,Residential,Single,9275,1,1951,312763,208506,2,Arcadia Station,A,2516,55,80,2.5,17.0,yes
+8509004028,1017 MAYFLOWER AVE,Residential,Single,9211,1,1958,955234,329338,2,Monrovia Station,A,2511,55,80,2.5,16.9,yes
+5773013020,52 E HUNTINGTON DR,Commercial,Stores,7372,0,1927,1785000,1173000,2,Arcadia Station,A,900,65,100,3.0,16.9,yes
+5773013026,26 E HUNTINGTON DR,Commercial,Store Combination,7364,0,1949,452044,369167,2,Arcadia Station,A,1001,65,100,3.0,16.9,yes
+5772028004,142 E HAVEN AVE,Residential,Single,9193,1,1960,867364,216839,2,Arcadia Station,A,1649,55,80,2.5,16.9,yes
+5773002021,48 E COLORADO BLVD,Residential,Three Units (Any Combination),7334,3,1923,816000,561000,2,Arcadia Station,A,959,65,100,3.0,16.8,yes
+5773002022,42 E COLORADO BLVD,Residential,Three Units (Any Combination),7334,3,1939,918000,587520,2,Arcadia Station,A,974,65,100,3.0,16.8,yes
+5773002023,36 E COLORADO BLVD,Residential,Two Units,7334,2,1940,595680,408000,2,Arcadia Station,A,990,65,100,3.0,16.8,yes
+5773002024,34 E COLORADO BLVD   APT 000A,Residential,Four Units (Any Combination),7334,4,1948,131420,211313,2,Arcadia Station,A,1009,65,100,3.0,16.8,yes
+5775019020,135 SAN MIGUEL DR,Residential,Single,9142,1,2018,1124628,1583401,2,Arcadia Station,A,1830,55,80,2.5,16.8,yes
+5775022029,414 ROLYN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9132,0,1963,1013155,282513,2,Arcadia Station,A,1510,55,80,2.5,16.8,yes
+5773010004,16 N 1ST AVE,Commercial,Store Combination,7322,0,1949,95880,163275,2,Arcadia Station,A,654,65,100,3.0,16.8,yes
+5773013022,40 E HUNTINGTON DR,Commercial,Stores,7295,0,1924,252051,173666,2,Arcadia Station,A,924,65,100,3.0,16.7,yes
+5773013025,30 E HUNTINGTON DR,Commercial,Stores,7254,3,1946,803865,535905,2,Arcadia Station,A,979,65,100,3.0,16.7,yes
+5772029019,301 JOYCE AVE,Residential,Single,9119,1,1949,669309,557895,2,Arcadia Station,A,1756,55,80,2.5,16.7,yes
+5775027022,606 WINDSOR RD   APT 000A,Residential,Five or more apartments,9095,6,1959,406712,477448,2,Arcadia Station,A,1908,55,80,2.5,16.7,yes
+5772025001,300 E HAVEN AVE,Residential,Single,9093,1,2018,682008,767585,2,Arcadia Station,A,2332,55,80,2.5,16.7,yes
+5773002059,400 N SANTA ANITA AVE,Commercial,Office Buildings,7248,0,1985,1274918,594549,2,Arcadia Station,A,1030,65,100,3.0,16.6,yes
+5773005001,300 N SANTA ANITA AVE,Industrial,Lumber Yards,7251,0,1942,459984,111501,2,Arcadia Station,A,786,65,100,3.0,16.6,yes
+5773012003,15 E HUNTINGTON DR,Commercial,Stores,7222,0,1948,1515404,472750,2,Arcadia Station,A,897,65,100,3.0,16.6,yes
+5775016023,201 SAN LUIS REY RD,Residential,Single,9055,1,1945,506743,472687,2,Arcadia Station,A,2191,55,80,2.5,16.6,yes
+5773003004,412 N 1ST AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",7245,0,1974,330903,333857,2,Arcadia Station,A,856,65,100,3.0,16.6,yes
+5779004046,311 S 3RD AVE,Residential,Single,9052,2,1999,520020,780030,2,Arcadia Station,A,2571,55,80,2.5,16.6,yes
+8509007019,1106 MAYFLOWER AVE,Residential,Single,8973,1,1999,1145145,711783,2,Monrovia Station,A,2552,55,80,2.5,16.5,yes
+5773006077,150 N SANTA ANITA AVE,Residential,Five or more apartments,7197,0,1959,1664640,2200000,2,Arcadia Station,A,485,65,100,3.0,16.5,yes
+5772029003,238 E COLORADO BLVD,Residential,Single,8961,1,1950,390132,51746,2,Arcadia Station,A,1724,55,80,2.5,16.5,yes
+5772029053,306 JOYCE AVE,Residential,Single,8958,1,1947,786103,196524,2,Arcadia Station,A,1741,55,80,2.5,16.5,yes
+5773013015,31 S 1ST AVE,Commercial,Stores,7193,0,1949,456257,252032,2,Arcadia Station,A,1163,65,100,3.0,16.5,yes
+5770030009,34 W FOREST AVE,Residential,Single,8960,1,1942,806280,276921,2,Arcadia Station,A,2596,55,80,2.5,16.5,yes
+5775028015,516 SAN LUIS REY RD,Residential,Single,9011,1,1951,416612,72302,2,Arcadia Station,A,2482,55,80,2.5,16.5,yes
+5775028016,512 SAN LUIS REY RD,Residential,Single,9010,1,1951,409791,102519,2,Arcadia Station,A,2450,55,80,2.5,16.5,yes
+5775028017,506 SAN LUIS REY RD,Residential,Single,9009,1,1951,1100329,275077,2,Arcadia Station,A,2418,55,80,2.5,16.5,yes
+5775028020,507 SAN LUIS REY RD,Residential,Single,9007,1,1951,541681,42089,2,Arcadia Station,A,2601,55,80,2.5,16.5,yes
+5772014015,907 N 2ND AVE,Residential,Two Units,9010,4,1943,570745,183643,2,Arcadia Station,A,2609,55,80,2.5,16.5,yes
+5772014016,903 N 2ND AVE,Residential,Single,9000,1,1941,66547,58373,2,Arcadia Station,A,2556,55,80,2.5,16.5,yes
+5772024017,235 E NEWMAN AVE,Residential,Single,8976,1,1989,858151,543822,2,Arcadia Station,A,2066,55,80,2.5,16.5,yes
+5775027020,16 W NEWMAN AVE,Residential,Four Units (Any Combination),8954,4,1953,1020000,816000,2,Arcadia Station,A,1765,55,80,2.5,16.4,yes
+5775027021,15 W NEWMAN AVE,Residential,Four Units (Any Combination),8947,4,1957,1020000,816000,2,Arcadia Station,A,1859,55,80,2.5,16.4,yes
+5775028021,513 SAN LUIS REY RD,Residential,Single,8926,1,1951,1426262,356565,2,Arcadia Station,A,2630,55,80,2.5,16.4,yes
+5772022015,206 E FOREST AVE,Residential,Single,8944,1,1998,1348530,812116,2,Arcadia Station,A,2228,55,80,2.5,16.4,yes
+8509003024,1009 MAYFLOWER AVE,Residential,Single,8896,1,1958,194828,292151,2,Monrovia Station,A,2418,55,80,2.5,16.3,yes
+5775020012,311 SAN MIGUEL DR,Residential,Single,8863,1,1950,1195004,298750,2,Arcadia Station,A,1757,55,80,2.5,16.3,yes
+5772029048,326 JOYCE AVE,Residential,Single,8897,1,1947,703385,279987,2,Arcadia Station,A,2042,55,80,2.5,16.3,yes
+5772007035,818 N 1ST AVE,Residential,Single,8854,1,1941,168866,249891,2,Arcadia Station,A,2301,55,80,2.5,16.3,yes
+5772007074,166 COUNTRY OAKS CIR,Residential,Single,8854,1,1997,223768,674776,2,Arcadia Station,A,1830,55,80,2.5,16.3,yes
+5772027006,330 E NEWMAN AVE,Residential,Single,8888,1,1940,496362,185278,2,Arcadia Station,A,2419,55,80,2.5,16.3,yes
+5772027010,348 E NEWMAN AVE,Residential,Single,8887,1,1941,762342,324278,2,Arcadia Station,A,2603,55,80,2.5,16.3,yes
+5775016024,103 SAN RAFAEL RD,Residential,Single,8821,1,1949,944475,236649,2,Arcadia Station,A,2204,55,80,2.5,16.2,yes
+5775020018,405 SAN MIGUEL DR,Residential,Single,8812,1,1950,57985,75293,2,Arcadia Station,A,1882,55,80,2.5,16.2,yes
+5772029002,230 E COLORADO BLVD,Residential,Single,8810,1,1951,361376,240967,2,Arcadia Station,A,1674,55,80,2.5,16.2,yes
+5772029018,303 JOYCE AVE,Residential,Single,8838,0,2003,1448400,780300,2,Arcadia Station,A,1811,55,80,2.5,16.2,yes
+5773018016,101 S 1ST AVE,Commercial,"Restaurants, Cocktail Lounges",7056,0,1953,324996,885897,2,Arcadia Station,A,1272,65,100,3.0,16.2,yes
+5775019004,210 SAN ANTONIO RD,Residential,Single,8764,1,2011,1320782,1287876,2,Arcadia Station,A,1906,55,80,2.5,16.1,yes
+5775020014,319 SAN MIGUEL DR,Residential,Single,8758,1,1950,193906,178984,2,Arcadia Station,A,1791,55,80,2.5,16.1,yes
+5775023012,103 W HUNTINGTON DR,Commercial,Office Buildings,8779,0,1957,641193,750615,2,Arcadia Station,A,2215,55,80,2.5,16.1,yes
+5772029005,246 E COLORADO BLVD,Residential,Single,8754,1,1949,716576,179135,2,Arcadia Station,A,1828,55,80,2.5,16.1,yes
+5779002016,325 S 2ND AVE,Residential,Two Units,8766,2,1941,597745,256735,2,Arcadia Station,A,2494,55,80,2.5,16.1,yes
+5772026022,213 E COLORADO BLVD,Residential,Single,8782,1,1951,1103443,581753,2,Arcadia Station,A,1629,55,80,2.5,16.1,yes
+5772026023,207 E COLORADO BLVD,Residential,Single,8789,1,1951,39225,89529,2,Arcadia Station,A,1583,55,80,2.5,16.1,yes
+8509004001,1118 BUNGALOW PL,Residential,Single,8726,1,1956,1120635,280158,2,Monrovia Station,A,2622,55,80,2.5,16.0,yes
+5773006069,,Commercial,"Restaurants, Cocktail Lounges",6957,0,,633920,0,2,Arcadia Station,A,236,65,100,3.0,16.0,yes
+5773012004,19 E HUNTINGTON DR,Commercial,Stores,6953,0,1949,63488,75487,2,Arcadia Station,A,864,65,100,3.0,16.0,yes
+5773012009,33 E HUNTINGTON DR,Commercial,Office Buildings,6954,0,1958,521266,288181,2,Arcadia Station,A,747,65,100,3.0,16.0,yes
+5773012010,37 E HUNTINGTON DR,Commercial,Office Buildings,6963,0,1936,1338620,1896380,2,Arcadia Station,A,723,65,100,3.0,16.0,yes
+5775019016,301 SAN MIGUEL DR,Residential,Single,8717,1,1950,57982,53624,2,Arcadia Station,A,1732,55,80,2.5,16.0,yes
+5775025049,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6977,0,,478471,0,2,Arcadia Station,A,963,65,100,3.0,16.0,yes
+5772029004,242 E COLORADO BLVD,Residential,Single,8689,1,1948,311385,98569,2,Arcadia Station,A,1777,55,80,2.5,16.0,yes
+5772029006,250 E COLORADO BLVD,Residential,Single,8724,1,1949,151454,92180,2,Arcadia Station,A,1880,55,80,2.5,16.0,yes
+5773016182,128 S SECOND AVE,Residential,Single,8700,2,2011,128971,395036,2,Arcadia Station,A,1877,55,80,2.5,16.0,yes
+5773020019,219 S 2ND AVE,Residential,Four Units (Any Combination),8735,4,1981,186162,517749,2,Arcadia Station,A,2030,55,80,2.5,16.0,yes
+5772026015,301 E COLORADO BLVD,Residential,Single,8688,1,1941,335109,83767,2,Arcadia Station,A,2011,55,80,2.5,16.0,yes
+8509003025,1011 MAYFLOWER AVE,Residential,Single,8642,1,1967,909242,246141,2,Monrovia Station,A,2449,55,80,2.5,15.9,yes
+5775016001,300 SANTA CRUZ RD,Residential,Single,8645,1,1947,71832,268687,2,Arcadia Station,A,2501,55,80,2.5,15.9,yes
+5775016006,208 SANTA CRUZ RD,Residential,Single,8644,1,1947,57233,33977,2,Arcadia Station,A,2480,55,80,2.5,15.9,yes
+5775016010,130 SANTA CRUZ RD,Residential,Single,8637,1,1947,55483,59656,2,Arcadia Station,A,2390,55,80,2.5,15.9,yes
+5775017005,406 SANTA CRUZ RD,Residential,Single,8654,1,1947,1493118,406442,2,Arcadia Station,A,2600,55,80,2.5,15.9,yes
+5775017008,320 SANTA CRUZ RD,Residential,Single,8649,1,1999,420761,696213,2,Arcadia Station,A,2548,55,80,2.5,15.9,yes
+5775021034,,Industrial,Industrial,8657,0,,53229,0,2,Arcadia Station,A,1703,55,80,2.5,15.9,yes
+5772029011,326 E COLORADO BLVD,Residential,Single,8636,1,1949,38479,135445,2,Arcadia Station,A,2170,55,80,2.5,15.9,yes
+5773001009,54 E NEWMAN AVE,Residential,Single,6932,1,1953,287098,143539,2,Arcadia Station,A,1283,65,100,3.0,15.9,yes
+5773001011,42 E NEWMAN AVE,Residential,Single,6936,1,1922,192345,81975,2,Arcadia Station,A,1310,65,100,3.0,15.9,yes
+5772012031,902 WIGWAM AVE,Residential,Single,8644,1,1968,359846,244903,2,Arcadia Station,A,2535,55,80,2.5,15.9,yes
+5773012008,29 E HUNTINGTON DR,Commercial,Professional Buildings,6875,0,1932,355829,444731,2,Arcadia Station,A,773,65,100,3.0,15.8,yes
+5775016003,222 SANTA CRUZ RD,Residential,Single,8595,1,1947,788923,197222,2,Arcadia Station,A,2488,55,80,2.5,15.8,yes
+5775017007,326 SANTA CRUZ RD,Residential,Single,8581,1,1947,937260,331186,2,Arcadia Station,A,2565,55,80,2.5,15.8,yes
+5775017009,316 SANTA CRUZ RD,Residential,Single,8595,1,1947,503157,125703,2,Arcadia Station,A,2534,55,80,2.5,15.8,yes
+5775017011,306 SANTA CRUZ RD,Residential,Single,8595,1,2015,565715,1320003,2,Arcadia Station,A,2511,55,80,2.5,15.8,yes
+5772029052,229 N 5TH AVE,Residential,Single,8583,1,1947,706611,110406,2,Arcadia Station,A,2253,55,80,2.5,15.8,yes
+5773003003,408 N 1ST AVE,Residential,Single,6881,1,1921,504852,126500,2,Arcadia Station,A,805,65,100,3.0,15.8,yes
+5773003017,140 E COLORADO BLVD,Residential,Three Units (Any Combination),6882,3,1955,720212,480138,2,Arcadia Station,A,1058,65,100,3.0,15.8,yes
+5773003022,126 E COLORADO BLVD,Residential,Five or more apartments,6889,5,1949,612681,612681,2,Arcadia Station,A,995,65,100,3.0,15.8,yes
+5773010024,50 N 1ST AVE,Commercial,Professional Buildings,6872,0,1939,211313,456399,2,Arcadia Station,A,476,65,100,3.0,15.8,yes
+5773012007,25 E HUNTINGTON DR,Commercial,Office Buildings,6833,0,1947,391919,435815,2,Arcadia Station,A,801,65,100,3.0,15.7,yes
+5775017004,412 SANTA CRUZ RD,Residential,Single,8574,1,1947,122627,295200,2,Arcadia Station,A,2621,55,80,2.5,15.7,yes
+5775019021,143 SAN MIGUEL DR,Residential,Single,8554,1,1948,418049,104501,2,Arcadia Station,A,1786,55,80,2.5,15.7,yes
+5773005010,331 N 1ST AVE,Commercial,Store Combination,6845,0,1958,870854,267946,2,Arcadia Station,A,644,65,100,3.0,15.7,yes
+5779001018,409 S 1ST AVE,Commercial,Professional Buildings,8556,1,2009,847493,901186,2,Arcadia Station,A,2579,55,80,2.5,15.7,yes
+5773012902,,Government,Government Parcel,6782,0,,0,0,2,Arcadia Station,A,468,65,100,3.0,15.6,no (public or institutional use)
+5775020017,401 SAN MIGUEL DR,Residential,Single,8503,1,1950,850437,212606,2,Arcadia Station,A,1856,55,80,2.5,15.6,yes
+5773003016,161 LA PORTE ST,Residential,Two Units,6801,2,1949,339279,111776,2,Arcadia Station,A,1103,65,100,3.0,15.6,yes
+5773003026,418 N 1ST AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6776,0,1966,301360,376702,2,Arcadia Station,A,931,65,100,3.0,15.6,yes
+5773003029,400 N 1ST AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6800,0,1962,405331,269711,2,Arcadia Station,A,756,65,100,3.0,15.6,yes
+5773010022,22 N 1ST AVE,Commercial,Stores,6803,0,1923,235143,205947,2,Arcadia Station,A,583,65,100,3.0,15.6,yes
+5773016143,208 S 3RD AVE   A,Residential,Single,8501,2,2002,409938,296185,2,Arcadia Station,A,2268,55,80,2.5,15.6,yes
+5772024020,223 E NEWMAN AVE,Residential,Single,8485,1,1940,85284,184752,2,Arcadia Station,A,1950,55,80,2.5,15.6,yes
+5772026018,239 E COLORADO BLVD,Residential,Single,8490,1,1940,656860,164211,2,Arcadia Station,A,1857,55,80,2.5,15.6,yes
+8509011016,1006 ALTA VISTA AVE,Residential,Single,8454,1,1960,599659,223306,2,Monrovia Station,A,1883,55,80,2.5,15.5,yes
+5773009079,7 N 5TH AVE,Commercial,Office Buildings,8433,0,1972,257695,216034,2,Arcadia Station,A,2362,55,80,2.5,15.5,yes
+5779004007,319 S 3RD AVE   #A,Residential,Two Units,8436,2,1952,602391,416160,2,Arcadia Station,A,2619,55,80,2.5,15.5,yes
+5772024019,227 E NEWMAN AVE,Residential,Single,8457,1,1941,361629,90397,2,Arcadia Station,A,1986,55,80,2.5,15.5,yes
+5772027023,311 E COLORADO BLVD,Residential,Single,8418,1,1940,844804,211201,2,Arcadia Station,A,2110,55,80,2.5,15.5,yes
+5773012002,11 E HUNTINGTON DR,Commercial,Office Buildings,6694,1,1954,1485691,742845,2,Arcadia Station,A,934,65,100,3.0,15.4,yes
+5779001019,405 S 1ST AVE,Residential,Two Units,8396,0,1925,1096551,0,2,Arcadia Station,A,2525,55,80,2.5,15.4,yes
+5773001010,46 E NEWMAN AVE,Residential,Single,6688,1,1921,797362,199340,2,Arcadia Station,A,1299,65,100,3.0,15.4,yes
+5773001036,50 E NEWMAN AVE,Residential,Single,6693,1,1925,26218,21214,2,Arcadia Station,A,1290,65,100,3.0,15.4,yes
+5775027010,604 CORNELL DR,Residential,Three Units (Any Combination),8363,3,1953,508746,372779,2,Arcadia Station,A,2158,55,80,2.5,15.4,yes
+5772027008,340 E NEWMAN AVE,Residential,Single,8388,1,1941,256666,339276,2,Arcadia Station,A,2514,55,80,2.5,15.4,yes
+5772028003,141 E HAVEN AVE,Residential,Single,8387,1,1960,113727,170601,2,Arcadia Station,A,1759,55,80,2.5,15.4,yes
+5775020019,110 SANTA YNEZ DR,Residential,Single,8334,1,1950,1071000,459000,2,Arcadia Station,A,1911,55,80,2.5,15.3,yes
+5773010003,8 N 1ST AVE,Commercial,Stores,6685,0,1930,58315,178942,2,Arcadia Station,A,709,65,100,3.0,15.3,yes
+5772024021,219 E NEWMAN AVE,Residential,Single,8306,1,1941,528094,131953,2,Arcadia Station,A,1916,55,80,2.5,15.3,yes
+5773019023,14 BONITA ST,Residential,Five or more apartments,8291,6,1953,46792,143152,2,Arcadia Station,A,1782,55,80,2.5,15.2,yes
+5775021001,115 SANTA YNEZ DR,Residential,Single,8286,1,1950,380451,218762,2,Arcadia Station,A,2029,55,80,2.5,15.2,yes
+5773015945,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,8286,0,,0,0,2,Arcadia Station,A,2248,55,80,2.5,15.2,yes
+5773020023,154 BONITA ST,Residential,Single,8252,1,1920,258473,74436,2,Arcadia Station,A,1823,55,80,2.5,15.2,yes
+5775027009,600 CORNELL DR   UNIT   B,Residential,Four Units (Any Combination),8250,4,1955,256397,335974,2,Arcadia Station,A,2119,55,80,2.5,15.2,yes
+5772022012,209 E HAVEN AVE,Residential,Single,8273,1,1940,77773,183726,2,Arcadia Station,A,2113,55,80,2.5,15.2,yes
+5772024016,239 E NEWMAN AVE,Residential,Single,8277,1,2001,710108,479066,2,Arcadia Station,A,2110,55,80,2.5,15.2,yes
+5775019018,115 SAN MIGUEL DR,Residential,Single,8209,1,1948,332344,105082,2,Arcadia Station,A,1969,55,80,2.5,15.1,yes
+5775019022,149 SAN MIGUEL DR,Residential,Single,8230,1,1948,126930,188888,2,Arcadia Station,A,1758,55,80,2.5,15.1,yes
+5775020013,315 SAN MIGUEL DR,Residential,Single,8218,1,1950,994953,248735,2,Arcadia Station,A,1774,55,80,2.5,15.1,yes
+5773014026,144 E HUNTINGTON DR,Commercial,Stores,6580,0,1946,948189,635844,2,Arcadia Station,A,1064,65,100,3.0,15.1,yes
+5773020025,148 BONITA ST,Residential,Three Units (Any Combination),8213,3,,40468,21220,2,Arcadia Station,A,1786,55,80,2.5,15.1,yes
+5772007095,,Residential,Single,8200,0,,18,0,2,Arcadia Station,A,2001,55,80,2.5,15.1,yes
+5772012012,807 N 2ND AVE,Residential,Single,8209,1,1948,251462,62853,2,Arcadia Station,A,2296,55,80,2.5,15.1,yes
+5772024015,247 E NEWMAN AVE,Residential,Single,8232,1,1941,1099139,471058,2,Arcadia Station,A,2152,55,80,2.5,15.1,yes
+8509008018,1213 SHORT ST,Residential,Single,8184,1,2008,95564,846719,2,Monrovia Station,A,2379,55,80,2.5,15.0,yes
+5773018028,112 S SANTA ANITA AVE,Residential,Five or more apartments,8177,5,1945,811518,348908,2,Arcadia Station,A,1533,55,80,2.5,15.0,yes
+5773019015,46 BONITA ST,Residential,Five or more apartments,8164,5,1979,509300,357114,2,Arcadia Station,A,1686,55,80,2.5,15.0,yes
+5775016018,223 SAN LUIS REY RD,Residential,Single,8151,1,1947,53233,49278,2,Arcadia Station,A,2349,55,80,2.5,15.0,yes
+5775019005,212 SAN ANTONIO RD,Residential,Single,8166,1,1997,374586,545606,2,Arcadia Station,A,1876,55,80,2.5,15.0,yes
+5775019012,209 SAN MIGUEL DR,Residential,Single,8174,0,2006,1219201,522510,2,Arcadia Station,A,1720,55,80,2.5,15.0,yes
+5772029045,310 JOYCE AVE,Residential,Single,8170,1,1947,257548,114438,2,Arcadia Station,A,1863,55,80,2.5,15.0,yes
+5773004803,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,6544,0,,0,0,2,Arcadia Station,A,883,65,100,3.0,15.0,yes
+5779002021,158 CALIFORNIA ST,Residential,Two Units,8150,2,1928,1683000,0,2,Arcadia Station,A,2214,55,80,2.5,15.0,yes
+5779002024,148 CALIFORNIA ST,Residential,Four Units (Any Combination),8179,4,1965,118318,490275,2,Arcadia Station,A,2165,55,80,2.5,15.0,yes
+5773001024,21 E COLORADO BLVD,Residential,Five or more apartments,6512,6,1941,879558,585976,2,Arcadia Station,A,1270,65,100,3.0,15.0,yes
+5772020014,247 E FOREST AVE,Residential,Single,8176,1,1940,839100,209774,2,Arcadia Station,A,2626,55,80,2.5,15.0,yes
+5772026002,208 E NEWMAN AVE,Residential,Single,8162,1,1941,730465,414997,2,Arcadia Station,A,1686,55,80,2.5,15.0,yes
+8509008023,1221 SHORT ST,Residential,Single,8134,1,1960,427571,291161,2,Monrovia Station,A,2279,55,80,2.5,14.9,yes
+5773018006,37 BONITA ST,Residential,Four Units (Any Combination),8102,4,,40468,66487,2,Arcadia Station,A,1486,55,80,2.5,14.9,yes
+5773018022,34 ALTA ST,Residential,Five or more apartments,8118,6,1953,117226,349067,2,Arcadia Station,A,1325,55,80,2.5,14.9,yes
+5773018027,16 ALTA ST   APT 0001,Residential,Four Units (Any Combination),8094,4,1969,1050600,1020000,2,Arcadia Station,A,1416,55,80,2.5,14.9,yes
+5773018033,33 BONITA ST,Residential,Four Units (Any Combination),8096,4,1969,1424263,949507,2,Arcadia Station,A,1498,55,80,2.5,14.9,yes
+5773019017,38 BONITA ST,Residential,Five or more apartments,8086,5,1985,882136,1324147,2,Arcadia Station,A,1702,55,80,2.5,14.9,yes
+5773019018,34 BONITA ST,Residential,Five or more apartments,8127,5,1985,882136,1324147,2,Arcadia Station,A,1712,55,80,2.5,14.9,yes
+5775019013,217 SAN MIGUEL DR,Residential,Single,8120,1,1950,878716,254784,2,Arcadia Station,A,1717,55,80,2.5,14.9,yes
+5775020016,329 SAN MIGUEL DR,Residential,Single,8101,1,2011,1290227,1440940,2,Arcadia Station,A,1833,55,80,2.5,14.9,yes
+5775021003,107 SANTA YNEZ DR,Residential,Single,8088,1,1950,171945,223128,2,Arcadia Station,A,1942,55,80,2.5,14.9,yes
+5772029012,405 N 4TH AVE,Residential,Single,8107,1,1952,303811,208998,2,Arcadia Station,A,2114,55,80,2.5,14.9,yes
+5773011040,112 N 1ST AVE,Commercial,Office Buildings,6482,0,1989,330440,92206,2,Arcadia Station,A,231,65,100,3.0,14.9,yes
+5773018013,111 S 1ST AVE,Commercial,Stores,8131,0,1953,1400000,600000,2,Arcadia Station,A,1376,55,80,2.5,14.9,yes
+5773020036,200 S 1ST AVE,Commercial,Stores,8103,0,1952,52978,66731,2,Arcadia Station,A,1671,55,80,2.5,14.9,yes
+5779002025,142 CALIFORNIA ST   #D,Residential,Four Units (Any Combination),8094,4,1974,325728,355044,2,Arcadia Station,A,2151,55,80,2.5,14.9,yes
+5779002112,,Residential,Single,8128,3,2017,362143,320690,2,Arcadia Station,A,2137,55,80,2.5,14.9,yes
+5773001027,33 E COLORADO BLVD,Residential,Single,6489,0,,1071000,0,2,Arcadia Station,A,1214,65,100,3.0,14.9,yes
+5773019073,41 CALIFORNIA ST   A,Residential,Single,8086,3,2010,577263,250197,2,Arcadia Station,A,1872,55,80,2.5,14.8,yes
+5773004025,330 N 1ST AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6462,0,1924,45980,38724,2,Arcadia Station,A,647,65,100,3.0,14.8,yes
+5773020029,130 BONITA ST,Residential,Single,8085,1,1926,93716,34630,2,Arcadia Station,A,1724,55,80,2.5,14.8,yes
+5773020031,124 BONITA ST,Residential,Four Units (Any Combination),8046,4,1962,1457385,364345,2,Arcadia Station,A,1702,55,80,2.5,14.8,yes
+5779002006,123 DIAMOND ST,Residential,Three Units (Any Combination),8056,3,1989,469141,727173,2,Arcadia Station,A,2273,55,80,2.5,14.8,yes
+5779002010,139 DIAMOND ST,Residential,Four Units (Any Combination),8045,4,1963,1396337,930890,2,Arcadia Station,A,2312,55,80,2.5,14.8,yes
+5779002011,141 DIAMOND ST,Residential,Four Units (Any Combination),8075,4,1980,384235,322756,2,Arcadia Station,A,2324,55,80,2.5,14.8,yes
+5779002013,149 DIAMOND ST,Residential,Five or more apartments,8039,7,1960,307387,614785,2,Arcadia Station,A,2351,55,80,2.5,14.8,yes
+5779002027,134 CALIFORNIA ST,Residential,Three Units (Any Combination),8078,3,1929,284360,121853,2,Arcadia Station,A,2125,55,80,2.5,14.8,yes
+5779002028,130 CALIFORNIA ST,Residential,Two Units,8074,2,1927,40468,25971,2,Arcadia Station,A,2114,55,80,2.5,14.8,yes
+5779002029,126 CALIFORNIA ST,Residential,Three Units (Any Combination),8068,3,1987,161738,453367,2,Arcadia Station,A,2105,55,80,2.5,14.8,yes
+5779002074,113 DIAMOND ST,Residential,Three Units (Any Combination),8059,3,1988,1298917,865945,2,Arcadia Station,A,2260,55,80,2.5,14.8,yes
+5773001028,39 E COLORADO BLVD,Residential,Single,6436,1,1921,41308,28329,2,Arcadia Station,A,1198,65,100,3.0,14.8,yes
+5773001029,41 E COLORADO BLVD,Residential,Single,6464,1,1940,535905,133969,2,Arcadia Station,A,1184,65,100,3.0,14.8,yes
+5772012020,917 WIGWAM AVE,Residential,Single,8073,2,1951,1270920,544680,2,Arcadia Station,A,2601,55,80,2.5,14.8,yes
+5772012026,805 WIGWAM AVE,Residential,Single,8084,1,1967,48727,112673,2,Arcadia Station,A,2182,55,80,2.5,14.8,yes
+5772024012,246 E HAVEN AVE,Residential,Single,8040,1,2005,1186113,657700,2,Arcadia Station,A,2254,55,80,2.5,14.8,yes
+5772024013,250 E HAVEN AVE,Residential,Single,8061,1,1940,111497,160608,2,Arcadia Station,A,2292,55,80,2.5,14.8,yes
+5772025007,330 E HAVEN AVE,Residential,Single,8037,1,1989,423864,658349,2,Arcadia Station,A,2609,55,80,2.5,14.8,yes
+5772027005,328 E NEWMAN AVE,Residential,Single,8070,1,1941,510506,165853,2,Arcadia Station,A,2373,55,80,2.5,14.8,yes
+5773001034,61 E COLORADO BLVD,Residential,Single,6467,1,1932,32972,21214,2,Arcadia Station,A,1147,65,100,3.0,14.8,yes
+5773018007,41 BONITA ST,Residential,Four Units (Any Combination),8027,4,1955,178234,44591,2,Arcadia Station,A,1476,55,80,2.5,14.7,yes
+5773018052,53 BONITA ST   B,Residential,Single,7997,2,2002,727477,365559,2,Arcadia Station,A,1456,55,80,2.5,14.7,yes
+5773018071,20 ALTA ST   A,Residential,Single,7994,3,2017,442612,659937,2,Arcadia Station,A,1395,55,80,2.5,14.7,yes
+5773019016,42 BONITA ST,Residential,Four Units (Any Combination),8004,4,1980,936967,402488,2,Arcadia Station,A,1693,55,80,2.5,14.7,yes
+5773019020,28 BONITA ST,Residential,Five or more apartments,8008,6,1940,1357369,699249,2,Arcadia Station,A,1736,55,80,2.5,14.7,yes
+5773019021,22 BONITA ST,Residential,Five or more apartments,8007,6,1953,709292,1063942,2,Arcadia Station,A,1750,55,80,2.5,14.7,yes
+5773019022,18 BONITA ST,Residential,Five or more apartments,8008,6,1953,709292,1063942,2,Arcadia Station,A,1765,55,80,2.5,14.7,yes
+5773019077,33 CALIFORNIA ST   A,Residential,Single,8005,4,2015,819234,204807,2,Arcadia Station,A,1880,55,80,2.5,14.7,yes
+5775016013,106 SANTA CRUZ RD,Residential,Single,8012,1,1947,210960,281719,2,Arcadia Station,A,2288,55,80,2.5,14.7,yes
+5775019001,104 SAN RAFAEL RD,Residential,Single,8002,1,1942,1120459,379983,2,Arcadia Station,A,2096,55,80,2.5,14.7,yes
+5779001034,24 DIAMOND ST   APT 000A,Residential,Single,7993,3,1979,47016,153624,2,Arcadia Station,A,2529,55,80,2.5,14.7,yes
+5772029042,200 E COLORADO BLVD,Residential,Single,8010,1,1952,627810,151540,2,Arcadia Station,A,1429,55,80,2.5,14.7,yes
+5773017005,113 BONITA ST,Residential,Single,8000,1,1931,40468,20218,2,Arcadia Station,A,1468,55,80,2.5,14.7,yes
+5773017006,119 BONITA ST,Residential,Four Units (Any Combination),8000,4,1969,400347,495777,2,Arcadia Station,A,1477,55,80,2.5,14.7,yes
+5773017017,155 BONITA ST,Residential,Three Units (Any Combination),8001,3,1946,40468,49480,2,Arcadia Station,A,1626,55,80,2.5,14.7,yes
+5773017023,152 ALTA ST,Residential,Four Units (Any Combination),8006,4,1957,167882,329936,2,Arcadia Station,A,1467,55,80,2.5,14.7,yes
+5773017024,150 ALTA ST   APT 000A,Residential,Four Units (Any Combination),8005,4,1958,40468,87746,2,Arcadia Station,A,1443,55,80,2.5,14.7,yes
+5773017027,134 ALTA ST,Residential,Three Units (Any Combination),8003,3,1988,851154,567434,2,Arcadia Station,A,1350,55,80,2.5,14.7,yes
+5773017037,142 ALTA ST,Residential,Four Units (Any Combination),8005,4,1975,325728,366445,2,Arcadia Station,A,1398,55,80,2.5,14.7,yes
+5773017038,144 ALTA ST,Residential,Four Units (Any Combination),8005,4,1975,281127,655994,2,Arcadia Station,A,1420,55,80,2.5,14.7,yes
+5773017069,158 ALTA ST   A,Residential,Single,8008,3,1998,165299,328232,2,Arcadia Station,A,1493,55,80,2.5,14.7,yes
+5773017083,133 BONITA ST   A,Residential,Single,8002,3,2006,471465,273306,2,Arcadia Station,A,1514,55,80,2.5,14.7,yes
+5773017086,130 ALTA ST   A,Residential,Single,8005,3,2015,875364,375156,2,Arcadia Station,A,1334,55,80,2.5,14.7,yes
+5773017094,121 BONITA ST   A,Residential,Single,8002,3,2020,683976,453223,2,Arcadia Station,A,1488,55,80,2.5,14.7,yes
+5773019010,225 S 1ST AVE,Commercial,Office Buildings,7989,1,1979,1461282,811824,2,Arcadia Station,A,1906,55,80,2.5,14.7,yes
+5773020006,117 CALIFORNIA ST,Residential,Four Units (Any Combination),8000,4,1977,52845,212129,2,Arcadia Station,A,1871,55,80,2.5,14.7,yes
+5773020007,121 CALIFORNIA ST,Residential,Four Units (Any Combination),8000,4,1980,653306,426529,2,Arcadia Station,A,1879,55,80,2.5,14.7,yes
+5773020011,137 CALIFORNIA ST,Residential,Four Units (Any Combination),8001,4,2012,983932,699854,2,Arcadia Station,A,1926,55,80,2.5,14.7,yes
+5773020014,147 CALIFORNIA ST,Residential,Four Units (Any Combination),8000,4,1973,40468,193530,2,Arcadia Station,A,1973,55,80,2.5,14.7,yes
+5773020015,155 CALIFORNIA ST,Residential,Five or more apartments,8000,6,1962,1127432,482738,2,Arcadia Station,A,1991,55,80,2.5,14.7,yes
+5773020016,159 CALIFORNIA ST,Residential,Five or more apartments,8000,5,1937,1082432,800998,2,Arcadia Station,A,2010,55,80,2.5,14.7,yes
+5773020021,162 BONITA ST,Residential,Four Units (Any Combination),8006,4,1957,1006919,671280,2,Arcadia Station,A,1867,55,80,2.5,14.7,yes
+5773020076,125 CALIFORNIA ST   A,Residential,Single,8000,3,2022,1170960,501840,2,Arcadia Station,A,1889,55,80,2.5,14.7,yes
+5779002072,145 DIAMOND ST   A,Residential,Single,8010,2,2001,261275,338124,2,Arcadia Station,A,2337,55,80,2.5,14.7,yes
+5779003022,154 DIAMOND ST   NO B,Residential,Three Units (Any Combination),8011,3,1988,431601,684947,2,Arcadia Station,A,2580,55,80,2.5,14.7,yes
+5779003026,140 DIAMOND ST,Residential,Three Units (Any Combination),8004,3,1987,332596,479710,2,Arcadia Station,A,2530,55,80,2.5,14.7,yes
+5773018050,24 ALTA ST   A,Residential,Single,7956,2,2002,233400,443179,2,Arcadia Station,A,1375,55,80,2.5,14.6,yes
+5775019006,218 SAN ANTONIO RD,Residential,Single,7957,1,1942,184168,238857,2,Arcadia Station,A,1849,55,80,2.5,14.6,yes
+5775019015,231 SAN MIGUEL DR,Residential,Single,7972,1,1950,308555,203766,2,Arcadia Station,A,1723,55,80,2.5,14.6,yes
+5779001022,50 DIAMOND ST,Residential,Four Units (Any Combination),7965,4,1966,241156,964714,2,Arcadia Station,A,2481,55,80,2.5,14.6,yes
+5779001023,46 DIAMOND ST,Residential,Three Units (Any Combination),7958,3,1992,526650,526650,2,Arcadia Station,A,2485,55,80,2.5,14.6,yes
+5779001029,18 DIAMOND ST,Residential,Three Units (Any Combination),7952,3,1991,101415,551928,2,Arcadia Station,A,2540,55,80,2.5,14.6,yes
+5779001040,28 DIAMOND ST   A,Residential,Single,7958,2,1987,107361,429513,2,Arcadia Station,A,2520,55,80,2.5,14.6,yes
+5779001089,38 DIAMOND ST   A,Residential,Single,7965,3,2005,181314,233601,2,Arcadia Station,A,2496,55,80,2.5,14.6,yes
+5779001097,42 DIAMOND ST   A,Residential,Single,7958,3,2007,666879,241102,2,Arcadia Station,A,2490,55,80,2.5,14.6,yes
+5773018012,115 S 1ST AVE,Commercial,Stores,7942,0,,1209777,806518,2,Arcadia Station,A,1451,55,80,2.5,14.6,yes
+5773019027,53 CALIFORNIA ST   NO 1,Residential,Single,7966,4,1978,34913,139731,2,Arcadia Station,A,1856,55,80,2.5,14.6,yes
+5773020022,158 BONITA ST,Residential,Four Units (Any Combination),7926,4,1952,405822,250161,2,Arcadia Station,A,1845,55,80,2.5,14.6,yes
+5773020026,144 BONITA ST,Residential,Two Units,7929,2,1976,209462,287822,2,Arcadia Station,A,1769,55,80,2.5,14.6,yes
+5773020030,126 BONITA ST,Residential,Four Units (Any Combination),7925,4,1924,544927,552115,2,Arcadia Station,A,1713,55,80,2.5,14.6,yes
+5773020074,116 BONITA ST,Residential,Single,7967,3,2021,1325399,1131619,2,Arcadia Station,A,1685,55,80,2.5,14.6,yes
+5779001021,54 DIAMOND ST,Residential,Five or more apartments,7972,5,1950,975733,666283,2,Arcadia Station,A,2478,55,80,2.5,14.6,yes
+5779002009,135 DIAMOND ST   APT 0003,Residential,Four Units (Any Combination),7966,4,1966,1838560,459663,2,Arcadia Station,A,2301,55,80,2.5,14.6,yes
+5779002070,119 DIAMOND ST   NO B,Residential,Single,7942,2,2000,838884,460033,2,Arcadia Station,A,2266,55,80,2.5,14.6,yes
+5779003021,158 DIAMOND ST,Residential,Three Units (Any Combination),7972,3,1987,1205804,401926,2,Arcadia Station,A,2595,55,80,2.5,14.6,yes
+5779003025,142 DIAMOND ST,Residential,Three Units (Any Combination),7927,3,1991,319804,508495,2,Arcadia Station,A,2541,55,80,2.5,14.6,yes
+5779003032,116 DIAMOND ST,Residential,Single,7971,1,1962,43850,97128,2,Arcadia Station,A,2484,55,80,2.5,14.6,yes
+5779003091,126 DIAMOND ST,Residential,Three Units (Any Combination),7953,3,2020,454621,688425,2,Arcadia Station,A,2503,55,80,2.5,14.6,yes
+5773001040,33 E NEWMAN AVE,Residential,Single,7930,1,1979,817130,85957,2,Arcadia Station,A,1498,55,80,2.5,14.6,yes
+5772027009,344 E NEWMAN AVE,Residential,Single,7951,1,1941,265345,191806,2,Arcadia Station,A,2560,55,80,2.5,14.6,yes
+8509003010,925 MAYFLOWER AVE,Residential,Single,7880,1,1938,1092420,468180,2,Monrovia Station,A,2320,55,80,2.5,14.5,yes
+8509007020,1110 MAYFLOWER AVE,Residential,Single,7874,1,1946,763119,190775,2,Monrovia Station,A,2604,55,80,2.5,14.5,yes
+5773018024,26 ALTA ST,Residential,Single,7916,1,1920,800000,800000,2,Arcadia Station,A,1357,55,80,2.5,14.5,yes
+5775016025,200 SANTA CRUZ RD,Residential,Single,7913,1,1947,1098328,274577,2,Arcadia Station,A,2461,55,80,2.5,14.5,yes
+5775020015,325 SAN MIGUEL DR,Residential,Single,7887,1,1950,982847,245710,2,Arcadia Station,A,1812,55,80,2.5,14.5,yes
+5773003019,136 E COLORADO BLVD   UNIT A,Residential,Three Units (Any Combination),6317,3,1955,710889,312784,2,Arcadia Station,A,1044,65,100,3.0,14.5,yes
+5779002030,122 CALIFORNIA ST,Residential,Three Units (Any Combination),7902,3,1926,937844,401926,2,Arcadia Station,A,2096,55,80,2.5,14.5,yes
+5772022009,223 E HAVEN AVE,Residential,Single,7913,1,1940,917325,229329,2,Arcadia Station,A,2192,55,80,2.5,14.5,yes
+5772026019,235 E COLORADO BLVD,Residential,Single,7906,1,1941,190369,167521,2,Arcadia Station,A,1810,55,80,2.5,14.5,yes
+8509003011,931 MAYFLOWER AVE,Residential,Single,7867,1,1952,30221,144540,2,Monrovia Station,A,2343,55,80,2.5,14.4,yes
+5775018003,417 SAN ANTONIO RD,Residential,Single,7816,1,1942,621491,333827,2,Arcadia Station,A,2230,55,80,2.5,14.4,yes
+5775018004,411 SAN ANTONIO RD,Residential,Single,7820,1,1942,726761,291197,2,Arcadia Station,A,2205,55,80,2.5,14.4,yes
+5775018005,405 SAN ANTONIO RD,Residential,Single,7815,1,2014,1119081,1416603,2,Arcadia Station,A,2183,55,80,2.5,14.4,yes
+5775018010,315 SAN ANTONIO RD,Residential,Single,7823,1,1997,1617210,693090,2,Arcadia Station,A,2091,55,80,2.5,14.4,yes
+5775018011,311 SAN ANTONIO RD,Residential,Single,7822,1,1942,96977,118746,2,Arcadia Station,A,2077,55,80,2.5,14.4,yes
+5775018012,305 SAN ANTONIO RD,Residential,Single,7822,1,1942,282175,70534,2,Arcadia Station,A,2065,55,80,2.5,14.4,yes
+5775018013,301 SAN ANTONIO RD,Residential,Single,7820,1,1942,333057,214974,2,Arcadia Station,A,2055,55,80,2.5,14.4,yes
+5775018014,235 SAN ANTONIO RD,Residential,Single,7820,1,1942,758982,298465,2,Arcadia Station,A,2046,55,80,2.5,14.4,yes
+5775018015,231 SAN ANTONIO RD,Residential,Single,7819,1,1942,331589,258786,2,Arcadia Station,A,2039,55,80,2.5,14.4,yes
+5775018016,225 SAN ANTONIO RD,Residential,Single,7818,1,1942,423139,349546,2,Arcadia Station,A,2034,55,80,2.5,14.4,yes
+5775020003,312 SAN ANTONIO RD,Residential,Single,7814,1,1942,857457,214356,2,Arcadia Station,A,1892,55,80,2.5,14.4,yes
+5775020005,320 SAN ANTONIO RD,Residential,Single,7816,1,1942,493932,138919,2,Arcadia Station,A,1924,55,80,2.5,14.4,yes
+5775020006,326 SAN ANTONIO RD,Residential,Single,7829,1,1942,524728,258222,2,Arcadia Station,A,1942,55,80,2.5,14.4,yes
+5775020007,330 SAN ANTONIO RD,Residential,Single,7829,1,1942,281534,327822,2,Arcadia Station,A,1962,55,80,2.5,14.4,yes
+5775020008,400 SAN ANTONIO RD,Residential,Single,7827,1,1941,974888,243720,2,Arcadia Station,A,1984,55,80,2.5,14.4,yes
+5775020009,406 SAN ANTONIO RD,Residential,Single,7825,1,1942,473379,256661,2,Arcadia Station,A,2007,55,80,2.5,14.4,yes
+5772004019,63 E FOREST AVE,Residential,Single,7859,1,1939,331147,195628,2,Arcadia Station,A,2296,55,80,2.5,14.4,yes
+5772026003,214 E NEWMAN AVE,Residential,Single,7858,1,1941,358746,93808,2,Arcadia Station,A,1729,55,80,2.5,14.4,yes
+5772027007,336 E NEWMAN AVE,Residential,Single,7843,1,1941,319804,317506,2,Arcadia Station,A,2469,55,80,2.5,14.4,yes
+5772027012,423 E COLORADO BLVD,Residential,Single,7815,1,1940,243960,227440,2,Arcadia Station,A,2590,55,80,2.5,14.4,yes
+5772028001,125 E HAVEN AVE,Residential,Single,7866,1,1960,814448,203609,2,Arcadia Station,A,1723,55,80,2.5,14.4,yes
+5772028002,133 E HAVEN AVE,Residential,Single,7816,1,1960,789196,197297,2,Arcadia Station,A,1742,55,80,2.5,14.4,yes
+5773019019,32 BONITA ST,Residential,Four Units (Any Combination),7805,4,1923,1020000,630360,2,Arcadia Station,A,1723,55,80,2.5,14.3,yes
+5775016002,228 SANTA CRUZ RD,Residential,Single,7811,1,1947,1010389,257971,2,Arcadia Station,A,2494,55,80,2.5,14.3,yes
+5775016004,218 SANTA CRUZ RD,Residential,Single,7809,1,1947,470460,210719,2,Arcadia Station,A,2483,55,80,2.5,14.3,yes
+5775016005,214 SANTA CRUZ RD,Residential,Single,7805,1,1947,86257,288889,2,Arcadia Station,A,2481,55,80,2.5,14.3,yes
+5775016014,301 SAN LUIS REY RD,Residential,Single,7802,1,1946,1091551,272884,2,Arcadia Station,A,2371,55,80,2.5,14.3,yes
+5775016015,235 SAN LUIS REY RD,Residential,Single,7804,1,1950,818063,352072,2,Arcadia Station,A,2364,55,80,2.5,14.3,yes
+5775016016,231 SAN LUIS REY RD,Residential,Single,7804,1,1949,307655,231072,2,Arcadia Station,A,2358,55,80,2.5,14.3,yes
+5775016017,227 SAN LUIS REY RD,Residential,Single,7807,1,1946,394840,415425,2,Arcadia Station,A,2354,55,80,2.5,14.3,yes
+5775017006,400 SANTA CRUZ RD,Residential,Single,7809,1,1947,727949,456891,2,Arcadia Station,A,2582,55,80,2.5,14.3,yes
+5775017010,312 SANTA CRUZ RD,Residential,Single,7812,1,2014,1837600,1225882,2,Arcadia Station,A,2522,55,80,2.5,14.3,yes
+5775017013,421 SAN LUIS REY RD,Residential,Single,7798,1,2012,1114207,1511578,2,Arcadia Station,A,2547,55,80,2.5,14.3,yes
+5775017014,417 SAN LUIS REY RD,Residential,Single,7804,1,2008,1164906,746641,2,Arcadia Station,A,2524,55,80,2.5,14.3,yes
+5775017015,411 SAN LUIS REY RD,Residential,Single,7788,1,1946,83634,137162,2,Arcadia Station,A,2503,55,80,2.5,14.3,yes
+5775017016,407 SAN LUIS REY RD,Residential,Single,7801,1,1999,888743,658467,2,Arcadia Station,A,2483,55,80,2.5,14.3,yes
+5775017017,401 SAN LUIS REY RD,Residential,Single,7796,1,1947,1113593,357462,2,Arcadia Station,A,2464,55,80,2.5,14.3,yes
+5775017018,329 SAN LUIS REY RD,Residential,Single,7796,1,1946,82894,97319,2,Arcadia Station,A,2447,55,80,2.5,14.3,yes
+5775017019,325 SAN LUIS REY RD,Residential,Single,7801,1,1947,88729,221046,2,Arcadia Station,A,2431,55,80,2.5,14.3,yes
+5775017020,319 SAN LUIS REY RD,Residential,Single,7801,1,1947,52229,72345,2,Arcadia Station,A,2416,55,80,2.5,14.3,yes
+5775017021,315 SAN LUIS REY RD,Residential,Single,7805,1,1946,130790,196202,2,Arcadia Station,A,2403,55,80,2.5,14.3,yes
+5775017022,311 SAN LUIS REY RD,Residential,Single,7805,1,1990,446689,738508,2,Arcadia Station,A,2391,55,80,2.5,14.3,yes
+5775017023,305 SAN LUIS REY RD,Residential,Single,7803,1,1950,52229,128593,2,Arcadia Station,A,2380,55,80,2.5,14.3,yes
+5775018002,421 SAN ANTONIO RD,Residential,Single,7810,1,1942,517930,199068,2,Arcadia Station,A,2255,55,80,2.5,14.3,yes
+5775018006,401 SAN ANTONIO RD,Residential,Single,7811,1,1942,447251,248051,2,Arcadia Station,A,2161,55,80,2.5,14.3,yes
+5775018007,329 SAN ANTONIO RD,Residential,Single,7807,1,2000,977126,876766,2,Arcadia Station,A,2142,55,80,2.5,14.3,yes
+5775018008,325 SAN ANTONIO RD,Residential,Single,7799,1,1942,311773,133379,2,Arcadia Station,A,2123,55,80,2.5,14.3,yes
+5775018009,319 SAN ANTONIO RD,Residential,Single,7813,1,1942,52229,69696,2,Arcadia Station,A,2106,55,80,2.5,14.3,yes
+5775018022,226 SAN LUIS REY RD,Residential,Single,7787,1,1942,1020586,683922,2,Arcadia Station,A,2164,55,80,2.5,14.3,yes
+5775018023,230 SAN LUIS REY RD,Residential,Single,7789,1,1997,742705,784577,2,Arcadia Station,A,2169,55,80,2.5,14.3,yes
+5775018024,234 SAN LUIS REY RD,Residential,Single,7790,1,1942,52229,85542,2,Arcadia Station,A,2175,55,80,2.5,14.3,yes
+5775018025,300 SAN LUIS REY RD,Residential,Single,7791,1,1942,308819,161297,2,Arcadia Station,A,2184,55,80,2.5,14.3,yes
+5775018026,306 SAN LUIS REY RD,Residential,Single,7793,1,1942,119465,179211,2,Arcadia Station,A,2193,55,80,2.5,14.3,yes
+5775018027,312 SAN LUIS REY RD,Residential,Single,7793,1,1942,127539,202307,2,Arcadia Station,A,2205,55,80,2.5,14.3,yes
+5775018028,316 SAN LUIS REY RD,Residential,Single,7795,1,1942,309435,202790,2,Arcadia Station,A,2217,55,80,2.5,14.3,yes
+5775018029,320 SAN LUIS REY RD,Residential,Single,7797,1,2015,1360723,1291232,2,Arcadia Station,A,2232,55,80,2.5,14.3,yes
+5775018030,326 SAN LUIS REY RD,Residential,Single,7798,1,1942,308930,218822,2,Arcadia Station,A,2248,55,80,2.5,14.3,yes
+5775018031,330 SAN LUIS REY RD,Residential,Single,7797,1,1942,384183,124437,2,Arcadia Station,A,2265,55,80,2.5,14.3,yes
+5775018032,400 SAN LUIS REY RD,Residential,Single,7796,1,1942,310474,175497,2,Arcadia Station,A,2284,55,80,2.5,14.3,yes
+5775018033,406 SAN LUIS REY RD,Residential,Single,7795,1,1996,896975,496922,2,Arcadia Station,A,2304,55,80,2.5,14.3,yes
+5775018034,410 SAN LUIS REY RD,Residential,Single,7793,1,2013,1316308,1079818,2,Arcadia Station,A,2326,55,80,2.5,14.3,yes
+5775018035,416 SAN LUIS REY RD,Residential,Single,7793,1,1942,319852,111983,2,Arcadia Station,A,2349,55,80,2.5,14.3,yes
+5775018036,420 SAN LUIS REY RD,Residential,Single,7791,1,1942,614206,362394,2,Arcadia Station,A,2373,55,80,2.5,14.3,yes
+5775019008,226 SAN ANTONIO RD,Residential,Single,7773,1,1942,319706,277829,2,Arcadia Station,A,1845,55,80,2.5,14.3,yes
+5775019009,230 SAN ANTONIO RD,Residential,Single,7796,1,1942,712294,322139,2,Arcadia Station,A,1851,55,80,2.5,14.3,yes
+5775019010,234 SAN ANTONIO RD,Residential,Single,7800,1,1942,336996,323962,2,Arcadia Station,A,1858,55,80,2.5,14.3,yes
+5775020001,300 SAN ANTONIO RD,Residential,Single,7805,1,1989,1044297,673821,2,Arcadia Station,A,1867,55,80,2.5,14.3,yes
+5775020002,306 SAN ANTONIO RD,Residential,Single,7810,1,1942,107715,260919,2,Arcadia Station,A,1879,55,80,2.5,14.3,yes
+5775020004,316 SAN ANTONIO RD,Residential,Single,7813,1,1942,773447,106,2,Arcadia Station,A,1907,55,80,2.5,14.3,yes
+5775020011,305 SAN MIGUEL DR,Residential,Single,7793,1,1950,717710,196850,2,Arcadia Station,A,1744,55,80,2.5,14.3,yes
+5775025050,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6230,0,,425729,0,2,Arcadia Station,A,977,65,100,3.0,14.3,yes
+5773004029,302 N 1ST AVE,Commercial,Office Buildings,6231,0,,179141,122134,2,Arcadia Station,A,364,65,100,3.0,14.3,yes
+5773016209,,Unknown,,7797,0,,0,0,2,Arcadia Station,A,1935,55,80,2.5,14.3,yes
+5773019011,219 S 1ST AVE,Commercial,Store Combination,7783,0,1938,331895,206908,2,Arcadia Station,A,1853,55,80,2.5,14.3,yes
+5773020071,120 BONITA ST   A,Residential,Single,7804,3,1988,418763,175339,2,Arcadia Station,A,1693,55,80,2.5,14.3,yes
+5772005002,,Residential,Single,7779,0,,110959,0,2,Arcadia Station,A,2106,55,80,2.5,14.3,yes
+5772003002,60 E FLORAL AVE,Residential,Two Units,7787,2,1951,416160,260100,2,Arcadia Station,A,2431,55,80,2.5,14.3,yes
+5772012027,804 WIGWAM AVE,Residential,Single,7807,1,1968,78200,236317,2,Arcadia Station,A,2209,55,80,2.5,14.3,yes
+5772012028,808 WIGWAM AVE,Residential,Single,7785,1,1967,415120,147664,2,Arcadia Station,A,2249,55,80,2.5,14.3,yes
+5772012033,908 WIGWAM AVE,Residential,Single,7812,1,1967,47229,84993,2,Arcadia Station,A,2589,55,80,2.5,14.3,yes
+5773018023,32 ALTA ST,Residential,Five or more apartments,7756,6,1953,406053,772961,2,Arcadia Station,A,1341,55,80,2.5,14.2,yes
+5775017012,425 SAN LUIS REY RD,Residential,Single,7714,1,1952,46978,78090,2,Arcadia Station,A,2571,55,80,2.5,14.2,yes
+5775018001,425 SAN ANTONIO RD,Residential,Single,7705,1,1941,228740,160960,2,Arcadia Station,A,2282,55,80,2.5,14.2,yes
+5775018037,424 SAN LUIS REY RD,Residential,Single,7705,1,1942,197509,222990,2,Arcadia Station,A,2398,55,80,2.5,14.2,yes
+5775020010,410 SAN ANTONIO RD,Residential,Single,7730,1,1942,302109,572542,2,Arcadia Station,A,2032,55,80,2.5,14.2,yes
+5772009028,612 N 1ST AVE,Residential,Single,7739,1,1941,519211,229415,2,Arcadia Station,A,1559,55,80,2.5,14.2,yes
+5773001033,57 E COLORADO BLVD,Residential,Single,6188,0,,35469,0,2,Arcadia Station,A,1150,65,100,3.0,14.2,yes
+5773018032,31 BONITA ST   APT 0001,Residential,Four Units (Any Combination),7691,4,1969,254558,769471,2,Arcadia Station,A,1511,55,80,2.5,14.1,yes
+5773020024,150 BONITA ST,Residential,Single,7679,1,1920,40471,17961,2,Arcadia Station,A,1805,55,80,2.5,14.1,yes
+5779002002,316 S 1ST AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7651,0,1947,282793,194160,2,Arcadia Station,A,2250,55,80,2.5,14.1,yes
+5779004004,226 CALIFORNIA ST,Residential,Two Units,7677,2,1945,38723,32221,2,Arcadia Station,A,2460,55,80,2.5,14.1,yes
+5773001021,510 N SANTA ANITA AVE,Residential,Four Units (Any Combination),7657,4,1960,683285,478297,2,Arcadia Station,A,1441,55,80,2.5,14.1,yes
+5772012022,901 WIGWAM AVE,Residential,Single,7692,1,1968,582033,313497,2,Arcadia Station,A,2434,55,80,2.5,14.1,yes
+5773001002,604 N SANTA ANITA AVE,Commercial,Professional Buildings,7614,0,2015,634422,435894,2,Arcadia Station,A,1674,55,80,2.5,14.0,yes
+5773001019,2 E NEWMAN AVE,Residential,Four Units (Any Combination),7631,4,1950,559564,559564,2,Arcadia Station,A,1530,55,80,2.5,14.0,yes
+5773001020,514 N SANTA ANITA AVE,Residential,Five or more apartments,7644,5,1958,683285,614954,2,Arcadia Station,A,1486,55,80,2.5,14.0,yes
+5775027011,605 WINDSOR RD,Residential,Five or more apartments,7628,8,1953,1706742,1137827,2,Arcadia Station,A,2046,55,80,2.5,14.0,yes
+5772020016,239 E FOREST AVE,Residential,Single,7639,0,,1560600,1272960,2,Arcadia Station,A,2578,55,80,2.5,14.0,yes
+5772022011,215 E HAVEN AVE,Residential,Single,7600,1,1940,1205927,138789,2,Arcadia Station,A,2138,55,80,2.5,14.0,yes
+5772024024,205 E NEWMAN AVE,Residential,Single,7619,1,2014,1618166,1078776,2,Arcadia Station,A,1828,55,80,2.5,14.0,yes
+5772029020,225 JOYCE AVE,Residential,Single,7546,1,1951,596505,273306,2,Arcadia Station,A,1686,55,80,2.5,13.9,yes
+5772029043,206 E COLORADO BLVD,Residential,Single,7578,1,1952,196156,243020,2,Arcadia Station,A,1444,55,80,2.5,13.9,yes
+5770007025,823 N SANTA ANITA AVE,Residential,Two Units,7552,2,1948,656445,281331,2,Arcadia Station,A,2546,55,80,2.5,13.9,yes
+5770007026,819 N SANTA ANITA AVE,Residential,Two Units,7548,2,1951,404767,268854,2,Arcadia Station,A,2492,55,80,2.5,13.9,yes
+5773001048,600 N SANTA ANITA AVE,Commercial,Professional Buildings,7574,2,1995,955773,637181,2,Arcadia Station,A,1629,55,80,2.5,13.9,yes
+5772022001,301 E HAVEN AVE,Residential,Single,7548,1,1940,630228,157551,2,Arcadia Station,A,2474,55,80,2.5,13.9,yes
+5772025025,301 E NEWMAN AVE,Residential,Single,7591,1,1941,44480,58806,2,Arcadia Station,A,2236,55,80,2.5,13.9,yes
+5772026012,300 E NEWMAN AVE,Residential,Single,7573,1,1989,500595,635128,2,Arcadia Station,A,2114,55,80,2.5,13.9,yes
+8509008019,1217 SHORT ST,Residential,Single,7505,1,1953,303576,226375,2,Monrovia Station,A,2328,55,80,2.5,13.8,yes
+5775021022,119 SANTA YNEZ DR,Residential,Single,7505,1,1942,247042,124859,2,Arcadia Station,A,2090,55,80,2.5,13.8,yes
+5773020018,165 CALIFORNIA ST,Residential,Five or more apartments,7500,8,1960,879233,1318852,2,Arcadia Station,A,2085,55,80,2.5,13.8,yes
+5770007030,816 TINDALO RD,Residential,Single,7540,1,1947,66185,70424,2,Arcadia Station,A,2545,55,80,2.5,13.8,yes
+5770007031,820 TINDALO RD,Residential,Single,7539,1,1946,828337,207082,2,Arcadia Station,A,2597,55,80,2.5,13.8,yes
+5775027008,532 CORNELL DR,Residential,Four Units (Any Combination),7500,4,1953,287098,447888,2,Arcadia Station,A,2084,55,80,2.5,13.8,yes
+5775027012,601 WINDSOR RD,Residential,Five or more apartments,7500,5,1962,1505345,645145,2,Arcadia Station,A,2009,55,80,2.5,13.8,yes
+5775027013,531 WINDSOR RD,Residential,Four Units (Any Combination),7500,4,1953,825411,546624,2,Arcadia Station,A,1972,55,80,2.5,13.8,yes
+5775027014,527 WINDSOR RD,Residential,Three Units (Any Combination),7500,3,1973,894891,588421,2,Arcadia Station,A,1935,55,80,2.5,13.8,yes
+5775027015,525 WINDSOR RD,Residential,Four Units (Any Combination),7500,4,1953,914403,391884,2,Arcadia Station,A,1899,55,80,2.5,13.8,yes
+5775027016,519 WINDSOR RD,Residential,Four Units (Any Combination),7500,4,1953,162858,273606,2,Arcadia Station,A,1864,55,80,2.5,13.8,yes
+5775027017,515 WINDSOR RD,Residential,Four Units (Any Combination),7500,4,1954,192136,385926,2,Arcadia Station,A,1830,55,80,2.5,13.8,yes
+5775027018,514 WINDSOR RD,Residential,Four Units (Any Combination),7521,4,1953,235143,188113,2,Arcadia Station,A,1690,55,80,2.5,13.8,yes
+5775027019,520 WINDSOR RD,Residential,Four Units (Any Combination),7503,4,1953,179586,325897,2,Arcadia Station,A,1727,55,80,2.5,13.8,yes
+5772012021,907 WIGWAM AVE,Residential,Single,7532,1,1967,1099560,471240,2,Arcadia Station,A,2503,55,80,2.5,13.8,yes
+5772022010,219 E HAVEN AVE,Residential,Single,7514,1,2018,375302,648524,2,Arcadia Station,A,2164,55,80,2.5,13.8,yes
+5772022016,212 E FOREST AVE,Residential,Single,7493,1,1940,847275,211810,2,Arcadia Station,A,2262,55,80,2.5,13.8,yes
+5773008902,,Government,Government Parcel,7458,0,,0,0,2,Arcadia Station,A,1414,55,80,2.5,13.7,no (public or institutional use)
+5772004014,55 E FOREST AVE,Residential,Single,7476,1,1947,34729,72985,2,Arcadia Station,A,2298,55,80,2.5,13.7,yes
+5775027007,528 CORNELL DR,Residential,Four Units (Any Combination),7474,4,1955,858115,370213,2,Arcadia Station,A,2050,55,80,2.5,13.7,yes
+5772003001,905 N 1ST AVE,Residential,Two Units,7464,2,1951,41227,51478,2,Arcadia Station,A,2431,55,80,2.5,13.7,yes
+5772004016,65 E FOREST AVE,Residential,Single,7467,1,1939,678231,169555,2,Arcadia Station,A,2295,55,80,2.5,13.7,yes
+5772012013,801 N 2ND AVE,Residential,Single,7456,1,1950,288228,165443,2,Arcadia Station,A,2250,55,80,2.5,13.7,yes
+5772012024,817 WIGWAM AVE,Residential,Single,7476,1,1968,303811,175881,2,Arcadia Station,A,2306,55,80,2.5,13.7,yes
+5772024010,238 E HAVEN AVE,Residential,Single,7478,1,2016,1062818,732838,2,Arcadia Station,A,2183,55,80,2.5,13.7,yes
+5772025004,318 E HAVEN AVE,Residential,Single,7440,1,2007,1043395,871981,2,Arcadia Station,A,2470,55,80,2.5,13.7,yes
+5772025005,322 E HAVEN AVE,Residential,Single,7436,1,1940,739733,182172,2,Arcadia Station,A,2512,55,80,2.5,13.7,yes
+5772025024,305 E NEWMAN AVE,Residential,Single,7446,1,1941,882181,108242,2,Arcadia Station,A,2280,55,80,2.5,13.7,yes
+5772026013,306 E NEWMAN AVE,Residential,Single,7465,1,1941,669309,167325,2,Arcadia Station,A,2161,55,80,2.5,13.7,yes
+5772027021,319 E COLORADO BLVD,Residential,Single,7451,1,1940,660195,319029,2,Arcadia Station,A,2203,55,80,2.5,13.7,yes
+5772028006,126 E HAVEN AVE,Residential,Single,7444,1,1960,275278,121323,2,Arcadia Station,A,1593,55,80,2.5,13.7,yes
+5772028007,127 E NEWMAN AVE,Residential,Single,7457,1,1960,271102,67761,2,Arcadia Station,A,1519,55,80,2.5,13.7,yes
+5773017033,100 S 1ST AVE,Commercial,Parking Lots (Commercial Use Properties),7426,0,1957,438745,7371,2,Arcadia Station,A,1377,55,80,2.5,13.6,yes
+5773020002,222 S 1ST AVE,Commercial,Office Buildings,7426,0,1977,487908,193273,2,Arcadia Station,A,1906,55,80,2.5,13.6,yes
+5773020003,220 S 1ST AVE,Commercial,Stores,7424,0,1948,44475,77992,2,Arcadia Station,A,1851,55,80,2.5,13.6,yes
+5773020034,212 S 1ST AVE,Commercial,Stores,7425,0,1949,780300,395352,2,Arcadia Station,A,1776,55,80,2.5,13.6,yes
+5772005018,38 E FOREST AVE,Residential,Single,7395,1,2007,702428,300337,2,Arcadia Station,A,2117,55,80,2.5,13.6,yes
+5772012025,811 WIGWAM AVE,Residential,Single,7418,1,1968,314238,183588,2,Arcadia Station,A,2212,55,80,2.5,13.6,yes
+5772028009,143 E NEWMAN AVE,Residential,Single,7432,1,1960,284660,71153,2,Arcadia Station,A,1575,55,80,2.5,13.6,yes
+5775019007,222 SAN ANTONIO RD,Residential,Single,7367,1,1942,255821,151157,2,Arcadia Station,A,1842,55,80,2.5,13.5,yes
+5772024011,242 E HAVEN AVE,Residential,Single,7376,1,1940,700443,280203,2,Arcadia Station,A,2219,55,80,2.5,13.5,yes
+5772027016,411 E COLORADO BLVD,Residential,Single,7365,1,2001,1142500,733329,2,Arcadia Station,A,2442,55,80,2.5,13.5,yes
+5772027018,401 E COLORADO BLVD,Residential,Single,7339,1,1940,36472,39975,2,Arcadia Station,A,2346,55,80,2.5,13.5,yes
+5772027019,331 E COLORADO BLVD,Residential,Single,7342,1,1940,813309,203326,2,Arcadia Station,A,2298,55,80,2.5,13.5,yes
+5772028010,138 E NEWMAN AVE,Residential,Single,7349,1,1960,626490,156614,2,Arcadia Station,A,1454,55,80,2.5,13.5,yes
+5775021023,123 SANTA YNEZ DR,Residential,Single,7298,1,1942,696349,174084,2,Arcadia Station,A,2146,55,80,2.5,13.4,yes
+5772029024,410 E COLORADO BLVD,Residential,Single,7305,1,1946,992125,248031,2,Arcadia Station,A,2389,55,80,2.5,13.4,yes
+5779002018,315 S 2ND AVE,Residential,Two Units,7316,2,1939,526634,224761,2,Arcadia Station,A,2400,55,80,2.5,13.4,yes
+5772012029,814 WIGWAM AVE,Residential,Single,7280,1,1967,298035,155525,2,Arcadia Station,A,2364,55,80,2.5,13.4,yes
+5772020015,243 E FOREST AVE,Residential,Single,7285,1,1940,1014400,135600,2,Arcadia Station,A,2602,55,80,2.5,13.4,yes
+5772022008,227 E HAVEN AVE,Residential,Single,7309,1,1940,838250,209559,2,Arcadia Station,A,2227,55,80,2.5,13.4,yes
+5772023022,309 E HAVEN AVE,Residential,Single,7318,1,1940,323369,161984,2,Arcadia Station,A,2546,55,80,2.5,13.4,yes
+5772024001,200 E HAVEN AVE,Residential,Single,7303,1,1940,1125729,281432,2,Arcadia Station,A,1905,55,80,2.5,13.4,yes
+5772027013,419 E COLORADO BLVD,Residential,Single,7312,1,1940,628993,157240,2,Arcadia Station,A,2540,55,80,2.5,13.4,yes
+5772028008,135 E NEWMAN AVE,Residential,Single,7288,1,1960,908440,227109,2,Arcadia Station,A,1543,55,80,2.5,13.4,yes
+5779003034,404 S 1ST AVE,Commercial,Store Combination,7261,0,1930,230535,153686,2,Arcadia Station,A,2525,55,80,2.5,13.3,yes
+5772007073,168 COUNTRY OAKS CIR,Residential,Single,7238,1,1998,488509,426879,2,Arcadia Station,A,1875,55,80,2.5,13.3,yes
+5772027015,415 E COLORADO BLVD,Residential,Single,7230,1,1940,616804,154199,2,Arcadia Station,A,2492,55,80,2.5,13.3,yes
+8509003022,1111 BUNGALOW PL,Residential,Single,7184,1,1957,332405,87768,2,Monrovia Station,A,2572,55,80,2.5,13.2,yes
+5775021002,111 SANTA YNEZ DR,Residential,Single,7184,1,1950,339750,96281,2,Arcadia Station,A,1979,55,80,2.5,13.2,yes
+5775021029,409 ROLYN PL,Commercial,Office Buildings,7172,0,1959,42979,57982,2,Arcadia Station,A,1620,55,80,2.5,13.2,yes
+5772029023,408 E COLORADO BLVD,Residential,Single,7213,1,1946,420399,179303,2,Arcadia Station,A,2331,55,80,2.5,13.2,yes
+5779001020,401 S 1ST AVE,Commercial,Store Combination,7172,0,1954,49000,149101,2,Arcadia Station,A,2475,55,80,2.5,13.2,yes
+5779003033,406 S 1ST AVE,Commercial,Professional Buildings,7211,0,1950,998000,336000,2,Arcadia Station,A,2580,55,80,2.5,13.2,yes
+5772020026,800 N 2ND AVE,Residential,Single,7181,1,1940,264130,176078,2,Arcadia Station,A,2368,55,80,2.5,13.2,yes
+5772023021,315 E HAVEN AVE,Residential,Single,7180,1,2017,1088558,1022110,2,Arcadia Station,A,2583,55,80,2.5,13.2,yes
+5772024014,251 E NEWMAN AVE,Residential,Single,7198,1,1941,331108,122781,2,Arcadia Station,A,2196,55,80,2.5,13.2,yes
+5772024022,215 E NEWMAN AVE,Residential,Single,7181,1,1995,525603,344663,2,Arcadia Station,A,1886,55,80,2.5,13.2,yes
+5772026014,307 E COLORADO BLVD,Residential,Single,7162,1,1991,907519,637086,2,Arcadia Station,A,2065,55,80,2.5,13.2,yes
+5772027004,322 E NEWMAN AVE,Residential,Single,7209,1,1941,1039134,259782,2,Arcadia Station,A,2332,55,80,2.5,13.2,yes
+5772027020,327 E COLORADO BLVD,Residential,Single,7181,1,1940,36473,70857,2,Arcadia Station,A,2251,55,80,2.5,13.2,yes
+5779002017,319 S 2ND AVE,Residential,Single,7130,1,1927,32474,29225,2,Arcadia Station,A,2448,55,80,2.5,13.1,yes
+5772006027,,Residential,Single,7135,0,,104166,0,2,Arcadia Station,A,1958,55,80,2.5,13.1,yes
+5772012023,823 WIGWAM AVE,Residential,Single,7129,1,1968,1046800,261698,2,Arcadia Station,A,2371,55,80,2.5,13.1,yes
+5772023020,319 E HAVEN AVE,Residential,Single,7128,1,2011,1258274,957527,2,Arcadia Station,A,2622,55,80,2.5,13.1,yes
+5772024023,209 E NEWMAN AVE,Residential,Single,7141,1,1941,724828,278771,2,Arcadia Station,A,1858,55,80,2.5,13.1,yes
+5772025003,310 E HAVEN AVE,Residential,Single,7114,1,1998,383446,384088,2,Arcadia Station,A,2430,55,80,2.5,13.1,yes
+5772026016,251 E COLORADO BLVD,Residential,Single,7134,1,1941,784565,196136,2,Arcadia Station,A,1967,55,80,2.5,13.1,yes
+5772027003,318 E NEWMAN AVE,Residential,Single,7131,2,1941,220035,301936,2,Arcadia Station,A,2289,55,80,2.5,13.1,yes
+5772027017,405 E COLORADO BLVD,Residential,Single,7107,1,1941,401410,276745,2,Arcadia Station,A,2395,55,80,2.5,13.1,yes
+5773010009,131 E HUNTINGTON DR,Commercial,Stores,5659,2,1948,42724,78457,2,Arcadia Station,A,803,65,100,3.0,13.0,yes
+5772004026,35 E FOREST AVE,Residential,Single,7093,1,1989,659037,499868,2,Arcadia Station,A,2325,55,80,2.5,13.0,yes
+5772022007,231 E HAVEN AVE,Residential,Single,7071,1,1940,549643,235703,2,Arcadia Station,A,2262,55,80,2.5,13.0,yes
+5772027001,310 E NEWMAN AVE,Residential,Single,7068,1,2017,552982,817975,2,Arcadia Station,A,2206,55,80,2.5,13.0,yes
+5772028005,134 E HAVEN AVE,Residential,Single,7069,1,1960,778461,194611,2,Arcadia Station,A,1619,55,80,2.5,13.0,yes
+5772002011,51 E FLORAL AVE,Residential,Single,7024,1,1939,737412,184346,2,Arcadia Station,A,2632,55,80,2.5,12.9,yes
+5772004013,51 E FOREST AVE,Residential,Single,7021,1,1936,905344,226334,2,Arcadia Station,A,2302,55,80,2.5,12.9,yes
+5772020012,200 E FLORAL AVE,Residential,Single,7049,1,1947,338124,84520,2,Arcadia Station,A,2497,55,80,2.5,12.9,yes
+5772023023,305 E HAVEN AVE,Residential,Single,7042,1,1940,288062,124083,2,Arcadia Station,A,2512,55,80,2.5,12.9,yes
+5773020017,167 CALIFORNIA ST,Residential,Two Units,6965,2,1951,285187,287098,2,Arcadia Station,A,2117,55,80,2.5,12.8,yes
+5772003020,38 E FLORAL AVE,Residential,Single,6981,1,1971,973843,243486,2,Arcadia Station,A,2452,55,80,2.5,12.8,yes
+5772004005,15 E FOREST AVE,Residential,Single,6985,1,1928,552660,138157,2,Arcadia Station,A,2378,55,80,2.5,12.8,yes
+5773001006,21 E NEWMAN AVE,Residential,Single,6966,1,1925,147907,248890,2,Arcadia Station,A,1571,55,80,2.5,12.8,yes
+5773001042,34 E NEWMAN AVE,Residential,Single,6976,1,1978,192345,277940,2,Arcadia Station,A,1336,55,80,2.5,12.8,yes
+5772020018,231 E FOREST AVE,Residential,Single,6967,1,1941,370833,69246,2,Arcadia Station,A,2532,55,80,2.5,12.8,yes
+5775018017,221 SAN ANTONIO RD,Residential,Single,6905,1,1942,819234,204807,2,Arcadia Station,A,2033,55,80,2.5,12.7,yes
+5772003011,16 E FLORAL AVE,Residential,Single,6940,1,1953,859716,214926,2,Arcadia Station,A,2509,55,80,2.5,12.7,yes
+5773001016,26 E NEWMAN AVE,Residential,Single,6908,1,1928,742773,185691,2,Arcadia Station,A,1388,55,80,2.5,12.7,yes
+5773001017,24 E NEWMAN AVE,Residential,Single,6896,1,1962,642587,244425,2,Arcadia Station,A,1408,55,80,2.5,12.7,yes
+5772009012,619 LORENA AVE,Residential,Single,6897,1,1949,821078,205266,2,Arcadia Station,A,1698,55,80,2.5,12.7,yes
+5775018021,220 SAN LUIS REY RD,Residential,Single,6857,1,1942,123480,185230,2,Arcadia Station,A,2162,55,80,2.5,12.6,yes
+5773011922,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,5468,0,,0,0,2,Arcadia Station,A,305,65,100,3.0,12.6,yes
+5770007027,815 N SANTA ANITA AVE,Residential,Two Units,6839,2,1950,728280,520200,2,Arcadia Station,A,2444,55,80,2.5,12.6,yes
+5773001004,15 E NEWMAN AVE,Residential,Single,6853,1,1923,608035,176489,2,Arcadia Station,A,1609,55,80,2.5,12.6,yes
+5773001018,16 E NEWMAN AVE,Residential,Two Units,6884,2,1961,861885,464091,2,Arcadia Station,A,1431,55,80,2.5,12.6,yes
+5772024009,234 E HAVEN AVE,Residential,Single,6867,1,1940,303288,280565,2,Arcadia Station,A,2150,55,80,2.5,12.6,yes
+5772025022,315 E NEWMAN AVE,Residential,Single,6848,1,1941,97554,302775,2,Arcadia Station,A,2364,55,80,2.5,12.6,yes
+5772003023,34 E FLORAL AVE,Residential,Single,6784,1,1989,666081,326191,2,Arcadia Station,A,2460,55,80,2.5,12.5,yes
+5772003024,30 E FLORAL AVE,Residential,Single,6784,1,1989,649341,446917,2,Arcadia Station,A,2468,55,80,2.5,12.5,yes
+5773001015,28 E NEWMAN AVE,Residential,Two Units,6832,2,1947,577779,251207,2,Arcadia Station,A,1369,55,80,2.5,12.5,yes
+5773001046,610 N SANTA ANITA AVE,Commercial,Parking Lots (Commercial Use Properties),6819,0,1982,612938,0,2,Arcadia Station,A,1695,55,80,2.5,12.5,yes
+5772020017,235 E FOREST AVE,Residential,Single,6810,1,1940,839100,362137,2,Arcadia Station,A,2557,55,80,2.5,12.5,yes
+5775025046,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",5383,0,,331860,0,2,Arcadia Station,A,935,65,100,3.0,12.4,yes
+5773017090,130 S FIRST AVE,Commercial,Office Buildings,6752,0,2018,598230,894744,2,Arcadia Station,A,1562,55,80,2.5,12.4,yes
+5773020001,234 S 1ST AVE,Commercial,Professional Buildings,6749,0,1948,995837,936302,2,Arcadia Station,A,1961,55,80,2.5,12.4,yes
+5770007024,901 N SANTA ANITA AVE,Residential,Two Units,6764,2,1948,630664,204070,2,Arcadia Station,A,2600,55,80,2.5,12.4,yes
+5772003019,910 N SANTA ANITA AVE,Commercial,Professional Buildings,6750,0,1948,429053,159360,2,Arcadia Station,A,2611,55,80,2.5,12.4,yes
+5772004004,11 E FOREST AVE,Residential,Single,6762,1,1936,517619,486941,2,Arcadia Station,A,2392,55,80,2.5,12.4,yes
+5772004007,23 E FOREST AVE,Residential,Single,6774,1,1931,290378,170126,2,Arcadia Station,A,2354,55,80,2.5,12.4,yes
+5772005003,48 E FOREST AVE,Residential,Single,6758,1,1947,705207,176298,2,Arcadia Station,A,2111,55,80,2.5,12.4,yes
+5772025017,337 E NEWMAN AVE,Residential,Single,6769,1,1941,299584,141712,2,Arcadia Station,A,2584,55,80,2.5,12.4,yes
+5772027002,314 E NEWMAN AVE,Residential,Single,6773,1,1941,533168,133283,2,Arcadia Station,A,2249,55,80,2.5,12.4,yes
+5775018018,211 SAN ANTONIO RD,Residential,Single,6694,1,1942,75203,146763,2,Arcadia Station,A,2042,55,80,2.5,12.3,yes
+5775018019,201 SAN ANTONIO RD,Residential,Single,6697,1,1942,431363,210615,2,Arcadia Station,A,2122,55,80,2.5,12.3,yes
+5773014066,31 S 2ND AVE   A,Residential,Single,6724,3,2015,645757,271678,2,Arcadia Station,A,1432,55,80,2.5,12.3,yes
+5779003035,400 S 1ST AVE,Commercial,Stores,6714,0,1973,44230,80794,2,Arcadia Station,A,2475,55,80,2.5,12.3,yes
+5772003009,22 E FLORAL AVE,Residential,Single,6685,1,1947,369375,103568,2,Arcadia Station,A,2487,55,80,2.5,12.3,yes
+5772003012,12 E FLORAL AVE,Residential,Single,6689,1,1924,139457,156357,2,Arcadia Station,A,2522,55,80,2.5,12.3,yes
+5772003021,40 E FLORAL AVE,Residential,Single,6706,1,1971,1032337,267511,2,Arcadia Station,A,2447,55,80,2.5,12.3,yes
+5772004008,27 E FOREST AVE,Residential,Single,6691,1,1936,631666,157906,2,Arcadia Station,A,2343,55,80,2.5,12.3,yes
+5772004025,33 E FOREST AVE,Residential,Single,6677,1,1989,409948,289235,2,Arcadia Station,A,2334,55,80,2.5,12.3,yes
+5773001041,40 E NEWMAN AVE,Residential,Single,6690,1,1978,653394,287489,2,Arcadia Station,A,1322,55,80,2.5,12.3,yes
+5772020020,223 E FOREST AVE,Residential,Single,6698,1,1940,38224,87718,2,Arcadia Station,A,2483,55,80,2.5,12.3,yes
+5772022003,247 E HAVEN AVE,Residential,Single,6721,1,1940,533539,137190,2,Arcadia Station,A,2405,55,80,2.5,12.3,yes
+5772022006,235 E HAVEN AVE,Residential,Single,6696,1,1940,375302,108818,2,Arcadia Station,A,2298,55,80,2.5,12.3,yes
+5772022018,222 E FOREST AVE,Residential,Single,6697,1,1939,38224,41477,2,Arcadia Station,A,2318,55,80,2.5,12.3,yes
+5773001035,511 N 1ST AVE,Commercial,Stores,5346,0,1948,30973,98503,2,Arcadia Station,A,1146,65,100,3.0,12.3,yes
+5772003010,20 E FLORAL AVE,Residential,Single,6653,1,1925,780861,195213,2,Arcadia Station,A,2497,55,80,2.5,12.2,yes
+5772004006,19 E FOREST AVE,Residential,Single,6669,1,1930,369918,106219,2,Arcadia Station,A,2366,55,80,2.5,12.2,yes
+5773001005,19 E NEWMAN AVE,Residential,Single,6625,1,1928,494776,208707,2,Arcadia Station,A,1589,55,80,2.5,12.2,yes
+5773001014,30 E NEWMAN AVE,Residential,Single,6655,0,1937,339447,122777,2,Arcadia Station,A,1352,55,80,2.5,12.2,yes
+5772009015,609 LORENA AVE,Residential,Single,6644,1,1932,638783,159693,2,Arcadia Station,A,1552,55,80,2.5,12.2,yes
+5770007028,809 N SANTA ANITA AVE,Residential,Two Units,6604,2,1950,558940,238642,2,Arcadia Station,A,2397,55,80,2.5,12.1,yes
+5772002010,47 E FLORAL AVE,Residential,Single,6584,1,1947,730293,182568,2,Arcadia Station,A,2635,55,80,2.5,12.1,yes
+5772003008,26 E FLORAL AVE,Residential,Single,6567,1,1938,382513,95616,2,Arcadia Station,A,2477,55,80,2.5,12.1,yes
+5772020025,205 E FOREST AVE,Residential,Single,6601,1,1962,38224,72005,2,Arcadia Station,A,2387,55,80,2.5,12.1,yes
+5772026010,246 E NEWMAN AVE,Residential,Single,6589,1,1941,723715,232760,2,Arcadia Station,A,2032,55,80,2.5,12.1,yes
+5772002012,55 E FLORAL AVE,Residential,Single,6516,1,1938,635734,158928,2,Arcadia Station,A,2629,55,80,2.5,12.0,yes
+5772020007,220 E FLORAL AVE,Residential,Single,6533,1,1947,246563,189617,2,Arcadia Station,A,2610,55,80,2.5,12.0,yes
+5772020021,219 E FOREST AVE,Residential,Single,6540,1,1940,109666,267284,2,Arcadia Station,A,2458,55,80,2.5,12.0,yes
+5772020022,217 E FOREST AVE,Residential,Single,6560,1,1939,235763,278562,2,Arcadia Station,A,2433,55,80,2.5,12.0,yes
+5772022019,226 E FOREST AVE,Residential,Single,6523,1,1940,955662,527973,2,Arcadia Station,A,2346,55,80,2.5,12.0,yes
+5772025019,327 E NEWMAN AVE,Residential,Single,6559,1,2016,1810511,452627,2,Arcadia Station,A,2491,55,80,2.5,12.0,yes
+5772025023,311 E NEWMAN AVE,Residential,Single,6540,1,1941,203107,266817,2,Arcadia Station,A,2324,55,80,2.5,12.0,yes
+5772004020,5 E FOREST AVE   UNIT   A,Residential,Single,6504,5,1954,299866,92079,2,Arcadia Station,A,2411,55,80,2.5,11.9,yes
+5772012030,822 WIGWAM AVE,Residential,Single,6496,1,1967,614958,153734,2,Arcadia Station,A,2409,55,80,2.5,11.9,yes
+5772020009,212 E FLORAL AVE,Residential,Single,6483,1,1948,714298,291948,2,Arcadia Station,A,2563,55,80,2.5,11.9,yes
+5772022017,218 E FOREST AVE,Residential,Single,6457,1,1940,316038,78997,2,Arcadia Station,A,2292,55,80,2.5,11.9,yes
+5772022020,230 E FOREST AVE,Residential,Single,6455,1,1940,573939,154797,2,Arcadia Station,A,2374,55,80,2.5,11.9,yes
+5772024008,230 E HAVEN AVE,Residential,Single,6500,1,1940,1080000,465000,2,Arcadia Station,A,2117,55,80,2.5,11.9,yes
+5772025018,331 E NEWMAN AVE,Residential,Single,6466,1,1941,903578,298763,2,Arcadia Station,A,2537,55,80,2.5,11.9,yes
+5775019017,109 SAN MIGUEL DR,Residential,Single,6402,1,1948,677439,169353,2,Arcadia Station,A,2051,55,80,2.5,11.8,yes
+5773001007,25 E NEWMAN AVE,Residential,Single,6399,1,1941,298551,239803,2,Arcadia Station,A,1555,55,80,2.5,11.8,yes
+5772020019,227 E FOREST AVE,Residential,Single,6436,1,1940,153994,15437,2,Arcadia Station,A,2509,55,80,2.5,11.8,yes
+5772020023,211 E FOREST AVE,Residential,Single,6449,1,1939,749088,318362,2,Arcadia Station,A,2410,55,80,2.5,11.8,yes
+5772022004,243 E HAVEN AVE,Residential,Single,6431,1,1994,270353,285009,2,Arcadia Station,A,2368,55,80,2.5,11.8,yes
+5772022005,239 E HAVEN AVE,Residential,Single,6419,1,1941,986611,137020,2,Arcadia Station,A,2334,55,80,2.5,11.8,yes
+5772025021,319 E NEWMAN AVE,Residential,Single,6427,1,1998,1505979,593548,2,Arcadia Station,A,2407,55,80,2.5,11.8,yes
+8509003009,1118 EL NORTE AVE,Residential,Single,6347,1,1947,669085,167325,2,Monrovia Station,A,2458,55,80,2.5,11.7,yes
+5773014015,25 S 2ND AVE,Residential,Single,6382,1,1925,242705,67271,2,Arcadia Station,A,1396,55,80,2.5,11.7,yes
+5772026009,242 E NEWMAN AVE,Residential,Single,6366,1,1941,84503,127828,2,Arcadia Station,A,1991,55,80,2.5,11.7,yes
+5773012013,51 E HUNTINGTON DR,Commercial,Office Buildings,5057,0,1930,301360,399302,2,Arcadia Station,A,670,65,100,3.0,11.6,yes
+5772009011,620 N 1ST AVE,Residential,Two Units,6320,2,1924,612000,518160,2,Arcadia Station,A,1689,55,80,2.5,11.6,yes
+5772009013,615 LORENA AVE,Residential,Single,6336,1,1949,327879,81959,2,Arcadia Station,A,1650,55,80,2.5,11.6,yes
+5772009014,611 LORENA AVE,Residential,Single,6289,1,1954,458181,114539,2,Arcadia Station,A,1601,55,80,2.5,11.6,yes
+5772020010,208 E FLORAL AVE,Residential,Single,6327,1,1948,674901,168784,2,Arcadia Station,A,2541,55,80,2.5,11.6,yes
+5772026011,250 E NEWMAN AVE,Residential,Single,6342,1,1941,1249194,336906,2,Arcadia Station,A,2074,55,80,2.5,11.6,yes
+5773016185,120 S 2ND AVE   1,Residential,Single,6216,2,2010,374676,278463,2,Arcadia Station,A,1835,55,80,2.5,11.4,yes
+5772020006,224 E FLORAL AVE,Residential,Single,6211,1,1947,55013,132281,2,Arcadia Station,A,2635,55,80,2.5,11.4,yes
+5772020008,216 E FLORAL AVE,Residential,Single,6224,1,1939,277354,235659,2,Arcadia Station,A,2586,55,80,2.5,11.4,yes
+5772020011,204 E FLORAL AVE,Residential,Single,6203,1,1951,849660,364140,2,Arcadia Station,A,2520,55,80,2.5,11.4,yes
+5772022026,300 E FOREST AVE,Residential,Single,6135,1,1939,568086,252844,2,Arcadia Station,A,2570,55,80,2.5,11.3,yes
+5772024002,206 E HAVEN AVE,Residential,Single,6129,1,1941,317242,79295,2,Arcadia Station,A,1936,55,80,2.5,11.3,yes
+5772025020,323 E NEWMAN AVE,Residential,Single,6145,1,1941,874429,218606,2,Arcadia Station,A,2450,55,80,2.5,11.3,yes
+5772027022,315 E COLORADO BLVD,Residential,Single,6129,1,1941,86192,148713,2,Arcadia Station,A,2163,55,80,2.5,11.3,yes
+5773020035,206 S 1ST AVE,Commercial,Stores,6075,0,1948,324996,354538,2,Arcadia Station,A,1731,55,80,2.5,11.2,yes
+5772022002,251 E HAVEN AVE,Residential,Single,6079,1,1940,297913,140863,2,Arcadia Station,A,2442,55,80,2.5,11.2,yes
+5772024003,210 E HAVEN AVE,Residential,Single,6073,1,1940,662839,207727,2,Arcadia Station,A,1964,55,80,2.5,11.2,yes
+5775018020,210 SAN LUIS REY RD,Residential,Single,6027,1,1942,249764,62507,2,Arcadia Station,A,2177,55,80,2.5,11.1,yes
+5773016028,237 CALIFORNIA ST,Residential,Single,6039,1,1926,1029996,447372,2,Arcadia Station,A,2375,55,80,2.5,11.1,yes
+5772024007,226 E HAVEN AVE,Residential,Single,6034,1,1940,512466,128110,2,Arcadia Station,A,2085,55,80,2.5,11.1,yes
+5772026026,218 E NEWMAN AVE,Residential,Single,5978,1,1988,485082,282402,2,Arcadia Station,A,1806,55,80,2.5,11.0,yes
+5773015937,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,5952,0,,0,0,2,Arcadia Station,A,1498,55,80,2.5,10.9,yes
+5773016016,216 S 3RD AVE,Residential,Two Units,5936,2,2018,1122000,844560,2,Arcadia Station,A,2367,55,80,2.5,10.9,yes
+5772022022,238 E FOREST AVE,Residential,Single,5939,1,1940,255607,63889,2,Arcadia Station,A,2432,55,80,2.5,10.9,yes
+5772022025,250 E FOREST AVE,Residential,Single,5859,1,1940,36221,41974,2,Arcadia Station,A,2534,55,80,2.5,10.8,yes
+5772024006,222 E HAVEN AVE,Residential,Single,5897,1,1941,455523,269928,2,Arcadia Station,A,2053,55,80,2.5,10.8,yes
+5773014027,138 E HUNTINGTON DR,Commercial,Office Buildings,4659,0,1946,228968,221583,2,Arcadia Station,A,1047,65,100,3.0,10.7,yes
+5772022021,234 E FOREST AVE,Residential,Single,5814,1,1940,300990,75235,2,Arcadia Station,A,2404,55,80,2.5,10.7,yes
+5772026005,220 E NEWMAN AVE,Residential,Single,5838,1,1950,201089,210111,2,Arcadia Station,A,1843,55,80,2.5,10.7,yes
+5772026025,216 E NEWMAN AVE,Residential,Single,5851,1,1988,872420,453690,2,Arcadia Station,A,1772,55,80,2.5,10.7,yes
+5775025034,11 W HUNTINGTON DR,Commercial,Stores,4612,0,1963,799700,96231,2,Arcadia Station,A,1229,65,100,3.0,10.6,yes
+5772004002,822 N SANTA ANITA AVE,Residential,Four Units (Any Combination),5746,4,1955,734787,489856,2,Arcadia Station,A,2467,55,80,2.5,10.6,yes
+5772022024,246 E FOREST AVE,Residential,Single,5775,1,1940,286314,189242,2,Arcadia Station,A,2498,55,80,2.5,10.6,yes
+5772026008,238 E NEWMAN AVE,Residential,Single,5794,1,1941,905454,100266,2,Arcadia Station,A,1953,55,80,2.5,10.6,yes
+5772007038,822 N 1ST AVE,Residential,Single,5706,1,1991,213510,444907,2,Arcadia Station,A,2360,55,80,2.5,10.5,yes
+5772007059,817 COUNTRY OAKS LN,Residential,Single,5731,1,1995,600381,538495,2,Arcadia Station,A,2358,55,80,2.5,10.5,yes
+5772009010,616 N 1ST AVE,Residential,Three Units (Any Combination),5738,3,1953,402599,192653,2,Arcadia Station,A,1641,55,80,2.5,10.5,yes
+5772026007,234 E NEWMAN AVE,Residential,Single,5735,1,1941,413343,217504,2,Arcadia Station,A,1916,55,80,2.5,10.5,yes
+5773001038,29 E NEWMAN AVE,Residential,Single,5661,1,1948,822648,205661,2,Arcadia Station,A,1538,55,80,2.5,10.4,yes
+5772022023,242 E FOREST AVE,Residential,Single,5682,1,1939,833154,208314,2,Arcadia Station,A,2465,55,80,2.5,10.4,yes
+5772007063,816 COUNTRY OAKS LN,Residential,Single,5581,1,1999,355303,500179,2,Arcadia Station,A,2313,55,80,2.5,10.3,yes
+5772026006,230 E NEWMAN AVE,Residential,Single,5610,1,1989,458098,558252,2,Arcadia Station,A,1879,55,80,2.5,10.3,yes
+5772002015,67 E FLORAL AVE,Residential,Single,5569,1,1939,241358,113820,2,Arcadia Station,A,2626,55,80,2.5,10.2,yes
+5772007041,101 COUNTRY OAKS DR,Residential,Single,5578,1,1991,196422,496486,2,Arcadia Station,A,2127,55,80,2.5,10.2,yes
+5772024005,218 E HAVEN AVE,Residential,Single,5574,1,1940,1296752,467609,2,Arcadia Station,A,2022,55,80,2.5,10.2,yes
+5772007046,101 E HAVEN AVE,Residential,Single,5490,1,1991,403663,543750,2,Arcadia Station,A,1803,55,80,2.5,10.1,yes
+5772024004,216 E HAVEN AVE,Residential,Single,5507,1,1940,622632,328628,2,Arcadia Station,A,1993,55,80,2.5,10.1,yes
+5772007076,158 COUNTRY OAKS CIR,Residential,Single,5419,1,1994,171314,710762,2,Arcadia Station,A,1812,55,80,2.5,10.0,yes
+5772025016,341 E NEWMAN AVE,Residential,Single,5452,1,1941,291898,73043,2,Arcadia Station,A,2635,55,80,2.5,10.0,yes
+5773006918,,Commercial,Stores,4324,0,,0,0,2,Arcadia Station,A,508,65,100,3.0,9.9,yes
+5773007012,215 1/2 N 2ND AVE,Commercial,Parking Lots (Commercial Use Properties),4256,0,1991,1082016,0,2,Arcadia Station,A,809,65,100,3.0,9.8,yes
+5772007066,806 COUNTRY OAKS DR,Residential,Single,5362,1,1997,853067,477003,2,Arcadia Station,A,2225,55,80,2.5,9.8,yes
+5773004801,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4226,0,,0,0,2,Arcadia Station,A,814,65,100,3.0,9.7,yes
+5775025048,101 N SANTA ANITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",4194,0,,264908,0,2,Arcadia Station,A,955,65,100,3.0,9.6,yes
+5772006023,723 N 1ST AVE,Institutional,Schools (Private),5181,1,1980,39145,368479,2,Arcadia Station,A,2045,55,80,2.5,9.5,no (public or institutional use)
+5773010043,,Unknown,,4038,0,,0,0,2,Arcadia Station,A,687,65,100,3.0,9.3,yes
+5772029022,400 E COLORADO BLVD,Residential,Single,5025,1,1947,384088,59079,2,Arcadia Station,A,2291,55,80,2.5,9.2,yes
+5772029027,420 E COLORADO BLVD,Residential,Single,4956,1,1945,611310,155784,2,Arcadia Station,A,2525,55,80,2.5,9.1,yes
+5772007062,822 COUNTRY OAKS LN,Residential,Single,4919,1,1999,340812,466544,2,Arcadia Station,A,2360,55,80,2.5,9.0,yes
+5772029026,418 E COLORADO BLVD,Residential,Single,4794,1,1953,282175,70534,2,Arcadia Station,A,2486,55,80,2.5,8.8,yes
+5772006018,711 N 1ST AVE,Residential,Single,4775,1,1996,192355,467235,2,Arcadia Station,A,1901,55,80,2.5,8.8,yes
+5772007040,806 N 1ST AVE,Residential,Single,4768,1,1991,381690,439845,2,Arcadia Station,A,2192,55,80,2.5,8.8,yes
+5772007047,105 E HAVEN AVE,Residential,Single,4815,1,1992,276799,345507,2,Arcadia Station,A,1808,55,80,2.5,8.8,yes
+5772007056,801 COUNTRY OAKS LN,Residential,Single,4818,1,1992,152491,610009,2,Arcadia Station,A,2131,55,80,2.5,8.8,yes
+5772007075,162 COUNTRY OAKS CIR,Residential,Single,4812,1,1997,979200,601800,2,Arcadia Station,A,1817,55,80,2.5,8.8,yes
+5773017002,124 S 1ST AVE,Commercial,Stores,4726,0,1953,354662,241128,2,Arcadia Station,A,1507,55,80,2.5,8.7,yes
+5772006034,715 N 1ST AVE,Residential,Single,4756,1,1992,429112,411999,2,Arcadia Station,A,1951,55,80,2.5,8.7,yes
+5772007044,712 N 1ST AVE,Residential,Single,4762,1,1991,189818,572574,2,Arcadia Station,A,1921,55,80,2.5,8.7,yes
+5772007083,705 COUNTRY OAKS CIR,Residential,Single,4720,1,1995,588634,481610,2,Arcadia Station,A,1953,55,80,2.5,8.7,yes
+5773013019,54 E HUNTINGTON DR,Commercial,Office Buildings,3742,0,1931,146570,162858,2,Arcadia Station,A,895,65,100,3.0,8.6,yes
+5772029025,414 E COLORADO BLVD,Residential,Single,4669,1,1948,209924,61223,2,Arcadia Station,A,2447,55,80,2.5,8.6,yes
+5773015941,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4658,0,,0,0,2,Arcadia Station,A,1874,55,80,2.5,8.6,yes
+5773010006,115 E HUNTINGTON DR,Commercial,Stores,3696,1,1946,239846,197519,2,Arcadia Station,A,697,65,100,3.0,8.5,yes
+5773010013,143 E HUNTINGTON DR,Commercial,Parking Lots (Commercial Use Properties),3699,0,1998,115623,16771,2,Arcadia Station,A,889,65,100,3.0,8.5,yes
+5773014028,,Commercial,Commercial,3699,0,,192037,0,2,Arcadia Station,A,1034,65,100,3.0,8.5,yes
+5773015944,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4612,0,,0,0,2,Arcadia Station,A,2063,55,80,2.5,8.5,yes
+5772007064,812 COUNTRY OAKS CIR,Residential,Single,4639,1,1997,272141,464662,2,Arcadia Station,A,2243,55,80,2.5,8.5,yes
+5772007079,802 COUNTRY OAKS LN,Residential,Single,4620,1,1992,790704,530604,2,Arcadia Station,A,2137,55,80,2.5,8.5,yes
+5773010005,113 E HUNTINGTON DR,Commercial,Stores,3644,0,1946,344014,223355,2,Arcadia Station,A,688,65,100,3.0,8.4,yes
+5773017009,125 BONITA ST,Residential,Single,4500,1,1938,601291,150313,2,Arcadia Station,A,1568,55,80,2.5,8.3,yes
+5779003020,162 DIAMOND ST,Residential,Single,4531,1,1938,49797,95099,2,Arcadia Station,A,2610,55,80,2.5,8.3,yes
+5773012006,23 E HUNTINGTON DR,Commercial,Stores,3585,0,1954,177904,101652,2,Arcadia Station,A,831,65,100,3.0,8.2,yes
+5773016017,212 S 3RD AVE,Residential,Single,4454,1,1939,190034,81672,2,Arcadia Station,A,2333,55,80,2.5,8.2,yes
+5772007039,812 N 1ST AVE,Residential,Single,4474,1,1991,918813,273590,2,Arcadia Station,A,2248,55,80,2.5,8.2,yes
+5772007043,716 N 1ST AVE,Residential,Single,4480,1,1991,200396,510385,2,Arcadia Station,A,1977,55,80,2.5,8.2,yes
+5772007045,706 N 1ST AVE,Residential,Single,4489,1,1991,280113,352740,2,Arcadia Station,A,1868,55,80,2.5,8.2,yes
+5772007077,152 COUNTRY OAKS CIR,Residential,Single,4459,1,1994,550417,429669,2,Arcadia Station,A,1825,55,80,2.5,8.2,yes
+5772009029,605 LORENA AVE,Residential,Single,4478,1,1976,637500,279276,2,Arcadia Station,A,1494,55,80,2.5,8.2,yes
+5773011061,,Commercial,Parking Lots (Commercial Use Properties),3507,0,1980,243415,48506,2,Arcadia Station,A,396,65,100,3.0,8.1,yes
+5779003019,170 DIAMOND ST,Residential,Single,4414,1,1938,510275,339972,2,Arcadia Station,A,2635,55,80,2.5,8.1,yes
+5773012005,21 E HUNTINGTON DR,Commercial,Stores,3480,0,1953,1273449,1114268,2,Arcadia Station,A,847,65,100,3.0,8.0,yes
+5773018015,105 S 1ST AVE,Commercial,Stores,4379,0,1950,458836,422611,2,Arcadia Station,A,1321,55,80,2.5,8.0,yes
+5772007042,102 COUNTRY OAKS DR,Residential,Single,4361,1,1991,194329,516452,2,Arcadia Station,A,2029,55,80,2.5,8.0,yes
+5772007082,709 COUNTRY OAKS CIR,Residential,Single,4378,1,1996,448532,315628,2,Arcadia Station,A,1997,55,80,2.5,8.0,yes
+5772007094,713 COUNTRY OAKS LN,Residential,Single,4343,1,1996,987339,521240,2,Arcadia Station,A,2077,55,80,2.5,8.0,yes
+5775022012,300 ROLYN PL,Commercial,Office Buildings,3443,0,1962,231274,334083,2,Arcadia Station,A,1255,65,100,3.0,7.9,yes
+5772007060,821 COUNTRY OAKS LN,Residential,Single,4327,1,1999,577205,452537,2,Arcadia Station,A,2376,55,80,2.5,7.9,yes
+5772007078,708 COUNTRY OAKS LN,Residential,Single,4282,1,1992,304973,440891,2,Arcadia Station,A,1946,55,80,2.5,7.9,yes
+5773012012,49 E HUNTINGTON DR,Commercial,Professional Buildings,3369,0,1952,900000,388000,2,Arcadia Station,A,680,65,100,3.0,7.7,yes
+5773010012,141 E HUNTINGTON DR,Commercial,Store Combination,3365,0,1948,162858,390873,2,Arcadia Station,A,874,65,100,3.0,7.7,yes
+5772007057,805 COUNTRY OAKS LN,Residential,Single,4201,1,1992,372859,432249,2,Arcadia Station,A,2197,55,80,2.5,7.7,yes
+5772007061,826 COUNTRY OAKS LN,Residential,Single,4187,1,1999,774877,460805,2,Arcadia Station,A,2386,55,80,2.5,7.7,yes
+5772007070,712 COUNTRY OAKS CIR,Residential,Single,4202,1,1997,330591,541852,2,Arcadia Station,A,2039,55,80,2.5,7.7,yes
+5772007090,707 COUNTRY OAKS LN,Residential,Single,4196,1,1992,411854,422005,2,Arcadia Station,A,1926,55,80,2.5,7.7,yes
+5772007096,718 COUNTRY OAKS CIR,Residential,Single,4189,1,1997,829091,453294,2,Arcadia Station,A,2130,55,80,2.5,7.7,yes
+5773014052,,Commercial,Parking Lots (Commercial Use Properties),4139,0,1995,211386,12806,2,Arcadia Station,A,1326,55,80,2.5,7.6,yes
+5772006022,721 N 1ST AVE,Residential,Single,4129,1,1923,517599,129397,2,Arcadia Station,A,2001,55,80,2.5,7.6,yes
+5772007065,808 COUNTRY OAKS CIR,Residential,Single,4121,1,1997,830622,263447,2,Arcadia Station,A,2244,55,80,2.5,7.6,yes
+5772007072,702 COUNTRY OAKS CIR,Residential,Single,4140,1,1998,774634,620416,2,Arcadia Station,A,1953,55,80,2.5,7.6,yes
+5773016027,221 S 3RD AVE,Residential,Single,4003,1,1925,20218,18973,2,Arcadia Station,A,2342,55,80,2.5,7.4,yes
+5773017003,118 S 1ST AVE,Commercial,Stores,4050,0,1952,87303,85912,2,Arcadia Station,A,1477,55,80,2.5,7.4,yes
+5773016026,217 S 3RD AVE,Residential,Single,4001,1,1989,782578,343182,2,Arcadia Station,A,2310,55,80,2.5,7.3,yes
+5773017011,137 1/2 BONITA ST,Residential,Single,4000,1,1921,710274,189405,2,Arcadia Station,A,1529,55,80,2.5,7.3,yes
+5773017012,137 BONITA ST,Residential,Single,4000,1,1938,314951,127726,2,Arcadia Station,A,1605,55,80,2.5,7.3,yes
+5773020004,,Commercial,Parking Lots (Commercial Use Properties),4000,0,1948,546628,10824,2,Arcadia Station,A,1943,55,80,2.5,7.3,yes
+5773020005,,Commercial,Parking Lots (Commercial Use Properties),4000,0,1962,10968,2956,2,Arcadia Station,A,1864,55,80,2.5,7.3,yes
+5772007058,809 COUNTRY OAKS LN,Residential,Single,3952,1,1992,756366,408215,2,Arcadia Station,A,2253,55,80,2.5,7.3,yes
+5772007071,706 COUNTRY OAKS CIR,Residential,Single,3954,1,1998,612019,849962,2,Arcadia Station,A,1992,55,80,2.5,7.3,yes
+5772007091,711 COUNTRY OAKS LN,Residential,Single,3955,1,1992,299892,327174,2,Arcadia Station,A,1981,55,80,2.5,7.3,yes
+5772007093,703 COUNTRY OAKS DR,Residential,Single,3951,1,1992,433136,231629,2,Arcadia Station,A,1873,55,80,2.5,7.3,yes
+5773019009,227 S 1ST AVE,Commercial,Store Combination,3932,0,1947,848966,514685,2,Arcadia Station,A,1962,55,80,2.5,7.2,yes
+5772007067,802 COUNTRY OAKS CIR,Residential,Single,3946,1,1994,342647,522546,2,Arcadia Station,A,2181,55,80,2.5,7.2,yes
+5772007092,106 COUNTRY OAKS DR,Residential,Single,3762,1,1992,324996,490454,2,Arcadia Station,A,2034,55,80,2.5,6.9,yes
+5773010001,2 N 1ST AVE,Commercial,Store Combination,2978,0,1923,305965,659608,2,Arcadia Station,A,758,65,100,3.0,6.8,yes
+5773010010,133 E HUNTINGTON DR,Commercial,Store Combination,2957,0,1946,637181,580291,2,Arcadia Station,A,827,65,100,3.0,6.8,yes
+5773018014,107 S 1ST AVE,Commercial,Stores,3636,0,1950,203791,156761,2,Arcadia Station,A,1351,55,80,2.5,6.7,yes
+5773015946,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,3517,0,,0,0,2,Arcadia Station,A,2478,55,80,2.5,6.5,yes
+5773017008,127 BONITA ST,Residential,Single,3500,1,1937,437904,109468,2,Arcadia Station,A,1500,55,80,2.5,6.4,yes
+5772028901,,Government,Government Parcel,3498,0,,0,0,2,Arcadia Station,A,1419,55,80,2.5,6.4,no (public or institutional use)
+5773010002,105 E HUNTINGTON DR,Commercial,Stores,2762,0,1926,277081,315709,2,Arcadia Station,A,772,65,100,3.0,6.3,yes
+5773017004,114 S 1ST AVE,Commercial,Stores,3375,0,1948,47104,49449,2,Arcadia Station,A,1452,55,80,2.5,6.2,yes
+5772007086,,Residential,Single,3331,0,,9,0,2,Arcadia Station,A,2090,55,80,2.5,6.1,yes
+5773015948,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,3274,0,,0,0,2,Arcadia Station,A,2506,55,80,2.5,6.0,yes
+5773005905,,Unknown,,2483,0,,0,0,2,Arcadia Station,A,626,65,100,3.0,5.7,yes
+5773011059,,Commercial,Parking Lots (Commercial Use Properties),1648,0,1992,125032,12498,2,Arcadia Station,A,161,85,140,4.0,5.3,yes
+5773014034,,Commercial,Commercial,2224,0,,16216,0,2,Arcadia Station,A,925,65,100,3.0,5.1,yes
+5773002900,,Commercial,Parking Lots (Commercial Use Properties),191,0,,0,0,2,Arcadia Station,A,1167,65,100,3.0,0.0,yes
+5773002901,,Commercial,Parking Lots (Commercial Use Properties),27,0,,0,0,2,Arcadia Station,A,1166,65,100,3.0,0.0,yes
+5773005902,,Industrial,Industrial,56,0,,0,0,2,Arcadia Station,A,1088,65,100,3.0,0.0,yes
+5773005903,,Government,Government Parcel,12,0,,0,0,2,Arcadia Station,A,1049,65,100,3.0,0.0,no (public or institutional use)
+5773005904,,Government,Government Parcel,235,0,,0,0,2,Arcadia Station,A,981,65,100,3.0,0.0,no (public or institutional use)
+5773006079,,Unknown,,949,0,,312120,0,2,Arcadia Station,A,480,65,100,3.0,0.0,yes
+5773006908,,Commercial,Parking Lots (Commercial Use Properties),1798,0,,0,0,2,Arcadia Station,A,315,65,100,3.0,0.0,yes
+5773006913,,Government,Government Parcel,2081,0,,0,0,2,Arcadia Station,A,427,65,100,3.0,0.0,no (public or institutional use)
+5773006924,,Government,Government Parcel,284,0,,0,0,2,Arcadia Station,A,616,65,100,3.0,0.0,no (public or institutional use)
+5773006928,,Government,Government Parcel,1369,0,,0,0,2,Arcadia Station,A,135,85,140,4.0,0.0,no (public or institutional use)
+5775023011,20 SAN RAFAEL RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",2232,0,1948,224199,179351,2,Arcadia Station,A,2202,55,80,2.5,0.0,yes
+5775025033,15 W HUNTINGTON DR,Commercial,Store Combination,1963,2,1953,527749,105105,2,Arcadia Station,A,1276,65,100,3.0,0.0,yes
+5773010035,,Industrial,Industrial,1270,0,,136090,0,2,Arcadia Station,A,691,65,100,3.0,0.0,yes
+5773010907,,Industrial,Industrial,1644,0,,0,0,2,Arcadia Station,A,993,65,100,3.0,0.0,yes
+5773010912,,Commercial,Store Combination,18,0,,0,0,2,Arcadia Station,A,1259,65,100,3.0,0.0,yes
+5773010913,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1247,0,,0,0,2,Arcadia Station,A,656,65,100,3.0,0.0,yes
+5773010914,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,38,0,,0,0,2,Arcadia Station,A,1268,65,100,3.0,0.0,yes
+5773011050,,Commercial,Commercial,641,0,,212,0,2,Arcadia Station,A,286,65,100,3.0,0.0,yes
+5773011051,,Commercial,Commercial,909,0,,53778,0,2,Arcadia Station,A,287,65,100,3.0,0.0,yes
+5773011926,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1856,0,,0,0,2,Arcadia Station,A,300,65,100,3.0,0.0,yes
+5773011938,,Commercial,Office Buildings,50,0,,0,0,2,Arcadia Station,A,146,85,140,4.0,0.0,yes
+5773011939,,Commercial,Parking Lots (Commercial Use Properties),241,0,,0,0,2,Arcadia Station,A,612,65,100,3.0,0.0,yes
+5773011942,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,952,0,,0,0,2,Arcadia Station,A,144,85,140,4.0,0.0,yes
+5773011944,,Commercial,Parking Lots (Commercial Use Properties),341,0,,0,0,2,Arcadia Station,A,144,85,140,4.0,0.0,yes
+5773014911,,Commercial,Parking Lots (Commercial Use Properties),1338,0,,0,0,2,Arcadia Station,A,1214,65,100,3.0,0.0,yes
+5773015815,,Unknown,,762,0,,0,0,2,Arcadia Station,A,1802,55,80,2.5,0.0,yes
+5773015816,,Unknown,,932,0,,0,0,2,Arcadia Station,A,1837,55,80,2.5,0.0,yes
+5773015940,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,383,0,,0,0,2,Arcadia Station,A,1856,55,80,2.5,0.0,yes
+5773017001,126 S 1ST AVE,Commercial,Office Buildings,2700,0,1954,159896,105523,2,Arcadia Station,A,1542,55,80,2.5,0.0,yes
+5773019007,55 CALIFORNIA ST,Residential,Single,2081,1,1923,209083,63964,2,Arcadia Station,A,1964,55,80,2.5,0.0,yes
+5773019008,57 CALIFORNIA ST,Commercial,Stores,1196,0,1951,265302,228159,2,Arcadia Station,A,1963,55,80,2.5,0.0,yes
+5770030010,,Residential,Single,1115,0,,1250,0,2,Arcadia Station,A,2632,55,80,2.5,0.0,yes
+5775026906,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1502,0,,0,0,2,Arcadia Station,A,1843,55,80,2.5,0.0,yes
+5772007087,,Residential,Single,525,0,,9,0,2,Arcadia Station,A,2310,55,80,2.5,0.0,yes
+5772010007,,Miscellaneous,Rights of Way,2452,0,,192,0,2,Arcadia Station,A,1781,55,80,2.5,0.0,yes
+5772028900,,Government,Government Parcel,48,0,,0,0,2,Arcadia Station,A,1568,55,80,2.5,0.0,no (public or institutional use)

@@ -1,0 +1,194 @@
+{
+ "slug": "long-beach",
+ "name": "Long Beach",
+ "county": "Los Angeles",
+ "population": 466742,
+ "half_mile": true,
+ "totals": {
+  "lots": 7496,
+  "acres": 1634.1,
+  "sb79_homes": 143220,
+  "existing": 37737
+ },
+ "excluded": {
+  "lots": 244,
+  "acres": 496.9,
+  "sb79_homes": 44340,
+  "existing": 282
+ },
+ "by_station": [
+  {
+   "station": "Wardlow Station",
+   "lots": 1735,
+   "acres": 427.6,
+   "sb79_homes": 36177,
+   "existing": 3447,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Willow Street Station",
+   "lots": 1393,
+   "acres": 270.5,
+   "sb79_homes": 23555,
+   "existing": 2738,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Pacific Coast Hwy Station",
+   "lots": 1580,
+   "acres": 259.9,
+   "sb79_homes": 22447,
+   "existing": 6064,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Anaheim Street Station",
+   "lots": 1131,
+   "acres": 204.7,
+   "sb79_homes": 18274,
+   "existing": 5354,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Pacific Ave Station",
+   "lots": 735,
+   "acres": 124.5,
+   "sb79_homes": 10929,
+   "existing": 6551,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "5th Street Station",
+   "lots": 509,
+   "acres": 102.4,
+   "sb79_homes": 9860,
+   "existing": 3394,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Downtown Long Beach Station",
+   "lots": 51,
+   "acres": 88.7,
+   "sb79_homes": 7771,
+   "existing": 2546,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "1st Street Station",
+   "lots": 318,
+   "acres": 75.9,
+   "sb79_homes": 6982,
+   "existing": 6246,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Del Amo Station",
+   "lots": 6,
+   "acres": 52.9,
+   "sb79_homes": 4234,
+   "existing": 0,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "1st & Shelter E S",
+   "lots": 10,
+   "acres": 12.3,
+   "sb79_homes": 1236,
+   "existing": 160,
+   "tier": 2,
+   "line": "LBT 91/92/93/94"
+  },
+  {
+   "station": "1st & Shelter C N",
+   "lots": 14,
+   "acres": 4.7,
+   "sb79_homes": 550,
+   "existing": 102,
+   "tier": 2,
+   "line": "LBT 191/192"
+  },
+  {
+   "station": "1st & Shelter H S",
+   "lots": 3,
+   "acres": 4.6,
+   "sb79_homes": 539,
+   "existing": 399,
+   "tier": 2,
+   "line": "LBT 21/22"
+  },
+  {
+   "station": "1st & Shelter G S",
+   "lots": 10,
+   "acres": 3.5,
+   "sb79_homes": 414,
+   "existing": 362,
+   "tier": 2,
+   "line": "LBT 51 and 61"
+  },
+  {
+   "station": "1st & Shelter F S",
+   "lots": 1,
+   "acres": 1.8,
+   "sb79_homes": 252,
+   "existing": 374,
+   "tier": 2,
+   "line": "LBT 172/173/174"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 6175,
+   "acres": 960.6,
+   "sb79_homes": 81213,
+   "existing": 30187
+  },
+  {
+   "use": "Commercial",
+   "lots": 1215,
+   "acres": 456.8,
+   "sb79_homes": 43535,
+   "existing": 7522
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 24,
+   "acres": 140.8,
+   "sb79_homes": 12021,
+   "existing": 17
+  },
+  {
+   "use": "Unknown",
+   "lots": 34,
+   "acres": 38.0,
+   "sb79_homes": 3345,
+   "existing": 8
+  },
+  {
+   "use": "Industrial",
+   "lots": 43,
+   "acres": 37.0,
+   "sb79_homes": 3048,
+   "existing": 3
+  },
+  {
+   "use": "Irrigated Farm",
+   "lots": 5,
+   "acres": 0.8,
+   "sb79_homes": 58,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 7496
+ }
+}

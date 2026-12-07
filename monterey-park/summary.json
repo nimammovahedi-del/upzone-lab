@@ -1,0 +1,72 @@
+{
+ "slug": "monterey-park",
+ "name": "Monterey Park",
+ "county": "Los Angeles",
+ "population": 61096,
+ "half_mile": true,
+ "totals": {
+  "lots": 522,
+  "acres": 157.8,
+  "sb79_homes": 13066,
+  "existing": 670
+ },
+ "excluded": {
+  "lots": 14,
+  "acres": 116.5,
+  "sb79_homes": 9333,
+  "existing": 1
+ },
+ "by_station": [
+  {
+   "station": "Atlantic Station",
+   "lots": 493,
+   "acres": 83.8,
+   "sb79_homes": 6813,
+   "existing": 644,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Cal State LA",
+   "lots": 29,
+   "acres": 74.0,
+   "sb79_homes": 6254,
+   "existing": 26,
+   "tier": 2,
+   "line": "SB"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 498,
+   "acres": 73.5,
+   "sb79_homes": 5932,
+   "existing": 624
+  },
+  {
+   "use": "Unknown",
+   "lots": 1,
+   "acres": 46.8,
+   "sb79_homes": 3746,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 22,
+   "acres": 34.9,
+   "sb79_homes": 3185,
+   "existing": 46
+  },
+  {
+   "use": "Industrial",
+   "lots": 1,
+   "acres": 2.5,
+   "sb79_homes": 202,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 522
+ }
+}

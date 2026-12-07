@@ -1,0 +1,79 @@
+{
+ "slug": "glendora",
+ "name": "Glendora",
+ "county": "Los Angeles",
+ "population": 52558,
+ "half_mile": true,
+ "totals": {
+  "lots": 1980,
+  "acres": 552.0,
+  "sb79_homes": 48163,
+  "existing": 3481
+ },
+ "excluded": {
+  "lots": 60,
+  "acres": 148.4,
+  "sb79_homes": 13561,
+  "existing": 151
+ },
+ "by_station": [
+  {
+   "station": "Glendora Station",
+   "lots": 1713,
+   "acres": 438.9,
+   "sb79_homes": 38458,
+   "existing": 3165,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "APU / Citrus College Station",
+   "lots": 267,
+   "acres": 113.1,
+   "sb79_homes": 9705,
+   "existing": 316,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1719,
+   "acres": 398.2,
+   "sb79_homes": 33871,
+   "existing": 3348
+  },
+  {
+   "use": "Commercial",
+   "lots": 227,
+   "acres": 115.3,
+   "sb79_homes": 10424,
+   "existing": 128
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 11,
+   "acres": 22.2,
+   "sb79_homes": 2214,
+   "existing": 1
+  },
+  {
+   "use": "Industrial",
+   "lots": 20,
+   "acres": 14.0,
+   "sb79_homes": 1453,
+   "existing": 4
+  },
+  {
+   "use": "Unknown",
+   "lots": 3,
+   "acres": 2.3,
+   "sb79_homes": 202,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1980
+ }
+}

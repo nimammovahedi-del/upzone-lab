@@ -1,0 +1,88 @@
+{
+ "slug": "paramount",
+ "name": "Paramount",
+ "county": "Los Angeles",
+ "population": 53733,
+ "half_mile": true,
+ "totals": {
+  "lots": 1540,
+  "acres": 488.5,
+  "sb79_homes": 42914,
+  "existing": 3031
+ },
+ "excluded": {
+  "lots": 24,
+  "acres": 90.6,
+  "sb79_homes": 7768,
+  "existing": 16
+ },
+ "by_station": [
+  {
+   "station": "Paramount/Rosecrans",
+   "lots": 890,
+   "acres": 327.2,
+   "sb79_homes": 28895,
+   "existing": 1673,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "I-105/C",
+   "lots": 648,
+   "acres": 160.7,
+   "sb79_homes": 13977,
+   "existing": 1357,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Lakewood Blvd Station",
+   "lots": 2,
+   "acres": 0.5,
+   "sb79_homes": 41,
+   "existing": 1,
+   "tier": 2,
+   "line": "C"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1364,
+   "acres": 231.2,
+   "sb79_homes": 19866,
+   "existing": 2942
+  },
+  {
+   "use": "Industrial",
+   "lots": 68,
+   "acres": 146.9,
+   "sb79_homes": 12428,
+   "existing": 53
+  },
+  {
+   "use": "Commercial",
+   "lots": 82,
+   "acres": 68.3,
+   "sb79_homes": 6583,
+   "existing": 36
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 24,
+   "acres": 41.7,
+   "sb79_homes": 4011,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 2,
+   "acres": 0.3,
+   "sb79_homes": 26,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1540
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "downey",
+ "name": "Downey",
+ "county": "Los Angeles",
+ "population": 114355,
+ "half_mile": true,
+ "totals": {
+  "lots": 1624,
+  "acres": 384.1,
+  "sb79_homes": 32945,
+  "existing": 3301
+ },
+ "excluded": {
+  "lots": 33,
+  "acres": 223.1,
+  "sb79_homes": 23979,
+  "existing": 3
+ },
+ "by_station": [
+  {
+   "station": "Lakewood Blvd Station",
+   "lots": 1386,
+   "acres": 276.4,
+   "sb79_homes": 23367,
+   "existing": 2542,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Gardendale",
+   "lots": 101,
+   "acres": 55.7,
+   "sb79_homes": 5420,
+   "existing": 97,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Norwalk Station",
+   "lots": 136,
+   "acres": 51.6,
+   "sb79_homes": 4129,
+   "existing": 661,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "I-105/C",
+   "lots": 1,
+   "acres": 0.4,
+   "sb79_homes": 30,
+   "existing": 1,
+   "tier": 2,
+   "line": "SE Gateway"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1553,
+   "acres": 274.5,
+   "sb79_homes": 23120,
+   "existing": 3194
+  },
+  {
+   "use": "Industrial",
+   "lots": 10,
+   "acres": 43.1,
+   "sb79_homes": 4226,
+   "existing": 6
+  },
+  {
+   "use": "Commercial",
+   "lots": 53,
+   "acres": 51.4,
+   "sb79_homes": 4197,
+   "existing": 101
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 8,
+   "acres": 15.2,
+   "sb79_homes": 1401,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1624
+ }
+}

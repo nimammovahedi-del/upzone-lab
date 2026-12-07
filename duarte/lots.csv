@@ -1,0 +1,121 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8533005044,1500 DUARTE RD,Institutional,Hospitals,759409,0,1995,1926499,302306382,2,Duarte / City of Hope Station,A,313,65,100,3.0,1743.4,no (public or institutional use)
+8533005045,,Institutional,Hospitals,637756,0,2014,1582137,36847227,2,Duarte / City of Hope Station,A,610,65,100,3.0,1464.1,no (public or institutional use)
+8528011030,1801 HIGHLAND AVE,Industrial,"Warehousing, Distribution, Storage",283983,0,,4610968,3487748,2,Duarte / City of Hope Station,A,22,85,140,4.0,912.7,yes
+8528011028,1700 FASANA RD,Residential,Five or more apartments,189182,344,2022,26142186,134508114,2,Duarte / City of Hope Station,A,256,65,100,3.0,434.3,yes
+8528011029,1750 FASANA RD,Residential,Five or more apartments,143226,0,,16892435,51408000,2,Duarte / City of Hope Station,A,234,65,100,3.0,328.8,yes
+8528011024,1716 EVERGREEN ST,Industrial,"Warehousing, Distribution, Storage",136557,14,1978,3017599,3302851,2,Duarte / City of Hope Station,A,638,65,100,3.0,313.5,yes
+8528014919,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,84754,0,,0,0,2,Duarte / City of Hope Station,A,61,85,140,4.0,272.4,yes
+8528014067,1800 HIGHLAND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,83032,0,1979,3018680,3172337,2,Duarte / City of Hope Station,A,138,85,140,4.0,266.9,yes
+8528011901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,60184,0,,0,0,2,Duarte / City of Hope Station,A,0,85,140,4.0,193.4,yes
+8528014068,1800 HIGHLAND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,45795,1,1979,2414943,4508624,2,Duarte / City of Hope Station,A,83,85,140,4.0,147.2,yes
+8528011906,,Industrial,Parking Lots (Industrial Use Properties),60108,0,,0,0,2,Duarte / City of Hope Station,A,379,65,100,3.0,138.0,yes
+8528012070,1718 HIGHLAND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,53895,0,1977,1567718,631784,2,Duarte / City of Hope Station,A,265,65,100,3.0,123.7,yes
+8528014086,1801 FLOWER AVE,Industrial,"Warehousing, Distribution, Storage",52936,0,1983,4416322,2481167,2,Duarte / City of Hope Station,A,989,65,100,3.0,121.5,yes
+8528012056,1504 HIGHLAND AVE,Industrial,"Warehousing, Distribution, Storage",51721,0,1977,2095053,929732,2,Duarte / City of Hope Station,A,541,65,100,3.0,118.7,yes
+8528012066,1803 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",51680,0,1977,1582093,1254518,2,Duarte / City of Hope Station,A,581,65,100,3.0,118.6,yes
+8528012076,1804 EVERGREEN ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,48630,0,1977,1533301,1187610,2,Duarte / City of Hope Station,A,738,65,100,3.0,111.6,yes
+8528013128,1857 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",46280,2,1979,1178073,1059015,2,Duarte / City of Hope Station,A,966,65,100,3.0,106.2,yes
+8528014063,1800 HIGHLAND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,30659,1,1979,1207469,1996433,2,Duarte / City of Hope Station,A,71,85,140,4.0,98.5,yes
+8528014083,1802 SANTO DOMINGO AVE,Industrial,"Warehousing, Distribution, Storage",41012,0,1983,731797,975733,2,Duarte / City of Hope Station,A,691,65,100,3.0,94.1,yes
+8528009900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,38528,0,,0,0,2,Duarte / City of Hope Station,A,571,65,100,3.0,88.4,yes
+8528013126,1860 EVERGREEN ST,Industrial,"Warehousing, Distribution, Storage",30920,0,1979,3121200,1747872,2,Duarte / City of Hope Station,A,1176,65,100,3.0,71.0,yes
+8528013122,1855 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",30175,1,1979,1250376,925525,2,Duarte / City of Hope Station,A,836,65,100,3.0,69.3,yes
+8529012065,1434 HIGHLAND AVE   NO 1,Residential,Single,29613,16,1979,41132,121526,2,Duarte / City of Hope Station,A,1289,65,100,3.0,68.0,yes
+8528012071,1849 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",28451,0,1979,953430,1059367,2,Duarte / City of Hope Station,A,729,65,100,3.0,65.3,yes
+8528013112,1850 EVERGREEN ST,Industrial,"Warehousing, Distribution, Storage",27828,1,1979,1080203,803871,2,Duarte / City of Hope Station,A,962,65,100,3.0,63.9,yes
+8528014087,1801 FLOWER AVE,Industrial,"Warehousing, Distribution, Storage",26483,0,1983,2208161,2097752,2,Duarte / City of Hope Station,A,985,65,100,3.0,60.8,yes
+8528012069,1824 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",26058,0,1977,914483,898968,2,Duarte / City of Hope Station,A,410,65,100,3.0,59.8,yes
+8528012072,1848 EVERGREEN ST,Industrial,"Warehousing, Distribution, Storage",26066,0,1979,768701,1012122,2,Duarte / City of Hope Station,A,866,65,100,3.0,59.8,yes
+8528013120,1859 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",24565,1,1979,1143444,751402,2,Duarte / City of Hope Station,A,1075,65,100,3.0,56.4,yes
+8528012068,1846 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",23467,0,1977,486538,515314,2,Duarte / City of Hope Station,A,510,65,100,3.0,53.9,yes
+8528014060,1854 BUSINESS CENTER DR,Industrial,Heavy Manufacturing,23125,0,1979,639621,439733,2,Duarte / City of Hope Station,A,778,65,100,3.0,53.1,yes
+8528014084,1802 SANTO DOMINGO AVE,Industrial,"Warehousing, Distribution, Storage",22563,0,1983,567312,1052399,2,Duarte / City of Hope Station,A,684,65,100,3.0,51.8,yes
+8528014069,1862 BUSINESS CENTER DR,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,22453,0,1979,238788,669916,2,Duarte / City of Hope Station,A,1017,65,100,3.0,51.5,yes
+8528013124,1863 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",22166,0,1979,1000298,562666,2,Duarte / City of Hope Station,A,1189,65,100,3.0,50.9,yes
+8528013125,1869 BUSINESS CENTER DR,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,21455,1,1979,975733,836341,2,Duarte / City of Hope Station,A,1310,65,100,3.0,49.3,yes
+8528014059,1858 BUSINESS CENTER DR,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20623,0,1979,980705,484219,2,Duarte / City of Hope Station,A,901,65,100,3.0,47.3,yes
+8528014071,1870 BUSINESS CENTER DR,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,19704,0,1979,119116,468863,2,Duarte / City of Hope Station,A,1255,65,100,3.0,45.2,yes
+8528014088,1801 FLOWER AVE,Industrial,"Warehousing, Distribution, Storage",19563,0,1983,1523631,1462906,2,Duarte / City of Hope Station,A,984,65,100,3.0,44.9,yes
+8528014076,1866 BUSINESS CENTER DR,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,19362,0,1979,849414,849414,2,Duarte / City of Hope Station,A,1145,65,100,3.0,44.4,yes
+8528012067,1850 BUSINESS CENTER DR,Industrial,"Warehousing, Distribution, Storage",18842,0,1977,478320,543559,2,Duarte / City of Hope Station,A,619,65,100,3.0,43.3,yes
+8528008052,1615 EASTFORD AVE,Residential,Single,15295,1,1914,608071,202690,2,Duarte / City of Hope Station,A,1101,65,100,3.0,35.1,yes
+8528014085,1802 SANTO DOMINGO AVE,Industrial,"Warehousing, Distribution, Storage",15063,0,1983,313619,735981,2,Duarte / City of Hope Station,A,683,65,100,3.0,34.6,yes
+8530023901,1739 CENTRAL AVE,Government,Government Parcel,14394,0,,0,0,2,Duarte / City of Hope Station,A,1289,65,100,3.0,33.0,no (public or institutional use)
+8528009025,1551 3 RANCH RD,Residential,Single,12490,1,1927,17467,27716,2,Duarte / City of Hope Station,A,666,65,100,3.0,28.7,yes
+8528010058,1538 FAIRDALE AVE   UNIT A,Residential,Two Units,11354,2,1949,473516,207160,2,Duarte / City of Hope Station,A,997,65,100,3.0,26.1,yes
+8530023900,1435 HIGHLAND AVE,Government,Government Parcel,10942,0,,0,0,2,Duarte / City of Hope Station,A,1285,65,100,3.0,25.1,no (public or institutional use)
+8528010059,1539 GLENFORD AVE,Residential,Single,10618,1,1949,492045,137986,2,Duarte / City of Hope Station,A,931,65,100,3.0,24.4,yes
+8528009028,1640 FAIRDALE AVE,Residential,Single,10226,1,1949,13719,97575,2,Duarte / City of Hope Station,A,664,65,100,3.0,23.5,yes
+8530023908,1723 CENTRAL AVE,Government,Government Parcel,10103,0,,0,0,2,Duarte / City of Hope Station,A,1312,65,100,3.0,23.2,no (public or institutional use)
+8528010066,1538 GLENFORD AVE,Residential,Single,9856,1,1949,676986,290725,2,Duarte / City of Hope Station,A,870,65,100,3.0,22.6,yes
+8528010067,1539 DENNING AVE,Residential,Single,9703,1,1949,234774,77609,2,Duarte / City of Hope Station,A,852,65,100,3.0,22.3,yes
+8528010055,1616 FAIRDALE AVE,Residential,Single,8622,1,1949,255707,431285,2,Duarte / City of Hope Station,A,852,65,100,3.0,19.8,yes
+8528010062,1615 GLENFORD AVE,Residential,Single,8561,1,1949,173830,127611,2,Duarte / City of Hope Station,A,773,65,100,3.0,19.7,yes
+8528009048,1472 3 RANCH RD,Residential,Single,8557,1,1949,429613,107703,2,Duarte / City of Hope Station,A,1262,65,100,3.0,19.6,yes
+8528010068,1603 DENNING AVE,Residential,Single,8535,1,1949,127238,133680,2,Duarte / City of Hope Station,A,794,65,100,3.0,19.6,yes
+8528010057,1604 FAIRDALE AVE,Residential,Single,8478,1,1949,337379,205975,2,Duarte / City of Hope Station,A,947,65,100,3.0,19.5,yes
+8528010069,1609 DENNING AVE,Residential,Single,8444,2,1949,328532,101366,2,Duarte / City of Hope Station,A,735,65,100,3.0,19.4,yes
+8528010070,1615 DENNING AVE,Residential,Single,8435,1,1949,254233,92911,2,Duarte / City of Hope Station,A,678,65,100,3.0,19.4,yes
+8528010060,1603 GLENFORD AVE,Residential,Single,8404,1,1949,470854,298943,2,Duarte / City of Hope Station,A,877,65,100,3.0,19.3,yes
+8528010063,1614 GLENFORD AVE,Residential,Single,8403,1,1949,13185,118356,2,Duarte / City of Hope Station,A,700,65,100,3.0,19.3,yes
+8528010056,1610 FAIRDALE AVE,Residential,Single,8299,1,1949,219144,133679,2,Duarte / City of Hope Station,A,900,65,100,3.0,19.1,yes
+8528010065,1602 GLENFORD AVE,Residential,Single,8314,1,1949,191021,113421,2,Duarte / City of Hope Station,A,813,65,100,3.0,19.1,yes
+8528010061,1609 GLENFORD AVE,Residential,Single,8240,1,1949,159258,108177,2,Duarte / City of Hope Station,A,825,65,100,3.0,18.9,yes
+8528010064,1608 GLENFORD AVE,Residential,Single,8187,1,1949,399238,139105,2,Duarte / City of Hope Station,A,757,65,100,3.0,18.8,yes
+8528009030,1542 SANDEFUR ST,Residential,Single,8038,1,1949,196836,51494,2,Duarte / City of Hope Station,A,800,65,100,3.0,18.5,yes
+8528010044,1543 SANDEFUR ST,Residential,Single,8059,1,1949,240445,274983,2,Duarte / City of Hope Station,A,890,65,100,3.0,18.5,yes
+8528009029,1548 SANDEFUR ST,Residential,Single,7967,1,1949,410892,109972,2,Duarte / City of Hope Station,A,698,65,100,3.0,18.3,yes
+8528009027,1636 FAIRDALE AVE,Residential,Single,7922,1,1949,19292,34370,2,Duarte / City of Hope Station,A,718,65,100,3.0,18.2,yes
+8528009037,1558 3 RANCH RD,Residential,Single,7715,1,1949,140923,106057,2,Duarte / City of Hope Station,A,572,65,100,3.0,17.7,yes
+8528009038,1552 3 RANCH RD,Residential,Single,7655,1,1949,424311,129231,2,Duarte / City of Hope Station,A,635,65,100,3.0,17.6,yes
+8528009040,1540 3 RANCH RD,Residential,Single,7655,1,1949,180172,63292,2,Duarte / City of Hope Station,A,760,65,100,3.0,17.6,yes
+8528009042,1528 3 RANCH RD,Residential,Single,7654,1,1949,134466,198973,2,Duarte / City of Hope Station,A,886,65,100,3.0,17.6,yes
+8528009044,1514 3 RANCH RD,Residential,Single,7647,1,1949,410655,137434,2,Duarte / City of Hope Station,A,1011,65,100,3.0,17.6,yes
+8528009046,1502 3 RANCH RD,Residential,Single,7647,1,1949,187439,107877,2,Duarte / City of Hope Station,A,1137,65,100,3.0,17.6,yes
+8528009035,1543 3 RANCH RD,Residential,Single,7630,1,1949,62485,21481,2,Duarte / City of Hope Station,A,761,65,100,3.0,17.5,yes
+8528009036,1559 3 RANCH RD,Residential,Single,7570,1,1949,11964,83882,2,Duarte / City of Hope Station,A,609,65,100,3.0,17.4,yes
+8528009039,1546 3 RANCH RD,Residential,Single,7594,1,1949,420244,118377,2,Duarte / City of Hope Station,A,698,65,100,3.0,17.4,yes
+8528009041,1534 3 RANCH RD,Residential,Single,7594,1,1949,12215,27220,2,Duarte / City of Hope Station,A,823,65,100,3.0,17.4,yes
+8528009043,1520 3 RANCH RD,Residential,Single,7585,1,1949,65238,95949,2,Duarte / City of Hope Station,A,949,65,100,3.0,17.4,yes
+8528009045,1508 3 RANCH RD,Residential,Single,7587,1,1949,16791,50440,2,Duarte / City of Hope Station,A,1074,65,100,3.0,17.4,yes
+8528009047,1480 3 RANCH RD,Residential,Single,7585,1,1949,174759,189276,2,Duarte / City of Hope Station,A,1200,65,100,3.0,17.4,yes
+8528009033,1531 3 RANCH RD,Residential,Single,7471,1,1949,191877,77617,2,Duarte / City of Hope Station,A,886,65,100,3.0,17.2,yes
+8528009026,1628 FAIRDALE AVE,Residential,Single,7421,1,1949,404349,208905,2,Duarte / City of Hope Station,A,779,65,100,3.0,17.0,yes
+8528009034,1537 3 RANCH RD,Residential,Single,7346,1,1949,174218,119657,2,Duarte / City of Hope Station,A,825,65,100,3.0,16.9,yes
+8528008054,1635 EASTFORD AVE,Residential,Single,7300,1,1952,191687,135319,2,Duarte / City of Hope Station,A,1062,65,100,3.0,16.8,yes
+8528008062,1651 EASTFORD AVE,Residential,Single,7335,1,1949,69279,38245,2,Duarte / City of Hope Station,A,1016,65,100,3.0,16.8,yes
+8528008063,1657 EASTFORD AVE,Residential,Single,7307,1,1949,424770,207742,2,Duarte / City of Hope Station,A,1002,65,100,3.0,16.8,yes
+8528008061,1643 EASTFORD AVE,Residential,Single,7238,1,1949,464053,199676,2,Duarte / City of Hope Station,A,1037,65,100,3.0,16.6,yes
+8528010043,1537 SANDEFUR ST,Residential,Single,7185,1,1949,168084,119036,2,Duarte / City of Hope Station,A,937,65,100,3.0,16.5,yes
+8528010049,1536 EASTFORD AVE,Residential,Single,7110,1,1949,360558,122831,2,Duarte / City of Hope Station,A,1191,65,100,3.0,16.3,yes
+8528010071,1537 FAIRDALE AVE,Residential,Single,6958,1,1949,409046,212202,2,Duarte / City of Hope Station,A,1126,65,100,3.0,16.0,yes
+8528008041,1630 DUNCANNON AVE,Residential,Single,6928,1,1949,142804,62851,2,Duarte / City of Hope Station,A,1186,65,100,3.0,15.9,yes
+8528008053,1629 EASTFORD AVE,Residential,Single,6881,1,1952,61126,121211,2,Duarte / City of Hope Station,A,1091,65,100,3.0,15.8,yes
+8528008059,1650 DUNCANNON AVE,Residential,Single,6883,1,1949,204214,217356,2,Duarte / City of Hope Station,A,1118,65,100,3.0,15.8,yes
+8528009031,1536 SANDEFUR ST,Residential,Single,6894,1,1949,73104,203656,2,Duarte / City of Hope Station,A,871,65,100,3.0,15.8,yes
+8528008056,1651 DUNCANNON AVE,Residential,Single,6850,1,1949,263352,65797,2,Duarte / City of Hope Station,A,1264,65,100,3.0,15.7,yes
+8528008060,1642 DUNCANNON AVE,Residential,Single,6843,1,1949,529957,132487,2,Duarte / City of Hope Station,A,1137,65,100,3.0,15.7,yes
+8528009032,1530 SANDEFUR ST,Residential,Single,6828,1,1949,214461,128286,2,Duarte / City of Hope Station,A,926,65,100,3.0,15.7,yes
+8528008039,1637 DUNCANNON AVE,Residential,Single,6799,1,1949,12215,22217,2,Duarte / City of Hope Station,A,1301,65,100,3.0,15.6,yes
+8528008040,1636 DUNCANNON AVE,Residential,Single,6761,1,1949,427316,158576,2,Duarte / City of Hope Station,A,1160,65,100,3.0,15.5,yes
+8528008042,1622 DUNCANNON AVE,Residential,Single,6754,1,1949,470000,314000,2,Duarte / City of Hope Station,A,1208,65,100,3.0,15.5,yes
+8528008055,1645 DUNCANNON AVE,Residential,Single,6758,1,1949,197208,70208,2,Duarte / City of Hope Station,A,1281,65,100,3.0,15.5,yes
+8528008057,1659 DUNCANNON AVE,Residential,Single,6767,1,1949,471939,117984,2,Duarte / City of Hope Station,A,1253,65,100,3.0,15.5,yes
+8528008058,1658 DUNCANNON AVE,Residential,Single,6773,1,1949,253904,63502,2,Duarte / City of Hope Station,A,1103,65,100,3.0,15.5,yes
+8528010042,1531 SANDEFUR ST,Residential,Single,6625,1,1949,639013,126720,2,Duarte / City of Hope Station,A,993,65,100,3.0,15.2,yes
+8528010048,1542 EASTFORD AVE,Residential,Single,6634,1,1949,291332,111279,2,Duarte / City of Hope Station,A,1143,65,100,3.0,15.2,yes
+8528010051,1603 FAIRDALE AVE,Residential,Single,6633,1,1949,391926,118723,2,Duarte / City of Hope Station,A,1075,65,100,3.0,15.2,yes
+8528010052,1611 FAIRDALE AVE,Residential,Single,6575,1,1949,90171,85696,2,Duarte / City of Hope Station,A,1027,65,100,3.0,15.1,yes
+8528010053,1617 FAIRDALE AVE,Residential,Single,6559,1,1949,611345,137000,2,Duarte / City of Hope Station,A,981,65,100,3.0,15.1,yes
+8528010054,1623 FAIRDALE AVE,Residential,Single,6568,1,1949,484579,128950,2,Duarte / City of Hope Station,A,937,65,100,3.0,15.1,yes
+8528010046,1610 EASTFORD AVE,Residential,Single,6542,1,1949,107584,109280,2,Duarte / City of Hope Station,A,1055,65,100,3.0,15.0,yes
+8528010047,1602 EASTFORD AVE,Residential,Single,6541,1,1949,227243,139291,2,Duarte / City of Hope Station,A,1099,65,100,3.0,15.0,yes
+8528010045,1616 EASTFORD AVE,Residential,Single,6496,1,1949,90331,112088,2,Duarte / City of Hope Station,A,1015,65,100,3.0,14.9,yes
+8528008044,1608 DUNCANNON AVE,Residential,Single,6405,1,1949,315236,130529,2,Duarte / City of Hope Station,A,1267,65,100,3.0,14.7,yes
+8528008048,1535 EASTFORD AVE,Residential,Single,6396,1,1949,98648,114959,2,Duarte / City of Hope Station,A,1304,65,100,3.0,14.7,yes
+8528008049,1541 EASTFORD AVE,Residential,Single,6382,1,1949,182125,135588,2,Duarte / City of Hope Station,A,1262,65,100,3.0,14.7,yes
+8528008051,1609 EASTFORD AVE,Residential,Single,6417,1,1949,109958,61117,2,Duarte / City of Hope Station,A,1187,65,100,3.0,14.7,yes
+8528008043,1614 DUNCANNON AVE,Residential,Single,6375,1,1949,134539,98937,2,Duarte / City of Hope Station,A,1234,65,100,3.0,14.6,yes
+8528008050,1603 EASTFORD AVE,Residential,Single,6331,1,1949,115294,69530,2,Duarte / City of Hope Station,A,1223,65,100,3.0,14.5,yes
+8528008045,1602 DUNCANNON AVE,Residential,Single,6269,1,1949,11710,28467,2,Duarte / City of Hope Station,A,1303,65,100,3.0,14.4,yes

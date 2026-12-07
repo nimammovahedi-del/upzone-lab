@@ -1,0 +1,79 @@
+{
+ "slug": "compton",
+ "name": "Compton",
+ "county": "Los Angeles",
+ "population": 95740,
+ "half_mile": true,
+ "totals": {
+  "lots": 2345,
+  "acres": 835.7,
+  "sb79_homes": 72810,
+  "existing": 4181
+ },
+ "excluded": {
+  "lots": 92,
+  "acres": 124.8,
+  "sb79_homes": 10882,
+  "existing": 68
+ },
+ "by_station": [
+  {
+   "station": "Artesia Station",
+   "lots": 404,
+   "acres": 482.9,
+   "sb79_homes": 42788,
+   "existing": 710,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Compton Station",
+   "lots": 1941,
+   "acres": 352.8,
+   "sb79_homes": 30022,
+   "existing": 3471,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 147,
+   "acres": 327.9,
+   "sb79_homes": 28291,
+   "existing": 37
+  },
+  {
+   "use": "Residential",
+   "lots": 1869,
+   "acres": 283.4,
+   "sb79_homes": 23404,
+   "existing": 3744
+  },
+  {
+   "use": "Commercial",
+   "lots": 268,
+   "acres": 141.9,
+   "sb79_homes": 13861,
+   "existing": 399
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 57,
+   "acres": 80.1,
+   "sb79_homes": 7059,
+   "existing": 1
+  },
+  {
+   "use": "Unknown",
+   "lots": 4,
+   "acres": 2.3,
+   "sb79_homes": 195,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 2345
+ }
+}

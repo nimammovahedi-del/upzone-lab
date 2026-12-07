@@ -1,0 +1,70 @@
+{
+ "slug": "claremont",
+ "name": "Claremont",
+ "county": "Los Angeles",
+ "population": 37266,
+ "half_mile": true,
+ "totals": {
+  "lots": 1009,
+  "acres": 283.9,
+  "sb79_homes": 24361,
+  "existing": 2034
+ },
+ "excluded": {
+  "lots": 52,
+  "acres": 177.1,
+  "sb79_homes": 16459,
+  "existing": 1023
+ },
+ "by_station": [
+  {
+   "station": "Claremont",
+   "lots": 1009,
+   "acres": 283.9,
+   "sb79_homes": 24361,
+   "existing": 2034,
+   "tier": 2,
+   "line": "A to Claremont"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 845,
+   "acres": 186.3,
+   "sb79_homes": 15617,
+   "existing": 1679
+  },
+  {
+   "use": "Commercial",
+   "lots": 141,
+   "acres": 66.3,
+   "sb79_homes": 5816,
+   "existing": 354
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 11,
+   "acres": 16.0,
+   "sb79_homes": 1606,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 10,
+   "acres": 13.9,
+   "sb79_homes": 1212,
+   "existing": 1
+  },
+  {
+   "use": "Unknown",
+   "lots": 2,
+   "acres": 1.4,
+   "sb79_homes": 109,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1009
+ }
+}

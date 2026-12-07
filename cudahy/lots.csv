@@ -1,0 +1,94 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+6224034033,4901 PATATA ST,Industrial,"Warehousing, Distribution, Storage",214836,0,1987,16979328,18040536,2,Firestone,SE Gateway,777,65,100,3.0,493.2,yes
+6224033023,4900 CECILIA ST,Industrial,Heavy Manufacturing,203156,2,1942,620152,88574,2,Firestone,SE Gateway,1264,65,100,3.0,466.4,yes
+6224034042,4959 PATATA ST,Industrial,Industrial,133445,0,1989,10930399,4526730,2,Firestone,SE Gateway,812,65,100,3.0,306.3,yes
+6224032015,8354 WILCOX AVE,Industrial,Heavy Manufacturing,113026,0,1932,8659457,3030809,2,Firestone,SE Gateway,960,65,100,3.0,259.5,yes
+6224033024,4916 CECILIA ST,Industrial,"Warehousing, Distribution, Storage",101719,1,1961,4758399,4384109,2,Firestone,SE Gateway,1264,65,100,3.0,233.5,yes
+6224036904,,Miscellaneous,Miscellaneous,69859,0,,0,0,2,Firestone,SE Gateway,1168,65,100,3.0,160.4,yes
+6224036002,8419 ATLANTIC AVE,Industrial,"Warehousing, Distribution, Storage",63748,1,1968,736820,388615,2,Firestone,SE Gateway,1204,65,100,3.0,146.3,yes
+6224033019,4934 CECILIA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,55799,0,1967,1293984,197293,2,Firestone,SE Gateway,1286,65,100,3.0,128.1,yes
+6224034036,,Industrial,Industrial,43969,0,,1751867,0,2,Firestone,SE Gateway,832,65,100,3.0,100.9,yes
+6224034010,4839 PATATA ST,Industrial,Industrial,43923,0,,2433948,0,2,Firestone,SE Gateway,804,65,100,3.0,100.8,yes
+6224034039,,Industrial,Industrial,43577,0,,1494381,0,2,Firestone,SE Gateway,1221,65,100,3.0,100.0,yes
+6224034037,,Industrial,Industrial,33257,0,,1138889,0,2,Firestone,SE Gateway,1148,65,100,3.0,76.3,yes
+6225011012,7322 SALT LAKE AVE,Residential,Five or more apartments,32560,16,1963,550471,518486,2,Florence/Salt Lake,SE Gateway,466,65,100,3.0,74.7,yes
+6224036006,8437 ATLANTIC AVE,Commercial,Service Stations,32022,0,1940,265581,95572,2,Firestone,SE Gateway,1071,65,100,3.0,73.5,yes
+6224034043,4819 PATATA ST,Industrial,Industrial,27416,0,,525000,0,2,Firestone,SE Gateway,868,65,100,3.0,62.9,yes
+6224034044,,Industrial,Industrial,25352,0,,1,1,2,Firestone,SE Gateway,932,65,100,3.0,58.2,yes
+6224034045,8420 S ATLANTIC AVE,Industrial,"Warehousing, Distribution, Storage",24742,0,1987,1,0,2,Firestone,SE Gateway,1090,65,100,3.0,56.8,yes
+6225013010,3822 LIVE OAK ST,Residential,Three Units (Any Combination),19198,3,1954,691881,306349,2,Florence/Salt Lake,SE Gateway,1224,65,100,3.0,44.1,yes
+6225010011,3810 WALNUT ST,Residential,Five or more apartments,19127,6,1920,992809,667077,2,Florence/Salt Lake,SE Gateway,984,65,100,3.0,43.9,yes
+6225013018,3801 FLOWER ST,Residential,Five or more apartments,14730,11,1954,75752,187581,2,Florence/Salt Lake,SE Gateway,1185,65,100,3.0,33.8,yes
+6224031005,8354 WILCOX AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13938,0,1945,1082432,216485,2,Firestone,SE Gateway,1001,65,100,3.0,32.0,yes
+6224034046,,Industrial,Industrial,13742,0,,1,1,2,Firestone,SE Gateway,980,65,100,3.0,31.5,yes
+6225002016,3811 WALNUT ST,Residential,Three Units (Any Combination),13588,3,1916,392032,169877,2,Florence/Salt Lake,SE Gateway,969,65,100,3.0,31.2,yes
+6225013012,3810 LIVE OAK ST,Residential,Four Units (Any Combination),13031,4,1950,475779,431073,2,Florence/Salt Lake,SE Gateway,1132,65,100,3.0,29.9,yes
+6224033017,8347 WILCOX AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12249,0,1956,314009,232196,2,Firestone,SE Gateway,1306,65,100,3.0,28.1,yes
+6225011017,7323 BEAR AVE,Residential,Three Units (Any Combination),11852,3,1923,219060,147098,2,Florence/Salt Lake,SE Gateway,837,65,100,3.0,27.2,yes
+6225010008,3838 WALNUT ST,Residential,Single,11735,1,1925,426229,128872,2,Florence/Salt Lake,SE Gateway,1232,65,100,3.0,26.9,yes
+6225011010,3620 WALNUT ST,Residential,Single,10753,1,2005,199041,234764,2,Florence/Salt Lake,SE Gateway,384,65,100,3.0,24.7,yes
+6225011018,7313 BEAR AVE,Residential,Four Units (Any Combination),10621,4,1954,26467,67740,2,Florence/Salt Lake,SE Gateway,717,65,100,3.0,24.4,yes
+6225002019,3839 WALNUT ST,Residential,Three Units (Any Combination),10597,3,1920,202378,174311,2,Florence/Salt Lake,SE Gateway,1227,65,100,3.0,24.3,yes
+6225011014,3719 LIVE OAK ST,Residential,Three Units (Any Combination),10499,3,1948,165569,138206,2,Florence/Salt Lake,SE Gateway,695,65,100,3.0,24.1,yes
+6225011003,3712 WALNUT ST,Residential,Two Units,10364,2,1955,89233,102300,2,Florence/Salt Lake,SE Gateway,677,65,100,3.0,23.8,yes
+6225010019,3817 LIVE OAK ST,Residential,Two Units,10275,2,1920,259764,211670,2,Florence/Salt Lake,SE Gateway,1077,65,100,3.0,23.6,yes
+6225013020,3819 FLOWER ST,Residential,Single,10187,1,1924,26467,14717,2,Florence/Salt Lake,SE Gateway,1277,65,100,3.0,23.4,yes
+6225002026,3823 WALNUT ST,Residential,Five or more apartments,10075,6,1954,174391,402460,2,Florence/Salt Lake,SE Gateway,1073,65,100,3.0,23.1,yes
+6225010035,3822 WALNUT ST,Residential,Two Units,10021,2,1946,172993,214673,2,Florence/Salt Lake,SE Gateway,1088,65,100,3.0,23.0,yes
+6225013009,3834 LIVE OAK ST,Residential,Single,9997,1,1924,296659,127486,2,Florence/Salt Lake,SE Gateway,1318,65,100,3.0,23.0,yes
+6225010021,3827 LIVE OAK ST,Residential,Single,9889,1,1938,374884,169501,2,Florence/Salt Lake,SE Gateway,1180,65,100,3.0,22.7,yes
+6225011006,3636 WALNUT ST,Residential,Four Units (Any Combination),9707,4,2020,435216,587992,2,Florence/Salt Lake,SE Gateway,575,65,100,3.0,22.3,yes
+6225011016,3729 LIVE OAK ST,Residential,Three Units (Any Combination),9682,3,1962,326611,320542,2,Florence/Salt Lake,SE Gateway,789,65,100,3.0,22.2,yes
+6225011002,3726 WALNUT ST,Residential,Single,9613,1,1979,78432,159482,2,Florence/Salt Lake,SE Gateway,763,65,100,3.0,22.1,yes
+6225011007,3632 WALNUT ST,Residential,Two Units,9616,2,1920,261106,294208,2,Florence/Salt Lake,SE Gateway,525,65,100,3.0,22.1,yes
+6225002027,3827 WALNUT ST,Residential,Five or more apartments,9582,6,1954,174391,380619,2,Florence/Salt Lake,SE Gateway,1128,65,100,3.0,22.0,yes
+6225002032,3905 WALNUT ST,Residential,Two Units,9573,2,1978,65656,287904,2,Florence/Salt Lake,SE Gateway,1285,65,100,3.0,22.0,yes
+6225010007,3904 WALNUT ST,Residential,Single,9602,1,1950,296659,127486,2,Florence/Salt Lake,SE Gateway,1296,65,100,3.0,22.0,yes
+6225011005,3708 WALNUT ST,Residential,Single,9561,2,1918,616985,394131,2,Florence/Salt Lake,SE Gateway,626,65,100,3.0,22.0,yes
+6225010020,3821 LIVE OAK ST,Residential,Single,9523,1,1905,210949,102354,2,Florence/Salt Lake,SE Gateway,1130,65,100,3.0,21.9,yes
+6225012003,3728 LIVE OAK ST,Residential,Three Units (Any Combination),9481,3,1926,408000,601800,2,Florence/Salt Lake,SE Gateway,920,65,100,3.0,21.8,yes
+6225010018,3811 LIVE OAK ST,Residential,Two Units,9261,2,1920,331500,587520,2,Florence/Salt Lake,SE Gateway,1030,65,100,3.0,21.3,yes
+6225011008,3628 WALNUT ST,Residential,Two Units,9249,2,1937,101739,188971,2,Florence/Salt Lake,SE Gateway,479,65,100,3.0,21.2,yes
+6225011015,3723 LIVE OAK ST,Residential,Four Units (Any Combination),9170,4,1924,324133,291889,2,Florence/Salt Lake,SE Gateway,745,65,100,3.0,21.1,yes
+6225010036,3830 WALNUT ST,Residential,Three Units (Any Combination),9166,3,1915,482287,420952,2,Florence/Salt Lake,SE Gateway,1142,65,100,3.0,21.0,yes
+6225013019,3811 FLOWER ST,Residential,Five or more apartments,9140,6,1953,97475,227486,2,Florence/Salt Lake,SE Gateway,1237,65,100,3.0,21.0,yes
+6225012002,7505 BEAR AVE,Residential,Five or more apartments,8980,5,1965,404730,372872,2,Florence/Salt Lake,SE Gateway,960,65,100,3.0,20.6,yes
+6225011013,3713 LIVE OAK ST,Residential,Two Units,8935,2,1954,86991,145004,2,Florence/Salt Lake,SE Gateway,653,65,100,3.0,20.5,yes
+6225010015,7320 BEAR AVE,Residential,Two Units,8795,2,1910,219802,175841,2,Florence/Salt Lake,SE Gateway,933,65,100,3.0,20.2,yes
+6225010034,3837 1/2 LIVE OAK ST,Residential,Four Units (Any Combination),8533,4,1963,23218,84993,2,Florence/Salt Lake,SE Gateway,1316,65,100,3.0,19.6,yes
+6225002018,3833 WALNUT ST,Residential,Two Units,8476,2,1926,22521,55861,2,Florence/Salt Lake,SE Gateway,1180,65,100,3.0,19.5,yes
+6225010033,3833 1/2 LIVE OAK ST,Residential,Four Units (Any Combination),8450,4,1963,23218,84993,2,Florence/Salt Lake,SE Gateway,1271,65,100,3.0,19.4,yes
+6225012009,3700 LIVE OAK ST,Commercial,Store Combination,8243,3,1930,424483,53060,2,Florence/Salt Lake,SE Gateway,769,65,100,3.0,18.9,yes
+6225012010,7514 SALT LAKE AVE,Residential,Single,8136,1,1962,441328,202986,2,Florence/Salt Lake,SE Gateway,827,65,100,3.0,18.7,yes
+6225011009,3624 WALNUT ST,Residential,Three Units (Any Combination),7790,3,1924,551828,180405,2,Florence/Salt Lake,SE Gateway,439,65,100,3.0,17.9,yes
+6225010031,3831 LIVE OAK ST,Residential,Three Units (Any Combination),7663,3,1924,199361,177185,2,Florence/Salt Lake,SE Gateway,1231,65,100,3.0,17.6,yes
+6225010009,3832 WALNUT ST,Residential,Single,7290,1,1946,234850,100080,2,Florence/Salt Lake,SE Gateway,1192,65,100,3.0,16.7,yes
+6225012007,7521 BEAR AVE,Residential,Three Units (Any Combination),7129,3,1958,234668,164214,2,Florence/Salt Lake,SE Gateway,1045,65,100,3.0,16.4,yes
+6225010013,3800 WALNUT ST,Residential,Single,6946,1,1912,410867,118218,2,Florence/Salt Lake,SE Gateway,881,65,100,3.0,15.9,yes
+6225010012,3806 WALNUT ST,Residential,Single,6884,1,1912,286117,100026,2,Florence/Salt Lake,SE Gateway,933,65,100,3.0,15.8,yes
+6225012004,3724 LIVE OAK ST,Residential,Single,6711,1,1941,157233,90444,2,Florence/Salt Lake,SE Gateway,882,65,100,3.0,15.4,yes
+6225013016,7514 BEAR AVE,Residential,Two Units,6497,2,1910,112021,211254,2,Florence/Salt Lake,SE Gateway,1117,65,100,3.0,14.9,yes
+6225013011,3818 LIVE OAK ST,Residential,Single,6398,1,1918,216664,55889,2,Florence/Salt Lake,SE Gateway,1194,65,100,3.0,14.7,yes
+6225023012,3808 FLOWER ST,Residential,Single,5813,1,1962,289301,101545,2,Florence/Salt Lake,SE Gateway,1316,65,100,3.0,13.3,yes
+6225011023,7312 SALT LAKE AVE,Residential,Single,5762,1,1964,151995,110370,2,Florence/Salt Lake,SE Gateway,387,65,100,3.0,13.2,yes
+6225002017,3821 WALNUT ST,Residential,Two Units,5381,2,1951,24476,72079,2,Florence/Salt Lake,SE Gateway,1028,65,100,3.0,12.4,yes
+6225010017,7330 BEAR AVE,Residential,Two Units,5108,2,1942,141903,137506,2,Florence/Salt Lake,SE Gateway,992,65,100,3.0,11.7,yes
+6225010014,7314 BEAR AVE,Residential,Single,5005,1,1922,229251,114071,2,Florence/Salt Lake,SE Gateway,916,65,100,3.0,11.5,yes
+6225010016,7326 BEAR AVE,Residential,Two Units,5017,2,1927,22217,36265,2,Florence/Salt Lake,SE Gateway,969,65,100,3.0,11.5,yes
+6225012013,7533 BEAR AVE,Residential,Single,4962,1,1941,159161,134853,2,Florence/Salt Lake,SE Gateway,1135,65,100,3.0,11.4,yes
+6225012011,7522 SALT LAKE AVE,Residential,Single,4849,1,1927,210478,93386,2,Florence/Salt Lake,SE Gateway,931,65,100,3.0,11.1,yes
+6225011020,3610 WALNUT ST,Residential,Single,4720,1,1930,66593,115300,2,Florence/Salt Lake,SE Gateway,311,65,100,3.0,10.8,yes
+6225012012,7527 BEAR AVE,Residential,Single,4598,1,1927,212649,174817,2,Florence/Salt Lake,SE Gateway,1081,65,100,3.0,10.6,yes
+6225011019,3600 WALNUT ST,Residential,Single,4577,1,1937,57988,72775,2,Florence/Salt Lake,SE Gateway,248,65,100,3.0,10.5,yes
+6225002013,7226 BEAR AVE,Residential,Three Units (Any Combination),4420,3,1922,18220,17961,2,Florence/Salt Lake,SE Gateway,864,65,100,3.0,10.1,yes
+6225013013,7500 BEAR AVE,Residential,Single,4139,1,1939,385984,96494,2,Florence/Salt Lake,SE Gateway,1045,65,100,3.0,9.5,yes
+6225013014,7504 BEAR AVE,Residential,Single,4138,1,1939,71478,52824,2,Florence/Salt Lake,SE Gateway,1068,65,100,3.0,9.5,yes
+6225013015,7510 BEAR AVE,Residential,Single,4140,1,1922,255201,75096,2,Florence/Salt Lake,SE Gateway,1092,65,100,3.0,9.5,yes
+6225013017,7520 BEAR AVE,Residential,Single,4141,1,1947,171944,218969,2,Florence/Salt Lake,SE Gateway,1158,65,100,3.0,9.5,yes
+6225002011,7220 BEAR AVE,Residential,Single,3801,1,1977,255061,161889,2,Florence/Salt Lake,SE Gateway,864,65,100,3.0,8.7,yes
+6225002012,7222 BEAR AVE,Residential,Single,3809,1,1946,417620,104397,2,Florence/Salt Lake,SE Gateway,864,65,100,3.0,8.7,yes
+6225002014,7232 BEAR AVE,Residential,Single,3692,1,1924,263825,105025,2,Florence/Salt Lake,SE Gateway,865,65,100,3.0,8.5,yes
+6225002015,3805 WALNUT ST,Residential,Single,3636,1,1947,180469,105154,2,Florence/Salt Lake,SE Gateway,868,65,100,3.0,8.3,yes
+6225011022,3614 WALNUT ST,Residential,Single,3611,1,1964,122255,79671,2,Florence/Salt Lake,SE Gateway,343,65,100,3.0,8.3,yes
+6225012006,7526 SALT LAKE AVE,Residential,Single,3176,1,1979,97844,126866,2,Florence/Salt Lake,SE Gateway,997,65,100,3.0,7.3,yes
+6225012001,7515 BEAR AVE,Residential,Single,2837,1,1960,184322,98739,2,Florence/Salt Lake,SE Gateway,1052,65,100,3.0,6.5,yes

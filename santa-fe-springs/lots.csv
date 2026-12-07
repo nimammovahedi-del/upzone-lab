@@ -1,0 +1,42 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8178001057,8121 BROADWAY AVE,Residential,Five or more apartments,216707,138,1967,11704500,20808000,2,Norwalk/Washington,Eastside Transit Corridor,624,65,100,3.0,497.5,yes
+8176017030,7810 NORWALK BLVD,Commercial,"Shopping Centers (Neighborhood, community)",181198,0,1988,4028092,4859616,2,Norwalk/Washington,Eastside Transit Corridor,338,65,100,3.0,416.0,yes
+8178001026,11130 WASHINGTON BLVD,Commercial,Stores,94482,3,1958,562671,1228925,2,Norwalk/Washington,Eastside Transit Corridor,50,85,140,4.0,303.7,yes
+8176017015,11153 WASHINGTON BLVD,Commercial,"Shopping Centers (Neighborhood, community)",71593,1,1990,2089052,2228321,2,Norwalk/Washington,Eastside Transit Corridor,72,85,140,4.0,230.1,yes
+8178001045,11330 WASHINGTON BLVD,Commercial,Commercial,88989,0,,4405498,21224,2,Norwalk/Washington,Eastside Transit Corridor,910,65,100,3.0,204.3,yes
+8176017012,7916 NORWALK BLVD,Commercial,"Shopping Centers (Neighborhood, community)",52868,2,1989,1845328,1291730,2,Norwalk/Washington,Eastside Transit Corridor,188,85,140,4.0,169.9,yes
+8176017006,7860 NORWALK BLVD,Commercial,"Shopping Centers (Neighborhood, community)",71225,0,1988,2065839,2216718,2,Norwalk/Washington,Eastside Transit Corridor,221,65,100,3.0,163.5,yes
+8169012050,11400 WASHINGTON BLVD,Commercial,Stores,67575,0,2004,3622417,2414943,2,Norwalk/Washington,Eastside Transit Corridor,1235,65,100,3.0,155.1,yes
+8178004037,8105 NORWALK BLVD   1,Residential,Single,63456,27,1982,63048,148824,2,Norwalk/Washington,Eastside Transit Corridor,493,65,100,3.0,145.7,yes
+8176017013,11143 WASHINGTON BLVD,Commercial,"Shopping Centers (Neighborhood, community)",41930,1,1990,1740876,1578394,2,Norwalk/Washington,Eastside Transit Corridor,179,85,140,4.0,134.8,yes
+8176017005,7820 NORWALK BLVD,Commercial,"Shopping Centers (Neighborhood, community)",57811,0,1988,2007810,5025334,2,Norwalk/Washington,Eastside Transit Corridor,626,65,100,3.0,132.7,yes
+8178001015,11208 WASHINGTON BLVD,Commercial,Banks Savings & Loan,35757,0,1955,639621,559664,2,Norwalk/Washington,Eastside Transit Corridor,180,85,140,4.0,114.9,yes
+8176017016,11161 WASHINGTON BLVD,Commercial,"Shopping Centers (Neighborhood, community)",49046,7,1990,1729271,2634527,2,Norwalk/Washington,Eastside Transit Corridor,301,65,100,3.0,112.6,yes
+8178004068,11036 WASHINGTON BLVD,Commercial,Office Buildings,42983,0,1956,144201,1069406,2,Norwalk/Washington,Eastside Transit Corridor,352,65,100,3.0,98.7,yes
+8176017017,11213 WASHINGTON BLVD,Commercial,"Shopping Centers (Neighborhood, community)",27362,0,1952,731863,500024,2,Norwalk/Washington,Eastside Transit Corridor,198,85,140,4.0,87.9,yes
+8176017019,11235 WASHINGTON BLVD,Commercial,"Shopping Centers (Neighborhood, community)",34627,0,1952,263905,353471,2,Norwalk/Washington,Eastside Transit Corridor,383,65,100,3.0,79.5,yes
+8178001060,11300 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",32462,0,1968,650414,315986,2,Norwalk/Washington,Eastside Transit Corridor,579,65,100,3.0,74.5,yes
+8178001061,11302 WASHINGTON BLVD,Commercial,Commercial,28236,0,1971,560882,142189,2,Norwalk/Washington,Eastside Transit Corridor,693,65,100,3.0,64.8,yes
+8178004009,8013 NORWALK BLVD,Commercial,Stores,27586,0,1962,720347,682717,2,Norwalk/Washington,Eastside Transit Corridor,313,65,100,3.0,63.3,yes
+8169012018,8100 BROADWAY AVE,Commercial,Professional Buildings,27425,0,1962,743591,331269,2,Norwalk/Washington,Eastside Transit Corridor,1239,65,100,3.0,63.0,yes
+8178001062,11304 WASHINGTON BLVD,Institutional,Institutional,26640,0,1979,500316,726778,2,Norwalk/Washington,Eastside Transit Corridor,818,65,100,3.0,61.2,no (public or institutional use)
+8176017014,11139 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",16610,0,1991,765984,2036825,2,Norwalk/Washington,Eastside Transit Corridor,52,85,140,4.0,53.4,yes
+8178001016,11230 WASHINGTON BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",21652,0,1955,1227068,895758,2,Norwalk/Washington,Eastside Transit Corridor,369,65,100,3.0,49.7,yes
+8178001027,,Commercial,Parking Lots (Commercial Use Properties),21595,0,,383764,15976,2,Norwalk/Washington,Eastside Transit Corridor,322,65,100,3.0,49.6,yes
+8176017008,11125 WASHINGTON BLVD,Commercial,"Shopping Centers (Neighborhood, community)",13542,0,1989,626713,1241826,2,Norwalk/Washington,Eastside Transit Corridor,94,85,140,4.0,43.5,yes
+8178004065,,Commercial,Commercial,18609,0,,304996,0,2,Norwalk/Washington,Eastside Transit Corridor,444,65,100,3.0,42.7,yes
+8178001049,8118 NORWALK BLVD,Commercial,Hotel & Motels,17622,27,1986,1376852,2128060,2,Norwalk/Washington,Eastside Transit Corridor,516,65,100,3.0,40.5,yes
+8178001028,8028 BOER AVE,Residential,Five or more apartments,16447,12,1959,1377000,816000,2,Norwalk/Washington,Eastside Transit Corridor,464,65,100,3.0,37.8,yes
+8178001030,8032 BOER AVE,Residential,Five or more apartments,14593,12,1959,1896380,920301,2,Norwalk/Washington,Eastside Transit Corridor,501,65,100,3.0,33.5,yes
+8176017029,7932 NORWALK BLVD,Commercial,"Shopping Centers (Neighborhood, community)",14432,0,1990,615107,1323065,2,Norwalk/Washington,Eastside Transit Corridor,323,65,100,3.0,33.1,yes
+8178001029,8030 BOER AVE,Residential,Five or more apartments,13843,12,1959,450919,674587,2,Norwalk/Washington,Eastside Transit Corridor,488,65,100,3.0,31.8,yes
+8178001036,8034 BOER AVE,Residential,Five or more apartments,13749,18,1959,1323002,1753594,2,Norwalk/Washington,Eastside Transit Corridor,510,65,100,3.0,31.6,yes
+8178001059,11242 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",13382,0,1968,579582,362238,2,Norwalk/Washington,Eastside Transit Corridor,511,65,100,3.0,30.7,yes
+8178004004,8039 NORWALK BLVD,Commercial,Stores,12884,0,1965,360765,387970,2,Norwalk/Washington,Eastside Transit Corridor,349,65,100,3.0,29.6,yes
+8169012017,8044 BROADWAY AVE,Commercial,Store Combination,12113,0,1962,1160000,200000,2,Norwalk/Washington,Eastside Transit Corridor,1235,65,100,3.0,27.8,yes
+8178001055,8018 BOER AVE,Commercial,"Restaurants, Cocktail Lounges",11772,0,1963,156725,152376,2,Norwalk/Washington,Eastside Transit Corridor,432,65,100,3.0,27.0,yes
+8178004005,8045 NORWALK BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",11214,1,1967,245984,66360,2,Norwalk/Washington,Eastside Transit Corridor,391,65,100,3.0,25.7,yes
+8176017018,11223 WASHINGTON BLVD,Commercial,"Shopping Centers (Neighborhood, community)",9386,1,1960,315172,787961,2,Norwalk/Washington,Eastside Transit Corridor,338,65,100,3.0,21.5,yes
+8176017010,7910 NORWALK BLVD,Commercial,"Shopping Centers (Neighborhood, community)",8338,0,1989,487093,811824,2,Norwalk/Washington,Eastside Transit Corridor,480,65,100,3.0,19.1,yes
+8178001054,11236 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",8174,0,1969,190686,77996,2,Norwalk/Washington,Eastside Transit Corridor,482,65,100,3.0,18.8,yes
+8169012006,8032 BROADWAY AVE,Commercial,Office Buildings,7574,0,1958,146570,113992,2,Norwalk/Washington,Eastside Transit Corridor,1235,65,100,3.0,17.4,yes

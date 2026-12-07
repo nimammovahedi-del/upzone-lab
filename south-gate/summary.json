@@ -1,0 +1,88 @@
+{
+ "slug": "south-gate",
+ "name": "South Gate",
+ "county": "Los Angeles",
+ "population": 92726,
+ "half_mile": true,
+ "totals": {
+  "lots": 2302,
+  "acres": 684.6,
+  "sb79_homes": 60675,
+  "existing": 3044
+ },
+ "excluded": {
+  "lots": 62,
+  "acres": 87.3,
+  "sb79_homes": 7061,
+  "existing": 10
+ },
+ "by_station": [
+  {
+   "station": "Firestone",
+   "lots": 566,
+   "acres": 345.7,
+   "sb79_homes": 31521,
+   "existing": 744,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Gardendale",
+   "lots": 937,
+   "acres": 212.5,
+   "sb79_homes": 17614,
+   "existing": 1272,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "I-105/C",
+   "lots": 799,
+   "acres": 126.4,
+   "sb79_homes": 11540,
+   "existing": 1028,
+   "tier": 2,
+   "line": "SE Gateway"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 213,
+   "acres": 289.2,
+   "sb79_homes": 26846,
+   "existing": 45
+  },
+  {
+   "use": "Residential",
+   "lots": 1891,
+   "acres": 264.7,
+   "sb79_homes": 22429,
+   "existing": 2842
+  },
+  {
+   "use": "Commercial",
+   "lots": 155,
+   "acres": 72.3,
+   "sb79_homes": 6471,
+   "existing": 157
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 35,
+   "acres": 54.7,
+   "sb79_homes": 4624,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 8,
+   "acres": 3.7,
+   "sb79_homes": 304,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 2302
+ }
+}

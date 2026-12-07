@@ -1,0 +1,65 @@
+{
+ "slug": "lawndale",
+ "name": "Lawndale",
+ "county": "Los Angeles",
+ "population": 31807,
+ "half_mile": false,
+ "totals": {
+  "lots": 84,
+  "acres": 16.3,
+  "sb79_homes": 1631,
+  "existing": 270
+ },
+ "excluded": {
+  "lots": 2,
+  "acres": 31.1,
+  "sb79_homes": 3111,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "South Bay Galleria",
+   "lots": 79,
+   "acres": 15.7,
+   "sb79_homes": 1564,
+   "existing": 270,
+   "tier": 2,
+   "line": "K to Torrance"
+  },
+  {
+   "station": "Redondo Beach Station",
+   "lots": 5,
+   "acres": 0.7,
+   "sb79_homes": 67,
+   "existing": 0,
+   "tier": 2,
+   "line": "K"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 60,
+   "acres": 9.5,
+   "sb79_homes": 948,
+   "existing": 258
+  },
+  {
+   "use": "Commercial",
+   "lots": 23,
+   "acres": 6.8,
+   "sb79_homes": 676,
+   "existing": 12
+  },
+  {
+   "use": "Industrial",
+   "lots": 1,
+   "acres": 0.1,
+   "sb79_homes": 7,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 84
+ }
+}

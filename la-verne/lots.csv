@@ -1,0 +1,346 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8371008010,2755 ARROW HWY,Residential,Mobile Home Parks,858801,176,1964,1025689,1393221,2,Pomona North Station,A,977,65,100,3.0,1971.5,yes
+8371004015,2988 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,250443,5,1985,1694501,2711211,2,Pomona North Station,A,990,65,100,3.0,574.9,yes
+8371004904,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,234216,0,,0,0,2,Pomona North Station,A,968,65,100,3.0,537.7,yes
+8371004903,,Government,Government Parcel,227089,0,,0,0,2,Pomona North Station,A,973,65,100,3.0,521.3,no (public or institutional use)
+8377028902,1943 N WHITE AVE,Commercial,Commercial,141364,0,,0,0,2,La Verne / Fairplex Station,A,16,85,140,4.0,454.3,yes
+8377013016,2000 2ND,Institutional,"Colleges, Universities (Private)",192670,206,2009,186630,72547289,2,La Verne / Fairplex Station,A,971,65,100,3.0,442.3,no (public or institutional use)
+8378015010,,Unknown,,182108,0,,0,0,2,La Verne / Fairplex Station,A,418,65,100,3.0,418.1,yes
+8377028013,,Unknown,,180375,0,,0,0,2,La Verne / Fairplex Station,A,600,65,100,3.0,414.1,yes
+8378014011,2234 ARROW HWY,Industrial,"Warehousing, Distribution, Storage",123005,0,1985,3015678,2034968,2,La Verne / Fairplex Station,A,152,85,140,4.0,395.3,yes
+8371004014,2070 N WHITE AVE,Industrial,"Warehousing, Distribution, Storage",168440,0,2000,2879135,2936209,2,La Verne / Fairplex Station,A,1192,65,100,3.0,386.7,yes
+8377026901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,111774,0,,0,0,2,La Verne / Fairplex Station,A,0,85,140,4.0,359.2,yes
+8378013050,2079 WRIGHT ST,Industrial,"Warehousing, Distribution, Storage",156416,0,1990,795757,1648188,2,La Verne / Fairplex Station,A,975,65,100,3.0,359.1,yes
+8378015008,,Industrial,Open Storage,145145,0,1971,185531,10468,2,La Verne / Fairplex Station,A,1044,65,100,3.0,333.2,yes
+8378013051,2009 WRIGHT AVE,Industrial,"Warehousing, Distribution, Storage",122719,1,1998,3475928,4691790,2,La Verne / Fairplex Station,A,1310,65,100,3.0,281.7,yes
+8377025009,2150 1ST ST,Institutional,"Colleges, Universities (Private)",81866,0,1990,642434,6068774,2,La Verne / Fairplex Station,A,189,85,140,4.0,263.1,no (public or institutional use)
+8377013019,2165 D STREET,Institutional,"Colleges, Universities (Private)",111330,86,2012,109252,16568058,2,La Verne / Fairplex Station,A,759,65,100,3.0,255.6,no (public or institutional use)
+8378013078,1777 FAIRPLEX DR,Industrial,"Warehousing, Distribution, Storage",106983,0,2004,2006154,2258794,2,La Verne / Fairplex Station,A,1210,65,100,3.0,245.6,yes
+8378015902,,Government,Government Parcel,102809,0,,0,0,2,La Verne / Fairplex Station,A,755,65,100,3.0,236.0,no (public or institutional use)
+8377014003,2040 3RD ST,Institutional,"Colleges, Universities (Private)",100464,0,1956,777232,1567917,2,La Verne / Fairplex Station,A,1010,65,100,3.0,230.6,no (public or institutional use)
+8377026007,2234 1ST ST,Industrial,"Warehousing, Distribution, Storage",71724,0,1920,2197597,2384755,2,La Verne / Fairplex Station,A,37,85,140,4.0,230.5,yes
+8378013027,2169 WRIGHT ST,Industrial,"Warehousing, Distribution, Storage",78801,0,2003,1189181,1653243,2,La Verne / Fairplex Station,A,860,65,100,3.0,180.9,yes
+8378004900,,Government,Government Parcel,69071,0,,0,0,2,La Verne / Fairplex Station,A,970,65,100,3.0,158.6,no (public or institutional use)
+8377014005,,Institutional,"Colleges, Universities (Private)",61352,0,,20721,0,2,La Verne / Fairplex Station,A,1246,65,100,3.0,140.8,no (public or institutional use)
+8378015007,,Industrial,Industrial,59347,0,1971,67485,1207,2,La Verne / Fairplex Station,A,895,65,100,3.0,136.2,yes
+8378015004,,Industrial,Industrial,56617,0,,20218,0,2,La Verne / Fairplex Station,A,613,65,100,3.0,130.0,yes
+8377026902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,39423,0,,0,0,2,La Verne / Fairplex Station,A,0,85,140,4.0,126.7,yes
+8378002900,,Government,Government Parcel,54916,0,,0,0,2,La Verne / Fairplex Station,A,635,65,100,3.0,126.1,no (public or institutional use)
+8378015006,,Industrial,Industrial,53968,0,1971,63230,2711,2,La Verne / Fairplex Station,A,748,65,100,3.0,123.9,yes
+8377025901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,37919,0,,0,0,2,La Verne / Fairplex Station,A,175,85,140,4.0,121.9,yes
+8377025902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,48735,0,,0,0,2,La Verne / Fairplex Station,A,1294,65,100,3.0,111.9,yes
+8378014900,,Government,Government Parcel,47524,0,,0,0,2,La Verne / Fairplex Station,A,359,65,100,3.0,109.1,no (public or institutional use)
+8377020030,2363 1ST STREET,Residential,Five or more apartments,41911,38,2019,2626239,12433060,2,La Verne / Fairplex Station,A,329,65,100,3.0,96.2,yes
+8377027032,2366 1ST ST,Industrial,"Warehousing, Distribution, Storage",28626,0,1985,632324,669378,2,La Verne / Fairplex Station,A,76,85,140,4.0,92.0,yes
+8377028903,,Commercial,Commercial,39666,0,,0,0,2,La Verne / Fairplex Station,A,561,65,100,3.0,91.1,yes
+8377025900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,38204,0,,0,0,2,La Verne / Fairplex Station,A,755,65,100,3.0,87.7,yes
+8371002041,1910 N WHITE AVE,Commercial,Store Combination,34141,1,1925,36741,51802,2,La Verne / Fairplex Station,A,1201,65,100,3.0,78.4,yes
+8377028901,,Government,Government Parcel,32608,0,,0,0,2,La Verne / Fairplex Station,A,581,65,100,3.0,74.9,no (public or institutional use)
+8378013075,2120 WRIGHT ST,Industrial,"Warehousing, Distribution, Storage",32230,0,1998,704639,1037746,2,La Verne / Fairplex Station,A,1313,65,100,3.0,74.0,yes
+8378015009,2478 ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,30651,0,1981,1711324,1104080,2,La Verne / Fairplex Station,A,1134,65,100,3.0,70.4,yes
+8377015026,2227 E ST,Commercial,Office Buildings,29251,0,1964,776237,636813,2,La Verne / Fairplex Station,A,714,65,100,3.0,67.2,yes
+8377027031,2376 1ST ST,Industrial,"Warehousing, Distribution, Storage",29028,0,1985,921640,1194717,2,La Verne / Fairplex Station,A,283,65,100,3.0,66.6,yes
+8377021018,2253 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,24509,0,1939,742591,440724,2,La Verne / Fairplex Station,A,233,65,100,3.0,56.3,yes
+8377019033,,Unknown,,24353,0,,0,0,2,La Verne / Fairplex Station,A,957,65,100,3.0,55.9,yes
+8377025002,2016 D ST,Institutional,Churches,22888,0,1931,639621,1555877,2,La Verne / Fairplex Station,A,498,65,100,3.0,52.5,no (public or institutional use)
+8377014903,,Government,Government Parcel,21768,0,,0,0,2,La Verne / Fairplex Station,A,958,65,100,3.0,50.0,no (public or institutional use)
+8378001026,1900 D ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20740,1,1973,193303,535943,2,La Verne / Fairplex Station,A,582,65,100,3.0,47.6,yes
+8378014012,2282 ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,19619,0,1951,697524,467056,2,La Verne / Fairplex Station,A,264,65,100,3.0,45.0,yes
+8378002034,2172 WALNUT ST,Residential,Single,19241,1,1911,566000,304000,2,La Verne / Fairplex Station,A,483,65,100,3.0,44.2,yes
+8377010031,2171 3RD ST,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",18196,0,1966,278537,185691,2,La Verne / Fairplex Station,A,1007,65,100,3.0,41.8,yes
+8377022011,2170 D ST,Institutional,"Colleges, Universities (Private)",18195,0,1990,710889,2132685,2,La Verne / Fairplex Station,A,679,65,100,3.0,41.8,no (public or institutional use)
+8377028012,,Unknown,,17630,0,,0,0,2,La Verne / Fairplex Station,A,463,65,100,3.0,40.5,yes
+8377028900,,Government,Government Parcel,16784,0,,0,0,2,La Verne / Fairplex Station,A,382,65,100,3.0,38.5,no (public or institutional use)
+8377016023,2280 3RD ST,Institutional,Churches,16625,2,1930,90939,269764,2,La Verne / Fairplex Station,A,770,65,100,3.0,38.2,no (public or institutional use)
+8378002032,2122 WALNUT ST,Residential,Two Units,15384,2,1956,21404,72276,2,La Verne / Fairplex Station,A,651,65,100,3.0,35.3,yes
+8378001023,2174 ARROW HWY   BLDG 2,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",14982,0,1983,803865,267946,2,La Verne / Fairplex Station,A,219,65,100,3.0,34.4,yes
+8378003035,2059 WALNUT ST,Residential,Single,14653,1,1901,36468,107819,2,La Verne / Fairplex Station,A,913,65,100,3.0,33.6,yes
+8378001025,2100 ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14330,0,1980,1298917,953621,2,La Verne / Fairplex Station,A,546,65,100,3.0,32.9,yes
+8378002901,,Government,Government Parcel,14183,0,,0,0,2,La Verne / Fairplex Station,A,699,65,100,3.0,32.6,no (public or institutional use)
+8377020026,2321 1ST ST,Residential,Four Units (Any Combination),14012,4,1885,350099,324323,2,La Verne / Fairplex Station,A,239,65,100,3.0,32.2,yes
+8377027029,2410 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14025,0,1951,225740,153624,2,La Verne / Fairplex Station,A,567,65,100,3.0,32.2,yes
+8377010022,2147 3RD ST,Residential,Five or more apartments,13992,10,1939,486285,385489,2,La Verne / Fairplex Station,A,1052,65,100,3.0,32.1,yes
+8377010901,,Government,Government Parcel,13990,0,,0,0,2,La Verne / Fairplex Station,A,1092,65,100,3.0,32.1,no (public or institutional use)
+8377020027,2320 2ND ST,Residential,Single,13996,1,1945,413118,122584,2,La Verne / Fairplex Station,A,407,65,100,3.0,32.1,yes
+8377021017,2237 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13982,0,1954,440724,313938,2,La Verne / Fairplex Station,A,228,65,100,3.0,32.1,yes
+8377018026,2418 3RD ST,Residential,Three Units (Any Combination),13995,3,1956,658314,401566,2,La Verne / Fairplex Station,A,1018,65,100,3.0,32.1,yes
+8378003031,1947 D ST,Commercial,Service Stations,13401,0,1991,282784,310335,2,La Verne / Fairplex Station,A,769,65,100,3.0,30.8,yes
+8377017021,2344 3RD ST,Residential,Two Units,13112,2,1960,50758,271983,2,La Verne / Fairplex Station,A,797,65,100,3.0,30.1,yes
+8378014010,,Industrial,Industrial,9314,0,,2466,0,2,La Verne / Fairplex Station,A,142,85,140,4.0,29.9,yes
+8377021020,2100 E ST,Commercial,Parking Lots (Commercial Use Properties),12938,0,2003,66139,0,2,La Verne / Fairplex Station,A,223,65,100,3.0,29.7,yes
+8378003050,2048 ARROW HWY,Commercial,Stores,12458,0,1968,1248480,707472,2,La Verne / Fairplex Station,A,936,65,100,3.0,28.6,yes
+8378001027,2137 WALNUT ST,Residential,Single,12210,1,1955,635460,272340,2,La Verne / Fairplex Station,A,506,65,100,3.0,28.0,yes
+8371003030,1808 N WHITE AVE,Commercial,Service Stations,11970,0,1968,888841,464314,2,La Verne / Fairplex Station,A,1305,65,100,3.0,27.5,yes
+8377022025,2118 D ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,11832,0,1953,193161,1120242,2,La Verne / Fairplex Station,A,620,65,100,3.0,27.2,yes
+8377009014,2235 3RD ST,Residential,Single,11746,1,1908,14963,48226,2,La Verne / Fairplex Station,A,982,65,100,3.0,27.0,yes
+8377017022,2380 3RD ST,Residential,Single,11220,1,1913,14464,240894,2,La Verne / Fairplex Station,A,892,65,100,3.0,25.8,yes
+8377009010,2210 BONITA AVE,Residential,Two Units,11205,2,1913,286300,186000,2,La Verne / Fairplex Station,A,1144,65,100,3.0,25.7,yes
+8377017008,2326 3RD ST,Residential,Three Units (Any Combination),11216,2,1906,33928,162389,2,La Verne / Fairplex Station,A,778,65,100,3.0,25.7,yes
+8377007008,2350 G ST,Institutional,Churches,11170,1,1931,12722,51983,2,La Verne / Fairplex Station,A,1309,65,100,3.0,25.6,no (public or institutional use)
+8377021004,2254 2ND ST,Residential,Single,10919,1,1902,24236,65950,2,La Verne / Fairplex Station,A,402,65,100,3.0,25.1,yes
+8378004039,,Industrial,Industrial,10889,1,1890,867000,86904,2,La Verne / Fairplex Station,A,1030,65,100,3.0,25.0,yes
+8378001010,2152 ARROW HWY   BLDG 1,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",10795,0,1983,576101,401926,2,La Verne / Fairplex Station,A,334,65,100,3.0,24.8,yes
+8378001028,2141 WALNUT ST,Residential,Two Units,10773,2,1929,519566,346377,2,La Verne / Fairplex Station,A,440,65,100,3.0,24.7,yes
+8377008030,2382 BONITA AVE,Residential,Two Units,10486,2,1911,642600,343740,2,La Verne / Fairplex Station,A,1244,65,100,3.0,24.1,yes
+8377009015,2247 3RD ST,Residential,Two Units,10512,2,1920,77640,112453,2,La Verne / Fairplex Station,A,984,65,100,3.0,24.1,yes
+8377009016,2259 3RD ST,Residential,Single,10477,1,1909,112174,153300,2,La Verne / Fairplex Station,A,993,65,100,3.0,24.1,yes
+8377010030,2152 BONITA AVE,Commercial,Stores,10477,0,1963,175881,423745,2,La Verne / Fairplex Station,A,1202,65,100,3.0,24.1,yes
+8377016014,2237 2ND ST,Residential,Two Units,10504,2,,293833,125032,2,La Verne / Fairplex Station,A,603,65,100,3.0,24.1,yes
+8377018025,2458 3RD ST,Residential,Single,10482,1,1912,628300,147700,2,La Verne / Fairplex Station,A,1193,65,100,3.0,24.1,yes
+8377016026,2252 3RD ST,Residential,Single,10471,1,1908,82704,107735,2,La Verne / Fairplex Station,A,770,65,100,3.0,24.0,yes
+8377019030,2474 2ND ST,Residential,Single,10473,1,1961,12722,156937,2,La Verne / Fairplex Station,A,987,65,100,3.0,24.0,yes
+8377008024,2369 3RD ST,Residential,Single,9821,1,1911,110200,194700,2,La Verne / Fairplex Station,A,1073,65,100,3.0,22.5,yes
+8377008014,2310 BONITA AVE,Residential,Single,9772,1,1921,10968,54733,2,La Verne / Fairplex Station,A,1152,65,100,3.0,22.4,yes
+8377015027,2215 E ST,Commercial,Office Buildings,9745,0,1928,290034,403582,2,La Verne / Fairplex Station,A,644,65,100,3.0,22.4,yes
+8377010047,2190 BONITA AVE,Residential,Single,9691,3,1995,243976,199939,2,La Verne / Fairplex Station,A,1227,65,100,3.0,22.2,yes
+8377008028,2356 BONITA AVE,Residential,Three Units (Any Combination),9089,3,1935,910000,490000,2,La Verne / Fairplex Station,A,1205,65,100,3.0,20.9,yes
+8377008031,2359 3RD ST,Residential,Two Units,9096,2,1912,156761,211630,2,La Verne / Fairplex Station,A,1052,65,100,3.0,20.9,yes
+8377008032,2379 3RD ST,Residential,Single,9089,1,1921,227055,207866,2,La Verne / Fairplex Station,A,1100,65,100,3.0,20.9,yes
+8377016010,2210 3RD ST,Commercial,Professional Buildings,9103,0,1956,75042,450367,2,La Verne / Fairplex Station,A,768,65,100,3.0,20.9,yes
+8377016025,2220 3RD ST,Commercial,Professional Buildings,9103,0,1956,383318,453012,2,La Verne / Fairplex Station,A,763,65,100,3.0,20.9,yes
+8377018024,2468 3RD ST,Residential,Single,9085,1,1912,260035,208023,2,La Verne / Fairplex Station,A,1251,65,100,3.0,20.9,yes
+8377009012,2219 3RD ST,Residential,Single,9060,1,1909,190900,85600,2,La Verne / Fairplex Station,A,982,65,100,3.0,20.8,yes
+8377017005,2350 3RD ST,Residential,Single,8974,1,1928,614419,214891,2,La Verne / Fairplex Station,A,823,65,100,3.0,20.6,yes
+8377027030,2055 N WHITE AVE,Commercial,Stores,8955,0,1965,61354,98954,2,La Verne / Fairplex Station,A,1005,65,100,3.0,20.6,yes
+8377009022,2281 3RD ST,Residential,Single,8791,1,1908,360737,238075,2,La Verne / Fairplex Station,A,989,65,100,3.0,20.2,yes
+8378003051,2036 ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8757,0,1979,97696,428530,2,La Verne / Fairplex Station,A,1060,65,100,3.0,20.1,yes
+8371020075,2126 FILLMORE CT,Residential,Single,8766,1,1983,319144,181160,2,Pomona North Station,A,1308,65,100,3.0,20.1,yes
+8377009021,2267 3RD ST,Residential,Four Units (Any Combination),8716,4,1924,780300,260100,2,La Verne / Fairplex Station,A,992,65,100,3.0,20.0,yes
+8377009013,2211 3RD ST,Commercial,Stores,8678,0,1918,841382,873535,2,La Verne / Fairplex Station,A,986,65,100,3.0,19.9,yes
+8371020054,2131 FULTON RD,Residential,Single,8648,1,1983,41413,162758,2,Pomona North Station,A,1206,65,100,3.0,19.9,yes
+8377009009,2220 BONITA AVE,Residential,Single,8497,1,1915,497295,274638,2,La Verne / Fairplex Station,A,1142,65,100,3.0,19.5,yes
+8377010036,2337 E ST,Residential,Two Units,8474,2,1902,51406,129768,2,La Verne / Fairplex Station,A,1164,65,100,3.0,19.5,yes
+8377022001,2137 E ST,Residential,Two Units,8442,2,1907,730320,393720,2,La Verne / Fairplex Station,A,441,65,100,3.0,19.4,yes
+8378002035,2116 WALNUT ST,Residential,Single,8471,1,1898,135740,258547,2,La Verne / Fairplex Station,A,727,65,100,3.0,19.4,yes
+8377008029,2368 BONITA AVE,Residential,Two Units,8386,2,1928,441631,312453,2,La Verne / Fairplex Station,A,1224,65,100,3.0,19.3,yes
+8377007009,2411 3RD ST,Residential,Single,8393,1,1920,76170,226311,2,La Verne / Fairplex Station,A,1169,65,100,3.0,19.3,yes
+8377018001,2480 3RD ST,Residential,Two Units,8391,2,1910,132712,191877,2,La Verne / Fairplex Station,A,1302,65,100,3.0,19.3,yes
+8378014005,,Industrial,Industrial,5950,0,,8716,0,2,La Verne / Fairplex Station,A,172,85,140,4.0,19.1,yes
+8377009008,2230 BONITA AVE,Residential,Three Units (Any Combination),8285,3,1919,552040,347784,2,La Verne / Fairplex Station,A,1142,65,100,3.0,19.0,yes
+8371001037,2510 2ND ST,Residential,Single,8150,1,1953,181353,96816,2,La Verne / Fairplex Station,A,1261,65,100,3.0,18.7,yes
+8377021002,2272 2ND ST,Residential,Single,7977,1,1926,241491,66282,2,La Verne / Fairplex Station,A,395,65,100,3.0,18.3,yes
+8378014004,,Commercial,Commercial,5667,0,,7715,0,2,La Verne / Fairplex Station,A,129,85,140,4.0,18.2,yes
+8371020052,2884 ROOSEVELT ST,Residential,Single,7911,1,1983,87596,127428,2,Pomona North Station,A,1185,65,100,3.0,18.2,yes
+8377017003,2368 3RD ST,Residential,Single,7882,1,1922,225900,44500,2,La Verne / Fairplex Station,A,868,65,100,3.0,18.1,yes
+8377016024,2262 3RD ST,Residential,Single,7838,1,1921,12468,44727,2,La Verne / Fairplex Station,A,783,65,100,3.0,18.0,yes
+8371020053,2892 ROOSEVELT ST,Residential,Single,7755,1,1983,41413,205365,2,Pomona North Station,A,1113,65,100,3.0,17.8,yes
+8371020056,2179 FULTON RD,Residential,Single,7700,1,1979,93414,140137,2,Pomona North Station,A,1291,65,100,3.0,17.7,yes
+8371020051,2878 ROOSEVELT ST,Residential,Single,7646,1,1983,41413,199907,2,Pomona North Station,A,1267,65,100,3.0,17.6,yes
+8371020055,2157 FULTON RD,Residential,Single,7683,1,1983,110736,157967,2,Pomona North Station,A,1246,65,100,3.0,17.6,yes
+8377015006,2142 3RD ST,Residential,Single,7518,1,1905,171314,57275,2,La Verne / Fairplex Station,A,893,65,100,3.0,17.3,yes
+8377017009,2314 3RD ST,Residential,Two Units,7522,2,1954,607243,241792,2,La Verne / Fairplex Station,A,769,65,100,3.0,17.3,yes
+8377017012,2319 2ND ST,Residential,Two Units,7541,2,1927,401926,181233,2,La Verne / Fairplex Station,A,621,65,100,3.0,17.3,yes
+8377017004,2360 3RD ST,Residential,Single,7490,1,1905,12468,30721,2,La Verne / Fairplex Station,A,846,65,100,3.0,17.2,yes
+8377017014,2333 2ND ST,Residential,Single,7506,1,1923,34632,52381,2,La Verne / Fairplex Station,A,647,65,100,3.0,17.2,yes
+8377017015,2341 2ND ST,Residential,Single,7497,1,1908,24943,61949,2,La Verne / Fairplex Station,A,662,65,100,3.0,17.2,yes
+8377017016,2353 2ND ST,Residential,Single,7501,2,1927,137824,125178,2,La Verne / Fairplex Station,A,680,65,100,3.0,17.2,yes
+8377017017,2357 2ND ST,Residential,Single,7498,1,1912,12215,34980,2,La Verne / Fairplex Station,A,701,65,100,3.0,17.2,yes
+8377017018,2367 2ND ST,Residential,Single,7505,1,1898,191388,67470,2,La Verne / Fairplex Station,A,725,65,100,3.0,17.2,yes
+8377017019,2373 2ND ST,Residential,Single,7497,1,1903,132767,158463,2,La Verne / Fairplex Station,A,752,65,100,3.0,17.2,yes
+8377017020,2381 2ND ST,Residential,Two Units,7508,2,1911,29143,86621,2,La Verne / Fairplex Station,A,781,65,100,3.0,17.2,yes
+8378004027,2024 WALNUT ST,Residential,Single,7499,2,1890,409616,479375,2,La Verne / Fairplex Station,A,1213,65,100,3.0,17.2,yes
+8377017010,2308 3RD ST,Residential,Three Units (Any Combination),7460,3,1937,150674,210949,2,La Verne / Fairplex Station,A,764,65,100,3.0,17.1,yes
+8377017011,2220 F ST,Residential,Single,7467,1,1963,228533,127290,2,La Verne / Fairplex Station,A,615,65,100,3.0,17.1,yes
+8377017013,2323 2ND ST,Residential,Two Units,7464,2,1926,169056,134472,2,La Verne / Fairplex Station,A,632,65,100,3.0,17.1,yes
+8378014006,1922 E ST,Commercial,Stores,7445,0,1960,56203,109159,2,La Verne / Fairplex Station,A,223,65,100,3.0,17.1,yes
+8377019031,2147 N WHITE AVE,Residential,Single,7413,1,1912,124240,186376,2,La Verne / Fairplex Station,A,1118,65,100,3.0,17.0,yes
+8378004026,2030 WALNUT ST,Residential,Single,7307,1,1927,12870,5459,2,La Verne / Fairplex Station,A,1166,65,100,3.0,16.8,yes
+8378004024,2042 WALNUT ST,Residential,Single,7271,1,1922,306000,0,2,La Verne / Fairplex Station,A,1098,65,100,3.0,16.7,yes
+8378001031,1907 E ST,Residential,Single,7180,1,1951,398237,43234,2,La Verne / Fairplex Station,A,366,65,100,3.0,16.5,yes
+8371003029,2508 SIERRA WAY,Residential,Single,7079,1,1935,228942,127214,2,La Verne / Fairplex Station,A,1279,65,100,3.0,16.3,yes
+8377008027,2348 BONITA AVE,Residential,Two Units,7042,2,1915,553000,297000,2,La Verne / Fairplex Station,A,1191,65,100,3.0,16.2,yes
+8377008010,2332 BONITA AVE,Residential,Single,7034,1,1912,532000,290000,2,La Verne / Fairplex Station,A,1169,65,100,3.0,16.1,yes
+8377008015,2309 3RD ST,Residential,Single,6999,1,1927,290034,257406,2,La Verne / Fairplex Station,A,992,65,100,3.0,16.1,yes
+8377008017,2325 3RD ST,Residential,Single,7034,1,1912,150819,231004,2,La Verne / Fairplex Station,A,1003,65,100,3.0,16.1,yes
+8377008019,2341 3RD ST,Residential,Three Units (Any Combination),7035,3,1912,12468,145869,2,La Verne / Fairplex Station,A,1023,65,100,3.0,16.1,yes
+8377009003,2272 BONITA AVE,Residential,Single,7011,1,1910,636724,137957,2,La Verne / Fairplex Station,A,1151,65,100,3.0,16.1,yes
+8377009004,2264 BONITA AVE,Residential,Single,6996,1,1909,153122,156031,2,La Verne / Fairplex Station,A,1155,65,100,3.0,16.1,yes
+8377009005,2256 BONITA AVE,Residential,Single,7026,1,1906,10714,85625,2,La Verne / Fairplex Station,A,1151,65,100,3.0,16.1,yes
+8377009007,2240 BONITA AVE,Residential,Single,7026,1,1919,323389,331485,2,La Verne / Fairplex Station,A,1143,65,100,3.0,16.1,yes
+8377010009,2138 BONITA AVE,Commercial,Store Combination,7000,2,,213915,186174,2,La Verne / Fairplex Station,A,1244,65,100,3.0,16.1,yes
+8377015016,2137 2ND ST,Residential,Single,6993,1,1910,636724,5306,2,La Verne / Fairplex Station,A,786,65,100,3.0,16.1,yes
+8377015021,2157 2ND ST,Residential,Single,6996,1,1926,203021,87003,2,La Verne / Fairplex Station,A,705,65,100,3.0,16.1,yes
+8377015028,2141 2ND ST,Residential,Two Units,7019,2,1920,477543,286526,2,La Verne / Fairplex Station,A,757,65,100,3.0,16.1,yes
+8377015801,2158 3RD ST,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,6993,0,,0,0,2,La Verne / Fairplex Station,A,860,65,100,3.0,16.1,yes
+8377016006,2242 3RD ST,Residential,Single,7034,1,1898,148481,222235,2,La Verne / Fairplex Station,A,765,65,100,3.0,16.1,yes
+8377016007,2236 3RD ST,Residential,Single,6996,1,1912,194800,101400,2,La Verne / Fairplex Station,A,763,65,100,3.0,16.1,yes
+8377016015,2247 2ND ST,Residential,Single,6995,1,1918,156761,76086,2,La Verne / Fairplex Station,A,608,65,100,3.0,16.1,yes
+8377016017,2255 2ND ST,Residential,Single,6995,1,1924,140703,39497,2,La Verne / Fairplex Station,A,622,65,100,3.0,16.1,yes
+8377016018,2265 2ND ST,Residential,Single,6994,1,1922,143903,81540,2,La Verne / Fairplex Station,A,622,65,100,3.0,16.1,yes
+8377016019,2273 2ND ST,Residential,Two Units,6995,2,1927,12215,26218,2,La Verne / Fairplex Station,A,614,65,100,3.0,16.1,yes
+8377016020,2211 F ST,Residential,Two Units,6994,2,1925,271875,324219,2,La Verne / Fairplex Station,A,610,65,100,3.0,16.1,yes
+8377018013,2222 G ST,Residential,Two Units,6992,2,1954,176820,167978,2,La Verne / Fairplex Station,A,866,65,100,3.0,16.1,yes
+8377019012,2424 2ND ST,Residential,Single,6994,1,1958,12468,71614,2,La Verne / Fairplex Station,A,809,65,100,3.0,16.1,yes
+8377019013,2416 2ND ST,Residential,Single,6995,1,1913,549331,137332,2,La Verne / Fairplex Station,A,766,65,100,3.0,16.1,yes
+8377019014,2408 2ND ST,Residential,Two Units,6993,2,1958,12468,49631,2,La Verne / Fairplex Station,A,724,65,100,3.0,16.1,yes
+8377019016,2411 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7007,0,1947,59149,60418,2,La Verne / Fairplex Station,A,695,65,100,3.0,16.1,yes
+8377019018,2435 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7007,0,1947,180359,144277,2,La Verne / Fairplex Station,A,789,65,100,3.0,16.1,yes
+8377020004,2364 2ND ST,Residential,Two Units,7034,2,1899,203021,250399,2,La Verne / Fairplex Station,A,548,65,100,3.0,16.1,yes
+8377020006,2352 2ND ST,Residential,Single,6999,1,1930,41413,103573,2,La Verne / Fairplex Station,A,486,65,100,3.0,16.1,yes
+8377020007,2340 2ND ST,Residential,Single,6995,1,1948,672297,171997,2,La Verne / Fairplex Station,A,460,65,100,3.0,16.1,yes
+8377020008,2330 2ND ST,Residential,Single,6999,1,1952,205757,34429,2,La Verne / Fairplex Station,A,439,65,100,3.0,16.1,yes
+8377020015,2325 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7005,0,1947,624240,254898,2,La Verne / Fairplex Station,A,272,65,100,3.0,16.1,yes
+8377020016,2335 1ST ST,Residential,Single,7004,1,1952,530604,68978,2,La Verne / Fairplex Station,A,297,65,100,3.0,16.1,yes
+8377020028,2384 2ND ST,Residential,Single,6998,1,1901,501423,151149,2,La Verne / Fairplex Station,A,620,65,100,3.0,16.1,yes
+8377021001,2141 F ST,Residential,Five or more apartments,6995,6,1898,974188,671106,2,La Verne / Fairplex Station,A,389,65,100,3.0,16.1,yes
+8377021007,2232 2ND ST,Residential,Single,7000,1,1934,218604,51588,2,La Verne / Fairplex Station,A,382,65,100,3.0,16.1,yes
+8377021016,2235 1ST ST,Residential,Two Units,6999,2,,90538,38464,2,La Verne / Fairplex Station,A,222,65,100,3.0,16.1,yes
+8377022005,2154 2ND ST,Residential,Single,6995,1,1895,18973,27351,2,La Verne / Fairplex Station,A,519,65,100,3.0,16.1,yes
+8377022010,2138 2ND ST,Commercial,Office Buildings,6992,0,,213080,0,2,La Verne / Fairplex Station,A,625,65,100,3.0,16.1,yes
+8377022018,,Industrial,Industrial,7013,0,,130456,0,2,La Verne / Fairplex Station,A,469,65,100,3.0,16.1,yes
+8377007011,2425 3RD ST,Residential,Two Units,7005,2,1924,72350,169332,2,La Verne / Fairplex Station,A,1223,65,100,3.0,16.1,yes
+8377007012,2433 3RD ST,Residential,Single,6994,1,1919,988278,142902,2,La Verne / Fairplex Station,A,1253,65,100,3.0,16.1,yes
+8377007013,2441 3RD ST,Residential,Single,7005,1,1910,215167,160603,2,La Verne / Fairplex Station,A,1283,65,100,3.0,16.1,yes
+8377018006,2448 3RD ST,Residential,Single,7008,1,1912,665694,200249,2,La Verne / Fairplex Station,A,1156,65,100,3.0,16.1,yes
+8377018008,2432 3RD ST,Residential,Single,7007,1,1909,294663,277242,2,La Verne / Fairplex Station,A,1085,65,100,3.0,16.1,yes
+8377018014,2417 2ND ST,Residential,Single,7007,1,1910,12215,39595,2,La Verne / Fairplex Station,A,901,65,100,3.0,16.1,yes
+8377018015,2423 2ND ST,Residential,Two Units,6994,2,1957,95929,218261,2,La Verne / Fairplex Station,A,938,65,100,3.0,16.1,yes
+8377018016,2437 2ND ST,Residential,Two Units,6999,2,1952,12215,183856,2,La Verne / Fairplex Station,A,976,65,100,3.0,16.1,yes
+8377018017,2447 2ND ST,Residential,Single,6999,1,1937,497428,124348,2,La Verne / Fairplex Station,A,1015,65,100,3.0,16.1,yes
+8377018018,2449 2ND ST,Residential,Single,6995,1,1901,121712,191392,2,La Verne / Fairplex Station,A,1054,65,100,3.0,16.1,yes
+8377018019,2459 2ND ST,Residential,Single,6999,1,1996,120630,192816,2,La Verne / Fairplex Station,A,1095,65,100,3.0,16.1,yes
+8377018020,2467 2ND ST,Residential,Single,6996,1,1952,12215,38224,2,La Verne / Fairplex Station,A,1137,65,100,3.0,16.1,yes
+8377018021,2477 2ND ST,Residential,Single,6992,1,1908,544998,182002,2,La Verne / Fairplex Station,A,1179,65,100,3.0,16.1,yes
+8377019009,2466 2ND ST,Residential,Two Units,7007,2,1954,482986,161797,2,La Verne / Fairplex Station,A,942,65,100,3.0,16.1,yes
+8377019011,2434 2ND ST,Residential,Two Units,7007,2,1952,12468,49229,2,La Verne / Fairplex Station,A,853,65,100,3.0,16.1,yes
+8377019020,2451 1ST ST,Residential,Single,7008,1,1948,208903,23209,2,La Verne / Fairplex Station,A,885,65,100,3.0,16.1,yes
+8377008009,2340 BONITA AVE,Residential,Single,6962,1,1919,512020,290143,2,La Verne / Fairplex Station,A,1179,65,100,3.0,16.0,yes
+8377008011,2324 BONITA AVE,Residential,Single,6983,1,1910,499749,124935,2,La Verne / Fairplex Station,A,1161,65,100,3.0,16.0,yes
+8377008016,2321 3RD ST,Residential,Single,6963,1,1950,503081,276134,2,La Verne / Fairplex Station,A,996,65,100,3.0,16.0,yes
+8377008018,2333 3RD ST,Residential,Single,6963,1,1925,474093,334654,2,La Verne / Fairplex Station,A,1012,65,100,3.0,16.0,yes
+8377009006,2250 BONITA AVE,Residential,Single,6972,1,1906,394985,209338,2,La Verne / Fairplex Station,A,1146,65,100,3.0,16.0,yes
+8377019015,2409 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6990,2,1947,600000,205000,2,La Verne / Fairplex Station,A,649,65,100,3.0,16.0,yes
+8377019017,2425 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6990,0,1949,64290,117507,2,La Verne / Fairplex Station,A,742,65,100,3.0,16.0,yes
+8377020003,2374 2ND ST,Residential,Single,6963,1,1924,223862,155097,2,La Verne / Fairplex Station,A,583,65,100,3.0,16.0,yes
+8377020005,2358 2ND ST,Residential,Two Units,6964,2,1958,478297,273306,2,La Verne / Fairplex Station,A,516,65,100,3.0,16.0,yes
+8377020011,2310 2ND ST,Residential,Five or more apartments,6990,6,1941,239159,357826,2,La Verne / Fairplex Station,A,396,65,100,3.0,16.0,yes
+8377021006,2240 2ND ST,Residential,Two Units,6990,2,1923,126950,270915,2,La Verne / Fairplex Station,A,385,65,100,3.0,16.0,yes
+8377022016,2135 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6985,0,1928,193161,137966,2,La Verne / Fairplex Station,A,535,65,100,3.0,16.0,yes
+8378001029,2153 WALNUT ST,Residential,Single,6955,1,1925,203021,50747,2,La Verne / Fairplex Station,A,400,65,100,3.0,16.0,yes
+8377007014,2451 3RD ST,Residential,Single,6959,1,1915,418115,209287,2,La Verne / Fairplex Station,A,1315,65,100,3.0,16.0,yes
+8377018007,2440 3RD ST,Residential,Single,6987,1,1926,184425,270117,2,La Verne / Fairplex Station,A,1120,65,100,3.0,16.0,yes
+8377018012,2406 3RD ST,Residential,Two Units,6991,2,1914,151768,183963,2,La Verne / Fairplex Station,A,987,65,100,3.0,16.0,yes
+8377019010,2442 2ND ST,Residential,Single,6990,1,1914,112036,65453,2,La Verne / Fairplex Station,A,897,65,100,3.0,16.0,yes
+8377019019,2445 1ST ST,Residential,Two Units,6991,2,1949,191301,127531,2,La Verne / Fairplex Station,A,837,65,100,3.0,16.0,yes
+8378002036,1860 D ST,Residential,Single,6929,1,1991,530604,137957,2,La Verne / Fairplex Station,A,782,65,100,3.0,15.9,yes
+8378003048,2069 WALNUT ST,Residential,Single,6779,1,1994,147054,164084,2,La Verne / Fairplex Station,A,826,65,100,3.0,15.6,yes
+8378003047,2063 WALNUT ST,Residential,Single,6753,1,1994,147054,161823,2,La Verne / Fairplex Station,A,869,65,100,3.0,15.5,yes
+8377010034,2316 D ST,Commercial,"Restaurants, Cocktail Lounges",6594,0,1924,1320479,998087,2,La Verne / Fairplex Station,A,1188,65,100,3.0,15.1,yes
+8378014009,,Commercial,Parking Lots (Commercial Use Properties),6537,0,1965,7533,960,2,La Verne / Fairplex Station,A,413,65,100,3.0,15.0,yes
+8377015007,2134 3RD ST,Commercial,Stores,6506,1,1924,159896,201470,2,La Verne / Fairplex Station,A,920,65,100,3.0,14.9,yes
+8377015014,2216 D ST,Commercial,Commercial,6497,0,,416160,5202,2,La Verne / Fairplex Station,A,869,65,100,3.0,14.9,yes
+8377015015,2224 D ST,Commercial,Stores,6492,1,1979,416160,239292,2,La Verne / Fairplex Station,A,830,65,100,3.0,14.9,yes
+8377015029,2232 D ST,Commercial,Stores,6477,0,1993,597644,953164,2,La Verne / Fairplex Station,A,948,65,100,3.0,14.9,yes
+8377015030,,Commercial,Commercial,6503,0,,416160,5202,2,La Verne / Fairplex Station,A,908,65,100,3.0,14.9,yes
+8377016012,2216 E ST,Residential,Single,6509,1,1930,242135,86473,2,La Verne / Fairplex Station,A,653,65,100,3.0,14.9,yes
+8377016013,2210 E ST,Residential,Single,6482,1,1901,164680,156013,2,La Verne / Fairplex Station,A,603,65,100,3.0,14.9,yes
+8377021008,2148 E ST,Residential,Rooming Houses,6472,20,1921,156761,509498,2,La Verne / Fairplex Station,A,472,65,100,3.0,14.9,yes
+8377021021,2136 E ST,Residential,Four Units (Any Combination),6483,4,1963,884340,728280,2,La Verne / Fairplex Station,A,422,65,100,3.0,14.9,yes
+8377022026,2147 E ST,Residential,Single,6481,102,1908,146596,224314,2,La Verne / Fairplex Station,A,523,65,100,3.0,14.9,yes
+8378001021,1919 E ST,Residential,Single,6504,1,1954,9965,79425,2,La Verne / Fairplex Station,A,323,65,100,3.0,14.9,yes
+8377010035,2306 D ST,Commercial,Stores,6410,0,1924,513979,183085,2,La Verne / Fairplex Station,A,1144,65,100,3.0,14.7,yes
+8378001022,1925 FAIRPLEX DR,Residential,Single,6308,1,1954,448800,242760,2,La Verne / Fairplex Station,A,284,65,100,3.0,14.5,yes
+8378014008,1910 E ST,Commercial,"Restaurants, Cocktail Lounges",6324,0,1964,34935,106161,2,La Verne / Fairplex Station,A,324,65,100,3.0,14.5,yes
+8378003034,,Industrial,Industrial,6099,0,,74899,0,2,La Verne / Fairplex Station,A,1209,65,100,3.0,14.0,yes
+8378001012,2134 ARROW HWY,Industrial,"Warehousing, Distribution, Storage",5987,1,1991,53867,140705,2,La Verne / Fairplex Station,A,487,65,100,3.0,13.7,yes
+8377019029,2478 2ND ST,Residential,Single,5955,1,1908,309108,77273,2,La Verne / Fairplex Station,A,1056,65,100,3.0,13.7,yes
+8377010008,2144 BONITA AVE,Commercial,Office Buildings,5745,1,1928,171314,174836,2,La Verne / Fairplex Station,A,1228,65,100,3.0,13.2,yes
+8378004031,2096 WALNUT ST,Residential,Single,5676,1,1982,21529,127153,2,La Verne / Fairplex Station,A,880,65,100,3.0,13.0,yes
+8377021003,2264 2ND ST,Residential,Single,5605,1,1927,12215,26218,2,La Verne / Fairplex Station,A,409,65,100,3.0,12.9,yes
+8377007010,2415 3RD ST,Residential,Single,5602,1,1893,551076,325994,2,La Verne / Fairplex Station,A,1201,65,100,3.0,12.9,yes
+8378003049,2073 WALNUT ST,Residential,Single,5449,1,1993,455129,119469,2,La Verne / Fairplex Station,A,791,65,100,3.0,12.5,yes
+8378003045,2045 WALNUT ST,Residential,Single,5412,1,1920,486907,208080,2,La Verne / Fairplex Station,A,1008,65,100,3.0,12.4,yes
+8378003044,2035 WALNUT ST,Residential,Single,5257,1,1920,312590,37506,2,La Verne / Fairplex Station,A,1043,65,100,3.0,12.1,yes
+8377016011,2224 E ST,Residential,Two Units,5205,2,1930,441631,220814,2,La Verne / Fairplex Station,A,703,65,100,3.0,12.0,yes
+8377021011,2132 E ST,Residential,Single,5186,1,1901,443700,239700,2,La Verne / Fairplex Station,A,382,65,100,3.0,11.9,yes
+8377021012,2122 E ST,Residential,Single,5186,1,1926,438697,58026,2,La Verne / Fairplex Station,A,322,65,100,3.0,11.9,yes
+8378004038,2066 WALNUT ST,Residential,Single,5100,1,1982,185640,78120,2,La Verne / Fairplex Station,A,998,65,100,3.0,11.7,yes
+8377027019,2464 1ST ST,Industrial,Industrial,5083,0,,32131,0,2,La Verne / Fairplex Station,A,954,65,100,3.0,11.7,yes
+8378003040,2015 WALNUT ST,Residential,Single,5054,1,2022,541216,299075,2,La Verne / Fairplex Station,A,1173,65,100,3.0,11.6,yes
+8377027022,2446 1ST ST,Residential,Single,5068,1,,11216,4969,2,La Verne / Fairplex Station,A,855,65,100,3.0,11.6,yes
+8378003041,2019 WALNUT ST,Residential,Single,5025,1,1920,42237,77956,2,La Verne / Fairplex Station,A,1141,65,100,3.0,11.5,yes
+8378001011,2142 ARROW HWY,Commercial,Commercial,4949,0,,270608,0,2,La Verne / Fairplex Station,A,439,65,100,3.0,11.4,yes
+8377018023,2209 N WHITE AVE,Residential,Single,4972,1,1928,170749,151995,2,La Verne / Fairplex Station,A,1221,65,100,3.0,11.4,yes
+8378003042,2025 WALNUT ST,Residential,Single,4869,1,1920,174017,197012,2,La Verne / Fairplex Station,A,1109,65,100,3.0,11.2,yes
+8378003043,2027 WALNUT ST,Residential,Single,4876,1,1920,464808,96875,2,La Verne / Fairplex Station,A,1077,65,100,3.0,11.2,yes
+8377010044,2332 D ST,Commercial,Office Buildings,4829,0,1980,74565,438738,2,La Verne / Fairplex Station,A,1276,65,100,3.0,11.1,yes
+8377010010,2132 BONITA AVE,Commercial,Professional Buildings,4761,0,1900,465445,254370,2,La Verne / Fairplex Station,A,1265,65,100,3.0,10.9,yes
+8378004028,1852 C ST,Residential,Single,4736,1,1920,149619,92122,2,La Verne / Fairplex Station,A,1261,65,100,3.0,10.9,yes
+8378003039,1906 C ST,Residential,Single,4599,1,1920,151842,52002,2,La Verne / Fairplex Station,A,1227,65,100,3.0,10.6,yes
+8377010043,2322 D ST,Commercial,"Restaurants, Cocktail Lounges",4551,0,1911,384235,292015,2,La Verne / Fairplex Station,A,1240,65,100,3.0,10.4,yes
+8377009002,2280 BONITA AVE,Residential,Single,4479,1,1898,494000,266000,2,La Verne / Fairplex Station,A,1199,65,100,3.0,10.3,yes
+8378004030,1832 C ST,Residential,Single,4294,1,1920,441000,189000,2,La Verne / Fairplex Station,A,1300,65,100,3.0,9.9,yes
+8377019003,2135 N WHITE AVE,Residential,Single,4134,1,1926,292584,89395,2,La Verne / Fairplex Station,A,1079,65,100,3.0,9.5,yes
+8378002025,,Industrial,Industrial,3876,0,,27970,0,2,La Verne / Fairplex Station,A,537,65,100,3.0,8.9,yes
+8378002026,,Industrial,Industrial,3870,0,,27970,0,2,La Verne / Fairplex Station,A,552,65,100,3.0,8.9,yes
+8378002028,,Industrial,Industrial,3868,0,,120473,0,2,La Verne / Fairplex Station,A,583,65,100,3.0,8.9,yes
+8378002029,,Industrial,Industrial,3880,0,,121589,0,2,La Verne / Fairplex Station,A,599,65,100,3.0,8.9,yes
+8378002030,2130 WALNUT ST,Industrial,Parking Lots (Industrial Use Properties),3869,0,1979,111550,397122,2,La Verne / Fairplex Station,A,616,65,100,3.0,8.9,yes
+8378002031,,Industrial,Industrial,3876,0,,121589,0,2,La Verne / Fairplex Station,A,633,65,100,3.0,8.9,yes
+8378003038,1920 C ST,Residential,Single,3878,1,2021,532000,287000,2,La Verne / Fairplex Station,A,1216,65,100,3.0,8.9,yes
+8377011031,2319 D ST,Commercial,Stores,3771,0,1941,128511,360449,2,La Verne / Fairplex Station,A,1298,65,100,3.0,8.7,yes
+8378002027,,Industrial,Industrial,3801,0,,120473,0,2,La Verne / Fairplex Station,A,567,65,100,3.0,8.7,yes
+8378003012,2020 ARROW HWY,Residential,Single,3750,1,1955,140253,58250,2,La Verne / Fairplex Station,A,1147,65,100,3.0,8.6,yes
+8378003037,1926 C ST,Residential,Single,3766,1,1920,9285,7715,2,La Verne / Fairplex Station,A,1206,65,100,3.0,8.6,yes
+8378004029,1842 C ST,Residential,Single,3758,1,1920,388198,97048,2,La Verne / Fairplex Station,A,1282,65,100,3.0,8.6,yes
+8378004035,2078 WALNUT ST,Residential,Single,3651,1,1982,523896,130973,2,La Verne / Fairplex Station,A,954,65,100,3.0,8.4,yes
+8378004036,2072 WALNUT ST,Residential,Single,3649,1,1982,126099,194055,2,La Verne / Fairplex Station,A,976,65,100,3.0,8.4,yes
+8378004025,,Industrial,Industrial,3620,0,,244800,0,2,La Verne / Fairplex Station,A,1143,65,100,3.0,8.3,yes
+8378004032,2090 WALNUT ST,Residential,Single,3617,1,1982,424483,127344,2,La Verne / Fairplex Station,A,910,65,100,3.0,8.3,yes
+8378004034,2084 WALNUT ST,Residential,Single,3612,1,1982,442680,189720,2,La Verne / Fairplex Station,A,932,65,100,3.0,8.3,yes
+8378003003,2058 ARROW HWY,Commercial,Commercial,3565,0,,76851,0,2,La Verne / Fairplex Station,A,901,65,100,3.0,8.2,yes
+8377015020,,Commercial,Commercial,3513,0,,57995,0,2,La Verne / Fairplex Station,A,730,65,100,3.0,8.1,yes
+8377015800,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,3521,0,,0,0,2,La Verne / Fairplex Station,A,850,65,100,3.0,8.1,yes
+8377016016,2251 2ND ST,Residential,Single,3514,1,1938,7411,32173,2,La Verne / Fairplex Station,A,616,65,100,3.0,8.1,yes
+8377022007,2146 2ND ST,Commercial,Commercial,3512,0,,109728,0,2,La Verne / Fairplex Station,A,569,65,100,3.0,8.1,yes
+8377022008,,Commercial,Commercial,3509,0,,105466,0,2,La Verne / Fairplex Station,A,587,65,100,3.0,8.1,yes
+8377008020,,Residential,Single,3478,0,,5709,0,2,La Verne / Fairplex Station,A,1037,65,100,3.0,8.0,yes
+8377008021,2341 3RD ST,Residential,Single,3486,0,1946,5709,9712,2,La Verne / Fairplex Station,A,1045,65,100,3.0,8.0,yes
+8377015019,,Commercial,Commercial,3480,0,,57995,0,2,La Verne / Fairplex Station,A,743,65,100,3.0,8.0,yes
+8377015802,,Commercial,Office Buildings,3478,0,,0,0,2,La Verne / Fairplex Station,A,882,65,100,3.0,8.0,yes
+8377021005,,Residential,Single,3477,0,,11037,0,2,La Verne / Fairplex Station,A,395,65,100,3.0,8.0,yes
+8377021019,2283 1ST ST,Residential,Single,3478,1,1900,22921,74836,2,La Verne / Fairplex Station,A,230,65,100,3.0,8.0,yes
+8377022006,,Commercial,Commercial,3476,0,,109728,0,2,La Verne / Fairplex Station,A,552,65,100,3.0,8.0,yes
+8377022009,,Commercial,Commercial,3478,0,,105466,0,2,La Verne / Fairplex Station,A,606,65,100,3.0,8.0,yes
+8377022017,,Industrial,Industrial,3480,0,,96569,0,2,La Verne / Fairplex Station,A,513,65,100,3.0,8.0,yes
+8377019021,,Industrial,Industrial,3477,0,,116056,0,2,La Verne / Fairplex Station,A,934,65,100,3.0,8.0,yes
+8377015008,2116 3RD ST,Commercial,Stores,3249,0,1932,713757,586093,2,La Verne / Fairplex Station,A,1053,65,100,3.0,7.5,yes
+8377015009,2248 D ST,Commercial,Office Buildings,3247,0,1915,513136,206369,2,La Verne / Fairplex Station,A,1032,65,100,3.0,7.5,yes
+8377015010,2242 D ST,Commercial,Stores,3261,0,1915,108842,117735,2,La Verne / Fairplex Station,A,1011,65,100,3.0,7.5,yes
+8377015011,2240 D ST,Commercial,"Srvc Shps:Radio, TV, Refrig, Pnt Shp",3247,0,1915,243804,313470,2,La Verne / Fairplex Station,A,990,65,100,3.0,7.5,yes
+8377022002,,Commercial,Commercial,3247,0,,73095,0,2,La Verne / Fairplex Station,A,501,65,100,3.0,7.5,yes
+8377022015,,Industrial,Industrial,3236,0,,111922,0,2,La Verne / Fairplex Station,A,598,65,100,3.0,7.4,yes
+8377022014,2116 D ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,3117,0,1935,111922,127912,2,La Verne / Fairplex Station,A,609,65,100,3.0,7.2,yes
+8378013083,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,3123,0,,648,0,2,La Verne / Fairplex Station,A,846,65,100,3.0,7.2,yes
+8378002903,,Government,Government Parcel,2921,0,,0,0,2,La Verne / Fairplex Station,A,625,65,100,3.0,6.7,no (public or institutional use)
+8377011017,2307 D ST,Commercial,Store Combination,2870,0,1909,518746,222315,2,La Verne / Fairplex Station,A,1259,65,100,3.0,6.6,yes
+8377008013,2320 BONITA AVE,Residential,Single,2561,1,1937,407072,144964,2,La Verne / Fairplex Station,A,1212,65,100,3.0,5.9,yes
+8377027024,,Industrial,Industrial,2539,0,,5709,0,2,La Verne / Fairplex Station,A,805,65,100,3.0,5.8,yes
+8377027025,,Industrial,Industrial,2540,0,,42310,0,2,La Verne / Fairplex Station,A,780,65,100,3.0,5.8,yes
+8377027026,,Industrial,Industrial,2510,0,,42310,0,2,La Verne / Fairplex Station,A,755,65,100,3.0,5.8,yes
+8377027027,,Industrial,Industrial,2510,0,,42310,0,2,La Verne / Fairplex Station,A,731,65,100,3.0,5.8,yes
+8377027028,,Commercial,Commercial,2534,0,,42310,0,2,La Verne / Fairplex Station,A,706,65,100,3.0,5.8,yes
+8377027020,,Industrial,Industrial,2529,0,,5709,0,2,La Verne / Fairplex Station,A,930,65,100,3.0,5.8,yes
+8377027021,,Industrial,Industrial,2545,0,,5709,0,2,La Verne / Fairplex Station,A,905,65,100,3.0,5.8,yes
+8377027023,,Industrial,Industrial,2523,0,,5709,0,2,La Verne / Fairplex Station,A,830,65,100,3.0,5.8,yes
+8377009001,2333 F ST,Residential,Single,2486,1,1943,174234,43551,2,La Verne / Fairplex Station,A,1149,65,100,3.0,5.7,yes
+8378003013,2016 ARROW HWY,Commercial,Commercial,2487,0,,36244,0,2,La Verne / Fairplex Station,A,1185,65,100,3.0,5.7,yes
+8378014007,,Commercial,Commercial,2292,0,,5661,0,2,La Verne / Fairplex Station,A,297,65,100,3.0,5.3,yes
+8371004908,,Industrial,Industrial,2278,0,,0,0,2,Pomona North Station,A,973,65,100,3.0,5.2,yes
+8377008012,2322 BONITA AVE,Residential,Single,1644,0,,56276,0,2,La Verne / Fairplex Station,A,1157,65,100,3.0,0.0,yes
+8377009011,2221 3RD ST,Residential,Single,2029,1,1930,5613,29665,2,La Verne / Fairplex Station,A,1075,65,100,3.0,0.0,yes
+8377010903,,Government,Government Parcel,800,0,,0,0,2,La Verne / Fairplex Station,A,1233,65,100,3.0,0.0,no (public or institutional use)
+8377010905,,Residential,Single,1018,0,,0,0,2,La Verne / Fairplex Station,A,1303,65,100,3.0,0.0,yes
+8377011029,2313 D ST,Commercial,Stores,2107,0,1909,64987,214196,2,La Verne / Fairplex Station,A,1277,65,100,3.0,0.0,yes
+8377013903,,Government,Government Parcel,311,0,,0,0,2,La Verne / Fairplex Station,A,757,65,100,3.0,0.0,no (public or institutional use)
+8377025903,,Government,Government Parcel,47,0,,0,0,2,La Verne / Fairplex Station,A,186,85,140,4.0,0.0,no (public or institutional use)
+8377026006,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1064,0,,9,0,2,La Verne / Fairplex Station,A,46,85,140,4.0,0.0,yes
+8377026903,,Government,Government Parcel,156,0,,0,0,2,La Verne / Fairplex Station,A,100,85,140,4.0,0.0,no (public or institutional use)
+8378002902,,Government,Government Parcel,2116,0,,0,0,2,La Verne / Fairplex Station,A,759,65,100,3.0,0.0,no (public or institutional use)
+8378013082,,Government,Government Parcel,347,0,,23,0,2,La Verne / Fairplex Station,A,846,65,100,3.0,0.0,no (public or institutional use)
+8378015901,,Government,Government Parcel,200,0,,0,0,2,La Verne / Fairplex Station,A,687,65,100,3.0,0.0,no (public or institutional use)
+8371002900,,Commercial,Store Combination,143,0,,0,0,2,La Verne / Fairplex Station,A,1200,65,100,3.0,0.0,yes
+8371004909,,Industrial,Industrial,43,0,,0,0,2,Pomona North Station,A,988,65,100,3.0,0.0,yes
+8371008901,,Residential,Single,162,0,,0,0,2,Pomona North Station,A,975,65,100,3.0,0.0,yes
+8377018022,2229 N WHITE AVE,Residential,Single,1990,1,1921,284453,58595,2,La Verne / Fairplex Station,A,1275,65,100,3.0,0.0,yes
+8377028904,,Industrial,Heavy Manufacturing,21,0,,0,0,2,La Verne / Fairplex Station,A,1095,65,100,3.0,0.0,yes

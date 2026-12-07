@@ -1,0 +1,1734 @@
+{
+ "slug": "los-angeles",
+ "name": "Los Angeles",
+ "county": "Los Angeles",
+ "population": 3898747,
+ "half_mile": true,
+ "totals": {
+  "lots": 134077,
+  "acres": 31371.4,
+  "sb79_homes": 2912924,
+  "existing": 565948
+ },
+ "excluded": {
+  "lots": 3317,
+  "acres": 9480.8,
+  "sb79_homes": 992502,
+  "existing": 9860
+ },
+ "by_station": [
+  {
+   "station": "Ventura Boulevard",
+   "lots": 1484,
+   "acres": 378.4,
+   "sb79_homes": 39954,
+   "existing": 5185,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "Hollywood / Western Station",
+   "lots": 1315,
+   "acres": 371.7,
+   "sb79_homes": 39671,
+   "existing": 13313,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Wilshire / La Brea Station",
+   "lots": 1578,
+   "acres": 373.4,
+   "sb79_homes": 39500,
+   "existing": 10992,
+   "tier": 1,
+   "line": "D"
+  },
+  {
+   "station": "Van Nuys Metrolink",
+   "lots": 724,
+   "acres": 362.8,
+   "sb79_homes": 38451,
+   "existing": 2095,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "Chatsworth Station",
+   "lots": 865,
+   "acres": 430.1,
+   "sb79_homes": 38319,
+   "existing": 3222,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Nordhoff",
+   "lots": 1249,
+   "acres": 416.5,
+   "sb79_homes": 36615,
+   "existing": 6988,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Washington Station",
+   "lots": 1119,
+   "acres": 409.4,
+   "sb79_homes": 35027,
+   "existing": 1112,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Roscoe",
+   "lots": 1403,
+   "acres": 377.9,
+   "sb79_homes": 34584,
+   "existing": 5316,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Century City",
+   "lots": 601,
+   "acres": 304.7,
+   "sb79_homes": 33925,
+   "existing": 3966,
+   "tier": 1,
+   "line": "D Extension II"
+  },
+  {
+   "station": "Universal / Studio City Station",
+   "lots": 873,
+   "acres": 313.1,
+   "sb79_homes": 33654,
+   "existing": 3571,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Hyde Park Station",
+   "lots": 2342,
+   "acres": 383.5,
+   "sb79_homes": 33227,
+   "existing": 5080,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Hollywood / Vine Station",
+   "lots": 930,
+   "acres": 309.5,
+   "sb79_homes": 33041,
+   "existing": 12823,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Highland Park Station",
+   "lots": 2254,
+   "acres": 385.5,
+   "sb79_homes": 32896,
+   "existing": 5747,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "North Hollywood Station",
+   "lots": 1311,
+   "acres": 305.6,
+   "sb79_homes": 32414,
+   "existing": 7621,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Westlake / MacArthur Park Station",
+   "lots": 1062,
+   "acres": 303.9,
+   "sb79_homes": 32021,
+   "existing": 15661,
+   "tier": 1,
+   "line": "B; D"
+  },
+  {
+   "station": "Van Nuys/San Fernando",
+   "lots": 1507,
+   "acres": 359.5,
+   "sb79_homes": 31604,
+   "existing": 1765,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Hollywood / Highland Station",
+   "lots": 1114,
+   "acres": 298.9,
+   "sb79_homes": 31506,
+   "existing": 14539,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Wilshire / Fairfax Station",
+   "lots": 1209,
+   "acres": 295.4,
+   "sb79_homes": 31477,
+   "existing": 6704,
+   "tier": 1,
+   "line": "D"
+  },
+  {
+   "station": "Expo / Western Station",
+   "lots": 2813,
+   "acres": 365.1,
+   "sb79_homes": 31008,
+   "existing": 4872,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Sepulveda / Roscoe",
+   "lots": 723,
+   "acres": 340.1,
+   "sb79_homes": 30278,
+   "existing": 4439,
+   "tier": 2,
+   "line": "Metro 234"
+  },
+  {
+   "station": "Metro G Line",
+   "lots": 1393,
+   "acres": 282.3,
+   "sb79_homes": 30019,
+   "existing": 3029,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "Wilshire / Western Station",
+   "lots": 965,
+   "acres": 276.2,
+   "sb79_homes": 29743,
+   "existing": 14104,
+   "tier": 1,
+   "line": "D"
+  },
+  {
+   "station": "Vermont / Santa Monica Station",
+   "lots": 1573,
+   "acres": 277.6,
+   "sb79_homes": 29662,
+   "existing": 9254,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Sepulveda / Ventura",
+   "lots": 1414,
+   "acres": 333.5,
+   "sb79_homes": 28992,
+   "existing": 4284,
+   "tier": 2,
+   "line": "Metro 234"
+  },
+  {
+   "station": "Vermont / Sunset Station",
+   "lots": 1252,
+   "acres": 266.6,
+   "sb79_homes": 28285,
+   "existing": 7627,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Expo / La Brea / Ethel Bradley Station",
+   "lots": 1513,
+   "acres": 321.8,
+   "sb79_homes": 28221,
+   "existing": 4322,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Heritage Square / Arroyo Station",
+   "lots": 1672,
+   "acres": 320.9,
+   "sb79_homes": 27370,
+   "existing": 2527,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "103rd Street / Watts Towers  Station",
+   "lots": 2018,
+   "acres": 313.0,
+   "sb79_homes": 27256,
+   "existing": 4037,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Santa Monica",
+   "lots": 1173,
+   "acres": 248.2,
+   "sb79_homes": 26808,
+   "existing": 6940,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "La Cienega / Jefferson Station",
+   "lots": 1081,
+   "acres": 293.5,
+   "sb79_homes": 26772,
+   "existing": 4787,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Sepulveda / Parthenia",
+   "lots": 705,
+   "acres": 299.5,
+   "sb79_homes": 26549,
+   "existing": 6134,
+   "tier": 2,
+   "line": "Metro 234"
+  },
+  {
+   "station": "LAX / Metro Transit Center",
+   "lots": 157,
+   "acres": 274.6,
+   "sb79_homes": 26337,
+   "existing": 1109,
+   "tier": 2,
+   "line": "C; K"
+  },
+  {
+   "station": "Metro E Line",
+   "lots": 1202,
+   "acres": 239.8,
+   "sb79_homes": 26098,
+   "existing": 3745,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "Vermont / Beverly Station",
+   "lots": 1260,
+   "acres": 246.3,
+   "sb79_homes": 26042,
+   "existing": 8966,
+   "tier": 1,
+   "line": "B"
+  },
+  {
+   "station": "Vernon Station",
+   "lots": 1621,
+   "acres": 293.3,
+   "sb79_homes": 25596,
+   "existing": 2604,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Palms Station",
+   "lots": 1393,
+   "acres": 293.2,
+   "sb79_homes": 25472,
+   "existing": 8198,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "7th Street / Metro Center Station",
+   "lots": 382,
+   "acres": 222.3,
+   "sb79_homes": 25086,
+   "existing": 15174,
+   "tier": 1,
+   "line": "A; B; E; D"
+  },
+  {
+   "station": "Fairfax/3rd",
+   "lots": 990,
+   "acres": 267.5,
+   "sb79_homes": 24642,
+   "existing": 4937,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Woodman",
+   "lots": 1098,
+   "acres": 266.1,
+   "sb79_homes": 24483,
+   "existing": 2234,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Crenshaw/Adams",
+   "lots": 1772,
+   "acres": 283.2,
+   "sb79_homes": 24347,
+   "existing": 4634,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Southwest Museum Station",
+   "lots": 1746,
+   "acres": 283.1,
+   "sb79_homes": 23853,
+   "existing": 2759,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Avalon Station",
+   "lots": 1784,
+   "acres": 276.8,
+   "sb79_homes": 23806,
+   "existing": 2871,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Sepulveda / Saticoy",
+   "lots": 822,
+   "acres": 271.7,
+   "sb79_homes": 23756,
+   "existing": 1898,
+   "tier": 2,
+   "line": "Metro 234"
+  },
+  {
+   "station": "San Pedro Street Station",
+   "lots": 1364,
+   "acres": 271.4,
+   "sb79_homes": 23256,
+   "existing": 2893,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Wilshire / Vermont Station",
+   "lots": 660,
+   "acres": 209.8,
+   "sb79_homes": 23076,
+   "existing": 11915,
+   "tier": 1,
+   "line": "B; D"
+  },
+  {
+   "station": "Expo / Bundy Station",
+   "lots": 1245,
+   "acres": 256.6,
+   "sb79_homes": 22678,
+   "existing": 2928,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Canoga Station",
+   "lots": 35,
+   "acres": 247.9,
+   "sb79_homes": 22298,
+   "existing": 1458,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Wilshire / Normandie Station",
+   "lots": 644,
+   "acres": 201.4,
+   "sb79_homes": 22278,
+   "existing": 14020,
+   "tier": 1,
+   "line": "D"
+  },
+  {
+   "station": "Soto Station",
+   "lots": 1676,
+   "acres": 255.4,
+   "sb79_homes": 22009,
+   "existing": 6551,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Laurel Canyon",
+   "lots": 1326,
+   "acres": 242.9,
+   "sb79_homes": 22000,
+   "existing": 1597,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Balboa Station (WB)",
+   "lots": 226,
+   "acres": 171.6,
+   "sb79_homes": 21828,
+   "existing": 365,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Pershing Square Station",
+   "lots": 558,
+   "acres": 192.3,
+   "sb79_homes": 21799,
+   "existing": 12450,
+   "tier": 1,
+   "line": "B; D"
+  },
+  {
+   "station": "Lincoln Heights / Cypress Park Station",
+   "lots": 777,
+   "acres": 246.6,
+   "sb79_homes": 21687,
+   "existing": 3190,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Nordhoff Station (EB)",
+   "lots": 242,
+   "acres": 236.5,
+   "sb79_homes": 21609,
+   "existing": 2304,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Martin Luther King Jr Station",
+   "lots": 1032,
+   "acres": 236.6,
+   "sb79_homes": 21565,
+   "existing": 3076,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Nordhoff Station (NB)",
+   "lots": 130,
+   "acres": 246.4,
+   "sb79_homes": 21564,
+   "existing": 50,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Westwood / Rancho Park Station",
+   "lots": 1515,
+   "acres": 242.0,
+   "sb79_homes": 21473,
+   "existing": 1736,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Sepulveda / Sherman Way",
+   "lots": 748,
+   "acres": 230.1,
+   "sb79_homes": 21315,
+   "existing": 3562,
+   "tier": 2,
+   "line": "Metro 234"
+  },
+  {
+   "station": "Wilshire / La Cienega Station",
+   "lots": 1235,
+   "acres": 207.3,
+   "sb79_homes": 20992,
+   "existing": 4489,
+   "tier": 1,
+   "line": "D"
+  },
+  {
+   "station": "Roscoe Station (NB)",
+   "lots": 654,
+   "acres": 232.5,
+   "sb79_homes": 20628,
+   "existing": 2432,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Vanowen",
+   "lots": 997,
+   "acres": 224.6,
+   "sb79_homes": 20218,
+   "existing": 3118,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Tampa Station (WB)",
+   "lots": 733,
+   "acres": 230.3,
+   "sb79_homes": 20018,
+   "existing": 1185,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Westwood UCLA",
+   "lots": 694,
+   "acres": 183.2,
+   "sb79_homes": 19958,
+   "existing": 6191,
+   "tier": 1,
+   "line": "D Extension III"
+  },
+  {
+   "station": "Glendale",
+   "lots": 1257,
+   "acres": 234.7,
+   "sb79_homes": 19903,
+   "existing": 1795,
+   "tier": 2,
+   "line": "AV; VC; PS"
+  },
+  {
+   "station": "Roscoe Station (EB)",
+   "lots": 525,
+   "acres": 223.3,
+   "sb79_homes": 19792,
+   "existing": 1793,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Sepulveda / Victory",
+   "lots": 842,
+   "acres": 209.0,
+   "sb79_homes": 19360,
+   "existing": 2316,
+   "tier": 2,
+   "line": "Metro 234"
+  },
+  {
+   "station": "Reseda Station (EB)",
+   "lots": 715,
+   "acres": 220.2,
+   "sb79_homes": 19293,
+   "existing": 3715,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Sepulveda / Vanowen",
+   "lots": 836,
+   "acres": 213.1,
+   "sb79_homes": 19255,
+   "existing": 3008,
+   "tier": 2,
+   "line": "Metro 234"
+  },
+  {
+   "station": "Arleta",
+   "lots": 1216,
+   "acres": 212.1,
+   "sb79_homes": 19230,
+   "existing": 1470,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Santa Monica/La Brea",
+   "lots": 1106,
+   "acres": 230.7,
+   "sb79_homes": 19217,
+   "existing": 5916,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Sherman Way",
+   "lots": 987,
+   "acres": 213.3,
+   "sb79_homes": 18939,
+   "existing": 4169,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Farmdale Station",
+   "lots": 1229,
+   "acres": 210.3,
+   "sb79_homes": 18718,
+   "existing": 3219,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Chinatown Station",
+   "lots": 546,
+   "acres": 197.7,
+   "sb79_homes": 18593,
+   "existing": 2299,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Laurel Canyon Station (WB)",
+   "lots": 902,
+   "acres": 214.9,
+   "sb79_homes": 18545,
+   "existing": 4945,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Hollywood Bowl Station",
+   "lots": 970,
+   "acres": 216.0,
+   "sb79_homes": 18491,
+   "existing": 2027,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Tampa Station (EB)",
+   "lots": 918,
+   "acres": 206.1,
+   "sb79_homes": 18155,
+   "existing": 1071,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Reseda Station (WB)",
+   "lots": 383,
+   "acres": 206.0,
+   "sb79_homes": 18135,
+   "existing": 2904,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Harbor Freeway Station",
+   "lots": 1335,
+   "acres": 203.7,
+   "sb79_homes": 17153,
+   "existing": 2639,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Woodman Station (WB)",
+   "lots": 910,
+   "acres": 198.2,
+   "sb79_homes": 16989,
+   "existing": 2743,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Vermont/Adams (SB)",
+   "lots": 973,
+   "acres": 189.3,
+   "sb79_homes": 16188,
+   "existing": 5679,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Sherman Way Station (NB)",
+   "lots": 774,
+   "acres": 187.1,
+   "sb79_homes": 15967,
+   "existing": 2339,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Vineland/Hesby (EB)",
+   "lots": 877,
+   "acres": 184.9,
+   "sb79_homes": 15916,
+   "existing": 5464,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Vermont/Vernon (SB)",
+   "lots": 1254,
+   "acres": 185.1,
+   "sb79_homes": 15907,
+   "existing": 2388,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "La Cienega/Beverly",
+   "lots": 874,
+   "acres": 174.8,
+   "sb79_homes": 15884,
+   "existing": 3460,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "L.A. Union Station",
+   "lots": 41,
+   "acres": 157.0,
+   "sb79_homes": 15883,
+   "existing": 0,
+   "tier": 1,
+   "line": "All"
+  },
+  {
+   "station": "Vermont/Slauson (SB)",
+   "lots": 1398,
+   "acres": 183.7,
+   "sb79_homes": 15803,
+   "existing": 2253,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Vermont/Florence (SB)",
+   "lots": 1220,
+   "acres": 181.4,
+   "sb79_homes": 15717,
+   "existing": 2060,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Vermont/Slauson (NB)",
+   "lots": 1339,
+   "acres": 180.3,
+   "sb79_homes": 15581,
+   "existing": 2554,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Laurel Canyon Station (EB)",
+   "lots": 819,
+   "acres": 176.2,
+   "sb79_homes": 15479,
+   "existing": 3353,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Vermont/Pico (NB)",
+   "lots": 856,
+   "acres": 180.6,
+   "sb79_homes": 15444,
+   "existing": 6263,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Vermont/Vernon (NB)",
+   "lots": 1200,
+   "acres": 177.5,
+   "sb79_homes": 15323,
+   "existing": 3361,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Vermont/Manchester (NB)",
+   "lots": 1184,
+   "acres": 179.5,
+   "sb79_homes": 15307,
+   "existing": 2989,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Aviation / Century Station",
+   "lots": 124,
+   "acres": 163.7,
+   "sb79_homes": 15039,
+   "existing": 3445,
+   "tier": 2,
+   "line": "C; K"
+  },
+  {
+   "station": "Union Station",
+   "lots": 132,
+   "acres": 121.4,
+   "sb79_homes": 14876,
+   "existing": 319,
+   "tier": 1,
+   "line": "A; B; E; D"
+  },
+  {
+   "station": "Westchester / Veterans Station",
+   "lots": 799,
+   "acres": 171.9,
+   "sb79_homes": 14861,
+   "existing": 831,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Valley College Station (EB)",
+   "lots": 826,
+   "acres": 170.8,
+   "sb79_homes": 14794,
+   "existing": 1032,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Vermont/Florence (NB)",
+   "lots": 1478,
+   "acres": 178.4,
+   "sb79_homes": 14755,
+   "existing": 2732,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Colorado/Broadway (EB)",
+   "lots": 577,
+   "acres": 151.5,
+   "sb79_homes": 14370,
+   "existing": 611,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Jefferson / USC Station",
+   "lots": 451,
+   "acres": 156.0,
+   "sb79_homes": 13870,
+   "existing": 1749,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Colorado/Mount Royal (WB)",
+   "lots": 730,
+   "acres": 158.3,
+   "sb79_homes": 13788,
+   "existing": 846,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Colorado/Mount Royal (EB)",
+   "lots": 1015,
+   "acres": 160.6,
+   "sb79_homes": 13584,
+   "existing": 1632,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Fairview Heights Station",
+   "lots": 851,
+   "acres": 157.0,
+   "sb79_homes": 13522,
+   "existing": 2866,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Expo / Crenshaw K-Line Station",
+   "lots": 888,
+   "acres": 155.2,
+   "sb79_homes": 13503,
+   "existing": 1098,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Little Tokyo / Arts District Station",
+   "lots": 378,
+   "acres": 147.6,
+   "sb79_homes": 13402,
+   "existing": 3354,
+   "tier": 2,
+   "line": "A; E"
+  },
+  {
+   "station": "Victory",
+   "lots": 730,
+   "acres": 147.7,
+   "sb79_homes": 13298,
+   "existing": 3204,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Pierce College Station (EB)",
+   "lots": 685,
+   "acres": 153.6,
+   "sb79_homes": 13195,
+   "existing": 714,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Vermont/Adams (NB)",
+   "lots": 923,
+   "acres": 151.8,
+   "sb79_homes": 13104,
+   "existing": 2624,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Indiana Station",
+   "lots": 1091,
+   "acres": 146.2,
+   "sb79_homes": 12513,
+   "existing": 2100,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Vermont/Pico (SB)",
+   "lots": 897,
+   "acres": 141.9,
+   "sb79_homes": 12226,
+   "existing": 3025,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "UCLA Gateway",
+   "lots": 398,
+   "acres": 120.9,
+   "sb79_homes": 12207,
+   "existing": 3162,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "Colorado/Caspar (WB)",
+   "lots": 709,
+   "acres": 140.9,
+   "sb79_homes": 12193,
+   "existing": 1378,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "De Soto Station (EB)",
+   "lots": 459,
+   "acres": 128.6,
+   "sb79_homes": 11955,
+   "existing": 1931,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Woodman Station (EB)",
+   "lots": 626,
+   "acres": 131.0,
+   "sb79_homes": 11768,
+   "existing": 1240,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Culver City Station",
+   "lots": 747,
+   "acres": 138.8,
+   "sb79_homes": 11619,
+   "existing": 2761,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Sepulveda Station (EB)",
+   "lots": 220,
+   "acres": 124.2,
+   "sb79_homes": 11535,
+   "existing": 445,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Leimert Park Station",
+   "lots": 899,
+   "acres": 131.4,
+   "sb79_homes": 11368,
+   "existing": 2216,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Pico / Aliso Station",
+   "lots": 303,
+   "acres": 125.2,
+   "sb79_homes": 11302,
+   "existing": 318,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Willowbrook",
+   "lots": 979,
+   "acres": 132.5,
+   "sb79_homes": 11291,
+   "existing": 1400,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Sherman Way Station (EB)",
+   "lots": 517,
+   "acres": 123.8,
+   "sb79_homes": 10996,
+   "existing": 2111,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Expo / Crenshaw E-Line Station",
+   "lots": 779,
+   "acres": 122.8,
+   "sb79_homes": 10995,
+   "existing": 1559,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Vineland/Hesby (WB)",
+   "lots": 606,
+   "acres": 124.3,
+   "sb79_homes": 10991,
+   "existing": 3992,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Venice / Overland",
+   "lots": 753,
+   "acres": 125.6,
+   "sb79_homes": 10944,
+   "existing": 4544,
+   "tier": 2,
+   "line": "Metro 33"
+  },
+  {
+   "station": "Fairfax/Santa Monica",
+   "lots": 855,
+   "acres": 135.9,
+   "sb79_homes": 10712,
+   "existing": 3422,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Colorado/Caspar (EB)",
+   "lots": 640,
+   "acres": 119.2,
+   "sb79_homes": 10520,
+   "existing": 956,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "De Soto Station (WB)",
+   "lots": 84,
+   "acres": 111.1,
+   "sb79_homes": 10319,
+   "existing": 3282,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Mariachi Plaza / Boyle Heights Station",
+   "lots": 740,
+   "acres": 115.0,
+   "sb79_homes": 10116,
+   "existing": 2194,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Expo / Vermont Station",
+   "lots": 662,
+   "acres": 115.9,
+   "sb79_homes": 10005,
+   "existing": 2455,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Vermont/Century (NB)",
+   "lots": 845,
+   "acres": 110.9,
+   "sb79_homes": 9505,
+   "existing": 1660,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Pierce College Station (WB)",
+   "lots": 538,
+   "acres": 107.8,
+   "sb79_homes": 9471,
+   "existing": 655,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Woodley Station (EB)",
+   "lots": 528,
+   "acres": 102.9,
+   "sb79_homes": 9139,
+   "existing": 976,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Valley College Station (WB)",
+   "lots": 457,
+   "acres": 95.1,
+   "sb79_homes": 9054,
+   "existing": 806,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Grand Ave Arts / Bunker Hill Station",
+   "lots": 118,
+   "acres": 94.7,
+   "sb79_homes": 9017,
+   "existing": 2476,
+   "tier": 2,
+   "line": "A; E"
+  },
+  {
+   "station": "LATTC / Ortho Institute Station",
+   "lots": 310,
+   "acres": 97.1,
+   "sb79_homes": 9004,
+   "existing": 2299,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Pico Station",
+   "lots": 262,
+   "acres": 90.5,
+   "sb79_homes": 8493,
+   "existing": 5337,
+   "tier": 2,
+   "line": "A; E"
+  },
+  {
+   "station": "Slauson Station",
+   "lots": 678,
+   "acres": 96.5,
+   "sb79_homes": 8281,
+   "existing": 975,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Grand / LATTC Station",
+   "lots": 260,
+   "acres": 92.4,
+   "sb79_homes": 8072,
+   "existing": 565,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Vermont/3rd Street (NB)",
+   "lots": 337,
+   "acres": 83.8,
+   "sb79_homes": 8044,
+   "existing": 3059,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Vermont/Manchester (SB)",
+   "lots": 661,
+   "acres": 86.1,
+   "sb79_homes": 7300,
+   "existing": 1132,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Figueroa St & Venice Blvd",
+   "lots": 175,
+   "acres": 63.4,
+   "sb79_homes": 7091,
+   "existing": 1538,
+   "tier": 2,
+   "line": "Dash F"
+  },
+  {
+   "station": "Canoga Station (NB)",
+   "lots": 68,
+   "acres": 70.9,
+   "sb79_homes": 6955,
+   "existing": 2547,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Woodley Station (WB)",
+   "lots": 259,
+   "acres": 75.5,
+   "sb79_homes": 6854,
+   "existing": 1020,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Balboa Station (EB)",
+   "lots": 409,
+   "acres": 69.8,
+   "sb79_homes": 6302,
+   "existing": 614,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Vermont/Century (SB)",
+   "lots": 652,
+   "acres": 72.0,
+   "sb79_homes": 6137,
+   "existing": 765,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Aviation / Imperial Station",
+   "lots": 33,
+   "acres": 62.4,
+   "sb79_homes": 5750,
+   "existing": 0,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Colorado/Broadway (WB)",
+   "lots": 118,
+   "acres": 62.7,
+   "sb79_homes": 5450,
+   "existing": 266,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Vermont/3rd Street (SB)",
+   "lots": 174,
+   "acres": 54.6,
+   "sb79_homes": 5448,
+   "existing": 3592,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "VENICE EB & OVERLAND FS",
+   "lots": 285,
+   "acres": 59.1,
+   "sb79_homes": 5245,
+   "existing": 3259,
+   "tier": 2,
+   "line": "SM BBB Rapid 12"
+  },
+  {
+   "station": "Vermont/Athens (NB)",
+   "lots": 330,
+   "acres": 59.9,
+   "sb79_homes": 5224,
+   "existing": 526,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Westwood/VA Hospital",
+   "lots": 169,
+   "acres": 50.2,
+   "sb79_homes": 4999,
+   "existing": 2987,
+   "tier": 1,
+   "line": "D Extension III"
+  },
+  {
+   "station": "Van Nuys Station",
+   "lots": 114,
+   "acres": 47.0,
+   "sb79_homes": 4967,
+   "existing": 471,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Civic Center / Grand Park Station",
+   "lots": 97,
+   "acres": 44.6,
+   "sb79_homes": 4771,
+   "existing": 2160,
+   "tier": 1,
+   "line": "B; D"
+  },
+  {
+   "station": "Vermont / Athens Station",
+   "lots": 286,
+   "acres": 53.0,
+   "sb79_homes": 4598,
+   "existing": 527,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Vermont/Exposition (SB)",
+   "lots": 357,
+   "acres": 52.3,
+   "sb79_homes": 4464,
+   "existing": 978,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Cal State LA",
+   "lots": 412,
+   "acres": 54.8,
+   "sb79_homes": 4440,
+   "existing": 384,
+   "tier": 2,
+   "line": "SB"
+  },
+  {
+   "station": "Figueroa St & 23rd St",
+   "lots": 230,
+   "acres": 49.2,
+   "sb79_homes": 4073,
+   "existing": 1435,
+   "tier": 2,
+   "line": "Dash F"
+  },
+  {
+   "station": "Figueroa / Olympic",
+   "lots": 55,
+   "acres": 39.0,
+   "sb79_homes": 4003,
+   "existing": 2712,
+   "tier": 2,
+   "line": "Metro 910/950 and 81"
+  },
+  {
+   "station": "Van Nuys/Metrolink",
+   "lots": 161,
+   "acres": 37.2,
+   "sb79_homes": 3645,
+   "existing": 375,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "San Vicente/Santa Monica",
+   "lots": 241,
+   "acres": 45.3,
+   "sb79_homes": 3604,
+   "existing": 929,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Figueroa St & Washington Blvd",
+   "lots": 105,
+   "acres": 34.8,
+   "sb79_homes": 3523,
+   "existing": 442,
+   "tier": 2,
+   "line": "Dash F"
+  },
+  {
+   "station": "Expo / Sepulveda Station",
+   "lots": 138,
+   "acres": 35.1,
+   "sb79_homes": 3501,
+   "existing": 205,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Figueroa St & Olympic Blvd",
+   "lots": 93,
+   "acres": 32.5,
+   "sb79_homes": 3290,
+   "existing": 1679,
+   "tier": 2,
+   "line": "Dash F"
+  },
+  {
+   "station": "Figueroa / Pico",
+   "lots": 121,
+   "acres": 34.9,
+   "sb79_homes": 2919,
+   "existing": 811,
+   "tier": 2,
+   "line": "Metro 910/950"
+  },
+  {
+   "station": "Hollywood/Highland Station",
+   "lots": 120,
+   "acres": 29.1,
+   "sb79_homes": 2840,
+   "existing": 556,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Vermont/Exposition (NB)",
+   "lots": 98,
+   "acres": 28.5,
+   "sb79_homes": 2498,
+   "existing": 638,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Vermont/Wilshire (SB)",
+   "lots": 57,
+   "acres": 21.7,
+   "sb79_homes": 2332,
+   "existing": 3192,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Spring / Cesar E Chavez",
+   "lots": 83,
+   "acres": 21.8,
+   "sb79_homes": 2129,
+   "existing": 925,
+   "tier": 2,
+   "line": "Metro 70 and 78"
+  },
+  {
+   "station": "Sepulveda Station (WB)",
+   "lots": 67,
+   "acres": 20.9,
+   "sb79_homes": 2129,
+   "existing": 72,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Firestone Station",
+   "lots": 76,
+   "acres": 23.3,
+   "sb79_homes": 1865,
+   "existing": 405,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Expo Park / USC Station",
+   "lots": 69,
+   "acres": 22.4,
+   "sb79_homes": 1846,
+   "existing": 535,
+   "tier": 2,
+   "line": "E"
+  },
+  {
+   "station": "Wilshire/Fairfax",
+   "lots": 117,
+   "acres": 17.6,
+   "sb79_homes": 1827,
+   "existing": 232,
+   "tier": 2,
+   "line": "K to Hollywood"
+  },
+  {
+   "station": "Vermont/Santa Monica (NB)",
+   "lots": 82,
+   "acres": 15.3,
+   "sb79_homes": 1571,
+   "existing": 438,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Slauson (Blue)",
+   "lots": 58,
+   "acres": 15.7,
+   "sb79_homes": 1418,
+   "existing": 41,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Historic Broadway Station",
+   "lots": 26,
+   "acres": 11.9,
+   "sb79_homes": 1413,
+   "existing": 449,
+   "tier": 2,
+   "line": "A; E"
+  },
+  {
+   "station": "Wilshire / Metro D Line",
+   "lots": 15,
+   "acres": 9.1,
+   "sb79_homes": 1259,
+   "existing": 529,
+   "tier": 1,
+   "line": "Sepulveda"
+  },
+  {
+   "station": "Olive/Riverside (WB)",
+   "lots": 4,
+   "acres": 15.2,
+   "sb79_homes": 1218,
+   "existing": 2,
+   "tier": 2,
+   "line": "NoHo2Pas"
+  },
+  {
+   "station": "Figueroa St & 8th St",
+   "lots": 24,
+   "acres": 9.8,
+   "sb79_homes": 1179,
+   "existing": 672,
+   "tier": 2,
+   "line": "Dash F"
+  },
+  {
+   "station": "Figueroa / 23rd",
+   "lots": 30,
+   "acres": 9.7,
+   "sb79_homes": 1052,
+   "existing": 55,
+   "tier": 2,
+   "line": "Metro 910/950"
+  },
+  {
+   "station": "Figueroa St & 7th St",
+   "lots": 19,
+   "acres": 7.4,
+   "sb79_homes": 686,
+   "existing": 286,
+   "tier": 2,
+   "line": "Dash A and F"
+  },
+  {
+   "station": "Spring / Temple",
+   "lots": 4,
+   "acres": 5.5,
+   "sb79_homes": 608,
+   "existing": 0,
+   "tier": 2,
+   "line": "Metro 78"
+  },
+  {
+   "station": "Figueroa / Washington",
+   "lots": 11,
+   "acres": 4.8,
+   "sb79_homes": 561,
+   "existing": 27,
+   "tier": 2,
+   "line": "Metro 910/950"
+  },
+  {
+   "station": "Van Nuys/Metro G Line",
+   "lots": 15,
+   "acres": 4.0,
+   "sb79_homes": 473,
+   "existing": 92,
+   "tier": 2,
+   "line": "ESFV"
+  },
+  {
+   "station": "Vermont/Sunset (SB)",
+   "lots": 21,
+   "acres": 4.3,
+   "sb79_homes": 440,
+   "existing": 182,
+   "tier": 2,
+   "line": "Vermont BRT"
+  },
+  {
+   "station": "Canoga Station (SB)",
+   "lots": 2,
+   "acres": 3.0,
+   "sb79_homes": 301,
+   "existing": 0,
+   "tier": 2,
+   "line": "G"
+  },
+  {
+   "station": "Spring / 1st",
+   "lots": 7,
+   "acres": 2.4,
+   "sb79_homes": 237,
+   "existing": 0,
+   "tier": 2,
+   "line": "Metro 70 & 910/950"
+  },
+  {
+   "station": "Vermont/Sunset (NB)",
+   "lots": 6,
+   "acres": 1.1,
+   "sb79_homes": 90,
+   "existing": 23,
+   "tier": 2,
+   "line": "Vermont BRT"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 114130,
+   "acres": 21441.2,
+   "sb79_homes": 1926209,
+   "existing": 489993
+  },
+  {
+   "use": "Commercial",
+   "lots": 14262,
+   "acres": 5625.9,
+   "sb79_homes": 576495,
+   "existing": 69800
+  },
+  {
+   "use": "Industrial",
+   "lots": 4910,
+   "acres": 3135.6,
+   "sb79_homes": 290247,
+   "existing": 4600
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 444,
+   "acres": 702.0,
+   "sb79_homes": 73692,
+   "existing": 6
+  },
+  {
+   "use": "Unknown",
+   "lots": 325,
+   "acres": 465.2,
+   "sb79_homes": 46146,
+   "existing": 1511
+  },
+  {
+   "use": "Irrigated Farm",
+   "lots": 6,
+   "acres": 1.4,
+   "sb79_homes": 135,
+   "existing": 38
+  }
+ ],
+ "tiers": {
+  "T2": 108184,
+  "T1": 25893
+ }
+}

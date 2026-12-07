@@ -1,0 +1,87 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+4149002902,,Government,Government Parcel,1352219,0,,0,0,2,Redondo Beach Station,K,658,65,100,3.0,3104.3,no (public or institutional use)
+4081027049,4433 REDONDO BEACH BLVD,Commercial,"Shopping Centers (Neighborhood, community)",88881,0,1985,3135451,4624802,2,South Bay Galleria,K to Torrance,736,65,100,3.0,204.0,yes
+4081028032,17101 HAWTHORNE BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",27531,0,1966,2700519,1256051,2,South Bay Galleria,K to Torrance,1146,65,100,3.0,63.2,yes
+4081027050,4430 W 172ND ST,Residential,Five or more apartments,23863,31,1984,2678574,1527083,2,South Bay Galleria,K to Torrance,887,65,100,3.0,54.8,yes
+4075015017,17124 HAWTHORNE BLVD,Commercial,Stores,21381,1,1996,616012,641220,2,South Bay Galleria,K to Torrance,1061,65,100,3.0,49.1,yes
+4081025060,4513 ARTESIA BLVD,Commercial,Stores,16943,0,1984,1065125,285865,2,South Bay Galleria,K to Torrance,822,65,100,3.0,38.9,yes
+4081025041,4525 ARTESIA BLVD,Commercial,Stores,16512,0,1963,735566,895476,2,South Bay Galleria,K to Torrance,951,65,100,3.0,37.9,yes
+4081027033,17220 GREVILLEA AVE,Residential,Five or more apartments,14411,16,1959,797594,3235002,2,South Bay Galleria,K to Torrance,889,65,100,3.0,33.1,yes
+4075015016,17100 HAWTHORNE BLVD,Commercial,"Restaurants, Cocktail Lounges",14349,1,1996,1245997,782429,2,South Bay Galleria,K to Torrance,1251,65,100,3.0,32.9,yes
+4081027041,4469 REDONDO BEACH BLVD,Commercial,Professional Buildings,12918,0,1970,1576217,722429,2,South Bay Galleria,K to Torrance,742,65,100,3.0,29.7,yes
+4081025050,4500 W 173RD ST   NO 1,Residential,Single,12813,10,1982,75042,260828,2,South Bay Galleria,K to Torrance,888,65,100,3.0,29.4,yes
+4081028029,4415 W 172ND ST,Residential,Five or more apartments,11564,14,1961,81998,332579,2,South Bay Galleria,K to Torrance,1101,65,100,3.0,26.5,yes
+4081025009,4532 W 173RD ST,Residential,Five or more apartments,11450,16,1966,89863,583110,2,South Bay Galleria,K to Torrance,1131,65,100,3.0,26.3,yes
+4081025039,4550 W 173RD ST,Residential,Five or more apartments,11452,16,1958,2210650,535905,2,South Bay Galleria,K to Torrance,1273,65,100,3.0,26.3,yes
+4081025040,4520 W 173RD ST,Commercial,Parking Lots (Commercial Use Properties),11446,0,1963,1367204,0,2,South Bay Galleria,K to Torrance,1027,65,100,3.0,26.3,yes
+4081027032,17226 GREVILLEA AVE,Residential,Five or more apartments,10623,12,1979,78751,637702,2,South Bay Galleria,K to Torrance,876,65,100,3.0,24.4,yes
+4081025028,4549 ARTESIA BLVD,Commercial,Stores,9915,0,1957,612938,245174,2,South Bay Galleria,K to Torrance,1227,65,100,3.0,22.8,yes
+4149004020,4947 MARINE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",9804,0,1982,1300000,896000,2,Redondo Beach Station,K,971,65,100,3.0,22.5,yes
+4081027034,17214 GREVILLEA AVE,Residential,Single,9607,1,1950,167889,83137,2,South Bay Galleria,K to Torrance,942,65,100,3.0,22.1,yes
+4149004016,4933 MARINE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",9618,0,1989,639571,467216,2,Redondo Beach Station,K,1210,65,100,3.0,22.1,yes
+4075015014,4348 W 171ST ST,Residential,Three Units (Any Combination),8368,3,1944,246773,304840,2,South Bay Galleria,K to Torrance,1258,65,100,3.0,19.2,yes
+4081028033,17129 HAWTHORNE BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",7961,3,2006,987659,263711,2,South Bay Galleria,K to Torrance,1081,65,100,3.0,18.3,yes
+4081023018,17117 GREVILLEA AVE,Residential,Two Units,7259,2,1964,354070,267938,2,South Bay Galleria,K to Torrance,1286,65,100,3.0,16.7,yes
+4081024020,4502 W 172ND ST,Residential,Three Units (Any Combination),7251,3,1920,464232,365581,2,South Bay Galleria,K to Torrance,1127,65,100,3.0,16.6,yes
+4081024021,4501 W 173RD ST,Residential,Five or more apartments,7251,8,1983,2660834,1137202,2,South Bay Galleria,K to Torrance,1018,65,100,3.0,16.6,yes
+4081024028,4531 W 173RD ST,Residential,Three Units (Any Combination),7247,3,1956,198241,169435,2,South Bay Galleria,K to Torrance,1227,65,100,3.0,16.6,yes
+4081027030,17304 GREVILLEA AVE,Residential,Four Units (Any Combination),7146,4,1979,56571,222632,2,South Bay Galleria,K to Torrance,871,65,100,3.0,16.4,yes
+4081025042,4535 ARTESIA BLVD,Commercial,Stores,6607,0,1964,381400,323389,2,South Bay Galleria,K to Torrance,1088,65,100,3.0,15.2,yes
+4081027031,17300 GREVILLEA AVE,Residential,Five or more apartments,6289,8,1979,49411,71588,2,South Bay Galleria,K to Torrance,871,65,100,3.0,14.4,yes
+4081025045,4512 W 173RD ST,Residential,Single,6126,1,1920,645018,187750,2,South Bay Galleria,K to Torrance,999,65,100,3.0,14.1,yes
+4081027006,4434 W 172ND ST,Residential,Three Units (Any Combination),5821,3,1964,40720,85742,2,South Bay Galleria,K to Torrance,978,65,100,3.0,13.4,yes
+4081028009,4418 W 171ST ST,Residential,Four Units (Any Combination),5830,4,1983,928466,522260,2,South Bay Galleria,K to Torrance,1251,65,100,3.0,13.4,yes
+4081023019,4507 W 172ND ST,Residential,Two Units,5792,2,1964,38462,108585,2,South Bay Galleria,K to Torrance,1314,65,100,3.0,13.3,yes
+4081024014,4528 W 172ND ST,Residential,Two Units,5806,2,1951,469141,103192,2,South Bay Galleria,K to Torrance,1298,65,100,3.0,13.3,yes
+4081024015,4522 W 172ND ST,Residential,Single,5800,1,1947,381833,136992,2,South Bay Galleria,K to Torrance,1269,65,100,3.0,13.3,yes
+4081024016,4518 W 172ND ST,Residential,Three Units (Any Combination),5802,3,1983,958800,517140,2,South Bay Galleria,K to Torrance,1240,65,100,3.0,13.3,yes
+4081024017,4516 W 172ND ST,Residential,Three Units (Any Combination),5801,3,1949,169056,199795,2,South Bay Galleria,K to Torrance,1212,65,100,3.0,13.3,yes
+4081024018,4510 W 172ND ST,Residential,Two Units,5801,2,1978,276644,199795,2,South Bay Galleria,K to Torrance,1185,65,100,3.0,13.3,yes
+4081024019,4506 W 172ND ST,Residential,Four Units (Any Combination),5802,4,1984,147716,531819,2,South Bay Galleria,K to Torrance,1159,65,100,3.0,13.3,yes
+4081024022,4507 W 173RD ST,Residential,Five or more apartments,5800,5,1984,596621,552660,2,South Bay Galleria,K to Torrance,1053,65,100,3.0,13.3,yes
+4081024023,4511 W 173RD ST,Residential,Five or more apartments,5800,5,1963,649458,1001249,2,South Bay Galleria,K to Torrance,1082,65,100,3.0,13.3,yes
+4081024024,4515 W 173RD ST,Residential,Two Units,5800,2,1947,477885,372067,2,South Bay Galleria,K to Torrance,1111,65,100,3.0,13.3,yes
+4081024025,4519 W 173RD ST,Residential,Single,5801,1,1979,649198,162297,2,South Bay Galleria,K to Torrance,1141,65,100,3.0,13.3,yes
+4081024026,4523 W 173RD ST,Residential,Single,5801,1,1936,179211,209084,2,South Bay Galleria,K to Torrance,1172,65,100,3.0,13.3,yes
+4081024029,4535 W 173RD ST,Residential,Five or more apartments,5805,5,1961,132887,332240,2,South Bay Galleria,K to Torrance,1268,65,100,3.0,13.3,yes
+4081024030,4539 W 173RD ST,Residential,Five or more apartments,5805,5,1961,612938,551643,2,South Bay Galleria,K to Torrance,1300,65,100,3.0,13.3,yes
+4081027001,17202 GREVILLEA AVE,Residential,Single,5801,1,1951,296386,111033,2,South Bay Galleria,K to Torrance,1080,65,100,3.0,13.3,yes
+4081027002,4450 W 172ND ST,Residential,Four Units (Any Combination),5803,4,1979,362238,784854,2,South Bay Galleria,K to Torrance,1057,65,100,3.0,13.3,yes
+4081027003,4446 W 172ND ST,Residential,Five or more apartments,5805,5,1990,479888,721740,2,South Bay Galleria,K to Torrance,1036,65,100,3.0,13.3,yes
+4081027004,4442 W 172ND ST,Residential,Three Units (Any Combination),5807,3,1964,144280,251380,2,South Bay Galleria,K to Torrance,1015,65,100,3.0,13.3,yes
+4081027005,4438 W 172ND ST,Residential,Three Units (Any Combination),5810,3,1964,974100,249900,2,South Bay Galleria,K to Torrance,996,65,100,3.0,13.3,yes
+4081028004,4438 W 171ST ST,Residential,Two Units,5810,2,1963,272462,112283,2,South Bay Galleria,K to Torrance,1307,65,100,3.0,13.3,yes
+4081028005,4434 W 171ST ST,Residential,Two Units,5810,2,1962,693000,297000,2,South Bay Galleria,K to Torrance,1294,65,100,3.0,13.3,yes
+4081028006,4430 W 171ST ST,Residential,Single,5811,1,1956,675776,168943,2,South Bay Galleria,K to Torrance,1281,65,100,3.0,13.3,yes
+4081028007,4426 W 171ST ST,Residential,Two Units,5811,2,1951,398461,217342,2,South Bay Galleria,K to Torrance,1270,65,100,3.0,13.3,yes
+4081028008,4422 W 171ST ST,Residential,Two Units,5815,2,1982,812407,348173,2,South Bay Galleria,K to Torrance,1260,65,100,3.0,13.3,yes
+4081028020,4423 W 172ND ST,Residential,Two Units,5801,2,1930,724200,107100,2,South Bay Galleria,K to Torrance,1119,65,100,3.0,13.3,yes
+4081028021,4427 W 172ND ST,Residential,Single,5800,1,1936,249035,62251,2,South Bay Galleria,K to Torrance,1131,65,100,3.0,13.3,yes
+4081028022,4433 W 172ND ST,Residential,Single,5800,1,1953,192219,89235,2,South Bay Galleria,K to Torrance,1144,65,100,3.0,13.3,yes
+4081028024,4441 W 172ND ST,Residential,Two Units,5800,2,1963,107123,175086,2,South Bay Galleria,K to Torrance,1173,65,100,3.0,13.3,yes
+4081028025,4445 W 172ND ST,Residential,Single,5801,1,1969,33225,68740,2,South Bay Galleria,K to Torrance,1189,65,100,3.0,13.3,yes
+4081028026,4447 W 172ND ST,Residential,Single,5800,1,1969,178609,121377,2,South Bay Galleria,K to Torrance,1206,65,100,3.0,13.3,yes
+4081028027,4451 W 172ND ST,Residential,Two Units,5800,2,1980,394047,170749,2,South Bay Galleria,K to Torrance,1225,65,100,3.0,13.3,yes
+4081028028,4455 W 172ND ST,Residential,Two Units,5810,2,1980,392032,261354,2,South Bay Galleria,K to Torrance,1244,65,100,3.0,13.3,yes
+4081028035,4437 W 172ND ST,Residential,Single,5800,2,2003,352724,398237,2,South Bay Galleria,K to Torrance,1157,65,100,3.0,13.3,yes
+4081028010,4414 W 171ST ST,Residential,Three Units (Any Combination),5765,3,1961,1079597,54653,2,South Bay Galleria,K to Torrance,1243,65,100,3.0,13.2,yes
+4081025007,4542 W 173RD ST,Residential,Five or more apartments,5726,5,1946,627810,627810,2,South Bay Galleria,K to Torrance,1237,65,100,3.0,13.1,yes
+4081025008,4538 W 173RD ST,Residential,Five or more apartments,5724,5,1957,549305,415325,2,South Bay Galleria,K to Torrance,1201,65,100,3.0,13.1,yes
+4081025010,4528 W 173RD ST,Residential,Four Units (Any Combination),5724,4,1956,422611,664107,2,South Bay Galleria,K to Torrance,1096,65,100,3.0,13.1,yes
+4075015001,,Commercial,Parking Lots (Commercial Use Properties),5554,0,,137048,3408,2,South Bay Galleria,K to Torrance,1123,65,100,3.0,12.8,yes
+4081025046,,Commercial,Parking Lots (Commercial Use Properties),5328,0,1974,307441,2887,2,South Bay Galleria,K to Torrance,960,65,100,3.0,12.2,yes
+4075015002,4327 REDONDO BEACH BLVD,Commercial,Office Buildings,5004,3,1944,331953,113338,2,South Bay Galleria,K to Torrance,1165,65,100,3.0,11.5,yes
+4075015003,4323 REDONDO BEACH BLVD,Residential,Single,5003,1,1944,322361,160759,2,South Bay Galleria,K to Torrance,1195,65,100,3.0,11.5,yes
+4075015004,4317 REDONDO BEACH BLVD,Residential,Single,5004,1,1944,52978,33725,2,South Bay Galleria,K to Torrance,1227,65,100,3.0,11.5,yes
+4075015005,4313 REDONDO BEACH BLVD,Residential,Single,5004,1,1944,52978,36976,2,South Bay Galleria,K to Torrance,1259,65,100,3.0,11.5,yes
+4075015006,4307 REDONDO BEACH BLVD,Commercial,Store Combination,5014,1,1944,421318,52659,2,South Bay Galleria,K to Torrance,1293,65,100,3.0,11.5,yes
+4075015013,4344 W 171ST ST,Residential,Single,5015,1,1944,401926,113872,2,South Bay Galleria,K to Torrance,1299,65,100,3.0,11.5,yes
+4081024027,4527 W 173RD ST,Residential,Two Units,4361,2,1976,331460,290025,2,South Bay Galleria,K to Torrance,1204,65,100,3.0,10.0,yes
+4081025025,4537 ARTESIA BLVD,Commercial,Store Combination,3304,0,1958,578468,327559,2,South Bay Galleria,K to Torrance,1143,65,100,3.0,7.6,yes
+4081025026,4541 ARTESIA BLVD,Commercial,Store Combination,3304,3,,343332,416160,2,South Bay Galleria,K to Torrance,1171,65,100,3.0,7.6,yes
+4081025027,4543 ARTESIA BLVD,Commercial,Stores,3305,0,1939,318362,286526,2,South Bay Galleria,K to Torrance,1199,65,100,3.0,7.6,yes
+4081025029,4555 ARTESIA BLVD,Commercial,Store Combination,3306,0,1939,263832,65548,2,South Bay Galleria,K to Torrance,1313,65,100,3.0,7.6,yes
+4149004003,4945 MARINE AVE,Commercial,Office Buildings,3203,0,1954,121256,1642,2,Redondo Beach Station,K,1091,65,100,3.0,7.4,yes
+4149004004,4941 MARINE AVE,Commercial,Office Buildings,3205,0,1981,282606,200964,2,Redondo Beach Station,K,1131,65,100,3.0,7.4,yes
+4149004005,4939 MARINE AVE,Industrial,Industrial,3176,0,,238061,0,2,Redondo Beach Station,K,1170,65,100,3.0,7.3,yes
+4081027900,,Government,Government Parcel,2840,0,,0,0,2,South Bay Galleria,K to Torrance,928,65,100,3.0,6.5,no (public or institutional use)

@@ -1,0 +1,56 @@
+{
+ "slug": "duarte",
+ "name": "Duarte",
+ "county": "Los Angeles",
+ "population": 21727,
+ "half_mile": false,
+ "totals": {
+  "lots": 115,
+  "acres": 59.4,
+  "sb79_homes": 6477,
+  "existing": 460
+ },
+ "excluded": {
+  "lots": 5,
+  "acres": 32.9,
+  "sb79_homes": 3289,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Duarte / City of Hope Station",
+   "lots": 115,
+   "acres": 59.4,
+   "sb79_homes": 6477,
+   "existing": 460,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 33,
+   "acres": 33.4,
+   "sb79_homes": 3748,
+   "existing": 22
+  },
+  {
+   "use": "Residential",
+   "lots": 79,
+   "acres": 21.7,
+   "sb79_homes": 2175,
+   "existing": 438
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 3,
+   "acres": 4.2,
+   "sb79_homes": 554,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 115
+ }
+}

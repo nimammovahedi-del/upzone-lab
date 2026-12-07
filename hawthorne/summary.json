@@ -1,0 +1,106 @@
+{
+ "slug": "hawthorne",
+ "name": "Hawthorne",
+ "county": "Los Angeles",
+ "population": 88083,
+ "half_mile": true,
+ "totals": {
+  "lots": 2025,
+  "acres": 675.9,
+  "sb79_homes": 58378,
+  "existing": 4673
+ },
+ "excluded": {
+  "lots": 34,
+  "acres": 118.4,
+  "sb79_homes": 10920,
+  "existing": 4
+ },
+ "by_station": [
+  {
+   "station": "Crenshaw Station",
+   "lots": 522,
+   "acres": 256.2,
+   "sb79_homes": 22286,
+   "existing": 868,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Redondo Beach Station",
+   "lots": 112,
+   "acres": 189.2,
+   "sb79_homes": 17352,
+   "existing": 531,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Hawthorne / Lennox Station",
+   "lots": 952,
+   "acres": 145.7,
+   "sb79_homes": 11943,
+   "existing": 2398,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Douglas Station",
+   "lots": 423,
+   "acres": 73.3,
+   "sb79_homes": 5873,
+   "existing": 718,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "El Segundo Station",
+   "lots": 16,
+   "acres": 11.6,
+   "sb79_homes": 925,
+   "existing": 158,
+   "tier": 2,
+   "line": "K"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1702,
+   "acres": 242.4,
+   "sb79_homes": 19574,
+   "existing": 3446
+  },
+  {
+   "use": "Commercial",
+   "lots": 199,
+   "acres": 209.2,
+   "sb79_homes": 19505,
+   "existing": 1033
+  },
+  {
+   "use": "Industrial",
+   "lots": 88,
+   "acres": 190.2,
+   "sb79_homes": 16071,
+   "existing": 17
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 25,
+   "acres": 25.4,
+   "sb79_homes": 2373,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 11,
+   "acres": 8.8,
+   "sb79_homes": 856,
+   "existing": 177
+  }
+ ],
+ "tiers": {
+  "T2": 2025
+ }
+}

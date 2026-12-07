@@ -1,0 +1,60 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+7306011031,2850 E DEL AMO BL,Industrial,Heavy Manufacturing,837487,0,1977,67128111,43279966,2,Del Amo Station,A,490,65,100,3.0,1922.6,yes
+7306025010,20600 S ALAMEDA ST,Industrial,"Warehousing, Distribution, Storage",711526,0,1980,10260915,12364359,2,Del Amo Station,A,2070,55,80,2.5,1306.8,yes
+7306025031,2790 E DEL AMO BLVD,Industrial,"Warehousing, Distribution, Storage",546885,0,1976,6319427,3457373,2,Del Amo Station,A,570,65,100,3.0,1255.5,yes
+7306025021,20801 S SANTA FE AVE,Industrial,"Warehousing, Distribution, Storage",462692,3,1989,12519159,14727654,2,Del Amo Station,A,1307,65,100,3.0,1062.2,yes
+7306011029,,Industrial,Industrial,381155,0,,197488,0,2,Del Amo Station,A,609,65,100,3.0,875.0,yes
+7306025027,20500 S ALAMEDA ST,Industrial,"Warehousing, Distribution, Storage",403991,0,1977,10323731,4039893,2,Del Amo Station,A,1950,55,80,2.5,741.9,yes
+7306011023,3025 E DOMINGUEZ ST,Industrial,Heavy Manufacturing,360012,1,1970,16016084,5454750,2,Del Amo Station,A,2119,55,80,2.5,661.2,yes
+7306025022,20851 S SANTA FE AVE,Industrial,"Warehousing, Distribution, Storage",347119,0,1979,11923627,4626404,2,Del Amo Station,A,1521,55,80,2.5,637.5,yes
+7306011034,20434 S SANTA FE AVE,Industrial,"Motion Picture, Radio & Television",249853,0,1965,19652637,14132233,2,Del Amo Station,A,450,65,100,3.0,573.6,yes
+7306011021,2848 E 208TH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,202141,0,1966,5652253,2637713,2,Del Amo Station,A,1292,65,100,3.0,464.1,yes
+7306011033,2824 E 208TH ST,Industrial,"Warehousing, Distribution, Storage",190266,0,1968,15228334,18730321,2,Del Amo Station,A,1319,65,100,3.0,436.8,yes
+7306005041,2888 E EL PRESIDIO ST,Industrial,"Warehousing, Distribution, Storage",226923,0,1971,4646390,11684324,2,Del Amo Station,A,2189,55,80,2.5,416.8,yes
+7306025008,2640 DEL AMO BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,218157,1,1967,1440414,2268304,2,Del Amo Station,A,1624,55,80,2.5,400.7,yes
+7306005037,2807 E EL PRESIDIO ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,209005,0,1969,4373073,10906612,2,Del Amo Station,A,1801,55,80,2.5,383.8,yes
+7306005042,2839 E EL PRESIDIO ST,Industrial,"Warehousing, Distribution, Storage",208040,0,1976,10062277,9470379,2,Del Amo Station,A,1798,55,80,2.5,382.1,yes
+7306023059,2677 E EL PRESIDIO ST,Industrial,"Warehousing, Distribution, Storage",166958,0,1973,2569975,1713307,2,Del Amo Station,A,2393,55,80,2.5,306.6,yes
+7306005040,2850 E EL PRESIDIO ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,159695,0,1979,16263012,33348461,2,Del Amo Station,A,2253,55,80,2.5,293.3,yes
+7306023056,2777 E EL PRESIDIO ST,Industrial,"Warehousing, Distribution, Storage",144676,0,1971,2665132,1497797,2,Del Amo Station,A,1923,55,80,2.5,265.7,yes
+7306011812,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,102418,0,,0,0,2,Del Amo Station,A,455,65,100,3.0,235.1,yes
+7306023047,2760 E EL PRESIDIO ST,Industrial,"Warehousing, Distribution, Storage",119563,0,1978,1948681,2147482,2,Del Amo Station,A,2416,55,80,2.5,219.6,yes
+7306005039,2820 E EL PRESIDIO ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,111274,0,1972,1733699,2823237,2,Del Amo Station,A,2272,55,80,2.5,204.4,yes
+7306011905,,Government,Government Parcel,85803,0,,0,0,2,Del Amo Station,A,474,65,100,3.0,197.0,no (public or institutional use)
+7306011024,2839 E 208TH ST,Industrial,"Warehousing, Distribution, Storage",83380,0,1974,2869824,2323189,2,Del Amo Station,A,1056,65,100,3.0,191.4,yes
+7306023046,2730 E EL PRESIDIO ST,Industrial,"Warehousing, Distribution, Storage",99659,0,1978,1043079,1536019,2,Del Amo Station,A,2559,55,80,2.5,183.0,yes
+7306025902,2510 DEL AMO BLVD,Industrial,Industrial,93768,0,,0,0,2,Del Amo Station,A,2508,55,80,2.5,172.2,yes
+7306005043,20934 S SANTA FE AVE,Industrial,"Warehousing, Distribution, Storage",89849,0,1969,3483450,4194895,2,Del Amo Station,A,2322,55,80,2.5,165.0,yes
+7306023057,2751 E EL PRESIDIO ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,87511,0,1971,9200673,8415909,2,Del Amo Station,A,2118,55,80,2.5,160.7,yes
+7306011904,,Government,Government Parcel,65057,0,,0,0,2,Del Amo Station,A,1185,65,100,3.0,149.4,no (public or institutional use)
+7306023058,2725 E EL PRESIDIO ST,Industrial,"Warehousing, Distribution, Storage",79224,0,1985,1344669,2107316,2,Del Amo Station,A,2248,55,80,2.5,145.5,yes
+7306025034,2660 E DEL AMO BLVD   NO 2,Industrial,"Warehousing, Distribution, Storage",78586,1,1966,1758751,1712746,2,Del Amo Station,A,1326,55,80,2.5,144.3,yes
+7306026026,20411 S SUSANA RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,60667,14,1978,3207114,1282845,2,Del Amo Station,A,878,65,100,3.0,139.3,yes
+7306025038,,Industrial,"Warehousing, Distribution, Storage",60569,0,1993,1172492,97922,2,Del Amo Station,A,1257,65,100,3.0,139.0,yes
+7306005807,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,72311,0,,0,0,2,Del Amo Station,A,1764,55,80,2.5,132.8,yes
+7306011025,2801 E 208TH ST,Industrial,"Warehousing, Distribution, Storage",57543,0,1989,1139546,1858434,2,Del Amo Station,A,1059,65,100,3.0,132.1,yes
+7306026023,20434 S SUSANA RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,66288,0,1978,1393910,2262043,2,Del Amo Station,A,1473,55,80,2.5,121.7,yes
+7306025901,2570 DEL AMO BLVD,Industrial,Industrial,64876,0,,0,0,2,Del Amo Station,A,2013,55,80,2.5,119.1,yes
+7306026025,20425 S SUSANA RD,Industrial,"Warehousing, Distribution, Storage",49950,0,1978,1269066,1073822,2,Del Amo Station,A,1061,65,100,3.0,114.7,yes
+7306025032,2790 E DEL AMO BLVD,Industrial,Parking Lots (Industrial Use Properties),46196,0,1977,766594,543523,2,Del Amo Station,A,1216,65,100,3.0,106.1,yes
+7306005020,,Industrial,Parking Lots (Industrial Use Properties),45751,0,1976,1598123,59186,2,Del Amo Station,A,1771,55,80,2.5,84.0,yes
+7306023819,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,44737,0,,0,0,2,Del Amo Station,A,1887,55,80,2.5,82.2,yes
+7306025900,2546 DEL AMO BLVD,Industrial,Industrial,44369,0,,0,0,2,Del Amo Station,A,2320,55,80,2.5,81.5,yes
+7306025035,2664 E DEL AMO BLVD,Industrial,"Warehousing, Distribution, Storage",44239,1,1993,928221,1139991,2,Del Amo Station,A,1492,55,80,2.5,81.2,yes
+7306026021,20410 S SUSANA RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,35718,0,1978,896816,582928,2,Del Amo Station,A,1334,55,80,2.5,65.6,yes
+7306025020,,Industrial,Industrial,34672,0,,810212,0,2,Del Amo Station,A,1414,55,80,2.5,63.7,yes
+7306025036,2666 E DEL AMO BLVD,Industrial,"Warehousing, Distribution, Storage",32365,1,1993,635094,812680,2,Del Amo Station,A,1603,55,80,2.5,59.4,yes
+7306011035,,Industrial,Industrial,31725,0,,315716,0,2,Del Amo Station,A,1730,55,80,2.5,58.3,yes
+7306026024,20435 S SUSANA RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31008,0,1978,610009,587928,2,Del Amo Station,A,1370,55,80,2.5,56.9,yes
+7306026022,20420 S SUSANA RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,28565,0,1978,1887000,1759500,2,Del Amo Station,A,1387,55,80,2.5,52.5,yes
+7306011018,2800 E DEL AMO BLVD,Commercial,"Restaurants, Cocktail Lounges",22145,0,1983,691365,403491,2,Del Amo Station,A,457,65,100,3.0,50.8,yes
+7306025037,2668 E DEL AMO BLVD,Industrial,"Warehousing, Distribution, Storage",25778,1,1993,390819,580142,2,Del Amo Station,A,1721,55,80,2.5,47.3,yes
+7306005806,,Government,Government Parcel,24379,0,,0,0,2,Del Amo Station,A,1784,55,80,2.5,44.8,no (public or institutional use)
+7306011903,,Government,Government Parcel,21325,0,,0,0,2,Del Amo Station,A,2574,55,80,2.5,39.2,no (public or institutional use)
+7306023815,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,15015,0,,0,0,2,Del Amo Station,A,2368,55,80,2.5,27.6,yes
+7306005804,,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6692,0,,0,0,2,Del Amo Station,A,1787,55,80,2.5,12.3,yes
+7306005044,,Industrial,Industrial,6390,0,,59186,0,2,Del Amo Station,A,1750,55,80,2.5,11.7,yes
+7306023813,,Unknown,,6185,0,,0,0,2,Del Amo Station,A,1908,55,80,2.5,11.4,yes
+7306023814,,Unknown,,6131,0,,0,0,2,Del Amo Station,A,2106,55,80,2.5,11.3,yes
+7306011807,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4870,0,,0,0,2,Del Amo Station,A,1805,55,80,2.5,8.9,yes
+7306025810,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,260,0,,0,0,2,Del Amo Station,A,1433,55,80,2.5,0.0,yes

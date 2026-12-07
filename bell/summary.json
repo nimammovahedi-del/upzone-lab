@@ -1,0 +1,56 @@
+{
+ "slug": "bell",
+ "name": "Bell",
+ "county": "Los Angeles",
+ "population": 33559,
+ "half_mile": false,
+ "totals": {
+  "lots": 198,
+  "acres": 29.7,
+  "sb79_homes": 2958,
+  "existing": 312
+ },
+ "excluded": {
+  "lots": 1,
+  "acres": 0.2,
+  "sb79_homes": 16,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Florence/Salt Lake",
+   "lots": 198,
+   "acres": 29.7,
+   "sb79_homes": 2958,
+   "existing": 312,
+   "tier": 2,
+   "line": "SE Gateway"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 181,
+   "acres": 25.6,
+   "sb79_homes": 2546,
+   "existing": 296
+  },
+  {
+   "use": "Commercial",
+   "lots": 16,
+   "acres": 3.4,
+   "sb79_homes": 337,
+   "existing": 12
+  },
+  {
+   "use": "Industrial",
+   "lots": 1,
+   "acres": 0.7,
+   "sb79_homes": 74,
+   "existing": 4
+  }
+ ],
+ "tiers": {
+  "T2": 198
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "el-segundo",
+ "name": "El Segundo",
+ "county": "Los Angeles",
+ "population": 17272,
+ "half_mile": false,
+ "totals": {
+  "lots": 182,
+  "acres": 573.2,
+  "sb79_homes": 58954,
+  "existing": 1309
+ },
+ "excluded": {
+  "lots": 14,
+  "acres": 81.6,
+  "sb79_homes": 8604,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "El Segundo Station",
+   "lots": 49,
+   "acres": 207.8,
+   "sb79_homes": 21271,
+   "existing": 306,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Douglas Station",
+   "lots": 54,
+   "acres": 143.3,
+   "sb79_homes": 15125,
+   "existing": 129,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Mariposa Station",
+   "lots": 63,
+   "acres": 123.1,
+   "sb79_homes": 12665,
+   "existing": 874,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "Aviation / Imperial Station",
+   "lots": 16,
+   "acres": 98.9,
+   "sb79_homes": 9894,
+   "existing": 0,
+   "tier": 2,
+   "line": "C"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Commercial",
+   "lots": 103,
+   "acres": 272.9,
+   "sb79_homes": 28183,
+   "existing": 1298
+  },
+  {
+   "use": "Industrial",
+   "lots": 59,
+   "acres": 243.1,
+   "sb79_homes": 24998,
+   "existing": 11
+  },
+  {
+   "use": "Unknown",
+   "lots": 8,
+   "acres": 40.7,
+   "sb79_homes": 4068,
+   "existing": 0
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 12,
+   "acres": 16.5,
+   "sb79_homes": 1705,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 182
+ }
+}

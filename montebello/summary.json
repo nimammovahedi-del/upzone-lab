@@ -1,0 +1,63 @@
+{
+ "slug": "montebello",
+ "name": "Montebello",
+ "county": "Los Angeles",
+ "population": 62640,
+ "half_mile": true,
+ "totals": {
+  "lots": 1077,
+  "acres": 437.3,
+  "sb79_homes": 38237,
+  "existing": 2233
+ },
+ "excluded": {
+  "lots": 12,
+  "acres": 33.3,
+  "sb79_homes": 3023,
+  "existing": 1
+ },
+ "by_station": [
+  {
+   "station": "Greenwood/Washington",
+   "lots": 1077,
+   "acres": 437.3,
+   "sb79_homes": 38237,
+   "existing": 2233,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 139,
+   "acres": 224.0,
+   "sb79_homes": 20287,
+   "existing": 45
+  },
+  {
+   "use": "Residential",
+   "lots": 874,
+   "acres": 174.5,
+   "sb79_homes": 14302,
+   "existing": 2128
+  },
+  {
+   "use": "Commercial",
+   "lots": 62,
+   "acres": 37.8,
+   "sb79_homes": 3566,
+   "existing": 60
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 2,
+   "acres": 1.0,
+   "sb79_homes": 82,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1077
+ }
+}

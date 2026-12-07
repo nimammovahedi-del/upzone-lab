@@ -1,0 +1,1090 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+6353012006,1220 WASHINGTON BLVD,Industrial,Open Storage,557428,0,1960,17492322,3826436,2,Greenwood/Washington,Eastside Transit Corridor,129,85,140,4.0,1791.6,yes
+6336002020,825 S VAIL AVE,Industrial,"Warehousing, Distribution, Storage",698497,0,1990,12186175,10839238,2,Greenwood/Washington,Eastside Transit Corridor,2444,55,80,2.5,1282.8,yes
+6352001055,1105 S BLUFF RD,Institutional,Schools (Private),533120,0,1958,1590550,4262838,2,Greenwood/Washington,Eastside Transit Corridor,2120,55,80,2.5,979.1,no (public or institutional use)
+6353012007,901 S GREENWOOD AVE,Industrial,"Warehousing, Distribution, Storage",293740,0,1974,1137879,3354643,2,Greenwood/Washington,Eastside Transit Corridor,54,85,140,4.0,944.1,yes
+6352027902,,Government,Government Parcel,380847,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,573,65,100,3.0,874.3,no (public or institutional use)
+6354022038,3 MINSON WAY,Industrial,Heavy Manufacturing,454703,0,1987,17601188,8718089,2,Greenwood/Washington,Eastside Transit Corridor,2085,55,80,2.5,835.1,yes
+6353019016,1150 S TAYLOR AVE,Industrial,"Warehousing, Distribution, Storage",235374,0,1988,2443067,5024586,2,Greenwood/Washington,Eastside Transit Corridor,861,65,100,3.0,540.3,yes
+6353017012,1225 WASHINGTON BLVD,Industrial,Open Storage,234600,0,1955,3638216,1173503,2,Greenwood/Washington,Eastside Transit Corridor,381,65,100,3.0,538.6,yes
+6353015029,1029 S MAPLE AVE,Industrial,Industrial,202385,0,1977,3790015,2391745,2,Greenwood/Washington,Eastside Transit Corridor,1255,65,100,3.0,464.6,yes
+6352005902,,Government,Government Parcel,167131,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,911,65,100,3.0,383.7,no (public or institutional use)
+6353014017,1600 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,206359,4,1985,5266562,1316633,2,Greenwood/Washington,Eastside Transit Corridor,1684,55,80,2.5,379.0,yes
+6354020041,1501 DATE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,201830,0,1987,2213707,8453129,2,Greenwood/Washington,Eastside Transit Corridor,2027,55,80,2.5,370.7,yes
+6353013016,853 S MAPLE AVE,Industrial,Open Storage,200256,0,1954,700209,347588,2,Greenwood/Washington,Eastside Transit Corridor,1456,55,80,2.5,367.8,yes
+6353017016,1045 S GREENWOOD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,159225,0,1954,3281869,1330789,2,Greenwood/Washington,Eastside Transit Corridor,413,65,100,3.0,365.5,yes
+6336002033,6905 W ACCO ST,Industrial,"Warehousing, Distribution, Storage",196132,1,1963,5765298,4934761,2,Greenwood/Washington,Eastside Transit Corridor,2302,55,80,2.5,360.2,yes
+6353002014,1520 BEACH ST,Industrial,"Warehousing, Distribution, Storage",185356,0,1987,5131759,7758015,2,Greenwood/Washington,Eastside Transit Corridor,2085,55,80,2.5,340.4,yes
+6352027011,812 WASHINGTON BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",145003,0,1957,2540797,652591,2,Greenwood/Washington,Eastside Transit Corridor,858,65,100,3.0,332.9,yes
+6352006901,847 CARMEL CT,Government,Government Parcel,138039,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,724,65,100,3.0,316.9,no (public or institutional use)
+6353017014,1125 WASHINGTON BLVD,Commercial,Stores,97558,0,1956,1370643,4454637,2,Greenwood/Washington,Eastside Transit Corridor,44,85,140,4.0,313.5,yes
+6353017005,1215 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",95968,0,1978,5483948,8769531,2,Greenwood/Washington,Eastside Transit Corridor,126,85,140,4.0,308.4,yes
+6353015002,1040 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,150051,0,1957,2035882,977215,2,Greenwood/Washington,Eastside Transit Corridor,1736,55,80,2.5,275.6,yes
+6353004006,1428 BEACH ST,Residential,Mobile Home Parks,149574,54,1954,3455307,151121,2,Greenwood/Washington,Eastside Transit Corridor,1818,55,80,2.5,274.7,yes
+6353016022,1105 S MAPLE AVE,Industrial,"Warehousing, Distribution, Storage",149219,0,1964,2870127,2263682,2,Greenwood/Washington,Eastside Transit Corridor,1448,55,80,2.5,274.0,yes
+6336004044,,Industrial,"Warehousing, Distribution, Storage",133473,0,1965,600918,1027826,2,Greenwood/Washington,Eastside Transit Corridor,2291,55,80,2.5,245.1,yes
+6336005021,2747 VAIL AVE,Industrial,Open Storage,130887,0,1956,1593172,306665,2,Greenwood/Washington,Eastside Transit Corridor,2463,55,80,2.5,240.4,yes
+6353017018,1045 S GREENWOOD AVE,Industrial,Parking Lots (Industrial Use Properties),101074,0,2004,1638756,234773,2,Greenwood/Washington,Eastside Transit Corridor,430,65,100,3.0,232.0,yes
+6353017002,1030 S MAPLE AVE,Industrial,Open Storage,100190,0,1952,1863953,169435,2,Greenwood/Washington,Eastside Transit Corridor,767,65,100,3.0,230.0,yes
+6336004041,,Industrial,"Warehousing, Distribution, Storage",122870,0,1962,599673,1105250,2,Greenwood/Washington,Eastside Transit Corridor,2241,55,80,2.5,225.7,yes
+6353011025,840 S MAPLE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",95935,0,1961,327585,416016,2,Greenwood/Washington,Eastside Transit Corridor,1230,65,100,3.0,220.2,yes
+6353017020,,Industrial,"Warehousing, Distribution, Storage",95013,0,1987,15500427,3983349,2,Greenwood/Washington,Eastside Transit Corridor,679,65,100,3.0,218.1,yes
+6353014015,931 S MAPLE AVE,Institutional,Churches,94172,0,1967,1221521,763964,2,Greenwood/Washington,Eastside Transit Corridor,1215,65,100,3.0,216.2,no (public or institutional use)
+6353017021,1012 S MAPLE AVE,Industrial,"Warehousing, Distribution, Storage",90488,0,1988,2635782,4805922,2,Greenwood/Washington,Eastside Transit Corridor,641,65,100,3.0,207.7,yes
+6353018012,1400 DATE ST,Industrial,Open Storage,112965,0,1956,3660027,1308334,2,Greenwood/Washington,Eastside Transit Corridor,1477,55,80,2.5,207.5,yes
+6353019017,1105 S GREENWOOD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,87474,0,1956,1489746,378966,2,Greenwood/Washington,Eastside Transit Corridor,861,65,100,3.0,200.8,yes
+6336003065,6909 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",107907,0,1969,2759729,1834294,2,Greenwood/Washington,Eastside Transit Corridor,2237,55,80,2.5,198.2,yes
+6354032025,1609 DATE ST   NO 31,Industrial,"Warehousing, Distribution, Storage",103862,0,1979,2809101,3744020,2,Greenwood/Washington,Eastside Transit Corridor,2389,55,80,2.5,190.7,yes
+6353018023,1100 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,82150,0,1959,2503315,2114550,2,Greenwood/Washington,Eastside Transit Corridor,1048,65,100,3.0,188.6,yes
+6353019015,1141 S GREENWOOD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,81535,0,1955,1303242,655609,2,Greenwood/Washington,Eastside Transit Corridor,1248,65,100,3.0,187.2,yes
+6353012005,900 S MAPLE AVE,Industrial,Open Storage,80412,0,1973,2132685,710889,2,Greenwood/Washington,Eastside Transit Corridor,990,65,100,3.0,184.6,yes
+6353002010,725 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,99982,0,2009,4086357,2778233,2,Greenwood/Washington,Eastside Transit Corridor,2414,55,80,2.5,183.6,yes
+6353002011,715 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,99160,0,1960,1473760,133969,2,Greenwood/Washington,Eastside Transit Corridor,2594,55,80,2.5,182.1,yes
+6353003020,652 S MAPLE AVE,Commercial,Office Buildings,98658,0,1950,1740268,435061,2,Greenwood/Washington,Eastside Transit Corridor,2587,55,80,2.5,181.2,yes
+6353012003,1400 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,78055,0,1953,1540464,796558,2,Greenwood/Washington,Eastside Transit Corridor,641,65,100,3.0,179.2,yes
+6354023028,1301 S GREENWOOD AVE   UNIT 1,Residential,Single,97514,47,1971,317585,115386,2,Greenwood/Washington,Eastside Transit Corridor,2500,55,80,2.5,179.1,yes
+6353016017,1140 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,97477,0,1967,13052858,1098350,2,Greenwood/Washington,Eastside Transit Corridor,2282,55,80,2.5,179.0,yes
+6353016018,1130 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,92623,0,1963,1278526,0,2,Greenwood/Washington,Eastside Transit Corridor,2031,55,80,2.5,170.1,yes
+6353012001,1436 WASHINGTON BLVD,Commercial,Service Stations,73808,0,1962,1549910,169618,2,Greenwood/Washington,Eastside Transit Corridor,883,65,100,3.0,169.4,yes
+6353014012,919 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,72837,0,1962,1477294,1625027,2,Greenwood/Washington,Eastside Transit Corridor,1257,65,100,3.0,167.2,yes
+6354004035,1200 S GREENWOOD AVE,Commercial,"Shopping Centers (Neighborhood, community)",88216,0,1984,3916800,1601400,2,Greenwood/Washington,Eastside Transit Corridor,1740,55,80,2.5,162.0,yes
+6336003071,6868 E ACCO ST,Industrial,"Warehousing, Distribution, Storage",87593,0,1961,596986,939200,2,Greenwood/Washington,Eastside Transit Corridor,2614,55,80,2.5,160.9,yes
+6353017011,1050 S MAPLE AVE,Industrial,"Warehousing, Distribution, Storage",69525,0,1983,3371785,1522733,2,Greenwood/Washington,Eastside Transit Corridor,1008,65,100,3.0,159.6,yes
+6353004004,720 S MAPLE AVE,Industrial,"Warehousing, Distribution, Storage",86318,5,1981,8050000,0,2,Greenwood/Washington,Eastside Transit Corridor,2257,55,80,2.5,158.5,yes
+6354032900,,Government,Government Parcel,85695,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,2543,55,80,2.5,157.4,no (public or institutional use)
+6336004042,,Industrial,"Warehousing, Distribution, Storage",84439,0,1965,419328,1355431,2,Greenwood/Washington,Eastside Transit Corridor,2261,55,80,2.5,155.1,yes
+6354019012,1205 DATE ST,Industrial,Open Storage,80609,0,1953,699491,252196,2,Greenwood/Washington,Eastside Transit Corridor,1699,55,80,2.5,148.0,yes
+6352008021,701 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",80497,0,1962,940623,1567718,2,Greenwood/Washington,Eastside Transit Corridor,1559,55,80,2.5,147.8,yes
+6336003073,6900 W ACCO ST,Industrial,"Warehousing, Distribution, Storage",80443,0,1961,3725053,2203636,2,Greenwood/Washington,Eastside Transit Corridor,2251,55,80,2.5,147.7,yes
+6353011026,848 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,64173,0,1969,1365874,1664299,2,Greenwood/Washington,Eastside Transit Corridor,1120,65,100,3.0,147.3,yes
+6336004046,,Industrial,"Warehousing, Distribution, Storage",78672,0,1962,384574,548666,2,Greenwood/Washington,Eastside Transit Corridor,2344,55,80,2.5,144.5,yes
+6353004005,732 S MAPLE AVE,Industrial,"Warehousing, Distribution, Storage",78241,20,1988,2578041,1962249,2,Greenwood/Washington,Eastside Transit Corridor,2105,55,80,2.5,143.7,yes
+6353004003,710 S MAPLE AVE,Residential,Mobile Home Parks,76368,32,1959,536768,63376,2,Greenwood/Washington,Eastside Transit Corridor,2426,55,80,2.5,140.3,yes
+6353002006,760 S VAIL AVE,Industrial,"Warehousing, Distribution, Storage",73946,0,1962,5430767,5248251,2,Greenwood/Washington,Eastside Transit Corridor,2580,55,80,2.5,135.8,yes
+6353016020,1100 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,73607,0,1954,1551160,738641,2,Greenwood/Washington,Eastside Transit Corridor,1924,55,80,2.5,135.2,yes
+6354018029,1221 S GREENWOOD AVE,Residential,Five or more apartments,73110,32,1985,1884081,4804414,2,Greenwood/Washington,Eastside Transit Corridor,1903,55,80,2.5,134.3,yes
+6353014013,911 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,67414,0,1968,1150221,1835530,2,Greenwood/Washington,Eastside Transit Corridor,1323,55,80,2.5,123.8,yes
+6353015022,1625 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,66984,1,1969,900690,1048815,2,Greenwood/Washington,Eastside Transit Corridor,1684,55,80,2.5,123.0,yes
+6352010064,932 BEACH ST,Residential,Single,66376,1,1979,209961,377681,2,Greenwood/Washington,Eastside Transit Corridor,1835,55,80,2.5,121.9,yes
+6353013021,1605 BEACH ST,Industrial,"Warehousing, Distribution, Storage",66352,0,1964,5206286,1854991,2,Greenwood/Washington,Eastside Transit Corridor,2093,55,80,2.5,121.9,yes
+6353013020,824 S VAIL AVE,Industrial,Open Storage,66288,0,1958,2146119,114529,2,Greenwood/Washington,Eastside Transit Corridor,2230,55,80,2.5,121.7,yes
+6353014016,901 S MAPLE AVE,Industrial,Parking Lots (Industrial Use Properties),61631,0,1964,1469172,195878,2,Greenwood/Washington,Eastside Transit Corridor,1388,55,80,2.5,113.2,yes
+6352027006,936 S GREENWOOD AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",49141,0,1936,193784,57233,2,Greenwood/Washington,Eastside Transit Corridor,481,65,100,3.0,112.8,yes
+6353019014,1153 S GREENWOOD AVE,Industrial,"Warehousing, Distribution, Storage",57427,0,1957,1149659,660891,2,Greenwood/Washington,Eastside Transit Corridor,1447,55,80,2.5,105.5,yes
+6353016028,1600 DATE ST,Industrial,"Warehousing, Distribution, Storage",54288,0,1986,8118241,4004998,2,Greenwood/Washington,Eastside Transit Corridor,2142,55,80,2.5,99.7,yes
+6353013015,825 S MAPLE AVE,Industrial,"Warehousing, Distribution, Storage",53735,0,1978,3837240,1160760,2,Greenwood/Washington,Eastside Transit Corridor,1723,55,80,2.5,98.7,yes
+6353014020,1500 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",42491,0,1987,237792,2896299,2,Greenwood/Washington,Eastside Transit Corridor,1193,65,100,3.0,97.5,yes
+6353015025,1016 S VAIL AVE,Industrial,"Warehousing, Distribution, Storage",52975,0,1969,2515566,1265475,2,Greenwood/Washington,Eastside Transit Corridor,1700,55,80,2.5,97.3,yes
+6353013005,832 S VAIL AVE,Industrial,Parking Lots (Industrial Use Properties),52666,0,,282101,22971,2,Greenwood/Washington,Eastside Transit Corridor,2032,55,80,2.5,96.7,yes
+6353018003,1120 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,41909,0,1953,736827,358446,2,Greenwood/Washington,Eastside Transit Corridor,1256,65,100,3.0,96.2,yes
+6353018024,,Industrial,Parking Lots (Industrial Use Properties),41153,0,1964,1252284,12555,2,Greenwood/Washington,Eastside Transit Corridor,1185,65,100,3.0,94.5,yes
+6353010010,825 S GREENWOOD AVE,Residential,Five or more apartments,41058,13,1961,281842,388122,2,Greenwood/Washington,Eastside Transit Corridor,1255,65,100,3.0,94.3,yes
+6353002008,1604 BEACH ST,Industrial,"Warehousing, Distribution, Storage",50681,2,1987,1811206,2414943,2,Greenwood/Washington,Eastside Transit Corridor,2394,55,80,2.5,93.1,yes
+6352008032,740 FRANKEL AVE   APT A 1,Residential,Single,50415,36,1962,142165,117998,2,Greenwood/Washington,Eastside Transit Corridor,1560,55,80,2.5,92.6,yes
+6353002007,1616 BEACH ST,Industrial,"Warehousing, Distribution, Storage",50262,0,1975,3696586,1953393,2,Greenwood/Washington,Eastside Transit Corridor,2486,55,80,2.5,92.3,yes
+6353015001,1060 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,49971,0,1955,866459,614009,2,Greenwood/Washington,Eastside Transit Corridor,1834,55,80,2.5,91.8,yes
+6353016030,1121 1/2 S MAPLE AVE,Industrial,Parking Lots (Industrial Use Properties),49254,0,1990,706884,1417184,2,Greenwood/Washington,Eastside Transit Corridor,1642,55,80,2.5,90.5,yes
+6353016021,1068 S VAIL AVE,Industrial,"Warehousing, Distribution, Storage",49083,0,1956,2300000,700000,2,Greenwood/Washington,Eastside Transit Corridor,1877,55,80,2.5,90.1,yes
+6353017015,1025 S GREENWOOD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,38315,0,1960,1527096,1219309,2,Greenwood/Washington,Eastside Transit Corridor,295,65,100,3.0,88.0,yes
+6353013013,1501 BEACH ST,Industrial,"Warehousing, Distribution, Storage",47627,0,1970,3174000,2076000,2,Greenwood/Washington,Eastside Transit Corridor,1869,55,80,2.5,87.5,yes
+6353015028,1015 S MAPLE AVE,Commercial,Store Combination,37763,0,1948,5953376,108242,2,Greenwood/Washington,Eastside Transit Corridor,1208,65,100,3.0,86.7,yes
+6353015018,1025 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,37295,0,1957,5736890,108242,2,Greenwood/Washington,Eastside Transit Corridor,1234,65,100,3.0,85.6,yes
+6354018025,1257 S GREENWOOD AVE,Residential,Five or more apartments,46376,38,1961,1156720,2795057,2,Greenwood/Washington,Eastside Transit Corridor,2386,55,80,2.5,85.2,yes
+6353018025,1115 S TAYLOR AVE,Industrial,"Warehousing, Distribution, Storage",36880,0,1983,725107,304539,2,Greenwood/Washington,Eastside Transit Corridor,926,65,100,3.0,84.7,yes
+6352022005,840 S GREENWOOD AVE,Residential,Five or more apartments,36186,6,1953,2812201,477543,2,Greenwood/Washington,Eastside Transit Corridor,1156,65,100,3.0,83.1,yes
+6353015007,1541 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,45250,0,1962,1103880,505934,2,Greenwood/Washington,Eastside Transit Corridor,1564,55,80,2.5,83.1,yes
+6352022006,844 S GREENWOOD AVE,Residential,Single,36120,1,1938,568911,142225,2,Greenwood/Washington,Eastside Transit Corridor,1085,65,100,3.0,82.9,yes
+6336002810,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,44948,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,2422,55,80,2.5,82.5,yes
+6353015003,1026 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,44703,0,1956,201535,192783,2,Greenwood/Washington,Eastside Transit Corridor,1716,55,80,2.5,82.1,yes
+6354020040,1501 DATE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,44428,0,1987,486695,1994590,2,Greenwood/Washington,Eastside Transit Corridor,2310,55,80,2.5,81.6,yes
+6353014005,938 S VAIL AVE,Industrial,"Warehousing, Distribution, Storage",44170,1,1967,4207733,1394954,2,Greenwood/Washington,Eastside Transit Corridor,2009,55,80,2.5,81.1,yes
+6353010029,833 S GREENWOOD AVE,Residential,Five or more apartments,35044,27,1978,274712,1944291,2,Greenwood/Washington,Eastside Transit Corridor,1168,65,100,3.0,80.5,yes
+6353019013,1125 S GREENWOOD AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",35011,0,1961,2346000,561000,2,Greenwood/Washington,Eastside Transit Corridor,1137,65,100,3.0,80.4,yes
+6353012002,1420 WASHINGTON BLVD,Industrial,Parking Lots (Industrial Use Properties),34479,0,,947605,1444,2,Greenwood/Washington,Eastside Transit Corridor,767,65,100,3.0,79.2,yes
+6352002064,716 DATE ST,Residential,Five or more apartments,42422,18,1956,1854658,2275656,2,Greenwood/Washington,Eastside Transit Corridor,2111,55,80,2.5,77.9,yes
+6353013018,800 S VAIL AVE,Industrial,Heavy Manufacturing,42416,0,1962,1533487,2792881,2,Greenwood/Washington,Eastside Transit Corridor,2434,55,80,2.5,77.9,yes
+6352007046,855 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",33052,1,1972,1240026,903551,2,Greenwood/Washington,Eastside Transit Corridor,605,65,100,3.0,75.9,yes
+6353018004,1132 S MAPLE AVE,Industrial,Parking Lots (Industrial Use Properties),41081,0,1970,1358017,22080,2,Greenwood/Washington,Eastside Transit Corridor,1329,55,80,2.5,75.4,yes
+6353018005,,Industrial,Parking Lots (Industrial Use Properties),41046,0,1970,1358017,22080,2,Greenwood/Washington,Eastside Transit Corridor,1403,55,80,2.5,75.4,yes
+6354018019,1249 S GREENWOOD AVE,Residential,Five or more apartments,40966,36,1961,3413486,4608207,2,Greenwood/Washington,Eastside Transit Corridor,2285,55,80,2.5,75.2,yes
+6354018022,1241 S GREENWOOD AVE,Residential,Five or more apartments,40970,32,1961,3207354,6260136,2,Greenwood/Washington,Eastside Transit Corridor,2184,55,80,2.5,75.2,yes
+6354018024,1237 S GREENWOOD AVE,Residential,Five or more apartments,40970,34,1962,338113,1902024,2,Greenwood/Washington,Eastside Transit Corridor,2083,55,80,2.5,75.2,yes
+6353010009,819 S GREENWOOD AVE,Residential,Five or more apartments,40740,17,1959,2581600,2289343,2,Greenwood/Washington,Eastside Transit Corridor,1355,55,80,2.5,74.8,yes
+6352027013,800 WASHINGTON BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",31961,0,1979,519489,556378,2,Greenwood/Washington,Eastside Transit Corridor,1242,65,100,3.0,73.4,yes
+6354019018,1221 DATE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,39916,1,1958,1351152,1655768,2,Greenwood/Washington,Eastside Transit Corridor,1726,55,80,2.5,73.3,yes
+6352026032,410 WASHINGTON BLVD,Commercial,Office Buildings,39610,0,1968,558288,294306,2,Greenwood/Washington,Eastside Transit Corridor,2423,55,80,2.5,72.7,yes
+6353013004,840 S VAIL AVE,Industrial,Parking Lots (Industrial Use Properties),39445,0,,152514,17961,2,Greenwood/Washington,Eastside Transit Corridor,1988,55,80,2.5,72.4,yes
+6352007047,849 WASHINGTON BLVD,Industrial,Industrial,31343,0,,454010,0,2,Greenwood/Washington,Eastside Transit Corridor,692,65,100,3.0,72.0,yes
+6352007048,841 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",31268,0,1997,454010,1701996,2,Greenwood/Washington,Eastside Transit Corridor,775,65,100,3.0,71.8,yes
+6353010013,845 S GREENWOOD AVE,Residential,Five or more apartments,30860,10,1942,156920,353471,2,Greenwood/Washington,Eastside Transit Corridor,1018,65,100,3.0,70.8,yes
+6352028011,720 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,38465,2,1937,517768,491263,2,Greenwood/Washington,Eastside Transit Corridor,1602,55,80,2.5,70.6,yes
+6352028012,716 WASHINGTON BLVD,Commercial,Commercial,38467,0,,2754000,0,2,Greenwood/Washington,Eastside Transit Corridor,1702,55,80,2.5,70.6,yes
+6353010014,847 S GREENWOOD AVE,Residential,Five or more apartments,30714,20,1964,1050563,2306115,2,Greenwood/Washington,Eastside Transit Corridor,944,65,100,3.0,70.5,yes
+6353010050,841 S GREENWOOD AVE   A,Residential,Single,30636,10,2007,317391,274949,2,Greenwood/Washington,Eastside Transit Corridor,1093,65,100,3.0,70.3,yes
+6353013024,821 S MAPLE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",38092,1,1981,1804103,589528,2,Greenwood/Washington,Eastside Transit Corridor,1803,55,80,2.5,70.0,yes
+6353014008,1528 WASHINGTON BLVD,Commercial,Office Buildings,37834,0,2016,190034,103334,2,Greenwood/Washington,Eastside Transit Corridor,1482,55,80,2.5,69.5,yes
+6352007049,837 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",30220,0,1989,505656,439564,2,Greenwood/Washington,Eastside Transit Corridor,858,65,100,3.0,69.4,yes
+6352007051,825 WASHINGTON BLVD,Commercial,Office Buildings,30190,0,1963,542456,173275,2,Greenwood/Washington,Eastside Transit Corridor,1018,65,100,3.0,69.3,yes
+6352007050,829 WASHINGTON BLVD,Commercial,Office Buildings,30050,1,1940,802951,122584,2,Greenwood/Washington,Eastside Transit Corridor,938,65,100,3.0,69.0,yes
+6353013001,856 S VAIL AVE,Residential,Three Units (Any Combination),37018,3,1948,1067509,209821,2,Greenwood/Washington,Eastside Transit Corridor,1880,55,80,2.5,68.0,yes
+6353018016,1145 S TAYLOR AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,36969,0,1960,700334,8126,2,Greenwood/Washington,Eastside Transit Corridor,1372,55,80,2.5,67.9,yes
+6353013002,852 S VAIL AVE,Industrial,Parking Lots (Industrial Use Properties),36909,0,1939,1045668,1203,2,Greenwood/Washington,Eastside Transit Corridor,1915,55,80,2.5,67.8,yes
+6352028040,916 S MONTEBELLO BLVD   UNIT   1,Residential,Single,36837,18,1989,204556,209765,2,Greenwood/Washington,Eastside Transit Corridor,1530,55,80,2.5,67.7,yes
+6353012010,1100 WASHINGTON BLVD,Commercial,Stores,20830,5,2006,3551391,1568529,2,Greenwood/Washington,Eastside Transit Corridor,154,85,140,4.0,66.9,yes
+6352008022,1014 S MONTEBELLO BLVD,Commercial,Banks Savings & Loan,36220,0,1960,351783,367776,2,Greenwood/Washington,Eastside Transit Corridor,1434,55,80,2.5,66.5,yes
+6353014004,914 S VAIL AVE,Industrial,"Warehousing, Distribution, Storage",35704,1,1969,1479744,295947,2,Greenwood/Washington,Eastside Transit Corridor,2046,55,80,2.5,65.6,yes
+6353013003,848 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,34481,0,2017,944239,149754,2,Greenwood/Washington,Eastside Transit Corridor,1952,55,80,2.5,63.3,yes
+6353013009,1527 BEACH ST,Industrial,"Warehousing, Distribution, Storage",34362,0,1967,1339782,1406772,2,Greenwood/Washington,Eastside Transit Corridor,2089,55,80,2.5,63.1,yes
+6353014002,904 S VAIL AVE,Industrial,Industrial,34128,1,1942,2378061,11376,2,Greenwood/Washington,Eastside Transit Corridor,1824,55,80,2.5,62.7,yes
+6353008025,717 S GREENWOOD AVE,Residential,Four Units (Any Combination),32766,4,1931,1113840,599760,2,Greenwood/Washington,Eastside Transit Corridor,2101,55,80,2.5,60.2,yes
+6353014001,900 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,32004,0,1952,605390,85706,2,Greenwood/Washington,Eastside Transit Corridor,1852,55,80,2.5,58.8,yes
+6354003010,1219 S MONTEBELLO BLVD,Residential,Five or more apartments,31923,12,1959,370391,864280,2,Greenwood/Washington,Eastside Transit Corridor,2155,55,80,2.5,58.6,yes
+6352027004,,Commercial,Commercial,24723,0,,127046,0,2,Greenwood/Washington,Eastside Transit Corridor,412,65,100,3.0,56.8,yes
+6352027005,944 S GREENWOOD AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",24334,0,1930,95999,59239,2,Greenwood/Washington,Eastside Transit Corridor,444,65,100,3.0,55.9,yes
+6352029011,510 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",29940,0,1971,2097446,1098662,2,Greenwood/Washington,Eastside Transit Corridor,2032,55,80,2.5,55.0,yes
+6352007055,1021 S MONTEBELLO BLVD,Industrial,"Warehousing, Distribution, Storage",22683,0,1990,372922,775759,2,Greenwood/Washington,Eastside Transit Corridor,1123,65,100,3.0,52.1,yes
+6352007062,1033 S MONTEBELLO BLVD   A,Residential,Single,22679,15,2020,337298,329966,2,Greenwood/Washington,Eastside Transit Corridor,1146,65,100,3.0,52.1,yes
+6354018007,1215 S GREENWOOD AVE,Residential,Two Units,28175,1,1936,477712,119419,2,Greenwood/Washington,Eastside Transit Corridor,1813,55,80,2.5,51.7,yes
+6352008026,1022 S MONTEBELLO BLVD,Residential,Five or more apartments,27354,13,1954,238719,521718,2,Greenwood/Washington,Eastside Transit Corridor,1499,55,80,2.5,50.2,yes
+6353016015,1534 DATE ST,Industrial,"Warehousing, Distribution, Storage",27007,0,1978,827466,1642682,2,Greenwood/Washington,Eastside Transit Corridor,2078,55,80,2.5,49.6,yes
+6353015026,1501 WASHINGTON BLVD,Commercial,Service Stations,21572,0,1991,655758,821764,2,Greenwood/Washington,Eastside Transit Corridor,1193,65,100,3.0,49.5,yes
+6352028067,740 WASHINGTON BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",26894,0,2012,821338,594549,2,Greenwood/Washington,Eastside Transit Corridor,1411,55,80,2.5,49.4,yes
+6353016012,1505 DATE ST,Industrial,Industrial,26902,1,1924,1009708,11603,2,Greenwood/Washington,Eastside Transit Corridor,1885,55,80,2.5,49.4,yes
+6353016019,1124 S VAIL AVE,Industrial,"Warehousing, Distribution, Storage",26734,0,1950,350157,48841,2,Greenwood/Washington,Eastside Transit Corridor,2001,55,80,2.5,49.1,yes
+6353016013,1540 DATE ST,Industrial,"Warehousing, Distribution, Storage",26573,0,1972,802011,602146,2,Greenwood/Washington,Eastside Transit Corridor,1948,55,80,2.5,48.8,yes
+6353016014,1530 DATE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,26457,0,1967,863509,134517,2,Greenwood/Washington,Eastside Transit Corridor,2012,55,80,2.5,48.6,yes
+6352007060,851 WASHINGTON BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",21044,0,1962,399606,99890,2,Greenwood/Washington,Eastside Transit Corridor,398,65,100,3.0,48.3,yes
+6352023060,511 WASHINGTON BLVD,Commercial,Office Buildings,25900,1,1972,3876000,204000,2,Greenwood/Washington,Eastside Transit Corridor,2046,55,80,2.5,47.6,yes
+6352023068,525 WASHINGTON BLVD,Commercial,Hotel & Motels,25738,40,1987,2164864,3896754,2,Greenwood/Washington,Eastside Transit Corridor,1932,55,80,2.5,47.3,yes
+6352027016,870 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",20457,0,1978,333107,113727,2,Greenwood/Washington,Eastside Transit Corridor,385,65,100,3.0,47.0,yes
+6353016005,1129 S MAPLE AVE,Industrial,"Warehousing, Distribution, Storage",24664,0,1990,910766,151457,2,Greenwood/Washington,Eastside Transit Corridor,1713,55,80,2.5,45.3,yes
+6354004014,1233 S SPRUCE ST,Residential,Five or more apartments,24652,10,1957,256679,332553,2,Greenwood/Washington,Eastside Transit Corridor,2258,55,80,2.5,45.3,yes
+6354004024,1229 S SPRUCE ST,Residential,Five or more apartments,24666,18,1960,361629,994511,2,Greenwood/Washington,Eastside Transit Corridor,2164,55,80,2.5,45.3,yes
+6353016006,1133 S MAPLE AVE,Industrial,Open Storage,24588,0,1961,910766,6905,2,Greenwood/Washington,Eastside Transit Corridor,1749,55,80,2.5,45.2,yes
+6354004033,1236 S GREENWOOD AVE,Residential,Five or more apartments,24498,12,1987,1186654,1779983,2,Greenwood/Washington,Eastside Transit Corridor,2111,55,80,2.5,45.0,yes
+6352008023,1025 CAROB WAY,Industrial,"Warehousing, Distribution, Storage",24092,0,1964,332240,548210,2,Greenwood/Washington,Eastside Transit Corridor,1674,55,80,2.5,44.2,yes
+6352027007,844 WASHINGTON BLVD,Commercial,Store Combination,19234,1,1960,349360,107629,2,Greenwood/Washington,Eastside Transit Corridor,757,65,100,3.0,44.2,yes
+6352027008,840 WASHINGTON BLVD,Commercial,Store Combination,19150,2,1935,327794,108723,2,Greenwood/Washington,Eastside Transit Corridor,808,65,100,3.0,44.0,yes
+6353016011,1504 DATE ST,Industrial,Open Storage,23844,1,1938,501162,1250,2,Greenwood/Washington,Eastside Transit Corridor,1831,55,80,2.5,43.8,yes
+6352007043,1014 S GREENWOOD AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",18956,0,1990,1031527,830037,2,Greenwood/Washington,Eastside Transit Corridor,412,65,100,3.0,43.5,yes
+6352007057,1028 S GREENWOOD AVE,Industrial,"Warehousing, Distribution, Storage",18760,0,1991,893738,1033129,2,Greenwood/Washington,Eastside Transit Corridor,507,65,100,3.0,43.1,yes
+6352007058,1020 S GREENWOOD AVE,Commercial,Office Buildings,18757,1,1938,870854,66982,2,Greenwood/Washington,Eastside Transit Corridor,455,65,100,3.0,43.1,yes
+6352008028,1044 S MONTEBELLO BLVD,Residential,Five or more apartments,23433,11,1948,1450172,1171292,2,Greenwood/Washington,Eastside Transit Corridor,1527,55,80,2.5,43.0,yes
+6352005903,1160 S GREENWOOD AVE,Government,Government Parcel,23240,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,1538,55,80,2.5,42.7,no (public or institutional use)
+6353018019,1121 S TAYLOR AVE,Industrial,Parking Lots (Industrial Use Properties),18535,0,1985,217148,77069,2,Greenwood/Washington,Eastside Transit Corridor,1146,65,100,3.0,42.6,yes
+6353018017,1141 S TAYLOR AVE,Commercial,Office Buildings,18504,0,1948,1006919,11040,2,Greenwood/Washington,Eastside Transit Corridor,1296,65,100,3.0,42.5,yes
+6353010024,832 S TAYLOR AVE,Residential,Five or more apartments,18532,9,1988,1501794,1121122,2,Greenwood/Washington,Eastside Transit Corridor,1163,65,100,3.0,42.5,yes
+6353010025,840 S TAYLOR AVE,Residential,Five or more apartments,18501,9,1946,299495,471161,2,Greenwood/Washington,Eastside Transit Corridor,1084,65,100,3.0,42.5,yes
+6353011034,833 S TAYLOR AVE,Residential,Five or more apartments,18527,9,1991,268962,879916,2,Greenwood/Washington,Eastside Transit Corridor,1227,65,100,3.0,42.5,yes
+6353011035,841 S TAYLOR AVE,Residential,Five or more apartments,18496,9,1989,1556753,1766527,2,Greenwood/Washington,Eastside Transit Corridor,1152,65,100,3.0,42.5,yes
+6353018018,1125 S TAYLOR AVE,Industrial,"Warehousing, Distribution, Storage",18459,0,2017,724479,218418,2,Greenwood/Washington,Eastside Transit Corridor,1221,65,100,3.0,42.4,yes
+6353018020,1113 S TAYLOR AVE,Residential,Single,18476,1,1941,217148,80157,2,Greenwood/Washington,Eastside Transit Corridor,1071,65,100,3.0,42.4,yes
+6353010026,844 S TAYLOR AVE,Residential,Five or more apartments,18472,6,1946,592481,500316,2,Greenwood/Washington,Eastside Transit Corridor,1004,65,100,3.0,42.4,yes
+6353010027,850 S TAYLOR AVE,Residential,Four Units (Any Combination),18467,4,1961,152137,316898,2,Greenwood/Washington,Eastside Transit Corridor,925,65,100,3.0,42.4,yes
+6353011033,829 S TAYLOR AVE,Residential,Five or more apartments,18454,15,1963,1157682,2149983,2,Greenwood/Washington,Eastside Transit Corridor,1303,65,100,3.0,42.4,yes
+6353011037,853 S TAYLOR AVE,Residential,Five or more apartments,18490,15,1984,298702,1394020,2,Greenwood/Washington,Eastside Transit Corridor,1004,65,100,3.0,42.4,yes
+6353011036,845 S TAYLOR AVE,Residential,Five or more apartments,18442,15,1984,298702,1394020,2,Greenwood/Washington,Eastside Transit Corridor,1078,65,100,3.0,42.3,yes
+6352029024,524 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",22925,0,1960,2855039,46420,2,Greenwood/Washington,Eastside Transit Corridor,1932,55,80,2.5,42.1,yes
+6353010028,856 S TAYLOR AVE,Residential,Single,18330,1,1939,208402,52088,2,Greenwood/Washington,Eastside Transit Corridor,846,65,100,3.0,42.1,yes
+6353011038,861 S TAYLOR AVE,Residential,Four Units (Any Combination),18277,4,1945,428064,317506,2,Greenwood/Washington,Eastside Transit Corridor,932,65,100,3.0,42.0,yes
+6352009037,706 S GREENWOOD AVE,Residential,Single,22790,1,1933,339130,113037,2,Greenwood/Washington,Eastside Transit Corridor,2412,55,80,2.5,41.9,yes
+6352007054,801 WASHINGTON BLVD,Commercial,Store Combination,17995,0,1958,223035,327970,2,Greenwood/Washington,Eastside Transit Corridor,1258,65,100,3.0,41.3,yes
+6352005040,1141 S SPRUCE ST,Residential,Five or more apartments,22418,18,1961,388783,852831,2,Greenwood/Washington,Eastside Transit Corridor,1471,55,80,2.5,41.2,yes
+6352027003,860 WASHINGTON BLVD,Residential,Single,17910,0,1937,113503,17962,2,Greenwood/Washington,Eastside Transit Corridor,607,65,100,3.0,41.1,yes
+6353014006,938 S VAIL AVE,Commercial,Service Stations,21777,0,2017,1388591,719561,2,Greenwood/Washington,Eastside Transit Corridor,2002,55,80,2.5,40.0,yes
+6352008068,1018 S MONTEBELLO BLVD,Residential,Five or more apartments,21041,10,1990,656799,1107372,2,Greenwood/Washington,Eastside Transit Corridor,1471,55,80,2.5,38.6,yes
+6352029025,932 CAROB WAY,Residential,Five or more apartments,21035,8,1977,581732,872614,2,Greenwood/Washington,Eastside Transit Corridor,1961,55,80,2.5,38.6,yes
+6353015023,1633 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",20937,1,1976,196962,435294,2,Greenwood/Washington,Eastside Transit Corridor,2026,55,80,2.5,38.5,yes
+6352008019,733 WASHINGTON BLVD,Commercial,Stores,20908,0,1973,650005,568748,2,Greenwood/Washington,Eastside Transit Corridor,1410,55,80,2.5,38.4,yes
+6354002019,1233 CAROB WAY,Residential,Single,20804,1,1957,611255,152813,2,Greenwood/Washington,Eastside Transit Corridor,2580,55,80,2.5,38.2,yes
+6354004031,1238 S GREENWOOD AVE,Residential,Five or more apartments,20811,8,1956,209306,455180,2,Greenwood/Washington,Eastside Transit Corridor,2215,55,80,2.5,38.2,yes
+6352028024,920 S MONTEBELLO BLVD,Residential,Five or more apartments,20639,24,1985,393645,2540588,2,Greenwood/Washington,Eastside Transit Corridor,1501,55,80,2.5,37.9,yes
+6353013019,1625 BEACH ST,Industrial,"Warehousing, Distribution, Storage",20572,0,1979,2228536,1524955,2,Greenwood/Washington,Eastside Transit Corridor,2350,55,80,2.5,37.8,yes
+6353010046,,Residential,Single,15850,0,,9,0,2,Greenwood/Washington,Eastside Transit Corridor,858,65,100,3.0,36.4,yes
+6352007053,809 WASHINGTON BLVD,Residential,Single,15793,0,1939,282809,97607,2,Greenwood/Washington,Eastside Transit Corridor,1178,65,100,3.0,36.3,yes
+6352007052,817 WASHINGTON BLVD,Commercial,Office Buildings,15790,0,1968,505410,171314,2,Greenwood/Washington,Eastside Transit Corridor,1098,65,100,3.0,36.2,yes
+6352023041,501 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",19613,0,1966,338883,537991,2,Greenwood/Washington,Eastside Transit Corridor,2162,55,80,2.5,36.0,yes
+6352024067,477 WASHINGTON BLVD,Commercial,Stores,19602,0,1986,1137827,711140,2,Greenwood/Washington,Eastside Transit Corridor,2323,55,80,2.5,36.0,yes
+6352002066,1148 S MONTEBELLO BLVD,Residential,Five or more apartments,19254,5,1952,211482,298578,2,Greenwood/Washington,Eastside Transit Corridor,1929,55,80,2.5,35.4,yes
+6352008025,1031 CAROB WAY,Residential,Five or more apartments,19266,6,1954,946402,456404,2,Greenwood/Washington,Eastside Transit Corridor,1703,55,80,2.5,35.4,yes
+6352029002,910 CAROB WAY,Residential,Five or more apartments,19103,5,1941,172470,294333,2,Greenwood/Washington,Eastside Transit Corridor,2045,55,80,2.5,35.1,yes
+6352029031,916 CAROB WAY,Residential,Single,19085,0,,456090,0,2,Greenwood/Washington,Eastside Transit Corridor,2019,55,80,2.5,35.1,yes
+6352023065,1036 CAROB WAY,Residential,Five or more apartments,18520,14,1985,2231036,1896380,2,Greenwood/Washington,Eastside Transit Corridor,1997,55,80,2.5,34.0,yes
+6352023066,1044 CAROB WAY,Residential,Five or more apartments,18508,5,1930,301360,256149,2,Greenwood/Washington,Eastside Transit Corridor,2019,55,80,2.5,34.0,yes
+6353011032,825 S TAYLOR AVE,Residential,Five or more apartments,18531,15,1963,1157682,2149983,2,Greenwood/Washington,Eastside Transit Corridor,1379,55,80,2.5,34.0,yes
+6352023061,1020 CAROB WAY,Residential,Five or more apartments,18477,14,1957,435061,1595246,2,Greenwood/Washington,Eastside Transit Corridor,1950,55,80,2.5,33.9,yes
+6352023067,1052 CAROB WAY,Residential,Five or more apartments,18455,14,1965,74483,478316,2,Greenwood/Washington,Eastside Transit Corridor,2044,55,80,2.5,33.9,yes
+6352023070,1032 CAROB WAY   1,Residential,Single,18453,9,1988,357000,153000,2,Greenwood/Washington,Eastside Transit Corridor,1978,55,80,2.5,33.9,yes
+6353010020,812 S TAYLOR AVE,Residential,Five or more apartments,18461,12,1983,1225882,1838825,2,Greenwood/Washington,Eastside Transit Corridor,1402,55,80,2.5,33.9,yes
+6353011031,817 S TAYLOR AVE,Residential,Five or more apartments,18459,6,1952,1248480,676260,2,Greenwood/Washington,Eastside Transit Corridor,1456,55,80,2.5,33.9,yes
+6353010004,809 S GREENWOOD AVE,Residential,Five or more apartments,18045,15,1962,234970,1119191,2,Greenwood/Washington,Eastside Transit Corridor,1458,55,80,2.5,33.1,yes
+6353015010,1505 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",17631,0,1960,724283,259641,2,Greenwood/Washington,Eastside Transit Corridor,1331,55,80,2.5,32.4,yes
+6354018023,1201 S GREENWOOD AVE,Commercial,Store Combination,17521,3,1953,625581,412314,2,Greenwood/Washington,Eastside Transit Corridor,1701,55,80,2.5,32.2,yes
+6354003026,820 W OAKWOOD ST,Residential,Five or more apartments,17468,5,1940,1075246,460817,2,Greenwood/Washington,Eastside Transit Corridor,2499,55,80,2.5,32.1,yes
+6353017019,1101 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",9771,1,1986,448058,398271,2,Greenwood/Washington,Eastside Transit Corridor,189,85,140,4.0,31.4,yes
+6354004008,1215 S SPRUCE ST,Residential,Five or more apartments,16806,13,1960,481717,1281172,2,Greenwood/Washington,Eastside Transit Corridor,1976,55,80,2.5,30.9,yes
+6353012004,924 S MAPLE AVE,Residential,Five or more apartments,13351,10,1937,788104,262693,2,Greenwood/Washington,Eastside Transit Corridor,1071,65,100,3.0,30.6,yes
+6353015008,1537 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,16647,0,1949,1017972,124,2,Greenwood/Washington,Eastside Transit Corridor,1504,55,80,2.5,30.6,yes
+6352028006,919 CAROB WAY,Residential,Five or more apartments,16286,12,1958,243744,679550,2,Greenwood/Washington,Eastside Transit Corridor,1746,55,80,2.5,29.9,yes
+6352022001,800 S GREENWOOD AVE,Commercial,Stores,16226,1,1968,399634,171513,2,Greenwood/Washington,Eastside Transit Corridor,1581,55,80,2.5,29.8,yes
+6352002059,1137 CAROB WAY,Residential,Five or more apartments,15956,8,1932,48476,67985,2,Greenwood/Washington,Eastside Transit Corridor,2211,55,80,2.5,29.3,yes
+6352005036,854 DATE ST,Residential,Five or more apartments,15502,12,1952,999806,538834,2,Greenwood/Washington,Eastside Transit Corridor,1568,55,80,2.5,28.5,yes
+6352005037,848 DATE ST,Residential,Three Units (Any Combination),15485,3,1941,194153,144050,2,Greenwood/Washington,Eastside Transit Corridor,1601,55,80,2.5,28.4,yes
+6352005049,1131 S SPRUCE ST,Residential,Five or more apartments,15460,12,1960,407599,909272,2,Greenwood/Washington,Eastside Transit Corridor,1410,55,80,2.5,28.4,yes
+6353010022,824 S TAYLOR AVE,Residential,Single,12358,1,1947,88798,95016,2,Greenwood/Washington,Eastside Transit Corridor,1296,65,100,3.0,28.4,yes
+6352028008,932 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),15379,3,1950,528868,352576,2,Greenwood/Washington,Eastside Transit Corridor,1449,55,80,2.5,28.2,yes
+6353010023,828 S TAYLOR AVE,Residential,Five or more apartments,12276,6,1990,1144440,835441,2,Greenwood/Washington,Eastside Transit Corridor,1243,65,100,3.0,28.2,yes
+6354003025,816 W OAKWOOD ST,Residential,Five or more apartments,15246,5,1962,988380,549331,2,Greenwood/Washington,Eastside Transit Corridor,2532,55,80,2.5,28.0,yes
+6354003027,824 W OAKWOOD ST,Residential,Five or more apartments,15229,10,1980,376811,1507262,2,Greenwood/Washington,Eastside Transit Corridor,2468,55,80,2.5,28.0,yes
+6354003024,808 W OAKWOOD ST,Residential,Three Units (Any Combination),15147,3,1939,557560,376347,2,Greenwood/Washington,Eastside Transit Corridor,2567,55,80,2.5,27.8,yes
+6352028066,944 S MONTEBELLO BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",14959,0,1966,82240,46474,2,Greenwood/Washington,Eastside Transit Corridor,1422,55,80,2.5,27.5,yes
+6352006083,1032 S GREENWOOD AVE,Residential,Five or more apartments,11898,7,1951,900000,650000,2,Greenwood/Washington,Eastside Transit Corridor,588,65,100,3.0,27.3,yes
+6352005053,1134 S GREENWOOD AVE,Residential,Single,11820,1,1928,571200,142800,2,Greenwood/Washington,Eastside Transit Corridor,1293,65,100,3.0,27.1,yes
+6352028014,700 WASHINGTON BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",14750,0,2001,382166,383713,2,Greenwood/Washington,Eastside Transit Corridor,1802,55,80,2.5,27.1,yes
+6354004016,904 W OAKWOOD ST,Institutional,Churches,14682,1,1949,1195401,197297,2,Greenwood/Washington,Eastside Transit Corridor,2383,55,80,2.5,27.0,no (public or institutional use)
+6352026067,420 WASHINGTON BLVD,Commercial,Office Buildings,14568,0,1963,161083,1258810,2,Greenwood/Washington,Eastside Transit Corridor,2323,55,80,2.5,26.8,yes
+6352002055,1150 S MONTEBELLO BLVD,Residential,Five or more apartments,14506,6,1949,414491,602900,2,Greenwood/Washington,Eastside Transit Corridor,1985,55,80,2.5,26.6,yes
+6354003004,813 DATE ST,Residential,Two Units,14478,2,1956,580291,179888,2,Greenwood/Washington,Eastside Transit Corridor,2025,55,80,2.5,26.6,yes
+6352029004,920 CAROB WAY,Residential,Five or more apartments,14347,7,1939,179141,325728,2,Greenwood/Washington,Eastside Transit Corridor,2002,55,80,2.5,26.3,yes
+6352029006,928 CAROB WAY,Residential,Two Units,14310,1,1953,291761,272313,2,Greenwood/Washington,Eastside Transit Corridor,1973,55,80,2.5,26.3,yes
+6352029012,500 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",14332,0,1960,580085,200118,2,Greenwood/Washington,Eastside Transit Corridor,2162,55,80,2.5,26.3,yes
+6352002056,732 DATE ST,Residential,Single,14259,1,1955,656076,228263,2,Greenwood/Washington,Eastside Transit Corridor,2028,55,80,2.5,26.2,yes
+6352002057,724 DATE ST,Residential,Five or more apartments,14208,5,1948,222211,207491,2,Greenwood/Washington,Eastside Transit Corridor,2072,55,80,2.5,26.1,yes
+6354002007,1232 S MONTEBELLO BLVD,Residential,Single,13888,1,1947,775608,106692,2,Greenwood/Washington,Eastside Transit Corridor,2539,55,80,2.5,25.5,yes
+6354002009,1224 S MONTEBELLO BLVD,Residential,Single,13888,1,1951,366947,137768,2,Greenwood/Washington,Eastside Transit Corridor,2440,55,80,2.5,25.5,yes
+6354002010,1220 S MONTEBELLO BLVD,Residential,Single,13875,1,1950,349115,195372,2,Greenwood/Washington,Eastside Transit Corridor,2391,55,80,2.5,25.5,yes
+6354002015,1205 CAROB WAY,Residential,Single,13889,1,1961,35469,73987,2,Greenwood/Washington,Eastside Transit Corridor,2400,55,80,2.5,25.5,yes
+6354002016,1213 CAROB WAY,Residential,Single,13877,1,1952,108542,174580,2,Greenwood/Washington,Eastside Transit Corridor,2444,55,80,2.5,25.5,yes
+6354002018,1221 CAROB WAY,Residential,Single,13889,1,1948,173547,167074,2,Greenwood/Washington,Eastside Transit Corridor,2534,55,80,2.5,25.5,yes
+6354002038,1234 S MONTEBELLO BLVD,Residential,Single,13878,1,1994,410773,530060,2,Greenwood/Washington,Eastside Transit Corridor,2589,55,80,2.5,25.5,yes
+6354003016,1233 S MONTEBELLO BLVD,Residential,Single,13877,1,1931,41975,13719,2,Greenwood/Washington,Eastside Transit Corridor,2372,55,80,2.5,25.5,yes
+6354003017,1232 S SPRUCE ST,Residential,Three Units (Any Combination),13889,3,1961,234029,185488,2,Greenwood/Washington,Eastside Transit Corridor,2273,55,80,2.5,25.5,yes
+6354003018,1241 S MONTEBELLO BLVD,Residential,Single,13878,1,1946,548760,100980,2,Greenwood/Washington,Eastside Transit Corridor,2425,55,80,2.5,25.5,yes
+6354002005,1244 S MONTEBELLO BLVD,Residential,Single,13824,1,1989,43324,285051,2,Greenwood/Washington,Eastside Transit Corridor,2640,55,80,2.5,25.4,yes
+6354002011,1212 S MONTEBELLO BLVD,Residential,Single,13857,1,1946,342321,85572,2,Greenwood/Washington,Eastside Transit Corridor,2343,55,80,2.5,25.4,yes
+6354002012,1208 S MONTEBELLO BLVD,Residential,Single,13854,1,1948,397549,111184,2,Greenwood/Washington,Eastside Transit Corridor,2296,55,80,2.5,25.4,yes
+6354002017,1217 CAROB WAY,Residential,Single,13825,1,1949,342558,85632,2,Greenwood/Washington,Eastside Transit Corridor,2489,55,80,2.5,25.4,yes
+6354003019,1240 S SPRUCE ST,Residential,Five or more apartments,13854,7,1948,858115,711010,2,Greenwood/Washington,Eastside Transit Corridor,2328,55,80,2.5,25.4,yes
+6354003020,1245 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),13819,3,1958,448405,319007,2,Greenwood/Washington,Eastside Transit Corridor,2479,55,80,2.5,25.4,yes
+6354003021,1244 S SPRUCE ST,Residential,Five or more apartments,13854,11,1962,656753,1221565,2,Greenwood/Washington,Eastside Transit Corridor,2383,55,80,2.5,25.4,yes
+6354002008,1230 S MONTEBELLO BLVD,Residential,Single,13786,1,1946,306943,151488,2,Greenwood/Washington,Eastside Transit Corridor,2489,55,80,2.5,25.3,yes
+6354004032,1252 S GREENWOOD AVE,Residential,Four Units (Any Combination),13803,4,1946,40964,76986,2,Greenwood/Washington,Eastside Transit Corridor,2369,55,80,2.5,25.3,yes
+6354004034,1248 S GREENWOOD AVE,Residential,Five or more apartments,13757,6,1956,836637,513136,2,Greenwood/Washington,Eastside Transit Corridor,2304,55,80,2.5,25.3,yes
+6352008029,1041 CAROB WAY,Residential,Five or more apartments,13622,8,1957,41477,124259,2,Greenwood/Washington,Eastside Transit Corridor,1800,55,80,2.5,25.0,yes
+6352028025,925 CAROB WAY,Residential,Five or more apartments,13418,10,1962,910261,1729497,2,Greenwood/Washington,Eastside Transit Corridor,1766,55,80,2.5,24.6,yes
+6354004011,1227 S SPRUCE ST,Residential,Three Units (Any Combination),13337,3,1927,194344,193946,2,Greenwood/Washington,Eastside Transit Corridor,2106,55,80,2.5,24.5,yes
+6352003053,1133 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),13297,3,1958,35000,121084,2,Greenwood/Washington,Eastside Transit Corridor,1740,55,80,2.5,24.4,yes
+6352022009,832 S GREENWOOD AVE,Residential,Five or more apartments,10607,5,1961,282387,273734,2,Greenwood/Washington,Eastside Transit Corridor,1227,65,100,3.0,24.4,yes
+6354004009,1221 S SPRUCE ST,Residential,Single,13251,1,1956,40468,72485,2,Greenwood/Washington,Eastside Transit Corridor,2049,55,80,2.5,24.3,yes
+6354002014,1201 CAROB WAY,Residential,Single,13196,1,1955,36977,49083,2,Greenwood/Washington,Eastside Transit Corridor,2358,55,80,2.5,24.2,yes
+6353018013,1236 DATE ST,Residential,Two Units,13104,2,1942,52477,22467,2,Greenwood/Washington,Eastside Transit Corridor,1574,55,80,2.5,24.1,yes
+6354018005,1129 DATE ST,Industrial,Parking Lots (Industrial Use Properties),13029,0,1990,201372,48817,2,Greenwood/Washington,Eastside Transit Corridor,1696,55,80,2.5,23.9,yes
+6354006037,1304 S GREENWOOD AVE,Residential,Five or more apartments,12980,7,1985,476602,708217,2,Greenwood/Washington,Eastside Transit Corridor,2615,55,80,2.5,23.8,yes
+6354006045,909 W OAKWOOD ST   UNIT 1,Residential,Single,12939,8,2019,290031,290031,2,Greenwood/Washington,Eastside Transit Corridor,2599,55,80,2.5,23.8,yes
+6352022003,828 S GREENWOOD AVE,Residential,Five or more apartments,10358,7,1957,208880,572036,2,Greenwood/Washington,Eastside Transit Corridor,1301,65,100,3.0,23.8,yes
+6354001002,425 DATE ST,Residential,Single,12909,1,1951,82194,192053,2,Greenwood/Washington,Eastside Transit Corridor,2627,55,80,2.5,23.7,yes
+6353013023,1525 BEACH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12781,0,1964,1978091,1205531,2,Greenwood/Washington,Eastside Transit Corridor,2073,55,80,2.5,23.5,yes
+6353010019,1201 BEACH ST,Residential,Single,12738,1,1950,298482,175503,2,Greenwood/Washington,Eastside Transit Corridor,1482,55,80,2.5,23.4,yes
+6353011027,1239 BEACH ST,Residential,Five or more apartments,12742,12,1972,1585080,1056720,2,Greenwood/Washington,Eastside Transit Corridor,1581,55,80,2.5,23.4,yes
+6353018014,1228 DATE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12704,0,1960,1550400,948600,2,Greenwood/Washington,Eastside Transit Corridor,1548,55,80,2.5,23.3,yes
+6352028019,940 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),12712,3,2015,170813,797051,2,Greenwood/Washington,Eastside Transit Corridor,1435,55,80,2.5,23.3,yes
+6353018015,1220 DATE ST,Industrial,"Warehousing, Distribution, Storage",12605,0,1972,1540200,805800,2,Greenwood/Washington,Eastside Transit Corridor,1526,55,80,2.5,23.2,yes
+6353018031,1164 S MAPLE AVE,Industrial,Industrial,12638,0,1923,629324,408507,2,Greenwood/Washington,Eastside Transit Corridor,1840,55,80,2.5,23.2,yes
+6354003005,821 DATE ST,Residential,Single,12602,1,1928,514154,119066,2,Greenwood/Washington,Eastside Transit Corridor,1990,55,80,2.5,23.1,yes
+6352008020,1010 S MONTEBELLO BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12504,1,1968,1040400,1206864,2,Greenwood/Washington,Eastside Transit Corridor,1421,55,80,2.5,23.0,yes
+6352003045,1145 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),12405,3,1981,37982,239095,2,Greenwood/Washington,Eastside Transit Corridor,1810,55,80,2.5,22.8,yes
+6352003046,1149 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),12395,3,1955,392032,287489,2,Greenwood/Washington,Eastside Transit Corridor,1857,55,80,2.5,22.8,yes
+6352003050,809 FRANKEL AVE,Residential,Two Units,12435,2,1958,271181,369797,2,Greenwood/Washington,Eastside Transit Corridor,1440,55,80,2.5,22.8,yes
+6354004017,912 W OAKWOOD ST,Residential,Four Units (Any Combination),12429,4,1961,31725,68217,2,Greenwood/Washington,Eastside Transit Corridor,2365,55,80,2.5,22.8,yes
+6354004018,916 W OAKWOOD ST,Residential,Five or more apartments,12348,5,1950,31725,71986,2,Greenwood/Washington,Eastside Transit Corridor,2348,55,80,2.5,22.7,yes
+6353010021,820 S TAYLOR AVE,Residential,Three Units (Any Combination),12357,3,1948,437627,750222,2,Greenwood/Washington,Eastside Transit Corridor,1349,55,80,2.5,22.7,yes
+6354006038,921 W OAKWOOD ST,Residential,Five or more apartments,12209,6,1962,39975,141012,2,Greenwood/Washington,Eastside Transit Corridor,2561,55,80,2.5,22.4,yes
+6352010025,716 S GREENWOOD AVE,Residential,Five or more apartments,12215,5,1958,235143,133246,2,Greenwood/Washington,Eastside Transit Corridor,2298,55,80,2.5,22.4,yes
+6353014003,910 S VAIL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12194,1,1965,319038,116007,2,Greenwood/Washington,Eastside Transit Corridor,2098,55,80,2.5,22.4,yes
+6352028013,933 CAROB WAY,Residential,Five or more apartments,12116,11,1953,59239,159267,2,Greenwood/Washington,Eastside Transit Corridor,1820,55,80,2.5,22.3,yes
+6352005056,1152 S GREENWOOD AVE,Residential,Five or more apartments,12078,5,1971,159714,242588,2,Greenwood/Washington,Eastside Transit Corridor,1489,55,80,2.5,22.2,yes
+6352028063,,Residential,Single,12110,0,,9,0,2,Greenwood/Washington,Eastside Transit Corridor,1484,55,80,2.5,22.2,yes
+6353009005,1128 BEACH ST,Residential,Single,12045,1,1948,397931,174887,2,Greenwood/Washington,Eastside Transit Corridor,1703,55,80,2.5,22.1,yes
+6352022034,860 S GREENWOOD AVE,Residential,Five or more apartments,9558,5,1981,1031232,757701,2,Greenwood/Washington,Eastside Transit Corridor,919,65,100,3.0,21.9,yes
+6352010026,720 S GREENWOOD AVE,Residential,Single,11849,2,1948,313623,237522,2,Greenwood/Washington,Eastside Transit Corridor,2234,55,80,2.5,21.8,yes
+6354003035,1228 S SPRUCE ST,Residential,Five or more apartments,11734,8,1979,356452,529711,2,Greenwood/Washington,Eastside Transit Corridor,2226,55,80,2.5,21.6,yes
+6354003036,1227 S MONTEBELLO BLVD,Residential,Single,11785,1,1939,30493,16075,2,Greenwood/Washington,Eastside Transit Corridor,2327,55,80,2.5,21.6,yes
+6354003006,825 DATE ST,Residential,Three Units (Any Combination),11636,4,1950,1180854,509796,2,Greenwood/Washington,Eastside Transit Corridor,1959,55,80,2.5,21.4,yes
+6352023054,1056 CAROB WAY   NO A,Residential,Single,11580,5,1980,169855,115153,2,Greenwood/Washington,Eastside Transit Corridor,2071,55,80,2.5,21.3,yes
+6352022031,928 JACMAR DR,Residential,Single,9180,1,1979,188113,207941,2,Greenwood/Washington,Eastside Transit Corridor,1101,65,100,3.0,21.1,yes
+6354019002,,Industrial,Parking Lots (Industrial Use Properties),11398,0,1970,1141318,5202,2,Greenwood/Washington,Eastside Transit Corridor,1782,55,80,2.5,20.9,yes
+6353016024,1137 S MAPLE AVE,Residential,Three Units (Any Combination),11292,3,1914,212501,167639,2,Greenwood/Washington,Eastside Transit Corridor,1783,55,80,2.5,20.7,yes
+6352021016,857 S SPRUCE ST,Residential,Single,8941,1,1948,244778,88475,2,Greenwood/Washington,Eastside Transit Corridor,1220,65,100,3.0,20.5,yes
+6353014019,1520 WASHINGTON BLVD,Commercial,Store Combination,11164,0,1994,59982,749666,2,Greenwood/Washington,Eastside Transit Corridor,1352,55,80,2.5,20.5,yes
+6352007059,869 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",8852,1,2001,384235,570182,2,Greenwood/Washington,Eastside Transit Corridor,380,65,100,3.0,20.3,yes
+6353010006,1125 BEACH ST,Residential,Single,11025,1,1953,99838,188104,2,Greenwood/Washington,Eastside Transit Corridor,1454,55,80,2.5,20.2,yes
+6353010005,1109 BEACH ST,Residential,Single,10910,1,1953,313963,192145,2,Greenwood/Washington,Eastside Transit Corridor,1455,55,80,2.5,20.0,yes
+6354004005,849 DATE ST,Residential,Three Units (Any Combination),10837,2,1961,31477,65235,2,Greenwood/Washington,Eastside Transit Corridor,1810,55,80,2.5,19.9,yes
+6352027014,939 S MONTEBELLO BLVD,Residential,Single,8639,1,1948,179878,119911,2,Greenwood/Washington,Eastside Transit Corridor,1290,65,100,3.0,19.8,yes
+6352006084,1036 S GREENWOOD AVE,Residential,Four Units (Any Combination),8516,4,1955,376811,389371,2,Greenwood/Washington,Eastside Transit Corridor,632,65,100,3.0,19.6,yes
+6352006086,1044 S GREENWOOD AVE,Residential,Four Units (Any Combination),8504,4,1955,652645,454957,2,Greenwood/Washington,Eastside Transit Corridor,698,65,100,3.0,19.5,yes
+6352006085,1040 S GREENWOOD AVE,Residential,Four Units (Any Combination),8458,4,1955,482986,341711,2,Greenwood/Washington,Eastside Transit Corridor,665,65,100,3.0,19.4,yes
+6354004006,853 DATE ST,Residential,Two Units,10348,2,1922,326694,156809,2,Greenwood/Washington,Eastside Transit Corridor,1800,55,80,2.5,19.0,yes
+6353010007,1129 BEACH ST,Residential,Single,10371,1,1953,189431,147381,2,Greenwood/Washington,Eastside Transit Corridor,1454,55,80,2.5,19.0,yes
+6353010008,1133 BEACH ST,Residential,Single,10365,1,1959,483685,207286,2,Greenwood/Washington,Eastside Transit Corridor,1456,55,80,2.5,19.0,yes
+6353009003,1204 BEACH ST,Residential,Single,10297,1,1925,78293,96776,2,Greenwood/Washington,Eastside Transit Corridor,1706,55,80,2.5,18.9,yes
+6352029013,949 S 5TH ST,Industrial,"Warehousing, Distribution, Storage",10076,0,1961,169435,144018,2,Greenwood/Washington,Eastside Transit Corridor,2170,55,80,2.5,18.5,yes
+6352010069,728 S GREENWOOD AVE,Residential,Single,10090,1,1927,286463,91468,2,Greenwood/Washington,Eastside Transit Corridor,2179,55,80,2.5,18.5,yes
+6352010070,732 S GREENWOOD AVE,Residential,Single,10061,1,1988,269839,274342,2,Greenwood/Washington,Eastside Transit Corridor,2124,55,80,2.5,18.5,yes
+6352026066,,Commercial,Commercial,10042,0,,87059,0,2,Greenwood/Washington,Eastside Transit Corridor,2330,55,80,2.5,18.4,yes
+6352013030,512 BEACH ST,Residential,Single,9991,1,1949,199487,283708,2,Greenwood/Washington,Eastside Transit Corridor,2496,55,80,2.5,18.3,yes
+6353002013,737 S MAPLE AVE,Industrial,Industrial,9990,0,,301865,0,2,Greenwood/Washington,Eastside Transit Corridor,2339,55,80,2.5,18.3,yes
+6353017006,1129 WASHINGTON BLVD,Commercial,Stores,5687,0,1951,199041,156387,2,Greenwood/Washington,Eastside Transit Corridor,53,85,140,4.0,18.3,yes
+6353011029,1225 BEACH ST,Residential,Four Units (Any Combination),9913,4,1950,165152,337895,2,Greenwood/Washington,Eastside Transit Corridor,1600,55,80,2.5,18.2,yes
+6354003029,809 DATE ST,Residential,Four Units (Any Combination),9665,4,1955,603733,241491,2,Greenwood/Washington,Eastside Transit Corridor,2066,55,80,2.5,17.8,yes
+6352008027,1037 CAROB WAY,Residential,Five or more apartments,9588,6,1959,729397,484219,2,Greenwood/Washington,Eastside Transit Corridor,1824,55,80,2.5,17.6,yes
+6352008031,1053 CAROB WAY,Residential,Single,9605,1,1958,392480,121649,2,Greenwood/Washington,Eastside Transit Corridor,1875,55,80,2.5,17.6,yes
+6354019007,1216 S 14TH ST,Industrial,Industrial,9463,0,,929077,5202,2,Greenwood/Washington,Eastside Transit Corridor,1950,55,80,2.5,17.4,yes
+6354019008,,Industrial,Open Storage,9461,0,1974,916592,5202,2,Greenwood/Washington,Eastside Transit Corridor,1994,55,80,2.5,17.4,yes
+6354003031,,Residential,Single,9428,0,,254370,0,2,Greenwood/Washington,Eastside Transit Corridor,2244,55,80,2.5,17.3,yes
+6354004015,900 W OAKWOOD ST,Residential,Four Units (Any Combination),9435,4,1947,757701,303080,2,Greenwood/Washington,Eastside Transit Corridor,2406,55,80,2.5,17.3,yes
+6354019009,1224 S 14TH ST,Industrial,Industrial,9440,0,,916592,5202,2,Greenwood/Washington,Eastside Transit Corridor,2038,55,80,2.5,17.3,yes
+6353009014,1121 CINKEL ST,Residential,Single,9398,1,1958,187240,289915,2,Greenwood/Washington,Eastside Transit Corridor,1807,55,80,2.5,17.3,yes
+6352010037,720 S 10TH ST,Residential,Single,9367,1,1958,33725,58482,2,Greenwood/Washington,Eastside Transit Corridor,2315,55,80,2.5,17.2,yes
+6353015027,,Commercial,Parking Lots (Commercial Use Properties),9376,0,,368968,13657,2,Greenwood/Washington,Eastside Transit Corridor,1444,55,80,2.5,17.2,yes
+6354019010,1228 S 14TH ST,Residential,Single,9326,0,1952,929077,5202,2,Greenwood/Washington,Eastside Transit Corridor,2082,55,80,2.5,17.1,yes
+6352002040,721 ALBEE ST,Residential,Single,9238,1,1955,24969,61109,2,Greenwood/Washington,Eastside Transit Corridor,1953,55,80,2.5,17.0,yes
+6352023062,1024 CAROB WAY,Residential,Five or more apartments,9248,6,1984,198669,870131,2,Greenwood/Washington,Eastside Transit Corridor,1962,55,80,2.5,17.0,yes
+6353010017,810 S TAYLOR AVE,Residential,Single,9255,1,1938,44027,47338,2,Greenwood/Washington,Eastside Transit Corridor,1490,55,80,2.5,17.0,yes
+6352023063,1026 CAROB WAY,Residential,Two Units,9218,2,1957,392280,272755,2,Greenwood/Washington,Eastside Transit Corridor,1970,55,80,2.5,16.9,yes
+6352010038,724 S 10TH ST,Residential,Single,9158,1,1958,33476,209105,2,Greenwood/Washington,Eastside Transit Corridor,2254,55,80,2.5,16.8,yes
+6352022026,833 S 10TH ST,Residential,Single,7336,1,1955,465445,210532,2,Greenwood/Washington,Eastside Transit Corridor,1276,65,100,3.0,16.8,yes
+6352026049,925 S 4TH ST,Residential,Single,9083,1,1958,245302,101098,2,Greenwood/Washington,Eastside Transit Corridor,2463,55,80,2.5,16.7,yes
+6352021014,849 S SPRUCE ST,Residential,Single,7215,1,1948,29478,80296,2,Greenwood/Washington,Eastside Transit Corridor,1302,65,100,3.0,16.6,yes
+6352017001,856 S 5TH ST,Residential,Single,8972,1,1948,52991,65716,2,Greenwood/Washington,Eastside Transit Corridor,2277,55,80,2.5,16.5,yes
+6352017030,857 S 4TH ST,Residential,Single,8972,1,1950,273734,193764,2,Greenwood/Washington,Eastside Transit Corridor,2411,55,80,2.5,16.5,yes
+6352018016,801 S 5TH ST,Residential,Single,8972,1,1948,27979,48235,2,Greenwood/Washington,Eastside Transit Corridor,2472,55,80,2.5,16.5,yes
+6352019001,856 S MONTEBELLO BLVD,Residential,Single,8996,1,1948,32972,36473,2,Greenwood/Washington,Eastside Transit Corridor,1655,55,80,2.5,16.5,yes
+6352020001,856 S SPRUCE ST,Residential,Single,8963,1,1948,241082,100946,2,Greenwood/Washington,Eastside Transit Corridor,1371,55,80,2.5,16.5,yes
+6352020015,800 S SPRUCE ST,Residential,Single,8972,1,1948,32972,35469,2,Greenwood/Washington,Eastside Transit Corridor,1903,55,80,2.5,16.5,yes
+6352021001,801 S SPRUCE ST,Residential,Single,8971,1,1948,231563,394672,2,Greenwood/Washington,Eastside Transit Corridor,1798,55,80,2.5,16.5,yes
+6352021015,853 S SPRUCE ST,Residential,Single,7197,1,1948,251207,138157,2,Greenwood/Washington,Eastside Transit Corridor,1265,65,100,3.0,16.5,yes
+6352013029,752 S 6TH ST,Residential,Single,8945,1,1953,271169,87558,2,Greenwood/Washington,Eastside Transit Corridor,2453,55,80,2.5,16.4,yes
+6352017015,800 S 5TH ST,Residential,Single,8943,1,1948,175881,127912,2,Greenwood/Washington,Eastside Transit Corridor,2632,55,80,2.5,16.4,yes
+6352018001,856 S 6TH ST,Residential,Single,8938,1,1948,398237,227563,2,Greenwood/Washington,Eastside Transit Corridor,1960,55,80,2.5,16.4,yes
+6352018015,800 S 6TH ST,Residential,Single,8942,1,1948,200396,235917,2,Greenwood/Washington,Eastside Transit Corridor,2364,55,80,2.5,16.4,yes
+6352018030,857 S 5TH ST,Residential,Single,8953,1,1948,219466,96218,2,Greenwood/Washington,Eastside Transit Corridor,2090,55,80,2.5,16.4,yes
+6352019016,801 S 6TH ST,Residential,Single,8940,1,1948,614495,153920,2,Greenwood/Washington,Eastside Transit Corridor,2216,55,80,2.5,16.4,yes
+6352020016,801 S MONTEBELLO BLVD,Residential,Single,8923,1,1948,496834,386427,2,Greenwood/Washington,Eastside Transit Corridor,1987,55,80,2.5,16.4,yes
+6352020030,857 S MONTEBELLO BLVD,Residential,Single,8942,1,1948,430188,155784,2,Greenwood/Washington,Eastside Transit Corridor,1485,55,80,2.5,16.4,yes
+6352019031,800 S MONTEBELLO BLVD,Residential,Single,8854,1,1948,344835,219062,2,Greenwood/Washington,Eastside Transit Corridor,2117,55,80,2.5,16.3,yes
+6352019032,857 S 6TH ST,Residential,Single,8879,1,1948,24927,65489,2,Greenwood/Washington,Eastside Transit Corridor,1779,55,80,2.5,16.3,yes
+6352022036,852 S GREENWOOD AVE,Residential,Four Units (Any Combination),7013,4,1980,779987,530604,2,Greenwood/Washington,Eastside Transit Corridor,1035,65,100,3.0,16.1,yes
+6352022030,924 JACMAR DR,Residential,Single,6983,1,1979,140551,146648,2,Greenwood/Washington,Eastside Transit Corridor,1133,65,100,3.0,16.0,yes
+6352013015,757 S 5TH ST,Residential,Single,8663,1,1950,32474,48727,2,Greenwood/Washington,Eastside Transit Corridor,2552,55,80,2.5,15.9,yes
+6353009004,1132 BEACH ST,Residential,Single,8648,1,1952,112677,114375,2,Greenwood/Washington,Eastside Transit Corridor,1704,55,80,2.5,15.9,yes
+6352022027,912 JACMAR DR,Residential,Single,6846,1,1979,663200,336800,2,Greenwood/Washington,Eastside Transit Corridor,1200,65,100,3.0,15.7,yes
+6352006051,832 TOLA ST,Residential,Single,6782,1,1954,746232,192066,2,Greenwood/Washington,Eastside Transit Corridor,956,65,100,3.0,15.6,yes
+6354003001,1201 S MONTEBELLO BLVD,Residential,Four Units (Any Combination),8445,4,1975,276325,376811,2,Greenwood/Washington,Eastside Transit Corridor,2095,55,80,2.5,15.5,yes
+6352006068,833 TOLA ST,Residential,Single,6711,1,1954,18769,55979,2,Greenwood/Washington,Eastside Transit Corridor,1025,65,100,3.0,15.4,yes
+6352022033,936 JACMAR DR,Residential,Single,6712,1,1979,71028,166526,2,Greenwood/Washington,Eastside Transit Corridor,978,65,100,3.0,15.4,yes
+6353011028,1233 BEACH ST,Residential,Single,8252,1,1939,575852,143962,2,Greenwood/Washington,Eastside Transit Corridor,1563,55,80,2.5,15.2,yes
+6352027900,,Government,Government Parcel,6557,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,552,65,100,3.0,15.1,no (public or institutional use)
+6352021022,800 S 10TH ST,Residential,Single,8174,1,1952,144258,91939,2,Greenwood/Washington,Eastside Transit Corridor,1739,55,80,2.5,15.0,yes
+6352022028,916 JACMAR DR,Residential,Single,6512,1,1979,202151,137048,2,Greenwood/Washington,Eastside Transit Corridor,1167,65,100,3.0,14.9,yes
+6352022029,920 JACMAR DR,Residential,Single,6480,1,1979,232653,254179,2,Greenwood/Washington,Eastside Transit Corridor,1139,65,100,3.0,14.9,yes
+6353008009,709 S GREENWOOD AVE,Residential,Single,8093,1,1952,393462,185497,2,Greenwood/Washington,Eastside Transit Corridor,2347,55,80,2.5,14.9,yes
+6353010016,1215 BEACH ST,Residential,Single,8104,1,1948,34469,37727,2,Greenwood/Washington,Eastside Transit Corridor,1561,55,80,2.5,14.9,yes
+6353010018,1209 BEACH ST,Residential,Single,8094,1,1911,33977,15223,2,Greenwood/Washington,Eastside Transit Corridor,1550,55,80,2.5,14.9,yes
+6354019019,,Industrial,Industrial,8079,0,,171768,0,2,Greenwood/Washington,Eastside Transit Corridor,1907,55,80,2.5,14.8,yes
+6352012005,716 S MONTEBELLO BLVD,Residential,Single,8051,1,1950,316103,107144,2,Greenwood/Washington,Eastside Transit Corridor,2610,55,80,2.5,14.8,yes
+6352012006,720 S MONTEBELLO BLVD,Residential,Single,8070,1,1950,300557,222988,2,Greenwood/Washington,Eastside Transit Corridor,2563,55,80,2.5,14.8,yes
+6352012007,724 S MONTEBELLO BLVD,Residential,Single,8070,1,1950,32972,66966,2,Greenwood/Washington,Eastside Transit Corridor,2516,55,80,2.5,14.8,yes
+6352012008,728 S MONTEBELLO BLVD,Residential,Single,8051,1,1950,174285,218544,2,Greenwood/Washington,Eastside Transit Corridor,2470,55,80,2.5,14.8,yes
+6352012015,725 S 6TH ST,Residential,Single,8070,1,1950,175128,71034,2,Greenwood/Washington,Eastside Transit Corridor,2600,55,80,2.5,14.8,yes
+6352012022,729 S 6TH ST,Residential,Single,8057,1,1952,645360,145343,2,Greenwood/Washington,Eastside Transit Corridor,2555,55,80,2.5,14.8,yes
+6352012014,752 S MONTEBELLO BLVD,Residential,Single,8015,1,1950,32972,30474,2,Greenwood/Washington,Eastside Transit Corridor,2216,55,80,2.5,14.7,yes
+6352012028,753 S 6TH ST,Residential,Single,7999,3,1952,428886,549695,2,Greenwood/Washington,Eastside Transit Corridor,2304,55,80,2.5,14.7,yes
+6352022035,856 S GREENWOOD AVE,Residential,Single,6409,1,1958,553101,168519,2,Greenwood/Washington,Eastside Transit Corridor,988,65,100,3.0,14.7,yes
+6352002036,737 ALBEE ST,Residential,Single,7803,1,1955,204869,183196,2,Greenwood/Washington,Eastside Transit Corridor,1786,55,80,2.5,14.3,yes
+6352010011,721 S SPRUCE ST,Residential,Single,7761,1,1950,572839,223065,2,Greenwood/Washington,Eastside Transit Corridor,2351,55,80,2.5,14.3,yes
+6352010012,725 S SPRUCE ST,Residential,Single,7760,1,1950,349491,217526,2,Greenwood/Washington,Eastside Transit Corridor,2301,55,80,2.5,14.3,yes
+6352010013,729 S SPRUCE ST,Residential,Single,7807,1,1949,32972,30213,2,Greenwood/Washington,Eastside Transit Corridor,2250,55,80,2.5,14.3,yes
+6352010014,733 S SPRUCE ST,Residential,Single,7768,1,1949,230384,123699,2,Greenwood/Washington,Eastside Transit Corridor,2201,55,80,2.5,14.3,yes
+6352010015,737 S SPRUCE ST,Residential,Single,7767,1,1949,295543,119196,2,Greenwood/Washington,Eastside Transit Corridor,2151,55,80,2.5,14.3,yes
+6352010016,741 S SPRUCE ST,Residential,Single,7799,1,1949,334489,190208,2,Greenwood/Washington,Eastside Transit Corridor,2102,55,80,2.5,14.3,yes
+6352010017,745 S SPRUCE ST,Residential,Single,7767,1,1949,231288,199870,2,Greenwood/Washington,Eastside Transit Corridor,2053,55,80,2.5,14.3,yes
+6352010018,749 S SPRUCE ST,Residential,Single,7767,1,1949,137352,121678,2,Greenwood/Washington,Eastside Transit Corridor,2004,55,80,2.5,14.3,yes
+6352010019,753 S SPRUCE ST,Residential,Single,7799,1,1949,714000,132600,2,Greenwood/Washington,Eastside Transit Corridor,1955,55,80,2.5,14.3,yes
+6352010020,757 S SPRUCE ST,Residential,Single,7801,1,1949,233851,111191,2,Greenwood/Washington,Eastside Transit Corridor,1906,55,80,2.5,14.3,yes
+6352011001,756 S SPRUCE ST,Residential,Single,7810,1,1950,191189,471296,2,Greenwood/Washington,Eastside Transit Corridor,2012,55,80,2.5,14.3,yes
+6352011002,752 S SPRUCE ST,Residential,Single,7770,1,1950,153814,94012,2,Greenwood/Washington,Eastside Transit Corridor,2053,55,80,2.5,14.3,yes
+6352011003,748 S SPRUCE ST,Residential,Single,7774,1,1950,266833,164742,2,Greenwood/Washington,Eastside Transit Corridor,2099,55,80,2.5,14.3,yes
+6352011004,744 S SPRUCE ST,Residential,Single,7766,1,1950,500685,125163,2,Greenwood/Washington,Eastside Transit Corridor,2146,55,80,2.5,14.3,yes
+6352011005,740 S SPRUCE ST,Residential,Single,7784,1,1950,251337,166018,2,Greenwood/Washington,Eastside Transit Corridor,2193,55,80,2.5,14.3,yes
+6352011006,736 S SPRUCE ST,Residential,Single,7765,1,1950,307824,135449,2,Greenwood/Washington,Eastside Transit Corridor,2240,55,80,2.5,14.3,yes
+6352011007,732 S SPRUCE ST,Residential,Single,7763,1,1950,258790,151174,2,Greenwood/Washington,Eastside Transit Corridor,2288,55,80,2.5,14.3,yes
+6352011008,728 S SPRUCE ST,Residential,Single,7793,1,1950,32972,188948,2,Greenwood/Washington,Eastside Transit Corridor,2336,55,80,2.5,14.3,yes
+6352011009,724 S SPRUCE ST,Residential,Single,7761,1,1950,342264,135821,2,Greenwood/Washington,Eastside Transit Corridor,2384,55,80,2.5,14.3,yes
+6352011010,720 S SPRUCE ST,Residential,Single,7790,1,1950,499392,124848,2,Greenwood/Washington,Eastside Transit Corridor,2433,55,80,2.5,14.3,yes
+6352011016,721 S MONTEBELLO BLVD,Residential,Single,7769,1,1949,253319,75042,2,Greenwood/Washington,Eastside Transit Corridor,2499,55,80,2.5,14.3,yes
+6352011017,725 S MONTEBELLO BLVD,Residential,Single,7783,1,1950,158137,107632,2,Greenwood/Washington,Eastside Transit Corridor,2452,55,80,2.5,14.3,yes
+6352011018,729 S MONTEBELLO BLVD,Residential,Single,7771,1,1950,491362,229466,2,Greenwood/Washington,Eastside Transit Corridor,2405,55,80,2.5,14.3,yes
+6352011019,733 S MONTEBELLO BLVD,Residential,Single,7768,1,1949,332654,162399,2,Greenwood/Washington,Eastside Transit Corridor,2358,55,80,2.5,14.3,yes
+6352011020,737 S MONTEBELLO BLVD,Residential,Single,7800,1,1949,348701,96091,2,Greenwood/Washington,Eastside Transit Corridor,2312,55,80,2.5,14.3,yes
+6352011021,741 S MONTEBELLO BLVD,Residential,Single,7781,1,1949,63276,127478,2,Greenwood/Washington,Eastside Transit Corridor,2266,55,80,2.5,14.3,yes
+6352011022,745 S MONTEBELLO BLVD,Residential,Single,7762,1,1949,507600,197400,2,Greenwood/Washington,Eastside Transit Corridor,2221,55,80,2.5,14.3,yes
+6352011023,749 S MONTEBELLO BLVD,Residential,Single,7794,1,1949,99679,138165,2,Greenwood/Washington,Eastside Transit Corridor,2175,55,80,2.5,14.3,yes
+6352011024,753 S MONTEBELLO BLVD,Residential,Single,7761,1,1949,335914,165179,2,Greenwood/Washington,Eastside Transit Corridor,2131,55,80,2.5,14.3,yes
+6352011025,800 BEACH ST,Residential,Single,7811,1,1949,293762,123092,2,Greenwood/Washington,Eastside Transit Corridor,2086,55,80,2.5,14.3,yes
+6352012009,732 S MONTEBELLO BLVD,Residential,Single,7794,1,1950,197137,69548,2,Greenwood/Washington,Eastside Transit Corridor,2426,55,80,2.5,14.3,yes
+6352012010,736 S MONTEBELLO BLVD,Residential,Single,7780,1,1950,604888,350198,2,Greenwood/Washington,Eastside Transit Corridor,2382,55,80,2.5,14.3,yes
+6352012011,740 S MONTEBELLO BLVD,Residential,Single,7767,1,1950,32972,109785,2,Greenwood/Washington,Eastside Transit Corridor,2339,55,80,2.5,14.3,yes
+6352012012,744 S MONTEBELLO BLVD,Residential,Single,7799,1,1950,32972,33586,2,Greenwood/Washington,Eastside Transit Corridor,2296,55,80,2.5,14.3,yes
+6352012013,748 S MONTEBELLO BLVD,Residential,Single,7768,1,1950,322565,131654,2,Greenwood/Washington,Eastside Transit Corridor,2253,55,80,2.5,14.3,yes
+6352012023,733 S 6TH ST,Residential,Single,7800,1,1952,301445,188401,2,Greenwood/Washington,Eastside Transit Corridor,2512,55,80,2.5,14.3,yes
+6352012024,737 S 6TH ST,Residential,Single,7781,1,1952,108542,89271,2,Greenwood/Washington,Eastside Transit Corridor,2470,55,80,2.5,14.3,yes
+6352012025,741 S 6TH ST,Residential,Single,7761,1,1952,181656,98813,2,Greenwood/Washington,Eastside Transit Corridor,2428,55,80,2.5,14.3,yes
+6352012026,745 S 6TH ST,Residential,Single,7793,1,1952,530604,175311,2,Greenwood/Washington,Eastside Transit Corridor,2387,55,80,2.5,14.3,yes
+6352012027,749 S 6TH ST,Residential,Single,7782,1,1952,212438,87936,2,Greenwood/Washington,Eastside Transit Corridor,2346,55,80,2.5,14.3,yes
+6354003013,1224 S SPRUCE ST,Residential,Five or more apartments,7656,6,1959,125915,361548,2,Greenwood/Washington,Eastside Transit Corridor,2179,55,80,2.5,14.1,yes
+6352021018,816 S 10TH ST,Residential,Single,7651,1,1952,149501,106989,2,Greenwood/Washington,Eastside Transit Corridor,1548,55,80,2.5,14.1,yes
+6352022010,801 S 10TH ST,Residential,Single,7663,1,1952,263318,184322,2,Greenwood/Washington,Eastside Transit Corridor,1669,55,80,2.5,14.1,yes
+6352022015,821 S 10TH ST,Residential,Single,7694,1,1952,707400,142600,2,Greenwood/Washington,Eastside Transit Corridor,1417,55,80,2.5,14.1,yes
+6352004058,1101 MAXWELL ST,Residential,Two Units,6077,3,1960,357529,223027,2,Greenwood/Washington,Eastside Transit Corridor,1309,65,100,3.0,14.0,yes
+6354003011,1216 S SPRUCE ST,Residential,Two Units,7622,2,1955,245174,349372,2,Greenwood/Washington,Eastside Transit Corridor,2087,55,80,2.5,14.0,yes
+6354003012,1220 S SPRUCE ST,Residential,Four Units (Any Combination),7628,4,1965,658332,461464,2,Greenwood/Washington,Eastside Transit Corridor,2133,55,80,2.5,14.0,yes
+6352021017,820 S 10TH ST,Residential,Single,7646,1,1952,249009,99999,2,Greenwood/Washington,Eastside Transit Corridor,1501,55,80,2.5,14.0,yes
+6352021019,812 S 10TH ST,Residential,Single,7648,1,1952,158294,131907,2,Greenwood/Washington,Eastside Transit Corridor,1595,55,80,2.5,14.0,yes
+6352021020,808 S 10TH ST,Residential,Single,7650,1,1952,568711,148938,2,Greenwood/Washington,Eastside Transit Corridor,1643,55,80,2.5,14.0,yes
+6352021021,804 S 10TH ST,Residential,Single,7646,1,1952,171287,144496,2,Greenwood/Washington,Eastside Transit Corridor,1690,55,80,2.5,14.0,yes
+6352022017,822 S GREENWOOD AVE,Residential,Five or more apartments,7606,6,1952,419925,214559,2,Greenwood/Washington,Eastside Transit Corridor,1372,55,80,2.5,14.0,yes
+6352004057,1100 S SPRUCE ST,Residential,Two Units,6038,2,1960,569419,189797,2,Greenwood/Washington,Eastside Transit Corridor,1242,65,100,3.0,13.9,yes
+6352021023,832 S 10TH ST,Residential,Single,7547,1,1955,161653,122953,2,Greenwood/Washington,Eastside Transit Corridor,1369,55,80,2.5,13.9,yes
+6352022032,932 JACMAR DR,Residential,Single,6067,1,1979,241666,182910,2,Greenwood/Washington,Eastside Transit Corridor,1043,65,100,3.0,13.9,yes
+6352002061,704 DATE ST,Residential,Two Units,7516,2,1947,27976,26467,2,Greenwood/Washington,Eastside Transit Corridor,2315,55,80,2.5,13.8,yes
+6352005045,1138 S GREENWOOD AVE,Residential,Single,7504,1,1954,395961,98988,2,Greenwood/Washington,Eastside Transit Corridor,1336,55,80,2.5,13.8,yes
+6352010009,905 W HUGHES AVE,Residential,Two Units,7468,2,1951,95076,88729,2,Greenwood/Washington,Eastside Transit Corridor,2401,55,80,2.5,13.7,yes
+6352010010,901 W HUGHES AVE,Residential,Single,7454,1,1949,279909,96579,2,Greenwood/Washington,Eastside Transit Corridor,2428,55,80,2.5,13.7,yes
+6352022002,812 S GREENWOOD AVE,Residential,Two Units,7442,2,1956,84808,133091,2,Greenwood/Washington,Eastside Transit Corridor,1529,55,80,2.5,13.7,yes
+6352022014,817 S 10TH ST,Residential,Single,7454,1,1952,480246,139500,2,Greenwood/Washington,Eastside Transit Corridor,1468,55,80,2.5,13.7,yes
+6352028038,928 S MONTEBELLO BLVD,Residential,Single,7459,1,1968,84658,79056,2,Greenwood/Washington,Eastside Transit Corridor,1470,55,80,2.5,13.7,yes
+6353008007,701 S GREENWOOD AVE,Residential,Four Units (Any Combination),7436,4,1955,160074,240126,2,Greenwood/Washington,Eastside Transit Corridor,2457,55,80,2.5,13.7,yes
+6353008013,741 S GREENWOOD AVE,Residential,Single,7440,1,1955,32474,52229,2,Greenwood/Washington,Eastside Transit Corridor,1946,55,80,2.5,13.7,yes
+6352003047,1157 S MONTEBELLO BLVD,Residential,Two Units,7417,2,1944,248617,150674,2,Greenwood/Washington,Eastside Transit Corridor,1949,55,80,2.5,13.6,yes
+6352003048,1161 S MONTEBELLO BLVD,Residential,Single,7388,1,1908,282937,109405,2,Greenwood/Washington,Eastside Transit Corridor,1993,55,80,2.5,13.6,yes
+6352005052,1101 S SPRUCE ST,Residential,Four Units (Any Combination),5943,4,1962,153082,270353,2,Greenwood/Washington,Eastside Transit Corridor,1126,65,100,3.0,13.6,yes
+6354018006,1131 DATE ST,Industrial,Parking Lots (Industrial Use Properties),7394,0,1990,115391,13581,2,Greenwood/Washington,Eastside Transit Corridor,1697,55,80,2.5,13.6,yes
+6352022011,805 S 10TH ST,Residential,Single,7422,1,1952,236134,59028,2,Greenwood/Washington,Eastside Transit Corridor,1618,55,80,2.5,13.6,yes
+6352022012,809 S 10TH ST,Residential,Single,7410,1,1952,257484,228596,2,Greenwood/Washington,Eastside Transit Corridor,1568,55,80,2.5,13.6,yes
+6352022013,813 S 10TH ST,Residential,Single,7390,1,1952,168989,171825,2,Greenwood/Washington,Eastside Transit Corridor,1518,55,80,2.5,13.6,yes
+6352022016,820 S GREENWOOD AVE,Residential,Three Units (Any Combination),7400,3,1955,441315,275820,2,Greenwood/Washington,Eastside Transit Corridor,1426,55,80,2.5,13.6,yes
+6352002022,1106 S MONTEBELLO BLVD,Residential,Single,7377,1,1955,574113,143263,2,Greenwood/Washington,Eastside Transit Corridor,1674,55,80,2.5,13.5,yes
+6352002034,736 ALBEE ST,Residential,Single,7360,1,1955,241533,179231,2,Greenwood/Washington,Eastside Transit Corridor,1953,55,80,2.5,13.5,yes
+6352003049,812 DATE ST,Residential,Single,7346,1,1952,408524,102129,2,Greenwood/Washington,Eastside Transit Corridor,1912,55,80,2.5,13.5,yes
+6352004037,816 DATE ST,Residential,Single,7350,1,1952,79650,159070,2,Greenwood/Washington,Eastside Transit Corridor,1877,55,80,2.5,13.5,yes
+6352022018,816 S GREENWOOD AVE,Residential,Three Units (Any Combination),7337,3,1956,77576,127153,2,Greenwood/Washington,Eastside Transit Corridor,1478,55,80,2.5,13.5,yes
+6352003037,1111 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),7315,3,1950,726240,390660,2,Greenwood/Washington,Eastside Transit Corridor,1566,55,80,2.5,13.4,yes
+6354019003,1233 DATE ST,Industrial,Industrial,7306,0,,249565,0,2,Greenwood/Washington,Eastside Transit Corridor,1773,55,80,2.5,13.4,yes
+6354019004,1229 DATE ST,Industrial,Industrial,7275,0,,249565,0,2,Greenwood/Washington,Eastside Transit Corridor,1761,55,80,2.5,13.4,yes
+6354019005,1225 DATE ST,Industrial,Industrial,7305,0,,249565,0,2,Greenwood/Washington,Eastside Transit Corridor,1749,55,80,2.5,13.4,yes
+6353011030,809 S TAYLOR AVE,Residential,Single,7299,1,1945,43793,62412,2,Greenwood/Washington,Eastside Transit Corridor,1533,55,80,2.5,13.4,yes
+6352005058,1140 1/4 S GREENWOOD AVE,Residential,Single,7237,1,1961,232583,148276,2,Greenwood/Washington,Eastside Transit Corridor,1391,55,80,2.5,13.3,yes
+6352006054,820 TOLA ST,Residential,Single,5772,1,2007,319332,606917,2,Greenwood/Washington,Eastside Transit Corridor,1106,65,100,3.0,13.3,yes
+6352006055,816 TOLA ST,Residential,Single,5779,1,1954,321546,168796,2,Greenwood/Washington,Eastside Transit Corridor,1156,65,100,3.0,13.3,yes
+6352006056,812 TOLA ST,Residential,Single,5783,1,1954,270827,198054,2,Greenwood/Washington,Eastside Transit Corridor,1207,65,100,3.0,13.3,yes
+6352006057,808 TOLA ST,Residential,Single,5783,1,1954,439883,129027,2,Greenwood/Washington,Eastside Transit Corridor,1258,65,100,3.0,13.3,yes
+6352006058,804 TOLA ST,Residential,Single,5784,1,1954,459296,114823,2,Greenwood/Washington,Eastside Transit Corridor,1310,65,100,3.0,13.3,yes
+6352006064,817 TOLA ST,Residential,Single,5789,1,1954,167255,147323,2,Greenwood/Washington,Eastside Transit Corridor,1226,65,100,3.0,13.3,yes
+6352006065,821 TOLA ST,Residential,Single,5777,1,1954,526534,132600,2,Greenwood/Washington,Eastside Transit Corridor,1179,65,100,3.0,13.3,yes
+6352006071,824 FRANKEL AVE,Residential,Single,5777,1,1954,250114,168048,2,Greenwood/Washington,Eastside Transit Corridor,1190,65,100,3.0,13.3,yes
+6352006072,820 FRANKEL AVE,Residential,Single,5789,1,1954,507356,163045,2,Greenwood/Washington,Eastside Transit Corridor,1235,65,100,3.0,13.3,yes
+6354002035,1200 S MONTEBELLO BLVD,Residential,Single,7253,1,1949,184425,92206,2,Greenwood/Washington,Eastside Transit Corridor,2204,55,80,2.5,13.3,yes
+6354003002,1205 S MONTEBELLO BLVD,Residential,Two Units,7229,2,1923,62680,76867,2,Greenwood/Washington,Eastside Transit Corridor,2154,55,80,2.5,13.3,yes
+6352017003,848 S 5TH ST,Residential,Single,7232,1,1948,565729,190379,2,Greenwood/Washington,Eastside Transit Corridor,2322,55,80,2.5,13.3,yes
+6352017012,812 S 5TH ST,Residential,Single,7219,1,1948,250749,107979,2,Greenwood/Washington,Eastside Transit Corridor,2545,55,80,2.5,13.3,yes
+6352017023,829 S 4TH ST,Residential,Single,7216,1,1950,451781,206369,2,Greenwood/Washington,Eastside Transit Corridor,2564,55,80,2.5,13.3,yes
+6352017025,837 S 4TH ST,Residential,Single,7220,2,1949,152820,390720,2,Greenwood/Washington,Eastside Transit Corridor,2517,55,80,2.5,13.3,yes
+6352017029,853 S 4TH ST,Residential,Single,7219,1,1949,409966,76517,2,Greenwood/Washington,Eastside Transit Corridor,2434,55,80,2.5,13.3,yes
+6352018005,840 S 6TH ST,Residential,Single,7216,1,1948,220582,113750,2,Greenwood/Washington,Eastside Transit Corridor,2063,55,80,2.5,13.3,yes
+6352018009,824 S 6TH ST,Residential,Single,7219,1,1948,412314,195771,2,Greenwood/Washington,Eastside Transit Corridor,2174,55,80,2.5,13.3,yes
+6352018020,817 S 5TH ST,Residential,Single,7219,1,1948,210953,95738,2,Greenwood/Washington,Eastside Transit Corridor,2349,55,80,2.5,13.3,yes
+6352018028,849 S 5TH ST,Residential,Single,7220,1,1948,46387,79150,2,Greenwood/Washington,Eastside Transit Corridor,2139,55,80,2.5,13.3,yes
+6352019006,836 S MONTEBELLO BLVD,Residential,Single,7220,1,1948,186736,142470,2,Greenwood/Washington,Eastside Transit Corridor,1806,55,80,2.5,13.3,yes
+6352019013,808 S MONTEBELLO BLVD,Residential,Single,7220,1,1948,51494,63735,2,Greenwood/Washington,Eastside Transit Corridor,2044,55,80,2.5,13.3,yes
+6352019018,809 S 6TH ST,Residential,Single,7215,1,1948,446539,127947,2,Greenwood/Washington,Eastside Transit Corridor,2146,55,80,2.5,13.3,yes
+6352019020,817 S 6TH ST,Residential,Single,7219,1,1948,292957,140910,2,Greenwood/Washington,Eastside Transit Corridor,2078,55,80,2.5,13.3,yes
+6352019027,845 S 6TH ST,Residential,Single,7220,1,1948,326843,142036,2,Greenwood/Washington,Eastside Transit Corridor,1864,55,80,2.5,13.3,yes
+6352020004,844 S SPRUCE ST,Residential,Single,7221,1,1948,262528,155632,2,Greenwood/Washington,Eastside Transit Corridor,1479,55,80,2.5,13.3,yes
+6352020005,840 S SPRUCE ST,Residential,Single,7215,2,1948,446126,353314,2,Greenwood/Washington,Eastside Transit Corridor,1514,55,80,2.5,13.3,yes
+6352020010,820 S SPRUCE ST,Residential,Single,7220,1,1948,161693,94806,2,Greenwood/Washington,Eastside Transit Corridor,1702,55,80,2.5,13.3,yes
+6352021004,813 S SPRUCE ST,Residential,Single,7215,1,1948,249951,325731,2,Greenwood/Washington,Eastside Transit Corridor,1667,55,80,2.5,13.3,yes
+6352021007,825 S SPRUCE ST,Residential,Single,7216,1,1948,628353,160764,2,Greenwood/Washington,Eastside Transit Corridor,1541,55,80,2.5,13.3,yes
+6352021011,837 S SPRUCE ST,Residential,Single,7225,1,1948,556614,238251,2,Greenwood/Washington,Eastside Transit Corridor,1419,55,80,2.5,13.3,yes
+6352021024,828 S 10TH ST,Residential,Single,7215,1,1955,26973,50979,2,Greenwood/Washington,Eastside Transit Corridor,1414,55,80,2.5,13.3,yes
+6353011002,808 S MAPLE AVE,Residential,Single,7218,1,1949,265075,192666,2,Greenwood/Washington,Eastside Transit Corridor,1831,55,80,2.5,13.3,yes
+6353011003,812 S MAPLE AVE,Residential,Single,7218,1,1967,245678,182213,2,Greenwood/Washington,Eastside Transit Corridor,1789,55,80,2.5,13.3,yes
+6353011004,816 S MAPLE AVE,Residential,Single,7217,1,1949,355438,93827,2,Greenwood/Washington,Eastside Transit Corridor,1748,55,80,2.5,13.3,yes
+6353011019,812 S PARK AVE,Residential,Single,7216,1,1949,162400,57050,2,Greenwood/Washington,Eastside Transit Corridor,1623,55,80,2.5,13.3,yes
+6353011021,820 S PARK AVE,Residential,Single,7216,1,1949,152753,106175,2,Greenwood/Washington,Eastside Transit Corridor,1532,55,80,2.5,13.3,yes
+6352006063,813 TOLA ST,Residential,Single,5771,1,1954,221367,269903,2,Greenwood/Washington,Eastside Transit Corridor,1274,65,100,3.0,13.2,yes
+6352006069,832 FRANKEL AVE,Residential,Single,5770,1,1954,627777,173330,2,Greenwood/Washington,Eastside Transit Corridor,1103,65,100,3.0,13.2,yes
+6352006070,828 FRANKEL AVE,Residential,Single,5759,1,1954,318283,212994,2,Greenwood/Washington,Eastside Transit Corridor,1146,65,100,3.0,13.2,yes
+6352006073,816 FRANKEL AVE,Residential,Single,5772,1,1954,18478,41739,2,Greenwood/Washington,Eastside Transit Corridor,1280,65,100,3.0,13.2,yes
+6352013013,749 S 5TH ST,Residential,Single,7201,1,1950,386508,241367,2,Greenwood/Washington,Eastside Transit Corridor,2627,55,80,2.5,13.2,yes
+6352013014,753 S 5TH ST,Residential,Single,7214,1,1949,464232,122188,2,Greenwood/Washington,Eastside Transit Corridor,2592,55,80,2.5,13.2,yes
+6352013025,736 S 6TH ST,Residential,Single,7203,1,1952,234878,128511,2,Greenwood/Washington,Eastside Transit Corridor,2613,55,80,2.5,13.2,yes
+6352013026,740 S 6TH ST,Residential,Single,7213,1,1952,29478,70857,2,Greenwood/Washington,Eastside Transit Corridor,2576,55,80,2.5,13.2,yes
+6352013027,744 S 6TH ST,Residential,Single,7200,1,1952,98556,123817,2,Greenwood/Washington,Eastside Transit Corridor,2540,55,80,2.5,13.2,yes
+6352017002,852 S 5TH ST,Residential,Single,7207,2,1948,354750,263086,2,Greenwood/Washington,Eastside Transit Corridor,2301,55,80,2.5,13.2,yes
+6352017004,844 S 5TH ST,Residential,Single,7161,1,1948,247060,142305,2,Greenwood/Washington,Eastside Transit Corridor,2344,55,80,2.5,13.2,yes
+6352017005,840 S 5TH ST,Residential,Single,7173,1,1948,412584,138687,2,Greenwood/Washington,Eastside Transit Corridor,2366,55,80,2.5,13.2,yes
+6352017006,836 S 5TH ST,Residential,Single,7213,1,1948,456953,154254,2,Greenwood/Washington,Eastside Transit Corridor,2389,55,80,2.5,13.2,yes
+6352017007,832 S 5TH ST,Residential,Single,7210,1,1948,591013,147748,2,Greenwood/Washington,Eastside Transit Corridor,2413,55,80,2.5,13.2,yes
+6352017008,828 S 5TH ST,Residential,Single,7213,1,1948,24969,55938,2,Greenwood/Washington,Eastside Transit Corridor,2438,55,80,2.5,13.2,yes
+6352017009,824 S 5TH ST,Residential,Single,7201,1,1948,209534,123243,2,Greenwood/Washington,Eastside Transit Corridor,2464,55,80,2.5,13.2,yes
+6352017010,820 S 5TH ST,Residential,Single,7187,1,1948,346308,229847,2,Greenwood/Washington,Eastside Transit Corridor,2490,55,80,2.5,13.2,yes
+6352017011,816 S 5TH ST,Residential,Single,7174,1,1948,24969,30213,2,Greenwood/Washington,Eastside Transit Corridor,2517,55,80,2.5,13.2,yes
+6352017013,808 S 5TH ST,Residential,Single,7200,1,1948,196212,88630,2,Greenwood/Washington,Eastside Transit Corridor,2573,55,80,2.5,13.2,yes
+6352017014,804 S 5TH ST,Residential,Single,7213,1,1948,24969,114848,2,Greenwood/Washington,Eastside Transit Corridor,2602,55,80,2.5,13.2,yes
+6352017020,817 S 4TH ST,Residential,Single,7201,1,1949,512734,128177,2,Greenwood/Washington,Eastside Transit Corridor,2639,55,80,2.5,13.2,yes
+6352017021,821 S 4TH ST,Residential,Single,7182,1,1950,378330,204587,2,Greenwood/Washington,Eastside Transit Corridor,2613,55,80,2.5,13.2,yes
+6352017022,825 S 4TH ST,Residential,Single,7198,1,1950,464053,116011,2,Greenwood/Washington,Eastside Transit Corridor,2588,55,80,2.5,13.2,yes
+6352017024,833 S 4TH ST,Residential,Single,7199,1,1950,250193,86450,2,Greenwood/Washington,Eastside Transit Corridor,2540,55,80,2.5,13.2,yes
+6352017026,841 S 4TH ST,Residential,Single,7201,1,1949,24969,34729,2,Greenwood/Washington,Eastside Transit Corridor,2495,55,80,2.5,13.2,yes
+6352017027,845 S 4TH ST,Residential,Single,7180,1,1949,24969,35469,2,Greenwood/Washington,Eastside Transit Corridor,2474,55,80,2.5,13.2,yes
+6352017028,849 S 4TH ST,Residential,Single,7186,1,1950,414325,166911,2,Greenwood/Washington,Eastside Transit Corridor,2454,55,80,2.5,13.2,yes
+6352018003,848 S 6TH ST,Residential,Single,7214,1,1948,441631,172235,2,Greenwood/Washington,Eastside Transit Corridor,2012,55,80,2.5,13.2,yes
+6352018004,844 S 6TH ST,Residential,Single,7193,1,1948,294090,113083,2,Greenwood/Washington,Eastside Transit Corridor,2037,55,80,2.5,13.2,yes
+6352018006,836 S 6TH ST,Residential,Single,7200,1,1948,24969,72188,2,Greenwood/Washington,Eastside Transit Corridor,2089,55,80,2.5,13.2,yes
+6352018007,832 S 6TH ST,Residential,Single,7187,1,1948,612000,190740,2,Greenwood/Washington,Eastside Transit Corridor,2117,55,80,2.5,13.2,yes
+6352018008,828 S 6TH ST,Residential,Single,7173,1,1948,163950,105143,2,Greenwood/Washington,Eastside Transit Corridor,2145,55,80,2.5,13.2,yes
+6352018010,820 S 6TH ST,Residential,Single,7200,1,1948,181767,92326,2,Greenwood/Washington,Eastside Transit Corridor,2204,55,80,2.5,13.2,yes
+6352018011,816 S 6TH ST,Residential,Single,7213,1,1948,215548,146932,2,Greenwood/Washington,Eastside Transit Corridor,2234,55,80,2.5,13.2,yes
+6352018012,812 S 6TH ST,Residential,Single,7200,1,1948,24969,46668,2,Greenwood/Washington,Eastside Transit Corridor,2266,55,80,2.5,13.2,yes
+6352018013,808 S 6TH ST,Residential,Single,7174,1,1948,278963,122959,2,Greenwood/Washington,Eastside Transit Corridor,2298,55,80,2.5,13.2,yes
+6352018014,804 S 6TH ST,Residential,Single,7191,1,1948,29381,58562,2,Greenwood/Washington,Eastside Transit Corridor,2330,55,80,2.5,13.2,yes
+6352018017,805 S 5TH ST,Residential,Single,7200,1,1948,99348,169453,2,Greenwood/Washington,Eastside Transit Corridor,2440,55,80,2.5,13.2,yes
+6352018018,809 S 5TH ST,Residential,Single,7186,1,1948,181328,279507,2,Greenwood/Washington,Eastside Transit Corridor,2410,55,80,2.5,13.2,yes
+6352018019,813 S 5TH ST,Residential,Single,7173,1,1948,477139,188761,2,Greenwood/Washington,Eastside Transit Corridor,2379,55,80,2.5,13.2,yes
+6352018021,821 S 5TH ST,Residential,Single,7201,1,1948,432819,108203,2,Greenwood/Washington,Eastside Transit Corridor,2320,55,80,2.5,13.2,yes
+6352018022,825 S 5TH ST,Residential,Single,7213,1,1948,202652,322276,2,Greenwood/Washington,Eastside Transit Corridor,2292,55,80,2.5,13.2,yes
+6352018023,829 S 5TH ST,Residential,Single,7200,1,1948,286264,76270,2,Greenwood/Washington,Eastside Transit Corridor,2264,55,80,2.5,13.2,yes
+6352018024,833 S 5TH ST,Residential,Single,7193,1,1948,136261,138831,2,Greenwood/Washington,Eastside Transit Corridor,2238,55,80,2.5,13.2,yes
+6352018025,837 S 5TH ST,Residential,Single,7192,1,1948,439975,146113,2,Greenwood/Washington,Eastside Transit Corridor,2212,55,80,2.5,13.2,yes
+6352018026,841 S 5TH ST,Residential,Single,7206,1,1948,151455,131907,2,Greenwood/Washington,Eastside Transit Corridor,2187,55,80,2.5,13.2,yes
+6352018027,845 S 5TH ST,Residential,Single,7200,1,1948,38378,160490,2,Greenwood/Washington,Eastside Transit Corridor,2162,55,80,2.5,13.2,yes
+6352019002,852 S MONTEBELLO BLVD,Residential,Single,7207,1,1948,469674,220373,2,Greenwood/Washington,Eastside Transit Corridor,1689,55,80,2.5,13.2,yes
+6352019003,848 S MONTEBELLO BLVD,Residential,Single,7169,1,1948,163287,135712,2,Greenwood/Washington,Eastside Transit Corridor,1717,55,80,2.5,13.2,yes
+6352019004,844 S MONTEBELLO BLVD,Residential,Single,7214,1,1948,29478,28723,2,Greenwood/Washington,Eastside Transit Corridor,1745,55,80,2.5,13.2,yes
+6352019005,840 S MONTEBELLO BLVD,Residential,Single,7200,1,1948,454879,113719,2,Greenwood/Washington,Eastside Transit Corridor,1775,55,80,2.5,13.2,yes
+6352019007,832 S MONTEBELLO BLVD,Residential,Single,7200,1,1948,524102,151926,2,Greenwood/Washington,Eastside Transit Corridor,1838,55,80,2.5,13.2,yes
+6352019008,828 S MONTEBELLO BLVD,Residential,Single,7199,1,1948,557560,139378,2,Greenwood/Washington,Eastside Transit Corridor,1871,55,80,2.5,13.2,yes
+6352019009,824 S MONTEBELLO BLVD,Residential,Single,7192,1,1948,312784,78189,2,Greenwood/Washington,Eastside Transit Corridor,1904,55,80,2.5,13.2,yes
+6352019010,820 S MONTEBELLO BLVD,Residential,Single,7193,1,1948,224776,251629,2,Greenwood/Washington,Eastside Transit Corridor,1938,55,80,2.5,13.2,yes
+6352019011,816 S MONTEBELLO BLVD,Residential,Single,7200,1,1948,343365,177626,2,Greenwood/Washington,Eastside Transit Corridor,1972,55,80,2.5,13.2,yes
+6352019012,812 S MONTEBELLO BLVD,Residential,Single,7200,1,1948,375883,191622,2,Greenwood/Washington,Eastside Transit Corridor,2008,55,80,2.5,13.2,yes
+6352019014,804 S MONTEBELLO BLVD,Residential,Single,7200,1,1948,162745,102780,2,Greenwood/Washington,Eastside Transit Corridor,2080,55,80,2.5,13.2,yes
+6352019017,805 S 6TH ST,Residential,Single,7200,1,1948,603475,232672,2,Greenwood/Washington,Eastside Transit Corridor,2180,55,80,2.5,13.2,yes
+6352019019,813 S 6TH ST,Residential,Single,7200,1,1948,553121,138550,2,Greenwood/Washington,Eastside Transit Corridor,2111,55,80,2.5,13.2,yes
+6352019021,821 S 6TH ST,Residential,Single,7200,1,1948,187343,125138,2,Greenwood/Washington,Eastside Transit Corridor,2045,55,80,2.5,13.2,yes
+6352019022,825 S 6TH ST,Residential,Single,7182,1,1948,452840,150048,2,Greenwood/Washington,Eastside Transit Corridor,2013,55,80,2.5,13.2,yes
+6352019023,829 S 6TH ST,Residential,Single,7200,1,1948,24969,102531,2,Greenwood/Washington,Eastside Transit Corridor,1981,55,80,2.5,13.2,yes
+6352019024,833 S 6TH ST,Residential,Single,7200,1,1948,176126,169168,2,Greenwood/Washington,Eastside Transit Corridor,1951,55,80,2.5,13.2,yes
+6352019025,837 S 6TH ST,Residential,Single,7214,1,1948,397132,109996,2,Greenwood/Washington,Eastside Transit Corridor,1921,55,80,2.5,13.2,yes
+6352019026,841 S 6TH ST,Residential,Single,7200,1,1948,24969,31725,2,Greenwood/Washington,Eastside Transit Corridor,1892,55,80,2.5,13.2,yes
+6352019028,849 S 6TH ST,Residential,Single,7174,1,1948,24969,46335,2,Greenwood/Washington,Eastside Transit Corridor,1837,55,80,2.5,13.2,yes
+6352019029,853 S 6TH ST,Residential,Single,7190,1,1948,514361,266495,2,Greenwood/Washington,Eastside Transit Corridor,1811,55,80,2.5,13.2,yes
+6352020002,852 S SPRUCE ST,Residential,Single,7213,1,1948,553694,274362,2,Greenwood/Washington,Eastside Transit Corridor,1411,55,80,2.5,13.2,yes
+6352020003,848 S SPRUCE ST,Residential,Single,7203,1,1948,274385,112956,2,Greenwood/Washington,Eastside Transit Corridor,1445,55,80,2.5,13.2,yes
+6352020006,836 S SPRUCE ST,Residential,Two Units,7165,2,1948,334538,369346,2,Greenwood/Washington,Eastside Transit Corridor,1550,55,80,2.5,13.2,yes
+6352020007,832 S SPRUCE ST,Residential,Single,7199,1,1948,29476,83861,2,Greenwood/Washington,Eastside Transit Corridor,1587,55,80,2.5,13.2,yes
+6352020008,828 S SPRUCE ST,Residential,Single,7214,1,1948,174946,99383,2,Greenwood/Washington,Eastside Transit Corridor,1624,55,80,2.5,13.2,yes
+6352020009,824 S SPRUCE ST,Residential,Single,7200,1,1948,427768,206282,2,Greenwood/Washington,Eastside Transit Corridor,1663,55,80,2.5,13.2,yes
+6352020011,816 S SPRUCE ST,Residential,Single,7200,1,1948,234107,117584,2,Greenwood/Washington,Eastside Transit Corridor,1741,55,80,2.5,13.2,yes
+6352020012,812 S SPRUCE ST,Residential,Single,7187,2,1948,210041,213909,2,Greenwood/Washington,Eastside Transit Corridor,1781,55,80,2.5,13.2,yes
+6352020013,808 S SPRUCE ST,Residential,Single,7173,1,1948,252902,92318,2,Greenwood/Washington,Eastside Transit Corridor,1822,55,80,2.5,13.2,yes
+6352020014,804 S SPRUCE ST,Residential,Single,7200,1,1948,151896,166292,2,Greenwood/Washington,Eastside Transit Corridor,1862,55,80,2.5,13.2,yes
+6352020017,805 S MONTEBELLO BLVD,Residential,Single,7213,1,1948,29478,31973,2,Greenwood/Washington,Eastside Transit Corridor,1948,55,80,2.5,13.2,yes
+6352020018,809 S MONTEBELLO BLVD,Residential,Single,7200,1,1948,563607,205767,2,Greenwood/Washington,Eastside Transit Corridor,1909,55,80,2.5,13.2,yes
+6352020019,813 S MONTEBELLO BLVD,Residential,Single,7192,1,1948,261607,228409,2,Greenwood/Washington,Eastside Transit Corridor,1871,55,80,2.5,13.2,yes
+6352020020,817 S MONTEBELLO BLVD,Residential,Single,7173,1,1948,214662,130886,2,Greenwood/Washington,Eastside Transit Corridor,1832,55,80,2.5,13.2,yes
+6352020021,821 S MONTEBELLO BLVD,Residential,Single,7214,1,1948,284237,162341,2,Greenwood/Washington,Eastside Transit Corridor,1795,55,80,2.5,13.2,yes
+6352020022,825 S MONTEBELLO BLVD,Residential,Single,7200,1,1948,222025,126312,2,Greenwood/Washington,Eastside Transit Corridor,1758,55,80,2.5,13.2,yes
+6352020023,829 S MONTEBELLO BLVD,Residential,Single,7201,1,1948,29476,31227,2,Greenwood/Washington,Eastside Transit Corridor,1722,55,80,2.5,13.2,yes
+6352020024,833 S MONTEBELLO BLVD,Residential,Single,7212,1,1948,29478,28976,2,Greenwood/Washington,Eastside Transit Corridor,1687,55,80,2.5,13.2,yes
+6352020025,837 S MONTEBELLO BLVD,Residential,Single,7175,1,1948,258613,130749,2,Greenwood/Washington,Eastside Transit Corridor,1652,55,80,2.5,13.2,yes
+6352020026,841 S MONTEBELLO BLVD,Residential,Single,7197,1,1948,433824,123250,2,Greenwood/Washington,Eastside Transit Corridor,1619,55,80,2.5,13.2,yes
+6352020027,845 S MONTEBELLO BLVD,Residential,Single,7173,1,1948,29476,33474,2,Greenwood/Washington,Eastside Transit Corridor,1586,55,80,2.5,13.2,yes
+6352020028,849 S MONTEBELLO BLVD,Residential,Single,7213,1,1948,146510,77730,2,Greenwood/Washington,Eastside Transit Corridor,1553,55,80,2.5,13.2,yes
+6352020029,853 S MONTEBELLO BLVD,Residential,Single,7201,1,1948,170169,257852,2,Greenwood/Washington,Eastside Transit Corridor,1522,55,80,2.5,13.2,yes
+6352021002,805 S SPRUCE ST,Residential,Single,7187,1,1948,223002,70809,2,Greenwood/Washington,Eastside Transit Corridor,1754,55,80,2.5,13.2,yes
+6352021003,809 S SPRUCE ST,Residential,Single,7209,1,1948,207902,163992,2,Greenwood/Washington,Eastside Transit Corridor,1711,55,80,2.5,13.2,yes
+6352021005,817 S SPRUCE ST,Residential,Single,7201,1,1948,285919,154456,2,Greenwood/Washington,Eastside Transit Corridor,1625,55,80,2.5,13.2,yes
+6352021006,821 S SPRUCE ST,Residential,Single,7210,1,1948,37906,61472,2,Greenwood/Washington,Eastside Transit Corridor,1582,55,80,2.5,13.2,yes
+6352021010,833 S SPRUCE ST,Residential,Single,7167,1,1948,29478,40924,2,Greenwood/Washington,Eastside Transit Corridor,1459,55,80,2.5,13.2,yes
+6352021012,841 S SPRUCE ST,Residential,Single,7205,1,1948,130818,74257,2,Greenwood/Washington,Eastside Transit Corridor,1379,55,80,2.5,13.2,yes
+6352021013,845 S SPRUCE ST,Residential,Single,7200,1,1948,275446,158437,2,Greenwood/Washington,Eastside Transit Corridor,1340,55,80,2.5,13.2,yes
+6352021025,824 S 10TH ST,Residential,Single,7192,1,1955,210041,113905,2,Greenwood/Washington,Eastside Transit Corridor,1457,55,80,2.5,13.2,yes
+6352021026,829 S SPRUCE ST,Residential,Single,7197,1,1948,355168,281214,2,Greenwood/Washington,Eastside Transit Corridor,1499,55,80,2.5,13.2,yes
+6353011001,804 S MAPLE AVE,Residential,Single,7192,1,1949,39386,38250,2,Greenwood/Washington,Eastside Transit Corridor,1873,55,80,2.5,13.2,yes
+6353011005,820 S MAPLE AVE,Residential,Single,7188,1,1949,209616,45065,2,Greenwood/Washington,Eastside Transit Corridor,1707,55,80,2.5,13.2,yes
+6353011006,824 S MAPLE AVE,Residential,Single,7198,1,1949,279882,116007,2,Greenwood/Washington,Eastside Transit Corridor,1666,55,80,2.5,13.2,yes
+6353011011,825 S PARK AVE,Residential,Single,7205,1,1949,416168,178372,2,Greenwood/Washington,Eastside Transit Corridor,1585,55,80,2.5,13.2,yes
+6353011012,821 S PARK AVE,Residential,Single,7177,1,1949,28976,32722,2,Greenwood/Washington,Eastside Transit Corridor,1628,55,80,2.5,13.2,yes
+6353011013,817 S PARK AVE,Residential,Single,7207,1,1949,245210,75069,2,Greenwood/Washington,Eastside Transit Corridor,1671,55,80,2.5,13.2,yes
+6353011014,813 S PARK AVE,Residential,Single,7203,1,1949,28976,22217,2,Greenwood/Washington,Eastside Transit Corridor,1714,55,80,2.5,13.2,yes
+6353011015,809 S PARK AVE,Residential,Single,7202,1,1949,249425,159797,2,Greenwood/Washington,Eastside Transit Corridor,1758,55,80,2.5,13.2,yes
+6353011017,804 S PARK AVE,Residential,Single,7214,1,1949,152753,140595,2,Greenwood/Washington,Eastside Transit Corridor,1716,55,80,2.5,13.2,yes
+6353011018,808 S PARK AVE,Residential,Single,7169,1,1949,169300,113090,2,Greenwood/Washington,Eastside Transit Corridor,1670,55,80,2.5,13.2,yes
+6353011020,816 S PARK AVE,Residential,Single,7199,1,1949,274775,139951,2,Greenwood/Washington,Eastside Transit Corridor,1578,55,80,2.5,13.2,yes
+6353011022,824 S PARK AVE,Residential,Single,7199,1,1949,350400,87595,2,Greenwood/Washington,Eastside Transit Corridor,1487,55,80,2.5,13.2,yes
+6352002053,1104 S MONTEBELLO BLVD,Residential,Single,7141,1,1907,220269,84706,2,Greenwood/Washington,Eastside Transit Corridor,1658,55,80,2.5,13.1,yes
+6352005050,1109 S SPRUCE ST,Residential,Four Units (Any Combination),5698,4,1963,500000,400000,2,Greenwood/Washington,Eastside Transit Corridor,1218,65,100,3.0,13.1,yes
+6352006053,824 TOLA ST,Residential,Single,5724,1,1954,544293,203857,2,Greenwood/Washington,Eastside Transit Corridor,1055,65,100,3.0,13.1,yes
+6352006066,825 TOLA ST,Residential,Single,5692,1,1954,67608,93268,2,Greenwood/Washington,Eastside Transit Corridor,1135,65,100,3.0,13.1,yes
+6352025066,123 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",7126,0,1966,276486,461434,2,Greenwood/Washington,Eastside Transit Corridor,2584,55,80,2.5,13.1,yes
+6352029009,940 CAROB WAY,Residential,Five or more apartments,7143,5,1956,294024,359362,2,Greenwood/Washington,Eastside Transit Corridor,1952,55,80,2.5,13.1,yes
+6352018002,852 S 6TH ST,Residential,Single,7147,1,1948,456138,188158,2,Greenwood/Washington,Eastside Transit Corridor,1988,55,80,2.5,13.1,yes
+6352028015,912 S MONTEBELLO BLVD,Residential,Single,7138,1,1920,260305,164388,2,Greenwood/Washington,Eastside Transit Corridor,1563,55,80,2.5,13.1,yes
+6353011016,805 S PARK AVE,Residential,Single,7158,1,1949,413050,138222,2,Greenwood/Washington,Eastside Transit Corridor,1802,55,80,2.5,13.1,yes
+6352005051,1105 S SPRUCE ST,Residential,Four Units (Any Combination),5684,4,1963,74938,249138,2,Greenwood/Washington,Eastside Transit Corridor,1173,65,100,3.0,13.0,yes
+6352018029,853 S 5TH ST,Residential,Single,7065,1,1948,176126,88516,2,Greenwood/Washington,Eastside Transit Corridor,2117,55,80,2.5,13.0,yes
+6352004056,1104 S SPRUCE ST,Residential,Two Units,5639,2,1960,345571,353377,2,Greenwood/Washington,Eastside Transit Corridor,1279,65,100,3.0,12.9,yes
+6354003003,1209 S MONTEBELLO BLVD,Residential,Four Units (Any Combination),7020,4,1977,135907,294216,2,Greenwood/Washington,Eastside Transit Corridor,2205,55,80,2.5,12.9,yes
+6354003007,1200 S SPRUCE ST,Residential,Two Units,7007,2,1955,600000,195000,2,Greenwood/Washington,Eastside Transit Corridor,1913,55,80,2.5,12.9,yes
+6352022024,825 S 10TH ST,Residential,Single,7018,1,1955,26972,46725,2,Greenwood/Washington,Eastside Transit Corridor,1370,55,80,2.5,12.9,yes
+6352022025,829 S 10TH ST,Residential,Single,7001,1,1955,26972,50979,2,Greenwood/Washington,Eastside Transit Corridor,1324,55,80,2.5,12.9,yes
+6352028021,900 S MONTEBELLO BLVD,Residential,Two Units,7015,2,1956,493245,214706,2,Greenwood/Washington,Eastside Transit Corridor,1593,55,80,2.5,12.9,yes
+6352028028,901 CAROB WAY,Residential,Five or more apartments,7033,6,1961,362548,507570,2,Greenwood/Washington,Eastside Transit Corridor,1939,55,80,2.5,12.9,yes
+6353011007,828 S MAPLE AVE,Residential,Single,7016,1,1949,240966,60236,2,Greenwood/Washington,Eastside Transit Corridor,1627,55,80,2.5,12.9,yes
+6353011010,829 S PARK AVE,Residential,Single,6997,1,1949,174163,46859,2,Greenwood/Washington,Eastside Transit Corridor,1544,55,80,2.5,12.9,yes
+6353011023,828 S PARK AVE,Residential,Single,7011,1,1949,260013,72064,2,Greenwood/Washington,Eastside Transit Corridor,1443,55,80,2.5,12.9,yes
+6354004030,920 W OAKWOOD ST,Residential,Two Units,6947,2,1960,276857,182198,2,Greenwood/Washington,Eastside Transit Corridor,2451,55,80,2.5,12.8,yes
+6354004036,1256 S GREENWOOD AVE,Residential,Single,6971,1,1953,26230,39735,2,Greenwood/Washington,Eastside Transit Corridor,2433,55,80,2.5,12.8,yes
+6353011008,832 S MAPLE AVE,Residential,Single,6967,1,1949,34600,35074,2,Greenwood/Washington,Eastside Transit Corridor,1589,55,80,2.5,12.8,yes
+6353011009,833 S PARK AVE,Residential,Single,6984,1,1949,28976,40431,2,Greenwood/Washington,Eastside Transit Corridor,1504,55,80,2.5,12.8,yes
+6353011024,832 S PARK AVE,Residential,Single,6961,1,1949,290959,106027,2,Greenwood/Washington,Eastside Transit Corridor,1400,55,80,2.5,12.8,yes
+6352026048,921 S 4TH ST,Residential,Single,6891,1,1956,329636,219754,2,Greenwood/Washington,Eastside Transit Corridor,2473,55,80,2.5,12.7,yes
+6354002034,1204 S MONTEBELLO BLVD,Residential,Single,6913,1,1979,196690,123510,2,Greenwood/Washington,Eastside Transit Corridor,2251,55,80,2.5,12.7,yes
+6354018003,1115 DATE ST,Residential,Single,6905,1,1906,235779,61783,2,Greenwood/Washington,Eastside Transit Corridor,1696,55,80,2.5,12.7,yes
+6354018004,1117 DATE ST,Residential,Single,6918,1,1943,165740,60259,2,Greenwood/Washington,Eastside Transit Corridor,1695,55,80,2.5,12.7,yes
+6352002060,700 DATE ST,Residential,Two Units,6807,2,1956,23965,40227,2,Greenwood/Washington,Eastside Transit Corridor,2353,55,80,2.5,12.5,yes
+6352002041,717 ALBEE ST,Residential,Single,6739,1,1955,312518,180919,2,Greenwood/Washington,Eastside Transit Corridor,2034,55,80,2.5,12.4,yes
+6353008008,705 S GREENWOOD AVE,Residential,Single,6764,1,1955,30973,48981,2,Greenwood/Washington,Eastside Transit Corridor,2407,55,80,2.5,12.4,yes
+6353008011,733 S GREENWOOD AVE,Residential,Single,6752,1,1955,319107,154520,2,Greenwood/Washington,Eastside Transit Corridor,2051,55,80,2.5,12.4,yes
+6353008012,737 S GREENWOOD AVE,Residential,Single,6755,1,1957,400121,209073,2,Greenwood/Washington,Eastside Transit Corridor,2001,55,80,2.5,12.4,yes
+6352026055,400 WASHINGTON BLVD,Commercial,Store Combination,6673,1,1957,457404,555257,2,Greenwood/Washington,Eastside Transit Corridor,2523,55,80,2.5,12.3,yes
+6352006052,828 TOLA ST,Residential,Single,5334,1,1954,434874,134034,2,Greenwood/Washington,Eastside Transit Corridor,1005,65,100,3.0,12.2,yes
+6352010006,,Residential,Single,6628,0,,19969,0,2,Greenwood/Washington,Eastside Transit Corridor,2209,55,80,2.5,12.2,yes
+6352006067,829 TOLA ST,Residential,Single,5276,1,1954,355438,325579,2,Greenwood/Washington,Eastside Transit Corridor,1088,65,100,3.0,12.1,yes
+6353009011,1101 CINKEL ST,Residential,Single,6568,1,1956,254426,189874,2,Greenwood/Washington,Eastside Transit Corridor,1809,55,80,2.5,12.1,yes
+6352028001,601 JACMAR DR,Residential,Single,6512,1,1950,545544,136385,2,Greenwood/Washington,Eastside Transit Corridor,1799,55,80,2.5,12.0,yes
+6352028016,613 JACMAR DR,Residential,Five or more apartments,6547,6,1960,31452,160780,2,Greenwood/Washington,Eastside Transit Corridor,1661,55,80,2.5,12.0,yes
+6352028036,521 JACMAR DR,Residential,Single,6514,1,1930,47935,71918,2,Greenwood/Washington,Eastside Transit Corridor,1892,55,80,2.5,12.0,yes
+6353008001,653 S GREENWOOD AVE,Residential,Single,6527,1,1955,152270,115137,2,Greenwood/Washington,Eastside Transit Corridor,2613,55,80,2.5,12.0,yes
+6352002039,725 ALBEE ST,Residential,Single,6460,1,1955,153430,106750,2,Greenwood/Washington,Eastside Transit Corridor,1899,55,80,2.5,11.9,yes
+6352003036,1105 S MONTEBELLO BLVD,Residential,Single,6482,1,1955,24470,35469,2,Greenwood/Washington,Eastside Transit Corridor,1535,55,80,2.5,11.9,yes
+6352003044,1137 S MONTEBELLO BLVD,Residential,Four Units (Any Combination),6507,4,1981,183788,275762,2,Greenwood/Washington,Eastside Transit Corridor,1823,55,80,2.5,11.9,yes
+6354002032,721 DATE ST,Residential,Single,6466,1,1979,26240,166317,2,Greenwood/Washington,Eastside Transit Corridor,2320,55,80,2.5,11.9,yes
+6354002033,725 DATE ST,Residential,Single,6469,1,1979,275361,138263,2,Greenwood/Washington,Eastside Transit Corridor,2283,55,80,2.5,11.9,yes
+6354003030,1225 S MONTEBELLO BLVD,Residential,Single,6467,1,1944,541216,121231,2,Greenwood/Washington,Eastside Transit Corridor,2335,55,80,2.5,11.9,yes
+6352016049,852 S 4TH ST,Residential,Single,6494,1,1965,266615,135203,2,Greenwood/Washington,Eastside Transit Corridor,2637,55,80,2.5,11.9,yes
+6352028022,609 JACMAR DR,Residential,Five or more apartments,6506,5,1963,728280,390150,2,Greenwood/Washington,Eastside Transit Corridor,1707,55,80,2.5,11.9,yes
+6352028023,605 JACMAR DR,Residential,Five or more apartments,6496,5,1960,341981,328821,2,Greenwood/Washington,Eastside Transit Corridor,1753,55,80,2.5,11.9,yes
+6352028035,525 JACMAR DR,Residential,Four Units (Any Combination),6506,4,1977,390787,505449,2,Greenwood/Washington,Eastside Transit Corridor,1846,55,80,2.5,11.9,yes
+6353008006,652 CARMELITA PL,Residential,Single,6480,1,1955,24470,42724,2,Greenwood/Washington,Eastside Transit Corridor,2608,55,80,2.5,11.9,yes
+6353009012,1105 CINKEL ST,Residential,Single,6496,1,1956,45919,101541,2,Greenwood/Washington,Eastside Transit Corridor,1802,55,80,2.5,11.9,yes
+6353009013,1109 CINKEL ST,Residential,Single,6472,1,1956,150814,164977,2,Greenwood/Washington,Eastside Transit Corridor,1797,55,80,2.5,11.9,yes
+6352026065,936 S 5TH ST,Residential,Five or more apartments,6408,5,1956,147716,265903,2,Greenwood/Washington,Eastside Transit Corridor,2341,55,80,2.5,11.8,yes
+6352029014,937 S 5TH ST,Residential,Five or more apartments,6443,5,1956,251207,477294,2,Greenwood/Washington,Eastside Transit Corridor,2182,55,80,2.5,11.8,yes
+6352010024,717 S 10TH ST,Residential,Single,6418,1,1958,34469,62236,2,Greenwood/Washington,Eastside Transit Corridor,2338,55,80,2.5,11.8,yes
+6352016045,316 JACMAR DR,Residential,Single,6408,1,1965,159468,194355,2,Greenwood/Washington,Eastside Transit Corridor,2608,55,80,2.5,11.8,yes
+6352010065,1020 W MARIPOSA LN,Residential,Single,6352,1,1979,401880,189761,2,Greenwood/Washington,Eastside Transit Corridor,2017,55,80,2.5,11.7,yes
+6352010066,1021 W MARIPOSA LN,Residential,Single,6348,1,1979,215533,141662,2,Greenwood/Washington,Eastside Transit Corridor,1855,55,80,2.5,11.7,yes
+6352010067,1020 BEACH ST,Residential,Single,6397,1,1979,540071,344268,2,Greenwood/Washington,Eastside Transit Corridor,1748,55,80,2.5,11.7,yes
+6352003054,1136 MAXWELL ST,Residential,Single,6286,1,1940,257279,64346,2,Greenwood/Washington,Eastside Transit Corridor,1696,55,80,2.5,11.5,yes
+6352009020,883 W CARMELITA AVE,Residential,Single,6182,1,1960,325892,211424,2,Greenwood/Washington,Eastside Transit Corridor,2535,55,80,2.5,11.4,yes
+6352011015,801 W HUGHES AVE,Residential,Single,6197,1,1950,222848,102678,2,Greenwood/Washington,Eastside Transit Corridor,2587,55,80,2.5,11.4,yes
+6352005041,1140 1/2 S GREENWOOD AVE,Residential,Single,6131,1,1951,479400,142800,2,Greenwood/Washington,Eastside Transit Corridor,1447,55,80,2.5,11.3,yes
+6352009005,816 W HUGHES AVE,Residential,Single,6120,1,1949,325712,146244,2,Greenwood/Washington,Eastside Transit Corridor,2622,55,80,2.5,11.2,yes
+6352009006,820 W HUGHES AVE,Residential,Single,6100,1,1949,32474,34135,2,Greenwood/Washington,Eastside Transit Corridor,2599,55,80,2.5,11.2,yes
+6352009007,900 W HUGHES AVE,Residential,Single,6098,1,1949,213506,106673,2,Greenwood/Washington,Eastside Transit Corridor,2576,55,80,2.5,11.2,yes
+6352009008,904 W HUGHES AVE,Residential,Single,6118,1,1949,275146,105791,2,Greenwood/Washington,Eastside Transit Corridor,2555,55,80,2.5,11.2,yes
+6353009027,701 CARMELITA PL,Residential,Single,6082,1,1956,536928,230112,2,Greenwood/Washington,Eastside Transit Corridor,2456,55,80,2.5,11.2,yes
+6353009028,705 CARMELITA PL,Residential,Single,6113,1,1956,237365,106006,2,Greenwood/Washington,Eastside Transit Corridor,2405,55,80,2.5,11.2,yes
+6353009030,713 CARMELITA PL,Residential,Single,6109,1,1956,228218,157503,2,Greenwood/Washington,Eastside Transit Corridor,2303,55,80,2.5,11.2,yes
+6353009031,717 CARMELITA PL,Residential,Single,6096,1,1956,280080,163794,2,Greenwood/Washington,Eastside Transit Corridor,2252,55,80,2.5,11.2,yes
+6353009032,721 CARMELITA PL,Residential,Single,6082,1,1956,530604,230281,2,Greenwood/Washington,Eastside Transit Corridor,2201,55,80,2.5,11.2,yes
+6353009033,725 CARMELITA PL,Residential,Single,6072,1,1956,467303,182128,2,Greenwood/Washington,Eastside Transit Corridor,2150,55,80,2.5,11.2,yes
+6353009034,729 CARMELITA PL,Residential,Single,6105,1,1956,236113,173848,2,Greenwood/Washington,Eastside Transit Corridor,2099,55,80,2.5,11.2,yes
+6353009035,733 CARMELITA PL,Residential,Single,6077,1,1956,189897,127816,2,Greenwood/Washington,Eastside Transit Corridor,2048,55,80,2.5,11.2,yes
+6353009037,741 CARMELITA PL,Residential,Single,6095,1,1956,533000,228000,2,Greenwood/Washington,Eastside Transit Corridor,1946,55,80,2.5,11.2,yes
+6353009038,745 CARMELITA PL,Residential,Single,6120,1,1956,210949,58754,2,Greenwood/Washington,Eastside Transit Corridor,1894,55,80,2.5,11.2,yes
+6353010003,1107 BEACH ST,Residential,Single,6122,1,1953,175596,77935,2,Greenwood/Washington,Eastside Transit Corridor,1553,55,80,2.5,11.2,yes
+6352004033,1152 S SPRUCE ST,Residential,Three Units (Any Combination),6052,3,1944,142464,211014,2,Greenwood/Washington,Eastside Transit Corridor,1762,55,80,2.5,11.1,yes
+6354004001,1201 S SPRUCE ST,Residential,Single,6035,1,1949,357408,89346,2,Greenwood/Washington,Eastside Transit Corridor,1831,55,80,2.5,11.1,yes
+6353009029,709 CARMELITA PL,Residential,Single,6032,1,1956,360869,210566,2,Greenwood/Washington,Eastside Transit Corridor,2354,55,80,2.5,11.1,yes
+6353009036,737 CARMELITA PL,Residential,Single,6069,1,1956,469408,172009,2,Greenwood/Washington,Eastside Transit Corridor,1997,55,80,2.5,11.1,yes
+6353010001,1101 BEACH ST,Residential,Four Units (Any Combination),6019,4,1961,31477,100257,2,Greenwood/Washington,Eastside Transit Corridor,1566,55,80,2.5,11.1,yes
+6353007013,653 CARMELITA PL,Residential,Single,5985,1,1955,399121,215980,2,Greenwood/Washington,Eastside Transit Corridor,2607,55,80,2.5,11.0,yes
+6353007015,661 CARMELITA PL,Residential,Single,5988,1,1955,252786,168522,2,Greenwood/Washington,Eastside Transit Corridor,2507,55,80,2.5,11.0,yes
+6353008002,657 S GREENWOOD AVE,Residential,Single,6011,1,1955,275490,96076,2,Greenwood/Washington,Eastside Transit Corridor,2563,55,80,2.5,11.0,yes
+6353008003,661 S GREENWOOD AVE,Residential,Single,6003,1,1955,143518,125411,2,Greenwood/Washington,Eastside Transit Corridor,2513,55,80,2.5,11.0,yes
+6353008004,660 CARMELITA PL,Residential,Single,5967,1,1955,550742,172398,2,Greenwood/Washington,Eastside Transit Corridor,2507,55,80,2.5,11.0,yes
+6353008005,656 CARMELITA PL,Residential,Single,5975,1,1955,70770,136718,2,Greenwood/Washington,Eastside Transit Corridor,2557,55,80,2.5,11.0,yes
+6353009008,1108 BEACH ST,Residential,Single,5978,1,1957,29971,57483,2,Greenwood/Washington,Eastside Transit Corridor,1705,55,80,2.5,11.0,yes
+6353009009,1104 BEACH ST,Residential,Single,5984,1,1957,449213,205035,2,Greenwood/Washington,Eastside Transit Corridor,1710,55,80,2.5,11.0,yes
+6353009010,1100 BEACH ST,Residential,Single,5989,1,1957,288886,129994,2,Greenwood/Washington,Eastside Transit Corridor,1718,55,80,2.5,11.0,yes
+6352002027,1101 CAROB WAY,Residential,Single,5915,1,1955,541216,135304,2,Greenwood/Washington,Eastside Transit Corridor,1969,55,80,2.5,10.9,yes
+6352002031,1117 CAROB WAY,Residential,Single,5908,1,1955,26409,102573,2,Greenwood/Washington,Eastside Transit Corridor,2083,55,80,2.5,10.9,yes
+6352002065,720 DATE ST,Residential,Single,5947,2,1948,148359,150213,2,Greenwood/Washington,Eastside Transit Corridor,2210,55,80,2.5,10.9,yes
+6353018026,1144 S MAPLE AVE,Residential,Single,5923,0,,143539,0,2,Greenwood/Washington,Eastside Transit Corridor,1672,55,80,2.5,10.9,yes
+6354001026,1200 CAROB WAY,Residential,Single,5931,1,1955,317744,190986,2,Greenwood/Washington,Eastside Transit Corridor,2569,55,80,2.5,10.9,yes
+6352011013,809 W HUGHES AVE,Residential,Single,5957,1,1950,246069,139571,2,Greenwood/Washington,Eastside Transit Corridor,2532,55,80,2.5,10.9,yes
+6353007014,657 CARMELITA PL,Residential,Single,5956,1,1955,529002,200668,2,Greenwood/Washington,Eastside Transit Corridor,2557,55,80,2.5,10.9,yes
+6353008014,740 CARMELITA PL,Residential,Single,5926,1,1955,661500,228500,2,Greenwood/Washington,Eastside Transit Corridor,1941,55,80,2.5,10.9,yes
+6352002028,1105 CAROB WAY,Residential,Single,5907,1,1955,197618,223690,2,Greenwood/Washington,Eastside Transit Corridor,1996,55,80,2.5,10.8,yes
+6352002029,1109 CAROB WAY,Residential,Single,5903,1,1955,413514,135436,2,Greenwood/Washington,Eastside Transit Corridor,2024,55,80,2.5,10.8,yes
+6352002030,1113 CAROB WAY,Residential,Single,5883,1,1955,339180,203084,2,Greenwood/Washington,Eastside Transit Corridor,2053,55,80,2.5,10.8,yes
+6352002035,740 ALBEE ST,Residential,Single,5906,1,1955,530604,139017,2,Greenwood/Washington,Eastside Transit Corridor,1848,55,80,2.5,10.8,yes
+6352009030,843 W CARMELITA AVE,Residential,Single,5856,1,1939,130986,105211,2,Greenwood/Washington,Eastside Transit Corridor,2637,55,80,2.5,10.8,yes
+6352011011,817 W HUGHES AVE,Residential,Single,5890,1,1951,159686,85655,2,Greenwood/Washington,Eastside Transit Corridor,2481,55,80,2.5,10.8,yes
+6352011012,813 W HUGHES AVE,Residential,Single,5906,2,1950,446205,290031,2,Greenwood/Washington,Eastside Transit Corridor,2506,55,80,2.5,10.8,yes
+6352011014,805 W HUGHES AVE,Residential,Single,5906,1,1950,56996,126622,2,Greenwood/Washington,Eastside Transit Corridor,2559,55,80,2.5,10.8,yes
+6352004034,832 DATE ST,Residential,Three Units (Any Combination),5830,3,1954,301865,253565,2,Greenwood/Washington,Eastside Transit Corridor,1790,55,80,2.5,10.7,yes
+6352004035,824 DATE ST,Residential,Single,5832,1,1956,191663,148884,2,Greenwood/Washington,Eastside Transit Corridor,1818,55,80,2.5,10.7,yes
+6352004036,820 DATE ST,Residential,Single,5826,1,1953,73260,112066,2,Greenwood/Washington,Eastside Transit Corridor,1847,55,80,2.5,10.7,yes
+6352004043,1136 S SPRUCE ST,Residential,Two Units,5819,2,1956,200964,188401,2,Greenwood/Washington,Eastside Transit Corridor,1577,55,80,2.5,10.7,yes
+6352004054,1137 MAXWELL ST,Residential,Single,5836,1,1966,90796,120407,2,Greenwood/Washington,Eastside Transit Corridor,1635,55,80,2.5,10.7,yes
+6352024042,405 WASHINGTON BLVD,Commercial,"Srvc Shps:Radio, TV, Refrig, Pnt Shp",5832,0,1962,435095,169793,2,Greenwood/Washington,Eastside Transit Corridor,2423,55,80,2.5,10.7,yes
+6352009021,879 W CARMELITA AVE,Residential,Single,5820,1,1949,372181,93043,2,Greenwood/Washington,Eastside Transit Corridor,2542,55,80,2.5,10.7,yes
+6352009022,873 W CARMELITA AVE,Residential,Single,5817,1,1929,496225,124048,2,Greenwood/Washington,Eastside Transit Corridor,2550,55,80,2.5,10.7,yes
+6352009023,871 W CARMELITA AVE,Residential,Single,5817,1,1941,200580,213997,2,Greenwood/Washington,Eastside Transit Corridor,2558,55,80,2.5,10.7,yes
+6352009024,867 W CARMELITA AVE,Residential,Single,5817,1,1941,150754,122828,2,Greenwood/Washington,Eastside Transit Corridor,2567,55,80,2.5,10.7,yes
+6352009025,863 W CARMELITA AVE,Residential,Single,5817,1,1947,174397,111202,2,Greenwood/Washington,Eastside Transit Corridor,2577,55,80,2.5,10.7,yes
+6352009026,859 W CARMELITA AVE,Residential,Single,5806,1,1949,542100,134900,2,Greenwood/Washington,Eastside Transit Corridor,2588,55,80,2.5,10.7,yes
+6352009027,855 W CARMELITA AVE,Residential,Single,5812,1,1952,25971,32474,2,Greenwood/Washington,Eastside Transit Corridor,2599,55,80,2.5,10.7,yes
+6352009028,851 W CARMELITA AVE,Residential,Single,5817,1,1948,50635,103535,2,Greenwood/Washington,Eastside Transit Corridor,2611,55,80,2.5,10.7,yes
+6352009029,847 W CARMELITA AVE,Residential,Single,5849,1,1948,429248,128504,2,Greenwood/Washington,Eastside Transit Corridor,2624,55,80,2.5,10.7,yes
+6352002062,718 DATE ST,Residential,Single,5766,1,1954,164378,141825,2,Greenwood/Washington,Eastside Transit Corridor,2243,55,80,2.5,10.6,yes
+6352006059,800 TOLA ST,Residential,Single,5757,1,1954,556072,139017,2,Greenwood/Washington,Eastside Transit Corridor,1361,55,80,2.5,10.6,yes
+6352006060,801 TOLA ST,Residential,Single,5748,1,1954,269812,131861,2,Greenwood/Washington,Eastside Transit Corridor,1422,55,80,2.5,10.6,yes
+6352006061,805 TOLA ST,Residential,Single,5789,1,1954,462963,156463,2,Greenwood/Washington,Eastside Transit Corridor,1372,55,80,2.5,10.6,yes
+6352006062,809 TOLA ST,Residential,Single,5771,1,1954,18469,42224,2,Greenwood/Washington,Eastside Transit Corridor,1323,55,80,2.5,10.6,yes
+6352006074,812 FRANKEL AVE,Residential,Single,5789,1,1954,390429,132742,2,Greenwood/Washington,Eastside Transit Corridor,1327,55,80,2.5,10.6,yes
+6352006075,808 FRANKEL AVE,Residential,Single,5748,1,1954,18469,54233,2,Greenwood/Washington,Eastside Transit Corridor,1373,55,80,2.5,10.6,yes
+6352006076,804 FRANKEL AVE,Residential,Single,5776,1,1954,197153,128894,2,Greenwood/Washington,Eastside Transit Corridor,1421,55,80,2.5,10.6,yes
+6352010022,909 W HUGHES AVE,Residential,Single,5767,1,1956,81340,386775,2,Greenwood/Washington,Eastside Transit Corridor,2399,55,80,2.5,10.6,yes
+6352005047,1136 S GREENWOOD AVE,Residential,Two Units,5691,2,1981,256397,173284,2,Greenwood/Washington,Eastside Transit Corridor,1360,55,80,2.5,10.5,yes
+6352005048,1135 S SPRUCE ST,Residential,Single,5695,1,1925,508530,127131,2,Greenwood/Washington,Eastside Transit Corridor,1384,55,80,2.5,10.5,yes
+6352005904,,Government,Government Parcel,5741,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,1599,55,80,2.5,10.5,no (public or institutional use)
+6352005905,862 DATE ST,Residential,Single,5732,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,1585,55,80,2.5,10.5,yes
+6352006077,800 FRANKEL AVE,Residential,Single,5732,1,1954,436695,158382,2,Greenwood/Washington,Eastside Transit Corridor,1469,55,80,2.5,10.5,yes
+6352024043,405 WASHINGTON BLVD,Commercial,Parking Lots (Commercial Use Properties),5722,0,1966,419177,10612,2,Greenwood/Washington,Eastside Transit Corridor,2473,55,80,2.5,10.5,yes
+6354003009,1212 S SPRUCE ST,Residential,Single,5724,1,1948,269894,129907,2,Greenwood/Washington,Eastside Transit Corridor,2032,55,80,2.5,10.5,yes
+6352010001,917 W HUGHES AVE,Residential,Single,5743,1,1956,557234,271905,2,Greenwood/Washington,Eastside Transit Corridor,2377,55,80,2.5,10.5,yes
+6352010061,1008 BEACH ST,Residential,Single,5695,1,1979,236689,194254,2,Greenwood/Washington,Eastside Transit Corridor,1784,55,80,2.5,10.5,yes
+6352003055,1101 S MONTEBELLO BLVD,Residential,Single,5650,1,1954,29776,96368,2,Greenwood/Washington,Eastside Transit Corridor,1535,55,80,2.5,10.4,yes
+6354003008,1208 S SPRUCE ST,Residential,Three Units (Any Combination),5689,3,1960,530390,259782,2,Greenwood/Washington,Eastside Transit Corridor,1979,55,80,2.5,10.4,yes
+6354020010,1401 DATE ST,Commercial,Store Combination,5663,1,1939,91468,6528,2,Greenwood/Washington,Eastside Transit Corridor,1818,55,80,2.5,10.4,yes
+6352010039,721 S 10TH ST,Residential,Single,5662,1,1958,31227,95521,2,Greenwood/Washington,Eastside Transit Corridor,2277,55,80,2.5,10.4,yes
+6352010040,725 S 10TH ST,Residential,Single,5673,1,1958,491487,219390,2,Greenwood/Washington,Eastside Transit Corridor,2220,55,80,2.5,10.4,yes
+6352010041,729 S 10TH ST,Residential,Single,5664,1,1958,31227,59981,2,Greenwood/Washington,Eastside Transit Corridor,2163,55,80,2.5,10.4,yes
+6352010059,1016 BEACH ST,Residential,Single,5678,1,1979,269691,318726,2,Greenwood/Washington,Eastside Transit Corridor,1757,55,80,2.5,10.4,yes
+6352010060,1012 BEACH ST,Residential,Single,5673,1,1979,304539,159515,2,Greenwood/Washington,Eastside Transit Corridor,1770,55,80,2.5,10.4,yes
+6352010062,1004 BEACH ST,Residential,Single,5647,1,1979,249230,315968,2,Greenwood/Washington,Eastside Transit Corridor,1800,55,80,2.5,10.4,yes
+6352010063,1000 BEACH ST,Residential,Single,5680,1,1979,239249,192329,2,Greenwood/Washington,Eastside Transit Corridor,1817,55,80,2.5,10.4,yes
+6353009006,1124 BEACH ST,Residential,Single,5648,1,1952,215344,156782,2,Greenwood/Washington,Eastside Transit Corridor,1703,55,80,2.5,10.4,yes
+6353009007,1120 BEACH ST,Residential,Single,5672,1,1947,157137,88696,2,Greenwood/Washington,Eastside Transit Corridor,1703,55,80,2.5,10.4,yes
+6352002033,732 ALBEE ST,Residential,Single,5582,1,1955,22978,45472,2,Greenwood/Washington,Eastside Transit Corridor,1988,55,80,2.5,10.3,yes
+6352003039,1117 S MONTEBELLO BLVD,Residential,Three Units (Any Combination),5591,3,1967,749669,404092,2,Greenwood/Washington,Eastside Transit Corridor,1659,55,80,2.5,10.3,yes
+6352004055,1110 S SPRUCE ST,Residential,Two Units,5617,2,1960,122156,160702,2,Greenwood/Washington,Eastside Transit Corridor,1320,55,80,2.5,10.3,yes
+6352004059,1105 MAXWELL ST,Residential,Two Units,5632,2,1960,158205,218478,2,Greenwood/Washington,Eastside Transit Corridor,1350,55,80,2.5,10.3,yes
+6352004060,1111 MAXWELL ST,Residential,Two Units,5630,2,1960,189390,141156,2,Greenwood/Washington,Eastside Transit Corridor,1389,55,80,2.5,10.3,yes
+6352010047,1016 W MARIPOSA LN,Residential,Single,5600,1,1979,169435,177904,2,Greenwood/Washington,Eastside Transit Corridor,2025,55,80,2.5,10.3,yes
+6352010048,1012 W MARIPOSA LN,Residential,Single,5600,1,1979,170749,111895,2,Greenwood/Washington,Eastside Transit Corridor,2036,55,80,2.5,10.3,yes
+6352010049,1008 W MARIPOSA LN,Residential,Single,5613,1,1979,179811,204408,2,Greenwood/Washington,Eastside Transit Corridor,2049,55,80,2.5,10.3,yes
+6352010051,1000 W MARIPOSA LN,Residential,Single,5607,1,1979,215969,176733,2,Greenwood/Washington,Eastside Transit Corridor,2077,55,80,2.5,10.3,yes
+6352010053,1017 W MARIPOSA LN,Residential,Single,5601,1,1979,233618,148209,2,Greenwood/Washington,Eastside Transit Corridor,1867,55,80,2.5,10.3,yes
+6352010054,1011 W MARIPOSA LN,Residential,Single,5603,1,1979,73853,207489,2,Greenwood/Washington,Eastside Transit Corridor,1880,55,80,2.5,10.3,yes
+6352010055,1009 W MARIPOSA LN,Residential,Single,5600,1,1979,75421,168112,2,Greenwood/Washington,Eastside Transit Corridor,1893,55,80,2.5,10.3,yes
+6353010002,1105 BEACH ST,Residential,Four Units (Any Combination),5582,4,1961,28976,100257,2,Greenwood/Washington,Eastside Transit Corridor,1558,55,80,2.5,10.3,yes
+6352010050,1004 W MARIPOSA LN,Residential,Single,5579,1,1979,487229,202817,2,Greenwood/Washington,Eastside Transit Corridor,2063,55,80,2.5,10.2,yes
+6352010056,1005 W MARIPOSA LN,Residential,Single,5580,1,1979,119409,201175,2,Greenwood/Washington,Eastside Transit Corridor,1908,55,80,2.5,10.2,yes
+6352010057,1001 W MARIPOSA LN,Residential,Single,5581,1,1979,174738,159832,2,Greenwood/Washington,Eastside Transit Corridor,1924,55,80,2.5,10.2,yes
+6354001027,1204 CAROB WAY,Residential,Single,5508,1,1955,322035,156050,2,Greenwood/Washington,Eastside Transit Corridor,2616,55,80,2.5,10.1,yes
+6352010045,714 S GREENWOOD AVE,Residential,Single,5495,1,1935,551828,137957,2,Greenwood/Washington,Eastside Transit Corridor,2357,55,80,2.5,10.1,yes
+6352002023,721 FRANKEL AVE,Residential,Single,5428,1,1955,32963,67605,2,Greenwood/Washington,Eastside Transit Corridor,1778,55,80,2.5,10.0,yes
+6352002045,701 ALBEE ST,Residential,Single,5454,1,1955,20970,46226,2,Greenwood/Washington,Eastside Transit Corridor,2186,55,80,2.5,10.0,yes
+6352003032,1116 MAXWELL ST,Residential,Two Units,5421,2,1958,468515,220870,2,Greenwood/Washington,Eastside Transit Corridor,1544,55,80,2.5,10.0,yes
+6352004042,1144 S SPRUCE ST,Residential,Single,5458,1,1960,173370,109291,2,Greenwood/Washington,Eastside Transit Corridor,1682,55,80,2.5,10.0,yes
+6352004045,1128 S SPRUCE ST   APT 000M,Residential,Single,5421,1,1958,27471,115209,2,Greenwood/Washington,Eastside Transit Corridor,1489,55,80,2.5,10.0,yes
+6352004048,1116 S SPRUCE ST,Residential,Two Units,5429,2,1959,612000,229500,2,Greenwood/Washington,Eastside Transit Corridor,1362,55,80,2.5,10.0,yes
+6352024055,1061 S 4TH ST,Residential,Single,5451,1,1955,150674,123551,2,Greenwood/Washington,Eastside Transit Corridor,2535,55,80,2.5,10.0,yes
+6354020033,1421 ESPANOL AVE,Residential,Two Units,5430,2,1950,22280,34596,2,Greenwood/Washington,Eastside Transit Corridor,2163,55,80,2.5,10.0,yes
+6352002024,717 FRANKEL AVE,Residential,Single,5414,1,1955,20970,43471,2,Greenwood/Washington,Eastside Transit Corridor,1827,55,80,2.5,9.9,yes
+6352002026,709 FRANKEL AVE,Residential,Single,5414,1,1955,431965,136714,2,Greenwood/Washington,Eastside Transit Corridor,1920,55,80,2.5,9.9,yes
+6352003029,1128 MAXWELL ST,Residential,Single,5389,1,1956,43953,86500,2,Greenwood/Washington,Eastside Transit Corridor,1657,55,80,2.5,9.9,yes
+6352003030,1124 MAXWELL ST,Residential,Single,5400,1,1945,68388,53733,2,Greenwood/Washington,Eastside Transit Corridor,1618,55,80,2.5,9.9,yes
+6352003031,1120 MAXWELL ST,Residential,Single,5399,1,1957,27471,74849,2,Greenwood/Washington,Eastside Transit Corridor,1581,55,80,2.5,9.9,yes
+6352004044,1132 S SPRUCE ST,Residential,Single,5409,1,1957,243859,117778,2,Greenwood/Washington,Eastside Transit Corridor,1533,55,80,2.5,9.9,yes
+6352004046,1124 S SPRUCE ST,Residential,Single,5399,1,1957,476442,186558,2,Greenwood/Washington,Eastside Transit Corridor,1446,55,80,2.5,9.9,yes
+6352004047,1120 S SPRUCE ST,Residential,Two Units,5399,2,1957,82393,179611,2,Greenwood/Washington,Eastside Transit Corridor,1404,55,80,2.5,9.9,yes
+6352004049,1117 MAXWELL ST,Residential,Two Units,5406,2,1959,275950,128764,2,Greenwood/Washington,Eastside Transit Corridor,1429,55,80,2.5,9.9,yes
+6352004050,1121 MAXWELL ST,Residential,Single,5394,1,1956,51023,207526,2,Greenwood/Washington,Eastside Transit Corridor,1469,55,80,2.5,9.9,yes
+6352004051,1125 MAXWELL ST,Residential,Single,5392,1,1956,141448,167978,2,Greenwood/Washington,Eastside Transit Corridor,1509,55,80,2.5,9.9,yes
+6352004052,1129 MAXWELL ST,Residential,Single,5392,1,1956,208940,138634,2,Greenwood/Washington,Eastside Transit Corridor,1551,55,80,2.5,9.9,yes
+6352004053,1133 MAXWELL ST,Residential,Single,5394,1,1956,480604,209442,2,Greenwood/Washington,Eastside Transit Corridor,1593,55,80,2.5,9.9,yes
+6352025061,1032 S 4TH ST,Residential,Single,5382,1,1955,20970,113424,2,Greenwood/Washington,Eastside Transit Corridor,2612,55,80,2.5,9.9,yes
+6352026047,917 S 4TH ST,Residential,Single,5412,1,1955,94131,101233,2,Greenwood/Washington,Eastside Transit Corridor,2484,55,80,2.5,9.9,yes
+6352002037,733 ALBEE ST,Residential,Single,5315,1,1955,22971,43471,2,Greenwood/Washington,Eastside Transit Corridor,1817,55,80,2.5,9.8,yes
+6352002046,1132 S MONTEBELLO BLVD,Residential,Single,5348,1,1955,348338,174163,2,Greenwood/Washington,Eastside Transit Corridor,1893,55,80,2.5,9.8,yes
+6352005060,844 DATE ST,Residential,Single,5328,1,1966,428731,128799,2,Greenwood/Washington,Eastside Transit Corridor,1722,55,80,2.5,9.8,yes
+6352024056,1056 S 5TH ST,Residential,Single,5330,1,1954,101940,114683,2,Greenwood/Washington,Eastside Transit Corridor,2439,55,80,2.5,9.8,yes
+6352025059,1040 S 4TH ST,Residential,Single,5340,1,1955,243055,142433,2,Greenwood/Washington,Eastside Transit Corridor,2629,55,80,2.5,9.8,yes
+6352025060,1036 S 4TH ST,Residential,Single,5337,1,1955,172655,148040,2,Greenwood/Washington,Eastside Transit Corridor,2620,55,80,2.5,9.8,yes
+6352025063,1024 S 4TH ST,Residential,Single,5352,1,1955,34600,75140,2,Greenwood/Washington,Eastside Transit Corridor,2599,55,80,2.5,9.8,yes
+6352025064,1020 S 4TH ST,Residential,Single,5339,1,1955,20970,42978,2,Greenwood/Washington,Eastside Transit Corridor,2594,55,80,2.5,9.8,yes
+6352025065,1016 S 4TH ST,Residential,Single,5358,1,1955,209589,81959,2,Greenwood/Washington,Eastside Transit Corridor,2590,55,80,2.5,9.8,yes
+6354020015,1420 ESPANOL AVE,Residential,Single,5318,1,1952,21214,21214,2,Greenwood/Washington,Eastside Transit Corridor,2013,55,80,2.5,9.8,yes
+6354020016,1416 ESPANOL AVE,Residential,Single,5354,1,1940,314307,27319,2,Greenwood/Washington,Eastside Transit Corridor,1993,55,80,2.5,9.8,yes
+6354020017,1412 ESPANOL AVE,Industrial,"Warehousing, Distribution, Storage",5354,0,2019,241491,526164,2,Greenwood/Washington,Eastside Transit Corridor,1974,55,80,2.5,9.8,yes
+6354020032,1428 ESPANOL AVE,Residential,Two Units,5338,2,1949,371422,424483,2,Greenwood/Washington,Eastside Transit Corridor,2056,55,80,2.5,9.8,yes
+6354020043,1424 ESPANOL AVE,Industrial,Industrial,5351,0,,250320,0,2,Greenwood/Washington,Eastside Transit Corridor,2034,55,80,2.5,9.8,yes
+6354020044,1408 ESPANOL AVE,Industrial,Industrial,5344,0,,175106,0,2,Greenwood/Washington,Eastside Transit Corridor,1956,55,80,2.5,9.8,yes
+6354020045,1404 ESPANOL AVE,Industrial,Industrial,5327,0,,175106,0,2,Greenwood/Washington,Eastside Transit Corridor,1938,55,80,2.5,9.8,yes
+6354020046,,Industrial,Industrial,5359,0,,175106,0,2,Greenwood/Washington,Eastside Transit Corridor,1922,55,80,2.5,9.8,yes
+6353006001,756 S TAYLOR AVE,Residential,Single,5319,1,1950,568492,143483,2,Greenwood/Washington,Eastside Transit Corridor,1744,55,80,2.5,9.8,yes
+6353006032,757 DAVIS AVE,Residential,Single,5329,1,1950,366202,107903,2,Greenwood/Washington,Eastside Transit Corridor,1727,55,80,2.5,9.8,yes
+6353008016,732 CARMELITA PL,Residential,Single,5322,1,1955,234488,167201,2,Greenwood/Washington,Eastside Transit Corridor,2049,55,80,2.5,9.8,yes
+6353008017,728 CARMELITA PL,Residential,Single,5324,1,1956,177342,120821,2,Greenwood/Washington,Eastside Transit Corridor,2100,55,80,2.5,9.8,yes
+6353008018,724 CARMELITA PL,Residential,Single,5313,1,1956,24470,46474,2,Greenwood/Washington,Eastside Transit Corridor,2151,55,80,2.5,9.8,yes
+6353008020,716 CARMELITA PL,Residential,Single,5328,1,1956,439957,140107,2,Greenwood/Washington,Eastside Transit Corridor,2253,55,80,2.5,9.8,yes
+6353008021,712 CARMELITA PL,Residential,Single,5320,1,1956,144120,121319,2,Greenwood/Washington,Eastside Transit Corridor,2304,55,80,2.5,9.8,yes
+6353008023,704 CARMELITA PL,Residential,Single,5328,1,1956,422565,163523,2,Greenwood/Washington,Eastside Transit Corridor,2405,55,80,2.5,9.8,yes
+6353008024,700 CARMELITA PL,Residential,Single,5324,1,1956,24470,43735,2,Greenwood/Washington,Eastside Transit Corridor,2457,55,80,2.5,9.8,yes
+6352002032,728 ALBEE ST,Residential,Single,5273,1,1955,514581,202253,2,Greenwood/Washington,Eastside Transit Corridor,2010,55,80,2.5,9.7,yes
+6352002049,1120 S MONTEBELLO BLVD,Residential,Single,5290,1,1955,207099,240542,2,Greenwood/Washington,Eastside Transit Corridor,1794,55,80,2.5,9.7,yes
+6352002050,1116 S MONTEBELLO BLVD,Residential,Single,5298,1,1955,246976,112377,2,Greenwood/Washington,Eastside Transit Corridor,1762,55,80,2.5,9.7,yes
+6352002052,1108 S MONTEBELLO BLVD,Residential,Single,5295,1,1955,191286,82764,2,Greenwood/Washington,Eastside Transit Corridor,1702,55,80,2.5,9.7,yes
+6352003038,1113 S MONTEBELLO BLVD,Residential,Single,5271,1,1956,517554,221206,2,Greenwood/Washington,Eastside Transit Corridor,1625,55,80,2.5,9.7,yes
+6352023052,1057 S 5TH ST,Residential,Single,5261,1,1954,84503,97187,2,Greenwood/Washington,Eastside Transit Corridor,2287,55,80,2.5,9.7,yes
+6352025058,1044 S 4TH ST,Residential,Single,5266,1,1955,559255,236649,2,Greenwood/Washington,Eastside Transit Corridor,2639,55,80,2.5,9.7,yes
+6352025062,1028 S 4TH ST,Residential,Single,5257,1,1955,120858,90190,2,Greenwood/Washington,Eastside Transit Corridor,2605,55,80,2.5,9.7,yes
+6354020028,1409 ESPANOL AVE,Residential,Single,5266,1,1948,102593,68388,2,Greenwood/Washington,Eastside Transit Corridor,2110,55,80,2.5,9.7,yes
+6354020030,1401 ESPANOL AVE,Residential,Two Units,5258,2,1941,468515,227563,2,Greenwood/Washington,Eastside Transit Corridor,2078,55,80,2.5,9.7,yes
+6353008015,736 CARMELITA PL,Residential,Single,5296,1,1955,164487,118065,2,Greenwood/Washington,Eastside Transit Corridor,1998,55,80,2.5,9.7,yes
+6353008019,720 CARMELITA PL,Residential,Single,5303,1,1956,316030,272347,2,Greenwood/Washington,Eastside Transit Corridor,2202,55,80,2.5,9.7,yes
+6353008022,708 CARMELITA PL,Residential,Single,5303,1,1956,331353,160511,2,Greenwood/Washington,Eastside Transit Corridor,2354,55,80,2.5,9.7,yes
+6353009026,664 DAVIS AVE,Residential,Single,5290,1,1950,209970,93310,2,Greenwood/Washington,Eastside Transit Corridor,2457,55,80,2.5,9.7,yes
+6352002042,713 ALBEE ST,Residential,Single,5221,1,1955,20970,42978,2,Greenwood/Washington,Eastside Transit Corridor,2073,55,80,2.5,9.6,yes
+6352005059,1145 S SPRUCE ST,Residential,Two Units,5241,2,1966,28895,79404,2,Greenwood/Washington,Eastside Transit Corridor,1637,55,80,2.5,9.6,yes
+6352026044,905 S 4TH ST,Residential,Single,5219,1,1954,44027,60061,2,Greenwood/Washington,Eastside Transit Corridor,2523,55,80,2.5,9.6,yes
+6352026045,909 S 4TH ST,Residential,Single,5207,1,1954,191189,162291,2,Greenwood/Washington,Eastside Transit Corridor,2509,55,80,2.5,9.6,yes
+6353018027,1148 S MAPLE AVE,Residential,Two Units,5209,2,1924,19460,16467,2,Greenwood/Washington,Eastside Transit Corridor,1709,55,80,2.5,9.6,yes
+6353018029,1156 S MAPLE AVE,Residential,Single,5205,1,1924,27738,38422,2,Greenwood/Washington,Eastside Transit Corridor,1774,55,80,2.5,9.6,yes
+6353018030,1160 S MAPLE AVE,Residential,Single,5201,0,,259457,0,2,Greenwood/Washington,Eastside Transit Corridor,1807,55,80,2.5,9.6,yes
+6354020026,1417 ESPANOL AVE,Industrial,Parking Lots (Industrial Use Properties),5246,0,1968,256230,6400,2,Greenwood/Washington,Eastside Transit Corridor,2145,55,80,2.5,9.6,yes
+6354020027,1415 ESPANOL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,5254,0,1968,256230,51239,2,Greenwood/Washington,Eastside Transit Corridor,2127,55,80,2.5,9.6,yes
+6354020029,1405 ESPANOL AVE,Residential,Single,5204,1,1940,150105,79128,2,Greenwood/Washington,Eastside Transit Corridor,2094,55,80,2.5,9.6,yes
+6352026043,901 S 4TH ST,Residential,Single,5200,1,1954,163032,118661,2,Greenwood/Washington,Eastside Transit Corridor,2538,55,80,2.5,9.6,yes
+6353003016,661 S TAYLOR AVE,Residential,Single,5225,1,1950,355137,100599,2,Greenwood/Washington,Eastside Transit Corridor,2566,55,80,2.5,9.6,yes
+6353004007,701 S TAYLOR AVE,Residential,Single,5214,1,1950,523529,157932,2,Greenwood/Washington,Eastside Transit Corridor,2464,55,80,2.5,9.6,yes
+6353004021,757 S TAYLOR AVE,Residential,Single,5252,1,1950,210132,169184,2,Greenwood/Washington,Eastside Transit Corridor,1789,55,80,2.5,9.6,yes
+6352005054,1140 S GREENWOOD AVE,Residential,Single,5151,1,1951,199043,57094,2,Greenwood/Washington,Eastside Transit Corridor,1401,55,80,2.5,9.5,yes
+6352005055,1144 S GREENWOOD AVE,Residential,Single,5152,1,1953,179341,127902,2,Greenwood/Washington,Eastside Transit Corridor,1445,55,80,2.5,9.5,yes
+6352024061,1036 S 5TH ST,Residential,Single,5161,1,1954,248379,115142,2,Greenwood/Washington,Eastside Transit Corridor,2374,55,80,2.5,9.5,yes
+6352024063,1028 S 5TH ST,Residential,Single,5149,1,1954,426460,187070,2,Greenwood/Washington,Eastside Transit Corridor,2355,55,80,2.5,9.5,yes
+6352026046,913 S 4TH ST,Residential,Single,5192,1,1955,32474,53484,2,Greenwood/Washington,Eastside Transit Corridor,2496,55,80,2.5,9.5,yes
+6353018028,1152 S MAPLE AVE,Residential,Single,5179,1,1924,348043,42044,2,Greenwood/Washington,Eastside Transit Corridor,1741,55,80,2.5,9.5,yes
+6354004002,1205 S SPRUCE ST,Residential,Single,5172,1,1949,304016,75998,2,Greenwood/Washington,Eastside Transit Corridor,1882,55,80,2.5,9.5,yes
+6354004003,1209 S SPRUCE ST,Residential,Single,5173,1,1949,373799,95652,2,Greenwood/Washington,Eastside Transit Corridor,1925,55,80,2.5,9.5,yes
+6354004004,1213 S SPRUCE ST,Residential,Single,5174,1,1949,627569,153771,2,Greenwood/Washington,Eastside Transit Corridor,1969,55,80,2.5,9.5,yes
+6353007016,660 DAVIS AVE,Residential,Single,5149,1,1950,512605,175099,2,Greenwood/Washington,Eastside Transit Corridor,2510,55,80,2.5,9.5,yes
+6352004039,825 W GARY AVE,Residential,Single,5120,1,1956,154615,121195,2,Greenwood/Washington,Eastside Transit Corridor,1765,55,80,2.5,9.4,yes
+6352004040,829 W GARY AVE,Residential,Single,5091,1,1956,170899,107269,2,Greenwood/Washington,Eastside Transit Corridor,1735,55,80,2.5,9.4,yes
+6352023047,1037 S 5TH ST,Residential,Single,5111,1,1955,74776,122196,2,Greenwood/Washington,Eastside Transit Corridor,2218,55,80,2.5,9.4,yes
+6352024044,1017 S 4TH ST,Residential,Single,5095,1,1955,133955,134804,2,Greenwood/Washington,Eastside Transit Corridor,2430,55,80,2.5,9.4,yes
+6352024045,1021 S 4TH ST,Residential,Single,5113,1,1955,237043,135379,2,Greenwood/Washington,Eastside Transit Corridor,2434,55,80,2.5,9.4,yes
+6352024046,1025 S 4TH ST,Residential,Single,5097,1,1955,379639,218169,2,Greenwood/Washington,Eastside Transit Corridor,2440,55,80,2.5,9.4,yes
+6352024049,1037 S 4TH ST,Residential,Single,5121,1,1955,83464,107433,2,Greenwood/Washington,Eastside Transit Corridor,2463,55,80,2.5,9.4,yes
+6352024050,1041 S 4TH ST,Residential,Single,5114,1,1955,209786,156114,2,Greenwood/Washington,Eastside Transit Corridor,2472,55,80,2.5,9.4,yes
+6352024054,1057 S 4TH ST,Residential,Single,5117,1,1955,452229,113055,2,Greenwood/Washington,Eastside Transit Corridor,2520,55,80,2.5,9.4,yes
+6354020004,1425 DATE ST,Residential,Single,5113,1,1946,612000,255000,2,Greenwood/Washington,Eastside Transit Corridor,1937,55,80,2.5,9.4,yes
+6354020005,1421 DATE ST,Residential,Two Units,5119,2,1947,423421,265302,2,Greenwood/Washington,Eastside Transit Corridor,1915,55,80,2.5,9.4,yes
+6354020007,1413 DATE ST,Residential,Single,5106,1,1930,496834,165500,2,Greenwood/Washington,Eastside Transit Corridor,1873,55,80,2.5,9.4,yes
+6354020008,1409 DATE ST,Residential,Single,5115,0,1920,22467,18223,2,Greenwood/Washington,Eastside Transit Corridor,1854,55,80,2.5,9.4,yes
+6354020031,1429 DATE ST,Residential,Two Units,5102,2,1919,518484,221897,2,Greenwood/Washington,Eastside Transit Corridor,1960,55,80,2.5,9.4,yes
+6353007017,656 DAVIS AVE,Residential,Single,5138,1,1950,212540,75709,2,Greenwood/Washington,Eastside Transit Corridor,2561,55,80,2.5,9.4,yes
+6353007018,652 DAVIS AVE,Residential,Single,5135,1,1950,30474,29225,2,Greenwood/Washington,Eastside Transit Corridor,2611,55,80,2.5,9.4,yes
+6352002025,713 FRANKEL AVE,Residential,Single,5081,1,1955,427353,130401,2,Greenwood/Washington,Eastside Transit Corridor,1875,55,80,2.5,9.3,yes
+6352003040,1121 S MONTEBELLO BLVD,Residential,Single,5079,1,1956,151095,122315,2,Greenwood/Washington,Eastside Transit Corridor,1696,55,80,2.5,9.3,yes
+6352003041,1125 S MONTEBELLO BLVD,Residential,Single,5074,1,1956,281873,230383,2,Greenwood/Washington,Eastside Transit Corridor,1730,55,80,2.5,9.3,yes
+6352004038,821 W GARY AVE,Residential,Single,5078,1,1957,450121,164299,2,Greenwood/Washington,Eastside Transit Corridor,1795,55,80,2.5,9.3,yes
+6352004041,833 W GARY AVE,Residential,Single,5091,1,1956,159876,117550,2,Greenwood/Washington,Eastside Transit Corridor,1706,55,80,2.5,9.3,yes
+6352023043,1021 S 5TH ST,Residential,Single,5088,1,1954,556444,165630,2,Greenwood/Washington,Eastside Transit Corridor,2182,55,80,2.5,9.3,yes
+6352024048,1033 S 4TH ST,Residential,Single,5078,1,1955,446047,111510,2,Greenwood/Washington,Eastside Transit Corridor,2454,55,80,2.5,9.3,yes
+6352024052,1049 S 4TH ST,Residential,Single,5089,1,1955,36731,147828,2,Greenwood/Washington,Eastside Transit Corridor,2494,55,80,2.5,9.3,yes
+6352024053,1053 S 4TH ST,Residential,Single,5085,1,1955,167516,124484,2,Greenwood/Washington,Eastside Transit Corridor,2507,55,80,2.5,9.3,yes
+6352024058,1048 S 5TH ST,Residential,Single,5058,1,1954,235085,223011,2,Greenwood/Washington,Eastside Transit Corridor,2410,55,80,2.5,9.3,yes
+6352024059,1044 S 5TH ST,Residential,Single,5060,1,1954,184887,152067,2,Greenwood/Washington,Eastside Transit Corridor,2397,55,80,2.5,9.3,yes
+6352024060,1040 S 5TH ST,Residential,Single,5055,2,1954,360344,314182,2,Greenwood/Washington,Eastside Transit Corridor,2386,55,80,2.5,9.3,yes
+6352024062,1032 S 5TH ST,Residential,Single,5040,1,1954,139184,182488,2,Greenwood/Washington,Eastside Transit Corridor,2364,55,80,2.5,9.3,yes
+6352024064,1024 S 5TH ST,Residential,Single,5043,1,1954,20970,33474,2,Greenwood/Washington,Eastside Transit Corridor,2347,55,80,2.5,9.3,yes
+6352024065,1020 S 5TH ST,Residential,Single,5064,1,1954,76586,89914,2,Greenwood/Washington,Eastside Transit Corridor,2341,55,80,2.5,9.3,yes
+6352024066,1016 S 5TH ST,Residential,Single,5066,1,1954,311002,158501,2,Greenwood/Washington,Eastside Transit Corridor,2335,55,80,2.5,9.3,yes
+6352029016,929 S 5TH ST,Residential,Four Units (Any Combination),5041,4,1955,147716,265903,2,Greenwood/Washington,Eastside Transit Corridor,2200,55,80,2.5,9.3,yes
+6354003038,1252 S SPRUCE ST,Residential,Single,5044,1,1970,228313,141242,2,Greenwood/Washington,Eastside Transit Corridor,2501,55,80,2.5,9.3,yes
+6354003039,1246 S SPRUCE ST,Residential,Single,5043,1,1970,523633,235858,2,Greenwood/Washington,Eastside Transit Corridor,2439,55,80,2.5,9.3,yes
+6354020006,1417 DATE ST,Residential,Single,5089,1,1950,22467,25222,2,Greenwood/Washington,Eastside Transit Corridor,1894,55,80,2.5,9.3,yes
+6352026056,900 S 5TH ST,Residential,Four Units (Any Combination),5063,4,1956,418813,284634,2,Greenwood/Washington,Eastside Transit Corridor,2443,55,80,2.5,9.3,yes
+6352029020,913 S 5TH ST,Residential,Four Units (Any Combination),5041,4,1955,106737,250771,2,Greenwood/Washington,Eastside Transit Corridor,2246,55,80,2.5,9.3,yes
+6352029022,905 S 5TH ST,Residential,Four Units (Any Combination),5041,4,1955,224535,403291,2,Greenwood/Washington,Eastside Transit Corridor,2275,55,80,2.5,9.3,yes
+6352029023,901 S 5TH ST,Residential,Four Units (Any Combination),5071,4,1956,140375,327580,2,Greenwood/Washington,Eastside Transit Corridor,2291,55,80,2.5,9.3,yes
+6353003015,657 S TAYLOR AVE,Residential,Single,5060,1,1950,30474,32722,2,Greenwood/Washington,Eastside Transit Corridor,2615,55,80,2.5,9.3,yes
+6353004008,705 S TAYLOR AVE,Residential,Single,5049,1,1950,30474,34580,2,Greenwood/Washington,Eastside Transit Corridor,2415,55,80,2.5,9.3,yes
+6353004009,709 S TAYLOR AVE,Residential,Single,5059,1,1950,30474,58874,2,Greenwood/Washington,Eastside Transit Corridor,2367,55,80,2.5,9.3,yes
+6353004010,713 S TAYLOR AVE,Residential,Single,5071,1,1950,123567,143894,2,Greenwood/Washington,Eastside Transit Corridor,2318,55,80,2.5,9.3,yes
+6353004011,717 S TAYLOR AVE,Residential,Single,5065,1,1950,141724,131569,2,Greenwood/Washington,Eastside Transit Corridor,2269,55,80,2.5,9.3,yes
+6353004012,721 S TAYLOR AVE,Residential,Single,5062,1,1950,364083,98065,2,Greenwood/Washington,Eastside Transit Corridor,2221,55,80,2.5,9.3,yes
+6353004013,725 S TAYLOR AVE,Residential,Single,5058,1,1950,142332,93796,2,Greenwood/Washington,Eastside Transit Corridor,2172,55,80,2.5,9.3,yes
+6353004014,729 S TAYLOR AVE,Residential,Single,5058,1,1950,30474,29478,2,Greenwood/Washington,Eastside Transit Corridor,2124,55,80,2.5,9.3,yes
+6353004015,733 S TAYLOR AVE,Residential,Single,5056,1,1950,249652,97489,2,Greenwood/Washington,Eastside Transit Corridor,2076,55,80,2.5,9.3,yes
+6353004016,737 S TAYLOR AVE,Residential,Single,5062,1,1950,44742,94787,2,Greenwood/Washington,Eastside Transit Corridor,2027,55,80,2.5,9.3,yes
+6353004017,741 S TAYLOR AVE,Residential,Single,5076,1,1950,156146,101318,2,Greenwood/Washington,Eastside Transit Corridor,1979,55,80,2.5,9.3,yes
+6353004018,745 S TAYLOR AVE,Residential,Single,5078,1,1950,30474,31324,2,Greenwood/Washington,Eastside Transit Corridor,1931,55,80,2.5,9.3,yes
+6353004019,749 S TAYLOR AVE,Residential,Single,5054,1,1950,317588,275532,2,Greenwood/Washington,Eastside Transit Corridor,1883,55,80,2.5,9.3,yes
+6353004020,753 S TAYLOR AVE,Residential,Single,5050,1,1950,30474,98209,2,Greenwood/Washington,Eastside Transit Corridor,1835,55,80,2.5,9.3,yes
+6353006016,664 S TAYLOR AVE,Residential,Single,5042,1,1950,271760,124854,2,Greenwood/Washington,Eastside Transit Corridor,2485,55,80,2.5,9.3,yes
+6353009001,744 DAVIS AVE,Residential,Single,5045,1,1983,223560,173592,2,Greenwood/Washington,Eastside Transit Corridor,1858,55,80,2.5,9.3,yes
+6353009002,748 DAVIS AVE,Residential,Single,5068,1,1960,192835,84763,2,Greenwood/Washington,Eastside Transit Corridor,1808,55,80,2.5,9.3,yes
+6353009015,740 DAVIS AVE,Residential,Single,5055,1,1950,60958,76437,2,Greenwood/Washington,Eastside Transit Corridor,1908,55,80,2.5,9.3,yes
+6353009016,736 DAVIS AVE,Residential,Single,5057,1,1950,30474,31295,2,Greenwood/Washington,Eastside Transit Corridor,1958,55,80,2.5,9.3,yes
+6353009017,732 DAVIS AVE,Residential,Single,5062,1,1950,30474,41754,2,Greenwood/Washington,Eastside Transit Corridor,2008,55,80,2.5,9.3,yes
+6353009019,724 DAVIS AVE,Residential,Single,5066,1,1950,225651,220925,2,Greenwood/Washington,Eastside Transit Corridor,2108,55,80,2.5,9.3,yes
+6353009020,720 DAVIS AVE,Residential,Single,5058,1,1950,238875,136814,2,Greenwood/Washington,Eastside Transit Corridor,2158,55,80,2.5,9.3,yes
+6353009021,716 DAVIS AVE,Residential,Single,5038,1,1950,30474,37472,2,Greenwood/Washington,Eastside Transit Corridor,2208,55,80,2.5,9.3,yes
+6353009022,712 DAVIS AVE,Residential,Single,5060,1,1950,289651,226213,2,Greenwood/Washington,Eastside Transit Corridor,2257,55,80,2.5,9.3,yes
+6353009023,708 DAVIS AVE,Residential,Single,5049,1,1950,446205,111550,2,Greenwood/Washington,Eastside Transit Corridor,2307,55,80,2.5,9.3,yes
+6353009024,704 DAVIS AVE,Residential,Single,5060,1,1950,30474,34485,2,Greenwood/Washington,Eastside Transit Corridor,2357,55,80,2.5,9.3,yes
+6352002038,729 ALBEE ST,Residential,Single,5035,1,1955,22467,43975,2,Greenwood/Washington,Eastside Transit Corridor,1864,55,80,2.5,9.2,yes
+6352002043,709 ALBEE ST,Residential,Single,5029,1,1955,20970,42978,2,Greenwood/Washington,Eastside Transit Corridor,2106,55,80,2.5,9.2,yes
+6352002044,705 ALBEE ST,Residential,Single,5032,1,1955,79008,134382,2,Greenwood/Washington,Eastside Transit Corridor,2145,55,80,2.5,9.2,yes
+6352002047,1128 S MONTEBELLO BLVD,Residential,Single,5016,1,1955,165980,113722,2,Greenwood/Washington,Eastside Transit Corridor,1860,55,80,2.5,9.2,yes
+6352002048,1124 S MONTEBELLO BLVD,Residential,Single,5004,1,1955,154615,136226,2,Greenwood/Washington,Eastside Transit Corridor,1827,55,80,2.5,9.2,yes
+6352002051,1112 S MONTEBELLO BLVD,Residential,Single,5013,1,1955,413222,160913,2,Greenwood/Washington,Eastside Transit Corridor,1732,55,80,2.5,9.2,yes
+6352023042,1017 S 5TH ST,Residential,Single,5000,1,1954,200389,115399,2,Greenwood/Washington,Eastside Transit Corridor,2176,55,80,2.5,9.2,yes
+6352023044,1025 S 5TH ST,Residential,Single,5004,1,1954,461797,165450,2,Greenwood/Washington,Eastside Transit Corridor,2190,55,80,2.5,9.2,yes
+6352023045,1029 S 5TH ST,Residential,Single,5003,1,1954,235628,116051,2,Greenwood/Washington,Eastside Transit Corridor,2198,55,80,2.5,9.2,yes
+6352023046,1033 S 5TH ST,Residential,Single,5012,1,1954,166901,138659,2,Greenwood/Washington,Eastside Transit Corridor,2207,55,80,2.5,9.2,yes
+6352023049,1045 S 5TH ST,Residential,Single,5001,1,1954,350166,118328,2,Greenwood/Washington,Eastside Transit Corridor,2243,55,80,2.5,9.2,yes
+6352023050,1049 S 5TH ST,Residential,Single,4987,1,1954,539967,179989,2,Greenwood/Washington,Eastside Transit Corridor,2257,55,80,2.5,9.2,yes
+6352023051,1053 S 5TH ST,Residential,Single,5007,1,1954,89381,69674,2,Greenwood/Washington,Eastside Transit Corridor,2272,55,80,2.5,9.2,yes
+6352024047,1029 S 4TH ST,Residential,Single,5004,1,1955,183196,133395,2,Greenwood/Washington,Eastside Transit Corridor,2446,55,80,2.5,9.2,yes
+6352024051,1045 S 4TH ST,Residential,Single,4992,1,1955,222919,151174,2,Greenwood/Washington,Eastside Transit Corridor,2483,55,80,2.5,9.2,yes
+6352024057,1052 S 5TH ST,Residential,Single,5035,1,1954,427706,124134,2,Greenwood/Washington,Eastside Transit Corridor,2424,55,80,2.5,9.2,yes
+6352026050,929 S 4TH ST,Commercial,Commercial,4995,0,,215887,0,2,Greenwood/Washington,Eastside Transit Corridor,2551,55,80,2.5,9.2,yes
+6352026051,933 S 4TH ST,Commercial,Commercial,5013,0,,85134,0,2,Greenwood/Washington,Eastside Transit Corridor,2543,55,80,2.5,9.2,yes
+6352026052,937 S 4TH ST,Commercial,Commercial,5007,0,,67030,0,2,Greenwood/Washington,Eastside Transit Corridor,2536,55,80,2.5,9.2,yes
+6352026053,,Commercial,Parking Lots (Commercial Use Properties),5008,0,1968,107754,4502,2,Greenwood/Washington,Eastside Transit Corridor,2530,55,80,2.5,9.2,yes
+6352026054,,Commercial,Parking Lots (Commercial Use Properties),4991,0,1968,107754,4502,2,Greenwood/Washington,Eastside Transit Corridor,2526,55,80,2.5,9.2,yes
+6352026058,908 S 5TH ST,Residential,Four Units (Any Combination),5010,4,1955,120293,235519,2,Greenwood/Washington,Eastside Transit Corridor,2414,55,80,2.5,9.2,yes
+6352026059,912 S 5TH ST,Residential,Two Units,5028,2,1954,91385,146903,2,Greenwood/Washington,Eastside Transit Corridor,2401,55,80,2.5,9.2,yes
+6352026060,916 S 5TH ST,Residential,Four Units (Any Combination),5035,4,1957,188344,248617,2,Greenwood/Washington,Eastside Transit Corridor,2388,55,80,2.5,9.2,yes
+6352026061,920 S 5TH ST,Residential,Two Units,5024,2,1954,248079,193158,2,Greenwood/Washington,Eastside Transit Corridor,2377,55,80,2.5,9.2,yes
+6352026062,924 S 5TH ST,Residential,Four Units (Any Combination),5030,4,1956,262693,229858,2,Greenwood/Washington,Eastside Transit Corridor,2367,55,80,2.5,9.2,yes
+6352026063,928 S 5TH ST,Residential,Four Units (Any Combination),5021,4,1955,262001,223287,2,Greenwood/Washington,Eastside Transit Corridor,2358,55,80,2.5,9.2,yes
+6352026064,932 S 5TH ST,Residential,Four Units (Any Combination),5018,4,1955,714000,306000,2,Greenwood/Washington,Eastside Transit Corridor,2350,55,80,2.5,9.2,yes
+6352029015,933 S 5TH ST,Residential,Three Units (Any Combination),5033,3,1961,168201,253955,2,Greenwood/Washington,Eastside Transit Corridor,2191,55,80,2.5,9.2,yes
+6352029017,925 S 5TH ST,Residential,Four Units (Any Combination),5024,4,1955,439612,288886,2,Greenwood/Washington,Eastside Transit Corridor,2210,55,80,2.5,9.2,yes
+6352029018,921 S 5TH ST,Residential,Four Units (Any Combination),5011,4,1955,24969,69235,2,Greenwood/Washington,Eastside Transit Corridor,2221,55,80,2.5,9.2,yes
+6352029019,917 S 5TH ST,Residential,Two Units,5011,2,1955,175785,119651,2,Greenwood/Washington,Eastside Transit Corridor,2233,55,80,2.5,9.2,yes
+6354003037,1260 S SPRUCE ST,Residential,Single,5011,1,1970,183101,115501,2,Greenwood/Washington,Eastside Transit Corridor,2562,55,80,2.5,9.2,yes
+6352009031,908 W HUGHES AVE,Residential,Single,5004,1,1953,208624,117938,2,Greenwood/Washington,Eastside Transit Corridor,2539,55,80,2.5,9.2,yes
+6352009033,916 W HUGHES AVE,Residential,Single,5000,1,1953,241154,144440,2,Greenwood/Washington,Eastside Transit Corridor,2509,55,80,2.5,9.2,yes
+6352009035,924 W HUGHES AVE,Residential,Single,5005,1,1953,231249,112972,2,Greenwood/Washington,Eastside Transit Corridor,2482,55,80,2.5,9.2,yes
+6352009036,928 W HUGHES AVE,Residential,Single,4999,1,1953,28976,30221,2,Greenwood/Washington,Eastside Transit Corridor,2471,55,80,2.5,9.2,yes
+6352026057,904 S 5TH ST,Residential,Four Units (Any Combination),5012,4,1955,161370,176740,2,Greenwood/Washington,Eastside Transit Corridor,2428,55,80,2.5,9.2,yes
+6352029021,909 S 5TH ST,Residential,Two Units,5035,2,1954,316069,169280,2,Greenwood/Washington,Eastside Transit Corridor,2260,55,80,2.5,9.2,yes
+6353005001,660 S TAYLOR AVE,Residential,Single,5004,1,1950,30474,43470,2,Greenwood/Washington,Eastside Transit Corridor,2535,55,80,2.5,9.2,yes
+6353005002,656 S TAYLOR AVE,Residential,Single,5020,1,1950,207116,162152,2,Greenwood/Washington,Eastside Transit Corridor,2584,55,80,2.5,9.2,yes
+6353005003,652 S TAYLOR AVE,Residential,Single,5003,1,1950,207116,186557,2,Greenwood/Washington,Eastside Transit Corridor,2634,55,80,2.5,9.2,yes
+6353005030,649 DAVIS AVE,Residential,Single,4997,1,1950,381131,114150,2,Greenwood/Washington,Eastside Transit Corridor,2622,55,80,2.5,9.2,yes
+6353005031,653 DAVIS AVE,Residential,Single,5001,1,1950,320342,129782,2,Greenwood/Washington,Eastside Transit Corridor,2572,55,80,2.5,9.2,yes
+6353005032,657 DAVIS AVE,Residential,Single,4994,1,1950,323629,117680,2,Greenwood/Washington,Eastside Transit Corridor,2522,55,80,2.5,9.2,yes
+6353006002,752 S TAYLOR AVE,Residential,Single,5000,1,1950,487093,143746,2,Greenwood/Washington,Eastside Transit Corridor,1796,55,80,2.5,9.2,yes
+6353006003,748 S TAYLOR AVE,Residential,Single,5002,1,1950,531664,168731,2,Greenwood/Washington,Eastside Transit Corridor,1845,55,80,2.5,9.2,yes
+6353006004,744 S TAYLOR AVE,Residential,Single,4988,1,1950,474753,216398,2,Greenwood/Washington,Eastside Transit Corridor,1895,55,80,2.5,9.2,yes
+6353006005,740 S TAYLOR AVE,Residential,Single,4986,1,1950,232864,110509,2,Greenwood/Washington,Eastside Transit Corridor,1944,55,80,2.5,9.2,yes
+6353006006,736 S TAYLOR AVE,Residential,Single,5010,1,1950,127506,138784,2,Greenwood/Washington,Eastside Transit Corridor,1992,55,80,2.5,9.2,yes
+6353006007,732 S TAYLOR AVE,Residential,Single,5004,1,1950,168035,119040,2,Greenwood/Washington,Eastside Transit Corridor,2042,55,80,2.5,9.2,yes
+6353006008,728 S TAYLOR AVE,Residential,Single,4994,1,1950,384189,170801,2,Greenwood/Washington,Eastside Transit Corridor,2091,55,80,2.5,9.2,yes
+6353006009,724 S TAYLOR AVE,Residential,Single,5008,1,1950,481900,138100,2,Greenwood/Washington,Eastside Transit Corridor,2140,55,80,2.5,9.2,yes
+6353006010,720 S TAYLOR AVE,Residential,Single,5015,1,1950,558552,186048,2,Greenwood/Washington,Eastside Transit Corridor,2189,55,80,2.5,9.2,yes
+6353006011,716 S TAYLOR AVE,Residential,Single,5002,1,1950,88582,89233,2,Greenwood/Washington,Eastside Transit Corridor,2239,55,80,2.5,9.2,yes
+6353006012,712 S TAYLOR AVE,Residential,Single,5000,1,1950,256967,141824,2,Greenwood/Washington,Eastside Transit Corridor,2288,55,80,2.5,9.2,yes
+6353006013,708 S TAYLOR AVE,Residential,Single,5009,1,1950,30474,29225,2,Greenwood/Washington,Eastside Transit Corridor,2337,55,80,2.5,9.2,yes
+6353006014,704 S TAYLOR AVE,Residential,Single,5011,1,1950,589300,180700,2,Greenwood/Washington,Eastside Transit Corridor,2386,55,80,2.5,9.2,yes
+6353006015,700 S TAYLOR AVE,Residential,Single,5019,1,1950,478661,151368,2,Greenwood/Washington,Eastside Transit Corridor,2436,55,80,2.5,9.2,yes
+6353006017,661 DAVIS AVE,Residential,Single,5022,1,1950,235628,144942,2,Greenwood/Washington,Eastside Transit Corridor,2472,55,80,2.5,9.2,yes
+6353006018,701 DAVIS AVE,Residential,Single,5001,1,1950,458084,114520,2,Greenwood/Washington,Eastside Transit Corridor,2422,55,80,2.5,9.2,yes
+6353006019,705 DAVIS AVE,Residential,Single,4985,1,1950,70150,103114,2,Greenwood/Washington,Eastside Transit Corridor,2373,55,80,2.5,9.2,yes
+6353006020,709 DAVIS AVE,Residential,Single,4986,1,1950,90134,115228,2,Greenwood/Washington,Eastside Transit Corridor,2323,55,80,2.5,9.2,yes
+6353006021,713 DAVIS AVE,Residential,Single,4998,1,1950,600831,153459,2,Greenwood/Washington,Eastside Transit Corridor,2273,55,80,2.5,9.2,yes
+6353006022,717 DAVIS AVE,Residential,Single,4999,1,1950,208436,110701,2,Greenwood/Washington,Eastside Transit Corridor,2224,55,80,2.5,9.2,yes
+6353006023,721 DAVIS AVE,Residential,Single,5005,1,1950,83869,109056,2,Greenwood/Washington,Eastside Transit Corridor,2174,55,80,2.5,9.2,yes
+6353006024,725 DAVIS AVE,Residential,Single,4990,1,1950,30474,29476,2,Greenwood/Washington,Eastside Transit Corridor,2125,55,80,2.5,9.2,yes
+6353006025,729 DAVIS AVE,Residential,Single,5001,1,1950,232756,105520,2,Greenwood/Washington,Eastside Transit Corridor,2075,55,80,2.5,9.2,yes
+6353006026,733 DAVIS AVE,Residential,Single,4992,1,1950,334937,147366,2,Greenwood/Washington,Eastside Transit Corridor,2026,55,80,2.5,9.2,yes
+6353006027,737 DAVIS AVE,Residential,Single,5009,2,1950,168233,279619,2,Greenwood/Washington,Eastside Transit Corridor,1976,55,80,2.5,9.2,yes
+6353006028,741 DAVIS AVE,Residential,Single,4988,1,1950,159266,111137,2,Greenwood/Washington,Eastside Transit Corridor,1927,55,80,2.5,9.2,yes
+6353006029,745 DAVIS AVE,Residential,Single,5005,1,1950,114683,133917,2,Greenwood/Washington,Eastside Transit Corridor,1877,55,80,2.5,9.2,yes
+6353006030,749 DAVIS AVE,Residential,Single,5012,1,1950,219229,153897,2,Greenwood/Washington,Eastside Transit Corridor,1828,55,80,2.5,9.2,yes
+6353006031,753 DAVIS AVE,Residential,Single,5013,1,1950,517869,136748,2,Greenwood/Washington,Eastside Transit Corridor,1778,55,80,2.5,9.2,yes
+6353009018,728 DAVIS AVE,Residential,Single,5033,1,1950,466507,227563,2,Greenwood/Washington,Eastside Transit Corridor,2058,55,80,2.5,9.2,yes
+6353009025,700 DAVIS AVE,Residential,Single,5036,1,1950,276617,134744,2,Greenwood/Washington,Eastside Transit Corridor,2407,55,80,2.5,9.2,yes
+6352023048,1041 S 5TH ST,Residential,Single,4977,1,1954,210192,166215,2,Greenwood/Washington,Eastside Transit Corridor,2230,55,80,2.5,9.1,yes
+6352009032,912 W HUGHES AVE,Residential,Single,4975,1,1953,503459,125863,2,Greenwood/Washington,Eastside Transit Corridor,2523,55,80,2.5,9.1,yes
+6352009034,920 W HUGHES AVE,Residential,Single,4981,1,1953,315538,205454,2,Greenwood/Washington,Eastside Transit Corridor,2495,55,80,2.5,9.1,yes
+6353016027,1165 S MAPLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,4832,0,1933,181117,448655,2,Greenwood/Washington,Eastside Transit Corridor,1974,55,80,2.5,8.9,yes
+6353013012,1517 BEACH ST,Residential,Single,4832,1,1924,432972,108242,2,Greenwood/Washington,Eastside Transit Corridor,2046,55,80,2.5,8.9,yes
+6354003022,1249 S MONTEBELLO BLVD,Residential,Single,4627,1,1950,18472,136975,2,Greenwood/Washington,Eastside Transit Corridor,2604,55,80,2.5,8.5,yes
+6354018002,1109 DATE ST,Residential,Single,4592,1,1932,315013,48778,2,Greenwood/Washington,Eastside Transit Corridor,1698,55,80,2.5,8.4,yes
+6352003043,1140 MAXWELL ST,Residential,Single,4504,1,1960,23719,75120,2,Greenwood/Washington,Eastside Transit Corridor,1768,55,80,2.5,8.3,yes
+6354020042,1405 DATE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,4524,0,1957,150089,114539,2,Greenwood/Washington,Eastside Transit Corridor,1838,55,80,2.5,8.3,yes
+6352010044,937 W HUGHES AVE,Residential,Single,4505,1,1956,272633,68148,2,Greenwood/Washington,Eastside Transit Corridor,2375,55,80,2.5,8.3,yes
+6353013025,,Industrial,Industrial,4214,0,,167465,0,2,Greenwood/Washington,Eastside Transit Corridor,2122,55,80,2.5,7.7,yes
+6352006082,,Commercial,Parking Lots (Commercial Use Properties),3204,0,,40988,0,2,Greenwood/Washington,Eastside Transit Corridor,576,65,100,3.0,7.4,yes
+6352006081,,Commercial,Parking Lots (Commercial Use Properties),3136,0,,40988,0,2,Greenwood/Washington,Eastside Transit Corridor,565,65,100,3.0,7.2,yes
+6352029036,519 ROBERT J KING JR CT,Residential,Single,3900,1,2018,217524,145293,2,Greenwood/Washington,Eastside Transit Corridor,1986,55,80,2.5,7.2,yes
+6352003034,805 FRANKEL AVE,Residential,Single,3817,1,1955,24485,30256,2,Greenwood/Washington,Eastside Transit Corridor,1492,55,80,2.5,7.0,yes
+6352029038,511 ROBERT J KING JR CT,Residential,Single,3808,1,2018,234256,154774,2,Greenwood/Washington,Eastside Transit Corridor,2100,55,80,2.5,7.0,yes
+6352029027,900 CAROB WAY,Residential,Single,3512,1,1997,73080,182725,2,Greenwood/Washington,Eastside Transit Corridor,2074,55,80,2.5,6.4,yes
+6352029037,515 ROBERT J KING JR CT,Residential,Single,3350,1,2018,245412,162305,2,Greenwood/Washington,Eastside Transit Corridor,2047,55,80,2.5,6.2,yes
+6352029039,507 ROBERT J KING JR CT,Residential,Single,3288,1,2018,210830,141249,2,Greenwood/Washington,Eastside Transit Corridor,2160,55,80,2.5,6.0,yes
+6353016026,,Commercial,Parking Lots (Commercial Use Properties),3245,0,1970,114825,1179,2,Greenwood/Washington,Eastside Transit Corridor,1939,55,80,2.5,6.0,yes
+6353016025,1161 S MAPLE AVE,Residential,Single,3233,0,1920,312901,39820,2,Greenwood/Washington,Eastside Transit Corridor,1903,55,80,2.5,5.9,yes
+6352029030,507 JACMAR DR,Residential,Single,2955,1,1997,65130,185659,2,Greenwood/Washington,Eastside Transit Corridor,2237,55,80,2.5,5.4,yes
+6352029028,515 JACMAR DR,Residential,Single,2858,1,1997,58125,197678,2,Greenwood/Washington,Eastside Transit Corridor,2136,55,80,2.5,5.2,yes
+6352029029,511 JACMAR DR,Residential,Single,2816,1,1997,58125,197678,2,Greenwood/Washington,Eastside Transit Corridor,2187,55,80,2.5,5.2,yes
+6352004900,,Government,Government Parcel,410,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,1343,55,80,2.5,0.0,no (public or institutional use)
+6352028058,924 S MONTEBELLO BLVD   A,Residential,Single,1443,1,2005,400000,229000,2,Greenwood/Washington,Eastside Transit Corridor,1503,55,80,2.5,0.0,yes
+6352028059,924 S MONTEBELLO BLVD   B,Residential,Single,1460,1,2005,173391,158253,2,Greenwood/Washington,Eastside Transit Corridor,1583,55,80,2.5,0.0,yes
+6352028060,924 S MONTEBELLO BLVD   # C,Residential,Single,1474,1,2005,378439,184782,2,Greenwood/Washington,Eastside Transit Corridor,1641,55,80,2.5,0.0,yes
+6352028061,924 S MONTEBELLO BLVD   # D,Residential,Single,1932,1,2005,180336,193999,2,Greenwood/Washington,Eastside Transit Corridor,1722,55,80,2.5,0.0,yes
+6352028062,924 S MONTEBELLO BLVD   # E,Residential,Single,2093,1,2005,301865,199229,2,Greenwood/Washington,Eastside Transit Corridor,1710,55,80,2.5,0.0,yes
+6353004002,708 S MAPLE AVE,Residential,Single,2094,0,1946,40128,40128,2,Greenwood/Washington,Eastside Transit Corridor,2623,55,80,2.5,0.0,yes
+6353008900,,Government,Government Parcel,283,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,1894,55,80,2.5,0.0,no (public or institutional use)
+6353010030,859 S GREENWOOD AVE,Residential,Single,1671,1,1989,273857,283896,2,Greenwood/Washington,Eastside Transit Corridor,934,65,100,3.0,0.0,yes
+6353010031,861 S GREENWOOD AVE,Residential,Single,1668,1,1989,76864,278007,2,Greenwood/Washington,Eastside Transit Corridor,923,65,100,3.0,0.0,yes
+6353010032,863 S GREENWOOD AVE,Residential,Single,1665,1,1989,154734,216129,2,Greenwood/Washington,Eastside Transit Corridor,915,65,100,3.0,0.0,yes
+6353010033,865 S GREENWOOD AVE,Residential,Single,1670,1,1989,95929,159896,2,Greenwood/Washington,Eastside Transit Corridor,909,65,100,3.0,0.0,yes
+6353010034,867 S GREENWOOD AVE,Residential,Single,1671,1,1989,86210,156761,2,Greenwood/Washington,Eastside Transit Corridor,905,65,100,3.0,0.0,yes
+6353010035,869 S GREENWOOD AVE,Residential,Single,1671,1,1989,143487,215240,2,Greenwood/Washington,Eastside Transit Corridor,904,65,100,3.0,0.0,yes
+6353010036,871 S GREENWOOD AVE,Residential,Single,1675,1,1989,176482,229557,2,Greenwood/Washington,Eastside Transit Corridor,904,65,100,3.0,0.0,yes
+6353010037,873 S GREENWOOD AVE,Residential,Single,1885,1,1989,147162,239159,2,Greenwood/Washington,Eastside Transit Corridor,906,65,100,3.0,0.0,yes
+6353010038,875 S GREENWOOD AVE,Residential,Single,1675,1,1989,128110,243415,2,Greenwood/Washington,Eastside Transit Corridor,868,65,100,3.0,0.0,yes
+6353010039,877 S GREENWOOD AVE,Residential,Single,1674,1,1989,74302,256230,2,Greenwood/Washington,Eastside Transit Corridor,857,65,100,3.0,0.0,yes
+6353010040,879 S GREENWOOD AVE,Residential,Single,1674,1,1989,202426,304232,2,Greenwood/Washington,Eastside Transit Corridor,848,65,100,3.0,0.0,yes
+6353010041,881 S GREENWOOD AVE,Residential,Single,1666,1,1989,79850,224508,2,Greenwood/Washington,Eastside Transit Corridor,842,65,100,3.0,0.0,yes
+6353010042,883 S GREENWOOD AVE,Residential,Single,1675,1,1989,88910,162858,2,Greenwood/Washington,Eastside Transit Corridor,839,65,100,3.0,0.0,yes
+6353010043,885 S GREENWOOD AVE,Residential,Single,1678,1,1989,208556,290080,2,Greenwood/Washington,Eastside Transit Corridor,838,65,100,3.0,0.0,yes
+6353010044,887 S GREENWOOD AVE,Residential,Single,1681,1,1989,139805,209720,2,Greenwood/Washington,Eastside Transit Corridor,838,65,100,3.0,0.0,yes
+6353010045,889 S GREENWOOD AVE,Residential,Single,1897,1,1989,92155,302819,2,Greenwood/Washington,Eastside Transit Corridor,840,65,100,3.0,0.0,yes
+6353014800,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,193,0,,0,0,2,Greenwood/Washington,Eastside Transit Corridor,1199,65,100,3.0,0.0,yes

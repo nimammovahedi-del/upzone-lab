@@ -1,0 +1,1565 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+6241018022,14900 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",1148903,0,2009,50108235,54651743,2,Paramount/Rosecrans,SE Gateway,1366,55,80,2.5,2110.0,yes
+6241016044,14711 PARAMOUNT BLVD,Commercial,Commercial,830625,2,1968,2601573,710946,2,Paramount/Rosecrans,SE Gateway,1168,65,100,3.0,1906.9,yes
+6241001908,,Government,Government Parcel,600937,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1897,55,80,2.5,1103.6,no (public or institutional use)
+6241018019,14494 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",469332,0,1987,20936789,12499418,2,Paramount/Rosecrans,SE Gateway,1278,65,100,3.0,1077.4,yes
+6241001913,,Government,Government Parcel,575051,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1718,55,80,2.5,1056.1,no (public or institutional use)
+6241018035,14350 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",438394,0,1999,3936596,7960310,2,Paramount/Rosecrans,SE Gateway,1091,65,100,3.0,1006.4,yes
+6241004900,,Government,Government Parcel,430667,0,,0,0,2,Paramount/Rosecrans,SE Gateway,606,65,100,3.0,988.7,no (public or institutional use)
+6241017026,7770 ROSECRANS AVE,Commercial,Parking Lots (Commercial Use Properties),398045,0,1998,7143545,713306,2,Paramount/Rosecrans,SE Gateway,508,65,100,3.0,913.8,yes
+6264015910,,Residential,Single,459347,0,,0,0,2,I-105/C,C,2142,55,80,2.5,843.6,yes
+6241004903,,Government,Government Parcel,426701,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1559,55,80,2.5,783.7,no (public or institutional use)
+6241018021,7611 SOMERSET BLVD,Industrial,"Warehousing, Distribution, Storage",373962,0,1990,4983864,6736585,2,Paramount/Rosecrans,SE Gateway,2116,55,80,2.5,686.8,yes
+6236029025,14001 GARFIELD AVE,Industrial,Heavy Manufacturing,319676,0,1963,16236482,6494592,2,I-105/C,C,2095,55,80,2.5,587.1,yes
+6242020051,7701 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",247860,0,1963,13495292,118377,2,Paramount/Rosecrans,SE Gateway,966,65,100,3.0,569.0,yes
+6241017021,,Commercial,Parking Lots (Commercial Use Properties),239935,0,1998,4247591,69326,2,Paramount/Rosecrans,SE Gateway,876,65,100,3.0,550.8,yes
+6241016025,7815 SOMERSET BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,285834,0,1962,4191655,293239,2,Paramount/Rosecrans,SE Gateway,1882,55,80,2.5,524.9,yes
+6241016023,7775 SOMERSET BLVD,Industrial,"Warehousing, Distribution, Storage",284431,0,1980,1240339,855001,2,Paramount/Rosecrans,SE Gateway,2330,55,80,2.5,522.4,yes
+6241001912,,Government,Government Parcel,280662,0,,0,0,2,Paramount/Rosecrans,SE Gateway,2340,55,80,2.5,515.4,no (public or institutional use)
+6264007902,13330 ORIZABA AVE,Government,Government Parcel,277098,1,1990,0,0,2,I-105/C,SE Gateway,2333,55,80,2.5,508.9,no (public or institutional use)
+6241004901,,Government,Government Parcel,217142,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1236,65,100,3.0,498.5,no (public or institutional use)
+6242032901,13829 PARAMOUNT BLVD,Residential,Five or more apartments,205638,306,1991,0,0,2,I-105/C,C,933,65,100,3.0,472.1,yes
+6241004902,,Government,Government Parcel,215413,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1400,55,80,2.5,395.6,no (public or institutional use)
+6241017023,7770 ROSECRANS AVE,Recreational,Theaters,171327,11,1998,3006926,10169422,2,Paramount/Rosecrans,SE Gateway,407,65,100,3.0,393.3,no (public or institutional use)
+6241016074,7825 SOMERSET BLVD   D,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,207814,0,1990,440368,1698746,2,Paramount/Rosecrans,SE Gateway,2194,55,80,2.5,381.7,yes
+6241016049,14905 PARAMOUNT BLVD   A-1,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,205772,0,1990,130672,261354,2,Paramount/Rosecrans,SE Gateway,2194,55,80,2.5,377.9,yes
+6241004271,,Government,Government Parcel,164155,0,,141887,0,2,Paramount/Rosecrans,SE Gateway,523,65,100,3.0,376.8,no (public or institutional use)
+6242025004,7801 ROSECRANS AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",114430,0,1953,6804663,2989589,2,Paramount/Rosecrans,SE Gateway,128,85,140,4.0,367.8,yes
+6236027900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,183942,0,,0,0,2,I-105/C,C,1900,55,80,2.5,337.8,yes
+6242025902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,102924,0,,0,0,2,Paramount/Rosecrans,SE Gateway,0,85,140,4.0,330.8,yes
+6241017900,,Government,Government Parcel,142900,0,,0,0,2,Paramount/Rosecrans,SE Gateway,868,65,100,3.0,328.1,no (public or institutional use)
+6242019900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,142612,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1079,65,100,3.0,327.4,yes
+6242019271,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,140107,0,,412445,0,2,Paramount/Rosecrans,SE Gateway,1033,65,100,3.0,321.6,yes
+6241016903,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,145580,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1459,55,80,2.5,267.4,yes
+6242020034,7625 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,144498,0,1972,2225556,2628244,2,Paramount/Rosecrans,SE Gateway,1380,55,80,2.5,265.4,yes
+6236028271,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,144431,0,,168890,0,2,I-105/C,C,1927,55,80,2.5,265.3,yes
+6241001270,,Government,Government Parcel,142580,0,,117488,0,2,Paramount/Rosecrans,SE Gateway,2017,55,80,2.5,261.9,no (public or institutional use)
+6265012028,13940 PARAMOUNT BLVD,Residential,Five or more apartments,113285,100,1963,4629780,18727200,2,Paramount/Rosecrans,SE Gateway,1239,65,100,3.0,260.1,yes
+6242025271,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,78286,0,,102309,0,2,Paramount/Rosecrans,SE Gateway,116,85,140,4.0,251.6,yes
+6241016012,14813 PARAMOUNT BLVD   REAR,Institutional,Schools (Private),136899,0,1952,397582,493323,2,Paramount/Rosecrans,SE Gateway,1864,55,80,2.5,251.4,no (public or institutional use)
+6242025007,7747 ROSECRANS AVE,Industrial,Heavy Manufacturing,103375,0,1959,1645889,1258743,2,Paramount/Rosecrans,SE Gateway,657,65,100,3.0,237.3,yes
+6264006041,8052 ALHAMBRA AVE,Residential,Mobile Home Parks,127178,70,1948,2920276,215167,2,I-105/C,SE Gateway,1986,55,80,2.5,233.6,yes
+6241017031,7922 ROSECRANS AVE,Commercial,"Shopping Centers (Neighborhood, community)",101263,0,1990,2245498,4697833,2,Paramount/Rosecrans,SE Gateway,230,65,100,3.0,232.5,yes
+6242020049,7541 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",126009,0,1988,3176221,3150769,2,Paramount/Rosecrans,SE Gateway,1681,55,80,2.5,231.4,yes
+6241001910,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,124075,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1956,55,80,2.5,227.9,yes
+6236031053,7254 PETTERSON LN,Industrial,Industrial,114250,2,1984,6150000,2676000,2,I-105/C,C,2370,55,80,2.5,209.8,yes
+6236009802,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,113823,0,,0,0,2,I-105/C,C,2605,55,80,2.5,209.0,yes
+6241013028,8049 SOMERSET BLVD,Industrial,"Warehousing, Distribution, Storage",110370,1,1963,1748008,920166,2,Paramount/Rosecrans,SE Gateway,2635,55,80,2.5,202.7,yes
+6242021906,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,88190,0,,0,0,2,I-105/C,C,613,65,100,3.0,202.5,yes
+6242020048,,Industrial,"Warehousing, Distribution, Storage",86033,1,1986,3930527,949507,2,Paramount/Rosecrans,SE Gateway,1282,65,100,3.0,197.5,yes
+6241002019,8124 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,106694,0,1962,312565,572643,2,Paramount/Rosecrans,SE Gateway,1377,55,80,2.5,195.9,yes
+6242021908,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,60093,0,,0,0,2,I-105/C,C,86,85,140,4.0,193.1,yes
+6241018002,7640 ROSECRANS AVE,Commercial,Office Buildings,83991,0,1947,3502174,201715,2,Paramount/Rosecrans,SE Gateway,1089,65,100,3.0,192.8,yes
+6242020050,7521 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",98746,7,1987,1819588,3166065,2,Paramount/Rosecrans,SE Gateway,1881,55,80,2.5,181.4,yes
+6236031056,7301 QUIMBY AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,98702,0,1972,7577025,3788512,2,I-105/C,C,2562,55,80,2.5,181.3,yes
+6241018008,7508 ROSECRANS AVE,Commercial,"Shopping Centers (Neighborhood, community)",96985,2,1989,1661277,1704471,2,Paramount/Rosecrans,SE Gateway,1873,55,80,2.5,178.1,yes
+6265012020,13840 PARAMOUNT BLVD,Commercial,Stores,94933,0,1959,156213,1417524,2,I-105/C,C,1528,55,80,2.5,174.3,yes
+6241002026,8160 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",87614,0,1985,1199313,4111964,2,Paramount/Rosecrans,SE Gateway,1608,55,80,2.5,160.9,yes
+6241004904,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,69616,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1294,65,100,3.0,159.8,yes
+6241022094,14525 GARFIELD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,86267,0,2002,2696949,3432481,2,Paramount/Rosecrans,SE Gateway,2559,55,80,2.5,158.4,yes
+6241016052,14905 PARAMOUNT BLVD   B,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,84362,0,1990,78989,315986,2,Paramount/Rosecrans,SE Gateway,2195,55,80,2.5,154.9,yes
+6242020047,14066 GARFIELD AVE,Miscellaneous,Petroleum & Gas,84323,0,1965,3798037,154570,2,Paramount/Rosecrans,SE Gateway,1864,55,80,2.5,154.9,yes
+6241019019,7324 ROSECRANS AVE,Commercial,Commercial,79105,0,1975,437347,485219,2,Paramount/Rosecrans,SE Gateway,2339,55,80,2.5,145.3,yes
+6236031055,,Industrial,Industrial,78287,1,1990,9065369,676520,2,I-105/C,C,2631,55,80,2.5,143.8,yes
+6236003800,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,76329,0,,0,0,2,I-105/C,C,2611,55,80,2.5,140.2,yes
+6236021024,13733 GARFIELD AVE,Commercial,"Shopping Centers (Neighborhood, community)",55479,0,2010,3301417,2435472,2,I-105/C,C,1266,65,100,3.0,127.4,yes
+6236031017,14037 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",68935,2,1990,812862,1097367,2,I-105/C,C,2094,55,80,2.5,126.6,yes
+6241017024,7844 ROSECRANS AVE,Commercial,Office Buildings,52093,0,1960,1017197,886387,2,Paramount/Rosecrans,SE Gateway,251,65,100,3.0,119.6,yes
+6242020044,14042 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",64016,19,1992,895776,977215,2,Paramount/Rosecrans,SE Gateway,1722,55,80,2.5,117.6,yes
+6242023014,13919 ARTHUR AVE   NO 1,Residential,Single,49015,24,1989,42271,169109,2,I-105/C,C,937,65,100,3.0,112.5,yes
+6241004906,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,48630,0,,0,0,2,Paramount/Rosecrans,SE Gateway,523,65,100,3.0,111.6,yes
+6265017044,14025 ANDERSON ST   UNIT A,Residential,Single,56017,28,1985,174443,283746,2,Paramount/Rosecrans,SE Gateway,1562,55,80,2.5,102.9,yes
+6242025272,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,31850,0,,98728,0,2,Paramount/Rosecrans,SE Gateway,31,85,140,4.0,102.4,yes
+6236031052,7342 PETTERSON LN,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,54360,0,1992,5800000,665000,2,I-105/C,C,2014,55,80,2.5,99.8,yes
+6265012023,13902 PARAMOUNT BLVD,Industrial,"Warehousing, Distribution, Storage",50483,1,1984,2760201,1435304,2,Paramount/Rosecrans,SE Gateway,1672,55,80,2.5,92.7,yes
+6265016018,14064 ORIZABA AVE,Residential,Five or more apartments,38886,14,1962,87993,232292,2,Paramount/Rosecrans,SE Gateway,1137,65,100,3.0,89.3,yes
+6265015022,8131 ROSECRANS AVE,Commercial,Office Buildings,47022,0,1977,156876,2219203,2,Paramount/Rosecrans,SE Gateway,1328,55,80,2.5,86.4,yes
+6265017026,14040 ORIZABA AVE,Residential,Five or more apartments,37646,28,1963,1537407,2818585,2,Paramount/Rosecrans,SE Gateway,1240,65,100,3.0,86.4,yes
+6265014046,8032 ROSE ST   NO 1,Residential,Single,36878,18,1990,43758,175047,2,Paramount/Rosecrans,SE Gateway,744,65,100,3.0,84.7,yes
+6265014040,8020 ROSE ST,Residential,Five or more apartments,36839,31,1963,377843,1006529,2,Paramount/Rosecrans,SE Gateway,625,65,100,3.0,84.6,yes
+6241017903,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,36517,0,,0,0,2,Paramount/Rosecrans,SE Gateway,935,65,100,3.0,83.8,yes
+6265013022,14038 PARAMOUNT BLVD,Residential,Mobile Home Parks,36520,25,1949,1890900,282546,2,Paramount/Rosecrans,SE Gateway,759,65,100,3.0,83.8,yes
+6236032023,14105 GARFIELD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,45548,0,1954,168015,151761,2,Paramount/Rosecrans,SE Gateway,2339,55,80,2.5,83.7,yes
+6265013021,14026 PARAMOUNT BLVD,Residential,Five or more apartments,36471,26,1964,703585,868764,2,Paramount/Rosecrans,SE Gateway,862,65,100,3.0,83.7,yes
+6265013020,14020 PARAMOUNT BLVD,Industrial,"Warehousing, Distribution, Storage",36311,0,1976,572207,290014,2,Paramount/Rosecrans,SE Gateway,969,65,100,3.0,83.4,yes
+6242020001,14026 GARFIELD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,45248,0,1966,4896000,2073660,2,I-105/C,C,1982,55,80,2.5,83.1,yes
+6242020027,7625 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,45154,0,1972,694705,445716,2,Paramount/Rosecrans,SE Gateway,1380,55,80,2.5,82.9,yes
+6242033038,13947 PARAMOUNT BLVD,Residential,Five or more apartments,35677,48,1988,5689144,9156111,2,Paramount/Rosecrans,SE Gateway,1172,65,100,3.0,81.9,yes
+6265015024,8111 ROSECRANS AVE,Commercial,Stores,35496,1,1990,2537357,2298411,2,Paramount/Rosecrans,SE Gateway,1081,65,100,3.0,81.5,yes
+6242029028,13926 ARTHUR AVE,Residential,Five or more apartments,35080,10,1958,1558377,1275034,2,I-105/C,C,1179,65,100,3.0,80.5,yes
+6242030030,13824 ARTHUR AVE,Residential,Five or more apartments,35073,24,1987,2535690,3682790,2,I-105/C,C,604,65,100,3.0,80.5,yes
+6242030040,13827 MCCLURE AVE   1,Residential,Single,35054,17,1989,38429,153734,2,I-105/C,C,702,65,100,3.0,80.5,yes
+6242034029,14008 MCCLURE AVE,Residential,Five or more apartments,35080,24,1987,1141749,3128833,2,Paramount/Rosecrans,SE Gateway,889,65,100,3.0,80.5,yes
+6242034030,14009 PARAMOUNT BLVD,Residential,Five or more apartments,35079,48,1988,1500449,8377546,2,Paramount/Rosecrans,SE Gateway,970,65,100,3.0,80.5,yes
+6242034031,14042 MCCLURE AVE,Residential,Five or more apartments,35081,24,1988,1168564,2057548,2,Paramount/Rosecrans,SE Gateway,660,65,100,3.0,80.5,yes
+6265015026,14128 ORIZABA AVE,Residential,Single,34447,12,1990,41442,165828,2,Paramount/Rosecrans,SE Gateway,1082,65,100,3.0,79.1,yes
+6241014037,8075 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,41318,12,1980,413566,874201,2,Paramount/Rosecrans,SE Gateway,2491,55,80,2.5,75.9,yes
+6242024030,14005 ARTHUR AVE   1,Residential,Single,32830,22,1988,114699,160817,2,Paramount/Rosecrans,SE Gateway,1188,65,100,3.0,75.4,yes
+6242024053,13949 ARTHUR AVE   NO 1,Residential,Single,32791,16,1990,73735,220989,2,I-105/C,C,1315,65,100,3.0,75.3,yes
+6241020064,14361 GARFIELD AVE,Industrial,Industrial,40752,3,1978,3036221,1380100,2,Paramount/Rosecrans,SE Gateway,2391,55,80,2.5,74.8,yes
+6242023012,13841 ARTHUR AVE,Residential,Five or more apartments,32524,12,1963,665026,1519629,2,I-105/C,C,638,65,100,3.0,74.7,yes
+6236032030,7359 ROSECRANS AVE,Commercial,Stores,39844,0,2009,1881780,1864448,2,Paramount/Rosecrans,SE Gateway,2307,55,80,2.5,73.2,yes
+6236032013,7331 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",39007,0,1947,1768680,312120,2,Paramount/Rosecrans,SE Gateway,2577,55,80,2.5,71.6,yes
+6265017074,14039 ANDERSON ST,Residential,Single,37614,15,1990,279807,215944,2,Paramount/Rosecrans,SE Gateway,1507,55,80,2.5,69.1,yes
+6242025901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,29945,0,,0,0,2,Paramount/Rosecrans,SE Gateway,710,65,100,3.0,68.7,yes
+6241018036,7540 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",36972,0,2019,2788796,21194859,2,Paramount/Rosecrans,SE Gateway,1742,55,80,2.5,67.9,yes
+6241004905,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,29259,0,,0,0,2,Paramount/Rosecrans,SE Gateway,501,65,100,3.0,67.2,yes
+6241018004,7616 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,36398,0,1979,287642,526214,2,Paramount/Rosecrans,SE Gateway,1483,55,80,2.5,66.8,yes
+6241018001,7718 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",28402,1,1988,398271,811799,2,Paramount/Rosecrans,SE Gateway,991,65,100,3.0,65.2,yes
+6242033027,13924 MCCLURE AVE,Residential,Five or more apartments,35079,22,1987,396082,2798764,2,Paramount/Rosecrans,SE Gateway,1397,55,80,2.5,64.4,yes
+6242021902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,27536,0,,0,0,2,Paramount/Rosecrans,SE Gateway,906,65,100,3.0,63.2,yes
+6242034032,14051 PARAMOUNT BLVD,Commercial,Store Combination,26291,2,1955,505294,346133,2,Paramount/Rosecrans,SE Gateway,552,65,100,3.0,60.4,yes
+6265014018,8035 ROSECRANS AVE,Commercial,Store Combination,26171,6,1923,282944,212508,2,Paramount/Rosecrans,SE Gateway,669,65,100,3.0,60.1,yes
+6241002020,8140 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31078,0,1963,150764,550134,2,Paramount/Rosecrans,SE Gateway,1349,55,80,2.5,57.1,yes
+6265014044,14156 PARAMOUNT BLVD,Commercial,Stores,24695,0,1988,768173,1113078,2,Paramount/Rosecrans,SE Gateway,432,65,100,3.0,56.7,yes
+6236031030,14059 GARFIELD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,30561,0,,1633638,858248,2,Paramount/Rosecrans,SE Gateway,2359,55,80,2.5,56.1,yes
+6241021085,14503 GARFIELD AVE,Industrial,Open Storage,30231,0,1939,832758,64051,2,Paramount/Rosecrans,SE Gateway,2472,55,80,2.5,55.5,yes
+6236031044,7322 QUIMBY AVE,Industrial,"Warehousing, Distribution, Storage",30071,0,1969,513979,299812,2,I-105/C,C,2578,55,80,2.5,55.2,yes
+6241003002,8034 ROSECRANS AVE,Residential,Five or more apartments,24055,6,1946,108497,18717,2,Paramount/Rosecrans,SE Gateway,789,65,100,3.0,55.2,yes
+6236017013,7226 CORTLAND AVE,Residential,Single,29959,1,1977,593799,278771,2,I-105/C,C,2560,55,80,2.5,55.0,yes
+6241016906,,Government,Government Parcel,29464,0,1990,0,0,2,Paramount/Rosecrans,SE Gateway,2491,55,80,2.5,54.1,no (public or institutional use)
+6236023066,13825 GARFIELD AVE,Residential,Five or more apartments,23508,5,,267767,138166,2,I-105/C,C,1314,65,100,3.0,54.0,yes
+6265014071,8000 ROSE ST,Residential,Single,23266,6,2006,128107,348834,2,Paramount/Rosecrans,SE Gateway,500,65,100,3.0,53.4,yes
+6241002003,8116 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,23001,0,1964,703385,175841,2,Paramount/Rosecrans,SE Gateway,1251,65,100,3.0,52.8,yes
+6242032038,13864 MCCLURE AVE,Residential,Five or more apartments,22770,10,1942,653394,1156514,2,I-105/C,C,1144,65,100,3.0,52.3,yes
+6241013027,8025 SOMERSET BLVD,Institutional,Churches,27542,0,1946,637838,122946,2,Paramount/Rosecrans,SE Gateway,2621,55,80,2.5,50.6,no (public or institutional use)
+6242030058,13802 ARTHUR AVE   NO 1,Residential,Single,21257,10,1990,34247,125054,2,I-105/C,C,467,65,100,3.0,48.8,yes
+6265013010,14045 ORIZABA AVE,Residential,Five or more apartments,21269,11,1963,534945,802434,2,Paramount/Rosecrans,SE Gateway,962,65,100,3.0,48.8,yes
+6265014036,8021 ROSECRANS AVE,Commercial,Office Buildings,20526,0,1971,113500,276805,2,Paramount/Rosecrans,SE Gateway,568,65,100,3.0,47.1,yes
+6265017099,14015 ANDERSON ST,Residential,Five or more apartments,24991,19,1963,1957063,2935597,2,Paramount/Rosecrans,SE Gateway,1578,55,80,2.5,45.9,yes
+6236027901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,24925,0,,0,0,2,I-105/C,C,1839,55,80,2.5,45.8,yes
+6241017901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,19849,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1233,65,100,3.0,45.6,yes
+6241003003,8046 ROSECRANS AVE,Commercial,Store Combination,19787,7,1920,248601,139831,2,Paramount/Rosecrans,SE Gateway,916,65,100,3.0,45.4,yes
+6265017105,14052 ORIZABA AV,Residential,Five or more apartments,19221,8,1987,478555,557755,2,Paramount/Rosecrans,SE Gateway,1210,65,100,3.0,44.1,yes
+6265016015,14124 ORIZABA AVE,Residential,Five or more apartments,19103,5,1946,1000000,700000,2,Paramount/Rosecrans,SE Gateway,1093,65,100,3.0,43.9,yes
+6242022013,13801 ARTHUR AVE,Residential,Five or more apartments,18741,5,1947,348076,1628866,2,I-105/C,C,270,65,100,3.0,43.0,yes
+6241003001,8020 ROSECRANS AVE,Commercial,Stores,18744,0,1962,213157,253133,2,Paramount/Rosecrans,SE Gateway,551,65,100,3.0,43.0,yes
+6265016031,14110 ORIZABA AVE,Residential,Single,18737,5,1978,42177,123551,2,Paramount/Rosecrans,SE Gateway,1119,65,100,3.0,43.0,yes
+6265016042,14118 ORIZABA AVE   UNIT 1,Residential,Single,18685,9,1990,104406,156614,2,Paramount/Rosecrans,SE Gateway,1104,65,100,3.0,42.9,yes
+6265013032,14025 ORIZABA AVE,Residential,Single,18510,5,1980,227478,142165,2,Paramount/Rosecrans,SE Gateway,1088,65,100,3.0,42.5,yes
+6265017012,14056 ORIZABA AVE,Residential,Five or more apartments,18473,9,1988,414369,753415,2,Paramount/Rosecrans,SE Gateway,1183,65,100,3.0,42.4,yes
+6265017033,14032 ORIZABA AVE   UNIT   A,Residential,Single,18429,9,1981,50691,152137,2,Paramount/Rosecrans,SE Gateway,1307,65,100,3.0,42.3,yes
+6242029052,13940 ARTHUR AVE,Residential,Five or more apartments,23003,6,1947,652032,639957,2,I-105/C,C,1323,55,80,2.5,42.2,yes
+6242033006,13933 PARAMOUNT BLVD,Residential,Single,23003,1,,89750,16222,2,Paramount/Rosecrans,SE Gateway,1376,55,80,2.5,42.2,yes
+6265013048,14015 ORIZABA AV   #1,Residential,Single,18403,8,1989,32909,131676,2,Paramount/Rosecrans,SE Gateway,1182,65,100,3.0,42.2,yes
+6265014006,8044 ROSE ST,Residential,Five or more apartments,18374,9,1987,307387,645527,2,Paramount/Rosecrans,SE Gateway,863,65,100,3.0,42.2,yes
+6242035004,14143 PARAMOUNT BLVD,Commercial,Stores,17987,0,1956,888539,762545,2,Paramount/Rosecrans,SE Gateway,211,65,100,3.0,41.3,yes
+6265014065,8008 ROSE ST,Residential,Single,17982,5,2002,113105,290034,2,Paramount/Rosecrans,SE Gateway,568,65,100,3.0,41.3,yes
+6265013008,14033 ORIZABA AVE,Residential,Three Units (Any Combination),17913,3,1964,482986,301865,2,Paramount/Rosecrans,SE Gateway,1045,65,100,3.0,41.1,yes
+6265013040,14019 ORIZABA AVE   1,Residential,Single,17911,8,1990,349146,237354,2,Paramount/Rosecrans,SE Gateway,1135,65,100,3.0,41.1,yes
+6236032014,14135 GARFIELD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,22002,0,1962,1485691,742845,2,Paramount/Rosecrans,SE Gateway,2289,55,80,2.5,40.4,yes
+6242029009,13927 MCCLURE AVE,Residential,Five or more apartments,17542,6,1959,178073,244368,2,I-105/C,C,1277,65,100,3.0,40.3,yes
+6242029011,13913 MCCLURE AVE,Residential,Five or more apartments,17544,8,1991,796478,2104981,2,I-105/C,C,1148,65,100,3.0,40.3,yes
+6242029036,13920 ARTHUR AVE   UNIT   1,Residential,Single,17557,8,1979,154894,137760,2,I-105/C,C,1107,65,100,3.0,40.3,yes
+6242029044,13917 MCCLURE AVE   NO 1,Residential,Single,17538,8,1990,65616,147998,2,I-105/C,C,1212,65,100,3.0,40.3,yes
+6242030003,13867 MCCLURE AVE,Residential,Single,17546,5,2010,391034,1551158,2,I-105/C,C,929,65,100,3.0,40.3,yes
+6242030005,13849 MCCLURE AVE,Residential,Five or more apartments,17542,5,1939,401198,302277,2,I-105/C,C,824,65,100,3.0,40.3,yes
+6242030006,13841 MCCLURE AVE,Residential,Three Units (Any Combination),17540,3,1956,228997,119465,2,I-105/C,C,778,65,100,3.0,40.3,yes
+6242030018,13818 ARTHUR AVE,Residential,Five or more apartments,17545,14,1963,84808,377029,2,I-105/C,C,550,65,100,3.0,40.3,yes
+6242033022,13948 MCCLURE AVE,Residential,Five or more apartments,17540,12,1965,57735,240550,2,Paramount/Rosecrans,SE Gateway,1244,65,100,3.0,40.3,yes
+6242034003,14039 PARAMOUNT BLVD,Residential,Five or more apartments,17540,6,1948,335795,75139,2,Paramount/Rosecrans,SE Gateway,668,65,100,3.0,40.3,yes
+6242034004,14033 PARAMOUNT BLVD,Residential,Five or more apartments,17540,12,1990,2164864,1569526,2,Paramount/Rosecrans,SE Gateway,743,65,100,3.0,40.3,yes
+6242034007,14017 PARAMOUNT BLVD,Commercial,Store Combination,17541,10,1955,279828,167889,2,Paramount/Rosecrans,SE Gateway,894,65,100,3.0,40.3,yes
+6242034015,14028 MCCLURE AVE,Residential,Single,17540,1,1941,57735,95200,2,Paramount/Rosecrans,SE Gateway,813,65,100,3.0,40.3,yes
+6242034018,14048 MCCLURE AVE,Residential,Five or more apartments,17552,5,1963,1210000,550000,2,Paramount/Rosecrans,SE Gateway,584,65,100,3.0,40.3,yes
+6242034028,14023 PARAMOUNT BLVD,Industrial,"Warehousing, Distribution, Storage",17538,2,1984,1065414,822735,2,Paramount/Rosecrans,SE Gateway,819,65,100,3.0,40.3,yes
+6242030033,13855 MCCLURE AVE   NO 1,Residential,Single,17529,7,1989,313200,256800,2,I-105/C,C,875,65,100,3.0,40.2,yes
+6242033026,7913 HOWE ST,Residential,Five or more apartments,17516,6,1951,811497,540997,2,Paramount/Rosecrans,SE Gateway,1168,65,100,3.0,40.2,yes
+6265014017,8037 ROSECRANS AVE,Residential,Four Units (Any Combination),17260,4,,293596,184741,2,Paramount/Rosecrans,SE Gateway,790,65,100,3.0,39.6,yes
+6265013027,14006 PARAMOUNT BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",17114,0,1959,1146520,124848,2,Paramount/Rosecrans,SE Gateway,1079,65,100,3.0,39.3,yes
+6265014016,8043 ROSECRANS AVE,Residential,Five or more apartments,16919,9,1990,1071825,1205804,2,Paramount/Rosecrans,SE Gateway,851,65,100,3.0,38.8,yes
+6241016011,14813 PARAMOUNT BLVD,Institutional,Schools (Private),20803,0,1952,98741,280046,2,Paramount/Rosecrans,SE Gateway,1873,55,80,2.5,38.2,no (public or institutional use)
+6242024006,14033 ARTHUR AVE,Residential,Three Units (Any Combination),16435,3,1925,683000,300000,2,Paramount/Rosecrans,SE Gateway,1010,65,100,3.0,37.7,yes
+6242024007,14029 ARTHUR AVE,Residential,Five or more apartments,16434,9,1949,628023,910635,2,Paramount/Rosecrans,SE Gateway,1067,65,100,3.0,37.7,yes
+6242024008,14019 ARTHUR AVE,Residential,Five or more apartments,16416,5,1956,892413,501981,2,Paramount/Rosecrans,SE Gateway,1126,65,100,3.0,37.7,yes
+6242024020,13965 ARTHUR AVE   A,Residential,Single,16414,8,1987,110154,164919,2,Paramount/Rosecrans,SE Gateway,1315,65,100,3.0,37.7,yes
+6242023001,13939 ARTHUR AVE,Residential,Two Units,16378,2,1947,515283,287205,2,I-105/C,C,1240,65,100,3.0,37.6,yes
+6242023002,13933 ARTHUR AVE,Residential,Five or more apartments,16357,7,1963,322565,678061,2,I-105/C,C,1164,65,100,3.0,37.6,yes
+6242028012,14025 MCCLURE AVE,Residential,Four Units (Any Combination),16381,4,1959,426166,369424,2,Paramount/Rosecrans,SE Gateway,833,65,100,3.0,37.6,yes
+6236003004,7236 ROOD ST,Residential,Two Units,20443,2,1955,535446,167325,2,I-105/C,C,2551,55,80,2.5,37.5,yes
+6242023004,13903 ARTHUR AVE,Residential,Five or more apartments,16300,8,1963,982631,1473946,2,I-105/C,C,862,65,100,3.0,37.4,yes
+6242023005,13861 ARTHUR AVE,Residential,Five or more apartments,16284,12,1964,313195,899522,2,I-105/C,C,787,65,100,3.0,37.4,yes
+6242022001,13811 ARTHUR AVE,Residential,Five or more apartments,16205,9,1958,617289,779819,2,I-105/C,C,348,65,100,3.0,37.2,yes
+6242023011,13821 ARTHUR AVE,Residential,Three Units (Any Combination),16224,3,1949,203791,361569,2,I-105/C,C,418,65,100,3.0,37.2,yes
+6242020040,14116 GARFIELD AVE,Commercial,Office Buildings,20227,0,1956,92028,14823,2,Paramount/Rosecrans,SE Gateway,2013,55,80,2.5,37.1,yes
+6242020052,14134 GARFIELD AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",20182,0,1950,683284,53582,2,Paramount/Rosecrans,SE Gateway,2007,55,80,2.5,37.1,yes
+6242020035,,Commercial,Parking Lots (Commercial Use Properties),20135,0,1971,812741,62513,2,Paramount/Rosecrans,SE Gateway,2006,55,80,2.5,37.0,yes
+6242020031,7511 ROSECRANS AVE,Commercial,Service Stations,20076,0,2003,750222,500144,2,Paramount/Rosecrans,SE Gateway,2006,55,80,2.5,36.9,yes
+6265014015,8055 ROSECRANS AVE,Commercial,Stores,16075,0,1990,499507,476454,2,Paramount/Rosecrans,SE Gateway,911,65,100,3.0,36.9,yes
+6241013029,15000 PARAMOUNT BLVD,Commercial,Stores,20029,0,1962,925276,825248,2,Paramount/Rosecrans,SE Gateway,2548,55,80,2.5,36.8,yes
+6236032015,14125 GARFIELD AVE,Commercial,"Restaurants, Cocktail Lounges",20003,0,1963,1324895,955028,2,Paramount/Rosecrans,SE Gateway,2314,55,80,2.5,36.7,yes
+6236032031,14113 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",20003,0,1958,2320275,133859,2,Paramount/Rosecrans,SE Gateway,2325,55,80,2.5,36.7,yes
+6241019018,7352 ROSECRANS AVE,Commercial,Service Stations,20009,0,1981,551927,67596,2,Paramount/Rosecrans,SE Gateway,2320,55,80,2.5,36.7,yes
+6242032033,13839 PARAMOUNT BLVD,Institutional,"Cemeteries, Mausoleums, Mortuaries",19862,2,1955,1400000,790000,2,I-105/C,C,1419,55,80,2.5,36.5,no (public or institutional use)
+6236032026,7337 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,19603,0,1950,101486,212,2,Paramount/Rosecrans,SE Gateway,2507,55,80,2.5,36.0,yes
+6265017024,14053 ANDERSON ST,Residential,Five or more apartments,19238,6,1962,1275000,765000,2,Paramount/Rosecrans,SE Gateway,1482,55,80,2.5,35.3,yes
+6242035014,14127 COLORADO AVE,Residential,Four Units (Any Combination),10875,4,1938,79904,116410,2,Paramount/Rosecrans,SE Gateway,159,85,140,4.0,35.0,yes
+6236031035,14045 GARFIELD AVE,Commercial,Stores,18979,0,1972,338883,338883,2,I-105/C,C,2227,55,80,2.5,34.9,yes
+6236031037,7329 QUIMBY AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,19001,0,1968,149005,112942,2,I-105/C,C,2386,55,80,2.5,34.9,yes
+6265017017,14026 ORIZABA AVE,Residential,Five or more apartments,18977,6,1932,129421,288743,2,Paramount/Rosecrans,SE Gateway,1342,55,80,2.5,34.9,yes
+6265017090,14020 ORIZABA AVE   NO    1A,Residential,Single,18969,7,1993,219844,155019,2,Paramount/Rosecrans,SE Gateway,1381,55,80,2.5,34.8,yes
+6236031036,7339 QUIMBY AVE,Industrial,"Warehousing, Distribution, Storage",18901,0,1968,558332,239277,2,I-105/C,C,2305,55,80,2.5,34.7,yes
+6265013009,14037 ORIZABA AVE,Residential,Four Units (Any Combination),15113,4,1947,422611,301865,2,Paramount/Rosecrans,SE Gateway,1009,65,100,3.0,34.7,yes
+6236031038,7321 QUIMBY AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,18697,0,1970,80992,139007,2,I-105/C,C,2473,55,80,2.5,34.3,yes
+6265017025,14059 ANDERSON ST,Residential,Five or more apartments,18615,6,1962,1275000,765000,2,Paramount/Rosecrans,SE Gateway,1461,55,80,2.5,34.2,yes
+6241020019,7333 RICHFIELD ST,Residential,Three Units (Any Combination),18418,12,1938,65577,76209,2,Paramount/Rosecrans,SE Gateway,2606,55,80,2.5,33.8,yes
+6264006015,8044 ALHAMBRA AVE,Residential,Five or more apartments,18424,6,1946,597927,338367,2,I-105/C,SE Gateway,2217,55,80,2.5,33.8,yes
+6242018021,7664 RACINE AVE,Residential,Single,14664,1,1941,105521,181643,2,Paramount/Rosecrans,SE Gateway,1133,65,100,3.0,33.7,yes
+6264006018,8027 GOLDEN AVE,Residential,Four Units (Any Combination),18320,4,1955,710000,420000,2,I-105/C,SE Gateway,1889,55,80,2.5,33.6,yes
+6264006022,8109 GOLDEN AVE,Residential,Three Units (Any Combination),18268,3,1943,472354,577273,2,I-105/C,SE Gateway,2136,55,80,2.5,33.6,yes
+6264006025,8121 GOLDEN AV,Residential,Five or more apartments,18268,6,1948,54530,124364,2,I-105/C,SE Gateway,2238,55,80,2.5,33.5,yes
+6264006012,8024 ALHAMBRA AVE,Residential,Five or more apartments,18197,5,1955,166113,235889,2,I-105/C,SE Gateway,2083,55,80,2.5,33.4,yes
+6264006019,8031 GOLDEN AVE,Residential,Five or more apartments,18200,6,1947,710000,660000,2,I-105/C,SE Gateway,1937,55,80,2.5,33.4,yes
+6264006013,8030 ALHAMBRA AVE,Residential,Two Units,18055,2,1946,613533,206369,2,I-105/C,SE Gateway,2127,55,80,2.5,33.2,yes
+6264006014,8036 ALHAMBRA AVE,Residential,Five or more apartments,17838,5,1949,761814,589057,2,I-105/C,SE Gateway,2172,55,80,2.5,32.8,yes
+6242028048,,Residential,Single,14060,0,,22,0,2,Paramount/Rosecrans,SE Gateway,684,65,100,3.0,32.3,yes
+6242029007,13943 MCCLURE AVE,Residential,Four Units (Any Combination),17540,4,1944,486618,370926,2,Paramount/Rosecrans,SE Gateway,1333,55,80,2.5,32.2,yes
+6242029008,13937 MCCLURE AVE,Residential,Five or more apartments,17539,7,1946,57735,132760,2,I-105/C,C,1344,55,80,2.5,32.2,yes
+6242033007,13927 PARAMOUNT BLVD,Commercial,Office Buildings,17541,0,1946,1298917,432972,2,Paramount/Rosecrans,SE Gateway,1476,55,80,2.5,32.2,yes
+6242033010,13911 PARAMOUNT BLVD,Commercial,Stores,17535,1,1968,82239,63056,2,I-105/C,C,1493,55,80,2.5,32.2,yes
+6242033021,13942 MCCLURE AVE,Residential,Five or more apartments,17535,12,1965,57735,240550,2,Paramount/Rosecrans,SE Gateway,1320,55,80,2.5,32.2,yes
+6242033024,13919 PARAMOUNT BLVD,Residential,Five or more apartments,17539,20,1961,595009,1257024,2,I-105/C,C,1544,55,80,2.5,32.2,yes
+6242033030,13918 MCCLURE AVE   NO 1,Residential,Single,17540,8,1982,95749,166940,2,I-105/C,C,1381,55,80,2.5,32.2,yes
+6242033040,13912 MCCLURE AVE   NO     1,Residential,Single,17522,7,1993,44322,177306,2,I-105/C,C,1324,55,80,2.5,32.2,yes
+6265015021,8153 ROSECRANS AVE,Residential,Four Units (Any Combination),17260,4,1922,324996,162491,2,Paramount/Rosecrans,SE Gateway,1528,55,80,2.5,31.7,yes
+6265016029,14067 ANDERSON ST,Residential,Two Units,16589,2,1963,364062,197936,2,Paramount/Rosecrans,SE Gateway,1424,55,80,2.5,30.5,yes
+6241020044,14333 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",16222,0,2005,1003965,580066,2,Paramount/Rosecrans,SE Gateway,2361,55,80,2.5,29.8,yes
+6242026006,7830 ROSE ST,Residential,Single,12940,1,1952,448100,155515,2,Paramount/Rosecrans,SE Gateway,378,65,100,3.0,29.7,yes
+6241016019,14819 PARAMOUNT BLVD,Institutional,Churches,16001,0,1954,75990,223035,2,Paramount/Rosecrans,SE Gateway,2102,55,80,2.5,29.4,no (public or institutional use)
+6241014036,14906 PARAMOUNT BLVD,Commercial,Professional Buildings,15784,0,1964,554456,576407,2,Paramount/Rosecrans,SE Gateway,2226,55,80,2.5,29.0,yes
+6236018002,7230 CORTLAND AVE,Residential,Three Units (Any Combination),15780,3,1966,233178,229488,2,I-105/C,C,2469,55,80,2.5,29.0,yes
+6236016011,7224 WALNUT AVE,Residential,Five or more apartments,15743,8,1965,1144440,1092420,2,I-105/C,SE Gateway,2624,55,80,2.5,28.9,yes
+6242024003,14049 ARTHUR AVE,Residential,Four Units (Any Combination),12541,4,1966,38723,86244,2,Paramount/Rosecrans,SE Gateway,916,65,100,3.0,28.8,yes
+6236031043,7332 QUIMBY AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15445,0,1967,576523,146044,2,I-105/C,C,2512,55,80,2.5,28.4,yes
+6265013038,8042 HOWE ST,Residential,Four Units (Any Combination),12382,4,1957,294354,386928,2,Paramount/Rosecrans,SE Gateway,1292,65,100,3.0,28.4,yes
+6236032027,14105 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",15399,0,1965,54233,79488,2,Paramount/Rosecrans,SE Gateway,2513,55,80,2.5,28.3,yes
+6266014058,,Residential,Five or more apartments,15296,0,,4500000,0,2,Lakewood Blvd Station,C,2639,55,80,2.5,28.1,yes
+6241021036,14523 GARFIELD AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",15124,0,1960,1173000,510000,2,Paramount/Rosecrans,SE Gateway,2534,55,80,2.5,27.8,yes
+6241021035,14517 GARFIELD AVE,Residential,Single,15099,1,1938,387600,163200,2,Paramount/Rosecrans,SE Gateway,2509,55,80,2.5,27.7,yes
+6242029023,13952 ARTHUR AVE,Residential,Three Units (Any Combination),12058,3,1937,321988,531461,2,Paramount/Rosecrans,SE Gateway,1311,65,100,3.0,27.7,yes
+6241017270,,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",12026,0,,32999,0,2,Paramount/Rosecrans,SE Gateway,266,65,100,3.0,27.6,yes
+6242035009,14101 PARAMOUNT BLVD,Commercial,Professional Buildings,12002,0,1946,801493,592405,2,Paramount/Rosecrans,SE Gateway,415,65,100,3.0,27.6,yes
+6242035030,14121 PARAMOUNT BLVD,Commercial,"Restaurants, Cocktail Lounges",12001,0,1990,102370,763509,2,Paramount/Rosecrans,SE Gateway,296,65,100,3.0,27.6,yes
+6241020045,14337 GARFIELD AVE,Industrial,"Warehousing, Distribution, Storage",14946,1,1984,1321308,711633,2,Paramount/Rosecrans,SE Gateway,2376,55,80,2.5,27.4,yes
+6242029017,13912 ARTHUR AVE,Residential,Single,11816,1,1949,156761,67397,2,I-105/C,C,1037,65,100,3.0,27.1,yes
+6265014041,14136 PARAMOUNT BLVD,Commercial,Commercial,11784,0,,40825,0,2,Paramount/Rosecrans,SE Gateway,436,65,100,3.0,27.1,yes
+6265014043,14128 PARAMOUNT BLVD,Industrial,"Warehousing, Distribution, Storage",11573,0,1983,1122000,357000,2,Paramount/Rosecrans,SE Gateway,458,65,100,3.0,26.6,yes
+6242029016,7820 PEARLE ST,Residential,Single,11421,1,1947,180295,220106,2,I-105/C,C,1042,65,100,3.0,26.2,yes
+6264006032,13323 ORIZABA AVE,Residential,Five or more apartments,14045,6,1955,182341,133189,2,I-105/C,SE Gateway,2453,55,80,2.5,25.8,yes
+6241016026,,Industrial,Industrial,13859,0,,44975,0,2,Paramount/Rosecrans,SE Gateway,1880,55,80,2.5,25.5,yes
+6242023010,13829 ARTHUR AVE,Residential,Two Units,11116,2,1953,694163,407012,2,I-105/C,C,491,65,100,3.0,25.5,yes
+6242030069,13873 MCCLURE AVE,Residential,Single,10989,3,2006,178636,415306,2,I-105/C,C,1043,65,100,3.0,25.2,yes
+6242035013,14117 COLORADO AVE,Residential,Two Units,10877,2,1938,409966,532801,2,Paramount/Rosecrans,SE Gateway,233,65,100,3.0,25.0,yes
+6241015021,8051 2ND ST,Residential,Single,13579,1,1939,28228,33225,2,Paramount/Rosecrans,SE Gateway,2192,55,80,2.5,24.9,yes
+6241018032,7600 ROSECRANS AVE,Commercial,Store Combination,13469,0,1948,384347,384481,2,Paramount/Rosecrans,SE Gateway,1677,55,80,2.5,24.7,yes
+6241018033,7610 ROSECRANS AVE,Commercial,"Restaurants, Cocktail Lounges",13471,0,1954,621361,587141,2,Paramount/Rosecrans,SE Gateway,1611,55,80,2.5,24.7,yes
+6242023008,13837 ARTHUR AVE,Residential,Four Units (Any Combination),10701,4,1963,418171,235219,2,I-105/C,C,589,65,100,3.0,24.6,yes
+6242023009,13831 ARTHUR AVE,Residential,Single,10648,1,1955,42150,57937,2,I-105/C,C,541,65,100,3.0,24.4,yes
+6264006024,8115 GOLDEN AVE,Residential,Five or more apartments,13219,5,1958,355790,473731,2,I-105/C,SE Gateway,2187,55,80,2.5,24.3,yes
+6236023085,7441 ROOD ST.,Residential,Single,13117,1,1952,258034,62798,2,I-105/C,C,1461,55,80,2.5,24.1,yes
+6236031023,7314 PETTERSON LN,Industrial,"Warehousing, Distribution, Storage",13021,0,1963,948189,352501,2,I-105/C,C,2315,55,80,2.5,23.9,yes
+6242002017,13724 GARFIELD AVE,Residential,Single,10331,0,,530000,0,2,I-105/C,C,1060,65,100,3.0,23.7,yes
+6242024002,14053 ARTHUR AVE,Residential,Four Units (Any Combination),10145,4,1962,131058,165750,2,Paramount/Rosecrans,SE Gateway,884,65,100,3.0,23.3,yes
+6242028027,14033 MCCLURE AVE,Residential,Single,10152,1,1934,236356,144760,2,Paramount/Rosecrans,SE Gateway,759,65,100,3.0,23.3,yes
+6242035019,14126 MCCLURE AVE,Residential,Single,7250,1,1958,238245,95770,2,Paramount/Rosecrans,SE Gateway,158,85,140,4.0,23.3,yes
+6265022045,8324 QUIMBY ST,Residential,Three Units (Any Combination),12581,3,1951,67485,24714,2,Paramount/Rosecrans,SE Gateway,2378,55,80,2.5,23.1,yes
+6241005020,14701 JETMORE AVE,Residential,Single,12507,1,1955,254232,72165,2,Paramount/Rosecrans,SE Gateway,2089,55,80,2.5,23.0,yes
+6241014027,8029 1ST ST,Residential,Five or more apartments,12405,6,1940,29971,156213,2,Paramount/Rosecrans,SE Gateway,2415,55,80,2.5,22.8,yes
+6241016043,,Institutional,Churches,12390,0,1993,256570,1710,2,Paramount/Rosecrans,SE Gateway,1811,55,80,2.5,22.8,no (public or institutional use)
+6242004021,13610 RACINE AVE,Residential,Single,9922,1,1940,306607,258865,2,I-105/C,SE Gateway,936,65,100,3.0,22.8,yes
+6236023067,7309 ROOD ST,Residential,Single,12353,1,1940,159477,76396,2,I-105/C,C,2424,55,80,2.5,22.7,yes
+6265017097,14016 ORIZABA AVE,Residential,Three Units (Any Combination),12367,3,1940,190571,139850,2,Paramount/Rosecrans,SE Gateway,1421,55,80,2.5,22.7,yes
+6242018020,7660 RACINE AVE,Residential,Single,9834,1,1941,47789,61524,2,Paramount/Rosecrans,SE Gateway,1179,65,100,3.0,22.6,yes
+6242009018,13809 FACADE AVE,Residential,Single,9701,1,1941,161018,155495,2,I-105/C,C,285,65,100,3.0,22.3,yes
+6242035018,14130 MCCLURE AVE,Residential,Two Units,6802,2,1972,230605,102487,2,Paramount/Rosecrans,SE Gateway,75,85,140,4.0,21.9,yes
+6242028004,14053 MCCLURE AVE,Residential,Two Units,9392,2,1949,190589,311542,2,Paramount/Rosecrans,SE Gateway,593,65,100,3.0,21.6,yes
+6242033014,7910 PEARLE ST,Residential,Five or more apartments,11707,8,1964,49978,137760,2,I-105/C,C,1327,55,80,2.5,21.5,yes
+6236026026,7472 LIONEL ST,Residential,Single,11573,1,1941,562864,97418,2,I-105/C,C,1705,55,80,2.5,21.3,yes
+6242035016,14139 COLORADO AVE,Commercial,Parking Lots (Commercial Use Properties),6637,0,1970,282278,1158,2,Paramount/Rosecrans,SE Gateway,72,85,140,4.0,21.3,yes
+6242008005,13826 FACADE AVE,Residential,Single,9214,1,1941,578536,144632,2,I-105/C,C,477,65,100,3.0,21.2,yes
+6242008006,13832 FACADE AVE,Residential,Single,9217,1,1940,252209,77071,2,I-105/C,C,539,65,100,3.0,21.2,yes
+6242026010,7818 ROSE ST,Residential,Three Units (Any Combination),9239,3,1931,497474,269262,2,Paramount/Rosecrans,SE Gateway,507,65,100,3.0,21.2,yes
+6241003007,8112 ROSECRANS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9241,0,1969,376811,263765,2,Paramount/Rosecrans,SE Gateway,1202,65,100,3.0,21.2,yes
+6242008003,13814 FACADE AVE,Residential,Single,9202,1,1941,390286,352781,2,I-105/C,C,354,65,100,3.0,21.1,yes
+6242008004,13820 FACADE AVE,Residential,Single,9180,1,1940,328746,139325,2,I-105/C,C,416,65,100,3.0,21.1,yes
+6242033005,13943 PARAMOUNT BLVD,Residential,Single,11503,1,1914,143801,56259,2,Paramount/Rosecrans,SE Gateway,1326,55,80,2.5,21.1,yes
+6242008002,13808 FACADE AVE,Residential,Single,9165,1,1940,580183,145045,2,I-105/C,C,292,65,100,3.0,21.0,yes
+6242028029,7831 ROSE ST,Residential,Two Units,9128,2,1958,367891,732056,2,Paramount/Rosecrans,SE Gateway,598,65,100,3.0,21.0,yes
+6242029024,7815 HOWE ST,Residential,Three Units (Any Combination),9151,3,1988,689785,711009,2,Paramount/Rosecrans,SE Gateway,1238,65,100,3.0,21.0,yes
+6242035015,14133 COLORADO AVE,Residential,Three Units (Any Combination),6528,3,1965,121853,170601,2,Paramount/Rosecrans,SE Gateway,114,85,140,4.0,21.0,yes
+6242012015,7523 MENDY ST,Residential,Single,9095,1,1941,242630,104511,2,I-105/C,C,1116,65,100,3.0,20.9,yes
+6241014034,14924 PARAMOUNT BLVD,Commercial,Stores,11226,0,1945,603733,664107,2,Paramount/Rosecrans,SE Gateway,2407,55,80,2.5,20.6,yes
+6242006023,13726 FLORINE AVE,Residential,Single,8985,1,1940,215129,156946,2,I-105/C,C,365,65,100,3.0,20.6,yes
+6242018001,7502 RACINE AVE,Residential,Single,11136,1,1941,191877,3207,2,I-105/C,C,1653,55,80,2.5,20.5,yes
+6242026007,7826 ROSE ST,Residential,Single,8946,1,1938,278433,76322,2,Paramount/Rosecrans,SE Gateway,452,65,100,3.0,20.5,yes
+6242012013,7513 MENDY ST,Residential,Single,8880,2,1941,322592,215060,2,I-105/C,C,1257,65,100,3.0,20.4,yes
+6242008007,13838 FACADE AVE,Residential,Single,8846,1,1941,147408,88944,2,I-105/C,C,601,65,100,3.0,20.3,yes
+6242027037,14036 ARTHUR AVE,Residential,Single,8780,1,1955,439274,146823,2,Paramount/Rosecrans,SE Gateway,905,65,100,3.0,20.2,yes
+6242030021,13838 ARTHUR AVE,Residential,Five or more apartments,8780,5,1962,522260,580291,2,I-105/C,C,724,65,100,3.0,20.2,yes
+6236023083,7357 ROOD ST,Residential,Single,10924,1,1998,318019,146334,2,I-105/C,C,1850,55,80,2.5,20.1,yes
+6242030022,13844 ARTHUR AVE,Residential,Four Units (Any Combination),8759,4,1962,522260,348173,2,I-105/C,C,756,65,100,3.0,20.1,yes
+6242004024,13714 RACINE AVE,Residential,Mobile Homes,8634,1,1993,187551,125156,2,I-105/C,C,794,65,100,3.0,19.8,yes
+6242004025,13755 FAIRLOCK AVE,Residential,Single,8617,1,1997,133698,208295,2,I-105/C,C,692,65,100,3.0,19.8,yes
+6242027028,14040 ARTHUR AVE,Residential,Single,8516,1,1952,158079,122011,2,Paramount/Rosecrans,SE Gateway,849,65,100,3.0,19.6,yes
+6241014026,8035 1ST ST,Residential,Single,10553,2,1928,142162,377222,2,Paramount/Rosecrans,SE Gateway,2441,55,80,2.5,19.4,yes
+6241009021,8207 2ND ST,Residential,Three Units (Any Combination),10585,3,1954,565497,304935,2,Paramount/Rosecrans,SE Gateway,2631,55,80,2.5,19.4,yes
+6242029034,7811 HOWE ST,Residential,Two Units,8361,2,1925,81294,91921,2,Paramount/Rosecrans,SE Gateway,1283,65,100,3.0,19.2,yes
+6242008026,7659 RACINE AVE,Residential,Single,8292,1,1941,209765,52428,2,Paramount/Rosecrans,SE Gateway,1306,65,100,3.0,19.0,yes
+6242024005,14039 ARTHUR AVE,Residential,Three Units (Any Combination),8226,3,1952,400000,300000,2,Paramount/Rosecrans,SE Gateway,982,65,100,3.0,18.9,yes
+6242024070,14043 ARTHUR AVE,Residential,Single,8236,1,1952,190005,115962,2,Paramount/Rosecrans,SE Gateway,955,65,100,3.0,18.9,yes
+6242030024,13856 ARTHUR AVE,Residential,Single,8215,1,1935,274380,109405,2,I-105/C,C,850,65,100,3.0,18.9,yes
+6264006035,13341 ORIZABA AVE,Residential,Four Units (Any Combination),10311,4,1990,229677,617554,2,I-105/C,SE Gateway,2345,55,80,2.5,18.9,yes
+6242026001,14121 MCCLURE AVE,Residential,Two Units,8197,2,1971,496834,270497,2,Paramount/Rosecrans,SE Gateway,251,65,100,3.0,18.8,yes
+6242027003,14012 ARTHUR AVE,Residential,Two Units,8203,2,2016,542176,522050,2,Paramount/Rosecrans,SE Gateway,1103,65,100,3.0,18.8,yes
+6242027007,14016 ARTHUR AVE,Residential,Three Units (Any Combination),8199,3,1956,505618,498782,2,Paramount/Rosecrans,SE Gateway,1037,65,100,3.0,18.8,yes
+6242008008,13846 FACADE AVE,Residential,Single,8142,1,1941,271301,67819,2,I-105/C,C,661,65,100,3.0,18.7,yes
+6242009019,13808 FLORINE AVE,Residential,Single,8163,1,1941,133050,62112,2,I-105/C,C,354,65,100,3.0,18.7,yes
+6242011015,13815 FAIRLOCK AVE,Residential,Single,8144,1,1993,180359,208862,2,I-105/C,C,745,65,100,3.0,18.7,yes
+6242020041,14112 GARFIELD AVE,Industrial,Industrial,10126,0,1955,49357,1964,2,Paramount/Rosecrans,SE Gateway,2025,55,80,2.5,18.6,yes
+6242020042,,Industrial,Industrial,10138,0,,49357,0,2,Paramount/Rosecrans,SE Gateway,2032,55,80,2.5,18.6,yes
+6265016004,14069 ANDERSON ST,Residential,Four Units (Any Combination),10142,4,1962,97538,260742,2,Paramount/Rosecrans,SE Gateway,1571,55,80,2.5,18.6,yes
+6241018016,7614 ROSECRANS AVE,Industrial,"Warehousing, Distribution, Storage",10033,0,1994,67240,380146,2,Paramount/Rosecrans,SE Gateway,1652,55,80,2.5,18.4,yes
+6242029033,13902 ARTHUR AVE,Residential,Single,8034,1,1932,170591,36871,2,I-105/C,C,972,65,100,3.0,18.4,yes
+6242034027,14000 MCCLURE AVE,Residential,Two Units,8033,2,1946,176044,120293,2,Paramount/Rosecrans,SE Gateway,1042,65,100,3.0,18.4,yes
+6242035029,7906 ROSE ST,Residential,Four Units (Any Combination),7997,4,1962,326694,241753,2,Paramount/Rosecrans,SE Gateway,361,65,100,3.0,18.4,yes
+6241016009,14817 PARAMOUNT BLVD,Institutional,Churches,9922,0,1949,44230,566738,2,Paramount/Rosecrans,SE Gateway,2040,55,80,2.5,18.2,no (public or institutional use)
+6265014019,8027 ROSECRANS AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",7928,0,1995,938467,165611,2,Paramount/Rosecrans,SE Gateway,669,65,100,3.0,18.2,yes
+6236017003,7236 HOWERY ST,Residential,Single,9937,1,1955,562864,248958,2,I-105/C,C,2528,55,80,2.5,18.2,yes
+6242005002,13710 FAIRLOCK AVE,Residential,Single,7910,1,1940,219101,102827,2,I-105/C,SE Gateway,657,65,100,3.0,18.2,yes
+6242008029,13802 FACADE AVE,Residential,Single,7877,1,1997,199493,214864,2,I-105/C,C,239,65,100,3.0,18.1,yes
+6265013024,8017 ROSE ST,Institutional,Churches,7864,0,1923,101541,55835,2,Paramount/Rosecrans,SE Gateway,758,65,100,3.0,18.1,no (public or institutional use)
+6242021900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,7778,0,,0,0,2,Paramount/Rosecrans,SE Gateway,906,65,100,3.0,17.9,yes
+6265018017,13918 ANDERSON ST,Residential,Single,9667,1,1940,338771,111325,2,Paramount/Rosecrans,SE Gateway,2197,55,80,2.5,17.8,yes
+6241003035,8113 144TH ST,Industrial,"Warehousing, Distribution, Storage",7689,0,1990,155740,311377,2,Paramount/Rosecrans,SE Gateway,1204,65,100,3.0,17.7,yes
+6265010026,13808 RUTHER AVE,Residential,Single,9656,1,1949,118248,181722,2,Paramount/Rosecrans,SE Gateway,1951,55,80,2.5,17.7,yes
+6242035027,14107 COLORADO AVE,Residential,Two Units,7686,2,1924,147192,141507,2,Paramount/Rosecrans,SE Gateway,355,65,100,3.0,17.6,yes
+6241017030,7930 ROSECRANS AVE,Commercial,"Restaurants, Cocktail Lounges",7601,0,1988,387501,612644,2,Paramount/Rosecrans,SE Gateway,300,65,100,3.0,17.5,yes
+6242018019,7656 RACINE AVE,Residential,Single,7643,1,1941,399603,99897,2,Paramount/Rosecrans,SE Gateway,1304,65,100,3.0,17.5,yes
+6242030015,7818 DENVER ST,Residential,Single,7613,1,1948,217238,170232,2,I-105/C,C,627,65,100,3.0,17.5,yes
+6236011015,7274 CENTURY BLVD,Residential,Single,9510,2,2022,206809,810993,2,I-105/C,SE Gateway,2535,55,80,2.5,17.5,yes
+6242008009,13852 FACADE AVE,Residential,Single,7568,1,1941,154182,196755,2,I-105/C,C,721,65,100,3.0,17.4,yes
+6242015001,13949 BRIGHTWELL AVE,Residential,Single,9476,1,1941,502246,191354,2,I-105/C,C,1507,55,80,2.5,17.4,yes
+6265009016,8129 DENBO ST,Residential,Single,9429,1,1949,272633,129766,2,Paramount/Rosecrans,SE Gateway,1967,55,80,2.5,17.3,yes
+6242008011,13864 FACADE AVE,Residential,Single,7474,1,1941,343039,182202,2,I-105/C,C,841,65,100,3.0,17.2,yes
+6242008012,13870 FACADE AVE,Residential,Single,7477,1,1941,156721,70306,2,I-105/C,C,901,65,100,3.0,17.2,yes
+6242008013,13902 FACADE AVE,Residential,Single,7474,1,1941,260592,71517,2,I-105/C,C,961,65,100,3.0,17.2,yes
+6242008014,13910 FACADE AVE,Residential,Single,7474,1,1941,154182,133485,2,I-105/C,C,1021,65,100,3.0,17.2,yes
+6242008015,13916 FACADE AVE,Residential,Single,7472,1,1941,174060,87720,2,I-105/C,C,1081,65,100,3.0,17.2,yes
+6242008017,13928 FACADE AVE,Residential,Single,7471,1,1941,74786,212299,2,I-105/C,C,1201,65,100,3.0,17.2,yes
+6236015015,7319 CORTLAND AVE,Residential,Single,9355,1,1929,283630,163967,2,I-105/C,SE Gateway,2268,55,80,2.5,17.2,yes
+6242008010,13858 FACADE AVE,Residential,Single,7467,1,1941,260626,254346,2,I-105/C,C,781,65,100,3.0,17.1,yes
+6242008016,13922 FACADE AVE,Residential,Single,7455,1,1941,428723,234456,2,I-105/C,C,1141,65,100,3.0,17.1,yes
+6242008018,13934 FACADE AVE,Residential,Single,7456,1,1941,188450,178340,2,I-105/C,C,1261,65,100,3.0,17.1,yes
+6242012011,13834 GARFIELD AVE,Residential,Single,7458,1,1956,412739,138321,2,I-105/C,C,1164,65,100,3.0,17.1,yes
+6265015010,8121 ROSECRANS AVE,Commercial,Store Combination,7453,0,1956,714000,153000,2,Paramount/Rosecrans,SE Gateway,1272,65,100,3.0,17.1,yes
+6236026002,7318 LIONEL ST,Residential,Single,9280,1,1941,152427,110939,2,I-105/C,C,2472,55,80,2.5,17.0,yes
+6242014020,13937 RACINE AVE,Residential,Single,9272,1,1941,302652,170634,2,I-105/C,C,1633,55,80,2.5,17.0,yes
+6265013019,8026 HOWE ST,Residential,Two Units,7396,2,1932,474753,309141,2,Paramount/Rosecrans,SE Gateway,1195,65,100,3.0,17.0,yes
+6265019061,8314 OLANDA ST,Residential,Single,9251,1,1950,312167,95970,2,Paramount/Rosecrans,SE Gateway,2329,55,80,2.5,17.0,yes
+6242035010,7916 ROSE ST,Residential,Two Units,7274,2,1950,119971,306890,2,Paramount/Rosecrans,SE Gateway,408,65,100,3.0,16.7,yes
+6242035022,14112 MCCLURE AVE,Residential,Single,7256,1,1947,468919,121992,2,Paramount/Rosecrans,SE Gateway,308,65,100,3.0,16.7,yes
+6242028013,14019 MCCLURE AVE,Residential,Single,7238,1,1927,151738,37925,2,Paramount/Rosecrans,SE Gateway,907,65,100,3.0,16.6,yes
+6242030023,13850 ARTHUR AVE,Residential,Single,7215,1,1953,35728,102597,2,I-105/C,C,788,65,100,3.0,16.6,yes
+6242035020,14122 MCCLURE AVE,Residential,Three Units (Any Combination),7244,3,1948,359766,354722,2,Paramount/Rosecrans,SE Gateway,208,65,100,3.0,16.6,yes
+6242035021,14116 MCCLURE AVE,Residential,Single,7252,1,1938,84453,76138,2,Paramount/Rosecrans,SE Gateway,258,65,100,3.0,16.6,yes
+6241003037,8119 144TH ST,Residential,Single,7221,1,1941,296334,81269,2,Paramount/Rosecrans,SE Gateway,1266,65,100,3.0,16.6,yes
+6236017014,13667 FLEET DR,Residential,Single,8986,0,,121818,5202,2,I-105/C,C,2545,55,80,2.5,16.5,yes
+6242005020,13735 FLORINE AVE,Residential,Single,7179,1,1996,128235,288528,2,I-105/C,C,397,65,100,3.0,16.5,yes
+6236024003,7440 ROOD ST,Residential,Single,8904,1,1941,216918,118079,2,I-105/C,C,1520,55,80,2.5,16.4,yes
+6241002024,8125 144TH ST,Residential,Single,7152,1,1938,416797,0,2,Paramount/Rosecrans,SE Gateway,1313,65,100,3.0,16.4,yes
+6265015018,14117 ANDERSON ST,Residential,Five or more apartments,8954,7,1963,367762,919408,2,Paramount/Rosecrans,SE Gateway,1528,55,80,2.5,16.4,yes
+6236023084,7355 ROOD ST,Residential,Single,8897,1,1998,155415,217823,2,I-105/C,C,1991,55,80,2.5,16.3,yes
+6236026025,7466 LIONEL ST,Residential,Single,8883,1,1941,526947,131731,2,I-105/C,C,1745,55,80,2.5,16.3,yes
+6242012014,13840 GARFIELD AVE,Residential,Single,7084,1,1941,490124,122530,2,I-105/C,C,1208,65,100,3.0,16.3,yes
+6242006047,7714 CENTURY BLVD,Residential,Single,7116,1,1998,312034,210655,2,I-105/C,C,287,65,100,3.0,16.3,yes
+6242005019,13754 FAIRLOCK AVE,Residential,Single,7069,1,1995,59272,154138,2,I-105/C,C,539,65,100,3.0,16.2,yes
+6236024005,7427 MENDY ST,Residential,Single,8778,1,1941,33725,43222,2,I-105/C,C,1635,55,80,2.5,16.1,yes
+6242026012,7812 ROSE ST,Residential,Two Units,7020,2,1962,93535,154668,2,Paramount/Rosecrans,SE Gateway,580,65,100,3.0,16.1,yes
+6242035017,14141 COLORADO AVE,Residential,Single,4992,1,1950,191392,206116,2,Paramount/Rosecrans,SE Gateway,72,85,140,4.0,16.0,yes
+6241003006,8106 ROSECRANS AVE,Residential,Single,6950,1,1937,33424,17238,2,Paramount/Rosecrans,SE Gateway,1153,65,100,3.0,16.0,yes
+6265015020,14121 ANDERSON ST,Residential,Four Units (Any Combination),8718,4,1914,512020,546155,2,Paramount/Rosecrans,SE Gateway,1528,55,80,2.5,16.0,yes
+6241015035,8029 2ND ST,Residential,Two Units,8645,2,1928,127009,113992,2,Paramount/Rosecrans,SE Gateway,2118,55,80,2.5,15.9,yes
+6265027053,8201 ROSECRANS AVE,Commercial,"Restaurants, Cocktail Lounges",8684,0,1966,199125,49765,2,Paramount/Rosecrans,SE Gateway,1729,55,80,2.5,15.9,yes
+6242006042,13708 FACADE AVE,Residential,Single,6948,1,1998,243572,164570,2,I-105/C,C,286,65,100,3.0,15.9,yes
+6242011016,13814 RACINE AVE,Residential,Single,6895,1,1997,208035,164388,2,I-105/C,C,847,65,100,3.0,15.8,yes
+6242030009,13819 MCCLURE AVE,Residential,Five or more apartments,6864,6,1963,100485,194461,2,I-105/C,C,808,65,100,3.0,15.8,yes
+6242034026,7929 ROSE ST,Residential,Single,6863,1,1905,30213,73407,2,Paramount/Rosecrans,SE Gateway,523,65,100,3.0,15.8,yes
+6242006020,13720 FLORINE AVE,Residential,Single,6819,1,1964,586500,255000,2,I-105/C,SE Gateway,410,65,100,3.0,15.7,yes
+6264006038,8112 ALHAMBRA AVE,Residential,Single,8574,1,1946,313220,91731,2,I-105/C,SE Gateway,2550,55,80,2.5,15.7,yes
+6236025012,7407 LIONEL ST,Residential,Single,8494,1,1941,364605,91149,2,I-105/C,C,1946,55,80,2.5,15.6,yes
+6242021904,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,6785,0,,0,0,2,Paramount/Rosecrans,SE Gateway,1011,65,100,3.0,15.6,yes
+6242035028,14111 COLORADO AVE,Residential,Single,6816,1,2002,192037,220994,2,Paramount/Rosecrans,SE Gateway,308,65,100,3.0,15.6,yes
+6236014032,7326 WALNUT AVE,Residential,Single,8477,1,1932,155875,213250,2,I-105/C,SE Gateway,2344,55,80,2.5,15.6,yes
+6236016009,7238 LUGO AVE,Residential,Single,8506,1,1953,221496,102269,2,I-105/C,SE Gateway,2640,55,80,2.5,15.6,yes
+6236023044,7325 ROOD ST,Residential,Single,8440,1,1952,31227,28976,2,I-105/C,C,2283,55,80,2.5,15.5,yes
+6236019005,7418 CORTLAND AVE,Residential,Single,8429,1,1924,375343,93827,2,I-105/C,C,1731,55,80,2.5,15.5,yes
+6264006042,13309 ORIZABA AVE,Residential,Two Units,8318,2,1945,550800,244800,2,I-105/C,SE Gateway,2597,55,80,2.5,15.3,yes
+6242008027,7665 RACINE AVE,Residential,Single,6605,1,1941,320530,140102,2,Paramount/Rosecrans,SE Gateway,1235,65,100,3.0,15.2,yes
+6242014001,13935 FAIRLOCK AVE,Residential,Single,8291,1,1941,151083,92605,2,I-105/C,C,1501,55,80,2.5,15.2,yes
+6242009003,13833 FACADE AVE,Residential,Single,6562,1,1941,192230,144835,2,I-105/C,C,553,65,100,3.0,15.1,yes
+6242009004,13832 FLORINE AVE,Residential,Single,6575,2,1941,441631,411797,2,I-105/C,C,586,65,100,3.0,15.1,yes
+6242009005,13826 FLORINE AVE,Residential,Single,6564,1,1940,82799,225719,2,I-105/C,C,530,65,100,3.0,15.1,yes
+6242009010,13815 FACADE AVE,Residential,Single,6563,1,1940,141407,101458,2,I-105/C,C,375,65,100,3.0,15.1,yes
+6242010005,13815 FLORINE AVE,Residential,Single,6564,1,1941,160175,157263,2,I-105/C,C,531,65,100,3.0,15.1,yes
+6242010010,13826 FAIRLOCK AVE,Residential,Single,6578,1,1939,420321,105080,2,I-105/C,C,693,65,100,3.0,15.1,yes
+6242010011,13832 FAIRLOCK AVE,Residential,Single,6561,1,1939,333381,110368,2,I-105/C,C,737,65,100,3.0,15.1,yes
+6242010012,13833 FLORINE AVE,Residential,Single,6561,1,1940,350745,182406,2,I-105/C,C,669,65,100,3.0,15.1,yes
+6242011003,13833 FAIRLOCK AVE,Residential,Single,6562,1,1940,183520,71108,2,I-105/C,C,859,65,100,3.0,15.1,yes
+6242011004,13832 RACINE AVE,Residential,Single,6562,1,1941,288966,144478,2,I-105/C,C,944,65,100,3.0,15.1,yes
+6242011005,13826 RACINE AVE,Residential,Single,6577,1,1940,29141,62544,2,I-105/C,C,910,65,100,3.0,15.1,yes
+6242014019,13933 RACINE AVE,Residential,Single,8209,2,1941,612000,402900,2,I-105/C,C,1598,55,80,2.5,15.1,yes
+6241009022,8204 3RD ST,Residential,Three Units (Any Combination),8213,3,1925,143903,159896,2,Paramount/Rosecrans,SE Gateway,2519,55,80,2.5,15.1,yes
+6242009006,13827 FACADE AVE,Residential,Single,6534,1,1940,241019,157774,2,I-105/C,C,493,65,100,3.0,15.0,yes
+6242009007,13821 FACADE AVE,Residential,Single,6548,1,1941,183520,138656,2,I-105/C,C,434,65,100,3.0,15.0,yes
+6242009008,13820 FLORINE AVE,Residential,Single,6535,1,1941,499800,214200,2,I-105/C,C,475,65,100,3.0,15.0,yes
+6242009009,13814 FLORINE AVE,Residential,Single,6547,1,1940,496225,203839,2,I-105/C,C,422,65,100,3.0,15.0,yes
+6242010006,13814 FAIRLOCK AVE,Residential,Single,6547,1,1941,154068,106559,2,I-105/C,C,615,65,100,3.0,15.0,yes
+6242010007,13820 FAIRLOCK AVE,Residential,Single,6535,1,1939,350745,118424,2,I-105/C,C,652,65,100,3.0,15.0,yes
+6242010008,13821 FLORINE AVE,Residential,Single,6547,1,1940,204531,78915,2,I-105/C,C,574,65,100,3.0,15.0,yes
+6242010009,13827 FLORINE AVE,Residential,Single,6534,1,1941,177193,86478,2,I-105/C,C,620,65,100,3.0,15.0,yes
+6242011006,13827 FAIRLOCK AVE,Residential,Single,6533,1,1939,510000,175000,2,I-105/C,C,822,65,100,3.0,15.0,yes
+6242011007,13821 FAIRLOCK AVE,Residential,Single,6549,1,1939,46387,59591,2,I-105/C,C,787,65,100,3.0,15.0,yes
+6242011008,13820 RACINE AVE,Residential,Single,6541,1,1941,193831,305087,2,I-105/C,C,879,65,100,3.0,15.0,yes
+6242012009,13827 RACINE AVE,Residential,Single,6518,1,1948,201139,134517,2,I-105/C,C,1055,65,100,3.0,15.0,yes
+6242012017,13821 RACINE AVE,Residential,Single,6534,1,1940,91490,107243,2,I-105/C,C,1032,65,100,3.0,15.0,yes
+6242030025,7813 PEARLE ST,Residential,Single,6521,1,1952,257264,71880,2,I-105/C,C,845,65,100,3.0,15.0,yes
+6242030026,7817 PEARLE ST,Residential,Single,6537,1,1952,454735,197652,2,I-105/C,C,872,65,100,3.0,15.0,yes
+6242030027,7821 PEARLE ST,Residential,Single,6548,1,1952,194732,48676,2,I-105/C,C,900,65,100,3.0,15.0,yes
+6242030072,7830 DENVER ST,Residential,Single,6555,1,1942,50604,51804,2,I-105/C,C,725,65,100,3.0,15.0,yes
+6242035024,7910 ROSE ST,Residential,Single,6519,1,1908,85012,104129,2,Paramount/Rosecrans,SE Gateway,358,65,100,3.0,15.0,yes
+6241009023,8203 2ND ST,Residential,Three Units (Any Combination),8174,3,1940,742845,180405,2,Paramount/Rosecrans,SE Gateway,2621,55,80,2.5,15.0,yes
+6265013012,8053 ROSE ST,Residential,Single,6514,1,1950,207413,100090,2,Paramount/Rosecrans,SE Gateway,1058,65,100,3.0,15.0,yes
+6236019001,7364 CORTLAND AVE,Residential,Single,8189,1,1945,321966,103149,2,I-105/C,C,1920,55,80,2.5,15.0,yes
+6242012007,13822 GARFIELD AVE,Residential,Single,6469,1,1948,62133,186924,2,I-105/C,C,1127,65,100,3.0,14.9,yes
+6242012010,13828 GARFIELD AVE,Residential,Single,6472,1,1948,188521,123258,2,I-105/C,C,1151,65,100,3.0,14.9,yes
+6242030002,7829 PEARLE ST,Residential,Single,6481,1,1953,196013,194732,2,I-105/C,C,985,65,100,3.0,14.9,yes
+6264007036,13404 BROCK AVE,Residential,Single,8097,1,1950,539655,94988,2,I-105/C,SE Gateway,2241,55,80,2.5,14.9,yes
+6242009002,13839 FACADE AVE,Residential,Single,6428,1,1941,182123,121831,2,I-105/C,C,613,65,100,3.0,14.8,yes
+6236023041,7339 ROOD ST,Residential,Single,8029,1,1949,198803,125032,2,I-105/C,C,2139,55,80,2.5,14.7,yes
+6242032037,13870 MCCLURE AVE,Residential,Single,6412,1,1960,192427,140668,2,I-105/C,C,1187,65,100,3.0,14.7,yes
+6242001003,13605 RACINE AVE,Residential,Single,6384,1,1940,72490,86550,2,I-105/C,SE Gateway,1077,65,100,3.0,14.7,yes
+6242001006,13611 RACINE AVE,Residential,Single,6385,1,1940,71724,84217,2,I-105/C,SE Gateway,1069,65,100,3.0,14.7,yes
+6242002001,13641 RACINE AVE,Residential,Single,6391,1,1940,568682,211617,2,I-105/C,C,1065,65,100,3.0,14.7,yes
+6242002004,13647 RACINE AVE,Residential,Single,6387,1,1940,546403,136593,2,I-105/C,C,1038,65,100,3.0,14.7,yes
+6242002012,13715 RACINE AVE,Residential,Single,6391,1,1940,205151,119365,2,I-105/C,C,962,65,100,3.0,14.7,yes
+6242004008,13702 RACINE AVE,Residential,Single,6391,1,1940,31349,97885,2,I-105/C,C,838,65,100,3.0,14.7,yes
+6242004009,13652 RACINE AVE,Residential,Single,6392,1,1943,288832,117530,2,I-105/C,C,862,65,100,3.0,14.7,yes
+6242004014,13725 FAIRLOCK AVE,Residential,Single,6391,1,1941,165280,89308,2,I-105/C,SE Gateway,805,65,100,3.0,14.7,yes
+6242004017,13628 RACINE AVE,Residential,Single,6390,1,1940,160315,139522,2,I-105/C,SE Gateway,899,65,100,3.0,14.7,yes
+6242004020,13622 RACINE AVE,Residential,Single,6391,1,1940,189070,118925,2,I-105/C,SE Gateway,899,65,100,3.0,14.7,yes
+6242005005,13709 FLORINE AVE,Residential,Single,6390,1,1940,163934,129875,2,I-105/C,SE Gateway,539,65,100,3.0,14.7,yes
+6242005010,13736 FAIRLOCK AVE,Residential,Single,6391,1,1940,191914,160396,2,I-105/C,C,629,65,100,3.0,14.7,yes
+6242005011,13742 FAIRLOCK AVE,Residential,Single,6390,1,1940,137410,72397,2,I-105/C,C,595,65,100,3.0,14.7,yes
+6264005012,8055 ALHAMBRA AVE,Residential,Single,8006,1,1923,35469,22467,2,I-105/C,SE Gateway,2518,55,80,2.5,14.7,yes
+6264005013,13207 BROCK AVE,Residential,Three Units (Any Combination),7986,3,1932,35469,36976,2,I-105/C,SE Gateway,2618,55,80,2.5,14.7,yes
+6242010014,13839 FLORINE AVE,Residential,Single,6362,1,1941,158453,62848,2,I-105/C,C,719,65,100,3.0,14.6,yes
+6242011001,13838 RACINE AVE,Residential,Single,6341,1,1941,31227,77149,2,I-105/C,C,980,65,100,3.0,14.6,yes
+6242011002,13839 FAIRLOCK AVE,Residential,Single,6381,1,1941,145630,168731,2,I-105/C,C,899,65,100,3.0,14.6,yes
+6242026011,7806 ROSE ST,Residential,Two Units,6366,2,1962,124142,114592,2,Paramount/Rosecrans,SE Gateway,653,65,100,3.0,14.6,yes
+6242027041,7804 HOWE ST,Residential,Single,6346,1,1946,600831,159701,2,Paramount/Rosecrans,SE Gateway,1182,65,100,3.0,14.6,yes
+6265014037,8050 ROSE ST,Residential,Single,6345,1,1940,288706,161420,2,Paramount/Rosecrans,SE Gateway,974,65,100,3.0,14.6,yes
+6242001007,13617 RACINE AVE,Residential,Single,6379,1,1940,143903,73195,2,I-105/C,SE Gateway,1066,65,100,3.0,14.6,yes
+6242001010,13623 RACINE AVE,Residential,Single,6361,1,1940,194842,128661,2,I-105/C,SE Gateway,1065,65,100,3.0,14.6,yes
+6242001011,13629 RACINE AVE,Residential,Single,6360,1,1940,443752,169535,2,I-105/C,SE Gateway,1065,65,100,3.0,14.6,yes
+6242001014,13635 RACINE AVE,Residential,Single,6376,1,1940,147229,152592,2,I-105/C,SE Gateway,1068,65,100,3.0,14.6,yes
+6242002005,13653 RACINE AVE,Residential,Single,6379,1,1940,282828,161042,2,I-105/C,C,1014,65,100,3.0,14.6,yes
+6242002008,13703 RACINE AVE,Residential,Single,6372,1,1940,77914,110521,2,I-105/C,C,994,65,100,3.0,14.6,yes
+6242002009,13709 RACINE AVE,Residential,Single,6379,1,1940,150458,192574,2,I-105/C,C,976,65,100,3.0,14.6,yes
+6242004005,13708 RACINE AVE,Residential,Single,6369,1,1940,193707,132979,2,I-105/C,C,817,65,100,3.0,14.6,yes
+6242004006,13749 FAIRLOCK AVE,Residential,Single,6376,1,1940,48040,112060,2,I-105/C,C,717,65,100,3.0,14.6,yes
+6242004007,13743 FAIRLOCK AVE,Residential,Single,6360,1,1940,164787,131724,2,I-105/C,C,741,65,100,3.0,14.6,yes
+6242004010,13737 FAIRLOCK AVE,Residential,Single,6361,1,1940,35976,21973,2,I-105/C,C,769,65,100,3.0,14.6,yes
+6242004011,13731 FAIRLOCK AVE,Residential,Single,6375,1,1942,331353,183509,2,I-105/C,C,800,65,100,3.0,14.6,yes
+6242004012,13646 RACINE AVE,Residential,Single,6376,1,1940,187311,68974,2,I-105/C,C,891,65,100,3.0,14.6,yes
+6242004013,13640 RACINE AVE,Residential,Single,6361,1,1940,211011,172074,2,I-105/C,SE Gateway,910,65,100,3.0,14.6,yes
+6242004015,13719 FAIRLOCK AVE,Residential,Single,6376,1,1940,131907,87932,2,I-105/C,SE Gateway,797,65,100,3.0,14.6,yes
+6242004016,13634 RACINE AVE,Residential,Single,6376,1,1940,192809,95439,2,I-105/C,SE Gateway,902,65,100,3.0,14.6,yes
+6242004018,13713 FAIRLOCK AVE,Residential,Single,6361,1,1940,93173,147490,2,I-105/C,SE Gateway,793,65,100,3.0,14.6,yes
+6242004019,13707 FAIRLOCK AVE,Residential,Single,6367,1,1941,189823,105612,2,I-105/C,SE Gateway,793,65,100,3.0,14.6,yes
+6242005003,13718 FAIRLOCK AVE,Residential,Single,6362,1,1940,76527,43456,2,I-105/C,SE Gateway,631,65,100,3.0,14.6,yes
+6242005004,13703 FLORINE AVE,Residential,Single,6350,1,1940,37219,96080,2,I-105/C,SE Gateway,528,65,100,3.0,14.6,yes
+6242005006,13724 FAIRLOCK AVE,Residential,Single,6359,1,1940,135276,66926,2,I-105/C,SE Gateway,642,65,100,3.0,14.6,yes
+6242005007,13730 FAIRLOCK AVE,Residential,Single,6377,1,1940,253579,134817,2,I-105/C,SE Gateway,658,65,100,3.0,14.6,yes
+6242005008,13715 FLORINE AVE,Residential,Single,6377,1,1940,331460,82862,2,I-105/C,SE Gateway,557,65,100,3.0,14.6,yes
+6242005009,13721 FLORINE AVE,Residential,Single,6361,1,1940,45712,83421,2,I-105/C,C,548,65,100,3.0,14.6,yes
+6242005012,13727 FLORINE AVE,Residential,Single,6361,1,1940,163934,134323,2,I-105/C,C,509,65,100,3.0,14.6,yes
+6242005013,13733 FLORINE AVE,Residential,Single,6370,1,1940,183893,68593,2,I-105/C,C,473,65,100,3.0,14.6,yes
+6242005014,13748 FAIRLOCK AVE,Residential,Single,6376,1,1940,135587,197179,2,I-105/C,C,565,65,100,3.0,14.6,yes
+6242006005,13708 FLORINE AVE,Residential,Single,6377,1,1940,136704,249742,2,I-105/C,SE Gateway,413,65,100,3.0,14.6,yes
+6242009001,13838 FLORINE AVE,Residential,Single,6314,2,1941,259837,326520,2,I-105/C,C,643,65,100,3.0,14.5,yes
+6242010013,13838 FAIRLOCK AVE,Residential,Single,6320,1,1941,156759,118331,2,I-105/C,C,783,65,100,3.0,14.5,yes
+6242027027,14037 LAREDO AVE,Residential,Single,6322,1,1922,254331,56322,2,Paramount/Rosecrans,SE Gateway,828,65,100,3.0,14.5,yes
+6242029005,7835 HOWE ST,Residential,Single,6305,1,1948,25700,25700,2,Paramount/Rosecrans,SE Gateway,1203,65,100,3.0,14.5,yes
+6242005001,7614 CENTURY BLVD,Residential,Single,6333,1,1940,161974,82110,2,I-105/C,SE Gateway,532,65,100,3.0,14.5,yes
+6236023078,7409 ROOD ST,Residential,Single,7860,1,1920,158639,53757,2,I-105/C,C,1798,55,80,2.5,14.4,yes
+6236024024,13849 GARFIELD AVE,Residential,Single,7854,1,1991,154176,310967,2,I-105/C,C,1458,55,80,2.5,14.4,yes
+6242018002,7508 RACINE AVE,Residential,Single,7860,1,1941,316744,127549,2,I-105/C,C,1668,55,80,2.5,14.4,yes
+6242029003,7825 HOWE ST,Residential,Single,6279,1,1948,138462,160186,2,Paramount/Rosecrans,SE Gateway,1225,65,100,3.0,14.4,yes
+6242029004,7829 HOWE ST,Residential,Single,6254,1,1949,295324,118109,2,Paramount/Rosecrans,SE Gateway,1214,65,100,3.0,14.4,yes
+6242012018,13815 RACINE AVE,Residential,Single,6207,1,1995,153727,129527,2,I-105/C,C,1005,65,100,3.0,14.3,yes
+6236013008,7411 CORTLAND AVE,Residential,Single,7762,1,1929,147352,125257,2,I-105/C,SE Gateway,1700,55,80,2.5,14.3,yes
+6241002025,8129 144TH ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7719,0,1991,437627,387611,2,Paramount/Rosecrans,SE Gateway,1358,55,80,2.5,14.2,yes
+6265011025,13922 ORIZABA AVE,Residential,Single,7756,1,1949,71404,162832,2,Paramount/Rosecrans,SE Gateway,1665,55,80,2.5,14.2,yes
+6265013002,8036 HOWE ST,Residential,Single,6169,1,1953,441631,173338,2,Paramount/Rosecrans,SE Gateway,1261,65,100,3.0,14.2,yes
+6265013026,8027 ROSE ST,Residential,Single,6185,1,1923,74364,103959,2,Paramount/Rosecrans,SE Gateway,847,65,100,3.0,14.2,yes
+6265013028,8014 HOWE ST,Residential,Two Units,6164,2,1990,117563,242985,2,Paramount/Rosecrans,SE Gateway,1142,65,100,3.0,14.2,yes
+6236014015,7306 WALNUT AVE,Residential,Single,7737,1,1947,113410,140356,2,I-105/C,SE Gateway,2537,55,80,2.5,14.2,yes
+6264003001,8105 ALHAMBRA AVE,Residential,Three Units (Any Combination),7706,3,1960,124289,149154,2,I-105/C,SE Gateway,2614,55,80,2.5,14.2,yes
+6236024006,7435 MENDY ST,Residential,Single,7659,2,1941,180960,105477,2,I-105/C,C,1604,55,80,2.5,14.1,yes
+6236024008,7455 MENDY ST,Residential,Single,7651,1,1943,249446,141156,2,I-105/C,C,1477,55,80,2.5,14.1,yes
+6236025022,7319 LIONEL ST,Residential,Single,7691,1,1941,557134,239292,2,I-105/C,C,2338,55,80,2.5,14.1,yes
+6242030014,7812 DENVER ST,Residential,Single,6143,1,1952,541216,135304,2,I-105/C,C,571,65,100,3.0,14.1,yes
+6265013001,8030 HOWE ST,Residential,Two Units,6163,2,1990,178256,218271,2,Paramount/Rosecrans,SE Gateway,1230,65,100,3.0,14.1,yes
+6265013018,8020 HOWE ST,Residential,Single,6164,1,1946,432106,249174,2,Paramount/Rosecrans,SE Gateway,1168,65,100,3.0,14.1,yes
+6265014009,14119 ORIZABA AVE,Residential,Single,6125,1,1957,478584,208080,2,Paramount/Rosecrans,SE Gateway,943,65,100,3.0,14.1,yes
+6236015011,7303 CORTLAND AVE,Residential,Single,7678,1,1946,520200,239292,2,I-105/C,SE Gateway,2581,55,80,2.5,14.1,yes
+6236028900,,Government,Government Parcel,7614,0,,0,0,2,I-105/C,C,1934,55,80,2.5,14.0,no (public or institutional use)
+6242008024,13968 FACADE AVE,Residential,Single,7614,1,1941,63301,95564,2,Paramount/Rosecrans,SE Gateway,1361,55,80,2.5,14.0,yes
+6242032002,7925 PEARLE ST,Residential,Single,7598,1,1955,432972,108242,2,I-105/C,C,1332,55,80,2.5,14.0,yes
+6242032003,7931 1/2 PEARLE ST,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",7621,0,1956,489600,217260,2,I-105/C,C,1376,55,80,2.5,14.0,yes
+6265013015,8037 ROSE ST   APT 000A,Residential,Four Units (Any Combination),6112,4,1963,250069,486392,2,Paramount/Rosecrans,SE Gateway,930,65,100,3.0,14.0,yes
+6265013016,8031 ROSE ST,Residential,Four Units (Any Combination),6088,4,1964,705147,470095,2,Paramount/Rosecrans,SE Gateway,888,65,100,3.0,14.0,yes
+6265014010,14121 ORIZABA AVE,Residential,Single,6108,1,1940,166956,208870,2,Paramount/Rosecrans,SE Gateway,931,65,100,3.0,14.0,yes
+6265014038,14105 ORIZABA AVE,Residential,Single,6094,1,1960,74565,91131,2,Paramount/Rosecrans,SE Gateway,1032,65,100,3.0,14.0,yes
+6236014035,7331 LUGO AVE,Residential,Single,7598,1,1937,40825,67272,2,I-105/C,SE Gateway,2282,55,80,2.5,14.0,yes
+6264005009,8033 ALHAMBRA AVE,Residential,Two Units,7602,2,1934,328371,167191,2,I-105/C,SE Gateway,2392,55,80,2.5,14.0,yes
+6264005011,8045 ALHAMBRA AVE,Residential,Two Units,7603,2,1927,383129,179320,2,I-105/C,SE Gateway,2475,55,80,2.5,14.0,yes
+6236023042,7335 ROOD ST,Residential,Single,7565,1,1950,561000,244800,2,I-105/C,C,2191,55,80,2.5,13.9,yes
+6236023074,7345 ROOD ST,Residential,Single,7572,1,1950,501799,125441,2,I-105/C,C,2090,55,80,2.5,13.9,yes
+6242014015,13909 RACINE AVE,Residential,Single,7573,1,1941,504027,153699,2,I-105/C,C,1423,55,80,2.5,13.9,yes
+6242014016,13915 RACINE AVE,Residential,Single,7552,1,1941,347743,86927,2,I-105/C,C,1465,55,80,2.5,13.9,yes
+6242029035,13907 MCCLURE AVE,Residential,Single,6039,1,1948,379048,178512,2,I-105/C,C,1180,65,100,3.0,13.9,yes
+6241003026,14319 ORIZABA AVE,Residential,Three Units (Any Combination),6035,3,1941,75619,76079,2,Paramount/Rosecrans,SE Gateway,1034,65,100,3.0,13.9,yes
+6241005033,14722 JETMORE AVE,Residential,Single,7591,1,1955,128128,144274,2,Paramount/Rosecrans,SE Gateway,2402,55,80,2.5,13.9,yes
+6265013014,8041 ROSE ST,Residential,Single,6075,2,1948,165889,433408,2,Paramount/Rosecrans,SE Gateway,973,65,100,3.0,13.9,yes
+6236014031,7332 WALNUT AVE,Residential,Single,7569,1,1961,595549,279946,2,I-105/C,SE Gateway,2271,55,80,2.5,13.9,yes
+6264005010,8039 ALHAMBRA AVE,Residential,Two Units,7549,2,1930,130328,158205,2,I-105/C,SE Gateway,2433,55,80,2.5,13.9,yes
+6264005014,8044 MCKINLEY AVE,Residential,Single,7567,1,1954,397467,99366,2,I-105/C,SE Gateway,2577,55,80,2.5,13.9,yes
+6264005015,8040 MCKINLEY AVE,Residential,Two Units,7576,2,1944,306466,263558,2,I-105/C,SE Gateway,2537,55,80,2.5,13.9,yes
+6264005016,8036 MCKINLEY AVE,Residential,Two Units,7545,2,1941,95362,143560,2,I-105/C,SE Gateway,2498,55,80,2.5,13.9,yes
+6264005017,8026 MCKINLEY AVE,Residential,Three Units (Any Combination),7579,3,1956,215859,171314,2,I-105/C,SE Gateway,2459,55,80,2.5,13.9,yes
+6236023068,7303 ROOD ST,Residential,Single,7522,0,1940,68579,102640,2,I-105/C,C,2504,55,80,2.5,13.8,yes
+6236023081,7425 ROOD ST,Residential,Single,7496,1,1951,282204,186677,2,I-105/C,C,1631,55,80,2.5,13.8,yes
+6242014014,13903 RACINE AVE,Residential,Single,7533,1,1941,226049,57405,2,I-105/C,C,1387,55,80,2.5,13.8,yes
+6242014017,13921 RACINE AVE,Residential,Single,7531,1,1943,79196,119818,2,I-105/C,C,1508,55,80,2.5,13.8,yes
+6242014018,13927 RACINE AVE,Residential,Single,7508,1,1941,156236,88728,2,I-105/C,C,1553,55,80,2.5,13.8,yes
+6242018003,7512 RACINE AVE,Residential,Single,7535,1,1941,247262,62769,2,I-105/C,C,1662,55,80,2.5,13.8,yes
+6242018004,7518 RACINE AVE,Residential,Single,7501,1,1941,31477,110809,2,I-105/C,C,1658,55,80,2.5,13.8,yes
+6242018005,7524 RACINE AVE,Residential,Single,7500,1,1941,153619,69893,2,I-105/C,C,1657,55,80,2.5,13.8,yes
+6242018006,7530 RACINE AVE,Residential,Single,7499,1,1941,170408,278901,2,I-105/C,C,1657,55,80,2.5,13.8,yes
+6242018007,7536 RACINE AVE,Residential,Single,7514,1,1941,114500,184862,2,I-105/C,C,1658,55,80,2.5,13.8,yes
+6242018008,7542 RACINE AVE,Residential,Single,7515,1,1941,369881,205543,2,I-105/C,C,1661,55,80,2.5,13.8,yes
+6242018009,7548 RACINE AVE,Residential,Single,7514,1,1941,168965,78241,2,I-105/C,C,1665,55,80,2.5,13.8,yes
+6242018011,7608 RACINE AVE,Residential,Single,7501,1,1941,164823,49259,2,I-105/C,C,1682,55,80,2.5,13.8,yes
+6242018012,7614 RACINE AVE,Residential,Single,7500,1,1941,105544,73594,2,I-105/C,C,1693,55,80,2.5,13.8,yes
+6242018013,7620 RACINE AVE,Residential,Single,7514,1,1941,56571,43164,2,Paramount/Rosecrans,SE Gateway,1704,55,80,2.5,13.8,yes
+6242018014,7626 RACINE AVE,Residential,Single,7514,1,1941,551412,187272,2,Paramount/Rosecrans,SE Gateway,1643,55,80,2.5,13.8,yes
+6242018015,7632 RACINE AVE,Residential,Single,7514,1,1941,429513,276923,2,Paramount/Rosecrans,SE Gateway,1584,55,80,2.5,13.8,yes
+6242018016,7638 RACINE AVE,Residential,Single,7500,1,1941,363541,163354,2,Paramount/Rosecrans,SE Gateway,1524,55,80,2.5,13.8,yes
+6242018017,7644 RACINE AVE,Residential,Single,7500,1,1941,77044,47212,2,Paramount/Rosecrans,SE Gateway,1464,55,80,2.5,13.8,yes
+6242035005,14127 PARAMOUNT BLVD,Commercial,Stores,6001,0,1972,299340,510387,2,Paramount/Rosecrans,SE Gateway,264,65,100,3.0,13.8,yes
+6242035008,,Commercial,Commercial,6001,0,,418165,0,2,Paramount/Rosecrans,SE Gateway,373,65,100,3.0,13.8,yes
+6265014039,14113 ORIZABA AVE,Residential,Single,6021,1,1959,76128,76950,2,Paramount/Rosecrans,SE Gateway,958,65,100,3.0,13.8,yes
+6236014034,7321 LUGO AVE,Residential,Single,7507,1,1956,307089,211808,2,I-105/C,SE Gateway,2354,55,80,2.5,13.8,yes
+6236014039,7342 WALNUT AVE,Residential,Single,7528,1,1938,298581,136319,2,I-105/C,SE Gateway,2199,55,80,2.5,13.8,yes
+6236019004,7412 CORTLAND AVE,Residential,Single,7536,1,1946,193468,74726,2,I-105/C,C,1789,55,80,2.5,13.8,yes
+6242022014,,Residential,Single,6000,0,,32021,0,2,I-105/C,C,298,65,100,3.0,13.8,yes
+6236026024,7460 LIONEL ST,Residential,Single,7449,1,1941,568276,189425,2,I-105/C,C,1780,55,80,2.5,13.7,yes
+6242008019,13940 FACADE AVE,Residential,Single,7441,1,1941,211011,140673,2,I-105/C,C,1321,55,80,2.5,13.7,yes
+6242008020,13946 FACADE AVE,Residential,Single,7442,1,1941,476961,119240,2,I-105/C,C,1381,55,80,2.5,13.7,yes
+6242008021,13952 FACADE AVE,Residential,Single,7456,1,1941,335532,83874,2,I-105/C,C,1441,55,80,2.5,13.7,yes
+6242008022,13958 FACADE AVE,Residential,Single,7470,1,1941,401926,49563,2,Paramount/Rosecrans,SE Gateway,1460,55,80,2.5,13.7,yes
+6242008023,13964 FACADE AVE,Residential,Single,7472,1,1941,279492,69864,2,Paramount/Rosecrans,SE Gateway,1415,55,80,2.5,13.7,yes
+6242018010,7602 RACINE AVE,Residential,Single,7465,1,1941,106382,80590,2,I-105/C,C,1673,55,80,2.5,13.7,yes
+6242028034,14005 MCCLURE AVE,Residential,Single,5976,1,1931,139907,160426,2,Paramount/Rosecrans,SE Gateway,1038,65,100,3.0,13.7,yes
+6242033011,13901 PARAMOUNT BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",7474,0,1964,439512,166,2,I-105/C,C,1553,55,80,2.5,13.7,yes
+6265013025,8021 ROSE ST,Residential,Single,5967,1,1923,76836,128056,2,Paramount/Rosecrans,SE Gateway,808,65,100,3.0,13.7,yes
+6242013016,7515 HAPPY ST,Residential,Single,5912,1,1941,340503,201418,2,I-105/C,C,1240,65,100,3.0,13.6,yes
+6242018018,7650 RACINE AVE,Residential,Single,7414,1,1941,338298,162225,2,Paramount/Rosecrans,SE Gateway,1404,55,80,2.5,13.6,yes
+6241003024,8056 ROSECRANS AVE,Residential,Single,5907,1,1937,73268,8126,2,Paramount/Rosecrans,SE Gateway,993,65,100,3.0,13.6,yes
+6241015009,8038 3RD ST,Residential,Three Units (Any Combination),7395,3,1920,184322,164570,2,Paramount/Rosecrans,SE Gateway,2024,55,80,2.5,13.6,yes
+6265014014,14143 ORIZABA AVE,Residential,Four Units (Any Combination),5941,4,1971,177599,153805,2,Paramount/Rosecrans,SE Gateway,914,65,100,3.0,13.6,yes
+6265014022,,Commercial,Commercial,5930,0,,40825,0,2,Paramount/Rosecrans,SE Gateway,558,65,100,3.0,13.6,yes
+6242004022,7548 CENTURY BLVD,Residential,Single,5935,1,1940,134340,61594,2,I-105/C,SE Gateway,881,65,100,3.0,13.6,yes
+6236024020,7449 LIONEL ST,Residential,Single,7374,1,1941,155733,51956,2,I-105/C,C,1689,55,80,2.5,13.5,yes
+6236025001,13935 PELTON AVE,Residential,Single,7371,1,1941,198393,108207,2,I-105/C,C,1882,55,80,2.5,13.5,yes
+6242013015,7514 MENDY ST,Residential,Single,5895,1,1941,326497,95089,2,I-105/C,C,1183,65,100,3.0,13.5,yes
+6241009004,8212 3RD ST,Residential,Three Units (Any Combination),7372,3,1956,20218,75425,2,Paramount/Rosecrans,SE Gateway,2603,55,80,2.5,13.5,yes
+6265014012,14133 ORIZABA AVE,Residential,Single,5896,1,1910,474753,55203,2,Paramount/Rosecrans,SE Gateway,919,65,100,3.0,13.5,yes
+6265014013,14137 ORIZABA AVE,Residential,Single,5899,1,1947,487093,162364,2,Paramount/Rosecrans,SE Gateway,915,65,100,3.0,13.5,yes
+6241011005,8122 2ND ST,Residential,Single,7286,1,1930,38140,44271,2,Paramount/Rosecrans,SE Gateway,2622,55,80,2.5,13.4,yes
+6236024012,7432 MENDY ST,Residential,Single,7283,1,1941,463279,115818,2,I-105/C,C,1727,55,80,2.5,13.4,yes
+6236024018,13923 GARFIELD AVE,Residential,Single,7323,1,1941,161679,98045,2,I-105/C,C,1637,55,80,2.5,13.4,yes
+6236026001,7312 LIONEL ST,Residential,Single,7309,1,1941,246716,61673,2,I-105/C,C,2478,55,80,2.5,13.4,yes
+6242014013,7510 HAPPY ST,Residential,Single,7301,1,1941,327098,118450,2,I-105/C,C,1374,55,80,2.5,13.4,yes
+6241015023,8039 2ND ST,Residential,Single,7303,1,1922,78787,52518,2,Paramount/Rosecrans,SE Gateway,2153,55,80,2.5,13.4,yes
+6265013013,8045 ROSE ST,Residential,Single,5836,1,1920,206407,121958,2,Paramount/Rosecrans,SE Gateway,1016,65,100,3.0,13.4,yes
+6265014011,14123 ORIZABA AVE   APT C,Residential,Three Units (Any Combination),5821,3,1975,392032,91468,2,Paramount/Rosecrans,SE Gateway,922,65,100,3.0,13.4,yes
+6265014027,14134 PARAMOUNT BLVD,Commercial,Commercial,5825,0,,39734,0,2,Paramount/Rosecrans,SE Gateway,444,65,100,3.0,13.4,yes
+6242033025,13906 MCCLURE AVE,Residential,Single,5788,1,1948,530228,132551,2,I-105/C,C,1277,65,100,3.0,13.3,yes
+6241002002,,Commercial,Parking Lots (Commercial Use Properties),7232,0,1950,699148,0,2,Paramount/Rosecrans,SE Gateway,1582,55,80,2.5,13.3,yes
+6265003049,8337 OLANDA ST,Residential,Single,7225,1,1948,113992,130581,2,Paramount/Rosecrans,SE Gateway,2611,55,80,2.5,13.3,yes
+6265003053,8311 OLANDA ST,Residential,Single,7229,2,1951,441631,110406,2,Paramount/Rosecrans,SE Gateway,2400,55,80,2.5,13.3,yes
+6265004062,8305 OLANDA ST,Residential,Single,7240,1,1950,394132,184995,2,Paramount/Rosecrans,SE Gateway,2285,55,80,2.5,13.3,yes
+6236023045,7319 ROOD ST,Residential,Single,7165,1,1948,524978,541216,2,I-105/C,C,2336,55,80,2.5,13.2,yes
+6242024015,14057 ARTHUR AVE,Residential,Single,5732,1,1907,437950,130959,2,Paramount/Rosecrans,SE Gateway,856,65,100,3.0,13.2,yes
+6241005034,14731 WIEMER AVE,Residential,Single,7174,1,1955,196857,149096,2,Paramount/Rosecrans,SE Gateway,2516,55,80,2.5,13.2,yes
+6241015007,8030 3RD ST,Residential,Two Units,7163,2,1959,59264,125882,2,Paramount/Rosecrans,SE Gateway,1987,55,80,2.5,13.2,yes
+6265013037,8058 HOWE ST,Residential,Two Units,7169,2,1957,206407,232501,2,Paramount/Rosecrans,SE Gateway,1396,55,80,2.5,13.2,yes
+6236018030,7232 CORTLAND AVE,Residential,Single,7175,1,2007,148898,67053,2,I-105/C,C,2550,55,80,2.5,13.2,yes
+6242004023,7558 CENTURY BLVD,Residential,Single,5761,1,1940,432797,108198,2,I-105/C,SE Gateway,794,65,100,3.0,13.2,yes
+6266014055,8378 GARDENDALE ST,Commercial,Store Combination,7198,1,1947,546624,273306,2,Lakewood Blvd Station,C,2582,55,80,2.5,13.2,yes
+6241011002,8106 2ND ST,Residential,Two Units,7138,2,1956,204030,194660,2,Paramount/Rosecrans,SE Gateway,2543,55,80,2.5,13.1,yes
+6242026005,7838 ROSE ST,Residential,Single,5722,1,1948,284413,183673,2,Paramount/Rosecrans,SE Gateway,432,65,100,3.0,13.1,yes
+6242029013,7836 PEARLE ST,Residential,Four Units (Any Combination),5720,4,1965,306466,490351,2,I-105/C,C,1131,65,100,3.0,13.1,yes
+6242029014,7828 PEARLE ST,Residential,Four Units (Any Combination),5719,4,1965,332052,532491,2,I-105/C,C,1085,65,100,3.0,13.1,yes
+6241010006,8122 3RD ST,Residential,Two Units,7115,2,1950,299682,195139,2,Paramount/Rosecrans,SE Gateway,2359,55,80,2.5,13.1,yes
+6236018010,7340 CORTLAND AVE,Residential,Single,7123,1,1946,99462,49708,2,I-105/C,C,2165,55,80,2.5,13.1,yes
+6241011001,8102 2ND ST,Residential,Single,7073,1,1946,19969,30213,2,Paramount/Rosecrans,SE Gateway,2517,55,80,2.5,13.0,yes
+6236024023,13936 PELTON AVE,Residential,Single,7095,1,1941,617477,110802,2,I-105/C,C,1784,55,80,2.5,13.0,yes
+6236025013,13921 PURDIN AVE,Residential,Single,7054,1,1941,109706,141998,2,I-105/C,C,2058,55,80,2.5,13.0,yes
+6242012012,13835 RACINE AVE,Residential,Single,5647,1,1948,37472,69204,2,I-105/C,C,1084,65,100,3.0,13.0,yes
+6242012019,,Government,Government Parcel,5644,0,,46886,0,2,I-105/C,C,1106,65,100,3.0,13.0,no (public or institutional use)
+6242017001,13979 FACADE AVE,Residential,Single,7084,1,1941,370287,162412,2,Paramount/Rosecrans,SE Gateway,1520,55,80,2.5,13.0,yes
+6242034025,,Residential,Single,5644,0,,30474,0,2,Paramount/Rosecrans,SE Gateway,510,65,100,3.0,13.0,yes
+6241010009,8136 3RD ST,Residential,Two Units,7061,2,1947,230402,246861,2,Paramount/Rosecrans,SE Gateway,2453,55,80,2.5,13.0,yes
+6241015011,8048 3RD ST,Residential,Single,7058,1,1927,137506,97529,2,Paramount/Rosecrans,SE Gateway,2066,55,80,2.5,13.0,yes
+6241015013,8058 3RD ST,Residential,Two Units,7087,2,1949,365581,156676,2,Paramount/Rosecrans,SE Gateway,2111,55,80,2.5,13.0,yes
+6241015014,8062 3RD ST,Residential,Two Units,7081,2,1977,103976,155981,2,Paramount/Rosecrans,SE Gateway,2136,55,80,2.5,13.0,yes
+6265009006,13907 ANDERSON ST,Residential,Single,7061,1,1949,481377,120343,2,Paramount/Rosecrans,SE Gateway,2057,55,80,2.5,13.0,yes
+6265016005,14075 ANDERSON ST,Residential,Single,7056,1,1955,79008,85772,2,Paramount/Rosecrans,SE Gateway,1568,55,80,2.5,13.0,yes
+6236018033,,Unknown,,7055,0,,0,0,2,I-105/C,C,2405,55,80,2.5,13.0,yes
+6241011004,8116 2ND ST,Residential,Three Units (Any Combination),7015,3,1948,541216,270608,2,Paramount/Rosecrans,SE Gateway,2595,55,80,2.5,12.9,yes
+6241014013,8060 2ND ST,Residential,Two Units,7049,2,1927,72226,86264,2,Paramount/Rosecrans,SE Gateway,2403,55,80,2.5,12.9,yes
+6242008025,13976 FACADE AVE,Residential,Single,7005,1,1941,194069,253657,2,Paramount/Rosecrans,SE Gateway,1391,55,80,2.5,12.9,yes
+6241015020,8059 2ND ST,Residential,Single,7048,1,1940,30256,43711,2,Paramount/Rosecrans,SE Gateway,2235,55,80,2.5,12.9,yes
+6265009005,8208 CENTURY BLVD,Residential,Single,7047,1,1949,200120,50024,2,Paramount/Rosecrans,SE Gateway,2101,55,80,2.5,12.9,yes
+6236011032,7319 WALNUT AVE,Residential,Single,7044,1,1936,195426,105917,2,I-105/C,SE Gateway,2405,55,80,2.5,12.9,yes
+6242006044,7646 CENTURY BLVD,Residential,Single,5615,1,1998,285478,205710,2,I-105/C,SE Gateway,339,65,100,3.0,12.9,yes
+6241013006,8026 1ST ST,Residential,Single,6977,1,1937,228546,65100,2,Paramount/Rosecrans,SE Gateway,2595,55,80,2.5,12.8,yes
+6241014008,8034 2ND ST,Residential,Single,6979,1,1940,372301,130805,2,Paramount/Rosecrans,SE Gateway,2310,55,80,2.5,12.8,yes
+6241014014,8064 2ND ST,Residential,Two Units,6944,2,1947,19464,37982,2,Paramount/Rosecrans,SE Gateway,2424,55,80,2.5,12.8,yes
+6236023043,7329 ROOD ST,Residential,Single,6958,1,1952,154094,129637,2,I-105/C,C,2238,55,80,2.5,12.8,yes
+6236023077,7411 ROOD ST,Residential,Single,6950,1,1952,324732,122704,2,I-105/C,C,1754,55,80,2.5,12.8,yes
+6241003027,14325 ORIZABA AVE,Residential,Single,5557,1,1941,159613,58698,2,Paramount/Rosecrans,SE Gateway,1066,65,100,3.0,12.8,yes
+6241010002,8106 3RD ST,Residential,Two Units,6993,2,1926,119347,229871,2,Paramount/Rosecrans,SE Gateway,2269,55,80,2.5,12.8,yes
+6241010003,8110 3RD ST,Residential,Single,6989,1,1920,188109,109470,2,Paramount/Rosecrans,SE Gateway,2298,55,80,2.5,12.8,yes
+6241010012,8139 2ND ST,Residential,Two Units,6973,2,1962,19464,45288,2,Paramount/Rosecrans,SE Gateway,2560,55,80,2.5,12.8,yes
+6241010015,8123 2ND ST,Residential,Single,6988,0,1945,324960,81238,2,Paramount/Rosecrans,SE Gateway,2470,55,80,2.5,12.8,yes
+6241015015,8070 3RD ST   # 1,Residential,Four Units (Any Combination),6977,4,1964,66434,272305,2,Paramount/Rosecrans,SE Gateway,2161,55,80,2.5,12.8,yes
+6241015019,8065 2ND ST,Residential,Single,6986,1,1940,304684,113105,2,Paramount/Rosecrans,SE Gateway,2258,55,80,2.5,12.8,yes
+6236018029,7354 CORTLAND AVE,Residential,Single,6990,1,1949,92795,53710,2,I-105/C,C,2023,55,80,2.5,12.8,yes
+6236018032,,Unknown,,6996,0,,0,0,2,I-105/C,C,2456,55,80,2.5,12.8,yes
+6241015006,8022 3RD ST,Residential,Two Units,6918,2,1959,261322,173798,2,Paramount/Rosecrans,SE Gateway,1970,55,80,2.5,12.7,yes
+6241015016,8074 3RD ST,Residential,Single,6906,1,1938,46523,103413,2,Paramount/Rosecrans,SE Gateway,2187,55,80,2.5,12.7,yes
+6241015028,8021 2ND ST,Residential,Single,6889,1,1909,429300,139609,2,Paramount/Rosecrans,SE Gateway,2087,55,80,2.5,12.7,yes
+6265011018,8118 DENBO ST,Residential,Single,6914,1,1987,122980,190287,2,Paramount/Rosecrans,SE Gateway,1800,55,80,2.5,12.7,yes
+6265018059,8231 HOWE ST,Residential,Single,6942,1,1928,397613,124644,2,Paramount/Rosecrans,SE Gateway,2276,55,80,2.5,12.7,yes
+6236016017,7237 LUGO AVE,Residential,Single,6913,1,1999,399470,296875,2,I-105/C,SE Gateway,2625,55,80,2.5,12.7,yes
+6241013005,8018 1ST ST,Residential,Two Units,6844,2,1969,728280,122767,2,Paramount/Rosecrans,SE Gateway,2583,55,80,2.5,12.6,yes
+6241014006,8022 2ND ST,Residential,Single,6877,1,1947,81225,96461,2,Paramount/Rosecrans,SE Gateway,2280,55,80,2.5,12.6,yes
+6241014009,8038 2ND ST,Residential,Two Units,6844,2,1958,204932,197083,2,Paramount/Rosecrans,SE Gateway,2327,55,80,2.5,12.6,yes
+6241014011,8050 2ND ST,Residential,Two Units,6842,2,1930,117122,173739,2,Paramount/Rosecrans,SE Gateway,2363,55,80,2.5,12.6,yes
+6241014024,8043 1ST ST,Residential,Five or more apartments,6879,3,1954,19464,148834,2,Paramount/Rosecrans,SE Gateway,2474,55,80,2.5,12.6,yes
+6236023075,7435 ROOD ST,Residential,Single,6847,1,1952,207403,73260,2,I-105/C,C,1546,55,80,2.5,12.6,yes
+6241010016,8119 2ND ST,Residential,Three Units (Any Combination),6845,3,1951,19333,86963,2,Paramount/Rosecrans,SE Gateway,2441,55,80,2.5,12.6,yes
+6241010018,8109 2ND ST,Residential,Single,6872,1,1945,566651,147751,2,Paramount/Rosecrans,SE Gateway,2385,55,80,2.5,12.6,yes
+6241010019,8103 2ND ST,Residential,Single,6867,1,1948,182011,77308,2,Paramount/Rosecrans,SE Gateway,2358,55,80,2.5,12.6,yes
+6241015005,8018 3RD ST,Residential,Two Units,6884,2,1959,135554,169445,2,Paramount/Rosecrans,SE Gateway,1954,55,80,2.5,12.6,yes
+6241015008,8036 3RD ST,Residential,Single,6881,1,1956,364415,310725,2,Paramount/Rosecrans,SE Gateway,2005,55,80,2.5,12.6,yes
+6265003041,8308 HOWE ST,Residential,Single,6860,1,1949,26230,44477,2,Paramount/Rosecrans,SE Gateway,2392,55,80,2.5,12.6,yes
+6265009014,13906 MERKEL AVE,Residential,Single,6848,1,1949,262528,149096,2,Paramount/Rosecrans,SE Gateway,1887,55,80,2.5,12.6,yes
+6236018007,7324 CORTLAND AVE,Residential,Single,6847,1,1953,118487,106593,2,I-105/C,C,2309,55,80,2.5,12.6,yes
+6236018028,7348 CORTLAND AVE,Residential,Single,6852,1,1946,142191,123581,2,I-105/C,C,2071,55,80,2.5,12.6,yes
+6242006045,7702 CENTURY BLVD,Residential,Single,5487,1,1998,87115,244293,2,I-105/C,SE Gateway,325,65,100,3.0,12.6,yes
+6241011003,8112 2ND ST,Residential,Single,6809,1,1950,187793,287964,2,Paramount/Rosecrans,SE Gateway,2569,55,80,2.5,12.5,yes
+6241014007,8028 2ND ST,Residential,Single,6808,1,1947,295257,192899,2,Paramount/Rosecrans,SE Gateway,2295,55,80,2.5,12.5,yes
+6241014010,8042 2ND ST,Residential,Two Units,6810,2,1946,169056,177834,2,Paramount/Rosecrans,SE Gateway,2345,55,80,2.5,12.5,yes
+6241014012,8054 2ND ST,Residential,Two Units,6807,2,1954,136647,213756,2,Paramount/Rosecrans,SE Gateway,2382,55,80,2.5,12.5,yes
+6236024019,7455 LIONEL ST,Residential,Single,6798,1,1941,151735,81696,2,I-105/C,C,1677,55,80,2.5,12.5,yes
+6236025019,7355 LIONEL ST,Residential,Single,6797,1,1941,314804,180467,2,I-105/C,C,2130,55,80,2.5,12.5,yes
+6242024016,14061 ARTHUR AVE,Residential,Single,5459,1,1921,318473,79609,2,Paramount/Rosecrans,SE Gateway,822,65,100,3.0,12.5,yes
+6242027022,14057 LAREDO AVE,Residential,Single,5440,1,1954,160960,71999,2,Paramount/Rosecrans,SE Gateway,662,65,100,3.0,12.5,yes
+6242027024,14058 ARTHUR AVE,Residential,Two Units,5433,2,1941,31208,103098,2,Paramount/Rosecrans,SE Gateway,780,65,100,3.0,12.5,yes
+6242029032,13961 MCCLURE AVE,Residential,Single,5461,1,1946,198625,49650,2,Paramount/Rosecrans,SE Gateway,1184,65,100,3.0,12.5,yes
+6241010007,8126 3RD ST,Residential,Three Units (Any Combination),6830,3,1952,299682,195139,2,Paramount/Rosecrans,SE Gateway,2390,55,80,2.5,12.5,yes
+6241010008,8130 3RD ST,Residential,Single,6824,1,1928,116665,120981,2,Paramount/Rosecrans,SE Gateway,2421,55,80,2.5,12.5,yes
+6241010017,8113 2ND ST,Residential,Single,6806,1,1946,41779,94076,2,Paramount/Rosecrans,SE Gateway,2413,55,80,2.5,12.5,yes
+6241015012,8056 3RD ST,Residential,Single,6814,1,1947,162563,96690,2,Paramount/Rosecrans,SE Gateway,2088,55,80,2.5,12.5,yes
+6241015027,8023 2ND ST,Residential,Two Units,6819,2,1923,19464,7715,2,Paramount/Rosecrans,SE Gateway,2102,55,80,2.5,12.5,yes
+6265009008,13917 ANDERSON ST,Residential,Single,6796,1,1949,77956,199264,2,Paramount/Rosecrans,SE Gateway,1991,55,80,2.5,12.5,yes
+6265010022,8049 DENBO ST,Residential,Single,6828,1,1949,29225,113998,2,Paramount/Rosecrans,SE Gateway,1868,55,80,2.5,12.5,yes
+6265021045,8300 QUIMBY ST,Residential,Single,6813,1,1959,398237,274213,2,Paramount/Rosecrans,SE Gateway,2168,55,80,2.5,12.5,yes
+6241013024,8030 1ST ST,Residential,Two Units,6766,2,1946,261354,137206,2,Paramount/Rosecrans,SE Gateway,2608,55,80,2.5,12.4,yes
+6241014015,8070 2ND ST,Residential,Single,6739,1,1949,21048,41401,2,Paramount/Rosecrans,SE Gateway,2447,55,80,2.5,12.4,yes
+6242013002,7644 MENDY ST,Residential,Single,5400,1,1941,509796,129009,2,I-105/C,C,738,65,100,3.0,12.4,yes
+6242013003,7638 MENDY ST,Residential,Single,5392,1,1941,140530,122511,2,I-105/C,C,753,65,100,3.0,12.4,yes
+6242013004,7632 MENDY ST,Residential,Single,5393,1,1941,327091,179183,2,I-105/C,C,773,65,100,3.0,12.4,yes
+6242013005,7626 MENDY ST,Residential,Single,5401,1,1941,427560,106863,2,I-105/C,C,796,65,100,3.0,12.4,yes
+6242013006,7620 MENDY ST,Residential,Single,5394,1,1941,161146,92419,2,I-105/C,C,824,65,100,3.0,12.4,yes
+6242013007,7614 MENDY ST,Residential,Single,5393,1,1941,185052,46259,2,I-105/C,C,854,65,100,3.0,12.4,yes
+6242013008,7608 MENDY ST,Residential,Single,5394,1,1941,127431,75619,2,I-105/C,C,888,65,100,3.0,12.4,yes
+6242013009,7602 MENDY ST,Residential,Single,5386,1,1941,153110,137712,2,I-105/C,C,924,65,100,3.0,12.4,yes
+6242013010,7552 MENDY ST,Residential,Single,5392,1,1941,367095,130511,2,I-105/C,C,963,65,100,3.0,12.4,yes
+6242013011,7546 MENDY ST,Residential,Single,5393,1,1941,55185,117460,2,I-105/C,C,1004,65,100,3.0,12.4,yes
+6242013012,7540 MENDY ST,Residential,Single,5386,1,1942,158088,252102,2,I-105/C,C,1046,65,100,3.0,12.4,yes
+6242013013,7534 MENDY ST,Residential,Single,5393,1,1942,550415,261406,2,I-105/C,C,1091,65,100,3.0,12.4,yes
+6242013014,7528 MENDY ST,Residential,Single,5391,1,1942,153803,86918,2,I-105/C,C,1136,65,100,3.0,12.4,yes
+6242013017,7529 HAPPY ST,Residential,Single,5400,1,1942,223716,168308,2,I-105/C,C,1195,65,100,3.0,12.4,yes
+6242013018,7535 HAPPY ST,Residential,Single,5401,1,1942,199802,125015,2,I-105/C,C,1152,65,100,3.0,12.4,yes
+6242013019,7541 HAPPY ST,Residential,Single,5401,1,1941,46149,36262,2,I-105/C,C,1110,65,100,3.0,12.4,yes
+6242013020,7547 HAPPY ST,Residential,Single,5401,1,1941,149844,244760,2,I-105/C,C,1070,65,100,3.0,12.4,yes
+6242013021,7553 HAPPY ST,Residential,Single,5401,1,1941,118489,257045,2,I-105/C,C,1032,65,100,3.0,12.4,yes
+6242013022,7559 HAPPY ST,Residential,Single,5401,1,1941,71774,157532,2,I-105/C,C,996,65,100,3.0,12.4,yes
+6242013023,7565 HAPPY ST,Residential,Single,5400,1,1941,222375,86361,2,I-105/C,C,962,65,100,3.0,12.4,yes
+6242013024,7603 HAPPY ST,Residential,Single,5400,1,1941,204861,114555,2,I-105/C,C,931,65,100,3.0,12.4,yes
+6242013025,7609 HAPPY ST,Residential,Single,5401,1,1941,177249,107715,2,I-105/C,C,903,65,100,3.0,12.4,yes
+6242013026,7615 HAPPY ST,Residential,Single,5400,2,1941,301927,221842,2,I-105/C,C,879,65,100,3.0,12.4,yes
+6242013027,7621 HAPPY ST,Residential,Single,5401,1,1941,272633,68148,2,I-105/C,C,857,65,100,3.0,12.4,yes
+6242013028,7627 HAPPY ST,Residential,Single,5401,1,1941,132887,109629,2,I-105/C,C,840,65,100,3.0,12.4,yes
+6242013029,7633 HAPPY ST,Residential,Single,5401,1,1941,211600,182438,2,I-105/C,C,826,65,100,3.0,12.4,yes
+6242014005,13909 FAIRLOCK AVE,Residential,Single,5401,1,1941,271678,228505,2,I-105/C,C,1282,65,100,3.0,12.4,yes
+6242015004,13927 BRIGHTWELL AVE,Residential,Single,5401,1,1941,553350,237150,2,I-105/C,C,1315,65,100,3.0,12.4,yes
+6242015005,13921 BRIGHTWELL AVE,Residential,Single,5401,1,1941,207036,120097,2,I-105/C,C,1261,65,100,3.0,12.4,yes
+6242015006,13915 BRIGHTWELL AVE,Residential,Single,5401,1,1941,377769,163292,2,I-105/C,C,1208,65,100,3.0,12.4,yes
+6242015007,13909 BRIGHTWELL AVE,Residential,Single,5400,1,1941,332776,177467,2,I-105/C,C,1155,65,100,3.0,12.4,yes
+6242015010,13908 FAIRLOCK AVE,Residential,Single,5400,1,1941,180447,90468,2,I-105/C,C,1201,65,100,3.0,12.4,yes
+6242015011,13914 FAIRLOCK AVE,Residential,Single,5401,1,1941,190511,204465,2,I-105/C,C,1252,65,100,3.0,12.4,yes
+6242015012,13920 FAIRLOCK AVE,Residential,Single,5399,1,1941,521874,335366,2,I-105/C,C,1303,65,100,3.0,12.4,yes
+6242016006,13933 FLORINE AVE,Residential,Single,5402,1,1941,82579,149456,2,I-105/C,C,1293,65,100,3.0,12.4,yes
+6242016007,13927 FLORINE AVE,Residential,Single,5400,1,1941,145672,140583,2,I-105/C,C,1235,65,100,3.0,12.4,yes
+6242016008,13921 FLORINE AVE,Residential,Single,5400,1,1941,203853,50959,2,I-105/C,C,1178,65,100,3.0,12.4,yes
+6242016009,13915 FLORINE AVE,Residential,Single,5401,1,1941,32221,33503,2,I-105/C,C,1120,65,100,3.0,12.4,yes
+6242016010,13909 FLORINE AVE,Residential,Single,5401,1,1941,219274,120479,2,I-105/C,C,1063,65,100,3.0,12.4,yes
+6242016013,13908 BRIGHTWELL AVE,Residential,Single,5401,1,1941,142837,50946,2,I-105/C,C,1094,65,100,3.0,12.4,yes
+6242016014,13914 BRIGHTWELL AVE,Residential,Single,5401,1,1941,408507,213249,2,I-105/C,C,1150,65,100,3.0,12.4,yes
+6242016015,13920 BRIGHTWELL AVE,Residential,Single,5400,1,1941,239799,98871,2,I-105/C,C,1206,65,100,3.0,12.4,yes
+6242016016,13926 BRIGHTWELL AVE,Residential,Single,5400,1,1941,115479,119542,2,I-105/C,C,1262,65,100,3.0,12.4,yes
+6242016017,13932 BRIGHTWELL AVE,Residential,Single,5401,1,1941,160185,98170,2,I-105/C,C,1319,65,100,3.0,12.4,yes
+6242017006,13939 FACADE AVE,Residential,Single,5400,1,1941,319619,134334,2,I-105/C,C,1314,65,100,3.0,12.4,yes
+6242017007,13933 FACADE AVE,Residential,Single,5401,1,1941,177747,202952,2,I-105/C,C,1254,65,100,3.0,12.4,yes
+6242017008,13927 FACADE AVE,Residential,Single,5401,1,1941,341636,160764,2,I-105/C,C,1195,65,100,3.0,12.4,yes
+6242017009,13921 FACADE AVE,Residential,Single,5401,1,1941,98151,53143,2,I-105/C,C,1135,65,100,3.0,12.4,yes
+6242017010,13915 FACADE AVE,Residential,Single,5401,1,1941,414412,143341,2,I-105/C,C,1075,65,100,3.0,12.4,yes
+6242017011,13909 FACADE AVE,Residential,Single,5401,1,1941,42620,33897,2,I-105/C,C,1015,65,100,3.0,12.4,yes
+6242017014,13908 FLORINE AVE,Residential,Single,5401,1,1941,38901,150108,2,I-105/C,C,1028,65,100,3.0,12.4,yes
+6242017015,13914 FLORINE AVE,Residential,Single,5401,1,1941,334223,88384,2,I-105/C,C,1087,65,100,3.0,12.4,yes
+6242017016,13920 FLORINE AVE,Residential,Single,5415,1,1941,70691,121637,2,I-105/C,C,1146,65,100,3.0,12.4,yes
+6242017017,13926 FLORINE AVE,Residential,Single,5417,1,1941,212661,384920,2,I-105/C,C,1206,65,100,3.0,12.4,yes
+6242017018,13932 FLORINE AVE,Residential,Single,5401,1,1941,273077,173344,2,I-105/C,C,1265,65,100,3.0,12.4,yes
+6242028031,14018 LAREDO AVE,Residential,Single,5385,1,1956,204983,76864,2,Paramount/Rosecrans,SE Gateway,971,65,100,3.0,12.4,yes
+6242029002,13955 MCCLURE AVE,Residential,Single,5405,1,1947,141391,37470,2,Paramount/Rosecrans,SE Gateway,1233,65,100,3.0,12.4,yes
+6241010010,8142 3RD ST,Residential,Single,6776,1,1947,254211,144575,2,Paramount/Rosecrans,SE Gateway,2486,55,80,2.5,12.4,yes
+6241010013,8133 2ND ST,Residential,Single,6727,1,1953,340000,400000,2,Paramount/Rosecrans,SE Gateway,2530,55,80,2.5,12.4,yes
+6241010014,8127 2ND ST,Residential,Single,6756,1,1949,183963,68054,2,Paramount/Rosecrans,SE Gateway,2500,55,80,2.5,12.4,yes
+6265009007,13913 ANDERSON ST,Residential,Single,6768,1,1949,241491,60369,2,Paramount/Rosecrans,SE Gateway,2024,55,80,2.5,12.4,yes
+6265012014,13811 RUTHER AVE,Residential,Single,6777,1,1949,95099,138714,2,I-105/C,C,1880,55,80,2.5,12.4,yes
+6265013011,14051 ORIZABA AVE,Residential,Single,5394,1,1941,102361,165371,2,Paramount/Rosecrans,SE Gateway,1091,65,100,3.0,12.4,yes
+6265021080,8230 QUIMBY ST,Residential,Single,6762,1,1954,42257,69976,2,Paramount/Rosecrans,SE Gateway,2071,55,80,2.5,12.4,yes
+6265025054,8310 ELBURG ST,Residential,Single,6730,1,1929,329636,116880,2,Paramount/Rosecrans,SE Gateway,2207,55,80,2.5,12.4,yes
+6236018006,7320 CORTLAND AVE,Residential,Single,6776,1,1948,70187,49118,2,I-105/C,C,2357,55,80,2.5,12.4,yes
+6236018031,7328 CORTLAND AVE,Residential,Two Units,6777,2,1947,108151,73333,2,I-105/C,C,2262,55,80,2.5,12.4,yes
+6236024022,7439 LIONEL ST,Residential,Single,6672,1,1941,119465,89594,2,I-105/C,C,1749,55,80,2.5,12.3,yes
+6242013030,7639 HAPPY ST,Residential,Single,5361,1,1941,139273,61142,2,I-105/C,C,817,65,100,3.0,12.3,yes
+6242014006,13903 FAIRLOCK AVE,Residential,Single,5341,1,1941,180112,105834,2,I-105/C,C,1242,65,100,3.0,12.3,yes
+6242014007,13904 RACINE AVE,Residential,Single,5352,1,1941,146986,71236,2,I-105/C,C,1295,65,100,3.0,12.3,yes
+6242015002,13941 BRIGHTWELL AVE,Residential,Single,6688,1,1941,393573,124134,2,I-105/C,C,1425,55,80,2.5,12.3,yes
+6242015008,13903 BRIGHTWELL AVE,Residential,Single,5352,1,1941,139421,166178,2,I-105/C,C,1108,65,100,3.0,12.3,yes
+6242015009,13902 FAIRLOCK AVE,Residential,Single,5363,1,1941,29876,108972,2,I-105/C,C,1151,65,100,3.0,12.3,yes
+6242016011,13903 FLORINE AVE,Residential,Single,5352,1,1941,172074,72844,2,I-105/C,C,1010,65,100,3.0,12.3,yes
+6242016012,13902 BRIGHTWELL AVE,Residential,Single,5363,1,1941,192380,126824,2,I-105/C,C,1039,65,100,3.0,12.3,yes
+6242017012,13903 FACADE AVE,Residential,Single,5340,1,1941,234772,180288,2,I-105/C,C,957,65,100,3.0,12.3,yes
+6242017013,13902 FLORINE AVE,Residential,Single,5351,1,1941,199782,113861,2,I-105/C,C,969,65,100,3.0,12.3,yes
+6242027016,14043 LAREDO AVE,Residential,Single,5373,1,1910,178554,76087,2,Paramount/Rosecrans,SE Gateway,785,65,100,3.0,12.3,yes
+6242028032,14059 MCCLURE AVE,Residential,Single,5372,1,1929,73777,265383,2,Paramount/Rosecrans,SE Gateway,543,65,100,3.0,12.3,yes
+6242029006,13947 MCCLURE AVE,Residential,Single,5351,1,1947,266832,135575,2,Paramount/Rosecrans,SE Gateway,1283,65,100,3.0,12.3,yes
+6241010011,8143 2ND ST,Residential,Two Units,6673,2,1941,232027,348043,2,Paramount/Rosecrans,SE Gateway,2592,55,80,2.5,12.3,yes
+6265011001,13904 RUTHER AVE,Residential,Single,6673,1,1949,159317,290640,2,Paramount/Rosecrans,SE Gateway,1707,55,80,2.5,12.3,yes
+6265013029,14052 PARAMOUNT BLVD,Residential,Single,5368,1,1950,423300,178500,2,Paramount/Rosecrans,SE Gateway,727,65,100,3.0,12.3,yes
+6236018009,7334 CORTLAND AVE,Residential,Single,6678,1,1950,271702,178423,2,I-105/C,C,2215,55,80,2.5,12.3,yes
+6236018013,7358 CORTLAND AVE,Residential,Single,6683,1,1950,206172,82027,2,I-105/C,C,1977,55,80,2.5,12.3,yes
+6236019007,7424 CORTLAND AVE,Residential,Single,6686,1,1949,204791,358008,2,I-105/C,SE Gateway,1648,55,80,2.5,12.3,yes
+6236023071,7431 ROOD ST,Residential,Single,6662,1,1951,29944,38723,2,I-105/C,C,1588,55,80,2.5,12.2,yes
+6236023072,7315 ROOD ST,Residential,Single,6659,1,1950,172929,88048,2,I-105/C,C,2382,55,80,2.5,12.2,yes
+6242014002,13927 FAIRLOCK AVE,Residential,Single,6625,1,1941,327461,81861,2,I-105/C,C,1428,55,80,2.5,12.2,yes
+6242017002,13963 FACADE AVE,Residential,Single,6658,1,1941,56340,110835,2,Paramount/Rosecrans,SE Gateway,1535,55,80,2.5,12.2,yes
+6242017024,7633 RACINE AVE,Residential,Single,6651,1,1941,545000,145000,2,Paramount/Rosecrans,SE Gateway,1576,55,80,2.5,12.2,yes
+6265011014,13913 ORIZABA AVE,Residential,Single,6632,1,1949,70592,47046,2,Paramount/Rosecrans,SE Gateway,1673,55,80,2.5,12.2,yes
+6236009008,13522 PARKER PL,Residential,Single,6626,1,1992,627935,219326,2,I-105/C,SE Gateway,2626,55,80,2.5,12.2,yes
+6236015012,7305 CORTLAND AVE,Residential,Single,6630,1,1959,24969,27678,2,I-105/C,SE Gateway,2540,55,80,2.5,12.2,yes
+6236018011,7344 CORTLAND AVE,Residential,Single,6645,1,1951,263318,161210,2,I-105/C,C,2119,55,80,2.5,12.2,yes
+6242006019,13716 FLORINE AVE,Residential,Single,5303,1,1940,390429,182942,2,I-105/C,SE Gateway,435,65,100,3.0,12.2,yes
+6242006041,13704 FACADE AVE,Residential,Single,5312,1,1998,208808,321272,2,I-105/C,C,314,65,100,3.0,12.2,yes
+6236031016,7324 PETTERSON LN,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6591,0,1966,261354,235219,2,I-105/C,C,2278,55,80,2.5,12.1,yes
+6241015010,8044 3RD ST,Residential,Two Units,6563,2,1930,274421,143740,2,Paramount/Rosecrans,SE Gateway,2046,55,80,2.5,12.1,yes
+6265009015,13902 MERKEL AVE,Residential,Single,6615,1,1949,184425,46094,2,Paramount/Rosecrans,SE Gateway,1921,55,80,2.5,12.1,yes
+6265023050,8225 ELBURG ST,Residential,Two Units,6607,2,1940,150674,149617,2,Paramount/Rosecrans,SE Gateway,1947,55,80,2.5,12.1,yes
+6265023052,8233 ELBURG ST,Residential,Single,6603,1,1929,183963,82770,2,Paramount/Rosecrans,SE Gateway,2046,55,80,2.5,12.1,yes
+6265028081,,Commercial,Parking Lots (Commercial Use Properties),6608,0,1974,318362,5306,2,Paramount/Rosecrans,SE Gateway,2354,55,80,2.5,12.1,yes
+6242006040,13700 FACADE AVE,Residential,Single,5285,1,1998,386523,241159,2,I-105/C,C,334,65,100,3.0,12.1,yes
+6236023039,7349 ROOD ST,Residential,Single,6533,1,1952,178095,104452,2,I-105/C,C,2045,55,80,2.5,12.0,yes
+6236024007,7447 MENDY ST,Residential,Single,6553,1,1941,380266,70973,2,I-105/C,C,1543,55,80,2.5,12.0,yes
+6242013001,7650 MENDY ST,Residential,Single,5228,1,1941,519991,194200,2,I-105/C,C,730,65,100,3.0,12.0,yes
+6242026004,14101 MCCLURE AVE,Residential,Single,5232,1,1947,359564,145155,2,Paramount/Rosecrans,SE Gateway,405,65,100,3.0,12.0,yes
+6265017100,8100 HOWE ST,Residential,Four Units (Any Combination),6525,4,1966,90845,267732,2,Paramount/Rosecrans,SE Gateway,1462,55,80,2.5,12.0,yes
+6236017012,7235 HOWERY ST,Residential,Single,6522,1,1956,212247,101942,2,I-105/C,C,2537,55,80,2.5,12.0,yes
+6236026006,7344 LIONEL ST,Residential,Single,6500,1,1960,35294,108689,2,I-105/C,C,2287,55,80,2.5,11.9,yes
+6242026003,14113 MCCLURE AVE,Residential,Single,5179,1,1938,131511,84120,2,Paramount/Rosecrans,SE Gateway,365,65,100,3.0,11.9,yes
+6242028021,7830 HOWE ST,Residential,Single,5186,1,1955,139610,70473,2,Paramount/Rosecrans,SE Gateway,1063,65,100,3.0,11.9,yes
+6241015022,8045 2ND ST,Residential,Single,6469,1,1959,19223,115503,2,Paramount/Rosecrans,SE Gateway,2173,55,80,2.5,11.9,yes
+6265010021,8053 DENBO ST,Residential,Single,6495,1,1949,107358,112690,2,Paramount/Rosecrans,SE Gateway,1886,55,80,2.5,11.9,yes
+6265011003,8060 DENBO ST,Residential,Single,6496,1,1949,140670,120963,2,Paramount/Rosecrans,SE Gateway,1744,55,80,2.5,11.9,yes
+6265025090,14102 ANDERSON ST,Residential,Single,6506,1,1963,417467,162820,2,Paramount/Rosecrans,SE Gateway,1734,55,80,2.5,11.9,yes
+6236014033,7318 WALNUT AVE,Residential,Single,6487,1,1961,72455,135016,2,I-105/C,SE Gateway,2426,55,80,2.5,11.9,yes
+6242006029,7642 CENTURY BLVD,Residential,Single,5202,1,1998,247309,179735,2,I-105/C,SE Gateway,369,65,100,3.0,11.9,yes
+6241014028,8015 1ST ST,Residential,Two Units,6422,2,1953,424483,212241,2,Paramount/Rosecrans,SE Gateway,2402,55,80,2.5,11.8,yes
+6236025020,13909 LEATART AVE,Residential,Single,6424,1,1941,277109,233146,2,I-105/C,C,2260,55,80,2.5,11.8,yes
+6242028016,14013 MCCLURE AVE,Residential,Single,5154,1,1926,452671,108198,2,Paramount/Rosecrans,SE Gateway,973,65,100,3.0,11.8,yes
+6265017023,8154 HOWE ST,Residential,Single,6433,1,1928,217526,36244,2,Paramount/Rosecrans,SE Gateway,1894,55,80,2.5,11.8,yes
+6236012005,7412 CENTURY BLVD,Residential,Single,6432,1,1971,89685,92350,2,I-105/C,SE Gateway,1606,55,80,2.5,11.8,yes
+6236024004,13902 PELTON AVE,Residential,Single,6375,1,1941,374668,175790,2,I-105/C,C,1614,55,80,2.5,11.7,yes
+6265010023,8043 DENBO ST,Residential,Single,6387,1,1949,564561,141140,2,Paramount/Rosecrans,SE Gateway,1849,55,80,2.5,11.7,yes
+6265012013,13817 RUTHER AVE,Residential,Single,6398,1,1949,300285,66480,2,Paramount/Rosecrans,SE Gateway,1895,55,80,2.5,11.7,yes
+6265017001,8132 HOWE ST,Residential,Single,6388,1,1946,205921,133829,2,Paramount/Rosecrans,SE Gateway,1695,55,80,2.5,11.7,yes
+6265017002,8136 HOWE ST,Residential,Single,6396,1,1946,347266,135714,2,Paramount/Rosecrans,SE Gateway,1735,55,80,2.5,11.7,yes
+6265017004,8146 HOWE ST,Residential,Four Units (Any Combination),6384,4,1958,95564,199125,2,Paramount/Rosecrans,SE Gateway,1818,55,80,2.5,11.7,yes
+6265017104,8124 HOWE ST,Residential,Four Units (Any Combination),6396,4,1966,326999,454966,2,Paramount/Rosecrans,SE Gateway,1616,55,80,2.5,11.7,yes
+6236011016,7303 WALNUT AVE,Residential,Single,6369,1,1951,393489,251672,2,I-105/C,SE Gateway,2554,55,80,2.5,11.7,yes
+6236012006,7408 CENTURY BLVD,Residential,Single,6360,1,1946,303152,77750,2,I-105/C,SE Gateway,1665,55,80,2.5,11.7,yes
+6236012017,7420 CENTURY BLVD,Residential,Single,6372,1,2014,223105,333435,2,I-105/C,SE Gateway,1547,55,80,2.5,11.7,yes
+6236019008,7432 CORTLAND AVE,Residential,Single,6359,1,1952,588658,129217,2,I-105/C,SE Gateway,1601,55,80,2.5,11.7,yes
+6236024015,7450 MENDY ST,Residential,Single,6302,1,1941,32722,65112,2,I-105/C,C,1612,55,80,2.5,11.6,yes
+6236024021,7443 LIONEL ST,Residential,Single,6295,1,1941,272633,68148,2,I-105/C,C,1718,55,80,2.5,11.6,yes
+6236026023,7456 LIONEL ST,Residential,Single,6316,1,1941,529074,132266,2,I-105/C,C,1810,55,80,2.5,11.6,yes
+6241017029,,Commercial,Parking Lots (Commercial Use Properties),5049,0,1998,104000,1710,2,Paramount/Rosecrans,SE Gateway,865,65,100,3.0,11.6,yes
+6242028024,7826 HOWE ST,Residential,Single,5050,1,1954,346052,87572,2,Paramount/Rosecrans,SE Gateway,1079,65,100,3.0,11.6,yes
+6242034021,14056 MCCLURE AVE,Residential,Single,5033,1,1956,255231,132636,2,Paramount/Rosecrans,SE Gateway,512,65,100,3.0,11.6,yes
+6241005035,14751 WIEMER AVE,Residential,Single,6319,1,1955,538509,267900,2,Paramount/Rosecrans,SE Gateway,2576,55,80,2.5,11.6,yes
+6265017003,8140 HOWE ST,Residential,Single,6305,1,1929,271226,121225,2,Paramount/Rosecrans,SE Gateway,1777,55,80,2.5,11.6,yes
+6265017101,8106 HOWE ST,Residential,Four Units (Any Combination),6331,4,1966,477885,637181,2,Paramount/Rosecrans,SE Gateway,1501,55,80,2.5,11.6,yes
+6265017102,8116 HOWE ST,Residential,Four Units (Any Combination),6330,4,1966,485794,728692,2,Paramount/Rosecrans,SE Gateway,1539,55,80,2.5,11.6,yes
+6265017103,8120 HOWE ST,Residential,Four Units (Any Combination),6324,4,1966,98752,322597,2,Paramount/Rosecrans,SE Gateway,1577,55,80,2.5,11.6,yes
+6236009007,13516 PARKER PL,Residential,Single,6338,1,1992,179246,297484,2,I-105/C,SE Gateway,2628,55,80,2.5,11.6,yes
+6236012007,7402 CENTURY BLVD,Residential,Single,6339,1,1948,368393,92095,2,I-105/C,SE Gateway,1724,55,80,2.5,11.6,yes
+6242010017,13809 FLORINE AVE,Residential,Single,5022,1,1996,116879,164533,2,I-105/C,C,492,65,100,3.0,11.5,yes
+6242027029,7818 HOWE ST,Residential,Single,5022,1,1946,180107,124299,2,Paramount/Rosecrans,SE Gateway,1126,65,100,3.0,11.5,yes
+6242027030,7810 HOWE ST,Residential,Single,5009,1,1961,112240,136647,2,Paramount/Rosecrans,SE Gateway,1152,65,100,3.0,11.5,yes
+6242034022,7917 ROSE ST,Residential,Single,5025,1,1959,294746,53582,2,Paramount/Rosecrans,SE Gateway,508,65,100,3.0,11.5,yes
+6241003038,14316 ORIZABA AVE,Residential,Single,5002,1,1938,27136,69047,2,Paramount/Rosecrans,SE Gateway,1141,65,100,3.0,11.5,yes
+6242035001,14151 PARAMOUNT BLVD,Commercial,Store Combination,5009,0,1926,948600,511020,2,Paramount/Rosecrans,SE Gateway,214,65,100,3.0,11.5,yes
+6242006046,7706 CENTURY BLVD,Residential,Single,4998,1,1998,326341,217560,2,I-105/C,SE Gateway,321,65,100,3.0,11.5,yes
+6236025011,13918 PURDIN AVE,Residential,Single,6187,1,1941,459590,142784,2,I-105/C,C,1920,55,80,2.5,11.4,yes
+6265003046,8328 HOWE ST,Residential,Single,6194,1,1950,25029,30721,2,Paramount/Rosecrans,SE Gateway,2578,55,80,2.5,11.4,yes
+6265011010,8051 HOWE ST,Residential,Single,6182,1,1949,106576,130787,2,Paramount/Rosecrans,SE Gateway,1478,55,80,2.5,11.4,yes
+6265017006,14011 ANDERSON ST,Residential,Single,6229,1,1924,539374,325486,2,Paramount/Rosecrans,SE Gateway,1860,55,80,2.5,11.4,yes
+6236018027,7304 CORTLAND AVE,Residential,Single,6192,2,1953,296333,81266,2,I-105/C,C,2506,55,80,2.5,11.4,yes
+6264018078,13422 RUTHER AVE,Residential,Single,6221,1,1991,153529,161527,2,I-105/C,SE Gateway,1983,55,80,2.5,11.4,yes
+6241005031,14732 JETMORE AVE,Residential,Single,6180,1,1955,24485,61265,2,Paramount/Rosecrans,SE Gateway,2480,55,80,2.5,11.3,yes
+6265009004,8178 CENTURY BLVD,Residential,Single,6156,1,1949,139264,47640,2,Paramount/Rosecrans,SE Gateway,2065,55,80,2.5,11.3,yes
+6265011011,13931 ORIZABA AVE,Residential,Single,6153,1,1949,331460,149154,2,Paramount/Rosecrans,SE Gateway,1517,55,80,2.5,11.3,yes
+6265017022,8126 HOWE ST,Residential,Single,6133,1,1939,30474,38723,2,Paramount/Rosecrans,SE Gateway,1656,55,80,2.5,11.3,yes
+6236009009,13528 PARKER PL,Residential,Single,6178,1,1992,229350,251208,2,I-105/C,SE Gateway,2625,55,80,2.5,11.3,yes
+6236012012,7427 WALNUT AVE,Residential,Single,6142,1,1950,176642,77996,2,I-105/C,SE Gateway,1514,55,80,2.5,11.3,yes
+6236019003,7406 CORTLAND AVE,Residential,Single,6150,1,1947,134714,89524,2,I-105/C,C,1840,55,80,2.5,11.3,yes
+6236025016,13903 PURDIN AVE,Residential,Single,6100,1,1941,424340,193678,2,I-105/C,C,2002,55,80,2.5,11.2,yes
+6241016010,14815 PARAMOUNT BLVD,Institutional,Schools (Private),6080,2,1949,29225,263582,2,Paramount/Rosecrans,SE Gateway,2002,55,80,2.5,11.2,no (public or institutional use)
+6242010016,13808 FAIRLOCK AVE,Residential,Single,4893,1,1996,116498,166027,2,I-105/C,C,576,65,100,3.0,11.2,yes
+6242016001,13965 FLORINE AVE,Residential,Single,6073,1,1941,153686,114337,2,I-105/C,C,1589,55,80,2.5,11.2,yes
+6242028030,14012 LAREDO AVE,Residential,Single,4879,1,1956,121648,49335,2,Paramount/Rosecrans,SE Gateway,1019,65,100,3.0,11.2,yes
+6242034011,7910 HOWE ST,Residential,Single,4880,1,1945,493328,125695,2,Paramount/Rosecrans,SE Gateway,1042,65,100,3.0,11.2,yes
+6241005018,14710 JETMORE AVE,Residential,Single,6123,1,1955,207919,123066,2,Paramount/Rosecrans,SE Gateway,2306,55,80,2.5,11.2,yes
+6265011009,8045 HOWE ST,Residential,Single,6122,1,1949,199276,81855,2,Paramount/Rosecrans,SE Gateway,1447,55,80,2.5,11.2,yes
+6236015010,7306 LUGO AVE,Residential,Single,6094,1,1942,376347,202109,2,I-105/C,SE Gateway,2571,55,80,2.5,11.2,yes
+6241014029,8019 1ST ST,Residential,Two Units,6044,2,1953,424483,212241,2,Paramount/Rosecrans,SE Gateway,2391,55,80,2.5,11.1,yes
+6242016021,7607 RACINE AVE,Residential,Single,6054,1,1941,276554,69137,2,I-105/C,C,1555,55,80,2.5,11.1,yes
+6242035002,14147 PARAMOUNT BLVD,Commercial,Store Combination,4815,0,1946,757701,324729,2,Paramount/Rosecrans,SE Gateway,211,65,100,3.0,11.1,yes
+6265012015,8042 CENTURY BLVD,Residential,Single,6027,1,1949,430665,114350,2,I-105/C,C,1837,55,80,2.5,11.1,yes
+6236023076,7417 ROOD ST,Residential,Single,5996,1,1952,29121,81153,2,I-105/C,C,1716,55,80,2.5,11.0,yes
+6236024014,7444 MENDY ST,Residential,Single,5978,1,1941,61892,82813,2,I-105/C,C,1648,55,80,2.5,11.0,yes
+6236026005,7336 LIONEL ST,Residential,Single,5963,1,1941,185889,46466,2,I-105/C,C,2345,55,80,2.5,11.0,yes
+6241005017,14716 WIEMER AVE,Residential,Single,5979,1,1955,172751,101660,2,Paramount/Rosecrans,SE Gateway,2364,55,80,2.5,11.0,yes
+6236025008,13902 PURDIN AVE,Residential,Single,5917,1,1941,73855,97300,2,I-105/C,C,1857,55,80,2.5,10.9,yes
+6242016002,13957 FLORINE AVE,Residential,Single,5936,1,1941,154976,89830,2,I-105/C,C,1526,55,80,2.5,10.9,yes
+6241005021,14705 JETMORE AVE,Residential,Single,5935,1,1955,371386,92843,2,Paramount/Rosecrans,SE Gateway,2160,55,80,2.5,10.9,yes
+6265010020,8057 DENBO ST,Residential,Single,5939,1,2019,238942,290370,2,Paramount/Rosecrans,SE Gateway,1899,55,80,2.5,10.9,yes
+6236009010,13534 PARKER PL,Residential,Single,5945,1,1992,166756,218080,2,I-105/C,SE Gateway,2624,55,80,2.5,10.9,yes
+6236024016,7456 MENDY ST,Residential,Single,5866,1,1941,479937,119978,2,I-105/C,C,1559,55,80,2.5,10.8,yes
+6236025009,13908 PURDIN AVE,Residential,Single,5871,1,1941,318971,103951,2,I-105/C,C,1876,55,80,2.5,10.8,yes
+6236025010,13914 PURDIN AVE,Residential,Single,5901,1,1941,236134,109270,2,I-105/C,C,1897,55,80,2.5,10.8,yes
+6236025017,13902 LEATART AVE,Residential,Single,5860,1,1941,32722,27471,2,I-105/C,C,2097,55,80,2.5,10.8,yes
+6241009020,8208 3RD ST,Residential,Four Units (Any Combination),5855,4,1946,17961,53484,2,Paramount/Rosecrans,SE Gateway,2560,55,80,2.5,10.8,yes
+6265011002,8052 DENBO ST,Residential,Single,5857,2,1949,75735,88499,2,Paramount/Rosecrans,SE Gateway,1736,55,80,2.5,10.8,yes
+6236015013,7311 CORTLAND AVE,Residential,Single,5860,1,1979,412739,172902,2,I-105/C,SE Gateway,2500,55,80,2.5,10.8,yes
+6236015014,7315 CORTLAND AVE,Residential,Single,5853,1,1958,378186,204733,2,I-105/C,SE Gateway,2450,55,80,2.5,10.8,yes
+6236025021,13903 LEATART AVE,Residential,Single,5815,1,2007,458868,349166,2,I-105/C,C,2247,55,80,2.5,10.7,yes
+6242015016,7533 RACINE AVE,Residential,Single,5810,1,1941,188287,64196,2,I-105/C,C,1516,55,80,2.5,10.7,yes
+6241005019,14702 JETMORE AVE,Residential,Single,5808,1,1955,155374,102173,2,Paramount/Rosecrans,SE Gateway,2199,55,80,2.5,10.7,yes
+6241015001,14800 PARAMOUNT BLVD,Commercial,"Restaurants, Cocktail Lounges",5800,0,1963,281540,270497,2,Paramount/Rosecrans,SE Gateway,1907,55,80,2.5,10.7,yes
+6236016012,7232 LUGO AVE,Residential,Single,5823,1,1999,94049,266502,2,I-105/C,SE Gateway,2640,55,80,2.5,10.7,yes
+6236023036,7365 ROOD ST,Residential,Single,5758,1,1950,147690,136407,2,I-105/C,C,1904,55,80,2.5,10.6,yes
+6242015015,13938 FAIRLOCK AVE,Residential,Single,5791,1,1941,164443,76836,2,I-105/C,C,1462,55,80,2.5,10.6,yes
+6242017023,13962 FLORINE AVE,Residential,Single,5791,1,1941,153571,114907,2,I-105/C,C,1562,55,80,2.5,10.6,yes
+6242026002,14115 MCCLURE AVE,Residential,Single,4609,1,1948,127912,95929,2,Paramount/Rosecrans,SE Gateway,331,65,100,3.0,10.6,yes
+6241005032,14726 JETMORE AVE,Residential,Single,5747,1,1955,266993,119151,2,Paramount/Rosecrans,SE Gateway,2446,55,80,2.5,10.6,yes
+6265011019,13909 MERKEL AVE,Residential,Single,5763,1,1949,370652,211018,2,Paramount/Rosecrans,SE Gateway,1774,55,80,2.5,10.6,yes
+6236009006,13510 PARKER PL,Residential,Single,5765,1,1992,581252,262045,2,I-105/C,SE Gateway,2632,55,80,2.5,10.6,yes
+6236024013,7440 MENDY ST,Residential,Single,5702,1,1941,132573,93094,2,I-105/C,C,1689,55,80,2.5,10.5,yes
+6242027023,7809 ROSE ST,Residential,Single,4588,1,1928,205852,38798,2,Paramount/Rosecrans,SE Gateway,721,65,100,3.0,10.5,yes
+6242027038,7813 ROSE ST,Residential,Single,4586,1,1964,405154,152601,2,Paramount/Rosecrans,SE Gateway,693,65,100,3.0,10.5,yes
+6242028005,7833 ROSE ST,Residential,Single,4559,1,1927,187389,83489,2,Paramount/Rosecrans,SE Gateway,578,65,100,3.0,10.5,yes
+6242034010,7922 HOWE ST,Residential,Single,4576,1,1947,176283,111967,2,Paramount/Rosecrans,SE Gateway,1042,65,100,3.0,10.5,yes
+6265016039,14105 ANDERSON PL,Residential,Single,5698,1,1957,169361,126092,2,Paramount/Rosecrans,SE Gateway,1533,55,80,2.5,10.5,yes
+6264006043,13353 ORIZABA AVE,Residential,Two Units,5724,2,1949,267874,123424,2,I-105/C,SE Gateway,2334,55,80,2.5,10.5,yes
+6241015003,14812 PARAMOUNT BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,5637,0,1942,514154,135304,2,Paramount/Rosecrans,SE Gateway,1999,55,80,2.5,10.4,yes
+6265011004,8066 DENBO ST,Residential,Single,5670,1,1949,205681,101401,2,Paramount/Rosecrans,SE Gateway,1757,55,80,2.5,10.4,yes
+6265011017,8114 DENBO ST,Residential,Single,5675,1,1949,110904,42391,2,Paramount/Rosecrans,SE Gateway,1770,55,80,2.5,10.4,yes
+6241014005,8020 2ND ST,Residential,Single,5605,1,1939,30127,127321,2,Paramount/Rosecrans,SE Gateway,2269,55,80,2.5,10.3,yes
+6236023031,7421 ROOD ST,Residential,Single,5623,1,1952,181615,88905,2,I-105/C,C,1678,55,80,2.5,10.3,yes
+6236026003,7324 LIONEL ST,Residential,Single,5593,1,1941,127912,136277,2,I-105/C,C,2448,55,80,2.5,10.3,yes
+6241015031,14820 PARAMOUNT BLVD,Residential,Single,5592,1,1939,332510,140462,2,Paramount/Rosecrans,SE Gateway,2089,55,80,2.5,10.3,yes
+6265011005,13912 RUTHER AVE,Residential,Single,5609,1,1949,374772,158376,2,Paramount/Rosecrans,SE Gateway,1660,55,80,2.5,10.3,yes
+6236026022,7452 LIONEL ST,Residential,Single,5575,1,1941,75254,142603,2,I-105/C,C,1837,55,80,2.5,10.2,yes
+6242027009,14026 ARTHUR AVE,Residential,Single,4442,1,1956,150956,52818,2,Paramount/Rosecrans,SE Gateway,968,65,100,3.0,10.2,yes
+6265011015,13906 ORIZABA AVE,Residential,Single,5560,1,1949,155711,130283,2,Paramount/Rosecrans,SE Gateway,1772,55,80,2.5,10.2,yes
+6236023035,7405 ROOD ST,Residential,Single,5520,1,1950,288966,72233,2,I-105/C,C,1858,55,80,2.5,10.1,yes
+6236025014,13915 PURDIN AVE,Residential,Single,5513,1,1941,154764,380856,2,I-105/C,C,2035,55,80,2.5,10.1,yes
+6236026016,7422 LIONEL ST,Residential,Single,5501,1,1941,421999,302972,2,I-105/C,C,1980,55,80,2.5,10.1,yes
+6265016037,14085 1/2 ANDERSON PL,Residential,Single,5486,1,1958,181405,147841,2,Paramount/Rosecrans,SE Gateway,1499,55,80,2.5,10.1,yes
+6265016040,14103 ANDERSON PL,Residential,Single,5485,1,1958,20162,37982,2,Paramount/Rosecrans,SE Gateway,1481,55,80,2.5,10.1,yes
+6236019002,7402 CORTLAND AVE,Residential,Single,5474,1,1955,169978,83600,2,I-105/C,C,1882,55,80,2.5,10.1,yes
+6264006036,8129 GOLDEN AVE,Residential,Single,5484,1,1948,110904,36423,2,I-105/C,SE Gateway,2290,55,80,2.5,10.1,yes
+6236026013,7406 LIONEL ST,Residential,Single,5425,1,1941,440576,193103,2,I-105/C,C,2065,55,80,2.5,10.0,yes
+6236026020,7442 LIONEL ST,Residential,Single,5454,1,1941,146297,110661,2,I-105/C,C,1880,55,80,2.5,10.0,yes
+6242014012,7503 RACINE AVE,Residential,Single,5435,1,1941,280454,169669,2,I-105/C,C,1529,55,80,2.5,10.0,yes
+6242016019,13944 BRIGHTWELL AVE,Residential,Single,5429,1,1941,32221,91974,2,I-105/C,C,1433,55,80,2.5,10.0,yes
+6242017022,13956 FLORINE AVE,Residential,Single,5434,1,1941,276694,129350,2,I-105/C,C,1503,55,80,2.5,10.0,yes
+6241015002,,Commercial,Parking Lots (Commercial Use Properties),5435,0,1963,270497,5520,2,Paramount/Rosecrans,SE Gateway,1955,55,80,2.5,10.0,yes
+6241015030,14814 PARAMOUNT BLVD,Residential,Two Units,5420,1,1927,53197,81072,2,Paramount/Rosecrans,SE Gateway,2045,55,80,2.5,10.0,yes
+6241015032,8900 E 2ND ST,Commercial,Commercial,5464,0,,210150,0,2,Paramount/Rosecrans,SE Gateway,2134,55,80,2.5,10.0,yes
+6264016100,8109 RANCHO VALERO RD,Residential,Single,5427,1,1987,183074,166675,2,I-105/C,C,1948,55,80,2.5,10.0,yes
+6265006009,13640 WIEMER AVE,Residential,Single,5468,1,1949,530604,123099,2,Paramount/Rosecrans,SE Gateway,2632,55,80,2.5,10.0,yes
+6265009010,8151 HOWE ST,Residential,Single,5432,1,1949,410508,102626,2,Paramount/Rosecrans,SE Gateway,1950,55,80,2.5,10.0,yes
+6265011023,8107 HOWE ST,Residential,Single,5439,1,1949,80354,33680,2,Paramount/Rosecrans,SE Gateway,1628,55,80,2.5,10.0,yes
+6236009005,13504 PARKER PL,Residential,Single,5435,1,1992,263916,216513,2,I-105/C,SE Gateway,2636,55,80,2.5,10.0,yes
+6236015001,7356 LUGO AVE,Residential,Single,5442,1,1955,139371,97573,2,I-105/C,SE Gateway,2065,55,80,2.5,10.0,yes
+6241014004,8016 2ND ST,Residential,Two Units,5398,2,1939,135543,258021,2,Paramount/Rosecrans,SE Gateway,2258,55,80,2.5,9.9,yes
+6236025015,13909 PURDIN AVE,Residential,Single,5412,1,1941,73732,56742,2,I-105/C,C,2017,55,80,2.5,9.9,yes
+6236026009,7362 LIONEL ST,Residential,Single,5392,1,1941,281506,238965,2,I-105/C,C,2188,55,80,2.5,9.9,yes
+6236026014,7412 LIONEL ST,Residential,Single,5378,1,1941,142660,52173,2,I-105/C,C,2036,55,80,2.5,9.9,yes
+6236026017,7428 LIONEL ST,Residential,Single,5392,1,1941,294085,73548,2,I-105/C,C,1953,55,80,2.5,9.9,yes
+6236026018,7432 LIONEL ST,Residential,Single,5402,1,1941,384710,96168,2,I-105/C,C,1928,55,80,2.5,9.9,yes
+6236026019,7436 LIONEL ST,Residential,Single,5396,1,1941,510000,193800,2,I-105/C,C,1904,55,80,2.5,9.9,yes
+6242014003,13921 FAIRLOCK AVE,Residential,Single,5401,1,1941,508742,129890,2,I-105/C,C,1379,55,80,2.5,9.9,yes
+6242014004,13915 FAIRLOCK AVE,Residential,Single,5400,1,1941,383160,175153,2,I-105/C,C,1330,55,80,2.5,9.9,yes
+6242014008,13910 RACINE AVE,Residential,Single,5400,1,1941,501799,125441,2,I-105/C,C,1339,55,80,2.5,9.9,yes
+6242014009,13916 RACINE AVE,Residential,Single,5401,2,1941,160293,314274,2,I-105/C,C,1385,55,80,2.5,9.9,yes
+6242014010,13922 RACINE AVE,Residential,Single,5386,1,1941,176797,72556,2,I-105/C,C,1432,55,80,2.5,9.9,yes
+6242014011,13930 RACINE AVE,Residential,Single,5376,1,1941,308427,179602,2,I-105/C,C,1480,55,80,2.5,9.9,yes
+6242015003,13933 BRIGHTWELL AVE,Residential,Single,5401,1,1941,232877,109800,2,I-105/C,C,1370,55,80,2.5,9.9,yes
+6242015013,13926 FAIRLOCK AVE,Residential,Single,5401,1,1941,154697,119223,2,I-105/C,C,1356,55,80,2.5,9.9,yes
+6242015014,13932 FAIRLOCK AVE,Residential,Single,5410,1,1941,125392,65130,2,I-105/C,C,1409,55,80,2.5,9.9,yes
+6242016004,13945 FLORINE AVE,Residential,Single,5401,1,1941,70461,167103,2,I-105/C,C,1410,55,80,2.5,9.9,yes
+6242016005,13939 FLORINE AVE,Residential,Single,5400,1,1941,70416,162356,2,I-105/C,C,1351,55,80,2.5,9.9,yes
+6242016018,13938 BRIGHTWELL AVE,Residential,Single,5400,2,1941,397467,264739,2,I-105/C,C,1376,55,80,2.5,9.9,yes
+6242017003,13957 FACADE AVE,Residential,Single,5400,1,1941,418005,113897,2,I-105/C,C,1494,55,80,2.5,9.9,yes
+6242017004,13951 FACADE AVE,Residential,Single,5400,1,1941,151738,75200,2,I-105/C,C,1434,55,80,2.5,9.9,yes
+6242017005,13945 FACADE AVE,Residential,Single,5402,1,1941,183203,134517,2,I-105/C,C,1374,55,80,2.5,9.9,yes
+6242017019,13938 FLORINE AVE,Residential,Single,5401,1,1941,285026,253498,2,I-105/C,C,1324,55,80,2.5,9.9,yes
+6242017020,13944 FLORINE AVE,Residential,Single,5401,1,1941,302610,161046,2,I-105/C,C,1384,55,80,2.5,9.9,yes
+6242017021,13950 FLORINE AVE,Residential,Single,5400,1,1941,149706,101103,2,I-105/C,C,1443,55,80,2.5,9.9,yes
+6264024035,13628 MERKEL AVE,Residential,Single,5370,1,1949,244063,75311,2,Paramount/Rosecrans,SE Gateway,2539,55,80,2.5,9.9,yes
+6265007009,13640 JETMORE AVE,Residential,Single,5406,1,1949,177052,59951,2,Paramount/Rosecrans,SE Gateway,2526,55,80,2.5,9.9,yes
+6265009003,8174 CENTURY BLVD,Residential,Single,5384,1,1949,158605,39640,2,Paramount/Rosecrans,SE Gateway,2073,55,80,2.5,9.9,yes
+6265009009,13925 ANDERSON ST,Residential,Single,5391,1,1949,70416,41413,2,Paramount/Rosecrans,SE Gateway,1994,55,80,2.5,9.9,yes
+6265011006,13918 RUTHER AVE,Residential,Single,5376,1,1949,283305,129187,2,Paramount/Rosecrans,SE Gateway,1614,55,80,2.5,9.9,yes
+6265018052,8250 CENTURY BLVD,Residential,Single,5395,1,1979,187875,200515,2,Paramount/Rosecrans,SE Gateway,2363,55,80,2.5,9.9,yes
+6265027086,14128 ANDERSON ST,Residential,Single,5404,1,1955,167953,226648,2,Paramount/Rosecrans,SE Gateway,1728,55,80,2.5,9.9,yes
+6265028082,,Commercial,Parking Lots (Commercial Use Properties),5415,0,,265302,5306,2,Paramount/Rosecrans,SE Gateway,2353,55,80,2.5,9.9,yes
+6264018077,13419 BROCK AVE,Residential,Single,5405,1,1950,280737,241337,2,I-105/C,SE Gateway,2091,55,80,2.5,9.9,yes
+6264018080,13418 RUTHER AVE,Residential,Single,5372,1,1988,152917,151378,2,I-105/C,SE Gateway,1999,55,80,2.5,9.9,yes
+6236024002,7448 ROOD ST,Residential,Single,5350,1,1941,199648,72416,2,I-105/C,C,1465,55,80,2.5,9.8,yes
+6236026007,7350 LIONEL ST,Residential,Single,5310,1,1941,215794,136634,2,I-105/C,C,2253,55,80,2.5,9.8,yes
+6236026011,7370 LIONEL ST,Residential,Single,5354,1,1941,397467,99366,2,I-105/C,C,2125,55,80,2.5,9.8,yes
+6236026021,7448 LIONEL ST,Residential,Single,5348,1,1941,163007,70581,2,I-105/C,C,1859,55,80,2.5,9.8,yes
+6241005028,8205 3RD ST,Residential,Single,5342,1,1955,22717,43449,2,Paramount/Rosecrans,SE Gateway,2435,55,80,2.5,9.8,yes
+6264024033,13618 MERKEL AVE,Residential,Single,5336,1,1949,174803,103159,2,Paramount/Rosecrans,SE Gateway,2638,55,80,2.5,9.8,yes
+6264024037,13636 MERKEL AVE,Residential,Single,5321,1,1949,260072,65011,2,Paramount/Rosecrans,SE Gateway,2441,55,80,2.5,9.8,yes
+6264024046,13629 OBISPO AVE,Residential,Single,5326,1,1949,85882,103455,2,Paramount/Rosecrans,SE Gateway,2556,55,80,2.5,9.8,yes
+6265006010,8303 CENTURY BLVD,Residential,Single,5362,1,1949,307100,76766,2,Paramount/Rosecrans,SE Gateway,2549,55,80,2.5,9.8,yes
+6265006011,8307 CENTURY BLVD,Residential,Single,5342,1,1949,179998,63410,2,Paramount/Rosecrans,SE Gateway,2569,55,80,2.5,9.8,yes
+6265008005,13620 OBISPO AVE,Residential,Single,5353,1,1949,374811,93701,2,Paramount/Rosecrans,SE Gateway,2638,55,80,2.5,9.8,yes
+6265008007,13630 OBISPO AVE,Residential,Single,5346,1,1949,182178,99666,2,Paramount/Rosecrans,SE Gateway,2542,55,80,2.5,9.8,yes
+6265009011,8145 HOWE ST,Residential,Single,5312,1,1949,109922,59005,2,Paramount/Rosecrans,SE Gateway,1907,55,80,2.5,9.8,yes
+6265009012,8139 HOWE ST,Residential,Single,5333,1,1949,243888,95864,2,Paramount/Rosecrans,SE Gateway,1865,55,80,2.5,9.8,yes
+6265009013,8135 HOWE ST,Residential,Single,5352,1,1949,248805,210788,2,Paramount/Rosecrans,SE Gateway,1829,55,80,2.5,9.8,yes
+6265011021,8119 HOWE ST,Residential,Single,5344,1,1949,235365,58838,2,Paramount/Rosecrans,SE Gateway,1705,55,80,2.5,9.8,yes
+6265016038,14085 ANDERSON PLACE,Residential,Single,5324,1,1957,177736,113799,2,Paramount/Rosecrans,SE Gateway,1551,55,80,2.5,9.8,yes
+6236011006,7338 CENTURY BLVD,Residential,Single,5346,1,1946,111922,79941,2,I-105/C,SE Gateway,2088,55,80,2.5,9.8,yes
+6236011012,7308 CENTURY BLVD,Residential,Single,5328,1,1958,201072,242292,2,I-105/C,SE Gateway,2385,55,80,2.5,9.8,yes
+6236011013,7302 CENTURY BLVD,Residential,Single,5330,1,1947,479499,119868,2,I-105/C,SE Gateway,2435,55,80,2.5,9.8,yes
+6264006033,13333 ORIZABA AVE,Residential,Single,5347,1,1948,115554,79516,2,I-105/C,SE Gateway,2425,55,80,2.5,9.8,yes
+6264018079,13412 RUTHER AVE,Residential,Single,5339,1,1988,199462,206045,2,I-105/C,SE Gateway,2009,55,80,2.5,9.8,yes
+6241014030,,Commercial,Commercial,5303,0,,301865,0,2,Paramount/Rosecrans,SE Gateway,2364,55,80,2.5,9.7,yes
+6236026015,7418 LIONEL ST,Residential,Single,5298,1,1941,138219,80481,2,I-105/C,C,2008,55,80,2.5,9.7,yes
+6242028033,7840 HOWE ST,Residential,Two Units,4214,2,1955,288842,194139,2,Paramount/Rosecrans,SE Gateway,1093,65,100,3.0,9.7,yes
+6241003025,14311 ORIZABA AVE,Residential,Single,4204,1,1937,83048,16598,2,Paramount/Rosecrans,SE Gateway,1015,65,100,3.0,9.7,yes
+6264024038,13640 MERKEL AVE,Residential,Single,5263,1,1949,209430,324925,2,Paramount/Rosecrans,SE Gateway,2392,55,80,2.5,9.7,yes
+6264024044,13637 OBISPO AVE,Residential,Single,5298,1,1949,134865,80302,2,Paramount/Rosecrans,SE Gateway,2459,55,80,2.5,9.7,yes
+6265006012,8313 CENTURY BLVD,Residential,Single,5274,1,1949,69084,73706,2,Paramount/Rosecrans,SE Gateway,2594,55,80,2.5,9.7,yes
+6265007011,8233 CENTURY BLVD,Residential,Single,5303,1,1949,77024,71249,2,Paramount/Rosecrans,SE Gateway,2456,55,80,2.5,9.7,yes
+6265008006,13626 OBISPO AVE,Residential,Single,5303,1,1949,153686,157975,2,Paramount/Rosecrans,SE Gateway,2590,55,80,2.5,9.7,yes
+6265008009,13640 OBISPO AVE,Residential,Single,5286,1,2018,28228,292810,2,Paramount/Rosecrans,SE Gateway,2446,55,80,2.5,9.7,yes
+6265008016,13635 JETMORE AVE,Residential,Single,5305,1,1949,466931,87018,2,Paramount/Rosecrans,SE Gateway,2569,55,80,2.5,9.7,yes
+6265009017,8123 DENBO ST,Residential,Single,5291,2,1949,499373,389407,2,Paramount/Rosecrans,SE Gateway,1956,55,80,2.5,9.7,yes
+6265011024,8103 HOWE ST,Residential,Single,5301,1,1949,209101,52267,2,Paramount/Rosecrans,SE Gateway,1597,55,80,2.5,9.7,yes
+6265012017,8054 CENTURY BLVD,Residential,Single,5260,1,1949,178952,136739,2,I-105/C,C,1961,55,80,2.5,9.7,yes
+6265016036,14085 3/4 ANDERSON PL,Residential,Single,5291,1,1961,299613,126059,2,Paramount/Rosecrans,SE Gateway,1450,55,80,2.5,9.7,yes
+6236011003,7352 CENTURY BLVD,Residential,Single,5272,1,1946,191323,73570,2,I-105/C,SE Gateway,1939,55,80,2.5,9.7,yes
+6236011004,7348 CENTURY BLVD,Residential,Single,5289,1,1947,32722,30474,2,I-105/C,SE Gateway,1988,55,80,2.5,9.7,yes
+6236011007,7332 CENTURY BLVD,Residential,Single,5271,1,1946,464632,153047,2,I-105/C,SE Gateway,2138,55,80,2.5,9.7,yes
+6236011008,7326 CENTURY BLVD,Residential,Single,5255,1,1948,172489,49650,2,I-105/C,SE Gateway,2188,55,80,2.5,9.7,yes
+6236011014,7286 CENTURY BLVD,Residential,Single,5282,1,2002,194842,285257,2,I-105/C,SE Gateway,2485,55,80,2.5,9.7,yes
+6236025002,13927 PELTON AVE,Residential,Single,5217,1,1941,289489,84842,2,I-105/C,C,1854,55,80,2.5,9.6,yes
+6236026010,7366 LIONEL ST,Residential,Single,5254,1,1941,101632,92440,2,I-105/C,C,2156,55,80,2.5,9.6,yes
+6236026012,7402 LIONEL ST,Residential,Single,5246,1,1941,527168,134921,2,I-105/C,C,2095,55,80,2.5,9.6,yes
+6242032025,7915 PEARLE ST,Residential,Single,4174,1,1954,157152,115920,2,I-105/C,C,1254,65,100,3.0,9.6,yes
+6241005012,14740 WIEMER AVE,Residential,Single,5243,1,1955,184873,122253,2,Paramount/Rosecrans,SE Gateway,2612,55,80,2.5,9.6,yes
+6241005022,14711 JETMORE AVE,Residential,Single,5228,1,1955,150302,95589,2,Paramount/Rosecrans,SE Gateway,2227,55,80,2.5,9.6,yes
+6241015024,8035 2ND ST,Residential,Two Units,5200,2,1936,169877,104536,2,Paramount/Rosecrans,SE Gateway,2140,55,80,2.5,9.6,yes
+6264024034,13624 MERKEL AVE,Residential,Single,5203,1,1949,474300,204000,2,Paramount/Rosecrans,SE Gateway,2589,55,80,2.5,9.6,yes
+6264024036,13632 MERKEL AVE,Residential,Single,5227,1,1949,159836,244372,2,Paramount/Rosecrans,SE Gateway,2491,55,80,2.5,9.6,yes
+6264024043,13643 OBISPO AVE,Residential,Single,5213,1,1949,138589,131363,2,Paramount/Rosecrans,SE Gateway,2410,55,80,2.5,9.6,yes
+6265007007,13630 JETMORE AVE,Residential,Single,5252,1,1949,305417,131397,2,Paramount/Rosecrans,SE Gateway,2619,55,80,2.5,9.6,yes
+6265007008,13636 JETMORE AVE,Residential,Single,5244,1,1949,401584,100394,2,Paramount/Rosecrans,SE Gateway,2573,55,80,2.5,9.6,yes
+6265007014,13645 WIEMER AVE,Residential,Single,5241,1,1949,51104,36021,2,Paramount/Rosecrans,SE Gateway,2566,55,80,2.5,9.6,yes
+6265008008,13636 OBISPO AVE,Residential,Single,5213,1,1949,217986,99781,2,Paramount/Rosecrans,SE Gateway,2494,55,80,2.5,9.6,yes
+6265010002,8108 CENTURY BLVD,Residential,Single,5217,1,1949,273214,165543,2,Paramount/Rosecrans,SE Gateway,1999,55,80,2.5,9.6,yes
+6265010003,8114 CENTURY BLVD,Residential,Single,5218,1,1949,279594,69888,2,Paramount/Rosecrans,SE Gateway,1997,55,80,2.5,9.6,yes
+6265011013,13919 ORIZABA AVE,Residential,Single,5215,1,1949,166513,93009,2,Paramount/Rosecrans,SE Gateway,1621,55,80,2.5,9.6,yes
+6265011022,8113 HOWE ST,Residential,Single,5252,1,1949,203281,136087,2,Paramount/Rosecrans,SE Gateway,1667,55,80,2.5,9.6,yes
+6265011026,13914 ORIZABA AVE,Residential,Single,5248,1,1949,320701,80172,2,Paramount/Rosecrans,SE Gateway,1704,55,80,2.5,9.6,yes
+6265012001,8027 HOWE ST,Residential,Single,5208,1,1949,177848,154991,2,Paramount/Rosecrans,SE Gateway,1352,55,80,2.5,9.6,yes
+6265012009,13837 RUTHER AVE,Residential,Single,5214,1,1949,358824,242896,2,Paramount/Rosecrans,SE Gateway,1709,55,80,2.5,9.6,yes
+6265016010,14101 ANDERSON PL,Residential,Single,5221,1,1957,415863,136313,2,Paramount/Rosecrans,SE Gateway,1383,55,80,2.5,9.6,yes
+6236011002,7356 CENTURY BLVD,Residential,Single,5214,1,1947,219797,87285,2,I-105/C,SE Gateway,1890,55,80,2.5,9.6,yes
+6236011005,7342 CENTURY BLVD,Residential,Single,5242,1,1946,382410,203679,2,I-105/C,SE Gateway,2039,55,80,2.5,9.6,yes
+6236011009,7322 CENTURY BLVD,Residential,Single,5229,1,1951,186844,131960,2,I-105/C,SE Gateway,2237,55,80,2.5,9.6,yes
+6236011010,7318 CENTURY BLVD,Residential,Single,5212,1,1958,227636,131718,2,I-105/C,SE Gateway,2287,55,80,2.5,9.6,yes
+6236011011,7312 CENTURY BLVD,Residential,Single,5241,1,1986,94572,169250,2,I-105/C,SE Gateway,2335,55,80,2.5,9.6,yes
+6236024001,7454 ROOD ST,Residential,Single,5153,1,1941,184778,75135,2,I-105/C,C,1421,55,80,2.5,9.5,yes
+6236026008,7356 LIONEL ST,Residential,Single,5190,1,1941,241824,185082,2,I-105/C,C,2221,55,80,2.5,9.5,yes
+6242016003,13951 FLORINE AVE,Residential,Single,5170,1,1941,104725,71468,2,I-105/C,C,1468,55,80,2.5,9.5,yes
+6242030012,7826 DENVER ST,Residential,Single,4122,1,1940,292789,111802,2,I-105/C,C,674,65,100,3.0,9.5,yes
+6241005030,14736 JETMORE AVE,Residential,Single,5186,1,1955,110126,90024,2,Paramount/Rosecrans,SE Gateway,2512,55,80,2.5,9.5,yes
+6241005036,14757 WIEMER AVE,Residential,Single,5166,1,1955,216397,196790,2,Paramount/Rosecrans,SE Gateway,2626,55,80,2.5,9.5,yes
+6264024039,8155 CENTURY BLVD,Residential,Single,5177,1,1949,61796,92711,2,Paramount/Rosecrans,SE Gateway,2298,55,80,2.5,9.5,yes
+6264024045,13633 OBISPO AVE,Residential,Single,5178,1,1949,182084,133892,2,Paramount/Rosecrans,SE Gateway,2508,55,80,2.5,9.5,yes
+6264024047,13623 OBISPO AVE,Residential,Single,5176,1,1949,207373,44393,2,Paramount/Rosecrans,SE Gateway,2606,55,80,2.5,9.5,yes
+6265008017,13629 JETMORE AVE,Residential,Single,5154,1,1949,163032,115501,2,Paramount/Rosecrans,SE Gateway,2617,55,80,2.5,9.5,yes
+6265011016,8108 DENBO ST,Residential,Single,5146,1,1949,161679,68842,2,Paramount/Rosecrans,SE Gateway,1780,55,80,2.5,9.5,yes
+6265012003,13931 RUTHER AVE,Residential,Single,5152,1,1949,336882,75752,2,Paramount/Rosecrans,SE Gateway,1439,55,80,2.5,9.5,yes
+6265012005,13921 RUTHER AVE,Residential,Single,5150,1,1949,216518,108081,2,Paramount/Rosecrans,SE Gateway,1528,55,80,2.5,9.5,yes
+6265012007,13911 RUTHER AVE,Residential,Single,5190,1,1949,112690,55652,2,Paramount/Rosecrans,SE Gateway,1618,55,80,2.5,9.5,yes
+6265012010,13831 RUTHER AVE,Residential,Single,5164,1,1949,411178,230241,2,Paramount/Rosecrans,SE Gateway,1756,55,80,2.5,9.5,yes
+6265012011,13827 RUTHER AVE,Residential,Single,5176,1,1949,426527,102443,2,Paramount/Rosecrans,SE Gateway,1801,55,80,2.5,9.5,yes
+6265012012,13821 RUTHER AVE,Residential,Single,5176,1,1949,179055,44757,2,Paramount/Rosecrans,SE Gateway,1848,55,80,2.5,9.5,yes
+6265012016,8048 CENTURY BL,Residential,Single,5154,1,1949,417808,143909,2,I-105/C,C,1910,55,80,2.5,9.5,yes
+6265016009,14087 ANDERSON PL,Residential,Single,5162,1,1957,466693,184710,2,Paramount/Rosecrans,SE Gateway,1401,55,80,2.5,9.5,yes
+6265016041,14101 1/2 ANDERSON PL,Residential,Single,5171,1,1946,364103,91022,2,Paramount/Rosecrans,SE Gateway,1432,55,80,2.5,9.5,yes
+6236011029,7363 WALNUT AVE,Residential,Single,5182,1,1942,186365,65588,2,I-105/C,SE Gateway,1963,55,80,2.5,9.5,yes
+6236014036,7303 LUGO AVE,Residential,Single,5184,1,1991,273044,199507,2,I-105/C,SE Gateway,2568,55,80,2.5,9.5,yes
+6264006034,13337 ORIZABA AVE,Residential,Two Units,5146,2,1948,76056,103527,2,I-105/C,SE Gateway,2397,55,80,2.5,9.5,yes
+6236025003,13921 PELTON AVE,Residential,Single,5106,1,1941,217052,148838,2,I-105/C,C,1833,55,80,2.5,9.4,yes
+6236025004,13917 PELTON AVE,Residential,Single,5139,1,1941,530390,286844,2,I-105/C,C,1813,55,80,2.5,9.4,yes
+6236026004,7330 LIONEL ST,Residential,Single,5140,1,1941,142504,83930,2,I-105/C,C,2406,55,80,2.5,9.4,yes
+6242027004,14011 LAREDO AVE,Residential,Single,4101,1,1927,290775,101498,2,Paramount/Rosecrans,SE Gateway,1090,65,100,3.0,9.4,yes
+6242027005,14015 LAREDO AVE,Residential,Single,4098,1,1980,530604,132651,2,Paramount/Rosecrans,SE Gateway,1055,65,100,3.0,9.4,yes
+6242027010,14023 LAREDO AVE,Residential,Single,4103,1,1954,113155,28270,2,Paramount/Rosecrans,SE Gateway,952,65,100,3.0,9.4,yes
+6242027018,14046 ARTHUR AVE,Residential,Single,4094,1,1932,34604,34845,2,Paramount/Rosecrans,SE Gateway,819,65,100,3.0,9.4,yes
+6242027019,14049 LAREDO AVE,Residential,Single,4103,1,1995,190918,201109,2,Paramount/Rosecrans,SE Gateway,754,65,100,3.0,9.4,yes
+6242027040,14021 LAREDO AVE,Residential,Single,4101,1,1980,46994,133054,2,Paramount/Rosecrans,SE Gateway,988,65,100,3.0,9.4,yes
+6242028014,14020 LAREDO AVE,Residential,Single,4099,1,1979,121158,105198,2,Paramount/Rosecrans,SE Gateway,935,65,100,3.0,9.4,yes
+6241005014,14730 WIEMER AVE,Residential,Single,5113,1,1955,77521,130597,2,Paramount/Rosecrans,SE Gateway,2513,55,80,2.5,9.4,yes
+6241005016,14720 WIEMER AVE,Residential,Single,5128,1,1955,161138,139280,2,Paramount/Rosecrans,SE Gateway,2415,55,80,2.5,9.4,yes
+6265007010,8229 CENTURY BLVD,Residential,Single,5105,1,1949,202360,133872,2,Paramount/Rosecrans,SE Gateway,2440,55,80,2.5,9.4,yes
+6265007015,13639 WIEMER AVE,Residential,Single,5099,1,1949,131392,50565,2,Paramount/Rosecrans,SE Gateway,2613,55,80,2.5,9.4,yes
+6265008010,8201 CENTURY BLVD,Residential,Single,5114,1,1949,209083,52264,2,Paramount/Rosecrans,SE Gateway,2357,55,80,2.5,9.4,yes
+6265008011,8207 CENTURY BLVD,Residential,Single,5101,1,1949,127750,152483,2,Paramount/Rosecrans,SE Gateway,2368,55,80,2.5,9.4,yes
+6265008014,13645 JETMORE AVE,Residential,Single,5112,1,1949,188170,47038,2,Paramount/Rosecrans,SE Gateway,2475,55,80,2.5,9.4,yes
+6265009001,8164 CENTURY BLVD,Residential,Single,5108,1,1950,238844,167203,2,Paramount/Rosecrans,SE Gateway,2049,55,80,2.5,9.4,yes
+6265009002,8168 CENTURY BLVD,Residential,Single,5124,1,1949,95099,69307,2,Paramount/Rosecrans,SE Gateway,2060,55,80,2.5,9.4,yes
+6265010004,8118 CENTURY BLVD,Residential,Single,5115,1,1949,50535,56330,2,Paramount/Rosecrans,SE Gateway,2000,55,80,2.5,9.4,yes
+6265010015,8107 DENBO ST,Residential,Single,5103,1,1949,349453,94525,2,Paramount/Rosecrans,SE Gateway,1927,55,80,2.5,9.4,yes
+6265011008,13928 RUTHER AVE,Residential,Single,5132,1,1949,27976,45668,2,Paramount/Rosecrans,SE Gateway,1523,55,80,2.5,9.4,yes
+6265011020,13915 MERKEL AVE,Residential,Single,5140,2,1949,272633,348933,2,Paramount/Rosecrans,SE Gateway,1745,55,80,2.5,9.4,yes
+6265012004,13925 RUTHER AVE,Residential,Single,5112,1,1949,513948,236823,2,Paramount/Rosecrans,SE Gateway,1484,55,80,2.5,9.4,yes
+6265012006,13915 RUTHER AVE,Residential,Single,5098,1,1949,241082,128216,2,Paramount/Rosecrans,SE Gateway,1574,55,80,2.5,9.4,yes
+6236011001,13605 NEBRASKA AVE,Residential,Single,5108,1,1927,468916,166124,2,I-105/C,SE Gateway,1845,55,80,2.5,9.4,yes
+6236011026,7347 WALNUT AVE,Residential,Single,5124,1,2007,103573,332416,2,I-105/C,SE Gateway,2111,55,80,2.5,9.4,yes
+6236014003,7362 WALNUT AVE,Residential,Single,5124,1,1930,213419,77542,2,I-105/C,SE Gateway,2007,55,80,2.5,9.4,yes
+6236014006,7346 WALNUT AVE,Residential,Single,5105,1,1950,392549,170671,2,I-105/C,SE Gateway,2150,55,80,2.5,9.4,yes
+6236014026,7357 LUGO AVE,Residential,Single,5095,1,1959,261069,147718,2,I-105/C,SE Gateway,2046,55,80,2.5,9.4,yes
+6264006031,13313 ORIZABA AVE,Residential,Two Units,5093,2,1956,63131,59467,2,I-105/C,SE Gateway,2524,55,80,2.5,9.4,yes
+6236025006,13907 PELTON AVE,Residential,Single,5051,1,1941,424848,106210,2,I-105/C,C,1777,55,80,2.5,9.3,yes
+6242027008,14024 ARTHUR AVE,Residential,Single,4045,1,1939,311107,61273,2,Paramount/Rosecrans,SE Gateway,1005,65,100,3.0,9.3,yes
+6241003028,8102 ROSECRANS AVE,Commercial,Store Combination,4057,0,1939,331500,153000,2,Paramount/Rosecrans,SE Gateway,1106,65,100,3.0,9.3,yes
+6241005025,14729 JETMORE AVE,Residential,Single,5038,1,1955,428933,112063,2,Paramount/Rosecrans,SE Gateway,2330,55,80,2.5,9.3,yes
+6264024040,8161 CENTURY BLVD,Residential,Single,5085,1,1949,20316,35806,2,Paramount/Rosecrans,SE Gateway,2305,55,80,2.5,9.3,yes
+6264024041,8165 CENTURY BLVD,Residential,Single,5045,1,1949,148918,94134,2,Paramount/Rosecrans,SE Gateway,2315,55,80,2.5,9.3,yes
+6265007012,8239 CENTURY BLVD,Residential,Single,5058,1,1949,441631,149050,2,Paramount/Rosecrans,SE Gateway,2477,55,80,2.5,9.3,yes
+6265007013,13651 WIEMER AVE,Residential,Single,5037,1,1949,183174,129291,2,Paramount/Rosecrans,SE Gateway,2498,55,80,2.5,9.3,yes
+6265008012,8211 CENTURY BLVD,Residential,Single,5064,1,1949,373392,130163,2,Paramount/Rosecrans,SE Gateway,2383,55,80,2.5,9.3,yes
+6265010007,8134 CENTURY BLVD,Residential,Single,5041,1,1949,432797,108198,2,Paramount/Rosecrans,SE Gateway,2008,55,80,2.5,9.3,yes
+6265010009,8144 CENTURY BLVD,Residential,Single,5085,1,1949,173354,150819,2,Paramount/Rosecrans,SE Gateway,2016,55,80,2.5,9.3,yes
+6265010011,8154 CENTURY BLVD,Residential,Single,5054,1,1949,254821,98003,2,Paramount/Rosecrans,SE Gateway,2031,55,80,2.5,9.3,yes
+6265010013,8117 DENBO ST,Residential,Single,5050,1,1949,71451,73455,2,Paramount/Rosecrans,SE Gateway,1945,55,80,2.5,9.3,yes
+6265010017,8073 DENBO ST,Residential,Single,5057,1,1949,27716,52584,2,Paramount/Rosecrans,SE Gateway,1914,55,80,2.5,9.3,yes
+6265010019,8063 DENBO ST,Residential,Single,5091,1,1949,133077,190197,2,Paramount/Rosecrans,SE Gateway,1906,55,80,2.5,9.3,yes
+6265011007,13922 RUTHER AVE,Residential,Single,5066,1,1949,312343,187403,2,Paramount/Rosecrans,SE Gateway,1568,55,80,2.5,9.3,yes
+6265011012,13923 ORIZABA AVE,Residential,Single,5040,1,1949,647128,104040,2,Paramount/Rosecrans,SE Gateway,1577,55,80,2.5,9.3,yes
+6265012008,13903 RUTHER AVE,Residential,Single,5047,1,1949,25211,24811,2,Paramount/Rosecrans,SE Gateway,1664,55,80,2.5,9.3,yes
+6236011017,7309 WALNUT AVE,Residential,Single,5084,1,1953,158909,94665,2,I-105/C,SE Gateway,2504,55,80,2.5,9.3,yes
+6236011023,7333 WALNUT AVE,Residential,Single,5068,2,1920,386857,220530,2,I-105/C,SE Gateway,2259,55,80,2.5,9.3,yes
+6236011025,7343 WALNUT AVE,Residential,Single,5085,1,1978,32221,83834,2,I-105/C,SE Gateway,2160,55,80,2.5,9.3,yes
+6236011027,7353 WALNUT AVE,Residential,Single,5069,1,1955,170218,162524,2,I-105/C,SE Gateway,2062,55,80,2.5,9.3,yes
+6236014017,7307 LUGO AVE,Residential,Single,5091,1,1946,56597,39086,2,I-105/C,SE Gateway,2520,55,80,2.5,9.3,yes
+6236014018,7311 LUGO AVE,Residential,Single,5067,1,1952,191634,186640,2,I-105/C,SE Gateway,2473,55,80,2.5,9.3,yes
+6236014019,7315 LUGO AVE,Residential,Single,5084,1,1952,365887,91469,2,I-105/C,SE Gateway,2424,55,80,2.5,9.3,yes
+6236014024,7341 LUGO AVE,Residential,Single,5088,1,1957,64633,103682,2,I-105/C,SE Gateway,2188,55,80,2.5,9.3,yes
+6236014037,7347 LUGO AVE,Residential,Single,5062,1,1959,534848,133711,2,I-105/C,SE Gateway,2140,55,80,2.5,9.3,yes
+6236019006,7422 CORTLAND AVE,Residential,Single,5080,1,1947,150331,50306,2,I-105/C,C,1696,55,80,2.5,9.3,yes
+6264004007,8027 MCKINLEY AVE,Residential,Single,5048,1,1920,146210,185113,2,I-105/C,SE Gateway,2593,55,80,2.5,9.3,yes
+6236025005,13911 PELTON AVE,Residential,Single,5019,1,1941,189062,159834,2,I-105/C,C,1794,55,80,2.5,9.2,yes
+6242027036,14031 LAREDO AVE,Residential,Single,4000,1,1955,25889,68117,2,Paramount/Rosecrans,SE Gateway,884,65,100,3.0,9.2,yes
+6242033012,7932 PEARLE ST,Commercial,Parking Lots (Commercial Use Properties),5033,0,1964,296000,166,2,I-105/C,C,1499,55,80,2.5,9.2,yes
+6242033013,7924 PEARLE ST,Residential,Single,5033,1,1947,515740,132412,2,I-105/C,C,1446,55,80,2.5,9.2,yes
+6241005013,14736 WIEMER AVE,Residential,Single,5015,1,1955,22217,36473,2,Paramount/Rosecrans,SE Gateway,2563,55,80,2.5,9.2,yes
+6241005024,14723 JETMORE AVE,Residential,Single,5002,1,1955,248345,162173,2,Paramount/Rosecrans,SE Gateway,2295,55,80,2.5,9.2,yes
+6241005027,14739 JETMORE AVE,Residential,Single,5013,1,1955,201875,151439,2,Paramount/Rosecrans,SE Gateway,2399,55,80,2.5,9.2,yes
+6241005029,8221 3RD ST,Residential,Single,5007,1,1955,180724,54484,2,Paramount/Rosecrans,SE Gateway,2547,55,80,2.5,9.2,yes
+6241005037,8229 3RD ST,Residential,Single,5017,1,1956,24485,63641,2,Paramount/Rosecrans,SE Gateway,2588,55,80,2.5,9.2,yes
+6264024042,13651 OBISPO AVE,Residential,Single,5035,1,1949,28228,29476,2,Paramount/Rosecrans,SE Gateway,2326,55,80,2.5,9.2,yes
+6265006013,13651 FANSHAW AVE,Residential,Single,5007,1,1949,134575,62239,2,Paramount/Rosecrans,SE Gateway,2620,55,80,2.5,9.2,yes
+6265010006,8128 CENTURY BLVD,Residential,Single,5035,1,1949,139903,123895,2,Paramount/Rosecrans,SE Gateway,2005,55,80,2.5,9.2,yes
+6265010008,8138 CENTURY BLVD,Residential,Single,4999,1,1949,144444,80407,2,Paramount/Rosecrans,SE Gateway,2011,55,80,2.5,9.2,yes
+6265010010,8148 CENTURY BLVD,Residential,Single,5027,1,1949,530604,132651,2,Paramount/Rosecrans,SE Gateway,2023,55,80,2.5,9.2,yes
+6265010012,8158 CENTURY BLVD,Residential,Single,5033,1,1949,69812,131925,2,Paramount/Rosecrans,SE Gateway,2039,55,80,2.5,9.2,yes
+6265010016,8103 DENBO ST,Residential,Single,5019,1,1949,27716,20218,2,Paramount/Rosecrans,SE Gateway,1919,55,80,2.5,9.2,yes
+6265012002,13939 RUTHER AVE,Residential,Single,4995,1,1949,553492,239292,2,Paramount/Rosecrans,SE Gateway,1379,55,80,2.5,9.2,yes
+6265013004,14011 ORIZABA AVE,Residential,Single,5001,1,1931,280752,70180,2,Paramount/Rosecrans,SE Gateway,1358,55,80,2.5,9.2,yes
+6265016006,14079 ANDERSON ST,Residential,Single,5006,1,1956,139711,150739,2,Paramount/Rosecrans,SE Gateway,1611,55,80,2.5,9.2,yes
+6236011021,7325 WALNUT AVE,Residential,Single,4988,1,1941,261354,87549,2,I-105/C,SE Gateway,2356,55,80,2.5,9.2,yes
+6236011022,7327 WALNUT AVE,Residential,Single,5000,1,1920,125230,69362,2,I-105/C,SE Gateway,2308,55,80,2.5,9.2,yes
+6236011024,7337 WALNUT AVE,Residential,Single,5028,1,1952,220455,99865,2,I-105/C,SE Gateway,2210,55,80,2.5,9.2,yes
+6236011028,7357 WALNUT AVE,Residential,Single,5001,1,1929,198437,129662,2,I-105/C,SE Gateway,2013,55,80,2.5,9.2,yes
+6236012008,7403 WALNUT AVE,Residential,Single,5023,1,1947,505710,126426,2,I-105/C,SE Gateway,1760,55,80,2.5,9.2,yes
+6236013002,7422 WALNUT AVE,Residential,Single,4985,1,1927,301072,232177,2,I-105/C,SE Gateway,1621,55,80,2.5,9.2,yes
+6236013003,7416 WALNUT AVE,Residential,Single,5000,1,1959,141947,130075,2,I-105/C,SE Gateway,1668,55,80,2.5,9.2,yes
+6236013004,7412 WALNUT AVE,Residential,Single,5012,1,1928,531364,172213,2,I-105/C,SE Gateway,1715,55,80,2.5,9.2,yes
+6236013005,7406 WALNUT AVE,Residential,Single,4995,1,1929,336195,196507,2,I-105/C,SE Gateway,1761,55,80,2.5,9.2,yes
+6236013007,7403 CORTLAND AVE,Residential,Single,5031,2,1938,381712,160536,2,I-105/C,SE Gateway,1851,55,80,2.5,9.2,yes
+6236014002,7366 WALNUT AVE,Residential,Single,5031,1,1955,166113,99660,2,I-105/C,SE Gateway,1959,55,80,2.5,9.2,yes
+6236014004,7356 WALNUT AVE,Residential,Single,5018,1,1933,510000,160000,2,I-105/C,SE Gateway,2055,55,80,2.5,9.2,yes
+6236014014,7312 WALNUT AVE,Residential,Single,5003,1,1947,709308,96492,2,I-105/C,SE Gateway,2488,55,80,2.5,9.2,yes
+6236014023,7337 LUGO AVE,Residential,Single,4989,2,1934,505000,227250,2,I-105/C,SE Gateway,2235,55,80,2.5,9.2,yes
+6236014027,7361 LUGO AVE,Residential,Single,4996,1,1948,32221,52381,2,I-105/C,SE Gateway,1999,55,80,2.5,9.2,yes
+6236015002,7346 LUGO AVE,Residential,Single,5010,1,1947,245028,88563,2,I-105/C,SE Gateway,2200,55,80,2.5,9.2,yes
+6236015003,7340 LUGO AVE,Residential,Single,5027,1,1953,514080,220320,2,I-105/C,SE Gateway,2246,55,80,2.5,9.2,yes
+6236015004,7336 LUGO AVE,Residential,Single,5029,1,1950,401902,130584,2,I-105/C,SE Gateway,2292,55,80,2.5,9.2,yes
+6236015006,7326 LUGO AVE,Residential,Single,4987,1,1954,208796,132351,2,I-105/C,SE Gateway,2385,55,80,2.5,9.2,yes
+6236015008,7316 LUGO AVE,Residential,Single,5021,1,1948,32221,31477,2,I-105/C,SE Gateway,2478,55,80,2.5,9.2,yes
+6264006023,8119 GOLDEN AVE,Residential,Single,5000,1,1950,337496,88663,2,I-105/C,SE Gateway,2314,55,80,2.5,9.2,yes
+6236025018,13908 LEATART AVE,Residential,Single,4951,1,1941,129628,101617,2,I-105/C,C,2114,55,80,2.5,9.1,yes
+6265004039,8221 OLANDA ST,Residential,Single,4952,1,1930,71245,43441,2,Paramount/Rosecrans,SE Gateway,2101,55,80,2.5,9.1,yes
+6265008023,13639 JETMORE AVE,Residential,Single,4928,1,1949,116274,58125,2,Paramount/Rosecrans,SE Gateway,2522,55,80,2.5,9.1,yes
+6265010014,8113 DENBO ST,Residential,Single,4936,1,1949,92839,59008,2,Paramount/Rosecrans,SE Gateway,1935,55,80,2.5,9.1,yes
+6265010018,8069 DENBO ST,Residential,Single,4969,1,1949,27716,29969,2,Paramount/Rosecrans,SE Gateway,1909,55,80,2.5,9.1,yes
+6265016012,14107 ANDERSON ST,Residential,Single,4945,1,1956,86959,106317,2,Paramount/Rosecrans,SE Gateway,1591,55,80,2.5,9.1,yes
+6236011030,7367 WALNUT AVE,Residential,Single,4944,1,1953,198625,111886,2,I-105/C,SE Gateway,1916,55,80,2.5,9.1,yes
+6236012010,7413 WALNUT AVE,Residential,Single,4979,1,1927,270576,102279,2,I-105/C,SE Gateway,1665,55,80,2.5,9.1,yes
+6236012015,7419 WALNUT AVE,Residential,Single,4957,1,1968,152640,140307,2,I-105/C,SE Gateway,1616,55,80,2.5,9.1,yes
+6236012016,7423 WALNUT AVE,Residential,Single,4946,1,1968,126472,121357,2,I-105/C,SE Gateway,1568,55,80,2.5,9.1,yes
+6236013006,7400 WALNUT AVE,Residential,Single,4963,1,1964,197716,101957,2,I-105/C,SE Gateway,1808,55,80,2.5,9.1,yes
+6236014005,7352 WALNUT AVE,Residential,Single,4978,1,1982,310763,173491,2,I-105/C,SE Gateway,2102,55,80,2.5,9.1,yes
+6236014038,7353 LUGO AVE,Residential,Single,4938,1,2009,222281,274158,2,I-105/C,SE Gateway,2094,55,80,2.5,9.1,yes
+6236015005,7330 LUGO AVE,Residential,Single,4945,1,1928,89788,109311,2,I-105/C,SE Gateway,2339,55,80,2.5,9.1,yes
+6242016020,13948 BRIGHTWELL AVE,Residential,Single,4884,1,1941,213513,133599,2,I-105/C,C,1491,55,80,2.5,9.0,yes
+6241005015,14726 WIEMER AVE,Residential,Single,4898,1,1955,385892,173514,2,Paramount/Rosecrans,SE Gateway,2464,55,80,2.5,9.0,yes
+6241005026,14733 JETMORE AVE,Residential,Single,4914,1,1955,137609,395207,2,Paramount/Rosecrans,SE Gateway,2365,55,80,2.5,9.0,yes
+6241017033,,Commercial,Parking Lots (Commercial Use Properties),3922,0,1998,66434,14093,2,Paramount/Rosecrans,SE Gateway,821,65,100,3.0,9.0,yes
+6265010005,8124 CENTURY BLVD,Residential,Single,4912,1,1949,270695,138702,2,Paramount/Rosecrans,SE Gateway,2004,55,80,2.5,9.0,yes
+6265016008,14083 ANDERSON ST,Residential,Single,4913,1,1956,118171,129988,2,Paramount/Rosecrans,SE Gateway,1601,55,80,2.5,9.0,yes
+6265016013,14111 ANDERSON ST,Residential,Single,4921,1,1956,186191,145565,2,Paramount/Rosecrans,SE Gateway,1587,55,80,2.5,9.0,yes
+6236011031,7373 WALNUT AVE,Residential,Single,4918,1,1947,99532,67969,2,I-105/C,SE Gateway,1868,55,80,2.5,9.0,yes
+6236012009,7409 WALNUT AVE,Residential,Single,4909,1,1947,539483,134869,2,I-105/C,SE Gateway,1713,55,80,2.5,9.0,yes
+6236014001,13633 NEBRASKA AVE,Residential,Single,4883,2,1929,399656,318533,2,I-105/C,SE Gateway,1917,55,80,2.5,9.0,yes
+6236015007,7322 LUGO AVE,Residential,Single,4893,1,1944,212234,111642,2,I-105/C,SE Gateway,2432,55,80,2.5,9.0,yes
+6236015009,7310 LUGO AVE,Residential,Single,4923,1,1921,130952,69503,2,I-105/C,SE Gateway,2525,55,80,2.5,9.0,yes
+6264004008,8031 MCKINLEY AVE,Residential,Single,4920,1,1924,173977,157834,2,I-105/C,SE Gateway,2623,55,80,2.5,9.0,yes
+6236025007,13901 PELTON AVE,Residential,Single,4847,2,1941,208821,52195,2,I-105/C,C,1766,55,80,2.5,8.9,yes
+6265003054,8307 OLANDA ST,Residential,Single,4820,1,1949,311062,85841,2,Paramount/Rosecrans,SE Gateway,2354,55,80,2.5,8.9,yes
+6265004057,8209 OLANDA ST,Residential,Single,4824,1,1926,450463,112614,2,Paramount/Rosecrans,SE Gateway,2012,55,80,2.5,8.9,yes
+6265004059,8225 OLANDA ST,Residential,Single,4822,1,1950,214694,99229,2,Paramount/Rosecrans,SE Gateway,2147,55,80,2.5,8.9,yes
+6265004060,8229 OLANDA ST,Residential,Single,4825,1,1965,331460,82862,2,Paramount/Rosecrans,SE Gateway,2193,55,80,2.5,8.9,yes
+6265004061,8237 OLANDA ST,Residential,Single,4825,1,1918,289831,106525,2,Paramount/Rosecrans,SE Gateway,2239,55,80,2.5,8.9,yes
+6265016003,14067 1/2 ANDERSON ST,Residential,Single,4838,1,1955,180509,112865,2,Paramount/Rosecrans,SE Gateway,1521,55,80,2.5,8.9,yes
+6265028072,8403 ROSECRANS AVE,Residential,Two Units,4871,0,1957,25222,70015,2,Paramount/Rosecrans,SE Gateway,2554,55,80,2.5,8.9,yes
+6236024017,13913 GARFIELD AVE,Residential,Single,4800,1,1941,387689,115416,2,I-105/C,C,1597,55,80,2.5,8.8,yes
+6241005023,14719 JETMORE AVE,Residential,Single,4791,1,1955,116437,104832,2,Paramount/Rosecrans,SE Gateway,2263,55,80,2.5,8.8,yes
+6241015018,8069 2ND ST,Residential,Single,4790,1,1960,542276,169793,2,Paramount/Rosecrans,SE Gateway,2318,55,80,2.5,8.8,yes
+6265003051,8327 OLANDA ST,Residential,Single,4815,1,1941,401926,133969,2,Paramount/Rosecrans,SE Gateway,2540,55,80,2.5,8.8,yes
+6265004058,8215 OLANDA ST,Residential,Single,4806,1,1950,223289,65666,2,Paramount/Rosecrans,SE Gateway,2057,55,80,2.5,8.8,yes
+6265019038,8209 QUIMBY ST,Residential,Single,4788,1,1950,205032,155632,2,Paramount/Rosecrans,SE Gateway,1920,55,80,2.5,8.8,yes
+6265019039,8215 QUIMBY ST,Residential,Single,4783,1,1950,516038,129009,2,Paramount/Rosecrans,SE Gateway,1967,55,80,2.5,8.8,yes
+6236014028,7367 LUGO AVE,Residential,Single,4808,1,1932,265846,170192,2,I-105/C,SE Gateway,1954,55,80,2.5,8.8,yes
+6241002008,8126 144TH ST,Industrial,Industrial,4732,0,,293833,0,2,Paramount/Rosecrans,SE Gateway,1373,55,80,2.5,8.7,yes
+6265004055,14014 ANDERSON ST,Residential,Single,4720,1,1952,359080,129075,2,Paramount/Rosecrans,SE Gateway,1950,55,80,2.5,8.7,yes
+6265008013,13651 JETMORE AVE,Residential,Single,4738,1,1949,547493,166909,2,Paramount/Rosecrans,SE Gateway,2400,55,80,2.5,8.7,yes
+6265019043,8227 QUIMBY ST,Residential,Single,4752,1,1950,502893,125716,2,Paramount/Rosecrans,SE Gateway,2086,55,80,2.5,8.7,yes
+6265019050,8309 QUIMBY ST,Residential,Single,4751,1,1954,386427,88324,2,Paramount/Rosecrans,SE Gateway,2300,55,80,2.5,8.7,yes
+6265019051,8313 QUIMBY ST,Residential,Single,4751,1,1954,23469,25471,2,Paramount/Rosecrans,SE Gateway,2348,55,80,2.5,8.7,yes
+6265019073,8304 OLANDA ST,Residential,Single,4751,1,1957,381134,210759,2,Paramount/Rosecrans,SE Gateway,2282,55,80,2.5,8.7,yes
+6265020020,8326 OLANDA ST,Residential,Single,4750,1,1953,149229,108190,2,Paramount/Rosecrans,SE Gateway,2496,55,80,2.5,8.7,yes
+6265020031,8327 QUIMBY ST,Residential,Single,4750,2,1952,171927,212881,2,Paramount/Rosecrans,SE Gateway,2468,55,80,2.5,8.7,yes
+6242029026,7814 PEARLE ST,Residential,Single,3746,1,1959,408054,121811,2,I-105/C,C,1017,65,100,3.0,8.6,yes
+6242034020,7909 ROSE ST,Residential,Single,3732,1,1946,128394,39839,2,Paramount/Rosecrans,SE Gateway,508,65,100,3.0,8.6,yes
+6265018054,8209 HOWE ST,Residential,Single,4695,1,1930,257335,200410,2,Paramount/Rosecrans,SE Gateway,2125,55,80,2.5,8.6,yes
+6265022050,8404 QUIMBY ST,Residential,Single,4657,1,1954,172489,43117,2,Paramount/Rosecrans,SE Gateway,2630,55,80,2.5,8.6,yes
+6236015016,7354 LUGO AVE,Residential,Single,4690,1,1928,427440,79688,2,I-105/C,SE Gateway,2155,55,80,2.5,8.6,yes
+6264018049,13413 BROCK AVE,Residential,Single,4695,1,1950,383309,149391,2,I-105/C,SE Gateway,2105,55,80,2.5,8.6,yes
+6242027039,14019 LAREDO AVE,Residential,Single,3717,1,1979,63376,116205,2,Paramount/Rosecrans,SE Gateway,1024,65,100,3.0,8.5,yes
+6265004046,8302 HOWE ST,Residential,Single,4612,1,1953,212323,198073,2,Paramount/Rosecrans,SE Gateway,2347,55,80,2.5,8.5,yes
+6265004049,8226 HOWE ST,Residential,Single,4609,1,1955,155292,82733,2,Paramount/Rosecrans,SE Gateway,2189,55,80,2.5,8.5,yes
+6265004050,8214 HOWE ST,Residential,Single,4610,1,1980,216852,140628,2,Paramount/Rosecrans,SE Gateway,2145,55,80,2.5,8.5,yes
+6265004052,8208 HOWE ST,Residential,Single,4637,1,1907,334299,83573,2,Paramount/Rosecrans,SE Gateway,2056,55,80,2.5,8.5,yes
+6265018058,8223 HOWE ST,Residential,Single,4628,1,1953,202081,111080,2,Paramount/Rosecrans,SE Gateway,2233,55,80,2.5,8.5,yes
+6265018060,8235 HOWE ST,Residential,Single,4633,1,1952,240517,134748,2,Paramount/Rosecrans,SE Gateway,2342,55,80,2.5,8.5,yes
+6265019049,8307 QUIMBY ST,Residential,Single,4624,1,1951,539093,134772,2,Paramount/Rosecrans,SE Gateway,2254,55,80,2.5,8.5,yes
+6265019055,8222 OLANDA ST,Residential,Single,4625,1,1923,374167,93540,2,Paramount/Rosecrans,SE Gateway,2071,55,80,2.5,8.5,yes
+6265019056,8228 OLANDA ST,Residential,Single,4626,1,1962,404227,195139,2,Paramount/Rosecrans,SE Gateway,2118,55,80,2.5,8.5,yes
+6265019057,8230 OLANDA ST,Residential,Single,4626,1,1951,321882,80461,2,Paramount/Rosecrans,SE Gateway,2165,55,80,2.5,8.5,yes
+6265019063,8206 OLANDA ST,Residential,Single,4618,1,1950,437213,109302,2,Paramount/Rosecrans,SE Gateway,1909,55,80,2.5,8.5,yes
+6265019065,8216 OLANDA ST,Residential,Single,4647,1,1947,298567,127951,2,Paramount/Rosecrans,SE Gateway,2024,55,80,2.5,8.5,yes
+6265020048,8332 OLANDA ST,Residential,Two Units,4627,2,1949,169042,326014,2,Paramount/Rosecrans,SE Gateway,2543,55,80,2.5,8.5,yes
+6265020049,8338 OLANDA ST,Residential,Single,4625,1,1954,359779,168281,2,Paramount/Rosecrans,SE Gateway,2591,55,80,2.5,8.5,yes
+6265020058,8331 QUIMBY ST,Residential,Single,4626,1,1944,161370,70688,2,Paramount/Rosecrans,SE Gateway,2517,55,80,2.5,8.5,yes
+6265020059,8337 QUIMBY ST,Residential,Single,4626,1,1954,147690,39795,2,Paramount/Rosecrans,SE Gateway,2565,55,80,2.5,8.5,yes
+6265021065,8210 QUIMBY ST,Residential,Single,4638,1,1956,80363,97602,2,Paramount/Rosecrans,SE Gateway,1879,55,80,2.5,8.5,yes
+6265004051,8218 HOWE ST,Residential,Single,4598,1,1980,290034,72499,2,Paramount/Rosecrans,SE Gateway,2100,55,80,2.5,8.4,yes
+6265004054,14004 ANDERSON ST,Residential,Two Units,4579,2,1945,324960,278537,2,Paramount/Rosecrans,SE Gateway,1990,55,80,2.5,8.4,yes
+6265013056,8001 ROSE ST,Residential,Single,3661,1,2004,366510,326353,2,Paramount/Rosecrans,SE Gateway,663,65,100,3.0,8.4,yes
+6265013057,8005 ROSE ST,Residential,Single,3661,1,2004,286455,247445,2,Paramount/Rosecrans,SE Gateway,693,65,100,3.0,8.4,yes
+6265013058,8009 ROSE ST,Residential,Single,3661,1,2004,450272,331696,2,Paramount/Rosecrans,SE Gateway,725,65,100,3.0,8.4,yes
+6242027034,14029 LAREDO AVE,Residential,Single,3626,1,1926,170749,78803,2,Paramount/Rosecrans,SE Gateway,919,65,100,3.0,8.3,yes
+6265021079,8224 QUIMBY ST,Residential,Single,4507,1,1920,279454,145664,2,Paramount/Rosecrans,SE Gateway,2023,55,80,2.5,8.3,yes
+6265023065,8214 AUCKLEY ST,Residential,Single,4498,1,2019,379272,250989,2,Paramount/Rosecrans,SE Gateway,1889,55,80,2.5,8.3,yes
+6265023066,8224 ACKLEY ST,Residential,Single,4493,1,1956,10468,139967,2,Paramount/Rosecrans,SE Gateway,1987,55,80,2.5,8.3,yes
+6265025060,8222 ELBURG ST,Residential,Single,4493,1,1953,443507,114050,2,Paramount/Rosecrans,SE Gateway,1908,55,80,2.5,8.3,yes
+6241015033,8073 2ND ST,Residential,Single,4477,1,1976,14869,88561,2,Paramount/Rosecrans,SE Gateway,2342,55,80,2.5,8.2,yes
+6265023042,8220 ACKLEY ST,Residential,Single,4492,1,1953,494190,139413,2,Paramount/Rosecrans,SE Gateway,1938,55,80,2.5,8.2,yes
+6265023075,8320 ACKLEY ST,Residential,Single,4442,1,1969,440636,127961,2,Paramount/Rosecrans,SE Gateway,2332,55,80,2.5,8.2,yes
+6265024085,8344 ACKLEY ST,Residential,Single,4492,1,1953,19032,38564,2,Paramount/Rosecrans,SE Gateway,2579,55,80,2.5,8.2,yes
+6265024094,8402 ACKLEY ST,Residential,Single,4487,1,1949,15945,50326,2,Paramount/Rosecrans,SE Gateway,2628,55,80,2.5,8.2,yes
+6265025052,8316 ELBURG ST,Residential,Single,4485,1,1929,364103,91022,2,Paramount/Rosecrans,SE Gateway,2307,55,80,2.5,8.2,yes
+6265025055,8306 ELBURG ST,Residential,Single,4488,1,1954,174491,76222,2,Paramount/Rosecrans,SE Gateway,2158,55,80,2.5,8.2,yes
+6265026058,8406 ELBURG ST,Residential,Single,4483,1,1961,137066,45903,2,Paramount/Rosecrans,SE Gateway,2632,55,80,2.5,8.2,yes
+6265026066,8326 ELBURG ST,Residential,Single,4484,1,1953,119203,53406,2,Paramount/Rosecrans,SE Gateway,2357,55,80,2.5,8.2,yes
+6241020041,7339 RICHFIELD ST,Residential,Single,4404,1,1940,362100,178500,2,Paramount/Rosecrans,SE Gateway,2596,55,80,2.5,8.1,yes
+6265023060,8305 ELBURG ST,Residential,Single,4400,1,1948,167601,115461,2,Paramount/Rosecrans,SE Gateway,2170,55,80,2.5,8.1,yes
+6265023070,8314 ACKLEY ST,Residential,Single,4414,1,1923,377769,121276,2,Paramount/Rosecrans,SE Gateway,2282,55,80,2.5,8.1,yes
+6265023074,8310 ACKLEY ST,Residential,Single,4385,1,1953,13921,34980,2,Paramount/Rosecrans,SE Gateway,2233,55,80,2.5,8.1,yes
+6265023069,8208 ACKLEY ST,Residential,Single,4378,1,1949,138675,69326,2,Paramount/Rosecrans,SE Gateway,1840,55,80,2.5,8.0,yes
+6265023071,8230 ACKLEY ST,Residential,Single,4369,1,1940,460530,197370,2,Paramount/Rosecrans,SE Gateway,2036,55,80,2.5,8.0,yes
+6265023072,8234 ACKLEY ST,Residential,Single,4369,1,1956,232466,106836,2,Paramount/Rosecrans,SE Gateway,2085,55,80,2.5,8.0,yes
+6265023078,8204 ACKLEY ST,Residential,Single,4381,1,1952,22467,20468,2,Paramount/Rosecrans,SE Gateway,1791,55,80,2.5,8.0,yes
+6265024047,8332 ACKLEY ST,Residential,Single,4377,1,1946,280128,70028,2,Paramount/Rosecrans,SE Gateway,2455,55,80,2.5,8.0,yes
+6265024048,8338 ACKLEY ST,Residential,Single,4374,1,1953,243628,159515,2,Paramount/Rosecrans,SE Gateway,2505,55,80,2.5,8.0,yes
+6265025089,8226 ELBURG ST,Residential,Single,4366,1,1953,21843,25713,2,Paramount/Rosecrans,SE Gateway,1958,55,80,2.5,8.0,yes
+6265025091,8208 ELBURG ST,Residential,Single,4364,1,1929,164680,69326,2,Paramount/Rosecrans,SE Gateway,1808,55,80,2.5,8.0,yes
+6265025092,8214 ELBURG ST,Residential,Single,4358,1,1915,117369,55195,2,Paramount/Rosecrans,SE Gateway,1858,55,80,2.5,8.0,yes
+6265025093,8228 ELBURG ST,Residential,Single,4365,1,1955,80571,37117,2,Paramount/Rosecrans,SE Gateway,2008,55,80,2.5,8.0,yes
+6265025094,8234 ELBURG ST,Residential,Single,4365,1,1955,471093,80318,2,Paramount/Rosecrans,SE Gateway,2058,55,80,2.5,8.0,yes
+6265027044,8325 ROSECRANS AVE,Commercial,Office Buildings,4331,1,1983,371422,189955,2,Paramount/Rosecrans,SE Gateway,2304,55,80,2.5,8.0,yes
+6265023076,8306 ACKLEY ST,Residential,Single,4309,1,1956,154460,55061,2,Paramount/Rosecrans,SE Gateway,2184,55,80,2.5,7.9,yes
+6265023084,8301 ELBURG ST,Residential,Single,4302,1,1956,21843,41730,2,Paramount/Rosecrans,SE Gateway,2121,55,80,2.5,7.9,yes
+6265025086,8321 WILBARN ST,Residential,Single,4279,1,1913,485794,121447,2,Paramount/Rosecrans,SE Gateway,2303,55,80,2.5,7.9,yes
+6265026085,8345 WILBARN ST,Residential,Single,4326,1,1921,120238,30046,2,Paramount/Rosecrans,SE Gateway,2553,55,80,2.5,7.9,yes
+6242002016,,Residential,Single,3454,0,,60000,0,2,I-105/C,C,956,65,100,3.0,7.9,yes
+6265023080,8311 ELBURG ST,Residential,Single,4274,1,1953,21843,39468,2,Paramount/Rosecrans,SE Gateway,2245,55,80,2.5,7.8,yes
+6265024097,8325 ELBURG ST,Residential,Single,4267,1,1948,280500,382500,2,Paramount/Rosecrans,SE Gateway,2369,55,80,2.5,7.8,yes
+6265024098,8329 ELBURG ST,Residential,Single,4265,1,1953,539093,134772,2,Paramount/Rosecrans,SE Gateway,2419,55,80,2.5,7.8,yes
+6265024099,8335 ELBURG ST,Residential,Single,4262,1,1953,21843,68575,2,Paramount/Rosecrans,SE Gateway,2468,55,80,2.5,7.8,yes
+6265024100,8341 ELBURG ST,Residential,Single,4262,1,1924,72109,91732,2,Paramount/Rosecrans,SE Gateway,2518,55,80,2.5,7.8,yes
+6265024101,8401 ELBURG ST,Residential,Single,4260,1,1953,267629,130708,2,Paramount/Rosecrans,SE Gateway,2568,55,80,2.5,7.8,yes
+6265024102,8405 ELBURG ST,Residential,Single,4259,1,1953,21843,27716,2,Paramount/Rosecrans,SE Gateway,2617,55,80,2.5,7.8,yes
+6265025079,8235 WILBARN ST,Residential,Single,4221,1,1955,81225,68029,2,Paramount/Rosecrans,SE Gateway,2053,55,80,2.5,7.8,yes
+6265025084,8311 WILBARN ST,Residential,Single,4255,1,1952,132303,90287,2,Paramount/Rosecrans,SE Gateway,2203,55,80,2.5,7.8,yes
+6265026059,8402 ELBURG ST,Residential,Single,4233,1,1953,180527,87541,2,Paramount/Rosecrans,SE Gateway,2582,55,80,2.5,7.8,yes
+6265026081,8329 WILBARN ST,Residential,Single,4231,1,1930,145261,175817,2,Paramount/Rosecrans,SE Gateway,2378,55,80,2.5,7.8,yes
+6265021063,8313 ACKLEY ST,Residential,Single,4173,1,1956,14670,24485,2,Paramount/Rosecrans,SE Gateway,2225,55,80,2.5,7.7,yes
+6241015004,8016 3RD ST,Residential,Single,4124,1,1959,99554,69676,2,Paramount/Rosecrans,SE Gateway,1945,55,80,2.5,7.6,yes
+6264016098,8121 RANCHO VALERO RD,Residential,Single,4126,1,1987,87838,229089,2,I-105/C,C,2131,55,80,2.5,7.6,yes
+6265027078,8318 WILBARN ST,Residential,Single,4154,1,1936,312773,134044,2,Paramount/Rosecrans,SE Gateway,2303,55,80,2.5,7.6,yes
+6241015029,8017 2ND ST,Residential,Two Units,4068,2,1922,150674,167246,2,Paramount/Rosecrans,SE Gateway,2079,55,80,2.5,7.5,yes
+6241015034,14817 ORIZABA AVE,Residential,Single,4070,1,1940,27300,73963,2,Paramount/Rosecrans,SE Gateway,2282,55,80,2.5,7.5,yes
+6265021057,14060 ANDERSON ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,4058,0,,222853,0,2,Paramount/Rosecrans,SE Gateway,1801,55,80,2.5,7.5,yes
+6265027071,8220 WILBARN ST,Residential,Single,4086,1,1955,393870,210213,2,Paramount/Rosecrans,SE Gateway,1928,55,80,2.5,7.5,yes
+6265027072,8226 WILBARN ST,Residential,Single,4094,1,1925,284520,114198,2,Paramount/Rosecrans,SE Gateway,1978,55,80,2.5,7.5,yes
+6265027082,8216 WILBARN ST,Residential,Single,4076,1,1958,442293,120784,2,Paramount/Rosecrans,SE Gateway,1878,55,80,2.5,7.5,yes
+6265028043,8334 WILBARN ST,Residential,Single,4058,1,1961,480825,181619,2,Paramount/Rosecrans,SE Gateway,2453,55,80,2.5,7.5,yes
+6265018014,8300 CENTURY BLVD,Residential,Single,4047,1,1953,431233,109228,2,Paramount/Rosecrans,SE Gateway,2417,55,80,2.5,7.4,yes
+6265019036,14038 ANDERSON ST,Residential,Single,4004,1,1956,172586,50691,2,Paramount/Rosecrans,SE Gateway,1866,55,80,2.5,7.4,yes
+6264005007,8027 ALHAMBRA AVE,Residential,Single,4049,1,1946,173374,167915,2,I-105/C,SE Gateway,2350,55,80,2.5,7.4,yes
+6264016070,8120 RANCHO ARROYO ST,Residential,Single,3999,1,1987,184642,200849,2,I-105/C,C,1896,55,80,2.5,7.3,yes
+6265018048,8210 DENBO ST,Residential,Single,3966,1,1953,437216,109304,2,Paramount/Rosecrans,SE Gateway,2180,55,80,2.5,7.3,yes
+6241013004,8014 1ST ST,Residential,Two Units,3897,2,1969,530604,222853,2,Paramount/Rosecrans,SE Gateway,2577,55,80,2.5,7.2,yes
+6241003033,14326 ORIZABA AVE,Residential,Single,3154,1,1940,4457,10968,2,Paramount/Rosecrans,SE Gateway,1182,65,100,3.0,7.2,yes
+6264016099,8117 RANCHO VALERO RD,Residential,Single,3902,1,1987,83930,181554,2,I-105/C,C,2068,55,80,2.5,7.2,yes
+6242027025,7805 ROSE ST,Residential,Single,3050,1,1966,341347,108091,2,Paramount/Rosecrans,SE Gateway,750,65,100,3.0,7.0,yes
+6264016073,8132 RANCHO ARROYO ST,Residential,Single,3813,1,1987,262647,265818,2,I-105/C,C,2077,55,80,2.5,7.0,yes
+6265018062,8303 HOWE ST,Residential,Single,3836,1,1953,433791,156887,2,Paramount/Rosecrans,SE Gateway,2415,55,80,2.5,7.0,yes
+6241010021,14806 ORIZABA AVE,Residential,Single,3750,1,1947,108723,27169,2,Paramount/Rosecrans,SE Gateway,2295,55,80,2.5,6.9,yes
+6265018025,13934 ANDERSON ST,Residential,Single,3770,1,1930,21973,21472,2,Paramount/Rosecrans,SE Gateway,2086,55,80,2.5,6.9,yes
+6265018051,13930 ANDERSON ST,Residential,Two Units,3771,2,1954,241491,223378,2,Paramount/Rosecrans,SE Gateway,2114,55,80,2.5,6.9,yes
+6264005008,8031 ALHAMBRA AVE,Residential,Single,3781,1,2016,447000,358000,2,I-105/C,SE Gateway,2372,55,80,2.5,6.9,yes
+6264016077,8121 RANCHO ARROYO ST,Residential,Single,3680,1,1987,508359,127084,2,I-105/C,C,1897,55,80,2.5,6.8,yes
+6264016071,8124 RANCHO ARROYO ST,Residential,Single,3617,1,1987,256254,209378,2,I-105/C,C,1959,55,80,2.5,6.6,yes
+6264016074,8133 RANCHO ARROYO ST,Residential,Single,3592,1,1987,300458,146978,2,I-105/C,C,2080,55,80,2.5,6.6,yes
+6264016085,8117 RANCHO PONDEROSA RD,Residential,Single,3609,1,1987,163230,247378,2,I-105/C,C,1904,55,80,2.5,6.6,yes
+6265003052,8319 OLANDA ST,Residential,Single,3605,1,1956,312901,256008,2,Paramount/Rosecrans,SE Gateway,2470,55,80,2.5,6.6,yes
+6241003029,14310 ORIZABA AVE,Residential,Single,2850,1,1937,276020,176651,2,Paramount/Rosecrans,SE Gateway,1124,65,100,3.0,6.5,yes
+6264016076,8125 RANCHO ARROYO ST,Residential,Single,3537,1,1987,473097,202597,2,I-105/C,C,1965,55,80,2.5,6.5,yes
+6264016080,8124 RANCHO PONDEROSA RD,Residential,Single,3529,1,1987,185982,165930,2,I-105/C,C,2028,55,80,2.5,6.5,yes
+6264016081,8128 RANCHO PONDEROSA RD,Residential,Single,3559,1,1987,148042,208469,2,I-105/C,C,2083,55,80,2.5,6.5,yes
+6264016093,8113 RANCHO DEL ORO ST,Residential,Single,3546,1,1987,83930,174719,2,I-105/C,C,1921,55,80,2.5,6.5,yes
+6264016096,8116 RANCHO VALERO RD,Residential,Single,3551,1,1987,488112,273036,2,I-105/C,C,2059,55,80,2.5,6.5,yes
+6265003035,8323 OLANDA ST,Residential,Single,3512,1,1956,415325,93775,2,Paramount/Rosecrans,SE Gateway,2506,55,80,2.5,6.5,yes
+6265019024,8212 OLANDA ST,Residential,Single,3536,1,1950,19717,17909,2,Paramount/Rosecrans,SE Gateway,1990,55,80,2.5,6.5,yes
+6241010004,8116 3RD ST,Residential,Single,3495,1,1942,432106,288530,2,Paramount/Rosecrans,SE Gateway,2328,55,80,2.5,6.4,yes
+6241010005,8118 3RD ST,Residential,Two Units,3491,2,1947,258821,172546,2,Paramount/Rosecrans,SE Gateway,2343,55,80,2.5,6.4,yes
+6264016066,8137 CENTURY BLVD,Residential,Single,3495,1,1987,311162,87295,2,I-105/C,C,2076,55,80,2.5,6.4,yes
+6264016072,8128 RANCHO ARROYO ST,Residential,Single,3476,1,1987,151276,187740,2,I-105/C,C,2019,55,80,2.5,6.4,yes
+6264016075,8129 RANCHO ARROYO ST,Residential,Single,3469,1,1987,515182,181757,2,I-105/C,C,2024,55,80,2.5,6.4,yes
+6264016082,8129 RANCHO PONDEROSA RD,Residential,Single,3463,1,1987,551200,288800,2,I-105/C,C,2087,55,80,2.5,6.4,yes
+6264016094,8108 RANCHO VALERO RD,Residential,Single,3481,1,1987,147716,192037,2,I-105/C,C,1929,55,80,2.5,6.4,yes
+6265019062,8318 OLANDA ST,Residential,Single,3469,1,1950,312343,162863,2,Paramount/Rosecrans,SE Gateway,2424,55,80,2.5,6.4,yes
+6265019064,8208 OLANDA ST,Residential,Single,3462,1,1950,126651,68194,2,Paramount/Rosecrans,SE Gateway,1955,55,80,2.5,6.4,yes
+6265019071,8319 QUIMBY ST,Residential,Single,3469,1,1946,465000,116242,2,Paramount/Rosecrans,SE Gateway,2397,55,80,2.5,6.4,yes
+6265020047,8324 OLANDA ST,Residential,Single,3469,1,1949,34729,108421,2,Paramount/Rosecrans,SE Gateway,2460,55,80,2.5,6.4,yes
+6265020057,8323 QUIMBY ST,Residential,Single,3469,1,1967,490868,122707,2,Paramount/Rosecrans,SE Gateway,2433,55,80,2.5,6.4,yes
+6265020060,8341 QUIMBY ST,Residential,Single,3469,1,1952,94022,62704,2,Paramount/Rosecrans,SE Gateway,2614,55,80,2.5,6.4,yes
+6265027050,8229 ROSECRANS AVE,Commercial,Office Buildings,3460,0,1950,65130,16271,2,Paramount/Rosecrans,SE Gateway,1954,55,80,2.5,6.4,yes
+6265027051,8221 ROSECRANS AVE,Commercial,Office Buildings,3479,0,1970,179358,44835,2,Paramount/Rosecrans,SE Gateway,1904,55,80,2.5,6.4,yes
+6265027052,8219 ROSECRANS AVE,Residential,Single,3489,0,1956,376686,202413,2,Paramount/Rosecrans,SE Gateway,1854,55,80,2.5,6.4,yes
+6241014016,8074 2ND ST,Residential,Single,3438,1,1947,59818,38126,2,Paramount/Rosecrans,SE Gateway,2469,55,80,2.5,6.3,yes
+6241014017,14911 ORIZABA AVE,Residential,Single,3439,1,1949,249253,124934,2,Paramount/Rosecrans,SE Gateway,2530,55,80,2.5,6.3,yes
+6264016086,8112 RANCHO DEL ORO ST,Residential,Single,3406,1,1987,420208,126304,2,I-105/C,C,1909,55,80,2.5,6.3,yes
+6264016091,8121 RANCHO DEL ORO ST,Residential,Single,3428,1,1987,496618,249175,2,I-105/C,C,2046,55,80,2.5,6.3,yes
+6265018045,8240 CENTURY BLVD,Residential,Single,3426,1,1979,426564,208080,2,Paramount/Rosecrans,SE Gateway,2320,55,80,2.5,6.3,yes
+6265023081,14098 ANDERSON ST,Residential,Single,3440,1,1955,100834,87952,2,Paramount/Rosecrans,SE Gateway,1752,55,80,2.5,6.3,yes
+6265027048,8237 ROSECRANS AVE,Residential,Single,3423,1,1950,304070,116056,2,Paramount/Rosecrans,SE Gateway,2054,55,80,2.5,6.3,yes
+6265027049,8233 ROSECRANS AVE,Residential,Single,3442,0,,45039,63613,2,Paramount/Rosecrans,SE Gateway,2004,55,80,2.5,6.3,yes
+6241014025,8039 1ST ST,Residential,Single,3357,1,1926,155370,112506,2,Paramount/Rosecrans,SE Gateway,2524,55,80,2.5,6.2,yes
+6264016067,8133 CENTURY BLVD,Residential,Single,3350,1,1987,161290,239315,2,I-105/C,C,2017,55,80,2.5,6.2,yes
+6264016068,8129 CENTURY BLVD,Residential,Single,3384,1,1987,87838,203610,2,I-105/C,C,1958,55,80,2.5,6.2,yes
+6264016069,8125 CENTURY BL,Residential,Single,3359,1,1987,523787,179791,2,I-105/C,C,1897,55,80,2.5,6.2,yes
+6264016078,8116 RANCHO PONDEROSA RD,Residential,Single,3400,1,1987,143595,123094,2,I-105/C,C,1898,55,80,2.5,6.2,yes
+6264016089,8124 RANCHO DEL ORO ST,Residential,Single,3402,1,1987,566849,177923,2,I-105/C,C,2094,55,80,2.5,6.2,yes
+6264016090,8125 RANCHO DEL ORO ST,Residential,Single,3368,1,1987,156548,189297,2,I-105/C,C,2107,55,80,2.5,6.2,yes
+6265004044,8236 HOWE ST,Residential,Single,3371,1,1950,98965,64990,2,Paramount/Rosecrans,SE Gateway,2279,55,80,2.5,6.2,yes
+6265004045,8238 HOWE ST,Residential,Single,3372,1,1962,122091,80917,2,Paramount/Rosecrans,SE Gateway,2313,55,80,2.5,6.2,yes
+6265025037,14110 ANDERSON ST,Residential,Single,3366,1,1940,66984,171318,2,Paramount/Rosecrans,SE Gateway,1731,55,80,2.5,6.2,yes
+6265027066,8311 ROSECRANS AVE,Commercial,Stores,3367,1,1982,500000,150000,2,Paramount/Rosecrans,SE Gateway,2204,55,80,2.5,6.2,yes
+6265027067,,Commercial,Commercial,3395,0,,106623,0,2,Paramount/Rosecrans,SE Gateway,2129,55,80,2.5,6.2,yes
+6265018018,8213 DENBO ST,Residential,Single,3320,1,1956,168703,92547,2,Paramount/Rosecrans,SE Gateway,2273,55,80,2.5,6.1,yes
+6265018042,8214 DENBO ST,Residential,Single,3317,1,1972,529678,153321,2,Paramount/Rosecrans,SE Gateway,2218,55,80,2.5,6.1,yes
+6265018063,8307 HOWE ST,Residential,Single,3323,1,1957,157834,98388,2,Paramount/Rosecrans,SE Gateway,2452,55,80,2.5,6.1,yes
+6265018064,8311 HOWE ST,Residential,Single,3316,1,1941,241697,165115,2,Paramount/Rosecrans,SE Gateway,2492,55,80,2.5,6.1,yes
+6265021040,8318 QUIMBY ST,Residential,Single,3332,1,1949,353304,88324,2,Paramount/Rosecrans,SE Gateway,2348,55,80,2.5,6.1,yes
+6265027045,8315 ROSECRANS AVE,Commercial,Stores,3348,0,1962,220814,182172,2,Paramount/Rosecrans,SE Gateway,2254,55,80,2.5,6.1,yes
+6264016079,8120 RANCHO PONDEROSA RD,Residential,Single,3273,1,1987,110785,265903,2,I-105/C,C,1968,55,80,2.5,6.0,yes
+6265018053,13942 ANDERSON ST,Residential,Single,3277,1,1952,307596,250304,2,Paramount/Rosecrans,SE Gateway,2067,55,80,2.5,6.0,yes
+6265028066,8335 ROSECRANS AVE,Commercial,"Restaurants, Cocktail Lounges",3280,1,1944,159181,413871,2,Paramount/Rosecrans,SE Gateway,2454,55,80,2.5,6.0,yes
+6242006037,,Residential,Single,2616,0,,219029,0,2,I-105/C,C,312,65,100,3.0,6.0,yes
+6264016095,8112 RANCHO VALERO RD,Residential,Single,3212,1,1987,475637,208889,2,I-105/C,C,1998,55,80,2.5,5.9,yes
+6264016097,8120 RANCHO VALERO RD,Residential,Single,3220,1,1987,152172,194959,2,I-105/C,C,2120,55,80,2.5,5.9,yes
+6264016092,8117 RANCHO DEL ORO ST,Residential,Single,3143,1,1987,377073,191835,2,I-105/C,C,1986,55,80,2.5,5.8,yes
+6265022046,8330 QUIMBY ST,Residential,Single,3148,1,1964,17220,53233,2,Paramount/Rosecrans,SE Gateway,2476,55,80,2.5,5.8,yes
+6265022064,8334 QUIMBY ST,Residential,Single,3174,1,1958,25186,32963,2,Paramount/Rosecrans,SE Gateway,2514,55,80,2.5,5.8,yes
+6236011018,7311 WALNUT AVE,Residential,Single,3146,1,1944,334654,191867,2,I-105/C,SE Gateway,2474,55,80,2.5,5.8,yes
+6241003012,14322 ORIZABA AVE,Residential,Single,2483,1,1939,109471,81841,2,Paramount/Rosecrans,SE Gateway,1165,65,100,3.0,5.7,yes
+6241010022,8100 3RD ST,Residential,Single,3101,1,1954,46690,100314,2,Paramount/Rosecrans,SE Gateway,2251,55,80,2.5,5.7,yes
+6264016083,8125 RANCHO PONDEROSA RD,Residential,Single,3080,1,1987,152592,179827,2,I-105/C,C,2027,55,80,2.5,5.7,yes
+6264016088,8120 RANCHO DEL ORO ST,Residential,Single,3091,1,1987,157462,244097,2,I-105/C,C,2034,55,80,2.5,5.7,yes
+6265019037,14044 ANDERSON ST,Residential,Single,3102,1,1955,220425,84322,2,Paramount/Rosecrans,SE Gateway,1854,55,80,2.5,5.7,yes
+6265021075,14050 ANDERSON ST,Residential,Single,3081,1,1922,437297,109316,2,Paramount/Rosecrans,SE Gateway,1821,55,80,2.5,5.7,yes
+6265022065,8337 ACKLEY ST,Residential,Single,3128,1,1958,147844,48860,2,Paramount/Rosecrans,SE Gateway,2501,55,80,2.5,5.7,yes
+6242006036,7710 CENTURY BLVD,Residential,Single,2473,1,1998,207082,182619,2,I-105/C,SE Gateway,321,65,100,3.0,5.7,yes
+6265018021,8218 DENBO ST,Residential,Single,3069,1,1967,171316,116166,2,Paramount/Rosecrans,SE Gateway,2252,55,80,2.5,5.6,yes
+6265018061,8239 HOWE ST,Residential,Single,3032,1,1956,46356,69548,2,Paramount/Rosecrans,SE Gateway,2386,55,80,2.5,5.6,yes
+6265022069,8340 QUIMBY ST,Residential,Single,3045,1,1954,334245,83558,2,Paramount/Rosecrans,SE Gateway,2563,55,80,2.5,5.6,yes
+6264018081,13410 RUTHER AVE,Residential,Single,3072,1,1950,128764,48730,2,I-105/C,SE Gateway,2020,55,80,2.5,5.6,yes
+6265018022,8222 DENBO ST,Residential,Single,2991,1,1967,133102,117042,2,Paramount/Rosecrans,SE Gateway,2285,55,80,2.5,5.5,yes
+6265022067,8341 ACKLEY ST,Residential,Single,3001,1,1954,132944,88626,2,Paramount/Rosecrans,SE Gateway,2550,55,80,2.5,5.5,yes
+6265023057,14096 ANDERSON ST,Residential,Single,3000,1,1955,133397,86052,2,Paramount/Rosecrans,SE Gateway,1758,55,80,2.5,5.5,yes
+6265025038,14116 ANDERSON ST,Residential,Single,2993,1,1924,18973,20218,2,Paramount/Rosecrans,SE Gateway,1729,55,80,2.5,5.5,yes
+6265018043,13924 ANDERSON ST,Residential,Single,2915,1,1954,445960,111490,2,Paramount/Rosecrans,SE Gateway,2142,55,80,2.5,5.4,yes
+6264016084,8121 RANCHO PONDEROSA RD,Residential,Single,2900,1,1987,204297,193073,2,I-105/C,C,1971,55,80,2.5,5.3,yes
+6264016087,8116 RANCHO DEL ORO ST,Residential,Single,2899,1,1987,115166,142504,2,I-105/C,C,1978,55,80,2.5,5.3,yes
+6241003036,8121 144TH ST,Residential,Two Units,2244,2,1961,81269,122531,2,Paramount/Rosecrans,SE Gateway,1251,65,100,3.0,5.2,yes
+6265027054,14122 ANDERSON ST,Residential,Single,2849,1,1939,114940,44284,2,Paramount/Rosecrans,SE Gateway,1728,55,80,2.5,5.2,yes
+6264018073,8100 GOLDEN AVE,Residential,Single,2830,1,1964,496166,112467,2,I-105/C,SE Gateway,2027,55,80,2.5,5.2,yes
+6241016905,,Commercial,Commercial,2623,0,,0,0,2,Paramount/Rosecrans,SE Gateway,2457,55,80,2.5,0.0,yes
+6242019001,,Residential,Single,62,0,,9,0,2,I-105/C,C,1908,55,80,2.5,0.0,yes
+6242025008,,Industrial,Industrial,1582,0,,55774,0,2,Paramount/Rosecrans,SE Gateway,625,65,100,3.0,0.0,yes
+6242027020,,Residential,Single,1530,0,,4710,0,2,Paramount/Rosecrans,SE Gateway,804,65,100,3.0,0.0,yes
+6242028017,,Residential,Single,1962,0,,111510,0,2,Paramount/Rosecrans,SE Gateway,1020,65,100,3.0,0.0,yes
+6242028038,14037 MCCLURE AVE   NO     4,Residential,Single,1055,1,1991,127987,233037,2,Paramount/Rosecrans,SE Gateway,850,65,100,3.0,0.0,yes
+6242028039,14037 MCCLURE AVE   NO     3,Residential,Single,1064,1,1991,68031,220925,2,Paramount/Rosecrans,SE Gateway,824,65,100,3.0,0.0,yes
+6242028040,14037 MCCLURE AVE   NO     2,Residential,Single,1040,1,1991,90359,220925,2,Paramount/Rosecrans,SE Gateway,799,65,100,3.0,0.0,yes
+6242028041,14037 MCCLURE AVE   NO     1,Residential,Single,1059,1,1991,328974,209057,2,Paramount/Rosecrans,SE Gateway,774,65,100,3.0,0.0,yes
+6242028042,14041 MCCLURE AVE   NO     3,Residential,Single,1296,1,1991,41272,165149,2,Paramount/Rosecrans,SE Gateway,713,65,100,3.0,0.0,yes
+6242028043,14041 MCCLURE AVE   NO     2,Residential,Single,1296,1,1991,274252,220373,2,Paramount/Rosecrans,SE Gateway,700,65,100,3.0,0.0,yes
+6242028044,14041 MCCLURE AVE   NO     1,Residential,Single,1245,1,1991,51610,168060,2,Paramount/Rosecrans,SE Gateway,688,65,100,3.0,0.0,yes
+6242028045,14033 MCCLURE AVE   NO     3,Residential,Single,1242,1,1991,61742,221319,2,Paramount/Rosecrans,SE Gateway,745,65,100,3.0,0.0,yes
+6242028046,14033 MCCLURE AVE   NO     2,Residential,Single,1296,1,1991,37618,149242,2,Paramount/Rosecrans,SE Gateway,733,65,100,3.0,0.0,yes
+6242028047,14033 MCCLURE AVE   NO     1,Residential,Single,1297,1,1991,75331,165740,2,Paramount/Rosecrans,SE Gateway,725,65,100,3.0,0.0,yes
+6241003032,,Residential,Single,263,0,,212,0,2,Paramount/Rosecrans,SE Gateway,1160,65,100,3.0,0.0,yes
+6241003034,,Industrial,"Warehousing, Distribution, Storage",228,0,1990,3728,14654,2,Paramount/Rosecrans,SE Gateway,1246,65,100,3.0,0.0,yes
+6241014001,8010 2ND ST,Commercial,Stores,1178,0,1951,47016,70534,2,Paramount/Rosecrans,SE Gateway,2247,55,80,2.5,0.0,yes
+6265003024,8318 HOWE ST,Residential,Single,2376,1,1955,449300,70700,2,Paramount/Rosecrans,SE Gateway,2507,55,80,2.5,0.0,yes
+6265003042,8312 HOWE ST,Residential,Single,2310,1,1971,369659,92406,2,Paramount/Rosecrans,SE Gateway,2461,55,80,2.5,0.0,yes
+6265003043,8314 HOWE ST,Residential,Single,2311,1,1952,142808,70707,2,Paramount/Rosecrans,SE Gateway,2484,55,80,2.5,0.0,yes
+6265003044,8320 HOWE ST,Residential,Single,2415,1,1956,141980,68163,2,Paramount/Rosecrans,SE Gateway,2530,55,80,2.5,0.0,yes
+6265003045,8322 HOWE ST,Residential,Single,2427,1,1933,287475,85152,2,Paramount/Rosecrans,SE Gateway,2554,55,80,2.5,0.0,yes
+6265003050,8331 OLANDA ST,Residential,Single,2407,1,1949,321988,80495,2,Paramount/Rosecrans,SE Gateway,2587,55,80,2.5,0.0,yes
+6265004047,8230 HOWE ST,Residential,Single,2304,1,1964,358965,140079,2,Paramount/Rosecrans,SE Gateway,2256,55,80,2.5,0.0,yes
+6265004048,8232 HOWE ST,Residential,Single,2305,1,1957,130289,61873,2,Paramount/Rosecrans,SE Gateway,2234,55,80,2.5,0.0,yes
+6265004053,8206 HOWE ST,Residential,Single,2308,1,1961,310081,105342,2,Paramount/Rosecrans,SE Gateway,2034,55,80,2.5,0.0,yes
+6265004056,8207 OLANDA ST,Residential,Single,2398,1,1951,101889,55108,2,Paramount/Rosecrans,SE Gateway,1989,55,80,2.5,0.0,yes
+6265016026,,Residential,Single,985,0,,1016,0,2,Paramount/Rosecrans,SE Gateway,1398,55,80,2.5,0.0,yes
+6265018007,,Residential,Single,909,0,,15976,0,2,Paramount/Rosecrans,SE Gateway,2310,55,80,2.5,0.0,yes
+6265018037,,Residential,Single,1833,0,,8520,0,2,Paramount/Rosecrans,SE Gateway,2493,55,80,2.5,0.0,yes
+6265018038,,Residential,Single,1589,0,,73922,0,2,Paramount/Rosecrans,SE Gateway,2549,55,80,2.5,0.0,yes
+6265018050,,Residential,Single,1803,0,,104040,0,2,Paramount/Rosecrans,SE Gateway,2348,55,80,2.5,0.0,yes
+6265018055,8215 HOWE ST,Residential,Single,2305,1,1956,119783,65973,2,Paramount/Rosecrans,SE Gateway,2168,55,80,2.5,0.0,yes
+6265018056,8217 HOWE ST,Residential,Single,2328,1,1959,119911,37675,2,Paramount/Rosecrans,SE Gateway,2189,55,80,2.5,0.0,yes
+6265018057,8219 HOWE ST,Residential,Single,2314,1,1955,254070,63513,2,Paramount/Rosecrans,SE Gateway,2211,55,80,2.5,0.0,yes
+6265018906,,Residential,Single,1717,0,,0,0,2,Paramount/Rosecrans,SE Gateway,2251,55,80,2.5,0.0,yes
+6265019041,8221 QUIMBY ST,Residential,Single,2374,1,1957,133784,72515,2,Paramount/Rosecrans,SE Gateway,2038,55,80,2.5,0.0,yes
+6265019042,8223 QUIMBY ST,Residential,Single,2375,1,1957,16216,32221,2,Paramount/Rosecrans,SE Gateway,2062,55,80,2.5,0.0,yes
+6265019047,8239 QUIMBY ST,Residential,Single,2250,1,1966,175047,75015,2,Paramount/Rosecrans,SE Gateway,2206,55,80,2.5,0.0,yes
+6265019058,8236 OLANDA ST,Residential,Single,2313,1,1957,132740,73786,2,Paramount/Rosecrans,SE Gateway,2212,55,80,2.5,0.0,yes
+6265019059,8238 OLANDA ST,Residential,Single,2313,1,1957,17399,65629,2,Paramount/Rosecrans,SE Gateway,2235,55,80,2.5,0.0,yes
+6265019060,8302 OLANDA ST,Residential,Single,2313,1,1957,156956,49247,2,Paramount/Rosecrans,SE Gateway,2259,55,80,2.5,0.0,yes
+6265019066,8219 QUIMBY ST,Residential,Single,2313,1,1957,340929,85229,2,Paramount/Rosecrans,SE Gateway,2015,55,80,2.5,0.0,yes
+6265019067,8231 QUIMBY ST,Residential,Single,2313,1,1957,70238,70384,2,Paramount/Rosecrans,SE Gateway,2134,55,80,2.5,0.0,yes
+6265019068,8235 QUIMBY ST,Residential,Single,2313,1,1943,413100,173400,2,Paramount/Rosecrans,SE Gateway,2158,55,80,2.5,0.0,yes
+6265019069,8237 QUIMBY ST,Residential,Single,2314,1,1956,387090,164947,2,Paramount/Rosecrans,SE Gateway,2181,55,80,2.5,0.0,yes
+6265019070,8301 QUIMBY ST,Residential,Single,2313,1,1950,169877,14237,2,Paramount/Rosecrans,SE Gateway,2229,55,80,2.5,0.0,yes
+6265019072,8200 OLANDA ST,Residential,Single,2262,1,1965,132914,53117,2,Paramount/Rosecrans,SE Gateway,1886,55,80,2.5,0.0,yes
+6265020023,8342 OLANDA ST,Residential,Single,2250,1,1957,62529,46794,2,Paramount/Rosecrans,SE Gateway,2639,55,80,2.5,0.0,yes
+6265021043,8310 QUIMBY ST,Residential,Single,2317,1,1956,341636,136647,2,Paramount/Rosecrans,SE Gateway,2288,55,80,2.5,0.0,yes
+6265021044,8308 QUIMBY ST,Residential,Single,2319,1,1949,399035,99753,2,Paramount/Rosecrans,SE Gateway,2264,55,80,2.5,0.0,yes
+6265021055,,Residential,Single,1194,0,,10612,0,2,Paramount/Rosecrans,SE Gateway,1807,55,80,2.5,0.0,yes
+6265021056,14056 ANDERSON ST,Residential,Single,2388,1,1922,376728,137957,2,Paramount/Rosecrans,SE Gateway,1831,55,80,2.5,0.0,yes
+6265021061,8235 ACKLEY ST,Residential,Single,2084,1,1963,170915,83159,2,Paramount/Rosecrans,SE Gateway,2101,55,80,2.5,0.0,yes
+6265021062,8301 ACKLEY ST,Residential,Single,2085,1,1930,311309,77823,2,Paramount/Rosecrans,SE Gateway,2163,55,80,2.5,0.0,yes
+6265021066,8214 QUIMBY ST,Residential,Single,2320,1,1969,136659,39244,2,Paramount/Rosecrans,SE Gateway,1927,55,80,2.5,0.0,yes
+6265021069,8236 QUIMBY ST,Residential,Single,2318,1,1958,195307,93569,2,Paramount/Rosecrans,SE Gateway,2144,55,80,2.5,0.0,yes
+6265021071,8217 ACKLEY ST,Residential,Single,1928,1,1998,187012,61144,2,Paramount/Rosecrans,SE Gateway,1918,55,80,2.5,0.0,yes
+6265021072,8223 ACKLEY ST,Residential,Single,1945,1,1963,234694,143122,2,Paramount/Rosecrans,SE Gateway,1979,55,80,2.5,0.0,yes
+6265021073,8227 ACKLEY ST,Residential,Single,1963,1,1956,256941,64230,2,Paramount/Rosecrans,SE Gateway,2041,55,80,2.5,0.0,yes
+6265021076,8216 QUIMBY ST,Residential,Single,2252,1,1969,144819,65823,2,Paramount/Rosecrans,SE Gateway,1951,55,80,2.5,0.0,yes
+6265021077,,Residential,Single,2253,0,,36772,0,2,Paramount/Rosecrans,SE Gateway,1975,55,80,2.5,0.0,yes
+6265021078,8220 QUIMBY ST,Residential,Single,2252,1,1956,15786,24219,2,Paramount/Rosecrans,SE Gateway,1999,55,80,2.5,0.0,yes
+6265021081,8306 QUIMBY ST,Residential,Single,2256,1,1966,15786,32722,2,Paramount/Rosecrans,SE Gateway,2239,55,80,2.5,0.0,yes
+6265021082,8314 QUIMBY ST,Residential,Single,2256,1,1962,161390,98343,2,Paramount/Rosecrans,SE Gateway,2312,55,80,2.5,0.0,yes
+6265021083,8316 QUIMBY ST,Residential,Single,2256,1,1950,345663,86413,2,Paramount/Rosecrans,SE Gateway,2337,55,80,2.5,0.0,yes
+6265022066,8345 ACKLEY ST,Residential,Single,1842,1,1957,102183,48850,2,Paramount/Rosecrans,SE Gateway,2599,55,80,2.5,0.0,yes
+6265022070,8344 QUIMBY ST,Residential,Single,2261,1,1956,527143,138550,2,Paramount/Rosecrans,SE Gateway,2605,55,80,2.5,0.0,yes
+6265023039,8238 ACKLEY ST,Residential,Single,2123,1,1957,312518,78126,2,Paramount/Rosecrans,SE Gateway,2135,55,80,2.5,0.0,yes
+6265023051,8229 ELBURG ST,Residential,Single,2077,1,1955,407182,101793,2,Paramount/Rosecrans,SE Gateway,2022,55,80,2.5,0.0,yes
+6265023053,8309 ELBURG ST,Residential,Single,2071,1,1956,144029,57777,2,Paramount/Rosecrans,SE Gateway,2221,55,80,2.5,0.0,yes
+6265023055,8319 ELBURG ST,Residential,Single,2199,1,1962,476269,119066,2,Paramount/Rosecrans,SE Gateway,2319,55,80,2.5,0.0,yes
+6265023056,8321 ELBURG ST,Residential,Single,2198,1,1962,159240,134740,2,Paramount/Rosecrans,SE Gateway,2344,55,80,2.5,0.0,yes
+6265023061,8315 ELBURG ST,Residential,Single,2198,1,1970,424311,106077,2,Paramount/Rosecrans,SE Gateway,2294,55,80,2.5,0.0,yes
+6265023073,8302 ACKLEY ST,Residential,Single,2186,1,1956,103079,54868,2,Paramount/Rosecrans,SE Gateway,2159,55,80,2.5,0.0,yes
+6265023077,8200 ACKLEY ST,Residential,Single,2110,1,1965,15407,34219,2,Paramount/Rosecrans,SE Gateway,1766,55,80,2.5,0.0,yes
+6265023079,8211 ELBURG ST,Residential,Single,2159,1,1955,253000,350000,2,Paramount/Rosecrans,SE Gateway,1824,55,80,2.5,0.0,yes
+6265023082,8215 ELBURG ST,Residential,Single,2157,1,1955,532580,102063,2,Paramount/Rosecrans,SE Gateway,1873,55,80,2.5,0.0,yes
+6265023083,8219 ELBURG ST,Residential,Single,2153,1,1957,166184,65726,2,Paramount/Rosecrans,SE Gateway,1923,55,80,2.5,0.0,yes
+6265023085,8213 ELBURG ST,Residential,Single,2153,1,1970,300641,202247,2,Paramount/Rosecrans,SE Gateway,1848,55,80,2.5,0.0,yes
+6265023086,8217 ELBURG ST,Residential,Single,2153,1,1970,253999,63495,2,Paramount/Rosecrans,SE Gateway,1898,55,80,2.5,0.0,yes
+6265024081,8324 ACKLEY ST,Residential,Single,2232,1,1959,313938,78481,2,Paramount/Rosecrans,SE Gateway,2381,55,80,2.5,0.0,yes
+6265024082,8326 ACKLEY ST,Residential,Single,2238,1,1957,336680,84195,2,Paramount/Rosecrans,SE Gateway,2406,55,80,2.5,0.0,yes
+6265024083,8328 ACKLEY ST,Residential,Single,2244,1,1962,123056,42468,2,Paramount/Rosecrans,SE Gateway,2431,55,80,2.5,0.0,yes
+6265024084,8340 ACKLEY ST,Residential,Single,2248,1,1962,162968,131437,2,Paramount/Rosecrans,SE Gateway,2554,55,80,2.5,0.0,yes
+6265025039,8215 WILBARN ST,Residential,Single,2025,1,1963,357922,129517,2,Paramount/Rosecrans,SE Gateway,1853,55,80,2.5,0.0,yes
+6265025040,8219 WILBARN ST,Residential,Single,2026,1,1963,68554,94684,2,Paramount/Rosecrans,SE Gateway,1878,55,80,2.5,0.0,yes
+6265025041,8223 WILBARN ST,Residential,Single,2032,1,1957,151183,70498,2,Paramount/Rosecrans,SE Gateway,1928,55,80,2.5,0.0,yes
+6265025042,8225 WILBARN ST,Residential,Single,2035,1,1957,130476,51737,2,Paramount/Rosecrans,SE Gateway,1953,55,80,2.5,0.0,yes
+6265025053,8314 ELBURG ST,Residential,Single,2243,1,1955,70256,57660,2,Paramount/Rosecrans,SE Gateway,2282,55,80,2.5,0.0,yes
+6265025056,8236 ELBURG ST,Residential,Single,2245,1,1929,126389,37011,2,Paramount/Rosecrans,SE Gateway,2108,55,80,2.5,0.0,yes
+6265025072,8238 ELBURG ST,Residential,Single,2244,1,1995,101652,184689,2,Paramount/Rosecrans,SE Gateway,2133,55,80,2.5,0.0,yes
+6265025074,8211 WILBARN ST,Residential,Single,2082,1,1968,350654,87662,2,Paramount/Rosecrans,SE Gateway,1828,55,80,2.5,0.0,yes
+6265025075,8221 WILBARN ST,Residential,Single,2091,1,1969,417385,104344,2,Paramount/Rosecrans,SE Gateway,1903,55,80,2.5,0.0,yes
+6265025076,8227 WILBARN ST,Residential,Single,2104,1,1968,116535,68893,2,Paramount/Rosecrans,SE Gateway,1978,55,80,2.5,0.0,yes
+6265025077,8229 WILBARN ST,Residential,Single,2103,1,1956,59024,61298,2,Paramount/Rosecrans,SE Gateway,2003,55,80,2.5,0.0,yes
+6265025078,8231 WILBARN ST,Residential,Single,2107,1,1956,340231,89237,2,Paramount/Rosecrans,SE Gateway,2028,55,80,2.5,0.0,yes
+6265025080,8239 WILBARN ST,Residential,Single,2115,1,1967,63556,74520,2,Paramount/Rosecrans,SE Gateway,2103,55,80,2.5,0.0,yes
+6265025081,8301 WILBARN ST,Residential,Single,2114,1,1967,449951,112487,2,Paramount/Rosecrans,SE Gateway,2128,55,80,2.5,0.0,yes
+6265025082,8305 WILBARN ST,Residential,Single,2121,1,1963,134624,98813,2,Paramount/Rosecrans,SE Gateway,2153,55,80,2.5,0.0,yes
+6265025083,8307 WILBARN ST,Residential,Single,2123,1,1968,126465,142608,2,Paramount/Rosecrans,SE Gateway,2178,55,80,2.5,0.0,yes
+6265025085,8317 WILBARN ST,Residential,Single,2134,1,1956,445960,111490,2,Paramount/Rosecrans,SE Gateway,2278,55,80,2.5,0.0,yes
+6265025087,8315 WILBARN ST,Residential,Single,2132,1,1968,132774,52188,2,Paramount/Rosecrans,SE Gateway,2253,55,80,2.5,0.0,yes
+6265025088,8209 WILBARN ST,Residential,Single,2068,1,1968,143539,47833,2,Paramount/Rosecrans,SE Gateway,1803,55,80,2.5,0.0,yes
+6265026060,8342 ELBURG ST,Residential,Single,2116,1,1955,128232,32381,2,Paramount/Rosecrans,SE Gateway,2532,55,80,2.5,0.0,yes
+6265026061,8338 ELBURG ST,Residential,Single,2239,1,1956,133940,42464,2,Paramount/Rosecrans,SE Gateway,2507,55,80,2.5,0.0,yes
+6265026062,8336 ELBURG ST,Residential,Single,2242,1,1965,15964,35488,2,Paramount/Rosecrans,SE Gateway,2482,55,80,2.5,0.0,yes
+6265026063,8334 ELBURG ST,Residential,Single,2243,1,1955,287976,92366,2,Paramount/Rosecrans,SE Gateway,2457,55,80,2.5,0.0,yes
+6265026064,8330 ELBURG ST,Residential,Single,2117,1,1957,460000,110000,2,Paramount/Rosecrans,SE Gateway,2432,55,80,2.5,0.0,yes
+6265026065,8328 ELBURG ST,Residential,Single,2240,1,1963,14434,29626,2,Paramount/Rosecrans,SE Gateway,2407,55,80,2.5,0.0,yes
+6265026080,8325 WILBARN ST,Residential,Single,2144,1,1968,408877,104040,2,Paramount/Rosecrans,SE Gateway,2353,55,80,2.5,0.0,yes
+6265026082,8331 WILBARN ST,Residential,Single,2151,1,1956,142015,68312,2,Paramount/Rosecrans,SE Gateway,2428,55,80,2.5,0.0,yes
+6265026083,8333 WILBARN ST,Residential,Single,2153,1,1956,341347,85334,2,Paramount/Rosecrans,SE Gateway,2453,55,80,2.5,0.0,yes
+6265026084,8341 WILBARN ST,Residential,Single,2159,1,1956,56423,38245,2,Paramount/Rosecrans,SE Gateway,2528,55,80,2.5,0.0,yes
+6265026086,8407 WILBARN ST,Residential,Single,2169,1,1925,140282,48264,2,Paramount/Rosecrans,SE Gateway,2628,55,80,2.5,0.0,yes
+6265026090,8337 WILBARN ST,Residential,Single,2155,1,1968,91353,49820,2,Paramount/Rosecrans,SE Gateway,2478,55,80,2.5,0.0,yes
+6265026097,8339 WILBARN ST,Residential,Single,2157,1,1966,114828,66976,2,Paramount/Rosecrans,SE Gateway,2503,55,80,2.5,0.0,yes
+6265026098,8405 WILBARN ST,Residential,Single,2166,1,1968,437301,109324,2,Paramount/Rosecrans,SE Gateway,2603,55,80,2.5,0.0,yes
+6265026103,,Residential,Single,2241,0,,5392,0,2,Paramount/Rosecrans,SE Gateway,2557,55,80,2.5,0.0,yes
+6265027046,8307 ROSECRANS AVE,Commercial,Office Buildings,1691,0,1968,71077,177714,2,Paramount/Rosecrans,SE Gateway,2179,55,80,2.5,0.0,yes
+6265027047,8241 ROSECRANS AVE,Commercial,Office Buildings,1705,0,1960,159181,53060,2,Paramount/Rosecrans,SE Gateway,2104,55,80,2.5,0.0,yes
+6265027062,8310 WILBARN ST,Residential,Single,2003,1,1957,305771,116164,2,Paramount/Rosecrans,SE Gateway,2228,55,80,2.5,0.0,yes
+6265027063,8314 WILBARN ST,Residential,Single,2009,1,1957,378995,94775,2,Paramount/Rosecrans,SE Gateway,2253,55,80,2.5,0.0,yes
+6265027070,8212 WILBARN ST,Residential,Single,2029,1,1930,126828,71741,2,Paramount/Rosecrans,SE Gateway,1853,55,80,2.5,0.0,yes
+6265027073,8230 WILBARN ST,Residential,Single,2050,1,1967,290034,72499,2,Paramount/Rosecrans,SE Gateway,2028,55,80,2.5,0.0,yes
+6265027074,8236 WILBARN ST,Residential,Single,2055,1,1970,146393,59473,2,Paramount/Rosecrans,SE Gateway,2078,55,80,2.5,0.0,yes
+6265027075,8238 WILBARN ST,Residential,Single,2058,1,1956,72813,67985,2,Paramount/Rosecrans,SE Gateway,2103,55,80,2.5,0.0,yes
+6265027076,8300 WILBARN ST,Residential,Single,2059,1,1967,66976,159283,2,Paramount/Rosecrans,SE Gateway,2128,55,80,2.5,0.0,yes
+6265027077,8308 WILBARN ST,Residential,Single,2069,1,1957,160719,40170,2,Paramount/Rosecrans,SE Gateway,2203,55,80,2.5,0.0,yes
+6265027080,8234 WILBARN ST,Residential,Single,2053,1,1960,132207,47140,2,Paramount/Rosecrans,SE Gateway,2053,55,80,2.5,0.0,yes
+6265027081,8210 WILBARN ST,Residential,Single,2035,1,1968,354605,88643,2,Paramount/Rosecrans,SE Gateway,1828,55,80,2.5,0.0,yes
+6265027083,8306 WILBARN ST,Residential,Single,2064,1,1957,15670,25222,2,Paramount/Rosecrans,SE Gateway,2178,55,80,2.5,0.0,yes
+6265027084,8316 WILBARN ST,Residential,Single,2074,1,1965,136311,34073,2,Paramount/Rosecrans,SE Gateway,2278,55,80,2.5,0.0,yes
+6265027085,,Residential,Single,2062,0,,51656,0,2,Paramount/Rosecrans,SE Gateway,2153,55,80,2.5,0.0,yes
+6265028044,8338 WILBARN ST,Residential,Single,2156,1,1956,127844,54605,2,Paramount/Rosecrans,SE Gateway,2503,55,80,2.5,0.0,yes
+6265028045,,Residential,Single,2036,0,,11710,0,2,Paramount/Rosecrans,SE Gateway,2528,55,80,2.5,0.0,yes
+6265028065,,Commercial,Commercial,2134,0,,154570,0,2,Paramount/Rosecrans,SE Gateway,2504,55,80,2.5,0.0,yes
+6265028068,,Commercial,Commercial,1616,0,,10968,0,2,Paramount/Rosecrans,SE Gateway,2629,55,80,2.5,0.0,yes
+6265028069,8337 ROSECRANS AVE,Commercial,Office Buildings,1631,1,1991,121447,149050,2,Paramount/Rosecrans,SE Gateway,2529,55,80,2.5,0.0,yes
+6265028083,8328 WILBARN ST,Residential,Single,2673,1,1981,128799,50127,2,Paramount/Rosecrans,SE Gateway,2420,55,80,2.5,0.0,yes
+6265028084,8404 WILBARN ST,Residential,Single,2102,1,1992,375486,147711,2,Paramount/Rosecrans,SE Gateway,2603,55,80,2.5,0.0,yes
+6265028085,8406 WILBARN ST,Residential,Single,2102,1,1968,275204,81007,2,Paramount/Rosecrans,SE Gateway,2628,55,80,2.5,0.0,yes
+6265028089,8342 WILBARN ST,Residential,Single,2098,1,1966,72458,50930,2,Paramount/Rosecrans,SE Gateway,2553,55,80,2.5,0.0,yes
+6265028092,8400 WILBARN ST,Residential,Single,2100,1,1992,128363,200779,2,Paramount/Rosecrans,SE Gateway,2578,55,80,2.5,0.0,yes
+6242006043,,Residential,Single,1040,0,,1308,0,2,I-105/C,C,316,65,100,3.0,0.0,yes
+6264007037,13410 BROCK AVE,Residential,Single,2523,1,1964,312773,197049,2,I-105/C,SE Gateway,2237,55,80,2.5,0.0,yes
+6264007038,,Residential,Single,1641,0,,29146,0,2,I-105/C,SE Gateway,2234,55,80,2.5,0.0,yes
+6264018045,8108 GOLDEN AVE,Residential,Single,2613,1,1964,121817,73015,2,I-105/C,SE Gateway,2091,55,80,2.5,0.0,yes
+6264018046,8104 GOLDEN AVE,Residential,Single,2605,1,1964,145014,108755,2,I-105/C,SE Gateway,2061,55,80,2.5,0.0,yes
+6264018047,13409 BROCK AVE,Residential,Single,2543,1,1964,79650,75343,2,I-105/C,SE Gateway,2115,55,80,2.5,0.0,yes
+6264018074,8118 GOLDEN AVE,Residential,Single,2074,1,1964,151774,90336,2,I-105/C,SE Gateway,2181,55,80,2.5,0.0,yes
+6264018075,8114 GOLDEN AVE,Residential,Single,2506,1,1964,209621,144570,2,I-105/C,SE Gateway,2151,55,80,2.5,0.0,yes
+6264018076,8110 GOLDEN AVE,Residential,Single,2527,1,1964,327282,81818,2,I-105/C,SE Gateway,2122,55,80,2.5,0.0,yes

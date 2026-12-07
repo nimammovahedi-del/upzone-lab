@@ -1,0 +1,49 @@
+{
+ "slug": "alhambra",
+ "name": "Alhambra",
+ "county": "Los Angeles",
+ "population": 82868,
+ "half_mile": true,
+ "totals": {
+  "lots": 129,
+  "acres": 26.1,
+  "sb79_homes": 2107,
+  "existing": 208
+ },
+ "excluded": {
+  "lots": 4,
+  "acres": 17.1,
+  "sb79_homes": 1686,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Cal State LA",
+   "lots": 129,
+   "acres": 26.1,
+   "sb79_homes": 2107,
+   "existing": 208,
+   "tier": 2,
+   "line": "SB"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 127,
+   "acres": 24.3,
+   "sb79_homes": 1939,
+   "existing": 208
+  },
+  {
+   "use": "Unknown",
+   "lots": 2,
+   "acres": 1.8,
+   "sb79_homes": 168,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 129
+ }
+}

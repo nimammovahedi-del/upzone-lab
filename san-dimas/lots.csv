@@ -1,0 +1,342 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8382004063,,Industrial,Industrial,308492,0,,9,0,2,San Dimas Station,A,917,65,100,3.0,708.2,yes
+8390016005,301 E ARROW HWY,Industrial,"Warehousing, Distribution, Storage",271287,16,1987,5843173,7408223,2,San Dimas Station,A,1206,65,100,3.0,622.8,yes
+8390017022,251 S WALNUT AVE,Residential,Five or more apartments,183167,164,1984,13068016,6730025,2,San Dimas Station,A,69,85,140,4.0,588.7,yes
+8390017032,220 E BONITA AVE,Commercial,Supermarkets,189669,0,2002,7285128,5903465,2,San Dimas Station,A,499,65,100,3.0,435.4,yes
+8390016916,270 S WALNUT AVE,Government,Government Parcel,172561,0,,0,0,2,San Dimas Station,A,1146,65,100,3.0,396.1,no (public or institutional use)
+8390022909,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,121878,0,,0,0,2,San Dimas Station,A,0,85,140,4.0,391.7,yes
+8390016914,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,169601,0,,0,0,2,San Dimas Station,A,1177,65,100,3.0,389.4,yes
+8382027102,,Residential,Single,156530,0,,9,0,2,San Dimas Station,A,894,65,100,3.0,359.3,yes
+8382002031,440 S CATARACT AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,137946,1,1987,5930280,3667410,2,San Dimas Station,A,1211,65,100,3.0,316.7,yes
+8387006903,245 E BONITA AVE,Government,Government Parcel,126822,0,,0,0,2,San Dimas Station,A,824,65,100,3.0,291.1,no (public or institutional use)
+8390018048,195 E ARROW HIGHWAY,Industrial,"Warehousing, Distribution, Storage",96115,0,1977,295501,944993,2,San Dimas Station,A,458,65,100,3.0,220.6,yes
+8390018197,279 E ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,95623,0,1988,4694627,3895579,2,San Dimas Station,A,915,65,100,3.0,219.5,yes
+8390018040,109 E ARROW HWY,Industrial,"Warehousing, Distribution, Storage",89864,2,1981,887632,1330649,2,San Dimas Station,A,448,65,100,3.0,206.3,yes
+8387006904,,Government,Government Parcel,89757,0,,0,0,2,San Dimas Station,A,1027,65,100,3.0,206.1,no (public or institutional use)
+8390022809,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,62887,0,,0,0,2,San Dimas Station,A,117,85,140,4.0,202.1,yes
+8390021922,,Unknown,,60887,0,,0,0,2,San Dimas Station,A,98,85,140,4.0,195.7,yes
+8387006906,145 N WALNUT AVE,Government,Government Parcel,85211,0,,0,0,2,San Dimas Station,A,1115,65,100,3.0,195.6,no (public or institutional use)
+8390016917,164 S WALNUT AVE,Government,Government Parcel,83474,0,,0,0,2,San Dimas Station,A,1145,65,100,3.0,191.6,no (public or institutional use)
+8390016912,300 E BONITA AVE,Government,Government Parcel,73671,0,,0,0,2,San Dimas Station,A,1170,65,100,3.0,169.1,no (public or institutional use)
+8382004032,224 E ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,72979,1,1984,559072,1802753,2,San Dimas Station,A,1201,65,100,3.0,167.5,yes
+8390017045,124 E BONITA AVE,Commercial,"Shopping Centers (Neighborhood, community)",50989,0,2003,2478380,691371,2,San Dimas Station,A,108,85,140,4.0,163.9,yes
+8390018908,301 S WALNUT AVE,Government,Government Parcel,67995,0,1982,0,0,2,San Dimas Station,A,617,65,100,3.0,156.1,no (public or institutional use)
+8390017031,156 E BONITA AVE,Commercial,"Shopping Centers (Neighborhood, community)",66906,1,1963,3667392,1757724,2,San Dimas Station,A,277,65,100,3.0,153.6,yes
+8387006907,201 E BONITA AVE,Government,Government Parcel,61128,0,,0,0,2,San Dimas Station,A,742,65,100,3.0,140.3,no (public or institutional use)
+8382004072,150 E ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,60026,0,1982,2677243,1891917,2,San Dimas Station,A,881,65,100,3.0,137.8,yes
+8390017042,,Commercial,Parking Lots (Commercial Use Properties),40526,0,,2955680,0,2,San Dimas Station,A,76,85,140,4.0,130.2,yes
+8382027049,146 W ARROW HWY,Recreational,"Clubs., Lodge Halls, Fraternal Organizations",51331,0,1967,281851,256230,2,San Dimas Station,A,922,65,100,3.0,117.8,no (public or institutional use)
+8390021923,124 W RAILWAY ST,Industrial,Heavy Manufacturing,50723,0,,0,0,2,San Dimas Station,A,339,65,100,3.0,116.4,yes
+8390016910,,Commercial,Parking Lots (Commercial Use Properties),50104,0,,0,0,2,San Dimas Station,A,1153,65,100,3.0,115.0,yes
+8382002018,204 W ARROW HWY,Commercial,Parking Lots (Commercial Use Properties),46169,0,2002,256230,6400,2,San Dimas Station,A,1144,65,100,3.0,106.0,yes
+8390023902,,Government,Government Parcel,32222,0,1974,0,0,2,San Dimas Station,A,171,85,140,4.0,103.6,no (public or institutional use)
+8390018046,207 E ARROW HWY,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",42189,0,1966,345987,191832,2,San Dimas Station,A,709,65,100,3.0,96.9,yes
+8390022813,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,41788,0,,0,0,2,San Dimas Station,A,794,65,100,3.0,95.9,yes
+8390019035,105 W ARROW HWY,Commercial,Stores,40251,0,1986,886373,1282603,2,San Dimas Station,A,595,65,100,3.0,92.4,yes
+8390018045,203 E ARROW HWY,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",39506,0,1970,912772,125032,2,San Dimas Station,A,638,65,100,3.0,90.7,yes
+8390018180,140 E COMMERCIAL ST,Residential,Single,38729,12,2012,242896,242896,2,San Dimas Station,A,217,65,100,3.0,88.9,yes
+8390018223,155 E COMMERCIAL STREET,Residential,Single,27173,12,2013,279609,275347,2,San Dimas Station,A,90,85,140,4.0,87.3,yes
+8390018028,219 E ARROW HWY,Commercial,Animal Kennels,35317,1,1964,828756,354101,2,San Dimas Station,A,827,65,100,3.0,81.1,yes
+8387013025,204 N SAN DIMAS AVE,Institutional,Churches,33089,0,1918,1365392,967152,2,San Dimas Station,A,1295,65,100,3.0,76.0,no (public or institutional use)
+8382004064,190 E ARROW HWY   A,Industrial,"Warehousing, Distribution, Storage",32462,2,2006,341636,398530,2,San Dimas Station,A,1304,65,100,3.0,74.5,yes
+8387011045,101 W BONITA AVE,Commercial,Service Stations,31895,0,1971,1805663,831741,2,San Dimas Station,A,543,65,100,3.0,73.2,yes
+8382002030,250 W ARROW HWY,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31047,1,1987,461084,614785,2,San Dimas Station,A,1303,65,100,3.0,71.3,yes
+8390022905,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,31047,0,,0,0,2,San Dimas Station,A,781,65,100,3.0,71.3,yes
+8390017938,246 E BONITA AVE,Government,Government Parcel,28375,0,,0,0,2,San Dimas Station,A,875,65,100,3.0,65.1,no (public or institutional use)
+8390018909,,Government,Government Parcel,27818,0,,0,0,2,San Dimas Station,A,498,65,100,3.0,63.9,no (public or institutional use)
+8387016800,165 MONTE VISTA AVE,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,27396,0,,0,0,2,San Dimas Station,A,1302,65,100,3.0,62.9,yes
+8387016035,114 W 2ND ST,Institutional,Churches,26844,1,1898,36723,63230,2,San Dimas Station,A,1085,65,100,3.0,61.6,no (public or institutional use)
+8390027010,186 E COMMERCIAL ST,Residential,Single,26367,12,2013,207806,342347,2,San Dimas Station,A,307,65,100,3.0,60.5,yes
+8390019048,118 W COMMERCIAL ST,Residential,Single,24886,4,2017,118377,525742,2,San Dimas Station,A,313,65,100,3.0,57.1,yes
+8387011904,121 N SAN DIMAS AVE,Government,Government Parcel,24800,0,1887,0,0,2,San Dimas Station,A,696,65,100,3.0,56.9,no (public or institutional use)
+8382027088,158 CITRUS RANCH RD,Residential,Single,24616,8,2000,204886,201342,2,San Dimas Station,A,989,65,100,3.0,56.5,yes
+8390017029,146 E BONITA AVE,Commercial,"Shopping Centers (Neighborhood, community)",24087,2,1963,252632,202864,2,San Dimas Station,A,226,65,100,3.0,55.3,yes
+8390017044,120 E BONITA AVE,Commercial,"Shopping Centers (Neighborhood, community)",16693,0,2003,1180847,2726864,2,San Dimas Station,A,91,85,140,4.0,53.6,yes
+8390018023,105 E ARROW HWY,Commercial,Service Stations,22590,0,1966,1255768,313938,2,San Dimas Station,A,631,65,100,3.0,51.9,yes
+8387009902,122 N SAN DIMAS AVE,Government,Government Parcel,22523,0,,0,0,2,San Dimas Station,A,685,65,100,3.0,51.7,no (public or institutional use)
+8382004009,102 E ARROW HWY,Commercial,Service Stations,22355,0,1967,2273106,216485,2,San Dimas Station,A,881,65,100,3.0,51.3,yes
+8387011900,,Commercial,Parking Lots (Commercial Use Properties),22208,0,,0,0,2,San Dimas Station,A,736,65,100,3.0,51.0,yes
+8390016911,,Commercial,Parking Lots (Commercial Use Properties),22028,0,,0,0,2,San Dimas Station,A,1192,65,100,3.0,50.6,yes
+8382004008,218 E ARROW HWY,Residential,Single,21998,1,,264049,64978,2,San Dimas Station,A,1129,65,100,3.0,50.5,yes
+8390018204,115 E COMMERCIAL ST,Residential,Single,15706,6,2013,225443,317081,2,San Dimas Station,A,33,85,140,4.0,50.5,yes
+8390022900,210 W BONITA AVE,Government,Government Parcel,21208,0,,0,0,2,San Dimas Station,A,821,65,100,3.0,48.7,no (public or institutional use)
+8390022907,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,14862,0,,0,0,2,San Dimas Station,A,0,85,140,4.0,47.8,yes
+8390019045,128 W COMMERCIAL ST,Residential,Single,19677,7,2017,437537,267048,2,San Dimas Station,A,459,65,100,3.0,45.2,yes
+8387009901,122 N SAN DIMAS AVE,Government,Government Parcel,19672,0,,0,0,2,San Dimas Station,A,696,65,100,3.0,45.2,no (public or institutional use)
+8390018200,121 E COMMERCIAL ST,Residential,Single,12931,6,2013,254871,234388,2,San Dimas Station,A,34,85,140,4.0,41.6,yes
+8390018070,380 S SAN DIMAS AVE,Commercial,Store Combination,18050,0,2009,1917600,1943100,2,San Dimas Station,A,448,65,100,3.0,41.4,yes
+8387009042,133 E BONITA AVE,Commercial,Store Combination,17468,0,1999,223862,1440105,2,San Dimas Station,A,541,65,100,3.0,40.1,yes
+8382027052,114 CITRUS RANCH RD,Residential,Single,17380,5,1999,260793,409746,2,San Dimas Station,A,1211,65,100,3.0,39.9,yes
+8390018235,181 E COMMERCIAL STREET,Residential,Single,17258,9,2013,282580,242692,2,San Dimas Station,A,237,65,100,3.0,39.6,yes
+8387009900,,Commercial,Parking Lots (Commercial Use Properties),16793,0,,0,0,2,San Dimas Station,A,711,65,100,3.0,38.6,yes
+8382027081,104 CITRUS RANCH RD,Residential,Single,16461,5,2000,346400,343600,2,San Dimas Station,A,916,65,100,3.0,37.8,yes
+8390018245,199 E COMMERCIAL ST,Residential,Single,16256,3,2013,243819,245070,2,San Dimas Station,A,329,65,100,3.0,37.3,yes
+8387009025,165 E BONITA AVE,Commercial,Banks Savings & Loan,16209,0,1964,643615,1279360,2,San Dimas Station,A,626,65,100,3.0,37.2,yes
+8390010015,301 W BONITA AVE,Commercial,Stores,15538,1,1988,400899,356356,2,San Dimas Station,A,1271,65,100,3.0,35.7,yes
+8390027001,150 E COMMERCIAL ST,Residential,Single,15559,7,2013,225690,292332,2,San Dimas Station,A,274,65,100,3.0,35.7,yes
+8390021921,,Commercial,Commercial,10793,0,,0,0,2,San Dimas Station,A,158,85,140,4.0,34.7,yes
+8387011902,,Commercial,Parking Lots (Commercial Use Properties),14482,0,,0,0,2,San Dimas Station,A,915,65,100,3.0,33.2,yes
+8387014055,201 W BONITA AVE,Commercial,Stores,14071,12,1997,142322,611175,2,San Dimas Station,A,929,65,100,3.0,32.3,yes
+8387017044,150 N SAN DIMAS AVE,Commercial,Office Buildings,14056,0,1989,753629,301445,2,San Dimas Station,A,885,65,100,3.0,32.3,yes
+8387015029,201 N SAN DIMAS AVE,Residential,Three Units (Any Combination),14005,3,1908,435061,446663,2,San Dimas Station,A,1252,65,100,3.0,32.2,yes
+8387017024,142 E 2ND ST,Residential,Single,13975,1,1912,144454,356519,2,San Dimas Station,A,1113,65,100,3.0,32.1,yes
+8387016044,170 N MONTE VISTA AVE,Residential,Four Units (Any Combination),13906,4,1898,131094,418561,2,San Dimas Station,A,1215,65,100,3.0,31.9,yes
+8390021041,225 S MONTE VISTA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13626,0,1963,429053,140970,2,San Dimas Station,A,765,65,100,3.0,31.3,yes
+8390022901,,Government,Government Parcel,13320,0,,0,0,2,San Dimas Station,A,509,65,100,3.0,30.6,no (public or institutional use)
+8382027057,115 CITRUS RANCH RD,Residential,Single,13285,4,1999,356528,267861,2,San Dimas Station,A,1209,65,100,3.0,30.5,yes
+8390017030,168 E BONITA AVE,Commercial,"Shopping Centers (Neighborhood, community)",13302,2,1960,192200,160515,2,San Dimas Station,A,450,65,100,3.0,30.5,yes
+8390023019,118 W BONITA AVE,Commercial,Store Combination,13295,1,1985,1342636,2161872,2,San Dimas Station,A,412,65,100,3.0,30.5,yes
+8387006902,,Commercial,Parking Lots (Commercial Use Properties),13180,0,,0,0,2,San Dimas Station,A,1176,65,100,3.0,30.3,yes
+8387014060,237 W BONITA AVE,Commercial,Office Buildings,13107,0,1980,1059100,614954,2,San Dimas Station,A,1278,65,100,3.0,30.1,yes
+8382027076,150 CITRUS RANCH RD,Residential,Single,12452,4,1999,354960,241240,2,San Dimas Station,A,1260,65,100,3.0,28.6,yes
+8390018094,284 S SAN DIMAS AVE,Commercial,Office Buildings,8531,2,2010,125573,472117,2,San Dimas Station,A,13,85,140,4.0,27.4,yes
+8390023011,154 W BONITA AVE,Commercial,Store Combination,11919,14,1912,1836000,836400,2,San Dimas Station,A,647,65,100,3.0,27.4,yes
+8382004055,170 ARROW HWY,Commercial,Office Buildings,11877,0,2006,1059100,1942883,2,San Dimas Station,A,1232,65,100,3.0,27.3,yes
+8387016029,159 N SAN DIMAS AVE,Residential,Single,11879,1,1903,546624,221376,2,San Dimas Station,A,994,65,100,3.0,27.3,yes
+8387009038,101 E BONITA AVE,Commercial,Stores,11506,0,1981,219037,378358,2,San Dimas Station,A,525,65,100,3.0,26.4,yes
+8390021073,150 S MONTE VISTA AVE,Commercial,Professional Buildings,11123,0,1995,470603,416578,2,San Dimas Station,A,518,65,100,3.0,25.5,yes
+8387013005,139 E 2ND ST,Residential,Single,10688,1,1906,230679,232841,2,San Dimas Station,A,1288,65,100,3.0,24.5,yes
+8387013003,147 E 2ND ST,Residential,Single,10545,1,1905,682695,227563,2,San Dimas Station,A,1307,65,100,3.0,24.2,yes
+8387017040,112 E 2ND ST,Institutional,Churches,10563,0,1928,589925,557452,2,San Dimas Station,A,1086,65,100,3.0,24.2,no (public or institutional use)
+8382004044,438 S SAN DIMAS AVE,Industrial,"Warehousing, Distribution, Storage",9844,0,2006,720899,956869,2,San Dimas Station,A,1192,65,100,3.0,22.6,yes
+8382004061,468 S SAN DIMAS AVE,Industrial,"Warehousing, Distribution, Storage",9455,0,2006,642287,1369021,2,San Dimas Station,A,1200,65,100,3.0,21.7,yes
+8387016046,167 N SAN DIMAS AVE,Residential,Single,9088,1,1905,159896,143741,2,San Dimas Station,A,1078,65,100,3.0,20.9,yes
+8382004046,450 SAN DIMAS AVE,Industrial,"Warehousing, Distribution, Storage",8874,0,2006,819943,998964,2,San Dimas Station,A,1191,65,100,3.0,20.4,yes
+8390021002,209 W RAILWAY ST,Commercial,Office Buildings,8860,0,1984,410405,387202,2,San Dimas Station,A,870,65,100,3.0,20.3,yes
+8382004047,456 SAN DIMAS AVE,Industrial,"Warehousing, Distribution, Storage",8534,0,2006,707883,1060464,2,San Dimas Station,A,1289,65,100,3.0,19.6,yes
+8390021007,231 W RAILWAY ST,Residential,Single,8553,1,1914,362238,78481,2,San Dimas Station,A,1168,65,100,3.0,19.6,yes
+8387009024,144 E 1ST ST,Commercial,Stores,8309,0,1898,127901,16598,2,San Dimas Station,A,783,65,100,3.0,19.1,yes
+8387014051,229 W BONITA AVE,Commercial,Commercial,8326,0,,199361,0,2,San Dimas Station,A,1188,65,100,3.0,19.1,yes
+8387011028,135 W BONITA AVE,Commercial,Banks Savings & Loan,8278,0,1955,930732,1455761,2,San Dimas Station,A,650,65,100,3.0,19.0,yes
+8390019044,118 NUBIA ST,Residential,Single,8180,1,2015,121098,231833,2,San Dimas Station,A,661,65,100,3.0,18.8,yes
+8390023001,100 W BONITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",8084,0,1922,89220,58860,2,San Dimas Station,A,342,65,100,3.0,18.6,yes
+8390023014,142 W BONITA AVE,Commercial,Store Combination,7978,0,1980,819234,1342636,2,San Dimas Station,A,498,65,100,3.0,18.3,yes
+8387013010,131 E 2ND ST,Residential,Single,7852,1,1903,167264,144683,2,San Dimas Station,A,1269,65,100,3.0,18.0,yes
+8390021006,227 W RAILWAY ST,Residential,Single,7838,1,2006,587623,232309,2,San Dimas Station,A,1118,65,100,3.0,18.0,yes
+8390021056,244 W RAILWAY ST,Residential,Single,7743,1,1910,272996,168624,2,San Dimas Station,A,1259,65,100,3.0,17.8,yes
+8390020029,314 ELEVA AVE,Residential,Single,7523,1,1960,12722,66147,2,San Dimas Station,A,845,65,100,3.0,17.3,yes
+8387011044,121 N EXCHANGE PL,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,7399,0,,1455,258114,2,San Dimas Station,A,838,65,100,3.0,17.0,yes
+8390021919,,Commercial,Commercial,5301,0,,0,0,2,San Dimas Station,A,123,85,140,4.0,17.0,yes
+8390020027,315 ELEVA AVE,Residential,Single,7289,1,1960,182301,59042,2,San Dimas Station,A,1005,65,100,3.0,16.7,yes
+8390020038,314 SILTON AVE,Residential,Single,7262,1,1960,166914,78852,2,San Dimas Station,A,636,65,100,3.0,16.7,yes
+8387016001,155 N MONTE VISTA AVE,Institutional,Churches,7262,0,1919,365581,295947,2,San Dimas Station,A,1174,65,100,3.0,16.7,no (public or institutional use)
+8390020036,315 SILTON AVE,Residential,Single,7242,1,1960,398461,105044,2,San Dimas Station,A,789,65,100,3.0,16.6,yes
+8387013007,135 E 2ND ST,Residential,Single,7131,1,1903,627185,235564,2,San Dimas Station,A,1278,65,100,3.0,16.4,yes
+8387013013,123 E 2ND ST,Residential,Single,7131,1,1903,305121,171668,2,San Dimas Station,A,1259,65,100,3.0,16.4,yes
+8387013015,119 E 2ND ST,Residential,Single,7126,1,1952,261354,71598,2,San Dimas Station,A,1254,65,100,3.0,16.4,yes
+8387015033,117 W 2ND ST,Residential,Single,7125,1,1911,42101,116903,2,San Dimas Station,A,1284,65,100,3.0,16.4,yes
+8387015035,121 W 2ND ST,Residential,Single,7125,1,1894,171314,82220,2,San Dimas Station,A,1298,65,100,3.0,16.4,yes
+8387016031,151 N SAN DIMAS AVE,Commercial,Commercial,7157,0,,102484,0,2,San Dimas Station,A,894,65,100,3.0,16.4,yes
+8387016034,121 W 1ST ST,Residential,Single,7137,1,1908,59042,91240,2,San Dimas Station,A,959,65,100,3.0,16.4,yes
+8387016036,125 W 1ST ST,Residential,Single,7138,1,1910,10968,114836,2,San Dimas Station,A,979,65,100,3.0,16.4,yes
+8387016038,129 W 1ST ST,Residential,Single,7138,1,1998,370213,371438,2,San Dimas Station,A,1000,65,100,3.0,16.4,yes
+8387016040,133 W 1ST ST,Residential,Single,7138,1,1946,375759,93936,2,San Dimas Station,A,1024,65,100,3.0,16.4,yes
+8387016042,137 W 1ST ST,Residential,Single,7138,1,1901,459163,120572,2,San Dimas Station,A,1049,65,100,3.0,16.4,yes
+8387016043,141 W 1ST ST,Residential,Single,7139,1,1910,643100,139900,2,San Dimas Station,A,1076,65,100,3.0,16.4,yes
+8387017023,143 E 1ST ST,Residential,Four Units (Any Combination),7131,4,1948,438470,219814,2,San Dimas Station,A,978,65,100,3.0,16.4,yes
+8387017025,141 E 1ST ST,Residential,Four Units (Any Combination),7125,4,1938,902026,212241,2,San Dimas Station,A,960,65,100,3.0,16.4,yes
+8387017027,137 E 1ST ST,Residential,Two Units,7125,2,1947,880802,127344,2,San Dimas Station,A,943,65,100,3.0,16.4,yes
+8387017029,135 E 1ST ST,Residential,Single,7125,1,1907,695299,116212,2,San Dimas Station,A,929,65,100,3.0,16.4,yes
+8387017031,131 E 1ST ST,Residential,Two Units,7125,2,1893,125405,148918,2,San Dimas Station,A,918,65,100,3.0,16.4,yes
+8387017033,127 E 1ST ST,Residential,Single,7124,1,1908,644364,183376,2,San Dimas Station,A,909,65,100,3.0,16.4,yes
+8387017037,119 E 1ST ST,Residential,Single,7125,1,1893,757701,243546,2,San Dimas Station,A,899,65,100,3.0,16.4,yes
+8387015037,125 W 2ND ST,Residential,Single,7089,1,1910,50906,83350,2,San Dimas Station,A,1313,65,100,3.0,16.3,yes
+8387016004,209 W 1ST ST,Residential,Two Units,7100,2,1989,89594,234608,2,San Dimas Station,A,1241,65,100,3.0,16.3,yes
+8387016006,213 W 1ST ST,Residential,Single,7088,1,1898,552040,244000,2,San Dimas Station,A,1276,65,100,3.0,16.3,yes
+8387016033,117 W 1ST ST,Residential,Three Units (Any Combination),7097,3,1949,86114,200966,2,San Dimas Station,A,942,65,100,3.0,16.3,yes
+8387017035,121 E 1ST ST,Residential,Two Units,7091,2,1947,424483,232403,2,San Dimas Station,A,903,65,100,3.0,16.3,yes
+8387016002,205 W 1ST ST,Residential,Two Units,7072,2,1954,552040,347784,2,San Dimas Station,A,1207,65,100,3.0,16.2,yes
+8387016008,217 W 1ST ST,Residential,Single,7069,1,1913,450768,117912,2,San Dimas Station,A,1312,65,100,3.0,16.2,yes
+8387009023,146 E 1ST ST,Residential,Single,7009,1,1948,45472,12468,2,San Dimas Station,A,798,65,100,3.0,16.1,yes
+8387013022,200 N SAN DIMAS AVE,Commercial,Parking Lots (Commercial Use Properties),7003,0,1970,341347,0,2,San Dimas Station,A,1245,65,100,3.0,16.1,yes
+8387014035,221 W BONITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",7027,0,1912,187642,198902,2,San Dimas Station,A,1099,65,100,3.0,16.1,yes
+8387014041,228 W 1ST ST,Residential,Single,7001,1,1921,149978,54944,2,San Dimas Station,A,1310,65,100,3.0,16.1,yes
+8387016026,104 W 2ND ST,Residential,Three Units (Any Combination),7004,3,1947,546624,204980,2,San Dimas Station,A,1143,65,100,3.0,16.1,yes
+8387016030,155 N SAN DIMAS AVE,Commercial,Commercial,7000,0,,102484,0,2,San Dimas Station,A,944,65,100,3.0,16.1,yes
+8387016045,145 W 1ST ST,Residential,Two Units,7031,2,1960,340333,248860,2,San Dimas Station,A,1105,65,100,3.0,16.1,yes
+8387011037,175 W BONITA AVE,Commercial,Office Buildings,6951,0,1911,298702,1002434,2,San Dimas Station,A,841,65,100,3.0,16.0,yes
+8387014029,208 W 1ST ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6961,1,1947,22081,40344,2,San Dimas Station,A,1107,65,100,3.0,16.0,yes
+8387014030,213 W BONITA AVE,Commercial,Store Combination,6971,0,1895,580291,232114,2,San Dimas Station,A,1013,65,100,3.0,16.0,yes
+8387014031,212 W 1ST ST,Residential,Single,6976,1,1894,184210,100332,2,San Dimas Station,A,1146,65,100,3.0,16.0,yes
+8387014034,216 W 1ST ST,Residential,Two Units,6975,2,1908,257484,125600,2,San Dimas Station,A,1186,65,100,3.0,16.0,yes
+8387014036,220 W 1ST ST,Residential,Single,6975,1,1908,482986,35625,2,San Dimas Station,A,1227,65,100,3.0,16.0,yes
+8387014039,224 W 1ST ST,Residential,Single,6988,1,1904,527319,157610,2,San Dimas Station,A,1268,65,100,3.0,16.0,yes
+8387016037,130 W 2ND ST,Residential,Single,6988,1,1894,401926,109082,2,San Dimas Station,A,1148,65,100,3.0,16.0,yes
+8387016039,134 W 2ND ST,Residential,Single,6988,1,1888,250571,133784,2,San Dimas Station,A,1169,65,100,3.0,16.0,yes
+8387016041,136 W 2ND ST,Residential,Two Units,6988,2,1961,12215,76921,2,San Dimas Station,A,1191,65,100,3.0,16.0,yes
+8387017026,138 E 2ND ST,Residential,Single,6988,1,1912,483460,280531,2,San Dimas Station,A,1099,65,100,3.0,16.0,yes
+8387017028,134 E 2ND ST,Residential,Single,6988,1,1905,164913,270104,2,San Dimas Station,A,1087,65,100,3.0,16.0,yes
+8387017030,130 E 2ND ST,Residential,Single,6988,1,1902,148763,102606,2,San Dimas Station,A,1077,65,100,3.0,16.0,yes
+8387017032,126 E 2ND ST,Residential,Single,6988,1,1908,588841,147209,2,San Dimas Station,A,1070,65,100,3.0,16.0,yes
+8387017034,122 E 2ND ST,Residential,Single,6988,1,1901,47770,84601,2,San Dimas Station,A,1065,65,100,3.0,16.0,yes
+8387017036,118 E 2ND ST,Residential,Two Units,6988,2,1901,41413,164386,2,San Dimas Station,A,1061,65,100,3.0,16.0,yes
+8387017042,162 N SAN DIMAS AVE,Residential,Single,6988,1,1905,467687,145074,2,San Dimas Station,A,1036,65,100,3.0,16.0,yes
+8387017043,158 N SAN DIMAS AVE,Residential,Single,6991,1,1908,460284,168745,2,San Dimas Station,A,986,65,100,3.0,16.0,yes
+8390021005,223 W RAILWAY ST,Residential,Single,6991,1,2005,560294,232309,2,San Dimas Station,A,1069,65,100,3.0,16.0,yes
+8390021042,210 W RAILWAY ST,Residential,Single,6951,2,1925,531134,223914,2,San Dimas Station,A,859,65,100,3.0,16.0,yes
+8390021044,212 W RAILWAY ST,Residential,Single,6963,1,1931,171932,44401,2,San Dimas Station,A,909,65,100,3.0,16.0,yes
+8390021046,214 W RAILWAY ST,Residential,Single,6964,1,1959,171178,96630,2,San Dimas Station,A,959,65,100,3.0,16.0,yes
+8390021047,220 W RAILWAY ST,Residential,Single,6962,1,1947,310088,83312,2,San Dimas Station,A,1009,65,100,3.0,16.0,yes
+8390021049,224 W RAILWAY ST,Residential,Single,6963,1,1960,408524,102129,2,San Dimas Station,A,1059,65,100,3.0,16.0,yes
+8390021050,228 W RAILWAY ST,Residential,Single,6962,1,2004,261032,184376,2,San Dimas Station,A,1109,65,100,3.0,16.0,yes
+8390021052,232 W RAILWAY ST,Residential,Single,6960,1,1907,253183,193144,2,San Dimas Station,A,1159,65,100,3.0,16.0,yes
+8390021054,236 W RAILWAY ST,Residential,Single,6970,1,1894,260072,127719,2,San Dimas Station,A,1209,65,100,3.0,16.0,yes
+8390021075,113 W COMMERCIAL ST,Residential,Single,6960,1,1910,199644,120535,2,San Dimas Station,A,262,65,100,3.0,16.0,yes
+8390019019,238 W NUBIA ST,Residential,Single,6911,1,1960,416101,174606,2,San Dimas Station,A,1313,65,100,3.0,15.9,yes
+8390021036,145 W COMMERCIAL ST,Residential,Single,6920,1,1924,236984,59239,2,San Dimas Station,A,655,65,100,3.0,15.9,yes
+8390021055,237 W COMMERCIAL ST,Residential,Single,6911,1,1935,41794,62704,2,San Dimas Station,A,1213,65,100,3.0,15.9,yes
+8390017041,,Commercial,"Shopping Centers (Neighborhood, community)",6888,0,,415377,2775,2,San Dimas Station,A,353,65,100,3.0,15.8,yes
+8390021028,129 W COMMERCIAL ST,Residential,Single,6861,1,1911,9965,20468,2,San Dimas Station,A,457,65,100,3.0,15.8,yes
+8390021077,217 W COMMERCIAL ST,Residential,Single,6863,1,2024,624240,352695,2,San Dimas Station,A,963,65,100,3.0,15.8,yes
+8390021078,221 W COMMERCIAL ST,Residential,Single,6897,1,2023,664295,324084,2,San Dimas Station,A,1013,65,100,3.0,15.8,yes
+8390021079,225 W COMMERCIAL ST,Residential,Single,6875,1,2023,635684,320443,2,San Dimas Station,A,1063,65,100,3.0,15.8,yes
+8390021080,229 W COMMERCIAL ST,Residential,Single,6882,1,2023,637453,319714,2,San Dimas Station,A,1113,65,100,3.0,15.8,yes
+8390021081,233 W COMMERCIAL ST,Residential,Single,6888,1,2023,650250,322524,2,San Dimas Station,A,1163,65,100,3.0,15.8,yes
+8390021024,123 W COMMERCIAL ST,Residential,Single,6854,1,1961,127930,86107,2,San Dimas Station,A,360,65,100,3.0,15.7,yes
+8390021026,125 W COMMERCIAL ST,Residential,Single,6858,1,2006,62149,210403,2,San Dimas Station,A,408,65,100,3.0,15.7,yes
+8390021030,133 W COMMERCIAL ST,Residential,Single,6858,1,1980,120630,136051,2,San Dimas Station,A,506,65,100,3.0,15.7,yes
+8390021032,137 W COMMERCIAL ST,Residential,Single,6858,1,1929,496393,124096,2,San Dimas Station,A,556,65,100,3.0,15.7,yes
+8390021034,141 W COMMERCIAL ST,Residential,Single,6854,1,1922,42089,147056,2,San Dimas Station,A,605,65,100,3.0,15.7,yes
+8390021043,211 W COMMERCIAL ST,Residential,Single,6851,1,1955,237767,240518,2,San Dimas Station,A,864,65,100,3.0,15.7,yes
+8390021045,215 W COMMERCIAL ST,Residential,Single,6821,1,1955,450768,129401,2,San Dimas Station,A,914,65,100,3.0,15.7,yes
+8382004054,168 E ARROW HWY,Commercial,Office Buildings,6716,0,2006,2002498,1407161,2,San Dimas Station,A,1048,65,100,3.0,15.4,yes
+8382004057,180 ARROW HWY,Commercial,Office Buildings,6716,0,2006,3433010,3061297,2,San Dimas Station,A,1097,65,100,3.0,15.4,yes
+8382004053,160 E ARROW HWY,Commercial,Office Buildings,6658,0,2006,677818,2483619,2,San Dimas Station,A,1027,65,100,3.0,15.3,yes
+8382004058,188 ARROW HWY,Commercial,Office Buildings,6658,0,2006,819943,2740846,2,San Dimas Station,A,1126,65,100,3.0,15.3,yes
+8390021072,117 W COMMERCIAL ST,Residential,Single,6651,1,1912,217293,111781,2,San Dimas Station,A,313,65,100,3.0,15.3,yes
+8387013011,125 E 2ND ST,Residential,Single,6424,1,1956,394047,197019,2,San Dimas Station,A,1263,65,100,3.0,14.7,yes
+8390021004,221 W RAILWAY ST,Residential,Single,6393,1,2006,546624,232309,2,San Dimas Station,A,1019,65,100,3.0,14.7,yes
+8390021008,235 W RAILWAY ST,Residential,Single,6393,1,1911,85284,56852,2,San Dimas Station,A,1217,65,100,3.0,14.7,yes
+8390018088,364 S SAN DIMAS AVE,Commercial,Office Buildings,6379,1,2010,128110,281851,2,San Dimas Station,A,300,65,100,3.0,14.6,yes
+8390021061,216 S CATARACT AVE,Residential,Single,6342,1,1909,68310,138616,2,San Dimas Station,A,1263,65,100,3.0,14.6,yes
+8387009027,,Commercial,Parking Lots (Commercial Use Properties),6277,0,,248246,0,2,San Dimas Station,A,605,65,100,3.0,14.4,yes
+8387011027,131 W BONITA AVE,Commercial,Stores,6236,0,1955,676260,364140,2,San Dimas Station,A,625,65,100,3.0,14.3,yes
+8390019040,304 SHIRLMAR AVE,Residential,Single,6131,1,2015,622397,324729,2,San Dimas Station,A,394,65,100,3.0,14.1,yes
+8390021915,112 N CATARACT AVE,Government,Government Parcel,6085,0,,0,0,2,San Dimas Station,A,1259,65,100,3.0,14.0,no (public or institutional use)
+8390021001,,Commercial,Commercial,6039,0,,290034,0,2,San Dimas Station,A,772,65,100,3.0,13.9,yes
+8387016032,113 W 1ST ST,Residential,Single,5985,1,1989,415486,262289,2,San Dimas Station,A,929,65,100,3.0,13.7,yes
+8390023903,,Government,Government Parcel,5956,0,,0,0,2,San Dimas Station,A,211,65,100,3.0,13.7,no (public or institutional use)
+8387015031,113 W 2ND ST,Residential,Four Units (Any Combination),5807,4,1917,568911,102065,2,San Dimas Station,A,1275,65,100,3.0,13.3,yes
+8390021010,245 W RAILWAY ST,Residential,Single,5815,1,1951,74170,175802,2,San Dimas Station,A,1307,65,100,3.0,13.3,yes
+8390020028,312 ELEVA AVE,Residential,Single,5760,1,1960,203100,129745,2,San Dimas Station,A,903,65,100,3.0,13.2,yes
+8390020037,312 SILTON AVE,Residential,Single,5675,1,1960,259244,224152,2,San Dimas Station,A,689,65,100,3.0,13.0,yes
+8390021003,217 W RAILWAY ST,Residential,Single,5676,1,2006,406202,278537,2,San Dimas Station,A,968,65,100,3.0,13.0,yes
+8387014052,233 W BONITA AVE,Commercial,Stores,5610,0,1908,172253,57404,2,San Dimas Station,A,1242,65,100,3.0,12.9,yes
+8390020018,222 W COMMERCIAL ST,Residential,Single,5627,1,1989,414790,252540,2,San Dimas Station,A,1070,65,100,3.0,12.9,yes
+8390019011,303 S DRIFTON AVE,Residential,Single,5531,1,1960,165563,60144,2,San Dimas Station,A,1190,65,100,3.0,12.7,yes
+8390019010,240 W COMMERCIAL ST,Residential,Single,5470,1,1960,12722,39225,2,San Dimas Station,A,1265,65,100,3.0,12.6,yes
+8390020031,322 ELEVA AVE,Residential,Single,5449,1,1960,17261,46353,2,San Dimas Station,A,918,65,100,3.0,12.5,yes
+8390020006,303 S SHIRLMAR AVE,Residential,Single,5432,1,1960,309982,77490,2,San Dimas Station,A,504,65,100,3.0,12.5,yes
+8390020026,317 ELEVA AVE,Residential,Single,5398,1,1960,544293,147613,2,San Dimas Station,A,1034,65,100,3.0,12.4,yes
+8390020023,233 W NUBIA ST,Residential,Single,5361,1,1960,229726,80507,2,San Dimas Station,A,1153,65,100,3.0,12.3,yes
+8390020034,321 SILTON AVE,Residential,Single,5351,1,1960,584725,110365,2,San Dimas Station,A,843,65,100,3.0,12.3,yes
+8387013017,115 E 2ND ST,Residential,Two Units,5344,2,1911,361628,245174,2,San Dimas Station,A,1249,65,100,3.0,12.3,yes
+8387014033,217 W BONITA AVE,Commercial,"Restaurants, Cocktail Lounges",5377,0,1947,319160,252243,2,San Dimas Station,A,1056,65,100,3.0,12.3,yes
+8390019041,310 SHIRLMAR AVE,Residential,Single,5341,1,2015,686500,283500,2,San Dimas Station,A,458,65,100,3.0,12.3,yes
+8382004043,430 S SAN DIMAS AVE,Commercial,Office Buildings,5325,0,2006,888273,1408941,2,San Dimas Station,A,1042,65,100,3.0,12.2,yes
+8390019017,327 S DRIFTON AVE,Residential,Single,5324,1,1960,309714,198100,2,San Dimas Station,A,1310,65,100,3.0,12.2,yes
+8390019042,316 SHIRLMAR AVE,Residential,Single,5328,1,2015,482986,277714,2,San Dimas Station,A,517,65,100,3.0,12.2,yes
+8390020041,135 W NUBIA ST,Residential,Single,5310,1,1960,237983,94386,2,San Dimas Station,A,768,65,100,3.0,12.2,yes
+8390020017,218 W COMMERCIAL ST,Residential,Single,5326,1,1960,152059,96182,2,San Dimas Station,A,1018,65,100,3.0,12.2,yes
+8390023009,142 W BONITA AVE,Industrial,Heavy Manufacturing,5313,0,1898,355438,355438,2,San Dimas Station,A,556,65,100,3.0,12.2,yes
+8390020039,318 SILTON AVE,Residential,Single,5279,1,1960,540472,244820,2,San Dimas Station,A,675,65,100,3.0,12.1,yes
+8390020040,322 SILTON AVE,Residential,Single,5271,1,1960,198702,140419,2,San Dimas Station,A,729,65,100,3.0,12.1,yes
+8387011901,,Commercial,Parking Lots (Commercial Use Properties),5284,0,,0,0,2,San Dimas Station,A,902,65,100,3.0,12.1,yes
+8390019043,322 SHIRLMAR AVE,Residential,Single,5238,1,2015,696152,194306,2,San Dimas Station,A,580,65,100,3.0,12.0,yes
+8390020020,312 S DRIFTON AVE,Residential,Single,5242,1,1960,426796,193314,2,San Dimas Station,A,1084,65,100,3.0,12.0,yes
+8390020030,318 ELEVA AVE,Residential,Single,5219,1,1960,150470,84230,2,San Dimas Station,A,876,65,100,3.0,12.0,yes
+8387017038,114 E 2ND ST,Residential,Single,5241,0,,292256,0,2,San Dimas Station,A,1056,65,100,3.0,12.0,yes
+8387017039,115 E 1ST ST,Residential,Single,5241,1,1940,342347,251570,2,San Dimas Station,A,895,65,100,3.0,12.0,yes
+8390023002,106 W BONITA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",5208,0,1912,390650,378813,2,San Dimas Station,A,371,65,100,3.0,12.0,yes
+8390020001,127 W NUBIA ST,Residential,Single,5163,1,1960,127912,73543,2,San Dimas Station,A,705,65,100,3.0,11.9,yes
+8390020007,132 W COMMERCIAL ST,Residential,Single,5167,1,1960,63503,130768,2,San Dimas Station,A,552,65,100,3.0,11.9,yes
+8390019021,232 W NUBIA ST,Residential,Single,5153,1,1960,530785,178299,2,San Dimas Station,A,1229,65,100,3.0,11.8,yes
+8390020002,323 S SHIRLMAR AVE,Residential,Single,5137,1,1960,153695,102657,2,San Dimas Station,A,664,65,100,3.0,11.8,yes
+8390020032,213 W NUBIA ST,Residential,Single,5132,1,1960,432797,108198,2,San Dimas Station,A,951,65,100,3.0,11.8,yes
+8390020033,205 W NUBIA ST,Residential,Single,5139,1,1960,213772,109018,2,San Dimas Station,A,872,65,100,3.0,11.8,yes
+8390020035,317 SILTON AVE,Residential,Single,5124,1,1960,43002,77185,2,San Dimas Station,A,825,65,100,3.0,11.8,yes
+8387009040,136 E 1ST ST,Residential,Single,5122,1,1939,541112,187167,2,San Dimas Station,A,775,65,100,3.0,11.8,yes
+8390020005,311 S SHIRLMAR AVE,Residential,Single,5121,1,1960,513769,180523,2,San Dimas Station,A,551,65,100,3.0,11.8,yes
+8390020024,225 W NUBIA ST,Residential,Single,5115,1,1960,12722,66560,2,San Dimas Station,A,1069,65,100,3.0,11.7,yes
+8390020025,321 ELEVA AVE,Residential,Single,5083,1,1960,129959,124965,2,San Dimas Station,A,1048,65,100,3.0,11.7,yes
+8390019008,310 S CATARACT AVE,Residential,Single,5086,1,1960,299751,106146,2,San Dimas Station,A,1308,65,100,3.0,11.7,yes
+8390019020,234 W NUBIA ST,Residential,Single,5051,1,1960,242535,65404,2,San Dimas Station,A,1278,65,100,3.0,11.6,yes
+8390020004,315 S SHIRLMAR AVE,Residential,Single,5055,1,1960,418428,194989,2,San Dimas Station,A,588,65,100,3.0,11.6,yes
+8390020021,316 S DRIFTON AVE,Residential,Single,5049,1,1960,12722,39225,2,San Dimas Station,A,1105,65,100,3.0,11.6,yes
+8390020022,324 S DRIFTON AVE,Residential,Single,5036,1,1960,398699,156493,2,San Dimas Station,A,1129,65,100,3.0,11.6,yes
+8390020008,136 W COMMERCIAL ST,Residential,Single,5045,1,1960,599894,123183,2,San Dimas Station,A,599,65,100,3.0,11.6,yes
+8390020010,144 W COMMERCIAL ST,Residential,Single,5051,1,1960,572220,143887,2,San Dimas Station,A,689,65,100,3.0,11.6,yes
+8390020011,148 W COMMERCIAL ST,Residential,Single,5035,1,1960,545653,179575,2,San Dimas Station,A,735,65,100,3.0,11.6,yes
+8390020012,152 W COMMERCIAL ST,Residential,Single,5041,1,1960,159528,78680,2,San Dimas Station,A,781,65,100,3.0,11.6,yes
+8390020013,202 W COMMERCIAL ST,Residential,Single,5047,1,1960,334781,89474,2,San Dimas Station,A,828,65,100,3.0,11.6,yes
+8390020014,206 W COMMERCIAL ST,Residential,Single,5051,1,1960,251866,101176,2,San Dimas Station,A,875,65,100,3.0,11.6,yes
+8390020015,210 W COMMERCIAL ST,Residential,Single,5044,1,1960,456498,121956,2,San Dimas Station,A,922,65,100,3.0,11.6,yes
+8390020016,214 W COMMERCIAL ST,Residential,Single,5049,1,1960,12722,36472,2,San Dimas Station,A,970,65,100,3.0,11.6,yes
+8390020019,308 S DRIFTON AVE,Residential,Single,5057,1,1960,12722,59875,2,San Dimas Station,A,1068,65,100,3.0,11.6,yes
+8390021057,208 S CATARACT AVE,Residential,Two Units,5041,2,,47824,81319,2,San Dimas Station,A,1259,65,100,3.0,11.6,yes
+8390021916,108 N CATARACT AVE,Government,Government Parcel,5065,0,,0,0,2,San Dimas Station,A,1246,65,100,3.0,11.6,no (public or institutional use)
+8390018066,215 E ARROW HIGHWAY,Industrial,Industrial,5000,0,,135278,1354,2,San Dimas Station,A,939,65,100,3.0,11.5,yes
+8390019016,323 S DRIFTON AVE,Residential,Single,4995,1,1960,12722,36976,2,San Dimas Station,A,1282,65,100,3.0,11.5,yes
+8390020009,140 W COMMERCIAL ST,Residential,Single,5019,1,1960,624968,208080,2,San Dimas Station,A,644,65,100,3.0,11.5,yes
+8390019031,136 W NUBIA ST,Residential,Single,4948,1,1960,19523,62883,2,San Dimas Station,A,858,65,100,3.0,11.4,yes
+8390019013,311 S DRIFTON AVE,Residential,Single,4955,1,1960,295960,211992,2,San Dimas Station,A,1222,65,100,3.0,11.4,yes
+8390019015,319 S DRIFTON AVE,Residential,Single,4917,1,1960,317622,97941,2,San Dimas Station,A,1260,65,100,3.0,11.3,yes
+8390019033,126 W NUBIA ST,Residential,Single,4913,1,1960,340383,144892,2,San Dimas Station,A,801,65,100,3.0,11.3,yes
+8390019012,307 S DRIFTON AVE,Residential,Single,4902,1,1960,41420,71774,2,San Dimas Station,A,1206,65,100,3.0,11.3,yes
+8390021009,239 W RAILWAY ST,Residential,Single,4930,1,1911,156013,23385,2,San Dimas Station,A,1263,65,100,3.0,11.3,yes
+8390019014,315 S DRIFTON AVE,Residential,Single,4887,1,1960,358010,125573,2,San Dimas Station,A,1240,65,100,3.0,11.2,yes
+8390020003,319 S SHIRLMAR AVE,Residential,Single,4863,1,1960,206045,123097,2,San Dimas Station,A,626,65,100,3.0,11.2,yes
+8387009036,115 E BONITA AVE,Commercial,Professional Buildings,4899,0,1954,348173,266932,2,San Dimas Station,A,531,65,100,3.0,11.2,yes
+8387009906,,Commercial,Parking Lots (Commercial Use Properties),4893,0,,0,0,2,San Dimas Station,A,760,65,100,3.0,11.2,yes
+8390019028,202 W NUBIA ST,Residential,Single,4821,1,1960,389820,131043,2,San Dimas Station,A,957,65,100,3.0,11.1,yes
+8390019029,144 W NUBIA ST,Residential,Single,4836,1,1960,541216,135304,2,San Dimas Station,A,923,65,100,3.0,11.1,yes
+8390019032,132 W NUBIA ST,Residential,Single,4834,1,1960,261354,26129,2,San Dimas Station,A,829,65,100,3.0,11.1,yes
+8390019034,122 W NUBIA ST,Residential,Single,4851,1,1960,295985,108523,2,San Dimas Station,A,777,65,100,3.0,11.1,yes
+8390019022,228 W NUBIA ST,Residential,Single,4807,1,1960,584300,147931,2,San Dimas Station,A,1188,65,100,3.0,11.0,yes
+8390019023,224 W NUBIA ST,Residential,Single,4789,1,1960,11712,43682,2,San Dimas Station,A,1147,65,100,3.0,11.0,yes
+8390019024,220 W NUBIA ST,Residential,Single,4769,1,1960,216446,165230,2,San Dimas Station,A,1107,65,100,3.0,10.9,yes
+8390019025,216 W NUBIA ST,Residential,Single,4751,1,1960,339657,149359,2,San Dimas Station,A,1068,65,100,3.0,10.9,yes
+8390019026,212 W NUBIA ST,Residential,Single,4739,1,1960,11710,36976,2,San Dimas Station,A,1030,65,100,3.0,10.9,yes
+8390019027,208 W NUBIA ST,Residential,Single,4730,1,1960,101158,113116,2,San Dimas Station,A,993,65,100,3.0,10.9,yes
+8390019030,140 W NUBIA ST,Residential,Single,4747,1,1960,126972,70534,2,San Dimas Station,A,890,65,100,3.0,10.9,yes
+8387009029,145 E BONITA AVE,Commercial,Office Buildings,4715,0,1927,357000,81600,2,San Dimas Station,A,578,65,100,3.0,10.8,yes
+8390021039,204 W RAILWAY ST,Residential,Single,4713,1,1910,238265,162341,2,San Dimas Station,A,809,65,100,3.0,10.8,yes
+8390021037,202 W RAILWAY ST,Residential,Single,4642,1,1925,541944,165527,2,San Dimas Station,A,760,65,100,3.0,10.7,yes
+8387011030,155 W BONITA AVE,Commercial,Stores,4503,0,1905,401584,267721,2,San Dimas Station,A,722,65,100,3.0,10.3,yes
+8387009028,149 E BONITA AVE,Commercial,Stores,4185,0,1956,171314,232997,2,San Dimas Station,A,591,65,100,3.0,9.6,yes
+8387011040,169 W BONITA AVE,Commercial,Stores,4168,0,1926,422026,281348,2,San Dimas Station,A,818,65,100,3.0,9.6,yes
+8390017939,,Government,Government Parcel,4130,0,,0,0,2,San Dimas Station,A,383,65,100,3.0,9.5,no (public or institutional use)
+8387014901,115 N MONTE VISTA AVE,Commercial,Parking Lots (Commercial Use Properties),4090,0,1919,0,0,2,San Dimas Station,A,1031,65,100,3.0,9.4,yes
+8387011029,151 W BONITA AVE,Commercial,Office Buildings,3753,8,1908,572220,374544,2,San Dimas Station,A,711,65,100,3.0,8.6,yes
+8387009034,121 E BONITA AVE,Commercial,Office Buildings,3672,0,1935,125600,175841,2,San Dimas Station,A,538,65,100,3.0,8.4,yes
+8387011026,125 W BONITA AVE,Commercial,Stores,3663,0,1950,176820,75135,2,San Dimas Station,A,604,65,100,3.0,8.4,yes
+8390023010,150 W BONITA AVE,Commercial,Stores,3633,0,1921,269691,468896,2,San Dimas Station,A,614,65,100,3.0,8.3,yes
+8387009030,141 E BONITA AVE,Commercial,Stores,3490,0,1956,284453,142225,2,San Dimas Station,A,569,65,100,3.0,8.0,yes
+8387009033,125 E BONITA AVE,Commercial,Stores,3494,0,1964,600000,240000,2,San Dimas Station,A,539,65,100,3.0,8.0,yes
+8387009037,109 E BONITA AVE,Commercial,Stores,3494,0,1956,32474,28723,2,San Dimas Station,A,528,65,100,3.0,8.0,yes
+8387011034,161 W BONITA AVE,Commercial,Stores,3475,0,1922,676260,312120,2,San Dimas Station,A,767,65,100,3.0,8.0,yes
+8387011035,163 W BONITA AVE,Commercial,Store Combination,3476,0,1920,141448,259827,2,San Dimas Station,A,785,65,100,3.0,8.0,yes
+8387014026,119 N MONTE VISTA AVE,Residential,Single,3501,1,1910,90912,43881,2,San Dimas Station,A,1079,65,100,3.0,8.0,yes
+8387014037,225 W BONITA AVE,Commercial,Stores,3475,0,1903,79033,93197,2,San Dimas Station,A,1143,65,100,3.0,8.0,yes
+8387014038,,Commercial,Commercial,3472,0,1949,59795,844,2,San Dimas Station,A,1166,65,100,3.0,8.0,yes
+8387014061,123 N MONTE VISTA AVE,Residential,Single,3499,0,,265302,0,2,San Dimas Station,A,1104,65,100,3.0,8.0,yes
+8387017041,166 N SAN DIMAS AVE,Institutional,Churches,3500,1,1904,200249,92006,2,San Dimas Station,A,1086,65,100,3.0,8.0,no (public or institutional use)
+8387011031,157 W BONITA AVE,Commercial,Stores,3448,0,1914,74738,149501,2,San Dimas Station,A,743,65,100,3.0,7.9,yes
+8390021062,220 S CATARACT AVE,Residential,Single,3272,1,1938,112722,102434,2,San Dimas Station,A,1270,65,100,3.0,7.5,yes
+8390018907,,Government,Government Parcel,3144,0,,0,0,2,San Dimas Station,A,694,65,100,3.0,7.2,no (public or institutional use)
+8390021060,222 S CATARACT AVE,Residential,Single,3133,1,1909,499800,214200,2,San Dimas Station,A,1286,65,100,3.0,7.2,yes
+8390018044,,Industrial,Industrial,2999,0,,8126,0,2,San Dimas Station,A,568,65,100,3.0,6.9,yes
+8387011041,165 W BONITA AVE,Commercial,Stores,2780,0,1930,42643,98814,2,San Dimas Station,A,803,65,100,3.0,6.4,yes
+8387014025,117 N MONTE VISTA AVE,Residential,Single,2793,1,1908,262573,8123,2,San Dimas Station,A,1060,65,100,3.0,6.4,yes
+8390023003,116 W BONITA AVE,Commercial,Stores,2769,0,1916,295947,236756,2,San Dimas Station,A,396,65,100,3.0,6.4,yes
+8387009039,112 N SAN DIMAS AVE,Commercial,Professional Buildings,2519,0,1928,39810,39810,2,San Dimas Station,A,640,65,100,3.0,5.8,yes
+8390017043,114 E BONITA AVE,Commercial,"Shopping Centers (Neighborhood, community)",2387,0,2003,172836,919977,2,San Dimas Station,A,365,65,100,3.0,5.5,yes
+8390021040,,Residential,Single,2250,0,,63353,0,2,San Dimas Station,A,810,65,100,3.0,5.2,yes
+8390021038,209 S MONTE VISTA AVE,Residential,Single,2205,1,1890,414181,77530,2,San Dimas Station,A,761,65,100,3.0,5.1,yes
+8387009035,115 E BONITA AVE,Commercial,Professional Buildings,1922,0,1954,116056,92843,2,San Dimas Station,A,538,65,100,3.0,0.0,yes
+8387011903,,Commercial,Parking Lots (Commercial Use Properties),1850,0,,0,0,2,San Dimas Station,A,950,65,100,3.0,0.0,yes
+8387011905,,Commercial,Service Stations,107,0,,0,0,2,San Dimas Station,A,559,65,100,3.0,0.0,yes
+8387014032,219 W BONITA AVE,Commercial,Commercial,1603,0,,98648,0,2,San Dimas Station,A,1114,65,100,3.0,0.0,yes
+8390017035,,Residential,Single,712,0,,66718,0,2,San Dimas Station,A,76,85,140,4.0,0.0,yes
+8390018926,,Residential,Single,47,0,,0,0,2,San Dimas Station,A,10,85,140,4.0,0.0,yes
+8390022908,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1059,0,,0,0,2,San Dimas Station,A,5,85,140,4.0,0.0,yes

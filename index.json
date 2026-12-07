@@ -1,0 +1,505 @@
+{
+ "cities": [
+  {
+   "slug": "los-angeles",
+   "name": "Los Angeles",
+   "population": 3898747,
+   "lots": 134077,
+   "acres": 31371.4,
+   "sb79_homes": 2912924,
+   "existing": 565948,
+   "stations": 185
+  },
+  {
+   "slug": "unincorporated-la-county",
+   "name": "Unincorporated LA County",
+   "population": 1000000,
+   "lots": 20959,
+   "acres": 3884.2,
+   "sb79_homes": 342852,
+   "existing": 36720,
+   "stations": 43
+  },
+  {
+   "slug": "glendale",
+   "name": "Glendale",
+   "population": 196543,
+   "lots": 8844,
+   "acres": 2159.9,
+   "sb79_homes": 190289,
+   "existing": 41867,
+   "stations": 19
+  },
+  {
+   "slug": "pasadena",
+   "name": "Pasadena",
+   "population": 138699,
+   "lots": 5271,
+   "acres": 1670.4,
+   "sb79_homes": 145389,
+   "existing": 23828,
+   "stations": 6
+  },
+  {
+   "slug": "long-beach",
+   "name": "Long Beach",
+   "population": 466742,
+   "lots": 7496,
+   "acres": 1634.1,
+   "sb79_homes": 143220,
+   "existing": 37737,
+   "stations": 14
+  },
+  {
+   "slug": "burbank",
+   "name": "Burbank",
+   "population": 107337,
+   "lots": 5072,
+   "acres": 1377.5,
+   "sb79_homes": 121789,
+   "existing": 17975,
+   "stations": 9
+  },
+  {
+   "slug": "santa-monica",
+   "name": "Santa Monica",
+   "population": 93076,
+   "lots": 3460,
+   "acres": 980.5,
+   "sb79_homes": 87628,
+   "existing": 22444,
+   "stations": 8
+  },
+  {
+   "slug": "inglewood",
+   "name": "Inglewood",
+   "population": 107762,
+   "lots": 3243,
+   "acres": 838.7,
+   "sb79_homes": 72830,
+   "existing": 9173,
+   "stations": 6
+  },
+  {
+   "slug": "compton",
+   "name": "Compton",
+   "population": 95740,
+   "lots": 2345,
+   "acres": 835.7,
+   "sb79_homes": 72810,
+   "existing": 4181,
+   "stations": 2
+  },
+  {
+   "slug": "south-gate",
+   "name": "South Gate",
+   "population": 92726,
+   "lots": 2302,
+   "acres": 684.6,
+   "sb79_homes": 60675,
+   "existing": 3044,
+   "stations": 3
+  },
+  {
+   "slug": "torrance",
+   "name": "Torrance",
+   "population": 147067,
+   "lots": 1773,
+   "acres": 691.1,
+   "sb79_homes": 60616,
+   "existing": 2456,
+   "stations": 2
+  },
+  {
+   "slug": "west-hollywood",
+   "name": "West Hollywood",
+   "population": 35757,
+   "lots": 3523,
+   "acres": 682.0,
+   "sb79_homes": 59297,
+   "existing": 22018,
+   "stations": 4
+  },
+  {
+   "slug": "el-segundo",
+   "name": "El Segundo",
+   "population": 17272,
+   "lots": 182,
+   "acres": 573.2,
+   "sb79_homes": 58954,
+   "existing": 1309,
+   "stations": 4
+  },
+  {
+   "slug": "azusa",
+   "name": "Azusa",
+   "population": 50000,
+   "lots": 1951,
+   "acres": 688.1,
+   "sb79_homes": 58653,
+   "existing": 4520,
+   "stations": 3
+  },
+  {
+   "slug": "hawthorne",
+   "name": "Hawthorne",
+   "population": 88083,
+   "lots": 2025,
+   "acres": 675.9,
+   "sb79_homes": 58378,
+   "existing": 4673,
+   "stations": 5
+  },
+  {
+   "slug": "huntington-park",
+   "name": "Huntington Park",
+   "population": 54883,
+   "lots": 2899,
+   "acres": 633.8,
+   "sb79_homes": 54155,
+   "existing": 8672,
+   "stations": 5
+  },
+  {
+   "slug": "glendora",
+   "name": "Glendora",
+   "population": 52558,
+   "lots": 1980,
+   "acres": 552.0,
+   "sb79_homes": 48163,
+   "existing": 3481,
+   "stations": 2
+  },
+  {
+   "slug": "paramount",
+   "name": "Paramount",
+   "population": 53733,
+   "lots": 1540,
+   "acres": 488.5,
+   "sb79_homes": 42914,
+   "existing": 3031,
+   "stations": 3
+  },
+  {
+   "slug": "bellflower",
+   "name": "Bellflower",
+   "population": 79190,
+   "lots": 1894,
+   "acres": 474.6,
+   "sb79_homes": 40437,
+   "existing": 6255,
+   "stations": 3
+  },
+  {
+   "slug": "culver-city",
+   "name": "Culver City",
+   "population": 40779,
+   "lots": 1996,
+   "acres": 455.6,
+   "sb79_homes": 39034,
+   "existing": 2937,
+   "stations": 4
+  },
+  {
+   "slug": "montebello",
+   "name": "Montebello",
+   "population": 62640,
+   "lots": 1077,
+   "acres": 437.3,
+   "sb79_homes": 38237,
+   "existing": 2233,
+   "stations": 1
+  },
+  {
+   "slug": "pico-rivera",
+   "name": "Pico Rivera",
+   "population": 62088,
+   "lots": 1432,
+   "acres": 427.6,
+   "sb79_homes": 37971,
+   "existing": 1925,
+   "stations": 1
+  },
+  {
+   "slug": "redondo-beach",
+   "name": "Redondo Beach",
+   "population": 71576,
+   "lots": 230,
+   "acres": 375.0,
+   "sb79_homes": 35142,
+   "existing": 1051,
+   "stations": 2
+  },
+  {
+   "slug": "downey",
+   "name": "Downey",
+   "population": 114355,
+   "lots": 1624,
+   "acres": 384.1,
+   "sb79_homes": 32945,
+   "existing": 3301,
+   "stations": 4
+  },
+  {
+   "slug": "lynwood",
+   "name": "Lynwood",
+   "population": 67265,
+   "lots": 1882,
+   "acres": 376.7,
+   "sb79_homes": 32360,
+   "existing": 3049,
+   "stations": 2
+  },
+  {
+   "slug": "pomona",
+   "name": "Pomona",
+   "population": 151713,
+   "lots": 993,
+   "acres": 338.8,
+   "sb79_homes": 31444,
+   "existing": 1648,
+   "stations": 2
+  },
+  {
+   "slug": "whittier",
+   "name": "Whittier",
+   "population": 87306,
+   "lots": 921,
+   "acres": 347.4,
+   "sb79_homes": 30756,
+   "existing": 1632,
+   "stations": 1
+  },
+  {
+   "slug": "arcadia",
+   "name": "Arcadia",
+   "population": 56681,
+   "lots": 1191,
+   "acres": 319.6,
+   "sb79_homes": 27485,
+   "existing": 3481,
+   "stations": 2
+  },
+  {
+   "slug": "covina",
+   "name": "Covina",
+   "population": 51268,
+   "lots": 1521,
+   "acres": 321.4,
+   "sb79_homes": 27379,
+   "existing": 2320,
+   "stations": 1
+  },
+  {
+   "slug": "monrovia",
+   "name": "Monrovia",
+   "population": 37931,
+   "lots": 1037,
+   "acres": 299.6,
+   "sb79_homes": 25690,
+   "existing": 3007,
+   "stations": 2
+  },
+  {
+   "slug": "claremont",
+   "name": "Claremont",
+   "population": 37266,
+   "lots": 1009,
+   "acres": 283.9,
+   "sb79_homes": 24361,
+   "existing": 2034,
+   "stations": 1
+  },
+  {
+   "slug": "norwalk",
+   "name": "Norwalk",
+   "population": 102773,
+   "lots": 1446,
+   "acres": 257.6,
+   "sb79_homes": 22038,
+   "existing": 2121,
+   "stations": 1
+  },
+  {
+   "slug": "commerce",
+   "name": "Commerce",
+   "population": 12378,
+   "lots": 63,
+   "acres": 195.6,
+   "sb79_homes": 21268,
+   "existing": 241,
+   "stations": 2
+  },
+  {
+   "slug": "irwindale",
+   "name": "Irwindale",
+   "population": 1472,
+   "lots": 46,
+   "acres": 190.4,
+   "sb79_homes": 19919,
+   "existing": 9,
+   "stations": 2
+  },
+  {
+   "slug": "carson",
+   "name": "Carson",
+   "population": 95558,
+   "lots": 55,
+   "acres": 181.7,
+   "sb79_homes": 16079,
+   "existing": 23,
+   "stations": 1
+  },
+  {
+   "slug": "cerritos",
+   "name": "Cerritos",
+   "population": 49578,
+   "lots": 411,
+   "acres": 182.8,
+   "sb79_homes": 15131,
+   "existing": 446,
+   "stations": 1
+  },
+  {
+   "slug": "la-verne",
+   "name": "La Verne",
+   "population": 31334,
+   "lots": 318,
+   "acres": 127.5,
+   "sb79_homes": 13258,
+   "existing": 610,
+   "stations": 2
+  },
+  {
+   "slug": "monterey-park",
+   "name": "Monterey Park",
+   "population": 61096,
+   "lots": 522,
+   "acres": 157.8,
+   "sb79_homes": 13066,
+   "existing": 670,
+   "stations": 2
+  },
+  {
+   "slug": "san-dimas",
+   "name": "San Dimas",
+   "population": 34924,
+   "lots": 314,
+   "acres": 112.3,
+   "sb79_homes": 11795,
+   "existing": 540,
+   "stations": 1
+  },
+  {
+   "slug": "south-pasadena",
+   "name": "South Pasadena",
+   "population": 26943,
+   "lots": 556,
+   "acres": 111.1,
+   "sb79_homes": 11396,
+   "existing": 1283,
+   "stations": 1
+  },
+  {
+   "slug": "manhattan-beach",
+   "name": "Manhattan Beach",
+   "population": 35506,
+   "lots": 46,
+   "acres": 117.9,
+   "sb79_homes": 10108,
+   "existing": 404,
+   "stations": 1
+  },
+  {
+   "slug": "artesia",
+   "name": "Artesia",
+   "population": 16395,
+   "lots": 365,
+   "acres": 86.6,
+   "sb79_homes": 8809,
+   "existing": 661,
+   "stations": 1
+  },
+  {
+   "slug": "duarte",
+   "name": "Duarte",
+   "population": 21727,
+   "lots": 115,
+   "acres": 59.4,
+   "sb79_homes": 6477,
+   "existing": 460,
+   "stations": 1
+  },
+  {
+   "slug": "cudahy",
+   "name": "Cudahy",
+   "population": 22811,
+   "lots": 93,
+   "acres": 43.5,
+   "sb79_homes": 4348,
+   "existing": 186,
+   "stations": 2
+  },
+  {
+   "slug": "santa-fe-springs",
+   "name": "Santa Fe Springs",
+   "population": 19219,
+   "lots": 40,
+   "acres": 36.5,
+   "sb79_homes": 3977,
+   "existing": 262,
+   "stations": 1
+  },
+  {
+   "slug": "bell",
+   "name": "Bell",
+   "population": 33559,
+   "lots": 198,
+   "acres": 29.7,
+   "sb79_homes": 2958,
+   "existing": 312,
+   "stations": 1
+  },
+  {
+   "slug": "alhambra",
+   "name": "Alhambra",
+   "population": 82868,
+   "lots": 129,
+   "acres": 26.1,
+   "sb79_homes": 2107,
+   "existing": 208,
+   "stations": 1
+  },
+  {
+   "slug": "lawndale",
+   "name": "Lawndale",
+   "population": 31807,
+   "lots": 84,
+   "acres": 16.3,
+   "sb79_homes": 1631,
+   "existing": 270,
+   "stations": 2
+  },
+  {
+   "slug": "vernon",
+   "name": "Vernon",
+   "population": 222,
+   "lots": 2,
+   "acres": 1.3,
+   "sb79_homes": 128,
+   "existing": 0,
+   "stations": 1
+  },
+  {
+   "slug": "agoura-hills",
+   "name": "Agoura Hills",
+   "population": 20299,
+   "lots": 1,
+   "acres": 0.2,
+   "sb79_homes": 16,
+   "existing": 0,
+   "stations": 1
+  }
+ ],
+ "missing_population": []
+}

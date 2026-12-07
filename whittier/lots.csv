@@ -1,0 +1,939 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8170013010,12401 WASHINGTON BLVD,Institutional,Hospitals,1102422,0,1958,2723409,295403795,2,Lambert/Washington,Eastside Transit Corridor,512,65,100,3.0,2530.8,no (public or institutional use)
+8168018047,12322 WASHINGTON BLVD,Commercial,Department Stores,525451,1,1999,5630370,8951740,2,Lambert/Washington,Eastside Transit Corridor,154,85,140,4.0,1688.8,yes
+8170026016,12352 WHITTIER BLVD,Industrial,Heavy Manufacturing,552178,0,1953,34336911,110406,2,Lambert/Washington,Eastside Transit Corridor,1947,55,80,2.5,1014.1,yes
+8170027024,12462 PUTNAM ST,Commercial,Professional Buildings,384139,1,2008,5331122,33802326,2,Lambert/Washington,Eastside Transit Corridor,1272,65,100,3.0,881.9,yes
+8170027026,12471 WASHINGTON BLVD,Industrial,"Warehousing, Distribution, Storage",339925,0,1997,4927089,4299799,2,Lambert/Washington,Eastside Transit Corridor,866,65,100,3.0,780.4,yes
+8168028004,8550 CHETLE AVE,Industrial,Food Processing Plants,402845,0,1999,11500916,13261543,2,Lambert/Washington,Eastside Transit Corridor,1676,55,80,2.5,739.8,yes
+8168028003,12100 RIVERA RD,Industrial,"Warehousing, Distribution, Storage",383688,2,1959,19006749,29572803,2,Lambert/Washington,Eastside Transit Corridor,1572,55,80,2.5,704.7,yes
+8168018036,8189 BYRON RD,Industrial,"Warehousing, Distribution, Storage",239663,0,1980,706969,4696372,2,Lambert/Washington,Eastside Transit Corridor,1239,65,100,3.0,550.2,yes
+8168018037,12300 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,235233,0,1976,888439,3363920,2,Lambert/Washington,Eastside Transit Corridor,626,65,100,3.0,540.0,yes
+8170013028,12251 WASHINGTON BLVD,Institutional,Homes For Aged & Others,180583,74,1989,9199851,12406012,2,Lambert/Washington,Eastside Transit Corridor,921,65,100,3.0,414.6,no (public or institutional use)
+8168028002,12080 RIVERA RD,Industrial,"Warehousing, Distribution, Storage",210020,0,1999,6044053,4707566,2,Lambert/Washington,Eastside Transit Corridor,1574,55,80,2.5,385.7,yes
+8141018801,12460 MAR VISTA ST,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,205743,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2398,55,80,2.5,377.9,yes
+8169001010,12102 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,201011,1,1956,2690321,1600545,2,Lambert/Washington,Eastside Transit Corridor,1800,55,80,2.5,369.2,yes
+8168017032,12393 SLAUSON AVE,Industrial,"Warehousing, Distribution, Storage",192881,0,1964,4126252,815364,2,Lambert/Washington,Eastside Transit Corridor,1743,55,80,2.5,354.2,yes
+8168018042,8146 BYRON RD,Industrial,"Warehousing, Distribution, Storage",151671,0,1971,8220815,6826975,2,Lambert/Washington,Eastside Transit Corridor,658,65,100,3.0,348.2,yes
+8170013021,12385 WASHINGTON BLVD,Institutional,Hospitals,144008,0,1966,4485516,2688366,2,Lambert/Washington,Eastside Transit Corridor,511,65,100,3.0,330.6,no (public or institutional use)
+8168017031,12401 SLAUSON AVE,Industrial,"Warehousing, Distribution, Storage",178812,0,1985,1636883,4170485,2,Lambert/Washington,Eastside Transit Corridor,1743,55,80,2.5,328.4,yes
+8170030015,12560 WHITTIER BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",172559,0,2003,2350642,3191363,2,Lambert/Washington,Eastside Transit Corridor,1362,55,80,2.5,316.9,yes
+8168018024,8190 BYRON RD,Industrial,"Warehousing, Distribution, Storage",131284,0,1973,7737237,4640066,2,Lambert/Washington,Eastside Transit Corridor,894,65,100,3.0,301.4,yes
+8170027022,12455 WASHINGTON BLVD,Commercial,Professional Buildings,123713,1,1985,2047242,1888564,2,Lambert/Washington,Eastside Transit Corridor,717,65,100,3.0,284.0,yes
+8170013015,12291 WASHINGTON BLVD,Commercial,Professional Buildings,118301,0,1983,2179137,5122558,2,Lambert/Washington,Eastside Transit Corridor,1107,65,100,3.0,271.6,yes
+8170029026,12463 PUTNAM ST,Commercial,Professional Buildings,141777,0,1990,4048123,8622781,2,Lambert/Washington,Eastside Transit Corridor,1509,55,80,2.5,260.4,yes
+8168017018,12409 SLAUSON AVE,Industrial,"Warehousing, Distribution, Storage",113118,0,1985,999032,2982524,2,Lambert/Washington,Eastside Transit Corridor,2179,55,80,2.5,207.7,yes
+8168018013,12140 RIVERA RD,Industrial,Heavy Manufacturing,89107,0,1962,1870110,1219605,2,Lambert/Washington,Eastside Transit Corridor,1244,65,100,3.0,204.6,yes
+8169001007,12140 WASHINGTON BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,111071,0,1976,610348,1922304,2,Lambert/Washington,Eastside Transit Corridor,1396,55,80,2.5,204.0,yes
+8165010905,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,103116,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2049,55,80,2.5,189.4,yes
+8165008019,8016 SANTA FE SPRINGS RD,Residential,Five or more apartments,97913,60,2022,7949380,22650548,2,Lambert/Washington,Eastside Transit Corridor,1778,55,80,2.5,179.8,yes
+8168018025,8174 BYRON RD,Industrial,"Warehousing, Distribution, Storage",77399,0,1969,1279256,1535110,2,Lambert/Washington,Eastside Transit Corridor,833,65,100,3.0,177.7,yes
+8170013022,12393 WASHINGTON BLVD,Commercial,Professional Buildings,77214,0,2000,2803598,5907545,2,Lambert/Washington,Eastside Transit Corridor,511,65,100,3.0,177.3,yes
+8165005907,,Government,Government Parcel,94553,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,1747,55,80,2.5,173.7,no (public or institutional use)
+8170027006,12468 PUTNAM ST,Industrial,Parking Lots (Industrial Use Properties),75278,0,,3506033,289789,2,Lambert/Washington,Eastside Transit Corridor,1134,65,100,3.0,172.8,yes
+8170027017,12438 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,91526,1,1988,1567718,3111940,2,Lambert/Washington,Eastside Transit Corridor,1661,55,80,2.5,168.1,yes
+8168018812,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,71023,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,450,65,100,3.0,163.0,yes
+8168018034,8155 BYRON RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,66079,0,1974,3458108,2677243,2,Lambert/Washington,Eastside Transit Corridor,1223,65,100,3.0,151.7,yes
+8168017034,12345 SLAUSON AVE,Industrial,"Warehousing, Distribution, Storage",78886,1,1972,1358828,1678321,2,Lambert/Washington,Eastside Transit Corridor,2150,55,80,2.5,144.9,yes
+8165016901,,Government,Government Parcel,78834,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2053,55,80,2.5,144.8,no (public or institutional use)
+8168018041,8116 BYRON RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,58667,0,1973,1329565,1034106,2,Lambert/Washington,Eastside Transit Corridor,979,65,100,3.0,134.7,yes
+8170027018,12436 PUTNAM ST,Industrial,Heavy Manufacturing,71365,1,1954,1567718,1552041,2,Lambert/Washington,Eastside Transit Corridor,1750,55,80,2.5,131.1,yes
+8168018045,12440 LAMBERT RD,Industrial,"Warehousing, Distribution, Storage",40673,0,1957,725107,362548,2,Lambert/Washington,Eastside Transit Corridor,0,85,140,4.0,130.7,yes
+8168018035,8167 BYRON RD,Industrial,"Warehousing, Distribution, Storage",55615,0,1981,754430,1826172,2,Lambert/Washington,Eastside Transit Corridor,1229,65,100,3.0,127.7,yes
+8168018044,12456 LAMBERT RD,Industrial,"Warehousing, Distribution, Storage",39623,0,1957,725107,362548,2,Lambert/Washington,Eastside Transit Corridor,83,85,140,4.0,127.3,yes
+8168018046,12426 LAMBERT RD,Industrial,"Warehousing, Distribution, Storage",39054,0,1957,513979,428317,2,Lambert/Washington,Eastside Transit Corridor,57,85,140,4.0,125.5,yes
+8168017001,8933 SANTA FE SPRINGS RD,Residential,Mobile Home Parks,62873,32,,768483,153686,2,Lambert/Washington,Eastside Transit Corridor,2250,55,80,2.5,115.5,yes
+8170034011,12402 WASHINGTON BLVD,Commercial,Parking Lots (Commercial Use Properties),50241,0,1978,229546,85449,2,Lambert/Washington,Eastside Transit Corridor,333,65,100,3.0,115.3,yes
+8170028001,12450 WHITTIER BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,61791,0,1955,2405473,2367593,2,Lambert/Washington,Eastside Transit Corridor,1951,55,80,2.5,113.5,yes
+8168018043,12468 LAMBERT RD,Industrial,"Warehousing, Distribution, Storage",49395,0,1959,1034106,590911,2,Lambert/Washington,Eastside Transit Corridor,214,65,100,3.0,113.4,yes
+8170013017,,Commercial,Commercial,48924,0,,567551,0,2,Lambert/Washington,Eastside Transit Corridor,1241,65,100,3.0,112.3,yes
+8165005017,8218 SANTA FE SPRINGS RD,Residential,Five or more apartments,48227,13,1983,475485,838258,2,Lambert/Washington,Eastside Transit Corridor,1312,65,100,3.0,110.7,yes
+8168017002,8949 SANTA FE SPRINGS RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,57888,0,1954,189426,261999,2,Lambert/Washington,Eastside Transit Corridor,2179,55,80,2.5,106.3,yes
+8168022025,8748 NOGAL AVE,Residential,Single,43850,1,1945,310223,206809,2,Lambert/Washington,Eastside Transit Corridor,1245,65,100,3.0,100.7,yes
+8168018029,8145 BYRON RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,43607,0,1974,6250000,500000,2,Lambert/Washington,Eastside Transit Corridor,1226,65,100,3.0,100.1,yes
+8170033001,12456 WASHINGTON BLVD,Commercial,Professional Buildings,42055,0,1957,1604336,1718120,2,Lambert/Washington,Eastside Transit Corridor,531,65,100,3.0,96.5,yes
+8170027025,,Commercial,Commercial,40528,0,,676264,0,2,Lambert/Washington,Eastside Transit Corridor,683,65,100,3.0,93.0,yes
+8168022027,8830 NOGAL AVE,Residential,Single,49360,1,1948,81245,47229,2,Lambert/Washington,Eastside Transit Corridor,1506,55,80,2.5,90.7,yes
+8165001018,8406 SANTA FE SPRINGS RD,Residential,Five or more apartments,38029,32,1969,5306040,3448926,2,Lambert/Washington,Eastside Transit Corridor,1101,65,100,3.0,87.3,yes
+8170029029,12540 WHITTIER BLVD,Industrial,Industrial,46772,0,,4692000,0,2,Lambert/Washington,Eastside Transit Corridor,1515,55,80,2.5,85.9,yes
+8168022026,8812 NOGAL AVE,Residential,Single,46464,1,1946,737816,233078,2,Lambert/Washington,Eastside Transit Corridor,1379,55,80,2.5,85.3,yes
+8168019033,12522 LAMBERT RD,Commercial,Professional Buildings,35816,0,1969,1922595,995457,2,Lambert/Washington,Eastside Transit Corridor,464,65,100,3.0,82.2,yes
+8168018049,12320 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",35760,0,2000,351783,558098,2,Lambert/Washington,Eastside Transit Corridor,517,65,100,3.0,82.1,yes
+8141019020,7735 PICKERING AVE,Residential,Five or more apartments,44633,37,1961,479710,1982855,2,Lambert/Washington,Eastside Transit Corridor,2202,55,80,2.5,82.0,yes
+8141035065,,Residential,Single,44530,0,,9,0,2,Lambert/Washington,Eastside Transit Corridor,2399,55,80,2.5,81.8,yes
+8168019035,12556 LAMBERT RD,Commercial,Stores,35527,0,1983,1758475,715946,2,Lambert/Washington,Eastside Transit Corridor,832,65,100,3.0,81.6,yes
+8168017033,12275 SLAUSON AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,43769,0,1977,2749335,2275656,2,Lambert/Washington,Eastside Transit Corridor,2390,55,80,2.5,80.4,yes
+8168021011,12520 MCGEE DR,Residential,Four Units (Any Combination),43713,4,1946,1026794,430590,2,Lambert/Washington,Eastside Transit Corridor,1865,55,80,2.5,80.3,yes
+8168018048,,Commercial,Parking Lots (Commercial Use Properties),23477,0,2000,284619,73672,2,Lambert/Washington,Eastside Transit Corridor,196,85,140,4.0,75.5,yes
+8170029022,12484 WHITTIER BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,40945,0,1954,374586,846914,2,Lambert/Washington,Eastside Transit Corridor,1702,55,80,2.5,75.2,yes
+8170028004,12449 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,40871,0,1953,1562610,710274,2,Lambert/Washington,Eastside Transit Corridor,1796,55,80,2.5,75.1,yes
+8141019900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,40913,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2047,55,80,2.5,75.1,yes
+8170029024,12520 WHITTIER BLVD,Industrial,Industrial,40900,0,2009,2733166,131342,2,Lambert/Washington,Eastside Transit Corridor,1621,55,80,2.5,75.1,yes
+8165011039,12702 WHITTIER BLVD,Commercial,Hotel & Motels,40464,29,1951,635262,1179804,2,Lambert/Washington,Eastside Transit Corridor,2246,55,80,2.5,74.3,yes
+8141021020,7926 PICKERING AVE,Institutional,Churches,39963,1,1957,185917,2537249,2,Lambert/Washington,Eastside Transit Corridor,2102,55,80,2.5,73.4,no (public or institutional use)
+8170042247,7327 BLUE SKY PL,Residential,Single,39448,13,2020,443796,373438,2,Lambert/Washington,Eastside Transit Corridor,2181,55,80,2.5,72.4,yes
+8169001009,12115 RIVERA RD,Industrial,Lumber Yards,39080,0,1966,869016,372433,2,Lambert/Washington,Eastside Transit Corridor,1657,55,80,2.5,71.8,yes
+8170035009,8407 HYDRO DR,Residential,Five or more apartments,30653,25,1964,5942764,1910174,2,Lambert/Washington,Eastside Transit Corridor,430,65,100,3.0,70.4,yes
+8170034013,,Commercial,Parking Lots (Commercial Use Properties),30039,0,,2041397,0,2,Lambert/Washington,Eastside Transit Corridor,357,65,100,3.0,69.0,yes
+8166009031,12912 LAMBERT RD,Institutional,Churches,35960,1,1954,1352906,2150674,2,Lambert/Washington,Eastside Transit Corridor,2341,55,80,2.5,66.0,no (public or institutional use)
+8168018052,12376 WASHINGTON BLVD,Commercial,Stores,28524,0,2000,351783,891752,2,Lambert/Washington,Eastside Transit Corridor,260,65,100,3.0,65.5,yes
+8170033009,12474 WASHINGTON BLVD,Commercial,Professional Buildings,28332,0,1974,2958000,204000,2,Lambert/Washington,Eastside Transit Corridor,914,65,100,3.0,65.0,yes
+8165016016,8513 GREENLEAF AVE,Institutional,Churches,34963,0,1992,292725,159104,2,Lambert/Washington,Eastside Transit Corridor,2414,55,80,2.5,64.2,no (public or institutional use)
+8168022023,8732 NOGAL AVE,Residential,Single,27717,1,1952,48726,45479,2,Lambert/Washington,Eastside Transit Corridor,1112,65,100,3.0,63.6,yes
+8165015017,8435 GREENLEAF AVE,Institutional,Churches,34393,0,1976,203039,1609584,2,Lambert/Washington,Eastside Transit Corridor,2515,55,80,2.5,63.2,no (public or institutional use)
+8168020016,8821 NOGAL AVE,Residential,Single,26710,1,1961,107787,165155,2,Lambert/Washington,Eastside Transit Corridor,1310,65,100,3.0,61.3,yes
+8168020009,8747 NOGAL AVE,Residential,Single,26566,1,1946,301360,126562,2,Lambert/Washington,Eastside Transit Corridor,1081,65,100,3.0,61.0,yes
+8168022014,8633 SANTA FE SPRINGS RD,Residential,Five or more apartments,26506,5,1957,215863,287822,2,Lambert/Washington,Eastside Transit Corridor,1189,65,100,3.0,60.8,yes
+8170033003,12466 WASHINGTON BLVD,Commercial,Professional Buildings,26084,0,1969,1039972,1183338,2,Lambert/Washington,Eastside Transit Corridor,730,65,100,3.0,59.9,yes
+8170026015,,Industrial,Industrial,32514,0,,441631,0,2,Lambert/Washington,Eastside Transit Corridor,2237,55,80,2.5,59.7,yes
+8141020022,7716 PICKERING AVE,Institutional,Hospitals,32180,0,1955,965850,4884660,2,Lambert/Washington,Eastside Transit Corridor,2600,55,80,2.5,59.1,no (public or institutional use)
+8168022021,8704 NOGAL AVE,Residential,Single,25467,1,1947,557756,313627,2,Lambert/Washington,Eastside Transit Corridor,982,65,100,3.0,58.5,yes
+8168020012,8721 NOGAL AVE,Residential,Single,25415,1,1948,457359,151708,2,Lambert/Washington,Eastside Transit Corridor,862,65,100,3.0,58.3,yes
+8168020007,8813 NOGAL AVE,Residential,Single,25243,1,1945,447652,138238,2,Lambert/Washington,Eastside Transit Corridor,1230,65,100,3.0,57.9,yes
+8168022013,8705 SANTA FE SPRINGS RD,Residential,Five or more apartments,24872,5,1960,777795,518525,2,Lambert/Washington,Eastside Transit Corridor,1261,65,100,3.0,57.1,yes
+8170042147,12336 BLUE SKY CT,Residential,Single,31116,16,2021,231856,210547,2,Lambert/Washington,Eastside Transit Corridor,2509,55,80,2.5,57.1,yes
+8170042163,12368 BLUE SKY CT,Residential,Single,31095,16,2021,242896,224679,2,Lambert/Washington,Eastside Transit Corridor,2377,55,80,2.5,57.1,yes
+8168019032,12532 LAMBERT RD,Industrial,"Warehousing, Distribution, Storage",24563,0,1964,1012632,675082,2,Lambert/Washington,Eastside Transit Corridor,652,65,100,3.0,56.4,yes
+8168018050,12358 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",24167,0,2000,254240,826182,2,Lambert/Washington,Eastside Transit Corridor,326,65,100,3.0,55.5,yes
+8168017826,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,30174,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,1736,55,80,2.5,55.4,yes
+8165010904,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,29569,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2095,55,80,2.5,54.3,yes
+8141021021,7906 PICKERING AVE,Institutional,Churches,29551,0,1999,144191,3343986,2,Lambert/Washington,Eastside Transit Corridor,2215,55,80,2.5,54.3,no (public or institutional use)
+8170042179,7612 MARIPOSA AVE,Residential,Single,29419,6,2021,552040,481929,2,Lambert/Washington,Eastside Transit Corridor,2128,55,80,2.5,54.0,yes
+8168020011,8731 NOGAL AVE,Residential,Single,23478,0,,202548,0,2,Lambert/Washington,Eastside Transit Corridor,936,65,100,3.0,53.9,yes
+8168022016,8611 SANTA FE SPRINGS RD,Residential,Two Units,23408,2,1947,500144,106277,2,Lambert/Washington,Eastside Transit Corridor,1058,65,100,3.0,53.7,yes
+8170042083,12382 PRIMROSE AVE,Residential,Single,29107,6,2020,540997,456536,2,Lambert/Washington,Eastside Transit Corridor,2241,55,80,2.5,53.5,yes
+8168020010,8737 NOGAL AVE,Residential,Single,23081,1,1951,580291,412636,2,Lambert/Washington,Eastside Transit Corridor,1007,65,100,3.0,53.0,yes
+8170032031,12543 ADLER DR,Residential,Five or more apartments,22694,10,1957,1840134,1082432,2,Lambert/Washington,Eastside Transit Corridor,793,65,100,3.0,52.1,yes
+8170042011,12392 1/2 PRIMROSE AVE,Residential,Single,28067,0,,455875,0,2,Lambert/Washington,Eastside Transit Corridor,2078,55,80,2.5,51.5,yes
+8168022007,8823 SANTA FE SPRINGS RD,Residential,Single,27825,1,1920,306246,137798,2,Lambert/Washington,Eastside Transit Corridor,1718,55,80,2.5,51.1,yes
+8165005007,12704 HOMEPARK DR,Residential,Single,27724,1,1947,599582,318362,2,Lambert/Washington,Eastside Transit Corridor,1543,55,80,2.5,50.9,yes
+8141018904,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,27700,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2222,55,80,2.5,50.9,yes
+8170034010,12402 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",22028,0,1970,139763,1173494,2,Lambert/Washington,Eastside Transit Corridor,257,65,100,3.0,50.6,yes
+8165018020,8659 GREENLEAF AVE,Commercial,Office Buildings,27556,1,1955,738641,140328,2,Lambert/Washington,Eastside Transit Corridor,2442,55,80,2.5,50.6,yes
+8168020005,8835 NOGAL AVE,Residential,Single,26956,1,1945,287489,474898,2,Lambert/Washington,Eastside Transit Corridor,1458,55,80,2.5,49.5,yes
+8168022020,8656 NOGAL AVE,Residential,Single,20943,1,1949,493815,413183,2,Lambert/Washington,Eastside Transit Corridor,923,65,100,3.0,48.1,yes
+8168020008,8801 NOGAL AVE,Residential,Single,20641,1,2003,171803,470392,2,Lambert/Washington,Eastside Transit Corridor,1164,65,100,3.0,47.4,yes
+8168022012,8711 SANTA FE SPRINGS RD,Residential,Three Units (Any Combination),25572,3,1947,169435,110126,2,Lambert/Washington,Eastside Transit Corridor,1329,55,80,2.5,47.0,yes
+8168020004,8845 NOGAL AVE,Residential,Single,25562,1,1956,532705,88781,2,Lambert/Washington,Eastside Transit Corridor,1546,55,80,2.5,46.9,yes
+8165005026,8232 SANTA FE SPRINGS RD,Residential,Five or more apartments,20115,5,1951,137343,338113,2,Lambert/Washington,Eastside Transit Corridor,1225,65,100,3.0,46.2,yes
+8165008016,8016 SANTA FE SPRINGS RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",25026,1,1963,1274366,598360,2,Lambert/Washington,Eastside Transit Corridor,1823,55,80,2.5,46.0,yes
+8168022015,8627 SANTA FE SPRINGS RD,Residential,Four Units (Any Combination),19796,4,1948,53171,130646,2,Lambert/Washington,Eastside Transit Corridor,1135,65,100,3.0,45.4,yes
+8169001008,12116 WASHINGTON BLVD,Commercial,Professional Buildings,24723,0,2016,1775694,1775694,2,Lambert/Washington,Eastside Transit Corridor,1722,55,80,2.5,45.4,yes
+8165005911,12718 HOMEPARK DR,Residential,Three Units (Any Combination),24479,3,1946,0,0,2,Lambert/Washington,Eastside Transit Corridor,1653,55,80,2.5,45.0,yes
+8168021010,12532 MCGEE DR,Residential,Three Units (Any Combination),24335,3,1959,400114,600177,2,Lambert/Washington,Eastside Transit Corridor,1930,55,80,2.5,44.7,yes
+8165005906,12719 HOMEPARK DR,Residential,Single,24243,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,1725,55,80,2.5,44.5,yes
+8168022010,8729 SANTA FE SPRINGS RD,Residential,Four Units (Any Combination),23971,4,1960,384088,206809,2,Lambert/Washington,Eastside Transit Corridor,1464,55,80,2.5,44.0,yes
+8170036013,12559 LAMBERT RD,Commercial,Service Stations,19137,1,1965,238951,258075,2,Lambert/Washington,Eastside Transit Corridor,832,65,100,3.0,43.9,yes
+8170028013,7635 BALDWIN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,23853,0,1953,141360,270988,2,Lambert/Washington,Eastside Transit Corridor,2135,55,80,2.5,43.8,yes
+8170034003,12429 LAMBERT RD,Residential,Four Units (Any Combination),18650,4,1929,865945,487093,2,Lambert/Washington,Eastside Transit Corridor,226,65,100,3.0,42.8,yes
+8168022022,8716 NOGAL AVE,Residential,Single,18482,1,1950,662447,331112,2,Lambert/Washington,Eastside Transit Corridor,1056,65,100,3.0,42.4,yes
+8170042234,12362 FRUITWOOD LN,Residential,Single,22702,13,2021,653310,279990,2,Lambert/Washington,Eastside Transit Corridor,2374,55,80,2.5,41.7,yes
+8168022008,8813 SANTA FE SPRINGS RD,Residential,Single,22566,1,1946,457373,26129,2,Lambert/Washington,Eastside Transit Corridor,1601,55,80,2.5,41.4,yes
+8168021007,12544 MCGEE DR,Residential,Three Units (Any Combination),22492,3,1949,599985,324160,2,Lambert/Washington,Eastside Transit Corridor,1984,55,80,2.5,41.3,yes
+8168022009,8803 SANTA FE SPRINGS RD,Residential,Single,22465,1,1949,110143,392772,2,Lambert/Washington,Eastside Transit Corridor,1534,55,80,2.5,41.3,yes
+8165005006,12632 HOMEPARK DR,Residential,Four Units (Any Combination),22355,4,1952,52477,105250,2,Lambert/Washington,Eastside Transit Corridor,1434,55,80,2.5,41.1,yes
+8170035001,12505 LAMBERT RD,Commercial,Commercial,16878,0,1954,707027,412100,2,Lambert/Washington,Eastside Transit Corridor,390,65,100,3.0,38.7,yes
+8141019901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,20776,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2022,55,80,2.5,38.2,yes
+8170032018,8303 SANTA FE SPRINGS RD,Residential,Five or more apartments,16469,12,1964,1721066,2164864,2,Lambert/Washington,Eastside Transit Corridor,969,65,100,3.0,37.8,yes
+8170029004,12512 WHITTIER BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",20505,0,1951,428406,79762,2,Lambert/Washington,Eastside Transit Corridor,1650,55,80,2.5,37.7,yes
+8170029005,12504 WHITTIER BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20538,0,1951,428406,259990,2,Lambert/Washington,Eastside Transit Corridor,1672,55,80,2.5,37.7,yes
+8170028002,12430 WHITTIER BLVD,Commercial,"Srvc Shps:Radio, TV, Refrig, Pnt Shp",20447,0,1953,514975,238642,2,Lambert/Washington,Eastside Transit Corridor,2135,55,80,2.5,37.6,yes
+8170029015,,Commercial,Parking Lots (Commercial Use Properties),20478,0,1954,465066,9,2,Lambert/Washington,Eastside Transit Corridor,1477,55,80,2.5,37.6,yes
+8170028005,12439 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20393,0,1954,571497,724828,2,Lambert/Washington,Eastside Transit Corridor,1915,55,80,2.5,37.5,yes
+8170028006,12433 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20424,0,1953,90493,159515,2,Lambert/Washington,Eastside Transit Corridor,1984,55,80,2.5,37.5,yes
+8170029016,12511 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20442,0,1952,503973,3512,2,Lambert/Washington,Eastside Transit Corridor,1451,55,80,2.5,37.5,yes
+8170029018,12519 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20401,0,1957,2496960,301716,2,Lambert/Washington,Eastside Transit Corridor,1431,55,80,2.5,37.5,yes
+8170029008,12476 WHITTIER BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,20305,0,1948,500320,87003,2,Lambert/Washington,Eastside Transit Corridor,1774,55,80,2.5,37.3,yes
+8168020002,8905 NOGAL AVE,Residential,Three Units (Any Combination),20054,3,1956,775200,413100,2,Lambert/Washington,Eastside Transit Corridor,1671,55,80,2.5,36.8,yes
+8170042105,7639 MARIPOSA AVE,Residential,Single,20025,6,2020,156761,282175,2,Lambert/Washington,Eastside Transit Corridor,2295,55,80,2.5,36.8,yes
+8166008029,12602 LAMBERT RD,Commercial,Service Stations,15992,0,1963,400905,218188,2,Lambert/Washington,Eastside Transit Corridor,1143,65,100,3.0,36.7,yes
+8141018019,12421 WHITTIER BLVD,Commercial,Stores,20004,0,1955,903224,89676,2,Lambert/Washington,Eastside Transit Corridor,2595,55,80,2.5,36.7,yes
+8170028003,12426 WHITTIER BLVD,Institutional,Homes For Aged & Others,19888,0,1955,362548,725107,2,Lambert/Washington,Eastside Transit Corridor,2201,55,80,2.5,36.5,no (public or institutional use)
+8170028007,7626 BALDWIN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,19750,0,1954,299878,110785,2,Lambert/Washington,Eastside Transit Corridor,2056,55,80,2.5,36.3,yes
+8168017019,12565 SLAUSON AVE,Industrial,"Warehousing, Distribution, Storage",19621,0,1978,708583,468885,2,Lambert/Washington,Eastside Transit Corridor,2515,55,80,2.5,36.0,yes
+8168021009,12536 MCGEE DR,Residential,Single,19575,1,1949,803760,306000,2,Lambert/Washington,Eastside Transit Corridor,1961,55,80,2.5,36.0,yes
+8168020001,8917 NOGAL AVE,Residential,Two Units,19310,2,1946,136210,136210,2,Lambert/Washington,Eastside Transit Corridor,1741,55,80,2.5,35.5,yes
+8168021006,12554 MCGEE DR,Residential,Three Units (Any Combination),18948,3,1949,209200,140137,2,Lambert/Washington,Eastside Transit Corridor,2012,55,80,2.5,34.8,yes
+8170032004,12533 ADLER DR,Residential,Four Units (Any Combination),15165,4,1954,656791,354545,2,Lambert/Washington,Eastside Transit Corridor,772,65,100,3.0,34.8,yes
+8168019001,8617 NOGAL AVE,Residential,Two Units,15115,2,1960,514868,165392,2,Lambert/Washington,Eastside Transit Corridor,883,65,100,3.0,34.7,yes
+8170035004,12532 ADLER DR,Residential,Five or more apartments,15128,10,1988,484506,793130,2,Lambert/Washington,Eastside Transit Corridor,551,65,100,3.0,34.7,yes
+8170042034,12351 PRIMROSE AVE,Residential,Single,18843,6,2020,441631,395150,2,Lambert/Washington,Eastside Transit Corridor,2502,55,80,2.5,34.6,yes
+8170042099,12371 PRIMROSE AVE,Residential,Single,18850,6,2020,420089,430590,2,Lambert/Washington,Eastside Transit Corridor,2359,55,80,2.5,34.6,yes
+8170042111,12396 SANDY CT,Residential,Single,18850,6,2020,518916,428933,2,Lambert/Washington,Eastside Transit Corridor,2384,55,80,2.5,34.6,yes
+8170042185,12380 SANDY CT,Residential,Single,18857,6,2021,552040,453223,2,Lambert/Washington,Eastside Transit Corridor,2526,55,80,2.5,34.6,yes
+8170042221,12251 FRUITWOOD LN,Residential,Single,18734,12,2021,468692,324729,2,Lambert/Washington,Eastside Transit Corridor,2545,55,80,2.5,34.4,yes
+8170032009,12553 ADLER DR,Residential,Three Units (Any Combination),14944,3,1947,378814,458152,2,Lambert/Washington,Eastside Transit Corridor,758,65,100,3.0,34.3,yes
+8170042079,12372 PRIMROSE AVE,Residential,Single,18604,4,2020,574121,465919,2,Lambert/Washington,Eastside Transit Corridor,2449,55,80,2.5,34.2,yes
+8168022024,8736 NOGAL AVE,Residential,Single,14758,1,1947,149501,167251,2,Lambert/Washington,Eastside Transit Corridor,1199,65,100,3.0,33.9,yes
+8170042090,7638 MARIPOSA AVE,Residential,Single,18313,4,2020,454879,556454,2,Lambert/Washington,Eastside Transit Corridor,2087,55,80,2.5,33.6,yes
+8170042094,7628 MARIPOSA AVE,Residential,Single,18221,4,2020,446598,540997,2,Lambert/Washington,Eastside Transit Corridor,2104,55,80,2.5,33.5,yes
+8170031031,12530 PUTNAM ST,Commercial,"Restaurants, Cocktail Lounges",14401,0,2016,1420552,793140,2,Lambert/Washington,Eastside Transit Corridor,1200,65,100,3.0,33.1,yes
+8170042041,12362 PRIMROSE AVE,Residential,Single,17970,4,2020,540997,459406,2,Lambert/Washington,Eastside Transit Corridor,2582,55,80,2.5,33.0,yes
+8168022036,8723 SANTA FE SPRINGS RD,Residential,Single,17862,2,2023,565497,838562,2,Lambert/Washington,Eastside Transit Corridor,1395,55,80,2.5,32.8,yes
+8168021013,8910 NOGAL AVE,Residential,Two Units,17691,2,1958,170997,208295,2,Lambert/Washington,Eastside Transit Corridor,1867,55,80,2.5,32.5,yes
+8166001042,12600 SHREVE RD,Commercial,"Restaurants, Cocktail Lounges",17669,0,1950,84993,198288,2,Lambert/Washington,Eastside Transit Corridor,2576,55,80,2.5,32.4,yes
+8170034004,12433 LAMBERT RD,Commercial,Professional Buildings,14081,0,1959,713757,310453,2,Lambert/Washington,Eastside Transit Corridor,214,65,100,3.0,32.3,yes
+8165005014,12711 HOMEPARK DR,Residential,Two Units,17610,2,1952,96465,90345,2,Lambert/Washington,Eastside Transit Corridor,1658,55,80,2.5,32.3,yes
+8170029019,12533 WASHINGTON BLVD,Commercial,Professional Buildings,17447,0,1997,855950,365896,2,Lambert/Washington,Eastside Transit Corridor,1415,55,80,2.5,32.0,yes
+8168021001,12564 MCGEE DR,Residential,Single,17356,1,1947,375109,96273,2,Lambert/Washington,Eastside Transit Corridor,2046,55,80,2.5,31.9,yes
+8165001019,12615 LAMBERT RD,Commercial,Store Combination,13857,4,1955,162858,110736,2,Lambert/Washington,Eastside Transit Corridor,1215,65,100,3.0,31.8,yes
+8168020019,8829 NOGAL AVE,Residential,Three Units (Any Combination),17256,3,1961,145481,313250,2,Lambert/Washington,Eastside Transit Corridor,1385,55,80,2.5,31.7,yes
+8170035008,8415 HYDRO DR,Residential,Five or more apartments,13487,8,1961,324996,819898,2,Lambert/Washington,Eastside Transit Corridor,406,65,100,3.0,31.0,yes
+8170032001,12509 ADLER DR,Residential,Single,13430,1,1949,466619,225766,2,Lambert/Washington,Eastside Transit Corridor,736,65,100,3.0,30.8,yes
+8170032008,12547 ADLER DR,Residential,Four Units (Any Combination),13388,4,1959,460814,197488,2,Lambert/Washington,Eastside Transit Corridor,892,65,100,3.0,30.7,yes
+8165010902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,16521,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2483,55,80,2.5,30.3,yes
+8168022043,8821 SANTA FE SPRINGS RD,Residential,Three Units (Any Combination),16430,3,1956,343244,110324,2,Lambert/Washington,Eastside Transit Corridor,1669,55,80,2.5,30.2,yes
+8168022018,8628 NOGAL AVE,Residential,Single,13067,1,1952,401926,57537,2,Lambert/Washington,Eastside Transit Corridor,919,65,100,3.0,30.0,yes
+8141035066,,Residential,Single,16130,0,,9,0,2,Lambert/Washington,Eastside Transit Corridor,2361,55,80,2.5,29.6,yes
+8170035003,12550 ADLER DR,Residential,Two Units,12843,2,1956,533165,213259,2,Lambert/Washington,Eastside Transit Corridor,585,65,100,3.0,29.5,yes
+8141038001,12625 WHITTIER BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",16009,0,1970,539090,356676,2,Lambert/Washington,Eastside Transit Corridor,2175,55,80,2.5,29.4,yes
+8141018900,,Industrial,Industrial,15934,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2350,55,80,2.5,29.3,yes
+8170035006,12516 ADLER DR,Residential,Three Units (Any Combination),12711,3,1953,222368,222391,2,Lambert/Washington,Eastside Transit Corridor,505,65,100,3.0,29.2,yes
+8170032003,12523 ADLER DR,Residential,Single,12619,1,1951,252083,193801,2,Lambert/Washington,Eastside Transit Corridor,753,65,100,3.0,29.0,yes
+8170032002,12517 ADLER DR,Residential,Three Units (Any Combination),12566,3,1952,537646,307228,2,Lambert/Washington,Eastside Transit Corridor,741,65,100,3.0,28.8,yes
+8170035005,12522 ADLER DR,Residential,Five or more apartments,12524,8,1986,137239,807982,2,Lambert/Washington,Eastside Transit Corridor,524,65,100,3.0,28.8,yes
+8165017023,8621 GREENLEAF AVE,Residential,Five or more apartments,15385,14,1980,176291,1292871,2,Lambert/Washington,Eastside Transit Corridor,2444,55,80,2.5,28.3,yes
+8168022042,12561 MCGEE DR,Residential,Single,15352,1,1945,301816,244305,2,Lambert/Washington,Eastside Transit Corridor,1846,55,80,2.5,28.2,yes
+8165001017,8416 SANTA FE SPRINGS RD,Residential,Five or more apartments,12182,11,1961,363668,851776,2,Lambert/Washington,Eastside Transit Corridor,1101,65,100,3.0,28.0,yes
+8165010903,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,15149,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2632,55,80,2.5,27.8,yes
+8166009032,8727 GREENLEAF AVE,Commercial,Parking Lots (Commercial Use Properties),15158,0,1967,437627,0,2,Lambert/Washington,Eastside Transit Corridor,2514,55,80,2.5,27.8,yes
+8170034005,12443 LAMBERT RD,Residential,Three Units (Any Combination),12079,3,1954,148259,95439,2,Lambert/Washington,Eastside Transit Corridor,214,65,100,3.0,27.7,yes
+8168022041,12545 MCGEE DR,Residential,Single,15021,1,2022,695570,531148,2,Lambert/Washington,Eastside Transit Corridor,1806,55,80,2.5,27.6,yes
+8165001014,8438 SANTA FE SPRINGS RD,Commercial,Stores,11938,0,1976,975733,662101,2,Lambert/Washington,Eastside Transit Corridor,1107,65,100,3.0,27.4,yes
+8168018053,,Industrial,Industrial,11888,0,,163442,0,2,Lambert/Washington,Eastside Transit Corridor,357,65,100,3.0,27.3,yes
+8141021900,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,14802,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2026,55,80,2.5,27.2,yes
+8141038038,12728 LA CUARTA ST,Residential,Single,14768,4,1997,408524,102129,2,Lambert/Washington,Eastside Transit Corridor,2505,55,80,2.5,27.1,yes
+8168019025,12508 LAMBERT RD,Commercial,Office Buildings,11730,0,1977,671106,162364,2,Lambert/Washington,Eastside Transit Corridor,392,65,100,3.0,26.9,yes
+8170036012,8408 HYDRO DR,Residential,Five or more apartments,11710,6,1972,586747,522714,2,Lambert/Washington,Eastside Transit Corridor,583,65,100,3.0,26.9,yes
+8165011038,12724 WHITTIER BLVD,Commercial,Office Buildings,14514,0,1961,1407161,378850,2,Lambert/Washington,Eastside Transit Corridor,2400,55,80,2.5,26.7,yes
+8168019031,12527 PENNANT PL,Residential,Single,11567,1,1945,37219,43735,2,Lambert/Washington,Eastside Transit Corridor,756,65,100,3.0,26.6,yes
+8170032017,8309 SANTA FE SPRINGS RD,Residential,Five or more apartments,11524,10,1971,828655,1254821,2,Lambert/Washington,Eastside Transit Corridor,937,65,100,3.0,26.5,yes
+8170032010,12557 ADLER DR,Residential,Five or more apartments,11512,5,1948,235143,246638,2,Lambert/Washington,Eastside Transit Corridor,748,65,100,3.0,26.4,yes
+8170035007,12510 ADLER DR,Residential,Five or more apartments,11485,6,1979,79480,278494,2,Lambert/Washington,Eastside Transit Corridor,497,65,100,3.0,26.4,yes
+8170032016,8315 SANTA FE SPRINGS RD,Residential,Five or more apartments,11372,12,1963,1217736,1948377,2,Lambert/Washington,Eastside Transit Corridor,909,65,100,3.0,26.1,yes
+8170036007,12596 ADLER DR,Residential,Five or more apartments,11308,7,1984,557560,1010580,2,Lambert/Washington,Eastside Transit Corridor,895,65,100,3.0,26.0,yes
+8170028009,7611 BALDWIN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14032,0,1953,70234,92488,2,Lambert/Washington,Eastside Transit Corridor,2316,55,80,2.5,25.8,yes
+8165005001,8312 SANTA FE SPRINGS RD,Residential,Three Units (Any Combination),11181,3,1951,213964,35900,2,Lambert/Washington,Eastside Transit Corridor,1158,65,100,3.0,25.7,yes
+8170028010,7623 BALDWIN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13975,0,1953,1122000,153000,2,Lambert/Washington,Eastside Transit Corridor,2247,55,80,2.5,25.7,yes
+8168022030,12515 MCGEE DR,Residential,Single,13913,1,1952,35728,90446,2,Lambert/Washington,Eastside Transit Corridor,1674,55,80,2.5,25.6,yes
+8170034006,12447 LAMBERT RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,11097,1,1948,52477,58482,2,Lambert/Washington,Eastside Transit Corridor,220,65,100,3.0,25.5,yes
+8165016002,12933 HELMER DR,Residential,Two Units,13874,2,1941,597058,296385,2,Lambert/Washington,Eastside Transit Corridor,2383,55,80,2.5,25.5,yes
+8170032015,8321 SANTA FE SPRINGS RD,Residential,Two Units,11077,2,1948,46474,26218,2,Lambert/Washington,Eastside Transit Corridor,886,65,100,3.0,25.4,yes
+8170028008,7601 BALDWIN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13838,0,1952,2392920,1248480,2,Lambert/Washington,Eastside Transit Corridor,2387,55,80,2.5,25.4,yes
+8170032014,8333 SANTA FE SPRINGS RD,Residential,Single,11034,1,1948,393995,174805,2,Lambert/Washington,Eastside Transit Corridor,868,65,100,3.0,25.3,yes
+8168021012,8922 NOGAL AVE,Residential,Single,13706,1,1948,513728,150761,2,Lambert/Washington,Eastside Transit Corridor,1965,55,80,2.5,25.2,yes
+8170032011,12575 ADLER DR,Residential,Five or more apartments,10857,7,1985,502419,879233,2,Lambert/Washington,Eastside Transit Corridor,750,65,100,3.0,24.9,yes
+8165005905,12725 HOMEPARK DR,Residential,Two Units,13465,2,1947,0,0,2,Lambert/Washington,Eastside Transit Corridor,1816,55,80,2.5,24.7,yes
+8141018020,12507 PACIFIC PL,Residential,Five or more apartments,13468,11,1988,1004840,929476,2,Lambert/Washington,Eastside Transit Corridor,2329,55,80,2.5,24.7,yes
+8170031029,12502 WASHINGTON BLVD,Commercial,"Restaurants, Cocktail Lounges",10694,0,,1104080,1656120,2,Lambert/Washington,Eastside Transit Corridor,1094,65,100,3.0,24.6,yes
+8168019015,12503 PENNANT PL,Residential,Single,10590,1,1954,34096,132305,2,Lambert/Washington,Eastside Transit Corridor,433,65,100,3.0,24.3,yes
+8165005909,8439 MILTON AVE,Residential,Single,13119,1,1948,0,0,2,Lambert/Washington,Eastside Transit Corridor,1953,55,80,2.5,24.1,yes
+8170037015,12103 ROSE HEDGE DR,Residential,Single,12942,1,1979,541216,422148,2,Lambert/Washington,Eastside Transit Corridor,2413,55,80,2.5,23.8,yes
+8170033004,12466 WASHINGTON BLVD,Commercial,Parking Lots (Commercial Use Properties),10154,0,1970,423269,0,2,Lambert/Washington,Eastside Transit Corridor,736,65,100,3.0,23.3,yes
+8165005003,12616 HOMEPARK DR,Residential,Two Units,10052,2,1960,141288,164240,2,Lambert/Washington,Eastside Transit Corridor,1272,65,100,3.0,23.1,yes
+8165005002,12610 HOMEPARK DR,Residential,Single,9996,1,1947,525742,182208,2,Lambert/Washington,Eastside Transit Corridor,1218,65,100,3.0,22.9,yes
+8166004021,12700 OVAL DR,Residential,Four Units (Any Combination),12241,4,1926,596203,235168,2,Lambert/Washington,Eastside Transit Corridor,1965,55,80,2.5,22.5,yes
+8168019006,12546 LAMBERT RD,Commercial,Office Buildings,9533,0,2010,296896,411634,2,Lambert/Washington,Eastside Transit Corridor,782,65,100,3.0,21.9,yes
+8168022019,8646 NOGAL AVE,Residential,Single,9558,1,1953,42706,107706,2,Lambert/Washington,Eastside Transit Corridor,885,65,100,3.0,21.9,yes
+8141035068,,Residential,Single,11655,0,,9,0,2,Lambert/Washington,Eastside Transit Corridor,2598,55,80,2.5,21.4,yes
+8166007037,12602 DANBROOK DR,Residential,Single,9261,1,1947,343142,174959,2,Lambert/Washington,Eastside Transit Corridor,1292,65,100,3.0,21.3,yes
+8170036004,12541 LAMBERT RD,Commercial,Professional Buildings,9299,0,1980,314037,590532,2,Lambert/Washington,Eastside Transit Corridor,754,65,100,3.0,21.3,yes
+8165011024,8219 MILTON AVE,Residential,Five or more apartments,11529,16,1955,175205,851479,2,Lambert/Washington,Eastside Transit Corridor,2430,55,80,2.5,21.2,yes
+8166008015,12603 DANBROOK DR,Residential,Single,9201,1,1947,212033,140685,2,Lambert/Washington,Eastside Transit Corridor,1193,65,100,3.0,21.1,yes
+8168019003,8517 SANTA FE SPRINGS RD,Residential,Single,9103,1,1946,520200,311079,2,Lambert/Washington,Eastside Transit Corridor,978,65,100,3.0,20.9,yes
+8170036003,12533 LAMBERT RD,Residential,Single,9083,1,1948,235219,26852,2,Lambert/Washington,Eastside Transit Corridor,679,65,100,3.0,20.9,yes
+8170033002,12456 WASHINGTON BLVD,Commercial,Parking Lots (Commercial Use Properties),9060,0,1970,345897,0,2,Lambert/Washington,Eastside Transit Corridor,499,65,100,3.0,20.8,yes
+8168020003,8901 NOGAL AVE,Residential,Two Units,11261,2,1955,152148,113722,2,Lambert/Washington,Eastside Transit Corridor,1632,55,80,2.5,20.7,yes
+8170031013,12536 PUTNAM ST,Residential,Single,9036,2,1959,152491,523885,2,Lambert/Washington,Eastside Transit Corridor,1159,65,100,3.0,20.7,yes
+8166005012,12701 OVAL DR,Residential,Two Units,11239,2,1955,143487,138710,2,Lambert/Washington,Eastside Transit Corridor,1911,55,80,2.5,20.6,yes
+8170036002,12525 LAMBERT RD,Residential,Single,8950,1,1947,245174,159360,2,Lambert/Washington,Eastside Transit Corridor,606,65,100,3.0,20.5,yes
+8165005033,12633 HOMEPARK DR,Residential,Single,11103,1,1947,388159,139706,2,Lambert/Washington,Eastside Transit Corridor,1471,55,80,2.5,20.4,yes
+8141018901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,11103,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2622,55,80,2.5,20.4,yes
+8170032007,12545 ADLER DR,Residential,Single,8753,1,1955,553448,226830,2,Lambert/Washington,Eastside Transit Corridor,785,65,100,3.0,20.1,yes
+8165015002,12828 CULLEN ST,Residential,Single,10765,1,1951,336441,84104,2,Lambert/Washington,Eastside Transit Corridor,2453,55,80,2.5,19.8,yes
+8170031025,8221 SANTA FE SPRINGS RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8609,2,1977,1050000,250000,2,Lambert/Washington,Eastside Transit Corridor,1201,65,100,3.0,19.8,yes
+8165005904,12731 HOMEPARK DR,Residential,Two Units,10743,2,1953,0,0,2,Lambert/Washington,Eastside Transit Corridor,1867,55,80,2.5,19.7,yes
+8166002019,12618 MCGEE DR,Residential,Single,10699,1,1945,185661,65410,2,Lambert/Washington,Eastside Transit Corridor,2257,55,80,2.5,19.6,yes
+8166002021,12628 MCGEE DR,Residential,Two Units,10682,2,1944,497888,285501,2,Lambert/Washington,Eastside Transit Corridor,2314,55,80,2.5,19.6,yes
+8166002022,12634 MCGEE DR,Residential,Single,10646,1,1944,247257,101635,2,Lambert/Washington,Eastside Transit Corridor,2343,55,80,2.5,19.6,yes
+8166002023,12702 MCGEE DR,Residential,Single,10646,1,1944,412553,180214,2,Lambert/Washington,Eastside Transit Corridor,2374,55,80,2.5,19.6,yes
+8166002024,12708 MCGEE DR,Residential,Single,10682,1,1944,399238,99808,2,Lambert/Washington,Eastside Transit Corridor,2404,55,80,2.5,19.6,yes
+8166002025,12710 MCGEE DR,Residential,Two Units,10648,2,1957,649458,194837,2,Lambert/Washington,Eastside Transit Corridor,2436,55,80,2.5,19.6,yes
+8166002027,12722 MCGEE DR,Residential,Single,10676,1,1947,96916,66398,2,Lambert/Washington,Eastside Transit Corridor,2501,55,80,2.5,19.6,yes
+8166002029,12732 MCGEE DR,Residential,Single,10680,1,1947,540612,523001,2,Lambert/Washington,Eastside Transit Corridor,2568,55,80,2.5,19.6,yes
+8165014011,8336 COMSTOCK AVE,Residential,Four Units (Any Combination),10647,4,1963,242264,200904,2,Lambert/Washington,Eastside Transit Corridor,2609,55,80,2.5,19.6,yes
+8166002020,12624 MCGEE DR,Residential,Single,10634,1,1944,72400,56878,2,Lambert/Washington,Eastside Transit Corridor,2285,55,80,2.5,19.5,yes
+8166002026,12718 MCGEE DR,Residential,Single,10632,1,1944,35758,57340,2,Lambert/Washington,Eastside Transit Corridor,2468,55,80,2.5,19.5,yes
+8166002028,12728 MCGEE DR,Residential,Single,10640,1,1941,341636,157480,2,Lambert/Washington,Eastside Transit Corridor,2534,55,80,2.5,19.5,yes
+8166003016,12738 MCGEE DR,Residential,Single,10631,1,1941,380508,95124,2,Lambert/Washington,Eastside Transit Corridor,2602,55,80,2.5,19.5,yes
+8166003017,12802 MCGEE DR,Residential,Single,10643,1,1944,361392,157811,2,Lambert/Washington,Eastside Transit Corridor,2637,55,80,2.5,19.5,yes
+8165015001,12827 CULLEN ST,Residential,Single,10546,1,1951,541216,135304,2,Lambert/Washington,Eastside Transit Corridor,2492,55,80,2.5,19.4,yes
+8168019020,8625 NOGAL AVE,Residential,Single,8367,1,1955,35226,45731,2,Lambert/Washington,Eastside Transit Corridor,853,65,100,3.0,19.2,yes
+8165013010,12814 OAK ST,Residential,Five or more apartments,10430,10,1960,900268,1100329,2,Lambert/Washington,Eastside Transit Corridor,2492,55,80,2.5,19.2,yes
+8141035067,,Residential,Single,10450,0,,9,0,2,Lambert/Washington,Eastside Transit Corridor,2504,55,80,2.5,19.2,yes
+8165005005,12628 HOMEPARK DR,Residential,Single,10422,1,1947,180483,58740,2,Lambert/Washington,Eastside Transit Corridor,1380,55,80,2.5,19.1,yes
+8166012027,12823 MCGEE DR,Residential,Single,10356,1,1941,155832,110929,2,Lambert/Washington,Eastside Transit Corridor,2611,55,80,2.5,19.0,yes
+8168019014,12501 PENNANT PL,Residential,Single,8211,1,1955,146570,179805,2,Lambert/Washington,Eastside Transit Corridor,433,65,100,3.0,18.8,yes
+8166012006,12822 DUNTON DR,Residential,Two Units,10163,2,1941,212970,171500,2,Lambert/Washington,Eastside Transit Corridor,2493,55,80,2.5,18.7,yes
+8165013012,12808 OAK ST,Residential,Four Units (Any Combination),10174,4,1993,375108,381200,2,Lambert/Washington,Eastside Transit Corridor,2450,55,80,2.5,18.7,yes
+8166012003,12806 DUNTON DR,Residential,Two Units,10129,2,1957,223630,183755,2,Lambert/Washington,Eastside Transit Corridor,2371,55,80,2.5,18.6,yes
+8166012004,12812 DUNTON DR,Residential,Two Units,10137,2,1960,584513,227310,2,Lambert/Washington,Eastside Transit Corridor,2411,55,80,2.5,18.6,yes
+8166012007,12828 DUNTON DR,Residential,Single,10115,1,1941,176651,446885,2,Lambert/Washington,Eastside Transit Corridor,2534,55,80,2.5,18.6,yes
+8166012008,12830 DUNTON DR,Residential,Two Units,10116,2,1956,394985,151405,2,Lambert/Washington,Eastside Transit Corridor,2576,55,80,2.5,18.6,yes
+8166012009,12902 DUNTON DR,Residential,Two Units,10125,2,1956,184977,206634,2,Lambert/Washington,Eastside Transit Corridor,2618,55,80,2.5,18.6,yes
+8166012029,12811 MCGEE DR,Residential,Two Units,10146,2,1949,205584,92500,2,Lambert/Washington,Eastside Transit Corridor,2534,55,80,2.5,18.6,yes
+8166012030,12809 MCGEE DR,Residential,Single,10140,1,1950,286851,346333,2,Lambert/Washington,Eastside Transit Corridor,2496,55,80,2.5,18.6,yes
+8166002004,12713 SHREVE RD,Residential,Two Units,10070,2,1950,287489,196013,2,Lambert/Washington,Eastside Transit Corridor,2620,55,80,2.5,18.5,yes
+8166002006,12701 SHREVE RD,Residential,Two Units,10056,1,1928,111976,326295,2,Lambert/Washington,Eastside Transit Corridor,2556,55,80,2.5,18.5,yes
+8166002007,12637 SHREVE RD,Residential,Single,10059,1,1954,204708,44841,2,Lambert/Washington,Eastside Transit Corridor,2524,55,80,2.5,18.5,yes
+8166002008,12629 SHREVE RD,Residential,Three Units (Any Combination),10057,3,1960,163395,219952,2,Lambert/Washington,Eastside Transit Corridor,2494,55,80,2.5,18.5,yes
+8166002009,12625 SHREVE RD,Residential,Three Units (Any Combination),10049,3,1953,183409,225893,2,Lambert/Washington,Eastside Transit Corridor,2465,55,80,2.5,18.5,yes
+8166002011,12615 SHREVE RD,Residential,Two Units,10099,2,1954,218623,149886,2,Lambert/Washington,Eastside Transit Corridor,2408,55,80,2.5,18.5,yes
+8166012005,12816 DUNTON DR,Residential,Two Units,10096,2,1957,163944,110474,2,Lambert/Washington,Eastside Transit Corridor,2452,55,80,2.5,18.5,yes
+8168021003,8919 SANTA FE SPRINGS RD,Residential,Single,10091,1,1948,612655,204578,2,Lambert/Washington,Eastside Transit Corridor,2193,55,80,2.5,18.5,yes
+8168021004,8925 SANTA FE SPRINGS RD,Residential,Two Units,10090,2,1948,64142,91240,2,Lambert/Washington,Eastside Transit Corridor,2248,55,80,2.5,18.5,yes
+8165005004,12622 HOMEPARK DR,Residential,Two Units,10057,2,1947,257556,147162,2,Lambert/Washington,Eastside Transit Corridor,1326,55,80,2.5,18.5,yes
+8166002005,12709 SHREVE RD,Residential,Five or more apartments,10038,5,1923,263795,363102,2,Lambert/Washington,Eastside Transit Corridor,2588,55,80,2.5,18.4,yes
+8166002010,12621 SHREVE RD,Residential,Two Units,10018,2,1960,624240,403468,2,Lambert/Washington,Eastside Transit Corridor,2436,55,80,2.5,18.4,yes
+8165017013,8603 GREENLEAF AVE,Residential,Two Units,9971,2,1947,707472,238251,2,Lambert/Washington,Eastside Transit Corridor,2463,55,80,2.5,18.3,yes
+8166001004,12619 MULBERRY DR,Residential,Two Units,9890,2,2020,772855,690050,2,Lambert/Washington,Eastside Transit Corridor,2636,55,80,2.5,18.2,yes
+8166001003,12614 SHREVE RD,Residential,Three Units (Any Combination),9861,3,1958,153110,256473,2,Lambert/Washington,Eastside Transit Corridor,2610,55,80,2.5,18.1,yes
+8166012028,12819 MCGEE DR,Residential,Single,9874,2,1947,215479,330488,2,Lambert/Washington,Eastside Transit Corridor,2573,55,80,2.5,18.1,yes
+8165015018,12919 PUTNAM ST,Residential,Single,9848,1,1937,479251,163617,2,Lambert/Washington,Eastside Transit Corridor,2278,55,80,2.5,18.1,yes
+8166006041,12602 FOXLEY DR,Residential,Single,9787,1,1947,541216,124478,2,Lambert/Washington,Eastside Transit Corridor,1519,55,80,2.5,18.0,yes
+8170032022,12564 PERSING DR,Residential,Single,7847,1,1924,184425,18430,2,Lambert/Washington,Eastside Transit Corridor,1037,65,100,3.0,18.0,yes
+8165011048,12630 WHITTIER BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",9821,0,1954,721577,442124,2,Lambert/Washington,Eastside Transit Corridor,2163,55,80,2.5,18.0,yes
+8170036011,12572 ADLER DR,Residential,Single,7800,1,1956,408000,222360,2,Lambert/Washington,Eastside Transit Corridor,649,65,100,3.0,17.9,yes
+8168025009,12512 EVARO DR,Residential,Single,7747,1,1963,160345,117173,2,Lambert/Washington,Eastside Transit Corridor,650,65,100,3.0,17.8,yes
+8165013017,12734 OAK ST,Residential,Two Units,9643,2,1956,132580,117218,2,Lambert/Washington,Eastside Transit Corridor,2313,55,80,2.5,17.7,yes
+8168022045,8612 NOGAL AVE,Residential,Single,7673,1,1957,141915,102091,2,Lambert/Washington,Eastside Transit Corridor,1046,65,100,3.0,17.6,yes
+8168025011,12524 EVARO DR,Residential,Single,7646,1,1963,37219,44727,2,Lambert/Washington,Eastside Transit Corridor,823,65,100,3.0,17.6,yes
+8170031003,12568 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7668,0,1960,284339,435216,2,Lambert/Washington,Eastside Transit Corridor,1250,65,100,3.0,17.6,yes
+8168022044,8618 NOGAL AVE,Residential,Single,7618,1,1957,456919,169789,2,Lambert/Washington,Eastside Transit Corridor,990,65,100,3.0,17.5,yes
+8168025008,12506 EVARO DR,Residential,Single,7635,1,1963,177924,107377,2,Lambert/Washington,Eastside Transit Corridor,566,65,100,3.0,17.5,yes
+8170036001,12519 LAMBERT RD,Commercial,Wholesale & Manufacturing Outlets,7639,1,1954,245174,85806,2,Lambert/Washington,Eastside Transit Corridor,559,65,100,3.0,17.5,yes
+8168019009,8641 NOGAL AVE,Residential,Single,7593,1,1956,135491,107087,2,Lambert/Washington,Eastside Transit Corridor,735,65,100,3.0,17.4,yes
+8168021015,12504 MCGEE DR,Residential,Single,9489,1,1946,98792,91840,2,Lambert/Washington,Eastside Transit Corridor,1786,55,80,2.5,17.4,yes
+8168022046,8606 NOGAL AVE,Residential,Single,7590,1,1957,482000,300000,2,Lambert/Washington,Eastside Transit Corridor,1104,65,100,3.0,17.4,yes
+8170036008,12590 ADLER DR,Residential,Single,7569,1,1950,83911,111244,2,Lambert/Washington,Eastside Transit Corridor,832,65,100,3.0,17.4,yes
+8166008016,12609 DANBROOK DR,Residential,Single,7541,1,1947,442124,160764,2,Lambert/Washington,Eastside Transit Corridor,1250,65,100,3.0,17.3,yes
+8166008017,12613 DANBROOK DR,Residential,Single,7532,1,1947,487524,192076,2,Lambert/Washington,Eastside Transit Corridor,1297,65,100,3.0,17.3,yes
+8166007038,12603 FOXLEY DR,Residential,Single,9346,1,1947,468916,116551,2,Lambert/Washington,Eastside Transit Corridor,1378,55,80,2.5,17.2,yes
+8141019012,7743 PICKERING AVE,Residential,Two Units,9341,2,1922,426163,202931,2,Lambert/Washington,Eastside Transit Corridor,2190,55,80,2.5,17.2,yes
+8141020009,7722 PICKERING AVE,Residential,Five or more apartments,9368,5,1953,689785,291832,2,Lambert/Washington,Eastside Transit Corridor,2562,55,80,2.5,17.2,yes
+8141038032,12725 WHITTIER BLVD,Commercial,Commercial,9378,0,,478297,0,2,Lambert/Washington,Eastside Transit Corridor,2557,55,80,2.5,17.2,yes
+8166006042,12603 DUNTON DR,Residential,Single,9298,1,1947,67335,71029,2,Lambert/Washington,Eastside Transit Corridor,1633,55,80,2.5,17.1,yes
+8165009001,12723 CULLEN ST,Residential,Single,9303,1,1951,305468,76365,2,Lambert/Washington,Eastside Transit Corridor,2106,55,80,2.5,17.1,yes
+8170032030,12524 PERSING DR,Residential,Two Units,7467,2,1947,159215,89645,2,Lambert/Washington,Eastside Transit Corridor,916,65,100,3.0,17.1,yes
+8166011015,8910 VILLA DR,Residential,Two Units,9242,2,1937,301927,103559,2,Lambert/Washington,Eastside Transit Corridor,2126,55,80,2.5,17.0,yes
+8168021002,8915 SANTA FE SPRINGS RD,Residential,Single,9247,1,1949,284874,71213,2,Lambert/Washington,Eastside Transit Corridor,2142,55,80,2.5,17.0,yes
+8168022032,12531 MCGEE DR,Residential,Single,9258,1,1952,21716,45980,2,Lambert/Washington,Eastside Transit Corridor,1767,55,80,2.5,17.0,yes
+8165005036,12629 HOMEPARK DR,Residential,Single,9265,1,1950,89309,181467,2,Lambert/Washington,Eastside Transit Corridor,1419,55,80,2.5,17.0,yes
+8168022001,8843 SANTA FE SPRINGS RD,Commercial,Store Combination,9137,1,1948,440030,159323,2,Lambert/Washington,Eastside Transit Corridor,1944,55,80,2.5,16.8,yes
+8170032028,12534 PERSING DR,Residential,Single,7310,1,1928,32221,12215,2,Lambert/Washington,Eastside Transit Corridor,929,65,100,3.0,16.8,yes
+8166002018,8918 SANTA FE SPRINGS RD,Residential,Single,9069,1,1944,655764,108929,2,Lambert/Washington,Eastside Transit Corridor,2302,55,80,2.5,16.7,yes
+8168022031,12523 MCGEE DR,Residential,Single,9101,1,1948,266480,66613,2,Lambert/Washington,Eastside Transit Corridor,1731,55,80,2.5,16.7,yes
+8168019013,12500 PENNANT PL,Residential,Single,7248,1,1956,263318,107957,2,Lambert/Washington,Eastside Transit Corridor,496,65,100,3.0,16.6,yes
+8165005034,12617 HOMEPARK DR,Residential,Single,9024,1,1953,47073,32173,2,Lambert/Washington,Eastside Transit Corridor,1329,55,80,2.5,16.6,yes
+8166008011,12622 LAMBERT RD,Residential,Three Units (Any Combination),7208,3,1949,314009,125600,2,Lambert/Washington,Eastside Transit Corridor,1297,65,100,3.0,16.5,yes
+8166008012,12614 LAMBERT RD,Commercial,Store Combination,7202,7,1954,314009,376811,2,Lambert/Washington,Eastside Transit Corridor,1248,65,100,3.0,16.5,yes
+8170037016,12113 ROSE HEDGE DR,Residential,Single,8935,1,1979,240376,158365,2,Lambert/Washington,Eastside Transit Corridor,2416,55,80,2.5,16.4,yes
+8165017001,12901 WILSHIRE DR,Residential,Single,8798,1,1949,30973,40977,2,Lambert/Washington,Eastside Transit Corridor,2032,55,80,2.5,16.2,yes
+8165017021,12902 HELMER DR,Residential,Single,8803,1,1924,30973,20970,2,Lambert/Washington,Eastside Transit Corridor,2045,55,80,2.5,16.2,yes
+8165005035,12621 HOMEPARK DR,Residential,Single,8767,1,1953,619142,88329,2,Lambert/Washington,Eastside Transit Corridor,1373,55,80,2.5,16.1,yes
+8165005910,8431 MILTON AVE,Residential,Two Units,8767,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,1982,55,80,2.5,16.1,yes
+8170032023,12560 PERSING DR,Residential,Two Units,6961,2,,31452,119808,2,Lambert/Washington,Eastside Transit Corridor,1011,65,100,3.0,16.0,yes
+8170036010,12578 ADLER DR,Residential,Single,6916,1,1941,342264,114823,2,Lambert/Washington,Eastside Transit Corridor,709,65,100,3.0,15.9,yes
+8165003023,8400 SHULMAN AVE,Residential,Single,8669,1,1950,329192,97155,2,Lambert/Washington,Eastside Transit Corridor,1770,55,80,2.5,15.9,yes
+8165016011,12945 HELMER DR,Residential,Three Units (Any Combination),8657,3,1958,235066,352602,2,Lambert/Washington,Eastside Transit Corridor,2482,55,80,2.5,15.9,yes
+8165018019,8642 MILTON AVE,Residential,Single,8682,1,1924,166508,120355,2,Lambert/Washington,Eastside Transit Corridor,2029,55,80,2.5,15.9,yes
+8165018011,8635 GREENLEAF AVE,Commercial,Store Combination,8602,1,1905,613378,330035,2,Lambert/Washington,Eastside Transit Corridor,2442,55,80,2.5,15.8,yes
+8141038018,12804 LA CUARTA ST,Residential,Five or more apartments,8595,6,1926,437627,375109,2,Lambert/Washington,Eastside Transit Corridor,2594,55,80,2.5,15.8,yes
+8170036009,12586 ADLER DR,Residential,Single,6830,1,1954,428723,120571,2,Lambert/Washington,Eastside Transit Corridor,771,65,100,3.0,15.7,yes
+8165013013,12800 OAK ST,Residential,Three Units (Any Combination),8528,3,1957,885360,476340,2,Lambert/Washington,Eastside Transit Corridor,2413,55,80,2.5,15.7,yes
+8141020010,7726 PICKERING AVE,Residential,Four Units (Any Combination),8524,4,1947,639540,344760,2,Lambert/Washington,Eastside Transit Corridor,2528,55,80,2.5,15.7,yes
+8165011046,12719 OAK ST,Commercial,Parking Lots (Commercial Use Properties),8469,0,1961,865945,21648,2,Lambert/Washington,Eastside Transit Corridor,2342,55,80,2.5,15.6,yes
+8165005031,12705 HOMEPARK DR,Residential,Single,8456,1,1959,43440,13159,2,Lambert/Washington,Eastside Transit Corridor,1593,55,80,2.5,15.5,yes
+8170037014,12120 ROSE HEDGE DR,Residential,Single,8431,1,1979,81513,138574,2,Lambert/Washington,Eastside Transit Corridor,2272,55,80,2.5,15.5,yes
+8168025007,12502 EVARO DR,Residential,Single,6711,1,1963,204027,124203,2,Lambert/Washington,Eastside Transit Corridor,604,65,100,3.0,15.4,yes
+8170031005,12558 PUTNAM ST,Residential,Single,6708,0,,224438,0,2,Lambert/Washington,Eastside Transit Corridor,1222,65,100,3.0,15.4,yes
+8170031020,12555 PERSING DR,Residential,Single,6729,1,1929,165894,61797,2,Lambert/Washington,Eastside Transit Corridor,1144,65,100,3.0,15.4,yes
+8141019021,7749 PICKERING AVE,Residential,Four Units (Any Combination),8385,4,1987,34920,398644,2,Lambert/Washington,Eastside Transit Corridor,2177,55,80,2.5,15.4,yes
+8168022033,12539 MCGEE DR,Residential,Single,8341,1,1948,476503,305877,2,Lambert/Washington,Eastside Transit Corridor,1804,55,80,2.5,15.3,yes
+8170031019,12549 PERSING DR,Residential,Single,6673,1,1938,372073,199837,2,Lambert/Washington,Eastside Transit Corridor,1127,65,100,3.0,15.3,yes
+8170031004,12562 PUTNAM ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6640,0,1965,221583,236356,2,Lambert/Washington,Eastside Transit Corridor,1235,65,100,3.0,15.2,yes
+8141017013,7661 PICKERING AVE,Residential,Single,8269,1,1947,184175,63184,2,Lambert/Washington,Eastside Transit Corridor,2620,55,80,2.5,15.2,yes
+8170031018,12543 PERSING DR,Residential,Single,6584,1,1948,495713,227755,2,Lambert/Washington,Eastside Transit Corridor,1113,65,100,3.0,15.1,yes
+8141023013,12703 LA CUARTA ST,Residential,Five or more apartments,8207,7,1973,1027532,481801,2,Lambert/Washington,Eastside Transit Corridor,2313,55,80,2.5,15.1,yes
+8170031007,12548 PUTNAM ST,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6592,2,1930,361734,341636,2,Lambert/Washington,Eastside Transit Corridor,1207,65,100,3.0,15.1,yes
+8141018903,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,8089,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2204,55,80,2.5,14.9,yes
+8141023012,7957 MILTON AVE,Residential,Four Units (Any Combination),8132,4,1962,662734,433846,2,Lambert/Washington,Eastside Transit Corridor,2463,55,80,2.5,14.9,yes
+8170031016,12531 PERSING DR,Residential,Single,6509,1,1938,180359,111834,2,Lambert/Washington,Eastside Transit Corridor,1096,65,100,3.0,14.9,yes
+8168025002,8651 NOGAL AVE,Residential,Single,6433,1,1946,36473,109606,2,Lambert/Washington,Eastside Transit Corridor,761,65,100,3.0,14.8,yes
+8168025006,12501 EVARO DR,Residential,Single,6458,1,1963,175664,54855,2,Lambert/Washington,Eastside Transit Corridor,686,65,100,3.0,14.8,yes
+8165007015,12756 CULLEN ST,Residential,Single,8043,1,1951,225482,56365,2,Lambert/Washington,Eastside Transit Corridor,2134,55,80,2.5,14.8,yes
+8141038901,12705 WHITTIER BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",8063,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2432,55,80,2.5,14.8,yes
+8168018051,,Commercial,Parking Lots (Commercial Use Properties),6343,0,2000,76739,12840,2,Lambert/Washington,Eastside Transit Corridor,310,65,100,3.0,14.6,yes
+8168025001,8645 NOGAL AVE,Residential,Single,6369,1,1963,68348,138796,2,Lambert/Washington,Eastside Transit Corridor,730,65,100,3.0,14.6,yes
+8165018001,12821 LAMBERT RD,Residential,Single,7916,1,1925,64978,97475,2,Lambert/Washington,Eastside Transit Corridor,2031,55,80,2.5,14.5,yes
+8168019017,12513 PENNANT PL,Residential,Single,6270,1,1948,384852,219364,2,Lambert/Washington,Eastside Transit Corridor,637,65,100,3.0,14.4,yes
+8168025005,12529 EVARO DR,Residential,Single,6280,1,1963,56055,71129,2,Lambert/Washington,Eastside Transit Corridor,756,65,100,3.0,14.4,yes
+8170034007,12451 LAMBERT RD,Residential,Two Units,6270,2,1953,32223,35469,2,Lambert/Washington,Eastside Transit Corridor,244,65,100,3.0,14.4,yes
+8141019014,7753 PICKERING AVE,Residential,Two Units,7836,2,1922,353087,118336,2,Lambert/Washington,Eastside Transit Corridor,2166,55,80,2.5,14.4,yes
+8141021023,12623 LA CUARTA ST,Residential,Three Units (Any Combination),7854,3,1948,304655,208401,2,Lambert/Washington,Eastside Transit Corridor,2140,55,80,2.5,14.4,yes
+8166006040,12608 FOXLEY DR,Residential,Single,7761,1,1947,289916,107690,2,Lambert/Washington,Eastside Transit Corridor,1554,55,80,2.5,14.3,yes
+8168019028,12519 PENNANT PL,Residential,Single,6214,1,1955,325682,128879,2,Lambert/Washington,Eastside Transit Corridor,689,65,100,3.0,14.3,yes
+8168019030,12523 PENNANT PL,Residential,Single,6242,1,1961,164598,73670,2,Lambert/Washington,Eastside Transit Corridor,741,65,100,3.0,14.3,yes
+8168025012,12528 EVARO DR,Residential,Single,6230,1,1954,333970,147413,2,Lambert/Washington,Eastside Transit Corridor,856,65,100,3.0,14.3,yes
+8170037009,7725 PAUL DR,Residential,Single,7799,1,1979,173178,108510,2,Lambert/Washington,Eastside Transit Corridor,2140,55,80,2.5,14.3,yes
+8166006037,12622 FOXLEY DR,Residential,Single,7716,1,1947,178443,81012,2,Lambert/Washington,Eastside Transit Corridor,1668,55,80,2.5,14.2,yes
+8166006039,12612 FOXLEY DR,Residential,Single,7743,1,1947,538790,134696,2,Lambert/Washington,Eastside Transit Corridor,1591,55,80,2.5,14.2,yes
+8168019012,12502 PENNANT PL,Residential,Single,6202,1,1955,288966,44650,2,Lambert/Washington,Eastside Transit Corridor,566,65,100,3.0,14.2,yes
+8168019016,12507 PENNANT PL,Residential,Single,6199,1,2023,270608,299676,2,Lambert/Washington,Eastside Transit Corridor,585,65,100,3.0,14.2,yes
+8168025010,12520 EVARO DR,Residential,Single,6184,1,1963,219818,97235,2,Lambert/Washington,Eastside Transit Corridor,743,65,100,3.0,14.2,yes
+8166010007,12934 DANBROOK DR,Residential,Two Units,7755,2,1947,86796,151027,2,Lambert/Washington,Eastside Transit Corridor,2606,55,80,2.5,14.2,yes
+8166011001,12904 FOXLEY DR,Residential,Single,7727,1,1947,241283,143584,2,Lambert/Washington,Eastside Transit Corridor,2448,55,80,2.5,14.2,yes
+8170032027,12540 PERSING DR,Residential,Single,6199,1,1937,54821,82239,2,Lambert/Washington,Eastside Transit Corridor,942,65,100,3.0,14.2,yes
+8165011037,12640 WHITTIER BLVD,Commercial,Professional Buildings,7749,0,1929,227375,56185,2,Lambert/Washington,Eastside Transit Corridor,2231,55,80,2.5,14.2,yes
+8166004020,12710 OVAL DR,Residential,Single,7676,1,1947,263318,26325,2,Lambert/Washington,Eastside Transit Corridor,2095,55,80,2.5,14.1,yes
+8166006036,12632 FOXLEY DR,Residential,Single,7668,1,1947,73777,62133,2,Lambert/Washington,Eastside Transit Corridor,1748,55,80,2.5,14.1,yes
+8166006038,12618 FOXLEY DR,Residential,Single,7695,1,1947,247653,183071,2,Lambert/Washington,Eastside Transit Corridor,1630,55,80,2.5,14.1,yes
+8166006056,12628 FOXLEY DR,Residential,Single,7673,1,1947,157607,47925,2,Lambert/Washington,Eastside Transit Corridor,1708,55,80,2.5,14.1,yes
+8166011024,12823 DUNTON DR,Residential,Three Units (Any Combination),7656,3,1940,353049,235365,2,Lambert/Washington,Eastside Transit Corridor,2392,55,80,2.5,14.1,yes
+8170031026,,Residential,Single,6126,0,,450000,0,2,Lambert/Washington,Eastside Transit Corridor,1169,65,100,3.0,14.1,yes
+8166006034,12706 FOXLEY DR,Residential,Single,7618,1,1947,34733,30721,2,Lambert/Washington,Eastside Transit Corridor,1829,55,80,2.5,14.0,yes
+8166006035,12702 FOXLEY DR,Residential,Single,7606,1,1947,427093,106770,2,Lambert/Washington,Eastside Transit Corridor,1788,55,80,2.5,14.0,yes
+8168025013,12532 EVARO DR,Residential,Single,6117,1,1955,69500,122943,2,Lambert/Washington,Eastside Transit Corridor,881,65,100,3.0,14.0,yes
+8165011029,12734 WHITTIER BLVD,Commercial,Stores,7634,0,1958,656006,320159,2,Lambert/Washington,Eastside Transit Corridor,2505,55,80,2.5,14.0,yes
+8166011022,12833 DUNTON DR,Residential,Three Units (Any Combination),7600,3,1955,101415,109868,2,Lambert/Washington,Eastside Transit Corridor,2480,55,80,2.5,14.0,yes
+8166004006,12709 MCGEE DR,Residential,Single,7553,1,1944,60918,91385,2,Lambert/Washington,Eastside Transit Corridor,2245,55,80,2.5,13.9,yes
+8166004010,12625 MCGEE DR,Residential,Single,7555,1,1944,101676,80133,2,Lambert/Washington,Eastside Transit Corridor,2116,55,80,2.5,13.9,yes
+8166006031,12722 FOXLEY DR,Residential,Single,7547,1,1947,239194,243019,2,Lambert/Washington,Eastside Transit Corridor,1954,55,80,2.5,13.9,yes
+8166006032,12716 FOXLEY DR,Residential,Single,7568,1,1947,88419,70368,2,Lambert/Washington,Eastside Transit Corridor,1912,55,80,2.5,13.9,yes
+8166006033,12712 FOXLEY DR,Residential,Single,7594,1,1947,536016,134030,2,Lambert/Washington,Eastside Transit Corridor,1870,55,80,2.5,13.9,yes
+8166007042,12629 FOXLEY DR,Residential,Single,7565,1,1947,62533,54918,2,Lambert/Washington,Eastside Transit Corridor,1595,55,80,2.5,13.9,yes
+8166007050,12717 FOXLEY DR,Residential,Single,7560,1,1947,437580,306000,2,Lambert/Washington,Eastside Transit Corridor,1812,55,80,2.5,13.9,yes
+8166011027,12809 DUNTON DR,Residential,Three Units (Any Combination),7581,3,1927,40977,58732,2,Lambert/Washington,Eastside Transit Corridor,2264,55,80,2.5,13.9,yes
+8168019002,8605 NOGAL AVE,Residential,Single,6076,1,1949,29876,55861,2,Lambert/Washington,Eastside Transit Corridor,1016,65,100,3.0,13.9,yes
+8166007029,12726 DANBROOK DR,Residential,Single,7570,1,2007,198552,368058,2,Lambert/Washington,Eastside Transit Corridor,1834,55,80,2.5,13.9,yes
+8166008027,12727 DANBROOK DR,Residential,Single,7558,1,1947,540831,135201,2,Lambert/Washington,Eastside Transit Corridor,1772,55,80,2.5,13.9,yes
+8166010001,12902 DANBROOK DR,Residential,Single,7549,2,1925,124494,289228,2,Lambert/Washington,Eastside Transit Corridor,2317,55,80,2.5,13.9,yes
+8166010013,12913 FOXLEY DR,Residential,Two Units,7548,2,1920,475838,121858,2,Lambert/Washington,Eastside Transit Corridor,2465,55,80,2.5,13.9,yes
+8166010015,12903 FOXLEY DR,Residential,Two Units,7574,2,,170335,155023,2,Lambert/Washington,Eastside Transit Corridor,2371,55,80,2.5,13.9,yes
+8166010027,12819 FOXLEY DR,Residential,Two Units,7551,2,1980,243112,192336,2,Lambert/Washington,Eastside Transit Corridor,2185,55,80,2.5,13.9,yes
+8166011003,12910 FOXLEY DR,Residential,Two Units,7582,2,1923,356536,146930,2,Lambert/Washington,Eastside Transit Corridor,2539,55,80,2.5,13.9,yes
+8166011019,12824 FOXLEY DR,Residential,Four Units (Any Combination),7595,4,1961,250807,167742,2,Lambert/Washington,Eastside Transit Corridor,2313,55,80,2.5,13.9,yes
+8170032029,12528 PERSING DR,Residential,Single,6034,1,1959,164533,70502,2,Lambert/Washington,Eastside Transit Corridor,922,65,100,3.0,13.9,yes
+8166004002,12729 MCGEE DR,Residential,Single,7516,1,1944,304016,80545,2,Lambert/Washington,Eastside Transit Corridor,2383,55,80,2.5,13.8,yes
+8166004003,12723 MCGEE DR,Residential,Single,7506,1,1944,59287,141365,2,Lambert/Washington,Eastside Transit Corridor,2348,55,80,2.5,13.8,yes
+8166004004,12719 MCGEE DR,Residential,Single,7519,1,1944,209740,52423,2,Lambert/Washington,Eastside Transit Corridor,2313,55,80,2.5,13.8,yes
+8166004005,12713 MCGEE DR,Residential,Single,7534,1,1944,399646,115296,2,Lambert/Washington,Eastside Transit Corridor,2278,55,80,2.5,13.8,yes
+8166004007,12703 MCGEE DR,Residential,Single,7510,1,1944,296807,92085,2,Lambert/Washington,Eastside Transit Corridor,2211,55,80,2.5,13.8,yes
+8166004008,12635 MCGEE DR,Residential,Single,7511,1,1944,194837,147835,2,Lambert/Washington,Eastside Transit Corridor,2179,55,80,2.5,13.8,yes
+8166004009,12629 MCGEE DR,Residential,Single,7512,1,1944,145641,82635,2,Lambert/Washington,Eastside Transit Corridor,2147,55,80,2.5,13.8,yes
+8166004011,12619 MCGEE DR,Residential,Single,7537,1,1944,60918,91385,2,Lambert/Washington,Eastside Transit Corridor,2086,55,80,2.5,13.8,yes
+8166006030,12726 FOXLEY DR,Residential,Single,7521,2,1947,344468,137254,2,Lambert/Washington,Eastside Transit Corridor,1997,55,80,2.5,13.8,yes
+8166006052,12723 DUNTON DR,Residential,Single,7524,1,1947,376723,94176,2,Lambert/Washington,Eastside Transit Corridor,2051,55,80,2.5,13.8,yes
+8166006055,12729 DUNTON DR,Residential,Single,7513,1,1947,262693,32826,2,Lambert/Washington,Eastside Transit Corridor,2091,55,80,2.5,13.8,yes
+8166007031,12706 DANBROOK DR,Residential,Single,7513,1,1947,77461,83680,2,Lambert/Washington,Eastside Transit Corridor,1650,55,80,2.5,13.8,yes
+8166007032,12632 DANBROOK DR,Residential,Single,7497,1,1947,35312,120362,2,Lambert/Washington,Eastside Transit Corridor,1559,55,80,2.5,13.8,yes
+8166007033,12628 DANBROOK DR,Residential,Single,7524,1,1948,80392,118840,2,Lambert/Washington,Eastside Transit Corridor,1514,55,80,2.5,13.8,yes
+8166007034,12622 DANBROOK DR,Residential,Single,7526,1,1947,157143,194139,2,Lambert/Washington,Eastside Transit Corridor,1469,55,80,2.5,13.8,yes
+8166007035,12618 DANBROOK DR,Residential,Single,7508,2,1947,409039,421722,2,Lambert/Washington,Eastside Transit Corridor,1424,55,80,2.5,13.8,yes
+8166007036,12612 DANBROOK DR,Residential,Single,7529,1,1947,172627,117251,2,Lambert/Washington,Eastside Transit Corridor,1380,55,80,2.5,13.8,yes
+8166007039,12613 FOXLEY DR,Residential,Single,7517,1,1947,149640,89832,2,Lambert/Washington,Eastside Transit Corridor,1470,55,80,2.5,13.8,yes
+8166007040,12619 FOXLEY DR,Residential,Single,7517,1,1947,552091,138015,2,Lambert/Washington,Eastside Transit Corridor,1511,55,80,2.5,13.8,yes
+8166007041,12623 FOXLEY DR,Residential,Single,7529,1,1947,328427,82104,2,Lambert/Washington,Eastside Transit Corridor,1553,55,80,2.5,13.8,yes
+8166007043,12713 FOXLEY DR,Residential,Single,7511,1,1947,214101,29813,2,Lambert/Washington,Eastside Transit Corridor,1768,55,80,2.5,13.8,yes
+8166007046,12608 DANBROOK DR,Residential,Single,7492,1,1947,70404,89953,2,Lambert/Washington,Eastside Transit Corridor,1337,55,80,2.5,13.8,yes
+8166007047,12609 FOXLEY DR,Residential,Single,7524,1,1947,126757,141433,2,Lambert/Washington,Eastside Transit Corridor,1429,55,80,2.5,13.8,yes
+8166007048,12633 FOXLEY DR,Residential,Single,7501,1,1947,139030,133383,2,Lambert/Washington,Eastside Transit Corridor,1638,55,80,2.5,13.8,yes
+8166007049,12703 FOXLEY DR,Residential,Single,7518,1,1947,152517,83932,2,Lambert/Washington,Eastside Transit Corridor,1681,55,80,2.5,13.8,yes
+8166007051,12723 FOXLEY DR,Residential,Single,7494,1,1947,148849,56398,2,Lambert/Washington,Eastside Transit Corridor,1857,55,80,2.5,13.8,yes
+8166007052,12709 FOXLEY DR,Residential,Single,7511,1,1947,201639,51938,2,Lambert/Washington,Eastside Transit Corridor,1724,55,80,2.5,13.8,yes
+8166007053,12712 DANBROOK DR,Residential,Single,7514,1,1947,35312,84050,2,Lambert/Washington,Eastside Transit Corridor,1695,55,80,2.5,13.8,yes
+8166007054,12702 DANBROOK DR,Residential,Single,7536,1,1947,206510,109105,2,Lambert/Washington,Eastside Transit Corridor,1604,55,80,2.5,13.8,yes
+8166007055,12716 DANBROOK DR,Residential,Single,7541,1,1947,149657,81258,2,Lambert/Washington,Eastside Transit Corridor,1741,55,80,2.5,13.8,yes
+8166007056,12727 FOXLEY DR,Residential,Single,7506,1,1947,468129,117030,2,Lambert/Washington,Eastside Transit Corridor,1902,55,80,2.5,13.8,yes
+8166008018,12619 DANBROOK DR,Residential,Single,7510,1,1947,251944,62979,2,Lambert/Washington,Eastside Transit Corridor,1344,55,80,2.5,13.8,yes
+8166008019,12623 DANBROOK DR,Residential,Single,7518,1,1947,293459,168265,2,Lambert/Washington,Eastside Transit Corridor,1390,55,80,2.5,13.8,yes
+8166008020,12629 DANBROOK DR,Residential,Single,7502,1,1947,218361,159655,2,Lambert/Washington,Eastside Transit Corridor,1438,55,80,2.5,13.8,yes
+8166008021,12633 DANBROOK DR,Residential,Single,7523,1,1947,210636,240390,2,Lambert/Washington,Eastside Transit Corridor,1485,55,80,2.5,13.8,yes
+8166008022,12703 DANBROOK DR,Residential,Single,7521,2,1947,219233,133253,2,Lambert/Washington,Eastside Transit Corridor,1532,55,80,2.5,13.8,yes
+8166011016,12806 FOXLEY DR,Residential,Two Units,7508,3,1958,514136,283241,2,Lambert/Washington,Eastside Transit Corridor,2180,55,80,2.5,13.8,yes
+8166011025,12819 DUNTON DR,Residential,Three Units (Any Combination),7526,3,1929,356098,272362,2,Lambert/Washington,Eastside Transit Corridor,2349,55,80,2.5,13.8,yes
+8166011026,12813 DUNTON DR,Residential,Three Units (Any Combination),7504,3,1926,290034,166762,2,Lambert/Washington,Eastside Transit Corridor,2307,55,80,2.5,13.8,yes
+8166007030,12722 DANBROOK DR,Residential,Single,7513,1,1947,261028,77250,2,Lambert/Washington,Eastside Transit Corridor,1787,55,80,2.5,13.8,yes
+8166008023,12707 DANBROOK DR,Residential,Single,7519,1,1947,159422,110248,2,Lambert/Washington,Eastside Transit Corridor,1580,55,80,2.5,13.8,yes
+8166008024,12713 DANBROOK DR,Residential,Single,7511,1,1947,293087,72795,2,Lambert/Washington,Eastside Transit Corridor,1628,55,80,2.5,13.8,yes
+8166008025,12717 DANBROOK DR,Residential,Single,7512,1,1947,72400,137622,2,Lambert/Washington,Eastside Transit Corridor,1676,55,80,2.5,13.8,yes
+8166008026,12723 DANBROOK DR,Residential,Single,7518,1,1947,433710,108426,2,Lambert/Washington,Eastside Transit Corridor,1724,55,80,2.5,13.8,yes
+8166009009,12921 DANBROOK DR,Residential,Two Units,7536,2,1956,171336,158706,2,Lambert/Washington,Eastside Transit Corridor,2465,55,80,2.5,13.8,yes
+8166009010,12919 DANBROOK DR,Residential,Two Units,7514,2,1926,262422,159611,2,Lambert/Washington,Eastside Transit Corridor,2416,55,80,2.5,13.8,yes
+8166009011,12911 DANBROOK DR,Residential,Three Units (Any Combination),7515,3,1956,795906,224975,2,Lambert/Washington,Eastside Transit Corridor,2367,55,80,2.5,13.8,yes
+8166009012,12907 1/2 DANBROOK DR,Residential,Three Units (Any Combination),7535,3,1959,328371,154986,2,Lambert/Washington,Eastside Transit Corridor,2318,55,80,2.5,13.8,yes
+8166009013,12903 DANBROOK DR,Residential,Two Units,7505,2,1962,287579,212560,2,Lambert/Washington,Eastside Transit Corridor,2269,55,80,2.5,13.8,yes
+8166009022,12835 DANBROOK DR,Residential,Single,7526,1,1924,145541,58442,2,Lambert/Washington,Eastside Transit Corridor,2220,55,80,2.5,13.8,yes
+8166009023,12829 DANBROOK DR,Residential,Three Units (Any Combination),7505,3,1928,216604,78976,2,Lambert/Washington,Eastside Transit Corridor,2172,55,80,2.5,13.8,yes
+8166009024,12823 DANBROOK DR,Residential,Three Units (Any Combination),7522,3,1959,425064,330290,2,Lambert/Washington,Eastside Transit Corridor,2123,55,80,2.5,13.8,yes
+8166009025,12817 DANBROOK DR,Residential,Two Units,7536,2,1975,176144,281990,2,Lambert/Washington,Eastside Transit Corridor,2074,55,80,2.5,13.8,yes
+8166009026,12813 DANBROOK DR,Residential,Three Units (Any Combination),7498,3,1924,242264,184649,2,Lambert/Washington,Eastside Transit Corridor,2025,55,80,2.5,13.8,yes
+8166010002,12906 DANBROOK DR,Residential,Two Units,7510,2,1970,329150,144819,2,Lambert/Washington,Eastside Transit Corridor,2365,55,80,2.5,13.8,yes
+8166010003,12910 DANBROOK DR,Residential,Two Units,7511,2,1920,671106,259782,2,Lambert/Washington,Eastside Transit Corridor,2413,55,80,2.5,13.8,yes
+8166010004,12916 DANBROOK DR,Residential,Two Units,7541,2,1964,478584,184150,2,Lambert/Washington,Eastside Transit Corridor,2461,55,80,2.5,13.8,yes
+8166010006,12926 DANBROOK DR,Residential,Two Units,7522,2,1947,583524,314307,2,Lambert/Washington,Eastside Transit Corridor,2558,55,80,2.5,13.8,yes
+8166010010,12927 FOXLEY DR,Residential,Two Units,7531,2,1949,485176,244265,2,Lambert/Washington,Eastside Transit Corridor,2607,55,80,2.5,13.8,yes
+8166010011,12923 FOXLEY DR,Residential,Two Units,7510,2,1956,276199,184940,2,Lambert/Washington,Eastside Transit Corridor,2559,55,80,2.5,13.8,yes
+8166010012,12919 FOXLEY DR,Residential,Two Units,7528,2,1962,234878,245219,2,Lambert/Washington,Eastside Transit Corridor,2512,55,80,2.5,13.8,yes
+8166010014,12907 FOXLEY DR,Residential,Two Units,7532,2,1926,568601,557560,2,Lambert/Washington,Eastside Transit Corridor,2418,55,80,2.5,13.8,yes
+8166010018,12806 DANBROOK DR,Residential,Two Units,7514,2,1945,421663,153939,2,Lambert/Washington,Eastside Transit Corridor,2032,55,80,2.5,13.8,yes
+8166010019,12812 DANBROOK DR,Residential,Single,7532,1,1924,235196,115236,2,Lambert/Washington,Eastside Transit Corridor,2079,55,80,2.5,13.8,yes
+8166010020,12818 DANBROOK DR,Residential,Two Units,7519,2,1963,364302,133104,2,Lambert/Washington,Eastside Transit Corridor,2127,55,80,2.5,13.8,yes
+8166010021,12822 DANBROOK DR,Residential,Single,7500,1,1926,328580,164586,2,Lambert/Washington,Eastside Transit Corridor,2174,55,80,2.5,13.8,yes
+8166010022,12828 DANBROOK DR,Residential,Two Units,7540,2,1923,326694,250897,2,Lambert/Washington,Eastside Transit Corridor,2222,55,80,2.5,13.8,yes
+8166010023,12832 DANBROOK DR,Residential,Two Units,7489,2,1924,206505,101976,2,Lambert/Washington,Eastside Transit Corridor,2270,55,80,2.5,13.8,yes
+8166010025,12829 FOXLEY DR,Residential,Single,7511,1,1958,40977,13633,2,Lambert/Washington,Eastside Transit Corridor,2278,55,80,2.5,13.8,yes
+8166010026,12825 FOXLEY DR,Residential,Two Units,7530,2,1953,149731,99152,2,Lambert/Washington,Eastside Transit Corridor,2231,55,80,2.5,13.8,yes
+8166010028,12813 FOXLEY DR,Residential,Single,7529,1,1927,36977,49468,2,Lambert/Washington,Eastside Transit Corridor,2139,55,80,2.5,13.8,yes
+8166010029,12809 FOXLEY DR,Residential,Two Units,7498,2,1923,59724,257711,2,Lambert/Washington,Eastside Transit Corridor,2093,55,80,2.5,13.8,yes
+8166011004,12916 FOXLEY DR,Residential,Two Units,7540,2,1923,398719,194877,2,Lambert/Washington,Eastside Transit Corridor,2585,55,80,2.5,13.8,yes
+8166011005,12920 FOXLEY DR,Residential,Two Units,7495,2,1995,478716,341940,2,Lambert/Washington,Eastside Transit Corridor,2630,55,80,2.5,13.8,yes
+8166011012,12915 DUNTON DR,Residential,Single,7511,1,1950,51262,154488,2,Lambert/Washington,Eastside Transit Corridor,2612,55,80,2.5,13.8,yes
+8166011013,12909 DUNTON DR,Residential,Two Units,7504,2,1956,376811,138157,2,Lambert/Washington,Eastside Transit Corridor,2568,55,80,2.5,13.8,yes
+8166011014,12903 DUNTON DR,Residential,Single,7506,1,1925,179303,45191,2,Lambert/Washington,Eastside Transit Corridor,2524,55,80,2.5,13.8,yes
+8166011017,12814 FOXLEY DR,Residential,Three Units (Any Combination),7508,3,1960,75827,109135,2,Lambert/Washington,Eastside Transit Corridor,2224,55,80,2.5,13.8,yes
+8166011018,12818 FOXLEY DR,Residential,Two Units,7506,2,1927,556614,457776,2,Lambert/Washington,Eastside Transit Corridor,2268,55,80,2.5,13.8,yes
+8166011020,12826 FOXLEY DR,Residential,Two Units,7518,2,1946,162001,167519,2,Lambert/Washington,Eastside Transit Corridor,2358,55,80,2.5,13.8,yes
+8166011023,12829 DUNTON DR,Residential,Two Units,7494,2,1954,536647,390286,2,Lambert/Washington,Eastside Transit Corridor,2437,55,80,2.5,13.8,yes
+8170032013,12595 ADLER DR,Residential,Single,6001,1,1949,245071,70306,2,Lambert/Washington,Eastside Transit Corridor,924,65,100,3.0,13.8,yes
+8170032026,12544 PERSING DR,Residential,Single,5992,1,1937,391947,121447,2,Lambert/Washington,Eastside Transit Corridor,956,65,100,3.0,13.8,yes
+8141038042,12633 WHITTIER BLVD,Commercial,Stores,7511,0,1950,361420,243948,2,Lambert/Washington,Eastside Transit Corridor,2300,55,80,2.5,13.8,yes
+8170031030,,Industrial,Industrial,6007,0,,571771,390650,2,Lambert/Washington,Eastside Transit Corridor,1158,65,100,3.0,13.8,yes
+8166004001,12733 MCGEE DR,Residential,Single,7456,1,1944,146729,141115,2,Lambert/Washington,Eastside Transit Corridor,2419,55,80,2.5,13.7,yes
+8166006051,12719 DUNTON DR,Residential,Single,7460,1,1947,34733,30221,2,Lambert/Washington,Eastside Transit Corridor,2011,55,80,2.5,13.7,yes
+8166007044,12733 FOXLEY DR,Residential,Single,7452,1,1947,333435,83357,2,Lambert/Washington,Eastside Transit Corridor,1947,55,80,2.5,13.7,yes
+8168019010,12512 PENNANT PL,Residential,Single,5964,1,1935,271364,95088,2,Lambert/Washington,Eastside Transit Corridor,678,65,100,3.0,13.7,yes
+8165009002,12727 CULLEN ST,Residential,Single,7470,1,1951,222173,86374,2,Lambert/Washington,Eastside Transit Corridor,2141,55,80,2.5,13.7,yes
+8165012013,12815 OAK ST,Residential,Five or more apartments,7436,8,1955,988467,633328,2,Lambert/Washington,Eastside Transit Corridor,2624,55,80,2.5,13.7,yes
+8166007045,12732 DANBROOK DR,Residential,Single,7443,1,1947,397467,220814,2,Lambert/Washington,Eastside Transit Corridor,1881,55,80,2.5,13.7,yes
+8166008028,12733 DANBROOK DR,Residential,Single,7458,2,1947,388283,234620,2,Lambert/Washington,Eastside Transit Corridor,1821,55,80,2.5,13.7,yes
+8166010005,12922 DANBROOK DR,Residential,Two Units,7485,2,1924,392280,441315,2,Lambert/Washington,Eastside Transit Corridor,2510,55,80,2.5,13.7,yes
+8166010024,12833 FOXLEY DR,Residential,Two Units,7466,2,1924,131981,118769,2,Lambert/Washington,Eastside Transit Corridor,2325,55,80,2.5,13.7,yes
+8166011021,12834 FOXLEY DR,Residential,Single,7457,1,1947,419550,104886,2,Lambert/Washington,Eastside Transit Corridor,2403,55,80,2.5,13.7,yes
+8170032024,12556 PERSING DR,Residential,Single,5980,1,1930,259990,118171,2,Lambert/Washington,Eastside Transit Corridor,990,65,100,3.0,13.7,yes
+8170037001,7690 PAUL DR,Residential,Single,7470,1,1979,286752,215657,2,Lambert/Washington,Eastside Transit Corridor,2498,55,80,2.5,13.7,yes
+8166006029,12732 FOXLEY DR,Residential,Single,7390,1,1947,139365,56134,2,Lambert/Washington,Eastside Transit Corridor,2040,55,80,2.5,13.6,yes
+8166006048,12633 DUNTON DR,Residential,Single,7408,1,1947,189733,249652,2,Lambert/Washington,Eastside Transit Corridor,1856,55,80,2.5,13.6,yes
+8166006049,12709 DUNTON DR,Residential,Single,7422,1,1947,135491,82723,2,Lambert/Washington,Eastside Transit Corridor,1933,55,80,2.5,13.6,yes
+8166006050,12713 DUNTON DR,Residential,Single,7429,1,1947,406347,126475,2,Lambert/Washington,Eastside Transit Corridor,1972,55,80,2.5,13.6,yes
+8166006054,12703 DUNTON DR,Residential,Single,7397,2,1947,265796,269724,2,Lambert/Washington,Eastside Transit Corridor,1894,55,80,2.5,13.6,yes
+8168025014,8711 NOGAL AVE,Residential,Single,5926,1,1958,170194,155464,2,Lambert/Washington,Eastside Transit Corridor,924,65,100,3.0,13.6,yes
+8165005024,12637 HOMEPARK DR,Residential,Single,7407,1,1959,138093,129589,2,Lambert/Washington,Eastside Transit Corridor,1535,55,80,2.5,13.6,yes
+8165012015,12809 OAK ST,Residential,Five or more apartments,7426,8,1955,1227896,696349,2,Lambert/Washington,Eastside Transit Corridor,2582,55,80,2.5,13.6,yes
+8165013021,8323 COMSTOCK AVE,Residential,Single,7397,1,1951,291608,112368,2,Lambert/Washington,Eastside Transit Corridor,2507,55,80,2.5,13.6,yes
+8166011002,12908 FOXLEY DR,Residential,Single,7399,1,1995,78500,111524,2,Lambert/Washington,Eastside Transit Corridor,2494,55,80,2.5,13.6,yes
+8166006045,12619 DUNTON DR,Residential,Single,7326,1,1947,573052,143263,2,Lambert/Washington,Eastside Transit Corridor,1746,55,80,2.5,13.5,yes
+8166006046,12623 DUNTON DR,Residential,Single,7343,1,1947,77291,122208,2,Lambert/Washington,Eastside Transit Corridor,1782,55,80,2.5,13.5,yes
+8166006047,12629 DUNTON DR,Residential,Single,7325,1,1947,328427,198021,2,Lambert/Washington,Eastside Transit Corridor,1819,55,80,2.5,13.5,yes
+8168019011,12506 PENNANT PL,Residential,Single,5868,1,1956,298421,74598,2,Lambert/Washington,Eastside Transit Corridor,624,65,100,3.0,13.5,yes
+8165012014,8214 MILTON AVE,Residential,Three Units (Any Combination),7341,3,1939,109429,230130,2,Lambert/Washington,Eastside Transit Corridor,2540,55,80,2.5,13.5,yes
+8165015003,12822 CULLEN ST,Residential,Single,7343,1,1951,293206,128099,2,Lambert/Washington,Eastside Transit Corridor,2360,55,80,2.5,13.5,yes
+8166006043,12609 DUNTON DR,Residential,Single,7271,1,1947,629962,128489,2,Lambert/Washington,Eastside Transit Corridor,1676,55,80,2.5,13.4,yes
+8166006044,12613 DUNTON DR,Residential,Single,7282,1,1947,530228,226842,2,Lambert/Washington,Eastside Transit Corridor,1711,55,80,2.5,13.4,yes
+8170032025,12550 PERSING DR,Residential,Single,5825,1,1937,206596,153285,2,Lambert/Washington,Eastside Transit Corridor,972,65,100,3.0,13.4,yes
+8170037010,7717 PAUL DR,Residential,Single,7316,1,1979,519605,160855,2,Lambert/Washington,Eastside Transit Corridor,2212,55,80,2.5,13.4,yes
+8166004024,8818 SANTA FE SPRINGS RD,Residential,Single,7257,1,1948,199639,116740,2,Lambert/Washington,Eastside Transit Corridor,1893,55,80,2.5,13.3,yes
+8168022029,12505 MCGEE DR,Residential,Single,7241,1,1953,432783,143023,2,Lambert/Washington,Eastside Transit Corridor,1673,55,80,2.5,13.3,yes
+8141020014,7745 NEWLIN AVE,Residential,Two Units,7262,2,1949,572220,149817,2,Lambert/Washington,Eastside Transit Corridor,2515,55,80,2.5,13.3,yes
+8141021002,7903 NEWLIN AVE,Institutional,Churches,7217,0,1994,294713,133,2,Lambert/Washington,Eastside Transit Corridor,2396,55,80,2.5,13.3,no (public or institutional use)
+8170031015,12525 PERSING DR,Residential,Single,5808,1,1947,27976,174775,2,Lambert/Washington,Eastside Transit Corridor,1091,65,100,3.0,13.3,yes
+8166002016,8906 SANTA FE SPRINGS RD,Residential,Single,7170,1,1944,546522,212241,2,Lambert/Washington,Eastside Transit Corridor,2214,55,80,2.5,13.2,yes
+8166002017,8912 SANTA FE SPRINGS RD,Residential,Single,7197,1,1944,338341,84581,2,Lambert/Washington,Eastside Transit Corridor,2258,55,80,2.5,13.2,yes
+8166004013,8836 SANTA FE SPRINGS RD,Residential,Single,7178,2,1944,240529,364492,2,Lambert/Washington,Eastside Transit Corridor,2034,55,80,2.5,13.2,yes
+8166004023,8824 SANTA FE SPRINGS RD,Residential,Single,7189,1,1949,287489,52895,2,Lambert/Washington,Eastside Transit Corridor,1943,55,80,2.5,13.2,yes
+8165013005,8313 COMSTOCK AVE,Residential,Single,7183,1,1928,659940,237660,2,Lambert/Washington,Eastside Transit Corridor,2566,55,80,2.5,13.2,yes
+8165013023,8317 COMSTOCK AVE,Residential,Two Units,7164,2,1942,236423,91808,2,Lambert/Washington,Eastside Transit Corridor,2536,55,80,2.5,13.2,yes
+8165017002,12909 WILSHIRE DR,Residential,Single,7207,1,1924,392405,98092,2,Lambert/Washington,Eastside Transit Corridor,2095,55,80,2.5,13.2,yes
+8166008004,12718 LAMBERT RD,Residential,Single,7172,1,1948,91389,111915,2,Lambert/Washington,Eastside Transit Corridor,1639,55,80,2.5,13.2,yes
+8166008005,12712 LAMBERT RD,Residential,Single,7202,1,1949,280675,87148,2,Lambert/Washington,Eastside Transit Corridor,1590,55,80,2.5,13.2,yes
+8166008006,12708 LAMBERT RD,Residential,Single,7201,1,1949,154023,99183,2,Lambert/Washington,Eastside Transit Corridor,1541,55,80,2.5,13.2,yes
+8166008007,12702 LAMBERT RD,Residential,Single,7167,1,1949,439390,175704,2,Lambert/Washington,Eastside Transit Corridor,1492,55,80,2.5,13.2,yes
+8166008008,12636 LAMBERT RD,Residential,Single,7173,1,1949,436376,109093,2,Lambert/Washington,Eastside Transit Corridor,1443,55,80,2.5,13.2,yes
+8166009001,12902 LAMBERT RD,Residential,Single,7172,1,2020,532165,198733,2,Lambert/Washington,Eastside Transit Corridor,2242,55,80,2.5,13.2,yes
+8166009002,12908 LAMBERT RD,Residential,Single,7167,1,1958,476269,207194,2,Lambert/Washington,Eastside Transit Corridor,2292,55,80,2.5,13.2,yes
+8166009016,12806 LAMBERT RD,Residential,Two Units,7174,2,1913,146570,162858,2,Lambert/Washington,Eastside Transit Corridor,1946,55,80,2.5,13.2,yes
+8166009017,12812 LAMBERT RD,Residential,Two Units,7167,2,1937,638634,227310,2,Lambert/Washington,Eastside Transit Corridor,1995,55,80,2.5,13.2,yes
+8166009018,12818 LAMBERT RD,Residential,Single,7173,1,1928,174905,110855,2,Lambert/Washington,Eastside Transit Corridor,2044,55,80,2.5,13.2,yes
+8166009020,12830 1/2 LAMBERT RD,Residential,Three Units (Any Combination),7176,3,1925,281851,149891,2,Lambert/Washington,Eastside Transit Corridor,2143,55,80,2.5,13.2,yes
+8166009021,12832 LAMBERT RD,Residential,Two Units,7177,2,2011,320288,391544,2,Lambert/Washington,Eastside Transit Corridor,2193,55,80,2.5,13.2,yes
+8141019015,7757 PICKERING AVE,Residential,Three Units (Any Combination),7167,3,1962,497191,213080,2,Lambert/Washington,Eastside Transit Corridor,2154,55,80,2.5,13.2,yes
+8141020012,7737 NEWLIN AVE,Residential,Five or more apartments,7209,8,1960,229955,579530,2,Lambert/Washington,Eastside Transit Corridor,2578,55,80,2.5,13.2,yes
+8170031008,12542 PUTNAM ST,Residential,Single,5766,1,1943,423893,133859,2,Lambert/Washington,Eastside Transit Corridor,1202,65,100,3.0,13.2,yes
+8166004012,8830 SANTA FE SPRINGS RD,Residential,Two Units,7148,2,1944,605400,324600,2,Lambert/Washington,Eastside Transit Corridor,1992,55,80,2.5,13.1,yes
+8166004014,12603 MCGEE DR,Residential,Single,7128,1,1944,300834,149289,2,Lambert/Washington,Eastside Transit Corridor,2076,55,80,2.5,13.1,yes
+8166006053,12733 DUNTON DR,Residential,Single,7143,1,1947,41566,66593,2,Lambert/Washington,Eastside Transit Corridor,2132,55,80,2.5,13.1,yes
+8166008010,12626 LAMBERT RD,Residential,Single,7157,1,1949,226585,56642,2,Lambert/Washington,Eastside Transit Corridor,1346,55,80,2.5,13.1,yes
+8165017020,12908 HELMER DR,Residential,Single,7119,1,1947,282228,119693,2,Lambert/Washington,Eastside Transit Corridor,2108,55,80,2.5,13.1,yes
+8166008002,12728 LAMBERT RD,Residential,Single,7157,1,1948,367762,204717,2,Lambert/Washington,Eastside Transit Corridor,1737,55,80,2.5,13.1,yes
+8166008003,12722 LAMBERT RD,Residential,Single,7156,1,1948,55347,138824,2,Lambert/Washington,Eastside Transit Corridor,1688,55,80,2.5,13.1,yes
+8166008009,12632 LAMBERT RD,Residential,Single,7156,1,1949,268585,67141,2,Lambert/Washington,Eastside Transit Corridor,1394,55,80,2.5,13.1,yes
+8166009019,12824 LAMBERT RD,Residential,Single,7156,1,1925,368835,103155,2,Lambert/Washington,Eastside Transit Corridor,2094,55,80,2.5,13.1,yes
+8170031017,12537 PERSING DR,Residential,Single,5689,1,1937,229876,257264,2,Lambert/Washington,Eastside Transit Corridor,1104,65,100,3.0,13.1,yes
+8141020016,7757 NEWLIN AVE,Residential,Single,7138,0,,180907,0,2,Lambert/Washington,Eastside Transit Corridor,2454,55,80,2.5,13.1,yes
+8141021005,7917 NEWLIN AVE,Residential,Three Units (Any Combination),7151,3,1948,441631,248416,2,Lambert/Washington,Eastside Transit Corridor,2315,55,80,2.5,13.1,yes
+8141021024,7951 NEWLIN AVE,Residential,Two Units,7148,2,1952,443752,284453,2,Lambert/Washington,Eastside Transit Corridor,2153,55,80,2.5,13.1,yes
+8141022023,7756 NEWLIN AVE,Residential,Three Units (Any Combination),7145,3,1947,295449,236356,2,Lambert/Washington,Eastside Transit Corridor,2611,55,80,2.5,13.1,yes
+8141023010,7945 MILTON AVE,Residential,Three Units (Any Combination),7115,3,1948,152052,145628,2,Lambert/Washington,Eastside Transit Corridor,2497,55,80,2.5,13.1,yes
+8141023025,7902 NEWLIN AVE,Residential,Two Units,7151,2,1954,153686,207481,2,Lambert/Washington,Eastside Transit Corridor,2556,55,80,2.5,13.1,yes
+8165015005,8402 MILTON AVE,Residential,Single,7052,1,1951,465939,159861,2,Lambert/Washington,Eastside Transit Corridor,2248,55,80,2.5,13.0,yes
+8166008001,12732 LAMBERT RD,Residential,Single,7052,1,1949,147657,104929,2,Lambert/Washington,Eastside Transit Corridor,1787,55,80,2.5,13.0,yes
+8170037012,12102 ROSE HEDGE DR,Residential,Single,7087,1,1979,494060,175245,2,Lambert/Washington,Eastside Transit Corridor,2241,55,80,2.5,13.0,yes
+8141021008,7933 NEWLIN AVE,Residential,Two Units,7092,2,1965,216692,79733,2,Lambert/Washington,Eastside Transit Corridor,2240,55,80,2.5,13.0,yes
+8170031006,,Industrial,Industrial,5666,0,,143487,0,2,Lambert/Washington,Eastside Transit Corridor,1214,65,100,3.0,13.0,yes
+8166002015,12602 MCGEE DR,Residential,Single,7036,1,1944,74565,78090,2,Lambert/Washington,Eastside Transit Corridor,2179,55,80,2.5,12.9,yes
+8168022037,8721 SANTA FE SPRINGS RD,Residential,Single,6998,1,1945,295947,72208,2,Lambert/Washington,Eastside Transit Corridor,1496,55,80,2.5,12.9,yes
+8170034012,,Commercial,Parking Lots (Commercial Use Properties),5637,0,,379272,0,2,Lambert/Washington,Eastside Transit Corridor,342,65,100,3.0,12.9,yes
+8165013014,12738 OAK ST,Residential,Five or more apartments,7009,8,1962,936360,764694,2,Lambert/Washington,Eastside Transit Corridor,2387,55,80,2.5,12.9,yes
+8165017004,12921 WILSHIRE DR,Residential,Single,7021,2,1997,418317,231416,2,Lambert/Washington,Eastside Transit Corridor,2195,55,80,2.5,12.9,yes
+8165017005,12923 WILSHIRE DR,Residential,Single,7003,1,1926,284346,71077,2,Lambert/Washington,Eastside Transit Corridor,2245,55,80,2.5,12.9,yes
+8165017008,12939 WILSHIRE DR,Residential,Single,7002,1,1925,162727,262674,2,Lambert/Washington,Eastside Transit Corridor,2394,55,80,2.5,12.9,yes
+8165017016,12926 HELMER DR,Residential,Single,7003,1,1923,30474,42978,2,Lambert/Washington,Eastside Transit Corridor,2306,55,80,2.5,12.9,yes
+8165017017,12924 HELMER DR,Residential,Single,7022,1,1935,507659,216485,2,Lambert/Washington,Eastside Transit Corridor,2256,55,80,2.5,12.9,yes
+8165018012,12936 WILSHIRE DR,Residential,Single,7016,1,1952,39141,52160,2,Lambert/Washington,Eastside Transit Corridor,2391,55,80,2.5,12.9,yes
+8165018015,12924 WILSHIRE DR,Residential,Single,7007,1,1924,341208,107932,2,Lambert/Washington,Eastside Transit Corridor,2242,55,80,2.5,12.9,yes
+8165018016,12918 WILSHIRE DR,Residential,Single,7005,1,1924,499392,124848,2,Lambert/Washington,Eastside Transit Corridor,2191,55,80,2.5,12.9,yes
+8165018017,12912 WILSHIRE DR,Residential,Single,7003,1,1947,196949,51384,2,Lambert/Washington,Eastside Transit Corridor,2141,55,80,2.5,12.9,yes
+8165018018,12908 WILSHIRE DR,Residential,Single,7003,1,1944,147749,82673,2,Lambert/Washington,Eastside Transit Corridor,2091,55,80,2.5,12.9,yes
+8141021004,7911 NEWLIN AVE,Institutional,Churches,7040,0,1995,214146,133,2,Lambert/Washington,Eastside Transit Corridor,2342,55,80,2.5,12.9,no (public or institutional use)
+8141021011,7947 NEWLIN AVE,Residential,Five or more apartments,7005,5,1950,118318,268371,2,Lambert/Washington,Eastside Transit Corridor,2174,55,80,2.5,12.9,yes
+8141023005,7921 MILTON AVE,Residential,Two Units,7001,2,1948,176740,107574,2,Lambert/Washington,Eastside Transit Corridor,2598,55,80,2.5,12.9,yes
+8141038005,12717 WHITTIER BLVD,Commercial,Office Buildings,7019,0,1993,432972,108242,2,Lambert/Washington,Eastside Transit Corridor,2521,55,80,2.5,12.9,yes
+8165001002,12612 FLOMAR DR,Residential,Single,5576,1,1950,359870,89965,2,Lambert/Washington,Eastside Transit Corridor,1187,65,100,3.0,12.8,yes
+8165017006,12929 WILSHIRE DR,Residential,Single,6988,1,1925,145712,415015,2,Lambert/Washington,Eastside Transit Corridor,2294,55,80,2.5,12.8,yes
+8165017007,12935 WILSHIRE DR,Residential,Single,6988,1,2014,626280,322320,2,Lambert/Washington,Eastside Transit Corridor,2344,55,80,2.5,12.8,yes
+8165017014,12938 HELMER DR,Residential,Single,6996,1,1941,565977,141494,2,Lambert/Washington,Eastside Transit Corridor,2405,55,80,2.5,12.8,yes
+8165017015,12932 HELMER DR,Residential,Single,6987,1,1963,347849,152289,2,Lambert/Washington,Eastside Transit Corridor,2355,55,80,2.5,12.8,yes
+8165017018,12918 HELMER DR,Residential,Single,6993,1,1940,258222,64545,2,Lambert/Washington,Eastside Transit Corridor,2206,55,80,2.5,12.8,yes
+8165018013,12934 WILSHIRE DR,Residential,Single,6987,1,1948,30474,26722,2,Lambert/Washington,Eastside Transit Corridor,2342,55,80,2.5,12.8,yes
+8165018014,12928 WILSHIRE DR,Residential,Single,6987,1,1929,128823,74148,2,Lambert/Washington,Eastside Transit Corridor,2292,55,80,2.5,12.8,yes
+8141021006,7921 NEWLIN AVE,Residential,Three Units (Any Combination),6981,3,1948,84503,128888,2,Lambert/Washington,Eastside Transit Corridor,2290,55,80,2.5,12.8,yes
+8141021007,7927 NEWLIN AVE,Residential,Four Units (Any Combination),6992,4,1987,135907,343787,2,Lambert/Washington,Eastside Transit Corridor,2264,55,80,2.5,12.8,yes
+8141021010,7941 NEWLIN AVE,Residential,Five or more apartments,6966,5,1949,121853,243732,2,Lambert/Washington,Eastside Transit Corridor,2195,55,80,2.5,12.8,yes
+8141021022,7937 NEWLIN AVE,Residential,Four Units (Any Combination),6947,4,1987,706724,477066,2,Lambert/Washington,Eastside Transit Corridor,2217,55,80,2.5,12.8,yes
+8141023004,7917 MILTON AVE,Residential,Single,6965,1,1947,261576,65384,2,Lambert/Washington,Eastside Transit Corridor,2621,55,80,2.5,12.8,yes
+8141023006,7925 MILTON AVE,Residential,Three Units (Any Combination),6974,3,1947,376811,188401,2,Lambert/Washington,Eastside Transit Corridor,2576,55,80,2.5,12.8,yes
+8141023008,7937 MILTON AVE,Residential,Three Units (Any Combination),6975,3,1956,540828,315675,2,Lambert/Washington,Eastside Transit Corridor,2535,55,80,2.5,12.8,yes
+8141023011,7951 MILTON AVE,Residential,Three Units (Any Combination),6963,3,1948,152052,145628,2,Lambert/Washington,Eastside Transit Corridor,2479,55,80,2.5,12.8,yes
+8141023016,7942 NEWLIN AVE,Residential,Two Units,6982,2,1950,192254,150088,2,Lambert/Washington,Eastside Transit Corridor,2369,55,80,2.5,12.8,yes
+8141023022,7920 NEWLIN AVE,Residential,Three Units (Any Combination),6976,3,1947,535905,450618,2,Lambert/Washington,Eastside Transit Corridor,2480,55,80,2.5,12.8,yes
+8141023023,7912 NEWLIN AVE,Residential,Three Units (Any Combination),6975,3,1947,592889,319077,2,Lambert/Washington,Eastside Transit Corridor,2505,55,80,2.5,12.8,yes
+8141023024,7906 NEWLIN AVE,Residential,Two Units,6975,2,1938,117740,203457,2,Lambert/Washington,Eastside Transit Corridor,2530,55,80,2.5,12.8,yes
+8141023026,7932 NEWLIN AVE,Residential,Two Units,6949,2,1947,644152,231343,2,Lambert/Washington,Eastside Transit Corridor,2411,55,80,2.5,12.8,yes
+8165014012,8332 COMSTOCK AVE,Residential,Two Units,6908,2,1929,453955,245262,2,Lambert/Washington,Eastside Transit Corridor,2627,55,80,2.5,12.7,yes
+8165016903,12929 HELMER DR,Residential,Single,6933,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,2334,55,80,2.5,12.7,yes
+8141020013,7741 NEWLIN AVE,Residential,Four Units (Any Combination),6910,4,1947,210536,459376,2,Lambert/Washington,Eastside Transit Corridor,2547,55,80,2.5,12.7,yes
+8141021003,7905 NEWLIN AVE,Institutional,Churches,6934,0,1994,266973,133,2,Lambert/Washington,Eastside Transit Corridor,2369,55,80,2.5,12.7,no (public or institutional use)
+8141023009,7941 MILTON AVE,Residential,Five or more apartments,6907,6,1953,166113,199337,2,Lambert/Washington,Eastside Transit Corridor,2516,55,80,2.5,12.7,yes
+8141023015,7946 NEWLIN AVE,Residential,Two Units,6914,2,1947,532705,297107,2,Lambert/Washington,Eastside Transit Corridor,2349,55,80,2.5,12.7,yes
+8141023020,7926 NEWLIN AVE,Residential,Four Units (Any Combination),6902,4,1949,200904,270333,2,Lambert/Washington,Eastside Transit Corridor,2433,55,80,2.5,12.7,yes
+8141023028,7952 NEWLIN AVE,Residential,Five or more apartments,6939,6,1947,302872,558332,2,Lambert/Washington,Eastside Transit Corridor,2334,55,80,2.5,12.7,yes
+8141020011,7731 NEWLIN AVE,Residential,Five or more apartments,6862,5,1947,608143,459588,2,Lambert/Washington,Eastside Transit Corridor,2612,55,80,2.5,12.6,yes
+8141020020,7738 PICKERING AVE,Residential,Single,6834,1,1947,433720,157933,2,Lambert/Washington,Eastside Transit Corridor,2446,55,80,2.5,12.6,yes
+8141020021,7734 PICKERING AVE,Residential,Three Units (Any Combination),6839,3,1947,281851,142205,2,Lambert/Washington,Eastside Transit Corridor,2480,55,80,2.5,12.6,yes
+8141021001,7763 NEWLIN AVE,Institutional,Churches,6887,0,1997,261771,133,2,Lambert/Washington,Eastside Transit Corridor,2426,55,80,2.5,12.6,no (public or institutional use)
+8141022024,7752 NEWLIN AVE,Residential,Five or more apartments,6860,5,1947,754290,754290,2,Lambert/Washington,Eastside Transit Corridor,2640,55,80,2.5,12.6,yes
+8141023007,7933 MILTON AVE,Residential,Five or more apartments,6853,5,1948,883263,569703,2,Lambert/Washington,Eastside Transit Corridor,2555,55,80,2.5,12.6,yes
+8141023029,7936 NEWLIN AVE,Residential,Three Units (Any Combination),6866,3,1947,161078,197700,2,Lambert/Washington,Eastside Transit Corridor,2393,55,80,2.5,12.6,yes
+8165001001,12602 FLOMAR DR,Residential,Single,5432,1,1950,174372,74271,2,Lambert/Washington,Eastside Transit Corridor,1113,65,100,3.0,12.5,yes
+8165001003,12618 FLOMAR DR,Residential,Single,5464,1,1950,446205,111550,2,Lambert/Washington,Eastside Transit Corridor,1262,65,100,3.0,12.5,yes
+8170037011,7817 BARNUM DR,Residential,Single,6818,1,1979,96765,141877,2,Lambert/Washington,Eastside Transit Corridor,2134,55,80,2.5,12.5,yes
+8141022022,7762 NEWLIN AVE,Residential,Single,6800,1,1947,69275,124282,2,Lambert/Washington,Eastside Transit Corridor,2584,55,80,2.5,12.5,yes
+8141023021,7922 NEWLIN AVE,Residential,Three Units (Any Combination),6801,3,1947,447828,252567,2,Lambert/Washington,Eastside Transit Corridor,2457,55,80,2.5,12.5,yes
+8168020020,8827 NOGAL AVE,Residential,Single,6747,2,1947,58191,232080,2,Lambert/Washington,Eastside Transit Corridor,1478,55,80,2.5,12.4,yes
+8165016902,12928 PUTNAM ST,Residential,Single,6754,1,1936,0,0,2,Lambert/Washington,Eastside Transit Corridor,2365,55,80,2.5,12.4,yes
+8165017019,12912 HELMER DR,Residential,Single,6763,1,1926,470716,126638,2,Lambert/Washington,Eastside Transit Corridor,2158,55,80,2.5,12.4,yes
+8165017022,8613 GREENLEAF AVE,Residential,Single,6756,1,1941,399238,99808,2,Lambert/Washington,Eastside Transit Corridor,2452,55,80,2.5,12.4,yes
+8170037018,7693 PAUL DR,Residential,Single,6777,1,1979,228303,130425,2,Lambert/Washington,Eastside Transit Corridor,2435,55,80,2.5,12.4,yes
+8141019022,7915 PICKERING AVE,Residential,Four Units (Any Combination),6738,4,1989,290034,580085,2,Lambert/Washington,Eastside Transit Corridor,2107,55,80,2.5,12.4,yes
+8141020017,7754 PICKERING AVE,Residential,Single,6740,0,,34980,0,2,Lambert/Washington,Eastside Transit Corridor,2351,55,80,2.5,12.4,yes
+8141020018,7748 PICKERING AVE,Residential,Two Units,6768,2,1947,73260,69812,2,Lambert/Washington,Eastside Transit Corridor,2381,55,80,2.5,12.4,yes
+8141020019,7744 PICKERING AVE,Residential,Single,6733,1,1948,488443,122110,2,Lambert/Washington,Eastside Transit Corridor,2413,55,80,2.5,12.4,yes
+8165009014,12823 CULLEN ST,Residential,Single,6719,1,1951,221981,175591,2,Lambert/Washington,Eastside Transit Corridor,2463,55,80,2.5,12.3,yes
+8165017003,12913 WILSHIRE DR,Residential,Single,6685,1,1948,227524,103204,2,Lambert/Washington,Eastside Transit Corridor,2147,55,80,2.5,12.3,yes
+8165004011,12603 FLOMAR DR,Residential,Single,5324,1,1950,419431,104856,2,Lambert/Washington,Eastside Transit Corridor,1142,65,100,3.0,12.2,yes
+8170037008,7732 PAUL DR,Residential,Single,6574,1,1979,465950,203356,2,Lambert/Washington,Eastside Transit Corridor,2076,55,80,2.5,12.1,yes
+8166002031,8930 SANTA FE SPRINGS RD,Residential,Single,6547,1,1978,130646,126914,2,Lambert/Washington,Eastside Transit Corridor,2411,55,80,2.5,12.0,yes
+8166002032,8922 SANTA FE SPRINGS RD,Residential,Two Units,6550,2,1953,119599,145842,2,Lambert/Washington,Eastside Transit Corridor,2357,55,80,2.5,12.0,yes
+8165018004,12835 LAMBERT RD,Residential,Single,6514,1,1925,315089,135034,2,Lambert/Washington,Eastside Transit Corridor,2193,55,80,2.5,12.0,yes
+8165018005,12903 LAMBERT RD,Residential,Single,6531,1,1926,160837,44557,2,Lambert/Washington,Eastside Transit Corridor,2243,55,80,2.5,12.0,yes
+8166005010,8806 SANTA FE SPRINGS RD,Residential,Single,6491,1,1988,55913,171071,2,Lambert/Washington,Eastside Transit Corridor,1813,55,80,2.5,11.9,yes
+8168021016,12512 MCGEE DR,Residential,Single,6492,1,1952,422148,270608,2,Lambert/Washington,Eastside Transit Corridor,1830,55,80,2.5,11.9,yes
+8165015008,12903 PUTNAM ST,Residential,Single,6472,1,1910,389671,258407,2,Lambert/Washington,Eastside Transit Corridor,2171,55,80,2.5,11.9,yes
+8165018002,12827 LAMBERT RD,Residential,Single,6498,1,1948,139104,65548,2,Lambert/Washington,Eastside Transit Corridor,2093,55,80,2.5,11.9,yes
+8165018003,12833 LAMBERT RD,Residential,Single,6482,1,1924,504586,100349,2,Lambert/Washington,Eastside Transit Corridor,2143,55,80,2.5,11.9,yes
+8165018006,12909 LAMBERT RD,Residential,Single,6492,1,1925,550382,139664,2,Lambert/Washington,Eastside Transit Corridor,2293,55,80,2.5,11.9,yes
+8165018007,12913 LAMBERT RD,Residential,Single,6492,1,1962,128164,189818,2,Lambert/Washington,Eastside Transit Corridor,2343,55,80,2.5,11.9,yes
+8165018008,12919 LAMBERT RD,Residential,Single,6506,1,2013,73849,326398,2,Lambert/Washington,Eastside Transit Corridor,2393,55,80,2.5,11.9,yes
+8170032012,12583 ADLER DR,Residential,Single,5176,1,1947,136706,168392,2,Lambert/Washington,Eastside Transit Corridor,842,65,100,3.0,11.9,yes
+8166002030,8936 SANTA FE SPRINGS RD,Residential,Single,6399,1,1978,76008,140867,2,Lambert/Washington,Eastside Transit Corridor,2466,55,80,2.5,11.8,yes
+8165016004,8519 GREENLEAF AVE,Residential,Two Units,6450,2,1946,326694,117608,2,Lambert/Washington,Eastside Transit Corridor,2495,55,80,2.5,11.8,yes
+8170037017,7687 PAUL DR,Residential,Single,6407,1,1979,148250,119450,2,Lambert/Washington,Eastside Transit Corridor,2512,55,80,2.5,11.8,yes
+8141019008,7725 PICKERING AVE,Residential,Single,6400,1,1938,231982,162990,2,Lambert/Washington,Eastside Transit Corridor,2402,55,80,2.5,11.8,yes
+8141038033,12711 WHITTIER BLVD,Commercial,Office Buildings,6452,0,1955,294603,167,2,Lambert/Washington,Eastside Transit Corridor,2497,55,80,2.5,11.8,yes
+8168025004,12535 EVARO DR,Residential,Single,5075,1,1963,283309,174060,2,Lambert/Washington,Eastside Transit Corridor,796,65,100,3.0,11.7,yes
+8165007001,12601 PUTNAM ST,Residential,Single,6353,1,1951,354888,93774,2,Lambert/Washington,Eastside Transit Corridor,1513,55,80,2.5,11.7,yes
+8165007014,12735 PUTNAM ST,Residential,Single,6393,1,1951,58534,87932,2,Lambert/Washington,Eastside Transit Corridor,2049,55,80,2.5,11.7,yes
+8168018816,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,5066,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,342,65,100,3.0,11.6,yes
+8168022028,8838 NOGAL AVE,Residential,Single,6320,1,1948,85651,95525,2,Lambert/Washington,Eastside Transit Corridor,1620,55,80,2.5,11.6,yes
+8165004001,12725 FLOMAR DR,Residential,Single,6325,1,1950,336994,183390,2,Lambert/Washington,Eastside Transit Corridor,1735,55,80,2.5,11.6,yes
+8165004009,12617 FLOMAR DR,Residential,Single,5039,1,1950,484928,121231,2,Lambert/Washington,Eastside Transit Corridor,1281,65,100,3.0,11.6,yes
+8165004010,12611 FLOMAR DR,Residential,Single,5074,1,1950,277538,106436,2,Lambert/Washington,Eastside Transit Corridor,1212,65,100,3.0,11.6,yes
+8165007030,12602 CULLEN ST,Residential,Single,6299,1,1951,34219,30973,2,Lambert/Washington,Eastside Transit Corridor,1578,55,80,2.5,11.6,yes
+8165015004,12814 CULLEN ST,Residential,Single,6298,1,1951,419665,104914,2,Lambert/Washington,Eastside Transit Corridor,2310,55,80,2.5,11.6,yes
+8141018006,7705 PICKERING AVE,Residential,Single,6275,1,1906,398250,107890,2,Lambert/Washington,Eastside Transit Corridor,2552,55,80,2.5,11.5,yes
+8168025003,12541 EVARO DR,Residential,Single,4949,1,1963,602047,182713,2,Lambert/Washington,Eastside Transit Corridor,839,65,100,3.0,11.4,yes
+8165003001,8603 MILTON AVE,Residential,Single,6213,1,1950,256517,70040,2,Lambert/Washington,Eastside Transit Corridor,1892,55,80,2.5,11.4,yes
+8165006001,12744 PUTNAM ST,Residential,Single,6232,1,1951,364531,147428,2,Lambert/Washington,Eastside Transit Corridor,2111,55,80,2.5,11.4,yes
+8165006017,12602 PUTNAM ST,Residential,Single,6207,1,1951,293206,128099,2,Lambert/Washington,Eastside Transit Corridor,1398,55,80,2.5,11.4,yes
+8165013020,8331 COMSTOCK AVE,Residential,Two Units,6127,2,1949,494952,212773,2,Lambert/Washington,Eastside Transit Corridor,2493,55,80,2.5,11.3,yes
+8166009014,12800 LAMBERT RD,Residential,Single,6158,1,1927,468787,136327,2,Lambert/Washington,Eastside Transit Corridor,1888,55,80,2.5,11.3,yes
+8170037013,12112 ROSE HEDGE DR,Residential,Single,6173,1,1979,422966,186681,2,Lambert/Washington,Eastside Transit Corridor,2272,55,80,2.5,11.3,yes
+8166005013,12711 OVAL DR,Residential,Single,6086,1,1947,145371,115012,2,Lambert/Washington,Eastside Transit Corridor,1991,55,80,2.5,11.2,yes
+8141038015,12722 LA CUARTA ST,Residential,Two Units,6099,2,1923,168877,65660,2,Lambert/Washington,Eastside Transit Corridor,2460,55,80,2.5,11.2,yes
+8166005009,8800 SANTA FE SPRINGS RD,Residential,Single,6017,1,1906,245594,116324,2,Lambert/Washington,Eastside Transit Corridor,1788,55,80,2.5,11.1,yes
+8165001008,8421 NEWLIN AVE,Residential,Single,6051,1,1950,506261,126558,2,Lambert/Washington,Eastside Transit Corridor,1325,55,80,2.5,11.1,yes
+8170037006,7720 PAUL DR,Residential,Single,6022,1,1979,410536,193192,2,Lambert/Washington,Eastside Transit Corridor,2199,55,80,2.5,11.1,yes
+8170037007,7726 PAUL DR,Residential,Single,6049,1,1979,97602,185458,2,Lambert/Washington,Eastside Transit Corridor,2139,55,80,2.5,11.1,yes
+8168022002,8831 SANTA FE SPRINGS RD,Residential,Single,6001,1,1992,290034,171115,2,Lambert/Washington,Eastside Transit Corridor,1891,55,80,2.5,11.0,yes
+8165001013,8443 NEWLIN AVE,Residential,Single,5987,1,1950,375037,162003,2,Lambert/Washington,Eastside Transit Corridor,1334,55,80,2.5,11.0,yes
+8165007013,12727 PUTNAM ST,Residential,Single,5967,1,1951,60931,78348,2,Lambert/Washington,Eastside Transit Corridor,1994,55,80,2.5,11.0,yes
+8165007019,12724 CULLEN ST,Residential,Single,6000,1,1951,82418,79924,2,Lambert/Washington,Eastside Transit Corridor,2010,55,80,2.5,11.0,yes
+8165008001,12601 CULLEN ST,Residential,Single,5998,1,1951,389825,165486,2,Lambert/Washington,Eastside Transit Corridor,1710,55,80,2.5,11.0,yes
+8170032020,8239 SANTA FE SPRINGS RD,Residential,Single,4811,1,1954,140703,57922,2,Lambert/Washington,Eastside Transit Corridor,1100,65,100,3.0,11.0,yes
+8170037002,7696 PAUL DR,Residential,Single,5994,1,1979,614929,245602,2,Lambert/Washington,Eastside Transit Corridor,2438,55,80,2.5,11.0,yes
+8170037003,7702 PAUL DR,Residential,Single,5997,1,1979,147408,123683,2,Lambert/Washington,Eastside Transit Corridor,2378,55,80,2.5,11.0,yes
+8170037004,7708 PAUL DR,Residential,Single,6011,1,1979,136261,180966,2,Lambert/Washington,Eastside Transit Corridor,2318,55,80,2.5,11.0,yes
+8170037005,7714 PAUL DR,Residential,Single,6006,1,1979,215315,145548,2,Lambert/Washington,Eastside Transit Corridor,2259,55,80,2.5,11.0,yes
+8165001023,8431 NEWLIN AVE,Residential,Single,5921,1,1950,69376,102526,2,Lambert/Washington,Eastside Transit Corridor,1326,55,80,2.5,10.9,yes
+8165007017,12740 CULLEN ST,Residential,Single,5940,1,1951,441743,110433,2,Lambert/Washington,Eastside Transit Corridor,2073,55,80,2.5,10.9,yes
+8165009003,12733 CULLEN ST,Residential,Single,5914,1,1951,71670,148185,2,Lambert/Washington,Eastside Transit Corridor,2168,55,80,2.5,10.9,yes
+8170031002,8209 SANTA FE SPRINGS RD,Industrial,Parking Lots (Industrial Use Properties),4738,0,2021,276325,17859,2,Lambert/Washington,Eastside Transit Corridor,1297,65,100,3.0,10.9,yes
+8141019016,7761 PICKERING AVE,Residential,Single,5915,2,1922,230446,263245,2,Lambert/Washington,Eastside Transit Corridor,2145,55,80,2.5,10.9,yes
+8166005019,8814 SANTA FE SPRINGS RD,Residential,Single,5861,1,1988,622180,260000,2,Lambert/Washington,Eastside Transit Corridor,1853,55,80,2.5,10.8,yes
+8165001009,8427 NEWLIN AVE,Residential,Single,5883,1,1950,237513,164410,2,Lambert/Washington,Eastside Transit Corridor,1325,55,80,2.5,10.8,yes
+8165011023,8223 MILTON AVE,Residential,Five or more apartments,5903,8,1955,175205,338124,2,Lambert/Washington,Eastside Transit Corridor,2400,55,80,2.5,10.8,yes
+8141018007,7711 PICKERING AVE,Residential,Two Units,5860,2,1927,146920,183503,2,Lambert/Washington,Eastside Transit Corridor,2514,55,80,2.5,10.8,yes
+8165001006,8411 NEWLIN AVE,Residential,Single,5811,1,1950,291725,89179,2,Lambert/Washington,Eastside Transit Corridor,1330,55,80,2.5,10.7,yes
+8165001012,8437 NEWLIN AVE,Residential,Single,5810,1,1950,142025,102982,2,Lambert/Washington,Eastside Transit Corridor,1329,55,80,2.5,10.7,yes
+8165003003,8615 MILTON AVE,Residential,Single,5837,1,1950,446205,111550,2,Lambert/Washington,Eastside Transit Corridor,1877,55,80,2.5,10.7,yes
+8165003018,8424 SHULMAN AVE,Residential,Single,5803,1,1950,233745,100352,2,Lambert/Washington,Eastside Transit Corridor,1755,55,80,2.5,10.7,yes
+8165003019,8420 SHULMAN AVE,Residential,Single,5803,1,1950,472544,118134,2,Lambert/Washington,Eastside Transit Corridor,1756,55,80,2.5,10.7,yes
+8170031022,8213 SANTA FE SPRINGS RD,Industrial,"Warehousing, Distribution, Storage",4673,1,1977,208498,102989,2,Lambert/Washington,Eastside Transit Corridor,1261,65,100,3.0,10.7,yes
+8165011006,12636 WHITTIER BLVD,Commercial,Professional Buildings,5838,0,1975,165955,112377,2,Lambert/Washington,Eastside Transit Corridor,2218,55,80,2.5,10.7,yes
+8165001007,8415 NEWLIN AVE,Residential,Single,5758,1,1950,450000,350000,2,Lambert/Washington,Eastside Transit Corridor,1326,55,80,2.5,10.6,yes
+8165003006,8631 MILTON AVE,Residential,Single,5766,1,1950,80992,110834,2,Lambert/Washington,Eastside Transit Corridor,1867,55,80,2.5,10.6,yes
+8165003007,8637 MILTON AVE,Residential,Single,5758,1,1950,362858,121358,2,Lambert/Washington,Eastside Transit Corridor,1866,55,80,2.5,10.6,yes
+8165003017,8430 SHULMAN AVE,Residential,Single,5781,1,1950,238697,110194,2,Lambert/Washington,Eastside Transit Corridor,1755,55,80,2.5,10.6,yes
+8165003025,8434 SHULMAN AVE,Residential,Single,5768,1,1950,241364,170686,2,Lambert/Washington,Eastside Transit Corridor,1756,55,80,2.5,10.6,yes
+8165008011,12717 CULLEN ST,Residential,Single,5788,1,1951,294035,127833,2,Lambert/Washington,Eastside Transit Corridor,2064,55,80,2.5,10.6,yes
+8170032019,12570 PERSING DR,Residential,Single,4596,1,1924,25971,8716,2,Lambert/Washington,Eastside Transit Corridor,1129,65,100,3.0,10.6,yes
+8165003004,8621 MILTON AVE,Residential,Single,5733,1,1950,263765,86661,2,Lambert/Washington,Eastside Transit Corridor,1872,55,80,2.5,10.5,yes
+8165003008,8641 MILTON AVE,Residential,Single,5737,1,1950,311860,77961,2,Lambert/Washington,Eastside Transit Corridor,1866,55,80,2.5,10.5,yes
+8165003011,8651 MILTON AVE,Residential,Single,5737,1,1950,328706,82170,2,Lambert/Washington,Eastside Transit Corridor,1868,55,80,2.5,10.5,yes
+8165003014,8440 SHULMAN AVE,Residential,Single,5744,1,1950,503459,125863,2,Lambert/Washington,Eastside Transit Corridor,1759,55,80,2.5,10.5,yes
+8165003024,8647 MILTON AVE,Residential,Single,5716,1,1950,421428,105353,2,Lambert/Washington,Eastside Transit Corridor,1867,55,80,2.5,10.5,yes
+8165004004,12709 FLOMAR DR,Residential,Single,5728,1,1950,562864,140716,2,Lambert/Washington,Eastside Transit Corridor,1577,55,80,2.5,10.5,yes
+8165007028,12614 CULLEN ST,Residential,Single,5696,1,1951,457582,155946,2,Lambert/Washington,Eastside Transit Corridor,1655,55,80,2.5,10.5,yes
+8165002013,8425 SHULMAN AVE,Residential,Single,5639,1,1950,159999,130492,2,Lambert/Washington,Eastside Transit Corridor,1602,55,80,2.5,10.4,yes
+8165006010,12702 PUTNAM ST,Residential,Single,5680,1,1951,165216,95423,2,Lambert/Washington,Eastside Transit Corridor,1702,55,80,2.5,10.4,yes
+8165006012,12628 PUTNAM ST,Residential,Single,5680,1,1951,70867,83331,2,Lambert/Washington,Eastside Transit Corridor,1614,55,80,2.5,10.4,yes
+8165007006,12629 PUTNAM ST,Residential,Single,5670,1,1951,50921,42991,2,Lambert/Washington,Eastside Transit Corridor,1701,55,80,2.5,10.4,yes
+8165007025,12630 CULLEN ST,Residential,Single,5653,1,1951,35976,27220,2,Lambert/Washington,Eastside Transit Corridor,1769,55,80,2.5,10.4,yes
+8165008006,12629 CULLEN ST,Residential,Single,5653,1,1951,80152,68148,2,Lambert/Washington,Eastside Transit Corridor,1877,55,80,2.5,10.4,yes
+8165009004,12737 CULLEN ST,Residential,Single,5685,1,1951,251331,111658,2,Lambert/Washington,Eastside Transit Corridor,2190,55,80,2.5,10.4,yes
+8165009006,12747 CULLEN ST,Residential,Single,5652,1,1951,293206,128099,2,Lambert/Washington,Eastside Transit Corridor,2236,55,80,2.5,10.4,yes
+8165002006,8420 NEWLIN AVE,Residential,Single,5624,1,1950,165894,127058,2,Lambert/Washington,Eastside Transit Corridor,1499,55,80,2.5,10.3,yes
+8165003002,8609 MILTON AVE,Residential,Single,5610,1,1950,35976,25971,2,Lambert/Washington,Eastside Transit Corridor,1884,55,80,2.5,10.3,yes
+8165003012,8657 MILTON AVE,Residential,Single,5589,1,1950,446027,111504,2,Lambert/Washington,Eastside Transit Corridor,1872,55,80,2.5,10.3,yes
+8165003013,8446 SHULMAN AVE,Residential,Single,5596,2,1950,241364,323375,2,Lambert/Washington,Eastside Transit Corridor,1763,55,80,2.5,10.3,yes
+8165003021,8408 SHULMAN AVE,Residential,Single,5585,1,1950,479499,127453,2,Lambert/Washington,Eastside Transit Corridor,1762,55,80,2.5,10.3,yes
+8165006015,12612 PUTNAM ST,Residential,Single,5608,1,1951,193161,71951,2,Lambert/Washington,Eastside Transit Corridor,1486,55,80,2.5,10.3,yes
+8165007004,12617 PUTNAM ST,Residential,Single,5590,1,1951,400358,203371,2,Lambert/Washington,Eastside Transit Corridor,1622,55,80,2.5,10.3,yes
+8165007018,12734 CULLEN ST,Residential,Single,5623,1,1951,184271,90821,2,Lambert/Washington,Eastside Transit Corridor,2037,55,80,2.5,10.3,yes
+8165007027,12618 CULLEN ST,Residential,Single,5625,1,1951,239188,170773,2,Lambert/Washington,Eastside Transit Corridor,1693,55,80,2.5,10.3,yes
+8165008003,12613 CULLEN ST,Residential,Single,5586,1,1951,314067,136491,2,Lambert/Washington,Eastside Transit Corridor,1770,55,80,2.5,10.3,yes
+8166009028,8720 VILLA DR,Residential,Two Units,5591,2,2011,595337,405912,2,Lambert/Washington,Eastside Transit Corridor,1917,55,80,2.5,10.3,yes
+8166010031,12803 FOXLEY DR,Residential,Two Units,5595,2,1947,306466,178974,2,Lambert/Washington,Eastside Transit Corridor,2062,55,80,2.5,10.3,yes
+8170027800,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4480,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,1171,65,100,3.0,10.3,yes
+8165002008,8410 NEWLIN AVE,Residential,Single,5571,1,1950,376321,129784,2,Lambert/Washington,Eastside Transit Corridor,1502,55,80,2.5,10.2,yes
+8165002009,8404 NEWLIN AVE,Residential,Single,5530,1,1950,557006,157330,2,Lambert/Washington,Eastside Transit Corridor,1507,55,80,2.5,10.2,yes
+8165003020,8414 SHULMAN AVE,Residential,Single,5552,1,1950,36473,30973,2,Lambert/Washington,Eastside Transit Corridor,1759,55,80,2.5,10.2,yes
+8165006002,12740 PUTNAM ST,Residential,Single,5577,1,1951,169365,140125,2,Lambert/Washington,Eastside Transit Corridor,2064,55,80,2.5,10.2,yes
+8165006005,12726 PUTNAM ST,Residential,Single,5579,1,1951,521798,135506,2,Lambert/Washington,Eastside Transit Corridor,1927,55,80,2.5,10.2,yes
+8165006008,12714 PUTNAM ST,Residential,Single,5533,1,1951,35976,98101,2,Lambert/Washington,Eastside Transit Corridor,1792,55,80,2.5,10.2,yes
+8165006013,12622 PUTNAM ST,Residential,Single,5537,1,1951,378417,140787,2,Lambert/Washington,Eastside Transit Corridor,1571,55,80,2.5,10.2,yes
+8165006014,12616 PUTNAM ST,Residential,Single,5542,1,1951,379262,176167,2,Lambert/Washington,Eastside Transit Corridor,1528,55,80,2.5,10.2,yes
+8165006016,12606 PUTNAM ST,Residential,Single,5567,1,1951,35976,30474,2,Lambert/Washington,Eastside Transit Corridor,1445,55,80,2.5,10.2,yes
+8165007009,12707 PUTNAM ST,Residential,Single,5563,1,1951,522571,130638,2,Lambert/Washington,Eastside Transit Corridor,1824,55,80,2.5,10.2,yes
+8165007020,12718 CULLEN ST,Residential,Single,5557,1,1951,161716,104662,2,Lambert/Washington,Eastside Transit Corridor,1969,55,80,2.5,10.2,yes
+8165007022,12708 CULLEN ST,Residential,Single,5549,1,1951,456914,114225,2,Lambert/Washington,Eastside Transit Corridor,1887,55,80,2.5,10.2,yes
+8165008010,12713 CULLEN ST,Residential,Single,5529,1,1951,166009,69118,2,Lambert/Washington,Eastside Transit Corridor,2027,55,80,2.5,10.2,yes
+8165009008,12757 CULLEN ST,Residential,Single,5552,1,1951,246997,97081,2,Lambert/Washington,Eastside Transit Corridor,2286,55,80,2.5,10.2,yes
+8165002011,8415 SHULMAN AVE,Residential,Single,5513,1,1950,310868,91058,2,Lambert/Washington,Eastside Transit Corridor,1605,55,80,2.5,10.1,yes
+8165003022,8404 SHULMAN AVE,Residential,Single,5488,1,1950,186896,81855,2,Lambert/Washington,Eastside Transit Corridor,1776,55,80,2.5,10.1,yes
+8165006004,12732 PUTNAM ST,Residential,Single,5478,1,1951,343244,85806,2,Lambert/Washington,Eastside Transit Corridor,1973,55,80,2.5,10.1,yes
+8165006006,12722 PUTNAM ST,Residential,Single,5511,1,1951,35976,37219,2,Lambert/Washington,Eastside Transit Corridor,1881,55,80,2.5,10.1,yes
+8165006007,12718 PUTNAM ST,Residential,Single,5473,1,1951,230008,447147,2,Lambert/Washington,Eastside Transit Corridor,1836,55,80,2.5,10.1,yes
+8165006011,12632 PUTNAM ST,Residential,Single,5477,1,1951,195493,89130,2,Lambert/Washington,Eastside Transit Corridor,1659,55,80,2.5,10.1,yes
+8165007003,12613 PUTNAM ST,Residential,Single,5493,1,1951,281851,125548,2,Lambert/Washington,Eastside Transit Corridor,1583,55,80,2.5,10.1,yes
+8165007010,12713 PUTNAM ST,Residential,Single,5479,1,1951,96963,98151,2,Lambert/Washington,Eastside Transit Corridor,1867,55,80,2.5,10.1,yes
+8165007011,12717 PUTNAM ST,Residential,Single,5493,1,1951,203649,99881,2,Lambert/Washington,Eastside Transit Corridor,1909,55,80,2.5,10.1,yes
+8165007012,12721 PUTNAM ST,Residential,Single,5494,1,1951,555329,138824,2,Lambert/Washington,Eastside Transit Corridor,1951,55,80,2.5,10.1,yes
+8165008008,12701 CULLEN ST,Residential,Single,5497,1,1951,253632,107567,2,Lambert/Washington,Eastside Transit Corridor,1951,55,80,2.5,10.1,yes
+8165008009,12707 CULLEN ST,Residential,Single,5479,1,1951,509379,127344,2,Lambert/Washington,Eastside Transit Corridor,1988,55,80,2.5,10.1,yes
+8165009007,12753 CULLEN ST,Residential,Single,5492,1,1951,152723,86498,2,Lambert/Washington,Eastside Transit Corridor,2261,55,80,2.5,10.1,yes
+8165009010,12801 CULLEN ST,Residential,Single,5488,1,1951,565461,141364,2,Lambert/Washington,Eastside Transit Corridor,2340,55,80,2.5,10.1,yes
+8165015006,8410 MILTON AVE,Residential,Single,5509,1,1951,177454,151888,2,Lambert/Washington,Eastside Transit Corridor,2228,55,80,2.5,10.1,yes
+8170032021,8245 SANTA FE SPRINGS RD,Residential,Single,4387,1,1957,476961,119240,2,Lambert/Washington,Eastside Transit Corridor,1086,65,100,3.0,10.1,yes
+8165002018,8447 SHULMAN AVE,Residential,Single,5438,1,1950,159598,73484,2,Lambert/Washington,Eastside Transit Corridor,1610,55,80,2.5,10.0,yes
+8165004002,12721 FLOMAR DR,Residential,Single,5425,1,1950,35976,24969,2,Lambert/Washington,Eastside Transit Corridor,1686,55,80,2.5,10.0,yes
+8165007021,12714 CULLEN ST,Residential,Single,5468,1,1951,76365,84575,2,Lambert/Washington,Eastside Transit Corridor,1928,55,80,2.5,10.0,yes
+8165007023,12702 CULLEN ST,Residential,Single,5443,1,1951,81626,122452,2,Lambert/Washington,Eastside Transit Corridor,1848,55,80,2.5,10.0,yes
+8165007024,12634 CULLEN ST,Residential,Single,5466,1,1951,287489,109765,2,Lambert/Washington,Eastside Transit Corridor,1809,55,80,2.5,10.0,yes
+8165007026,12624 CULLEN ST,Residential,Single,5453,1,1951,220204,55728,2,Lambert/Washington,Eastside Transit Corridor,1731,55,80,2.5,10.0,yes
+8165008004,12617 CULLEN ST,Residential,Single,5457,1,1951,144524,202820,2,Lambert/Washington,Eastside Transit Corridor,1805,55,80,2.5,10.0,yes
+8165008005,12623 CULLEN ST,Residential,Single,5438,1,1951,415579,131789,2,Lambert/Washington,Eastside Transit Corridor,1841,55,80,2.5,10.0,yes
+8165009009,12763 CULLEN ST,Residential,Single,5462,1,1951,168997,122674,2,Lambert/Washington,Eastside Transit Corridor,2313,55,80,2.5,10.0,yes
+8165009012,12811 CULLEN ST,Residential,Single,5431,1,1951,235730,108894,2,Lambert/Washington,Eastside Transit Corridor,2395,55,80,2.5,10.0,yes
+8166004016,12738 OVAL DR,Residential,Single,5378,1,1947,158998,102812,2,Lambert/Washington,Eastside Transit Corridor,2299,55,80,2.5,9.9,yes
+8166004018,12724 OVAL DR,Residential,Single,5368,1,1947,122270,103351,2,Lambert/Washington,Eastside Transit Corridor,2198,55,80,2.5,9.9,yes
+8166004019,12716 OVAL DR,Residential,Single,5370,1,1947,490209,122550,2,Lambert/Washington,Eastside Transit Corridor,2149,55,80,2.5,9.9,yes
+8166005014,12717 OVAL DR,Residential,Single,5400,1,1947,221187,158309,2,Lambert/Washington,Eastside Transit Corridor,2066,55,80,2.5,9.9,yes
+8166005015,12725 OVAL DR,Residential,Single,5413,1,1947,148013,173995,2,Lambert/Washington,Eastside Transit Corridor,2117,55,80,2.5,9.9,yes
+8166005016,12731 OVAL DR,Residential,Single,5410,1,1947,115166,89788,2,Lambert/Washington,Eastside Transit Corridor,2169,55,80,2.5,9.9,yes
+8166005017,12739 OVAL DR,Residential,Single,5414,1,1947,455584,124705,2,Lambert/Washington,Eastside Transit Corridor,2222,55,80,2.5,9.9,yes
+8166005018,12745 OVAL DR,Residential,Single,5382,1,1947,207329,59355,2,Lambert/Washington,Eastside Transit Corridor,2276,55,80,2.5,9.9,yes
+8165002001,8440 NEWLIN AVE,Residential,Single,5399,1,1950,136562,102162,2,Lambert/Washington,Eastside Transit Corridor,1507,55,80,2.5,9.9,yes
+8165002002,8436 NEWLIN AVE,Residential,Single,5372,1,1950,55347,38616,2,Lambert/Washington,Eastside Transit Corridor,1502,55,80,2.5,9.9,yes
+8165002005,8424 NEWLIN AVE,Residential,Single,5400,1,1950,324624,83323,2,Lambert/Washington,Eastside Transit Corridor,1499,55,80,2.5,9.9,yes
+8165002014,8431 SHULMAN AVE,Residential,Single,5415,1,1950,398091,99517,2,Lambert/Washington,Eastside Transit Corridor,1602,55,80,2.5,9.9,yes
+8165002019,8430 NEWLIN AVE,Residential,Single,5385,1,1950,454675,125613,2,Lambert/Washington,Eastside Transit Corridor,1500,55,80,2.5,9.9,yes
+8165002020,8435 SHULMAN AVE,Residential,Single,5374,1,1950,507376,126834,2,Lambert/Washington,Eastside Transit Corridor,1603,55,80,2.5,9.9,yes
+8165003005,8625 MILTON AVE,Residential,Single,5406,1,1950,35976,38224,2,Lambert/Washington,Eastside Transit Corridor,1869,55,80,2.5,9.9,yes
+8165004003,12715 FLOMAR DR,Residential,Single,5365,1,1950,77165,115758,2,Lambert/Washington,Eastside Transit Corridor,1636,55,80,2.5,9.9,yes
+8165006009,12708 PUTNAM ST,Residential,Single,5416,1,1951,356360,164630,2,Lambert/Washington,Eastside Transit Corridor,1747,55,80,2.5,9.9,yes
+8165007005,12623 PUTNAM ST,Residential,Single,5403,1,1951,298818,174032,2,Lambert/Washington,Eastside Transit Corridor,1662,55,80,2.5,9.9,yes
+8165007008,12701 PUTNAM ST,Residential,Single,5398,1,1951,455584,141770,2,Lambert/Washington,Eastside Transit Corridor,1783,55,80,2.5,9.9,yes
+8165007029,12608 CULLEN ST,Residential,Single,5377,1,1951,281851,172953,2,Lambert/Washington,Eastside Transit Corridor,1620,55,80,2.5,9.9,yes
+8165008002,12607 CULLEN ST,Residential,Single,5389,1,1951,422449,105610,2,Lambert/Washington,Eastside Transit Corridor,1736,55,80,2.5,9.9,yes
+8165017012,8609 GREENLEAF AVE,Residential,Single,5404,1,1949,28723,76326,2,Lambert/Washington,Eastside Transit Corridor,2457,55,80,2.5,9.9,yes
+8166004015,12744 OVAL DR,Residential,Single,5348,1,1947,70979,72455,2,Lambert/Washington,Eastside Transit Corridor,2352,55,80,2.5,9.8,yes
+8166004017,12730 OVAL DR,Residential,Single,5363,1,1947,242264,100445,2,Lambert/Washington,Eastside Transit Corridor,2248,55,80,2.5,9.8,yes
+8166012001,12802 DUNTON DR,Residential,Single,5336,1,1940,141134,132791,2,Lambert/Washington,Eastside Transit Corridor,2337,55,80,2.5,9.8,yes
+8165002017,8441 SHULMAN AVE,Residential,Single,5322,1,1950,142300,115118,2,Lambert/Washington,Eastside Transit Corridor,1605,55,80,2.5,9.8,yes
+8165006003,12736 PUTNAM ST,Residential,Single,5322,1,1951,147493,123167,2,Lambert/Washington,Eastside Transit Corridor,2019,55,80,2.5,9.8,yes
+8165007002,12607 PUTNAM ST,Residential,Single,5334,1,1951,152978,226622,2,Lambert/Washington,Eastside Transit Corridor,1546,55,80,2.5,9.8,yes
+8165007007,12633 PUTNAM ST,Residential,Single,5320,1,1951,146047,128426,2,Lambert/Washington,Eastside Transit Corridor,1744,55,80,2.5,9.8,yes
+8165008007,12633 CULLEN ST,Residential,Single,5340,1,1951,231102,80497,2,Lambert/Washington,Eastside Transit Corridor,1914,55,80,2.5,9.8,yes
+8165009005,12743 CULLEN ST,Residential,Single,5356,1,1951,143539,84493,2,Lambert/Washington,Eastside Transit Corridor,2213,55,80,2.5,9.8,yes
+8165009011,12807 CULLEN ST,Residential,Single,5362,1,1951,402359,123685,2,Lambert/Washington,Eastside Transit Corridor,2367,55,80,2.5,9.8,yes
+8168021008,,Residential,Single,5308,0,,17294,0,2,Lambert/Washington,Eastside Transit Corridor,2176,55,80,2.5,9.7,yes
+8165002007,8414 NEWLIN AVE,Residential,Single,5266,1,1950,161149,92792,2,Lambert/Washington,Eastside Transit Corridor,1500,55,80,2.5,9.7,yes
+8165002010,8409 SHULMAN AVE,Residential,Single,5265,1,1950,355258,153476,2,Lambert/Washington,Eastside Transit Corridor,1610,55,80,2.5,9.7,yes
+8165002012,8421 SHULMAN AVE,Residential,Single,5274,1,1950,169143,89503,2,Lambert/Washington,Eastside Transit Corridor,1603,55,80,2.5,9.7,yes
+8165009013,12817 CULLEN ST,Residential,Single,5287,1,1951,195878,48610,2,Lambert/Washington,Eastside Transit Corridor,2424,55,80,2.5,9.7,yes
+8141038014,12718 LA CUARTA ST,Residential,Five or more apartments,5287,6,1966,660195,440126,2,Lambert/Washington,Eastside Transit Corridor,2417,55,80,2.5,9.7,yes
+8165005028,,Residential,Single,5214,0,,31591,0,2,Lambert/Washington,Eastside Transit Corridor,1647,55,80,2.5,9.6,yes
+8165007016,12746 CULLEN ST,Residential,Single,5204,1,1951,638850,183795,2,Lambert/Washington,Eastside Transit Corridor,2119,55,80,2.5,9.6,yes
+8166012031,9024 VILLA DR,Residential,Single,5160,1,1940,99554,72408,2,Lambert/Washington,Eastside Transit Corridor,2458,55,80,2.5,9.5,yes
+8168021005,8923 SANTA FE SPRINGS RD,Residential,Single,5158,1,1959,73249,37722,2,Lambert/Washington,Eastside Transit Corridor,2219,55,80,2.5,9.5,yes
+8165015007,8416 MILTON AVE,Residential,Single,5159,1,1951,562864,140716,2,Lambert/Washington,Eastside Transit Corridor,2209,55,80,2.5,9.5,yes
+8141019002,12510 PACIFIC PL,Residential,Single,5177,1,1912,357408,89346,2,Lambert/Washington,Eastside Transit Corridor,2271,55,80,2.5,9.5,yes
+8165001004,12624 FLOMAR DR,Residential,Single,5101,1,1950,344100,140113,2,Lambert/Washington,Eastside Transit Corridor,1335,55,80,2.5,9.4,yes
+8141018008,12525 PACIFIC PL,Residential,Single,5099,1,1906,207094,117550,2,Lambert/Washington,Eastside Transit Corridor,2482,55,80,2.5,9.4,yes
+8141018009,12521 PACIFIC PL,Residential,Single,5094,1,1923,28976,10969,2,Lambert/Washington,Eastside Transit Corridor,2450,55,80,2.5,9.4,yes
+8141018010,12517 PACIFIC PL,Residential,Single,5100,1,1942,277718,90295,2,Lambert/Washington,Eastside Transit Corridor,2419,55,80,2.5,9.4,yes
+8141018011,12511 PACIFIC PL,Residential,Single,5124,1,1923,522113,130528,2,Lambert/Washington,Eastside Transit Corridor,2389,55,80,2.5,9.4,yes
+8141019004,12520 PACIFIC PL,Residential,Single,5106,1,1931,423269,105815,2,Lambert/Washington,Eastside Transit Corridor,2335,55,80,2.5,9.4,yes
+8166005002,12724 DUNTON DR,Residential,Single,5042,1,1947,548616,196635,2,Lambert/Washington,Eastside Transit Corridor,2176,55,80,2.5,9.3,yes
+8166005003,12718 DUNTON DR,Residential,Single,5044,1,1947,88128,60256,2,Lambert/Washington,Eastside Transit Corridor,2122,55,80,2.5,9.3,yes
+8166005004,12710 DUNTON DR,Residential,Single,5044,1,1947,35728,32722,2,Lambert/Washington,Eastside Transit Corridor,2069,55,80,2.5,9.3,yes
+8166005005,12702 DUNTON DR,Residential,Single,5041,1,1947,127744,105991,2,Lambert/Washington,Eastside Transit Corridor,2017,55,80,2.5,9.3,yes
+8166005008,12616 DUNTON DR,Residential,Single,5038,1,1947,124876,58229,2,Lambert/Washington,Eastside Transit Corridor,1869,55,80,2.5,9.3,yes
+8165005030,,Residential,Single,5062,0,,31591,0,2,Lambert/Washington,Eastside Transit Corridor,1600,55,80,2.5,9.3,yes
+8165015009,12911 PUTNAM ST,Residential,Single,5069,1,1952,210106,52521,2,Lambert/Washington,Eastside Transit Corridor,2229,55,80,2.5,9.3,yes
+8166010016,12802 DANBROOK DR,Residential,Single,5081,1,1927,289916,144559,2,Lambert/Washington,Eastside Transit Corridor,1975,55,80,2.5,9.3,yes
+8141019003,12516 PACIFIC PL,Residential,Single,5068,1,1923,92798,90070,2,Lambert/Washington,Eastside Transit Corridor,2304,55,80,2.5,9.3,yes
+8166005001,12732 DUNTON DR,Residential,Single,5012,1,1947,197668,67441,2,Lambert/Washington,Eastside Transit Corridor,2232,55,80,2.5,9.2,yes
+8166005006,12630 DUNTON DR,Residential,Single,5029,1,1947,297945,74480,2,Lambert/Washington,Eastside Transit Corridor,1966,55,80,2.5,9.2,yes
+8166005007,12622 DUNTON DR,Residential,Single,5030,1,1947,294221,73548,2,Lambert/Washington,Eastside Transit Corridor,1917,55,80,2.5,9.2,yes
+8166012032,12803 MCGEE DR,Residential,Single,5004,2,1940,379272,325539,2,Lambert/Washington,Eastside Transit Corridor,2526,55,80,2.5,9.2,yes
+8165001020,12621 1/4 LAMBERT RD,Residential,Two Units,4000,2,1956,48841,84680,2,Lambert/Washington,Eastside Transit Corridor,1213,65,100,3.0,9.2,yes
+8165005029,12703 HOMEPARK DR,Residential,Single,5009,1,1961,31591,13159,2,Lambert/Washington,Eastside Transit Corridor,1661,55,80,2.5,9.2,yes
+8166009027,12809 DANBROOK DR,Residential,Single,5020,1,1944,205754,65691,2,Lambert/Washington,Eastside Transit Corridor,1989,55,80,2.5,9.2,yes
+8141019005,12526 PACIFIC PL,Residential,Two Units,4998,2,1953,193161,128764,2,Lambert/Washington,Eastside Transit Corridor,2369,55,80,2.5,9.2,yes
+8141019017,7901 PICKERING AVE,Residential,Single,5036,1,1921,429318,107320,2,Lambert/Washington,Eastside Transit Corridor,2136,55,80,2.5,9.2,yes
+8170029020,12519 PUTNAM ST,Industrial,Parking Lots (Industrial Use Properties),5019,0,1959,312120,10404,2,Lambert/Washington,Eastside Transit Corridor,1526,55,80,2.5,9.2,yes
+8165004007,12631 FLOMAR DR,Residential,Single,4930,1,1950,291273,91046,2,Lambert/Washington,Eastside Transit Corridor,1420,55,80,2.5,9.1,yes
+8170034008,12459 LAMBERT RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",3926,1,1968,88395,88395,2,Lambert/Washington,Eastside Transit Corridor,278,65,100,3.0,9.0,yes
+8165001022,8420 SANTA FE SPRINGS RD,Commercial,Professional Buildings,3870,0,1964,135601,128068,2,Lambert/Washington,Eastside Transit Corridor,1103,65,100,3.0,8.9,yes
+8165004005,12703 FLOMAR DR,Residential,Single,4844,1,1950,53462,45445,2,Lambert/Washington,Eastside Transit Corridor,1525,55,80,2.5,8.9,yes
+8165004006,12637 FLOMAR DR,Residential,Single,4860,1,1950,138532,66764,2,Lambert/Washington,Eastside Transit Corridor,1477,55,80,2.5,8.9,yes
+8165004008,12625 FLOMAR DR,Residential,Single,4838,1,1950,141027,91353,2,Lambert/Washington,Eastside Transit Corridor,1352,55,80,2.5,8.9,yes
+8166012002,9016 VILLA DR,Residential,Two Units,4789,2,1950,197488,98739,2,Lambert/Washington,Eastside Transit Corridor,2397,55,80,2.5,8.8,yes
+8165015019,12935 PUTNAM ST,Residential,Single,4767,1,1912,164855,147706,2,Lambert/Washington,Eastside Transit Corridor,2468,55,80,2.5,8.8,yes
+8165015020,12929 PUTNAM ST,Residential,Single,4778,1,1947,260592,65144,2,Lambert/Washington,Eastside Transit Corridor,2421,55,80,2.5,8.8,yes
+8165015021,12923 PUTNAM ST,Residential,Single,4781,1,1937,554374,138593,2,Lambert/Washington,Eastside Transit Corridor,2373,55,80,2.5,8.8,yes
+8170031027,12521 PERSING DR,Residential,Single,3825,1,1920,384214,116878,2,Lambert/Washington,Eastside Transit Corridor,1094,65,100,3.0,8.8,yes
+8165001005,12632 FLOMAR DR,Residential,Single,4628,1,1950,216068,197066,2,Lambert/Washington,Eastside Transit Corridor,1393,55,80,2.5,8.5,yes
+8165012016,12802 WHITTIER BLVD,Commercial,Professional Buildings,4651,0,1963,162024,374842,2,Lambert/Washington,Eastside Transit Corridor,2634,55,80,2.5,8.5,yes
+8141019023,12504 PACIFIC PL,Residential,Single,4648,1,1925,420237,105058,2,Lambert/Washington,Eastside Transit Corridor,2261,55,80,2.5,8.5,yes
+8166011028,8920 VILLA DR,Residential,Single,4517,1,1920,200964,50235,2,Lambert/Washington,Eastside Transit Corridor,2214,55,80,2.5,8.3,yes
+8166011029,12803 DUNTON DR,Residential,Single,4533,1,1922,182581,82128,2,Lambert/Washington,Eastside Transit Corridor,2255,55,80,2.5,8.3,yes
+8170031001,8201 SANTA FE SPRINGS RD,Commercial,Office Buildings,4530,0,1965,1082432,216485,2,Lambert/Washington,Eastside Transit Corridor,1333,55,80,2.5,8.3,yes
+8165005908,,Residential,Single,4439,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,1943,55,80,2.5,8.2,yes
+8141038013,12712 LA CUARTA ST,Residential,Single,4477,1,1925,474432,118441,2,Lambert/Washington,Eastside Transit Corridor,2372,55,80,2.5,8.2,yes
+8141019018,7905 PICKERING AVE,Residential,Three Units (Any Combination),4281,3,1905,159714,137109,2,Lambert/Washington,Eastside Transit Corridor,2128,55,80,2.5,7.9,yes
+8165013004,12818 OAK ST,Residential,Single,4269,1,1923,146047,113218,2,Lambert/Washington,Eastside Transit Corridor,2595,55,80,2.5,7.8,yes
+8166010017,8812 VILLA DR,Residential,Single,4090,1,1937,234734,90248,2,Lambert/Washington,Eastside Transit Corridor,2004,55,80,2.5,7.5,yes
+8165013018,12824 OAK ST,Residential,Single,3988,1,1925,399238,99808,2,Lambert/Washington,Eastside Transit Corridor,2635,55,80,2.5,7.3,yes
+8166009030,8728 VILLA DR,Residential,Single,3839,1,1947,241154,91685,2,Lambert/Washington,Eastside Transit Corridor,1940,55,80,2.5,7.1,yes
+8141038010,315 WHITTIER SQ,Commercial,Parking Lots (Commercial Use Properties),3722,0,1958,509796,10404,2,Lambert/Washington,Eastside Transit Corridor,2405,55,80,2.5,6.8,yes
+8166010030,8818 VILLA DR,Residential,Two Units,3644,2,1931,186300,185052,2,Lambert/Washington,Eastside Transit Corridor,2037,55,80,2.5,6.7,yes
+8141020023,7751 NEWLIN AVE,Institutional,Churches,3606,0,1964,111295,0,2,Lambert/Washington,Eastside Transit Corridor,2485,55,80,2.5,6.6,no (public or institutional use)
+8165013019,,Residential,Single,3564,0,,333381,0,2,Lambert/Washington,Eastside Transit Corridor,2470,55,80,2.5,6.5,yes
+8141019006,12532 PACIFIC PL,Residential,Single,2989,1,1923,370348,92584,2,Lambert/Washington,Eastside Transit Corridor,2441,55,80,2.5,5.5,yes
+8141019007,7721 PICKERING AVE,Residential,Single,2972,1,1948,593171,148291,2,Lambert/Washington,Eastside Transit Corridor,2482,55,80,2.5,5.5,yes
+8141038011,12639 WHITTIER BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",2917,0,1966,520200,93636,2,Lambert/Washington,Eastside Transit Corridor,2381,55,80,2.5,5.4,yes
+8141038020,12717 WHITTIER BLVD,Commercial,Parking Lots (Commercial Use Properties),2737,0,1993,86593,5412,2,Lambert/Washington,Eastside Transit Corridor,2640,55,80,2.5,5.0,yes
+8168018815,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,678,0,,0,0,2,Lambert/Washington,Eastside Transit Corridor,1711,55,80,2.5,0.0,yes
+8165001021,,Commercial,Commercial,1398,0,,30123,0,2,Lambert/Washington,Eastside Transit Corridor,1105,65,100,3.0,0.0,yes
+8165011028,12734 WHITTIER BLVD,Commercial,Commercial,2303,0,1960,193399,6528,2,Lambert/Washington,Eastside Transit Corridor,2573,55,80,2.5,0.0,yes
+8165011045,12719 OAK ST,Commercial,Office Buildings,1711,1,1961,270608,86593,2,Lambert/Washington,Eastside Transit Corridor,2330,55,80,2.5,0.0,yes
+8165013011,,Residential,Single,1845,1,1960,150190,0,2,Lambert/Washington,Eastside Transit Corridor,2440,55,80,2.5,0.0,yes
+8165013022,8327 COMSTOCK AVE,Residential,Three Units (Any Combination),2603,3,1955,240078,190014,2,Lambert/Washington,Eastside Transit Corridor,2468,55,80,2.5,0.0,yes
+8166009015,8712 VILLA DR,Residential,Single,2434,1,1968,197019,151043,2,Lambert/Washington,Eastside Transit Corridor,1904,55,80,2.5,0.0,yes
+8166009029,8724 VILLA DR,Residential,Single,2305,1,1946,167220,62968,2,Lambert/Washington,Eastside Transit Corridor,1930,55,80,2.5,0.0,yes
+8170042010,,Residential,Single,1700,0,,9,0,2,Lambert/Washington,Eastside Transit Corridor,2347,55,80,2.5,0.0,yes
+8141035029,12548 AMESBURY CIR,Residential,Single,967,1,2016,278900,342585,2,Lambert/Washington,Eastside Transit Corridor,2636,55,80,2.5,0.0,yes
+8141035030,12552 AMESBURY CIR,Residential,Single,1130,1,2016,284463,378455,2,Lambert/Washington,Eastside Transit Corridor,2614,55,80,2.5,0.0,yes
+8141035031,12556 AMESBURY CIR,Residential,Single,1479,1,2016,452676,226671,2,Lambert/Washington,Eastside Transit Corridor,2580,55,80,2.5,0.0,yes
+8141035032,12560 AMESBURY CIR,Residential,Single,1274,1,2016,247065,379323,2,Lambert/Washington,Eastside Transit Corridor,2561,55,80,2.5,0.0,yes
+8141035033,12564 AMESBURY CIR,Residential,Single,1274,1,2016,469990,246577,2,Lambert/Washington,Eastside Transit Corridor,2543,55,80,2.5,0.0,yes
+8141035034,12568 AMESBURY CIR,Residential,Single,1253,1,2016,544649,234610,2,Lambert/Washington,Eastside Transit Corridor,2526,55,80,2.5,0.0,yes
+8141035035,12572 AMESBURY CIR,Residential,Single,1317,1,2016,259840,388873,2,Lambert/Washington,Eastside Transit Corridor,2509,55,80,2.5,0.0,yes
+8141035036,12482 AMESBURY CIR,Residential,Single,1175,1,2016,333040,343963,2,Lambert/Washington,Eastside Transit Corridor,2378,55,80,2.5,0.0,yes
+8141035037,12478 AMESBURY CIR,Residential,Single,967,1,2016,445527,317585,2,Lambert/Washington,Eastside Transit Corridor,2391,55,80,2.5,0.0,yes
+8141035038,12474 AMESBURY CIR,Residential,Single,967,1,2016,282213,345191,2,Lambert/Washington,Eastside Transit Corridor,2403,55,80,2.5,0.0,yes
+8141035039,12470 AMESBURY CIR,Residential,Single,1175,1,2016,411162,425238,2,Lambert/Washington,Eastside Transit Corridor,2415,55,80,2.5,0.0,yes
+8141035040,12466 AMESBURY CIR,Residential,Single,1175,1,2016,350000,400000,2,Lambert/Washington,Eastside Transit Corridor,2453,55,80,2.5,0.0,yes
+8141035041,12462 AMESBURY CIR,Residential,Single,967,1,2016,414360,259125,2,Lambert/Washington,Eastside Transit Corridor,2469,55,80,2.5,0.0,yes
+8141035042,12458 AMESBURY CIR,Residential,Single,967,1,2016,441741,193102,2,Lambert/Washington,Eastside Transit Corridor,2482,55,80,2.5,0.0,yes
+8141035043,12454 AMESBURY CIR,Residential,Single,1130,1,2016,589050,252450,2,Lambert/Washington,Eastside Transit Corridor,2495,55,80,2.5,0.0,yes
+8141035044,12450 AMESBURY CIR,Residential,Single,1130,1,2016,449551,191867,2,Lambert/Washington,Eastside Transit Corridor,2515,55,80,2.5,0.0,yes
+8141035045,12446 AMESBURY CIR,Residential,Single,967,1,2016,341789,255905,2,Lambert/Washington,Eastside Transit Corridor,2530,55,80,2.5,0.0,yes
+8141035046,12442 AMESBURY CIR,Residential,Single,967,1,2016,326005,315560,2,Lambert/Washington,Eastside Transit Corridor,2544,55,80,2.5,0.0,yes
+8141035047,12438 AMESBURY CIR,Residential,Single,1175,1,2016,592620,253980,2,Lambert/Washington,Eastside Transit Corridor,2558,55,80,2.5,0.0,yes
+8141035048,12434 AMESBURY CIR,Residential,Single,1175,1,2016,442078,199341,2,Lambert/Washington,Eastside Transit Corridor,2604,55,80,2.5,0.0,yes
+8141035049,12430 AMESBURY CIR,Residential,Single,967,1,2016,87595,486536,2,Lambert/Washington,Eastside Transit Corridor,2623,55,80,2.5,0.0,yes
+8141035050,12426 AMESBURY CIR,Residential,Single,967,1,2016,87595,486536,2,Lambert/Washington,Eastside Transit Corridor,2639,55,80,2.5,0.0,yes
+8165008017,,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",485,0,,10,0,2,Lambert/Washington,Eastside Transit Corridor,1906,55,80,2.5,0.0,yes
