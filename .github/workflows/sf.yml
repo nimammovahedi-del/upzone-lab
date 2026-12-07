@@ -1,0 +1,31 @@
+name: SB 79 San Francisco run
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["pipeline/sf.py", ".github/workflows/sf.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "47 10 * * 1"
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: sf, cancel-in-progress: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install shapely pyproj
+      - run: python pipeline/sf.py
+      - name: Publish outputs to the runs-sf branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          du -sh out/sf; cp -r out/sf /tmp/sf
+          git checkout --orphan sf-tmp && git rm -rfq . && git clean -fdxq && cp -r /tmp/sf/* . && git add -A
+          git commit -qm "San Francisco run ${GITHUB_SHA::7}" && git push -f origin sf-tmp:runs-sf
+      - name: Rebuild and deploy the site with the new numbers
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run beverly-hills.yml --ref "${GITHUB_REF_NAME}"
