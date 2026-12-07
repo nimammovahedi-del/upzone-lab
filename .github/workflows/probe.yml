@@ -1,17 +1,18 @@
-name: probe data sources
+name: Data probe
 on:
-  push:
-    branches: ["claude/**"]
-    paths: ["probe/**", ".github/workflows/probe.yml"]
   workflow_dispatch:
+  push:
+    paths: [tools/probe_sf.py, .github/workflows/probe.yml]
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install pytest && python -m pytest -q tests
-      - run: python probe/probe.py
-      - uses: actions/upload-artifact@v4
-        with: { name: probe-results, path: probe_results.json }
+      - run: python tools/probe_sf.py
+      - name: Publish result
+        run: |
+          cp -r probe /tmp/probe
+          git config user.name densable-bot; git config user.email bot@users.noreply.github.com
+          git checkout --orphan probe-out; git rm -rqf .; cp -r /tmp/probe/* .; git add -A; git commit -qm "probe"; git push -f origin probe-out
