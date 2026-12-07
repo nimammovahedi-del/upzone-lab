@@ -101,8 +101,8 @@ function legend() {
     if (m === 'sb') h = h.replace('<span><i style="background:#A2ABB8"></i></span>', '');
   } else if (m === 'd') h += `<div class="key"><span><i style="background:${R[3]}"></i>within 200 ft</span><span><i style="background:${R[2]}"></i>to ¼ mile</span><span><i style="background:${R[1]}"></i>¼ to ½ mile</span></div>`;
   else h += `<div class="key"><span><i style="background:#0F7B6C"></i>zoning allows half of SB 79</span><span><i style="background:#C2410C"></i>allows less</span><span><i style="background:#D5DAE0"></i>no zone data</span></div>`;
-  if (S.d3 === 'sb' || S.d3 === 'both') h += `<div class="key"><span><i style="background:${R[2]}"></i>SB 79 minimum height</span>${S.d3 === 'both' ? '<span><i style="background:#B8BEC8"></i>buildings today</span>' : ''}</div>`;
-  if (S.d3 === 'today') h += `<div class="key"><span><i style="background:#B8BEC8"></i>buildings today</span></div>`;
+  if (S.d3 === 'sb' || S.d3 === 'both') h += `<div class="l3"><b>3D, one band per storey</b><div class="key"><span><i style="background:#BDB8CF"></i>homes there today</span><span><i style="background:${R[0]}"></i><i style="background:${R[1]}"></i><i style="background:${R[2]}"></i><i style="background:${R[3]}"></i>new storeys, shaded by extra homes</span>${S.d3 === 'both' ? '<span><i style="background:#9C98AE"></i>buildings today</span>' : ''}</div></div>`;
+  if (S.d3 === 'today') h += `<div class="key"><span><i style="background:#9C98AE"></i>buildings today</span></div>`;
   L.innerHTML = h;
 }
 
@@ -142,35 +142,47 @@ map.on('style.load', () => {
   map.addLayer({ id: 'st-c', type: 'circle', source: 'stations', minzoom: 10.5, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 2.5, 15, 6], 'circle-color': '#fff', 'circle-stroke-color': '#12131A', 'circle-stroke-width': 2 } });
   if (!fell) map.addLayer({ id: 'st-t', type: 'symbol', source: 'stations', minzoom: 12.5, layout: { 'text-field': G('name'), 'text-font': ['Noto Sans Bold'], 'text-size': 12.5, 'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-max-width': 10 },
     paint: { 'text-color': '#12131A', 'text-halo-color': '#fff', 'text-halo-width': 1.6 } });
-  ready = true; styleMap(); set3D(S.d3, S.d3 !== 'off'); start();
+  ready = true; styleMap(); set3D(S.d3, false); start();
 });
 
 function styleMap() {
   if (!ready) return;
   map.setPaintProperty('lots-f', 'fill-color', colourX());
   for (const id of ['rings-q', 'rings-h']) map.setLayoutProperty(id, 'visibility', S.rings ? 'visible' : 'none');
-  if (map.getLayer('lots-3d')) { map.setFilter('lots-3d', ['all', FX(), ['>', SX(), 0]]); }
+  if (map.getLayer(L3[0])) L3.forEach((id, k) => { map.setFilter(id, storeyFilter(k)); map.setPaintProperty(id, 'fill-extrusion-color', storeyColour(k)); });
   legend(); $('#fcount').textContent = nFilters() ? `(${nFilters()})` : ''; writeURL(); schedule();
   if (S.selP) explain(S.selP);
 }
 const nFilters = () => (S.lot ? 1 : 0) + (S.ex >= 0 ? 1 : 0) + (S.yb ? 1 : 0) + (S.ring < 2640 ? 1 : 0) + (S.lk ? 1 : 0) + (usesOn() ? 1 : 0);
 
 // ---------- 3D heights ----------
+// Each counted lot rises to SB 79's minimum height, drawn storey by storey (10.5 ft each, with a thin gap
+// so the floors read). Storeys up to the share of homes already there are grey; the rest are violet,
+// darker toward the top, so the eye sees both how tall and how much is new.
+const STOREY = 10.5, NST = 9;
+function storeyColour(k) {
+  // per lot: colour by extra homes (same scale as the flat map); alternate storeys a shade lighter so floors read
+  const s = SX(), g = ['-', s, G('ex')], nfl = ['floor', ['/', HT, STOREY]], share = ['case', ['>', s, 0], ['/', G('ex'), s], 0];
+  const A = k % 2 ? ['#ECE7FF', '#C7BAFF', '#8A70FB', '#5236E0'] : [R[0], R[1], R[2], R[3]];
+  return ['case', ['>=', ['*', share, nfl], k + 1], k % 2 ? '#CFCBDD' : '#BDB8CF', ['step', g, A[0], 10, A[1], 50, A[2], 200, A[3]]];
+}
+const L3 = [...Array(NST).keys()].map(k => 'lots-3d-' + k);
+function storeyFilter(k) { return ['all', FX(), ['>', SX(), 0], ['>=', HT, (k + 1) * STOREY]]; }
 function set3D(mode, move = true) {
   S.d3 = mode;
   $$('#v-3d button').forEach(b => b.setAttribute('aria-pressed', b.dataset.d === mode)); $('#m-3d').setAttribute('aria-pressed', mode !== 'off');
   if (!ready) return;
-  if (mode !== 'off' && !map.getLayer('lots-3d')) {
-    map.addLayer({ id: 'lots-3d', type: 'fill-extrusion', source: 'lots', 'source-layer': 'lots', minzoom: 13, filter: ['all', FX(), ['>', SX(), 0]],
-      paint: { 'fill-extrusion-color': ['step', HT, R[1], 65, R[5], 75, R[2], 85, R[4], 95, R[3]], 'fill-extrusion-height': ['*', HT, .3048], 'fill-extrusion-opacity': .78 } });
+  if (mode !== 'off' && !map.getLayer(L3[0])) {
     const src = map.getSource('openmaptiles') ? 'openmaptiles' : (map.addSource('omt', { type: 'vector', url: 'https://tiles.openfreemap.org/planet' }), 'omt');
     map.addLayer({ id: 'bld-3d', type: 'fill-extrusion', source: src, 'source-layer': 'building', minzoom: 14, filter: ['!', ['has', 'hide_3d']],
-      paint: { 'fill-extrusion-color': '#B8BEC8', 'fill-extrusion-height': ['coalesce', G('render_height'), 4], 'fill-extrusion-base': ['coalesce', G('render_min_height'), 0], 'fill-extrusion-opacity': .85 } });
+      paint: { 'fill-extrusion-color': '#9C98AE', 'fill-extrusion-height': ['coalesce', G('render_height'), 4], 'fill-extrusion-base': ['coalesce', G('render_min_height'), 0], 'fill-extrusion-opacity': .9 } });
+    L3.forEach((id, k) => map.addLayer({ id, type: 'fill-extrusion', source: 'lots', 'source-layer': 'lots', minzoom: 13, filter: storeyFilter(k),
+      paint: { 'fill-extrusion-color': storeyColour(k), 'fill-extrusion-base': k * STOREY * .3048, 'fill-extrusion-height': ((k + 1) * STOREY - .6) * .3048, 'fill-extrusion-opacity': .85, 'fill-extrusion-vertical-gradient': false } }));
   }
-  if (map.getLayer('lots-3d')) {
-    map.setLayoutProperty('lots-3d', 'visibility', mode === 'sb' || mode === 'both' ? 'visible' : 'none');
+  if (map.getLayer(L3[0])) {
+    const showSb = mode === 'sb' || mode === 'both';
+    L3.forEach(id => { map.setLayoutProperty(id, 'visibility', showSb ? 'visible' : 'none'); map.setPaintProperty(id, 'fill-extrusion-opacity', mode === 'both' ? .45 : .88); });
     map.setLayoutProperty('bld-3d', 'visibility', mode === 'today' || mode === 'both' ? 'visible' : 'none');
-    map.setPaintProperty('lots-3d', 'fill-extrusion-opacity', mode === 'both' ? .5 : .78);
   }
   map.setPaintProperty('lots-f', 'fill-opacity', mode === 'off' ? .82 : .35);
   if (move) {
@@ -178,9 +190,9 @@ function set3D(mode, move = true) {
     else map.easeTo({ pitch: 58, bearing: map.getBearing() || -20, zoom: Math.max(map.getZoom(), 15.3), duration: 900 });
   }
   $('#v-3dnote').textContent = mode === 'off' ? 'Tilt the map to compare SB 79\'s minimum height on each lot with the buildings there now. Hold right-click, or two fingers, and drag to turn.'
-    : mode === 'sb' ? 'Blue blocks rise to SB 79\'s minimum height on each lot that counts: 55 to 95 feet, darker is taller. Real buildings may be shorter, set back or taller with bonuses.'
+    : mode === 'sb' ? 'Each lot that counts rises to SB 79\'s minimum height, one band per storey (55 to 95 feet, 5 to 9 storeys). Grey storeys stand for the homes already there, as a share of the room; violet storeys are new, darker where a lot adds more homes. Real buildings may be shorter, set back, or taller with bonuses.'
     : mode === 'today' ? 'Grey blocks are buildings today, from OpenStreetMap. Heights are estimates where they aren\'t mapped.'
-    : 'Blue shows SB 79\'s minimum height on each lot that counts; grey shows the buildings there now, from OpenStreetMap.';
+    : 'See-through storeys show SB 79\'s minimum on each lot that counts; solid grey shows the buildings there now, from OpenStreetMap. Where the grey pokes through the violet, today\'s building is already that tall.';
   legend(); writeURL();
 }
 
@@ -400,5 +412,6 @@ function start() {
   else if (at0 && Q.get('pick')) pickAt(at0);
   else if (at0) map.jumpTo({ center: at0, zoom: z0 || 16 });
   else if (Q.get('station')) { const sname = Q.get('station'); const st = META.stations.find(x => x[0] === sname && (cfg.ci < 0 || x[1] === cfg.ci)) || META.stations.find(x => x[0] === sname); if (st) map.jumpTo({ center: [st[2], st[3]], zoom: 15.2 }); }
+  if (S.d3 !== 'off') setTimeout(() => set3D(S.d3, true), 300);
   schedule();
 }
