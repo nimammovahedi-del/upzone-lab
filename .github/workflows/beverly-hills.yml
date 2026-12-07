@@ -20,7 +20,8 @@ jobs:
       - name: Pull the latest region run (every LA County city)
         run: |
           git fetch origin runs-region && mkdir -p /tmp/region && git archive FETCH_HEAD | tar -x -C /tmp/region || echo "no region run yet"
-      - run: python web/build.py out site /tmp/region
+          git fetch origin runs-sf && mkdir -p /tmp/sf && git archive FETCH_HEAD | tar -x -C /tmp/sf || echo "no San Francisco run yet"
+      - run: python web/build.py out site /tmp/region /tmp/sf
       - name: Check the site fits Cloudflare Pages limits
         run: |
           echo "files: $(find site -type f | wc -l)"; find site -type f -size +24M -print -exec false {} + ; du -sh site
