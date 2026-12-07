@@ -131,10 +131,12 @@ with ThreadPoolExecutor(6) as ex:
 print("parcels fetched", len(raw), flush=True)
 
 pops = populations()
+# unincorporated areas are governed by the county: about 1 million people (2020), so the half-mile ring applies
+pops.setdefault("UNINCORPORATED", (1_000_000, "Unincorporated LA County"))
 by_city = collections.defaultdict(list)
 for p in raw.values():
     c = norm(p["properties"].get("TaxRateCity") or "")
-    if c and c not in SKIP and c != "UNINCORPORATED" and (not only or c in only):
+    if c and c not in SKIP and (not only or c in only):
         by_city[c].append(p)
 
 index, missing_pop = [], []
@@ -142,7 +144,7 @@ for city, parcels in sorted(by_city.items()):
     if city not in pops:
         missing_pop.append(city); continue
     pop, name = pops[city]
-    slug = slugify(city)
+    slug = slugify(name if city == "UNINCORPORATED" else city)
     merged = {}
     for p in parcels:
         g = transform(to_ft, shape(p["geometry"])); pr = p["properties"]
