@@ -111,7 +111,7 @@ if ((at0 || lot0) && location.hash) history.replaceState(null, '', location.path
 const [w, s, e, n] = cfg.bounds;
 const map = new MLMap({
   container: 'map', style: 'https://tiles.openfreemap.org/styles/positron', bounds: [[w, s], [e, n]], fitBoundsOptions: { padding: 30 },
-  hash: 'm', maxZoom: 18.5, minZoom: 8, attributionControl: { compact: true }, cooperativeGestures: coarse, dragRotate: true, maxPitch: 70,
+  hash: 'm', maxZoom: 18.5, minZoom: 8, attributionControl: { compact: true }, cooperativeGestures: coarse, canvasContextAttributes: { preserveDrawingBuffer: true }, dragRotate: true, maxPitch: 70,
 });
 map.scrollZoom.setWheelZoomRate(1 / 220); map.scrollZoom.setZoomRate(1 / 80);
 map.addControl(new NavigationControl({ visualizePitch: true }), 'top-right'); map.addControl(new ScaleControl({ unit: 'imperial' }), 'bottom-right');
@@ -251,7 +251,7 @@ function selectAt(id, at) {
     if (f) { select(f.properties, at, { fly: false }); return true; }
   };
   map.jumpTo({ center: at, zoom: Math.max(map.getZoom(), 17) });
-  let tries = 0; const t = () => { if (!go() && ++tries < 20) map.once('idle', t); };
+  let tries = 0; const t = () => { if (go()) return; if (++tries < 12) map.once('idle', t); else { tab('lot'); $('#lotx').innerHTML = '<p class="empty"><b>That lot isn\'t on the map.</b> The link may be out of date, or the lot may no longer be near a qualifying station. Try searching its address.</p>'; } };
   map.once('idle', t);
 }
 function pickAt(at) {
@@ -292,6 +292,18 @@ $('#dl-view').onclick = () => {
   const head = ['assessor_id', 'address', 'city', 'land_use', 'lot_sq_ft', 'homes_today', 'year_built', 'station', 'tier', 'feet_to_station', 'sb79_height_ft', 'sb79_homes_per_acre', 'sb79_far', `room_for_homes_${S.hs}sf`, 'extra_homes', 'likely_rebuild', 'land_value', 'building_value', 'longitude', 'latitude'];
   const lines = [head.join(',')].concat(r.map(({ p, at, s, g }) => { const [h, dn, fr] = std(p.t, p.di); return [p.id, p.ad || '', cityName(p.c), META.uses[p.u], p.a, p.ex, p.yb || '', META.stations[p.st]?.[0], p.t, p.di, h, dn, fr, s.toFixed(1), g.toFixed(1), p.lk ? 'yes' : 'no', p.lv * 1000, p.iv * 1000, at[0].toFixed(6), at[1].toFixed(6)].map(csvCell).join(','); }));
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' })); a.download = `densable-lots-in-view-${r.length}.csv`; a.click();
+};
+
+// ---------- save the map as an image, with title, legend and credit ----------
+$('#dl-img').onclick = () => {
+  const c = map.getCanvas(), r = devicePixelRatio || 1, W = c.width, H = c.height, pad = 16 * r;
+  const out = document.createElement('canvas'); out.width = W; out.height = H + 64 * r; const g = out.getContext('2d');
+  g.fillStyle = '#fff'; g.fillRect(0, 0, out.width, out.height); g.drawImage(c, 0, 0);
+  g.fillStyle = '#12131A'; g.font = `600 ${16 * r}px Manrope, Arial, sans-serif`;
+  g.fillText($('#inview').innerText.replace(/\s+/g, ' ').slice(0, 140), pad, H + 26 * r);
+  g.font = `${12 * r}px Manrope, Arial, sans-serif`; g.fillStyle = '#585B6E';
+  g.fillText(`${MODES[S.mode].title}${nFilters() ? ' · filtered' : ''} · Densable analysis of SB 79 · densable.pages.dev · Map © OpenStreetMap contributors, OpenFreeMap`, pad, H + 48 * r);
+  out.toBlob(b => { const x = document.createElement('a'); x.href = URL.createObjectURL(b); x.download = 'densable-map.png'; x.click(); });
 };
 
 // ---------- tabs ----------
@@ -382,7 +394,7 @@ function start() {
   map.on('zoomend', legend);
   // deep links
   if (lot0 && at0) selectAt(lot0, at0);
-  else if (lot0 && cfg.slug) loadCols().then(C => { const i = C.id.indexOf(lot0); if (i >= 0) selectAt(lot0, [C.lon[i], C.lat[i]]); });
+  else if (lot0 && cfg.slug) loadCols().then(C => { const i = C.id.indexOf(lot0); if (i >= 0) selectAt(lot0, [C.lon[i], C.lat[i]]); else { tab('lot'); $('#lotx').innerHTML = '<p class="empty"><b>That lot isn\'t in this city.</b> Try searching its address.</p>'; } });
   else if (at0 && Q.get('pick')) pickAt(at0);
   else if (at0) map.jumpTo({ center: at0, zoom: z0 || 16 });
   else if (Q.get('station')) { const sname = Q.get('station'); const st = META.stations.find(x => x[0] === sname && (cfg.ci < 0 || x[1] === cfg.ci)) || META.stations.find(x => x[0] === sname); if (st) map.jumpTo({ center: [st[2], st[3]], zoom: 15.2 }); }
