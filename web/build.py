@@ -230,7 +230,7 @@ os.remove(LOTS_IN); os.remove(SUM_IN)
 CITIES.sort(key=lambda c: -c["extra"])
 TOT = dict(sb=sum(c["sb79_homes"] for c in CITIES), ex=sum(c["existing"] for c in CITIES), lots=sum(c["lots"] for c in CITIES),
            g=sum(c["extra"] for c in CITIES), n=len(CITIES), st=sum(c["stations"] for c in CITIES))
-FAV = "data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='5' fill='%23C3C9D0'/%3E%3Cpath d='M0 0h20L0 20z' fill='%233259E8'/%3E%3C/svg%3E"
+FAV = "data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='5' fill='%23C3C9D0'/%3E%3Cpath d='M0 0h20L0 20z' fill='%235B3DF5'/%3E%3C/svg%3E"
 def page(title, desc, body, nav_on="", light=False, depth=0, head="", footer=True):
     up = "../" * depth
     links = "".join(f'<a href="{up}{href}" class="keep{" on" if nav_on == key else ""}"{" aria-current=page" if nav_on == key else ""}>{label}</a>'
