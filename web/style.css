@@ -260,3 +260,4 @@ button.dr{cursor:pointer}button.dr:hover{background:var(--blue-l)}.dr .nm{overfl
 .status{background:var(--lav);color:var(--ink)}
 svg [fill="#3259E8"],svg [fill="#213FC0"]{fill:var(--blue)}svg [fill="#8FA6F5"]{fill:var(--r1)}svg [stroke="#3259E8"]{stroke:var(--blue)}svg [fill="#E3EAFF"]{fill:var(--blue-l)}svg [fill="#F3F6FF"]{fill:var(--band)}svg [fill="#C6D5FF"]{fill:var(--r0)}
 .spark polyline{stroke:var(--blue)}.spark circle{fill:var(--blue)}
+.legend2 .l3{margin-top:8px;padding-top:6px;border-top:1px solid var(--line)}.legend2 .key i+i{margin-left:-4px}
