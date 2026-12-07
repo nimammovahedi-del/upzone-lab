@@ -1,0 +1,2423 @@
+{
+ "slug": "san-francisco",
+ "name": "San Francisco",
+ "county": "San Francisco",
+ "population": 873965,
+ "half_mile": true,
+ "totals": {
+  "lots": 120321,
+  "acres": 12478.4,
+  "sb79_homes": 1140180,
+  "existing": 338181
+ },
+ "excluded": {
+  "lots": 2470,
+  "acres": 6944.8,
+  "sb79_homes": 658989,
+  "existing": 3068
+ },
+ "by_station": [
+  {
+   "station": "Chrisp St BRT Station (Future)",
+   "lots": 165,
+   "acres": 685.6,
+   "sb79_homes": 94008,
+   "existing": 469,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Glen Park",
+   "lots": 3412,
+   "acres": 240.1,
+   "sb79_homes": 23034,
+   "existing": 4193,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "22nd Street",
+   "lots": 1515,
+   "acres": 181.0,
+   "sb79_homes": 19298,
+   "existing": 3241,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Caltrain 4th & King",
+   "lots": 378,
+   "acres": 154.3,
+   "sb79_homes": 18102,
+   "existing": 2862,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Third Street & Marin St",
+   "lots": 118,
+   "acres": 177.2,
+   "sb79_homes": 17095,
+   "existing": 52,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Forest Hill",
+   "lots": 2253,
+   "acres": 208.2,
+   "sb79_homes": 16668,
+   "existing": 2369,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "24th Street / Mission",
+   "lots": 1925,
+   "acres": 151.3,
+   "sb79_homes": 15799,
+   "existing": 5625,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "16th Street / Mission",
+   "lots": 1014,
+   "acres": 139.7,
+   "sb79_homes": 15660,
+   "existing": 4834,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Balboa Park",
+   "lots": 1985,
+   "acres": 126.6,
+   "sb79_homes": 11874,
+   "existing": 2621,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Carl St & Cole St",
+   "lots": 2459,
+   "acres": 173.9,
+   "sb79_homes": 11626,
+   "existing": 5920,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street & Evans Ave",
+   "lots": 103,
+   "acres": 122.7,
+   "sb79_homes": 11403,
+   "existing": 94,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 25th Ave",
+   "lots": 1939,
+   "acres": 136.6,
+   "sb79_homes": 10652,
+   "existing": 4399,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "West Portal",
+   "lots": 1137,
+   "acres": 120.1,
+   "sb79_homes": 10646,
+   "existing": 1113,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Union St",
+   "lots": 1739,
+   "acres": 143.6,
+   "sb79_homes": 10504,
+   "existing": 9091,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 17th Ave",
+   "lots": 1987,
+   "acres": 135.4,
+   "sb79_homes": 10445,
+   "existing": 3959,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Salesforce Transit Center",
+   "lots": 246,
+   "acres": 82.3,
+   "sb79_homes": 10327,
+   "existing": 6417,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 32nd Ave",
+   "lots": 1840,
+   "acres": 131.7,
+   "sb79_homes": 9561,
+   "existing": 3217,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Duboce Ave & Noe St",
+   "lots": 1440,
+   "acres": 118.0,
+   "sb79_homes": 9287,
+   "existing": 4880,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Fitch St & Quesanda Ave BRT Station (Future)",
+   "lots": 438,
+   "acres": 110.3,
+   "sb79_homes": 9191,
+   "existing": 1088,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Civic Center BART",
+   "lots": 498,
+   "acres": 75.5,
+   "sb79_homes": 9024,
+   "existing": 8950,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Powell",
+   "lots": 311,
+   "acres": 69.6,
+   "sb79_homes": 9008,
+   "existing": 9769,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bayshore",
+   "lots": 513,
+   "acres": 74.0,
+   "sb79_homes": 8679,
+   "existing": 619,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "19th Ave & Winston Dr",
+   "lots": 203,
+   "acres": 75.6,
+   "sb79_homes": 8595,
+   "existing": 872,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "California St & Baker St",
+   "lots": 1136,
+   "acres": 98.8,
+   "sb79_homes": 8420,
+   "existing": 2884,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ucsf / Chase Center (16th St)",
+   "lots": 46,
+   "acres": 69.6,
+   "sb79_homes": 8370,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Chinatown - Rose Pak Station",
+   "lots": 1539,
+   "acres": 120.0,
+   "sb79_homes": 8300,
+   "existing": 10624,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "California St & Pierce St",
+   "lots": 1053,
+   "acres": 101.2,
+   "sb79_homes": 8065,
+   "existing": 3351,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Castro",
+   "lots": 2031,
+   "acres": 132.4,
+   "sb79_homes": 8062,
+   "existing": 3789,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street & Carroll Ave",
+   "lots": 462,
+   "acres": 91.6,
+   "sb79_homes": 7968,
+   "existing": 1380,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Harney Way & Jamestown Ave",
+   "lots": 75,
+   "acres": 69.2,
+   "sb79_homes": 7833,
+   "existing": 1,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street/Gilman/Paul",
+   "lots": 948,
+   "acres": 92.0,
+   "sb79_homes": 7693,
+   "existing": 1090,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Santa Rosa Ave",
+   "lots": 1749,
+   "acres": 112.2,
+   "sb79_homes": 7395,
+   "existing": 2129,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street & Mission Rock St",
+   "lots": 47,
+   "acres": 74.5,
+   "sb79_homes": 7381,
+   "existing": 1472,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ucsf Medical Center (Mariposa)",
+   "lots": 67,
+   "acres": 69.6,
+   "sb79_homes": 7377,
+   "existing": 501,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ocean Ave & Miramar Ave",
+   "lots": 954,
+   "acres": 82.4,
+   "sb79_homes": 7329,
+   "existing": 1127,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Spear Ave & Cochrane St BRT Station (Future)",
+   "lots": 96,
+   "acres": 57.3,
+   "sb79_homes": 7276,
+   "existing": 4,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street & Le Conte Ave",
+   "lots": 1103,
+   "acres": 97.0,
+   "sb79_homes": 7260,
+   "existing": 1483,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 16th Ave",
+   "lots": 1179,
+   "acres": 86.2,
+   "sb79_homes": 7249,
+   "existing": 1317,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Spruce St",
+   "lots": 630,
+   "acres": 82.1,
+   "sb79_homes": 7173,
+   "existing": 1497,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ocean Ave & Fairfield Way",
+   "lots": 707,
+   "acres": 78.2,
+   "sb79_homes": 7152,
+   "existing": 743,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Brannan St",
+   "lots": 53,
+   "acres": 65.4,
+   "sb79_homes": 7031,
+   "existing": 2108,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 9th Ave",
+   "lots": 1215,
+   "acres": 86.3,
+   "sb79_homes": 7009,
+   "existing": 2798,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "16th St & Potrero Ave",
+   "lots": 202,
+   "acres": 68.4,
+   "sb79_homes": 6869,
+   "existing": 421,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & Sunset Blvd",
+   "lots": 1229,
+   "acres": 88.8,
+   "sb79_homes": 6792,
+   "existing": 1320,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Masonic St",
+   "lots": 540,
+   "acres": 80.8,
+   "sb79_homes": 6782,
+   "existing": 1549,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street & 23rd St",
+   "lots": 62,
+   "acres": 67.1,
+   "sb79_homes": 6749,
+   "existing": 337,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "King St & 2nd St",
+   "lots": 42,
+   "acres": 58.5,
+   "sb79_homes": 6620,
+   "existing": 663,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Executive Park Blvd",
+   "lots": 180,
+   "acres": 56.6,
+   "sb79_homes": 6551,
+   "existing": 237,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ocean Ave & Lee St",
+   "lots": 563,
+   "acres": 70.0,
+   "sb79_homes": 6513,
+   "existing": 935,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street/Kirkwood/La Salle",
+   "lots": 666,
+   "acres": 84.2,
+   "sb79_homes": 6504,
+   "existing": 1214,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Jones St & Beach St",
+   "lots": 517,
+   "acres": 74.7,
+   "sb79_homes": 6459,
+   "existing": 2669,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Fillmore St",
+   "lots": 294,
+   "acres": 68.7,
+   "sb79_homes": 6434,
+   "existing": 2833,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street & Williams Ave",
+   "lots": 1223,
+   "acres": 92.7,
+   "sb79_homes": 6236,
+   "existing": 1277,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street & 20th St",
+   "lots": 38,
+   "acres": 60.6,
+   "sb79_homes": 6135,
+   "existing": 493,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 28th Ave",
+   "lots": 1104,
+   "acres": 72.0,
+   "sb79_homes": 6130,
+   "existing": 1325,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 30th Ave",
+   "lots": 1000,
+   "acres": 75.0,
+   "sb79_homes": 6062,
+   "existing": 1101,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Park Presidio Blvd",
+   "lots": 1069,
+   "acres": 74.9,
+   "sb79_homes": 5930,
+   "existing": 2236,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 6th Ave",
+   "lots": 933,
+   "acres": 71.4,
+   "sb79_homes": 5920,
+   "existing": 2394,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Potrero Ave & 23rd St",
+   "lots": 1316,
+   "acres": 91.9,
+   "sb79_homes": 5904,
+   "existing": 2487,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St Between 22nd Ave & 23rd",
+   "lots": 1028,
+   "acres": 67.9,
+   "sb79_homes": 5842,
+   "existing": 1331,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "West Portal Ave & 14th Ave",
+   "lots": 558,
+   "acres": 60.9,
+   "sb79_homes": 5802,
+   "existing": 675,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 32nd Ave",
+   "lots": 1061,
+   "acres": 72.9,
+   "sb79_homes": 5783,
+   "existing": 1146,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Montgomery BART",
+   "lots": 222,
+   "acres": 45.0,
+   "sb79_homes": 5700,
+   "existing": 1731,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 9th Ave",
+   "lots": 884,
+   "acres": 68.7,
+   "sb79_homes": 5666,
+   "existing": 2259,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 3rd Ave",
+   "lots": 854,
+   "acres": 67.6,
+   "sb79_homes": 5609,
+   "existing": 1926,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St Between 22nd Ave & 23rd Ave",
+   "lots": 1020,
+   "acres": 68.8,
+   "sb79_homes": 5593,
+   "existing": 1238,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Stanyan St",
+   "lots": 757,
+   "acres": 68.8,
+   "sb79_homes": 5518,
+   "existing": 1501,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Right Of Way/Eucalyptus Dr",
+   "lots": 437,
+   "acres": 60.8,
+   "sb79_homes": 5485,
+   "existing": 447,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Embarcadero BART",
+   "lots": 75,
+   "acres": 41.0,
+   "sb79_homes": 5396,
+   "existing": 2689,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Ocean Ave & Dorado Ter",
+   "lots": 752,
+   "acres": 66.5,
+   "sb79_homes": 5386,
+   "existing": 951,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street/Oakdale/Palou",
+   "lots": 989,
+   "acres": 74.7,
+   "sb79_homes": 5380,
+   "existing": 1126,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 19th Ave",
+   "lots": 918,
+   "acres": 64.4,
+   "sb79_homes": 5373,
+   "existing": 1860,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St Between 15th Ave & 16th Ave",
+   "lots": 809,
+   "acres": 59.6,
+   "sb79_homes": 5368,
+   "existing": 1363,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 28th Ave",
+   "lots": 934,
+   "acres": 66.0,
+   "sb79_homes": 5368,
+   "existing": 1855,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St & 26th",
+   "lots": 1050,
+   "acres": 67.6,
+   "sb79_homes": 5328,
+   "existing": 1816,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 26th Ave",
+   "lots": 935,
+   "acres": 61.2,
+   "sb79_homes": 5244,
+   "existing": 1104,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St & 24th St",
+   "lots": 1008,
+   "acres": 67.0,
+   "sb79_homes": 5227,
+   "existing": 2267,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Daly City BART",
+   "lots": 384,
+   "acres": 49.8,
+   "sb79_homes": 5172,
+   "existing": 347,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Ocean Ave & Aptos Ave",
+   "lots": 440,
+   "acres": 53.6,
+   "sb79_homes": 5133,
+   "existing": 437,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "19th Ave Between Junipero & Randolph St",
+   "lots": 695,
+   "acres": 67.9,
+   "sb79_homes": 5130,
+   "existing": 603,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "West Portal/Sloat/St Francis Circle",
+   "lots": 317,
+   "acres": 51.5,
+   "sb79_homes": 5024,
+   "existing": 384,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Bayshore Blvd & Blanken Ave",
+   "lots": 1426,
+   "acres": 87.1,
+   "sb79_homes": 4998,
+   "existing": 1444,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Farallones St",
+   "lots": 1062,
+   "acres": 75.7,
+   "sb79_homes": 4978,
+   "existing": 1318,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 40th Ave",
+   "lots": 936,
+   "acres": 59.1,
+   "sb79_homes": 4871,
+   "existing": 1105,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 19th Ave",
+   "lots": 831,
+   "acres": 57.9,
+   "sb79_homes": 4846,
+   "existing": 961,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & St Joseph'S Ave",
+   "lots": 605,
+   "acres": 55.4,
+   "sb79_homes": 4794,
+   "existing": 1844,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Randall St",
+   "lots": 1381,
+   "acres": 84.2,
+   "sb79_homes": 4779,
+   "existing": 1963,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Collins St",
+   "lots": 593,
+   "acres": 58.6,
+   "sb79_homes": 4761,
+   "existing": 1229,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "16th St & Rhode Island St",
+   "lots": 188,
+   "acres": 48.8,
+   "sb79_homes": 4722,
+   "existing": 1051,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Laguna St",
+   "lots": 223,
+   "acres": 47.5,
+   "sb79_homes": 4703,
+   "existing": 2037,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Donner Ave & Arelious Walker Dr BRT Station (Future)",
+   "lots": 239,
+   "acres": 56.3,
+   "sb79_homes": 4665,
+   "existing": 392,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "16th St & Missouri St",
+   "lots": 214,
+   "acres": 44.0,
+   "sb79_homes": 4648,
+   "existing": 855,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 43rd Ave",
+   "lots": 910,
+   "acres": 57.3,
+   "sb79_homes": 4614,
+   "existing": 1097,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Santa Ynez Ave",
+   "lots": 1019,
+   "acres": 67.4,
+   "sb79_homes": 4473,
+   "existing": 1299,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street/Hudson/Innes",
+   "lots": 307,
+   "acres": 50.1,
+   "sb79_homes": 4468,
+   "existing": 273,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Potrero Ave & 19th St",
+   "lots": 576,
+   "acres": 51.6,
+   "sb79_homes": 4465,
+   "existing": 1531,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St Between 30th & Day St",
+   "lots": 699,
+   "acres": 51.3,
+   "sb79_homes": 4408,
+   "existing": 1055,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "19th Ave & Holloway Ave",
+   "lots": 411,
+   "acres": 48.1,
+   "sb79_homes": 4406,
+   "existing": 790,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Carl St & Stanyan St",
+   "lots": 631,
+   "acres": 50.5,
+   "sb79_homes": 4342,
+   "existing": 1644,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 34th Ave",
+   "lots": 853,
+   "acres": 53.1,
+   "sb79_homes": 4341,
+   "existing": 989,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St & 22nd St",
+   "lots": 831,
+   "acres": 55.4,
+   "sb79_homes": 4316,
+   "existing": 1384,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ocean Ave & San Leandro Way",
+   "lots": 362,
+   "acres": 43.9,
+   "sb79_homes": 4257,
+   "existing": 355,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Vallejo St",
+   "lots": 613,
+   "acres": 52.8,
+   "sb79_homes": 4250,
+   "existing": 3442,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Arguello Blvd",
+   "lots": 571,
+   "acres": 51.0,
+   "sb79_homes": 4240,
+   "existing": 1901,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "California St & Divisadero St",
+   "lots": 495,
+   "acres": 46.0,
+   "sb79_homes": 4137,
+   "existing": 1347,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sacramento St & Franklin St",
+   "lots": 355,
+   "acres": 45.6,
+   "sb79_homes": 4130,
+   "existing": 3194,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 31st Ave",
+   "lots": 690,
+   "acres": 47.5,
+   "sb79_homes": 4087,
+   "existing": 830,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Bayshore Blvd & Sunnydale Ave",
+   "lots": 642,
+   "acres": 56.5,
+   "sb79_homes": 4067,
+   "existing": 902,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "16th St & Owen St",
+   "lots": 54,
+   "acres": 36.1,
+   "sb79_homes": 4055,
+   "existing": 39,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "7th St & Folsom St",
+   "lots": 378,
+   "acres": 48.1,
+   "sb79_homes": 3991,
+   "existing": 1258,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Third Street/Revere/Shafter",
+   "lots": 1060,
+   "acres": 66.7,
+   "sb79_homes": 3987,
+   "existing": 1181,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Lakeview Ave",
+   "lots": 982,
+   "acres": 57.8,
+   "sb79_homes": 3971,
+   "existing": 1086,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "16th St & Wisconsin St",
+   "lots": 55,
+   "acres": 38.4,
+   "sb79_homes": 3934,
+   "existing": 373,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & Sunset Blvd",
+   "lots": 721,
+   "acres": 45.8,
+   "sb79_homes": 3818,
+   "existing": 857,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & 30th Ave",
+   "lots": 587,
+   "acres": 48.4,
+   "sb79_homes": 3799,
+   "existing": 909,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Scott St",
+   "lots": 232,
+   "acres": 41.5,
+   "sb79_homes": 3768,
+   "existing": 1750,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St & 28th St",
+   "lots": 795,
+   "acres": 49.5,
+   "sb79_homes": 3760,
+   "existing": 1274,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 46th Ave",
+   "lots": 749,
+   "acres": 46.6,
+   "sb79_homes": 3742,
+   "existing": 984,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Randolph St & Bright St",
+   "lots": 864,
+   "acres": 51.7,
+   "sb79_homes": 3666,
+   "existing": 872,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 20th St",
+   "lots": 549,
+   "acres": 42.6,
+   "sb79_homes": 3600,
+   "existing": 2128,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Divisadero St",
+   "lots": 389,
+   "acres": 42.4,
+   "sb79_homes": 3597,
+   "existing": 1752,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Clay St & Polk St",
+   "lots": 622,
+   "acres": 45.9,
+   "sb79_homes": 3584,
+   "existing": 4419,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 40th Ave",
+   "lots": 693,
+   "acres": 44.7,
+   "sb79_homes": 3574,
+   "existing": 759,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 25th Ave",
+   "lots": 662,
+   "acres": 43.8,
+   "sb79_homes": 3572,
+   "existing": 896,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Mcallister St",
+   "lots": 139,
+   "acres": 38.4,
+   "sb79_homes": 3545,
+   "existing": 1154,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Stockton St",
+   "lots": 8,
+   "acres": 29.8,
+   "sb79_homes": 3535,
+   "existing": 2,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Greenwich St",
+   "lots": 316,
+   "acres": 38.3,
+   "sb79_homes": 3504,
+   "existing": 989,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 46th Ave",
+   "lots": 750,
+   "acres": 46.5,
+   "sb79_homes": 3433,
+   "existing": 874,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Broad St & Plymouth Ave",
+   "lots": 678,
+   "acres": 47.0,
+   "sb79_homes": 3390,
+   "existing": 810,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & Guerrero St",
+   "lots": 392,
+   "acres": 38.5,
+   "sb79_homes": 3388,
+   "existing": 2587,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Duboce Ave & Church St",
+   "lots": 537,
+   "acres": 41.8,
+   "sb79_homes": 3323,
+   "existing": 2209,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Irving St Between 5th Ave & 6th Ave",
+   "lots": 434,
+   "acres": 33.5,
+   "sb79_homes": 3296,
+   "existing": 911,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Embarcadero & Sansome St",
+   "lots": 222,
+   "acres": 33.1,
+   "sb79_homes": 3288,
+   "existing": 1469,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Folsom St",
+   "lots": 30,
+   "acres": 27.5,
+   "sb79_homes": 3248,
+   "existing": 621,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Bay St",
+   "lots": 275,
+   "acres": 35.1,
+   "sb79_homes": 3214,
+   "existing": 1090,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah/La Playa/Ocean Beach",
+   "lots": 582,
+   "acres": 39.4,
+   "sb79_homes": 3198,
+   "existing": 1390,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Donner Ave & Harney Way BRT Station (Future)",
+   "lots": 194,
+   "acres": 37.5,
+   "sb79_homes": 3104,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Beach St & Mason St",
+   "lots": 352,
+   "acres": 38.7,
+   "sb79_homes": 3090,
+   "existing": 2078,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Green St",
+   "lots": 100,
+   "acres": 26.8,
+   "sb79_homes": 3038,
+   "existing": 393,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Broad St & Capitol Ave",
+   "lots": 586,
+   "acres": 38.3,
+   "sb79_homes": 3029,
+   "existing": 563,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Gough St",
+   "lots": 68,
+   "acres": 26.8,
+   "sb79_homes": 2936,
+   "existing": 1995,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Irving St & 9th Ave",
+   "lots": 360,
+   "acres": 27.4,
+   "sb79_homes": 2935,
+   "existing": 1167,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 42nd Ave",
+   "lots": 601,
+   "acres": 36.8,
+   "sb79_homes": 2838,
+   "existing": 707,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "3rd St & Folsom St",
+   "lots": 14,
+   "acres": 20.7,
+   "sb79_homes": 2746,
+   "existing": 842,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "3rd St & Bryant St",
+   "lots": 182,
+   "acres": 28.4,
+   "sb79_homes": 2716,
+   "existing": 417,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary Blvd & Webster St",
+   "lots": 210,
+   "acres": 27.4,
+   "sb79_homes": 2713,
+   "existing": 937,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Right Of Way/20th St",
+   "lots": 457,
+   "acres": 31.2,
+   "sb79_homes": 2684,
+   "existing": 746,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "19th Ave & Randolph St",
+   "lots": 312,
+   "acres": 27.0,
+   "sb79_homes": 2610,
+   "existing": 1229,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Right Of Way/18th St",
+   "lots": 386,
+   "acres": 27.7,
+   "sb79_homes": 2604,
+   "existing": 1189,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & Gough St",
+   "lots": 344,
+   "acres": 32.7,
+   "sb79_homes": 2536,
+   "existing": 2744,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & Funston Ave",
+   "lots": 351,
+   "acres": 28.7,
+   "sb79_homes": 2536,
+   "existing": 608,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ulloa St & 14th Ave",
+   "lots": 335,
+   "acres": 24.8,
+   "sb79_homes": 2528,
+   "existing": 332,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Taraval St & 44th Ave",
+   "lots": 518,
+   "acres": 32.4,
+   "sb79_homes": 2504,
+   "existing": 572,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Potrero Ave & 21st St",
+   "lots": 482,
+   "acres": 28.8,
+   "sb79_homes": 2495,
+   "existing": 888,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & Power St",
+   "lots": 614,
+   "acres": 41.0,
+   "sb79_homes": 2495,
+   "existing": 942,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Yerba Buena/Moscone",
+   "lots": 124,
+   "acres": 24.7,
+   "sb79_homes": 2465,
+   "existing": 2077,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St & 16th St",
+   "lots": 211,
+   "acres": 23.3,
+   "sb79_homes": 2333,
+   "existing": 1045,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 11th St",
+   "lots": 180,
+   "acres": 25.1,
+   "sb79_homes": 2328,
+   "existing": 602,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Randolph St & Arch St",
+   "lots": 540,
+   "acres": 30.4,
+   "sb79_homes": 2287,
+   "existing": 576,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Wawona/46th Ave /Sf Zoo",
+   "lots": 500,
+   "acres": 32.4,
+   "sb79_homes": 2172,
+   "existing": 586,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "16th Street & 4th Street",
+   "lots": 10,
+   "acres": 17.0,
+   "sb79_homes": 2170,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ingerson Ave & Harney Way BRT Station (Future)",
+   "lots": 107,
+   "acres": 25.4,
+   "sb79_homes": 2151,
+   "existing": 4,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 26th St",
+   "lots": 372,
+   "acres": 28.6,
+   "sb79_homes": 2142,
+   "existing": 872,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Judah St & 12th Ave",
+   "lots": 400,
+   "acres": 25.6,
+   "sb79_homes": 2137,
+   "existing": 608,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Right Of Way/Ocean Ave",
+   "lots": 200,
+   "acres": 20.5,
+   "sb79_homes": 2094,
+   "existing": 216,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Pacific St",
+   "lots": 192,
+   "acres": 21.8,
+   "sb79_homes": 2082,
+   "existing": 1480,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sutter St & Mason St",
+   "lots": 138,
+   "acres": 20.0,
+   "sb79_homes": 2035,
+   "existing": 4428,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 18th St",
+   "lots": 294,
+   "acres": 24.3,
+   "sb79_homes": 2033,
+   "existing": 932,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Broad St & Orizaba Ave",
+   "lots": 317,
+   "acres": 20.7,
+   "sb79_homes": 1985,
+   "existing": 284,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Eddy St",
+   "lots": 82,
+   "acres": 18.7,
+   "sb79_homes": 1982,
+   "existing": 2165,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Clay St & Sansome St",
+   "lots": 130,
+   "acres": 19.7,
+   "sb79_homes": 1975,
+   "existing": 648,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Broadway",
+   "lots": 22,
+   "acres": 16.6,
+   "sb79_homes": 1930,
+   "existing": 168,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 4th St",
+   "lots": 5,
+   "acres": 13.7,
+   "sb79_homes": 1924,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Jefferson St & Taylor St",
+   "lots": 13,
+   "acres": 17.0,
+   "sb79_homes": 1920,
+   "existing": 32,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & Noe St",
+   "lots": 291,
+   "acres": 19.5,
+   "sb79_homes": 1870,
+   "existing": 775,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 22nd St",
+   "lots": 195,
+   "acres": 18.0,
+   "sb79_homes": 1854,
+   "existing": 705,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Irving St Between 2nd Ave & Arguello Blvd",
+   "lots": 154,
+   "acres": 18.7,
+   "sb79_homes": 1840,
+   "existing": 521,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "46th Ave & Vicente St",
+   "lots": 282,
+   "acres": 18.5,
+   "sb79_homes": 1840,
+   "existing": 397,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Beach St & Stockton St",
+   "lots": 130,
+   "acres": 19.6,
+   "sb79_homes": 1834,
+   "existing": 1192,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & Dolores St",
+   "lots": 253,
+   "acres": 19.8,
+   "sb79_homes": 1802,
+   "existing": 1092,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Right Of Way/21st St",
+   "lots": 240,
+   "acres": 17.4,
+   "sb79_homes": 1796,
+   "existing": 643,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & Valencia St",
+   "lots": 544,
+   "acres": 30.7,
+   "sb79_homes": 1792,
+   "existing": 879,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "17th & Noe St",
+   "lots": 311,
+   "acres": 19.4,
+   "sb79_homes": 1780,
+   "existing": 672,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Carl St & Hillway Ave",
+   "lots": 161,
+   "acres": 16.2,
+   "sb79_homes": 1690,
+   "existing": 425,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 30th St",
+   "lots": 1267,
+   "acres": 60.0,
+   "sb79_homes": 1648,
+   "existing": 1733,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness",
+   "lots": 83,
+   "acres": 15.0,
+   "sb79_homes": 1644,
+   "existing": 1046,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 9th St",
+   "lots": 126,
+   "acres": 16.1,
+   "sb79_homes": 1631,
+   "existing": 781,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & Sanchez St",
+   "lots": 169,
+   "acres": 14.2,
+   "sb79_homes": 1576,
+   "existing": 769,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sacramento St & Montgomery St",
+   "lots": 163,
+   "acres": 16.5,
+   "sb79_homes": 1535,
+   "existing": 1076,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St & 29th St",
+   "lots": 227,
+   "acres": 16.6,
+   "sb79_homes": 1532,
+   "existing": 360,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Bush St",
+   "lots": 103,
+   "acres": 15.2,
+   "sb79_homes": 1522,
+   "existing": 1308,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "46th Ave & Ulloa St",
+   "lots": 246,
+   "acres": 15.0,
+   "sb79_homes": 1485,
+   "existing": 278,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Right Of Way/Liberty St",
+   "lots": 210,
+   "acres": 14.5,
+   "sb79_homes": 1479,
+   "existing": 551,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Otis/McCoppin",
+   "lots": 66,
+   "acres": 14.1,
+   "sb79_homes": 1471,
+   "existing": 275,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Jackson St",
+   "lots": 104,
+   "acres": 13.9,
+   "sb79_homes": 1438,
+   "existing": 1053,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 14th St",
+   "lots": 88,
+   "acres": 13.2,
+   "sb79_homes": 1413,
+   "existing": 437,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Otis/12th",
+   "lots": 56,
+   "acres": 13.3,
+   "sb79_homes": 1406,
+   "existing": 621,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "O'Farrell St & Larkin St",
+   "lots": 109,
+   "acres": 13.1,
+   "sb79_homes": 1368,
+   "existing": 2296,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sutter St & Jones St",
+   "lots": 122,
+   "acres": 13.5,
+   "sb79_homes": 1355,
+   "existing": 2833,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sutter St & Taylor St",
+   "lots": 89,
+   "acres": 13.0,
+   "sb79_homes": 1302,
+   "existing": 1604,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "4th St & King St",
+   "lots": 8,
+   "acres": 9.2,
+   "sb79_homes": 1287,
+   "existing": 256,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "30th St & Dolores St",
+   "lots": 174,
+   "acres": 12.1,
+   "sb79_homes": 1260,
+   "existing": 376,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ulloa St & Lenox Way",
+   "lots": 148,
+   "acres": 12.2,
+   "sb79_homes": 1255,
+   "existing": 172,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "The Embarcadero & Washington St",
+   "lots": 7,
+   "acres": 9.0,
+   "sb79_homes": 1213,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sutter St & Leavenworth St",
+   "lots": 112,
+   "acres": 11.6,
+   "sb79_homes": 1207,
+   "existing": 1789,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Fourth Street & Brannan Northbound",
+   "lots": 38,
+   "acres": 10.0,
+   "sb79_homes": 1198,
+   "existing": 125,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 6th St",
+   "lots": 85,
+   "acres": 10.0,
+   "sb79_homes": 1089,
+   "existing": 772,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sutter St & Hyde St",
+   "lots": 86,
+   "acres": 9.9,
+   "sb79_homes": 1080,
+   "existing": 1288,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "O'Farrell St & Leavenworth St",
+   "lots": 74,
+   "acres": 9.7,
+   "sb79_homes": 1072,
+   "existing": 2446,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ocean Ave/Ccsf Pedestrian Bridge",
+   "lots": 170,
+   "acres": 11.4,
+   "sb79_homes": 1072,
+   "existing": 195,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Clay St & Front St",
+   "lots": 12,
+   "acres": 8.1,
+   "sb79_homes": 1071,
+   "existing": 17,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sacramento St & Polk St",
+   "lots": 76,
+   "acres": 9.4,
+   "sb79_homes": 1016,
+   "existing": 817,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church St & Market St",
+   "lots": 107,
+   "acres": 8.9,
+   "sb79_homes": 969,
+   "existing": 402,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Niagra Ave",
+   "lots": 236,
+   "acres": 14.5,
+   "sb79_homes": 936,
+   "existing": 301,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Jefferson St & Powell St",
+   "lots": 5,
+   "acres": 7.2,
+   "sb79_homes": 928,
+   "existing": 3,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Junipero Serra Blvd & Ocean Ave",
+   "lots": 70,
+   "acres": 8.5,
+   "sb79_homes": 891,
+   "existing": 89,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Geary Blvd",
+   "lots": 16,
+   "acres": 6.8,
+   "sb79_homes": 841,
+   "existing": 463,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & O'Farrell St",
+   "lots": 33,
+   "acres": 7.4,
+   "sb79_homes": 828,
+   "existing": 3593,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sutter St & Polk St",
+   "lots": 42,
+   "acres": 7.1,
+   "sb79_homes": 813,
+   "existing": 506,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "7th St & Howard St",
+   "lots": 88,
+   "acres": 8.0,
+   "sb79_homes": 811,
+   "existing": 438,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Spear Ave & Blandy St",
+   "lots": 5,
+   "acres": 6.5,
+   "sb79_homes": 807,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Grant Ave",
+   "lots": 59,
+   "acres": 7.2,
+   "sb79_homes": 806,
+   "existing": 1099,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave/Glen Park",
+   "lots": 319,
+   "acres": 17.5,
+   "sb79_homes": 782,
+   "existing": 378,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & 9th",
+   "lots": 7,
+   "acres": 5.5,
+   "sb79_homes": 764,
+   "existing": 504,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Ocean Ave",
+   "lots": 225,
+   "acres": 14.8,
+   "sb79_homes": 759,
+   "existing": 313,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 3rd St",
+   "lots": 6,
+   "acres": 5.4,
+   "sb79_homes": 759,
+   "existing": 747,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Geneva Ave",
+   "lots": 102,
+   "acres": 8.6,
+   "sb79_homes": 726,
+   "existing": 108,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 7th St",
+   "lots": 19,
+   "acres": 4.5,
+   "sb79_homes": 633,
+   "existing": 385,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 8th St",
+   "lots": 37,
+   "acres": 5.4,
+   "sb79_homes": 625,
+   "existing": 907,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & 6th St",
+   "lots": 18,
+   "acres": 4.4,
+   "sb79_homes": 617,
+   "existing": 294,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Union Square/Market St",
+   "lots": 9,
+   "acres": 4.2,
+   "sb79_homes": 578,
+   "existing": 9,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sacramento St & Davis St",
+   "lots": 6,
+   "acres": 3.9,
+   "sb79_homes": 548,
+   "existing": 1,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Clay St",
+   "lots": 24,
+   "acres": 4.4,
+   "sb79_homes": 538,
+   "existing": 312,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "47th Ave & Cutler Ave",
+   "lots": 80,
+   "acres": 4.7,
+   "sb79_homes": 523,
+   "existing": 130,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Church",
+   "lots": 62,
+   "acres": 4.8,
+   "sb79_homes": 520,
+   "existing": 264,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary St & Leavenworth St",
+   "lots": 30,
+   "acres": 3.9,
+   "sb79_homes": 506,
+   "existing": 885,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary St & Jones St",
+   "lots": 25,
+   "acres": 3.7,
+   "sb79_homes": 500,
+   "existing": 826,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Don Chee Way/Steuart St",
+   "lots": 3,
+   "acres": 3.5,
+   "sb79_homes": 494,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Larkin St",
+   "lots": 29,
+   "acres": 3.7,
+   "sb79_homes": 486,
+   "existing": 522,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mission St & 5th St",
+   "lots": 25,
+   "acres": 4.2,
+   "sb79_homes": 482,
+   "existing": 420,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "O'Farrell St & Taylor St",
+   "lots": 26,
+   "acres": 3.5,
+   "sb79_homes": 466,
+   "existing": 773,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "South Van Ness Ave & Market St",
+   "lots": 3,
+   "acres": 3.3,
+   "sb79_homes": 462,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Van Ness Ave & Sacramento St",
+   "lots": 14,
+   "acres": 3.4,
+   "sb79_homes": 446,
+   "existing": 130,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & 1st St",
+   "lots": 5,
+   "acres": 3.1,
+   "sb79_homes": 438,
+   "existing": 1,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary St & Larkin St",
+   "lots": 24,
+   "acres": 3.5,
+   "sb79_homes": 437,
+   "existing": 1004,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Embarcadero/Ferry Building",
+   "lots": 2,
+   "acres": 3.1,
+   "sb79_homes": 429,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary St & Powell St",
+   "lots": 8,
+   "acres": 3.0,
+   "sb79_homes": 421,
+   "existing": 1688,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "O'Farrell St & Powell St",
+   "lots": 16,
+   "acres": 3.0,
+   "sb79_homes": 420,
+   "existing": 608,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Polk St",
+   "lots": 29,
+   "acres": 3.0,
+   "sb79_homes": 385,
+   "existing": 460,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Hyde St",
+   "lots": 33,
+   "acres": 3.0,
+   "sb79_homes": 379,
+   "existing": 524,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Taylor St",
+   "lots": 20,
+   "acres": 2.7,
+   "sb79_homes": 368,
+   "existing": 578,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Geary St & Taylor St",
+   "lots": 15,
+   "acres": 2.5,
+   "sb79_homes": 335,
+   "existing": 864,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & Kearny St",
+   "lots": 8,
+   "acres": 2.3,
+   "sb79_homes": 317,
+   "existing": 12,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Leavenworth St",
+   "lots": 19,
+   "acres": 2.3,
+   "sb79_homes": 311,
+   "existing": 512,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Kearny St & Geary St",
+   "lots": 21,
+   "acres": 2.2,
+   "sb79_homes": 295,
+   "existing": 119,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "17th & Castro St",
+   "lots": 29,
+   "acres": 2.4,
+   "sb79_homes": 278,
+   "existing": 95,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Jones St",
+   "lots": 16,
+   "acres": 1.9,
+   "sb79_homes": 264,
+   "existing": 507,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Sacramento St & Battery St",
+   "lots": 6,
+   "acres": 1.9,
+   "sb79_homes": 264,
+   "existing": 3,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market/Van Ness Soutbound",
+   "lots": 11,
+   "acres": 1.7,
+   "sb79_homes": 186,
+   "existing": 151,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & 7th St",
+   "lots": 4,
+   "acres": 1.1,
+   "sb79_homes": 157,
+   "existing": 220,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Post St & Kearny St",
+   "lots": 8,
+   "acres": 0.7,
+   "sb79_homes": 88,
+   "existing": 3,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & 8th St",
+   "lots": 3,
+   "acres": 0.4,
+   "sb79_homes": 54,
+   "existing": 8,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Market St & 4th St",
+   "lots": 1,
+   "acres": 0.1,
+   "sb79_homes": 8,
+   "existing": 1,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 109070,
+   "acres": 8058.9,
+   "sb79_homes": 647210,
+   "existing": 281743
+  },
+  {
+   "use": "Commercial",
+   "lots": 6577,
+   "acres": 1977.8,
+   "sb79_homes": 218084,
+   "existing": 52805
+  },
+  {
+   "use": "Industrial",
+   "lots": 1921,
+   "acres": 1725.1,
+   "sb79_homes": 202236,
+   "existing": 2636
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 2753,
+   "acres": 716.6,
+   "sb79_homes": 72648,
+   "existing": 997
+  }
+ ],
+ "tiers": {
+  "T2": 107843,
+  "T1": 12478
+ },
+ "roll_year": "2025"
+}
