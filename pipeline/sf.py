@@ -77,6 +77,20 @@ def tier_of(v):
     return int(m.group(1)) if m else None
 
 
+# station names, lines and modes, keyed by station_id (access points carry only an entrance name)
+ST = {}
+try:
+    surl = layer_url("mtc_sb79_tod_stations"); sf_ = layer_fields(surl); print("stations layer", sf_, flush=True)
+    kf = pick(sf_, "station_id"); snf = pick(sf_, "station_name", "stop_name", "stn_name", "name")
+    slf = pick(sf_, "route", "line", "agency"); smf = pick(sf_, "mode")
+    for f in features(surl):
+        a = f["properties"]
+        if kf and a.get(kf) is not None:
+            ST[a[kf]] = (str(a.get(snf) or "").strip(), str(a.get(slf) or ""), str(a.get(smf) or ""))
+    print("station names", len(ST), list(ST.values())[:8], flush=True)
+except Exception as e:
+    print("stations layer not used:", e, flush=True)
+
 stops = []
 for lay in ("mtc_sb79_tod_access_points", "mtc_sb79_tod_stops"):
     url = layer_url(lay)
@@ -87,12 +101,13 @@ for lay in ("mtc_sb79_tod_access_points", "mtc_sb79_tod_stops"):
         continue
     nf = pick(flds, "stop_name", "station_name", "stn_name", "name")
     lf = pick(flds, "route", "line", "agency")
-    mf = pick(flds, "mode")
+    mf = pick(flds, "mode"); idf = pick(flds, "station_id")
     for f in features(url):
         a = f["properties"]; t = tier_of(a.get(tf))
         if t and f.get("geometry"):
-            stops.append(dict(tier=t, g=transform(to_ft, shape(f["geometry"])), name=str(a.get(nf) or "").split(" - ")[0].strip() or "Unnamed stop",
-                              line=str(a.get(lf) or ""), mode=str(a.get(mf) or "")))
+            sn, sl, sm = ST.get(a.get(idf), ("", "", "")) if idf else ("", "", "")
+            nm = sn or str(a.get(nf) or "").split(" - ")[0].strip() or "Unnamed stop"
+            stops.append(dict(tier=t, g=transform(to_ft, shape(f["geometry"])), name=nm, line=sl or str(a.get(lf) or ""), mode=sm or str(a.get(mf) or "")))
     if stops:
         print("stations from", lay, len(stops), collections.Counter(s["tier"] for s in stops), flush=True)
         break
