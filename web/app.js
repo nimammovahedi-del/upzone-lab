@@ -138,7 +138,7 @@ map.on('style.load', () => {
   map.addLayer({ id: 'st-c', type: 'circle', source: 'stations', minzoom: 10.5, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 2.5, 15, 6], 'circle-color': '#fff', 'circle-stroke-color': '#12131A', 'circle-stroke-width': 2 } });
   if (!fell) map.addLayer({ id: 'st-t', type: 'symbol', source: 'stations', minzoom: 12.5, layout: { 'text-field': G('name'), 'text-font': ['Noto Sans Bold'], 'text-size': 12.5, 'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-max-width': 10 },
     paint: { 'text-color': '#12131A', 'text-halo-color': '#fff', 'text-halo-width': 1.6 } });
-  ready = true; styleMap(); set3D(S.d3, false); start();
+  ready = true; styleMap(); set3D(S.d3, S.d3 !== 'off'); start();
 });
 
 function styleMap() {
