@@ -19,7 +19,7 @@ const LABEL = { gap: 'Homes SB 79 adds beyond today', sb: 'Homes SB 79 allows on
 
 const S = { home: 800, far: false, mode: 'gap', rings: true };
 const F = { uses: new Set(cfg.uses), lot: 0, ex: -1, yb: 0, ring: 2640, lk: false };
-let D, C, N = 0, A = null, AN = null, idx = new Map(), sel = -1, H, DN, FR, map, marker, page = 0, sortK = 's';
+let D, C, N = 0, A = null, AN = null, idx = new Map(), sel = -1, H, DN, FR, map, marker, page = 0, sortK = 's', sortD = -1;
 
 // ---------- engine ----------
 const homesAt = (i, home = S.home, far = S.far) => {
@@ -57,9 +57,9 @@ function filterExpr() {
 }
 function legend() {
   const t = THRESH[S.mode];
-  $('#legend').innerHTML = `<b>${LABEL[S.mode]}</b><div class="ramp" aria-hidden="true"><i style="background:${NONE}"></i>${RAMP.map(c => `<i style="background:${c}"></i>`).join('')}</div>
+  $('#legend').innerHTML = `<b>${LABEL[S.mode]}</b><div class="ramp" role="img" aria-label="Colour scale from pale grey for none to dark blue for the most homes"><i style="background:${NONE}"></i>${RAMP.map(c => `<i style="background:${c}"></i>`).join('')}</div>
   <div class="ends"><span>${S.mode === 'sb' ? 'under 5' : 'none'}</span><span>${t[0]}</span><span>${t[2]}</span><span>${t[5]}+</span></div>
-  <div class="key"><span><i style="background:#EEF0F4;border:1px solid #D5D9E0"></i>Filtered out</span><span><i style="background:repeating-linear-gradient(45deg,#C9CED8 0 2px,#EEF0F4 2px 5px)"></i>Public land, not counted</span></div>`;
+  <div class="key"><span><i style="background:#fff;border:1px solid #AEB5C2"></i>Filtered out</span><span><i style="background:#AEB5C2"></i>Public land, not counted</span></div>`;
 }
 function styleMap() {
   if (!map || !map.getLayer('lots-f')) return;
@@ -86,8 +86,9 @@ function initMap() {
     map.addSource('lots', { type: 'vector', tiles: [new URL('tiles/{z}/{x}/{y}.pbf', BASE).href.replace('%7Bz%7D', '{z}').replace('%7Bx%7D', '{x}').replace('%7By%7D', '{y}')], minzoom: 12, maxzoom: 15, promoteId: 'id' });
     map.addSource('rings', { type: 'geojson', data: `${BASE}data/rings.geojson` });
     map.addSource('stops', { type: 'geojson', data: `${BASE}data/stops.geojson` });
-    map.addLayer({ id: 'lots-x', type: 'fill', source: 'lots', 'source-layer': 'lots', filter: ['==', ['get', 'el'], 0], paint: { 'fill-color': '#C9CED8', 'fill-opacity': .55 } }, first);
-    map.addLayer({ id: 'lots-dim', type: 'fill', source: 'lots', 'source-layer': 'lots', paint: { 'fill-color': '#EEF0F4', 'fill-opacity': .7 } }, first);
+    map.addLayer({ id: 'lots-x', type: 'fill', source: 'lots', 'source-layer': 'lots', filter: ['==', ['get', 'el'], 0], paint: { 'fill-color': '#AEB5C2', 'fill-opacity': .6 } }, first);
+    map.addLayer({ id: 'lots-dim', type: 'fill', source: 'lots', 'source-layer': 'lots', paint: { 'fill-color': '#FFFFFF', 'fill-opacity': .75 } }, first);
+    map.addLayer({ id: 'lots-dim-l', type: 'line', source: 'lots', 'source-layer': 'lots', minzoom: 14, filter: ['==', ['get', 'el'], 1], paint: { 'line-color': '#C9CED8', 'line-width': .5 } }, first);
     map.addLayer({ id: 'lots-f', type: 'fill', source: 'lots', 'source-layer': 'lots', paint: { 'fill-color': NONE, 'fill-opacity': .86 } }, first);
     map.addLayer({ id: 'lots-l', type: 'line', source: 'lots', 'source-layer': 'lots', minzoom: 15, paint: { 'line-color': '#fff', 'line-width': .6 } }, first);
     map.addLayer({ id: 'lots-h', type: 'line', source: 'lots', 'source-layer': 'lots', paint: { 'line-color': '#12131A', 'line-width': ['case', ['boolean', ['feature-state', 'hover'], false], 1.6, 0] } }, first);
@@ -97,7 +98,7 @@ function initMap() {
     map.addLayer({ id: 'stops-c', type: 'circle', source: 'stops', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 10, 3, 15, 6], 'circle-color': '#fff', 'circle-stroke-color': '#3259E8', 'circle-stroke-width': 2.5 } });
     if (!fell) map.addLayer({ id: 'stops-t', type: 'symbol', source: 'stops', minzoom: 13, layout: { 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Bold'], 'text-size': 12.5, 'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-max-width': 10 },
       paint: { 'text-color': '#12131A', 'text-halo-color': '#fff', 'text-halo-width': 2 } });
-    styleMap(); afterLoad();
+    styleMap(); afterLoad(); $('#zoomhint').hidden = map.getZoom() >= 12;
   });
   let hov = null; const tip = new Popup({ closeButton: false, closeOnClick: false, offset: 10, maxWidth: '260px' });
   const LYR = ['lots-f', 'lots-dim', 'lots-x'];
@@ -187,9 +188,9 @@ const keyOf = { s: i => homesAt(i), g: i => homesAt(i) - C.ex[i], a: i => C.a[i]
 function renderList() {
   if (!C) return;
   const f = keyOf[sortK]; const v = new Float64Array(N); for (const i of rows) v[i] = f(i);
-  rows.sort((x, y) => v[y] - v[x]);
+  rows.sort((x, y) => sortD * (v[x] - v[y]));
   const P = 20, pages = Math.max(1, Math.ceil(rows.length / P)); page = Math.min(page, pages - 1);
-  $('#rows').innerHTML = rows.slice(page * P, page * P + P).map(i => `<tr><td><button type="button" data-i="${i}">${esc(nameOf(i))}</button></td><td>${esc(D.uses[C.u[i]])}</td><td>${fmt(C.a[i])}</td><td>${C.ex[i]}</td><td>${fmt(homesAt(i))}</td><td>${fmt(homesAt(i) - C.ex[i])}</td></tr>`).join('')
+  $('#rows').innerHTML = rows.slice(page * P, page * P + P).map(i => `<tr><td><button type="button" data-i="${i}">${esc(nameOf(i))}</button></td><td>${esc(D.uses[C.u[i]])}</td><td>${fmt(C.a[i])}</td><td>${C.ex[i]}</td><td>${fmt(homesAt(i))}</td><td>${(homesAt(i) - C.ex[i]) > 0 ? '+' : ''}${fmt(homesAt(i) - C.ex[i])}</td></tr>`).join('')
     || '<tr><td colspan="6" style="text-align:left">No lots match these filters.</td></tr>';
   $('#pg-info').textContent = rows.length ? `${fmt(page * P + 1)}–${fmt(Math.min(rows.length, page * P + P))} of ${fmt(rows.length)} lots` : '0 lots';
   $('#pg-prev').disabled = page === 0; $('#pg-next').disabled = page >= pages - 1;
@@ -215,7 +216,8 @@ function controls() {
   $('#v-far').addEventListener('change', e => { S.far = e.target.checked; render(); });
   $('#v-rings').addEventListener('change', e => { S.rings = e.target.checked; styleMap(); });
   $('#rows').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) { select(+b.dataset.i, { fly: true, focus: true }); $('#app').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); } });
-  document.querySelectorAll('table.lots th button').forEach(b => b.onclick = () => { sortK = b.dataset.k; document.querySelectorAll('table.lots th button').forEach(x => x.setAttribute('aria-pressed', x === b)); page = 0; renderList(); });
+  document.querySelectorAll('table.lots th button').forEach(b => b.onclick = () => { sortD = sortK === b.dataset.k ? -sortD : -1; sortK = b.dataset.k;
+    document.querySelectorAll('table.lots th').forEach(th => th.removeAttribute('aria-sort')); b.parentElement.setAttribute('aria-sort', sortD < 0 ? 'descending' : 'ascending'); page = 0; renderList(); });
   $('#pg-prev').onclick = () => { page--; renderList(); }; $('#pg-next').onclick = () => { page++; renderList(); };
   // search inside this city
   const provider = {
@@ -244,7 +246,7 @@ function goPoint(lon, lat) {
 }
 function afterLoad() {
   const q = new URLSearchParams(location.search);
-  if (q.get('lot') && idx.has(q.get('lot'))) select(idx.get(q.get('lot')), { fly: !HASH0.includes('view=') });
+  if (q.get('lot') && idx.has(q.get('lot'))) { select(idx.get(q.get('lot')), { fly: !HASH0.includes('view=') }); $('#app').scrollIntoView({ block: 'start' }); }
   else if (q.get('station')) goStation(q.get('station'));
   else if (q.get('at')) { const [lon, lat] = q.get('at').split(',').map(Number); if (isFinite(lon) && isFinite(lat)) goPoint(lon, lat); }
 }
