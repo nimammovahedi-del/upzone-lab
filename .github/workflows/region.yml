@@ -1,30 +1,32 @@
-name: LA County cities SB 79 run
+name: SB 79 region run (all LA County cities)
 on:
   push:
     branches: ["claude/**"]
-    paths: ["pipeline/cities.py", ".github/workflows/cities.yml"]
+    paths: ["pipeline/region.py", "pipeline/arcgis.py", "upzone/**", ".github/workflows/region.yml"]
   workflow_dispatch:
   schedule:
     - cron: "17 10 * * 1"
 permissions:
   contents: write
   actions: write
+concurrency: { group: region, cancel-in-progress: true }
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install shapely pyproj
-      - run: python pipeline/cities.py
-      - name: Publish outputs to the runs-cities branch
+      - run: python pipeline/region.py
+      - name: Publish outputs to the runs-region branch
         run: |
           git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
-          cp -r out/cities /tmp/cities
-          git checkout --orphan rc-tmp && git rm -rfq . && git clean -fdxq && cp -r /tmp/cities/* . && git add -A
-          git commit -qm "Cities run ${GITHUB_SHA::7}" && git push -f origin rc-tmp:runs-cities
+          du -sh out/region; find out/region -size +50M
+          cp -r out/region /tmp/region
+          git checkout --orphan rr-tmp && git rm -rfq . && git clean -fdxq && cp -r /tmp/region/* . && git add -A
+          git commit -qm "Region run ${GITHUB_SHA::7}" && git push -f origin rr-tmp:runs-region
       - name: Rebuild and deploy the site with the new numbers
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh workflow run beverly-hills.yml --ref "${GITHUB_REF_NAME}"
