@@ -28,9 +28,6 @@ PARCELS = "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/L
 CENSUS = "https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=place:*&in=state:06"
 SKIP = {"BEVERLY HILLS"}            # has its own pipeline with city zoning encoded
 NOT_ELIGIBLE_USE = {"Government", "Recreational", "Institutional"}   # proxy until city zoning is encoded
-FALLBACK_POP = {"LOS ANGELES": 3898747, "LONG BEACH": 466742, "GLENDALE": 196543, "PASADENA": 138699,
-                "SANTA MONICA": 93076, "INGLEWOOD": 107762, "BURBANK": 107337, "CULVER CITY": 40779,
-                "WEST HOLLYWOOD": 35757, "SOUTH PASADENA": 26943}
 CELL_FT = 5000
 OUT = "out/region"
 FIELDS = "AIN,SitusAddress,UseType,UseDescription,YearBuilt1,Units1,Units2,Units3,Units4,Units5,Roll_LandValue,Roll_ImpValue,TaxRateCity"
@@ -50,18 +47,18 @@ def slugify(s):
 
 
 def populations():
+    """2020 Census populations: the county's city list in pipeline/data, then the Census API for anything missing."""
     pops = {}
+    here = os.path.dirname(os.path.abspath(__file__))
+    for r in csv.DictReader(open(os.path.join(here, "data", "la_county_population_2020.csv"))):
+        pops[norm(r["city"])] = (int(r["population_2020"]), r["city"])
     try:
         rows = get(CENSUS)
         for name, pop, *_ in rows[1:]:
-            n = name.split(",")[0]
-            n = re.sub(r" (city|town|CDP)$", "", n)
-            pops[norm(n)] = (int(pop), n)
-        print("census places", len(pops), flush=True)
-    except Exception as e:  # keep going with the cities we already know
-        print("census failed:", e, flush=True)
-    for k, v in FALLBACK_POP.items():
-        pops.setdefault(norm(k), (v, k.title()))
+            n = re.sub(r" (city|town|CDP)$", "", name.split(",")[0])
+            pops.setdefault(norm(n), (int(pop), n))
+    except Exception as e:
+        print("census API not used:", e, flush=True)
     return pops
 
 
