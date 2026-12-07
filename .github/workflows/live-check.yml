@@ -1,0 +1,25 @@
+name: Live site check (screenshots + accessibility)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/live_check.js", ".github/workflows/live-check.yml"]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Build and deploy Densable"]
+    types: [completed]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i playwright@1 axe-core@4 && npx playwright install --with-deps chromium
+      - run: sleep 20 && node tools/live_check.js
+      - name: Publish to the live-shots branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          cp -r shots /tmp/shots
+          git checkout --orphan ls-tmp && git rm -rfq . && rm -rf node_modules && cp -r /tmp/shots/* . && git add -A
+          git commit -qm "Live check ${GITHUB_SHA::7}" && git push -f origin ls-tmp:live-shots
