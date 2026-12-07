@@ -10,6 +10,8 @@ const fmt = n => Math.round(n).toLocaleString('en-US');
 const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 2200); };
 const META = await (await fetch(BASE + 'data/meta.json')).json();
+const CV = k => getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+const R = ['--r0', '--r1', '--r2', '--r3', '--blue-d', '--r15'].map(CV);
 const cityName = ci => META.cities[ci]?.[1] || '';
 
 // ---------- SB 79 rules (mirrors upzone/sb79.py and web/build.py) ----------
@@ -71,7 +73,7 @@ function FX() {
   const u = usesOn(); if (u) c.push(['in', G('u'), ['literal', [...u]]]);
   return c;
 }
-const RAMP = ['#C6D5FF', '#8FA6F5', '#3259E8', '#1B2E8F'];
+const RAMP = R.slice(0, 4);
 const MODES = {
   gap: { title: 'Extra homes on each lot', cuts: [1, 10, 50, 200], ends: ['1', '200+'], note: 'Room for under SB 79, minus homes there today.' },
   sb: { title: 'Room for, in homes', cuts: [5, 10, 50, 200], ends: ['5', '200+'], note: 'Homes that fit under SB 79\'s minimum, at your home size.' },
@@ -84,22 +86,22 @@ function colourX() {
   if (m === 'gap' || m === 'sb') {
     const v = m === 'gap' ? ['-', s, G('ex')] : s, c = MODES[m].cuts;
     body = ['case', ['==', s, 0], '#D5DAE0', ['<', v, c[0]], '#A2ABB8', ['step', v, RAMP[0], c[1], RAMP[1], c[2], RAMP[2], c[3], RAMP[3]]];
-  } else if (m === 'd') body = ['case', NEAR, '#1B2E8F', QTR, '#3259E8', '#8FA6F5'];
+  } else if (m === 'd') body = ['case', NEAR, R[3], QTR, R[2], R[1]];
   else body = ['case', ['<', ['coalesce', G('ld'), -1], 0], '#D5DAE0', ['>=', G('ld'), ['/', DN, 2]], '#0F7B6C', '#C2410C'];
   return ['case', ['!', FX()], '#F1F2F5', ['==', G('el'), 0], '#E9E0C9', body];
 }
 function legend() {
   const m = S.mode, L = $('#legend'); const z = map ? map.getZoom() : 12;
-  if (map && z < 13) { L.innerHTML = `<b>Room for, by area</b><div class="key"><span><i style="background:#3259E8;border-radius:50%"></i> bigger circle, more homes</span></div><div class="src">Zoom in to see each lot.</div>`; return; }
+  if (map && z < 13) { L.innerHTML = `<b>Room for, by area</b><div class="key"><span><i style="background:${R[2]};border-radius:50%"></i> bigger circle, more homes</span></div><div class="src">Zoom in to see each lot.</div>`; return; }
   let h = `<b>${MODES[m].title}</b>`;
   if (m === 'gap' || m === 'sb') {
     const c = MODES[m].cuts;
     h += `<div class="ramp">${RAMP.map(x => `<i style="background:${x}"></i>`).join('')}</div><div class="ends"><span>${c[0]}</span><span>${c[1]}</span><span>${c[2]}</span><span>${c[3]}+</span></div>`;
     h += `<div class="key"><span><i style="background:#A2ABB8"></i>${m === 'gap' ? 'none extra' : ''}</span><span><i style="background:#D5DAE0"></i>under 5 homes</span><span><i style="background:#E9E0C9;outline:1px solid #C9BB97"></i>public land</span></div>`;
     if (m === 'sb') h = h.replace('<span><i style="background:#A2ABB8"></i></span>', '');
-  } else if (m === 'd') h += `<div class="key"><span><i style="background:#1B2E8F"></i>within 200 ft</span><span><i style="background:#3259E8"></i>to ¼ mile</span><span><i style="background:#8FA6F5"></i>¼ to ½ mile</span></div>`;
+  } else if (m === 'd') h += `<div class="key"><span><i style="background:${R[3]}"></i>within 200 ft</span><span><i style="background:${R[2]}"></i>to ¼ mile</span><span><i style="background:${R[1]}"></i>¼ to ½ mile</span></div>`;
   else h += `<div class="key"><span><i style="background:#0F7B6C"></i>zoning allows half of SB 79</span><span><i style="background:#C2410C"></i>allows less</span><span><i style="background:#D5DAE0"></i>no zone data</span></div>`;
-  if (S.d3 === 'sb' || S.d3 === 'both') h += `<div class="key"><span><i style="background:#3259E8"></i>SB 79 minimum height</span>${S.d3 === 'both' ? '<span><i style="background:#B8BEC8"></i>buildings today</span>' : ''}</div>`;
+  if (S.d3 === 'sb' || S.d3 === 'both') h += `<div class="key"><span><i style="background:${R[2]}"></i>SB 79 minimum height</span>${S.d3 === 'both' ? '<span><i style="background:#B8BEC8"></i>buildings today</span>' : ''}</div>`;
   if (S.d3 === 'today') h += `<div class="key"><span><i style="background:#B8BEC8"></i>buildings today</span></div>`;
   L.innerHTML = h;
 }
@@ -133,10 +135,10 @@ map.on('style.load', () => {
   map.addLayer({ id: 'lots-h', type: 'line', source: 'lots', 'source-layer': 'lots', minzoom: 13, filter: ['==', G('id'), ''], paint: { 'line-color': '#12131A', 'line-width': 1.5 } });
   map.addLayer({ id: 'sel', type: 'line', source: 'lots', 'source-layer': 'lots', minzoom: 13, filter: ['==', G('id'), ''], paint: { 'line-color': '#12131A', 'line-width': 3 } });
   map.addLayer({ id: 'sum-c', type: 'circle', source: 'sum', 'source-layer': 'sum', maxzoom: 13, paint: {
-    'circle-color': '#3259E8', 'circle-opacity': .45, 'circle-stroke-color': '#213FC0', 'circle-stroke-width': .6,
+    'circle-color': R[2], 'circle-opacity': .45, 'circle-stroke-color': R[4], 'circle-stroke-width': .6,
     'circle-radius': ['interpolate', ['linear'], ['sqrt', ['max', G('s'), 0]], 0, 1.5, 30, 5, 150, 13, 500, 26] } });
-  map.addLayer({ id: 'rings-q', type: 'line', source: 'rings', filter: ['==', G('band'), 'quarter'], paint: { 'line-color': '#3259E8', 'line-opacity': .7, 'line-width': 1.4, 'line-dasharray': [3, 2] } });
-  map.addLayer({ id: 'rings-h', type: 'line', source: 'rings', filter: ['==', G('band'), 'half'], paint: { 'line-color': '#3259E8', 'line-opacity': .5, 'line-width': 1.2, 'line-dasharray': [1, 2] } });
+  map.addLayer({ id: 'rings-q', type: 'line', source: 'rings', filter: ['==', G('band'), 'quarter'], paint: { 'line-color': R[2], 'line-opacity': .7, 'line-width': 1.4, 'line-dasharray': [3, 2] } });
+  map.addLayer({ id: 'rings-h', type: 'line', source: 'rings', filter: ['==', G('band'), 'half'], paint: { 'line-color': R[2], 'line-opacity': .5, 'line-width': 1.2, 'line-dasharray': [1, 2] } });
   map.addLayer({ id: 'st-c', type: 'circle', source: 'stations', minzoom: 10.5, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 9, 2.5, 15, 6], 'circle-color': '#fff', 'circle-stroke-color': '#12131A', 'circle-stroke-width': 2 } });
   if (!fell) map.addLayer({ id: 'st-t', type: 'symbol', source: 'stations', minzoom: 12.5, layout: { 'text-field': G('name'), 'text-font': ['Noto Sans Bold'], 'text-size': 12.5, 'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-max-width': 10 },
     paint: { 'text-color': '#12131A', 'text-halo-color': '#fff', 'text-halo-width': 1.6 } });
@@ -160,7 +162,7 @@ function set3D(mode, move = true) {
   if (!ready) return;
   if (mode !== 'off' && !map.getLayer('lots-3d')) {
     map.addLayer({ id: 'lots-3d', type: 'fill-extrusion', source: 'lots', 'source-layer': 'lots', minzoom: 13, filter: ['all', FX(), ['>', SX(), 0]],
-      paint: { 'fill-extrusion-color': ['step', HT, '#8FA6F5', 65, '#5F7FF0', 75, '#3259E8', 85, '#213FC0', 95, '#1B2E8F'], 'fill-extrusion-height': ['*', HT, .3048], 'fill-extrusion-opacity': .78 } });
+      paint: { 'fill-extrusion-color': ['step', HT, R[1], 65, R[5], 75, R[2], 85, R[4], 95, R[3]], 'fill-extrusion-height': ['*', HT, .3048], 'fill-extrusion-opacity': .78 } });
     const src = map.getSource('openmaptiles') ? 'openmaptiles' : (map.addSource('omt', { type: 'vector', url: 'https://tiles.openfreemap.org/planet' }), 'omt');
     map.addLayer({ id: 'bld-3d', type: 'fill-extrusion', source: src, 'source-layer': 'building', minzoom: 14, filter: ['!', ['has', 'hide_3d']],
       paint: { 'fill-extrusion-color': '#B8BEC8', 'fill-extrusion-height': ['coalesce', G('render_height'), 4], 'fill-extrusion-base': ['coalesce', G('render_min_height'), 0], 'fill-extrusion-opacity': .85 } });
