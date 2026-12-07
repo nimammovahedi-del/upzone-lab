@@ -78,12 +78,12 @@ calc();
 // ---------- 4 · ranking ----------
 const data = JSON.parse($('#homedata').textContent).cities;
 let rk = 'sb', all = false;
-const val = { sb: c => c.sb, x: c => c.sb / Math.max(c.ex, 1), pa: c => c.sb / Math.max(c.acres, 1) };
-const lab = { sb: c => fmt(c.sb), x: c => (c.sb / Math.max(c.ex, 1)).toFixed(1) + '×', pa: c => fmt(c.sb / Math.max(c.acres, 1)) + '/ac' };
+const val = { sb: c => c.sb, x: c => c.ex >= 100 ? c.sb / c.ex : -1, pa: c => c.sb / Math.max(c.acres, 1) };
+const lab = { sb: c => fmt(c.sb), x: c => (c.sb / c.ex).toFixed(1) + '×', pa: c => fmt(c.sb / Math.max(c.acres, 1)) + '/ac' };
 function rank() {
-  const v = val[rk], list = [...data].sort((a, b) => v(b) - v(a)), mx = v(list[0]) || 1;
+  const v = val[rk], list = [...data].filter(c => v(c) >= 0).sort((a, b) => v(b) - v(a)), mx = v(list[0]) || 1;
   $('#rank').innerHTML = list.slice(0, all ? list.length : 8).map(c => `<a class="r" href="cities/${c.slug}/"><span class="n">${c.name}</span><i style="width:${v(c) / mx * 100}%" aria-hidden="true"></i><em>${lab[rk](c)}</em></a>`).join('');
-  $('#rankmore').hidden = data.length <= 8; $('#rankmore').textContent = all ? 'Show fewer' : `Show all ${data.length} cities`;
+  $('#rankmore').hidden = list.length <= 8; $('#rankmore').textContent = all ? 'Show fewer' : `Show all ${list.length} cities`;
 }
 seg('#rankby button', b => { rk = b.dataset.k; rank(); });
 $('#rankmore').addEventListener('click', e => { all = !all; e.target.setAttribute('aria-expanded', all); rank(); });
