@@ -53,15 +53,17 @@ export function globalProvider(base) {
         items.push({ label: nm, sub: `Station · ${cname}`, href: `${base}cities/${slug}/?at=${lon},${lat}&z=15.5`, at: [lon, lat], z: 15.5 });
         if (items.length > 6) break;
       }
-      const a = normAddr(q);
+      const a = normAddr(q), addrs = [];
       if (/[A-Z]/.test(a) && a.length >= 4) {
         const k = shardKey(a);
         if (!(k in shards)) { try { const r = await fetch(`${base}search/${k}.json`); shards[k] = r.ok ? await r.json() : []; } catch { shards[k] = []; } }
-        for (const [ad, ci, ain, lon, lat] of matchAddr(shards[k].map(e => [e[0], e]), q).reverse()) {
-          const [slug, cname] = I.cities[ci];
-          items.unshift({ label: title(ad), sub: cname, href: `${base}cities/${slug}/?lot=${ain}&at=${lon},${lat}`, lot: ain, at: [lon, lat], z: 17 });
+        for (const [ad, ci, ain, lon, lat] of matchAddr(shards[k], q)) {
+          const c = I.cities[ci]; if (!c) continue;
+          addrs.push({ label: title(ad), sub: c[1], href: `${base}cities/${c[0]}/?lot=${ain}&at=${lon},${lat}`, lot: ain, at: [lon, lat], z: 17 });
         }
       }
+      // a house number means an address; otherwise cities and stations come first
+      if (/^\d/.test(q.trim())) items.unshift(...addrs); else items.push(...addrs);
       return items.slice(0, 8);
     },
     async place(q) {
@@ -99,7 +101,7 @@ export function initSearch(root, opts = {}) {
   const run = async () => {
     const q = input.value.trim(); const my = ++seq;
     if (q.length < 2) { items = []; close(); return; }
-    const res = await P.find(q); if (my !== seq) return;
+    let res = []; try { res = await P.find(q); } catch { res = []; } if (my !== seq) return;
     items = res; act = -1;
     if (q.length >= 6 && /\d/.test(q) && !items.length) items.push({ label: `Look up “${q}” on the map`, sub: 'Place search', place: true });
     draw();
