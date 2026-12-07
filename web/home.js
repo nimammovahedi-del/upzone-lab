@@ -77,12 +77,15 @@ calc();
 
 // ---------- 4 · ranking ----------
 const data = JSON.parse($('#homedata').textContent).cities;
-let rk = 'sb', all = false;
-const val = { sb: c => c.sb, x: c => c.ex >= 100 ? c.sb / c.ex : -1, pa: c => c.sb / Math.max(c.acres, 1) };
-const lab = { sb: c => fmt(c.sb), x: c => (c.sb / c.ex).toFixed(1) + '×', pa: c => fmt(c.sb / Math.max(c.acres, 1)) + '/ac' };
+let rk = 'g', all = false;
+const val = { g: c => c.g, x: c => c.ex >= 100 ? c.sb / c.ex : -1, pa: c => c.sb / Math.max(c.acres, 1) };
+const lab = { g: c => '+' + fmt(c.g), x: c => (c.sb / c.ex).toFixed(1) + '×', pa: c => fmt(c.sb / Math.max(c.acres, 1)) + '/acre' };
 function rank() {
-  const v = val[rk], list = [...data].filter(c => v(c) >= 0).sort((a, b) => v(b) - v(a)), mx = v(list[0]) || 1;
-  $('#rank').innerHTML = list.slice(0, all ? list.length : 8).map(c => `<a class="r" href="cities/${c.slug}/"><span class="n">${c.name}</span><i style="width:${v(c) / mx * 100}%" aria-hidden="true"></i><em>${lab[rk](c)}</em></a>`).join('');
+  const v = val[rk], list = [...data].filter(c => v(c) >= 0).sort((a, b) => v(b) - v(a));
+  // one city can dwarf the rest: scale to the runner-up and mark the clipped bar
+  const clip = list.length > 1 && v(list[0]) > 2.2 * v(list[1]), mx = (clip ? v(list[1]) * 1.25 : v(list[0])) || 1;
+  $('#rank').innerHTML = list.slice(0, all ? list.length : 8).map((c, i) => `<a class="r" href="cities/${c.slug}/"><span class="n">${c.name}</span><i style="width:${Math.min(100, v(c) / mx * 100)}%"${i === 0 && clip ? ' class="clip"' : ''} aria-hidden="true"></i><em>${lab[rk](c)}</em></a>`).join('')
+    + (clip ? `<p class="src" style="margin:8px 0 0">${list[0].name}'s bar is cut short so the others stay readable.</p>` : '');
   $('#rankmore').hidden = list.length <= 8; $('#rankmore').textContent = all ? 'Show fewer' : `Show all ${list.length} cities`;
 }
 seg('#rankby button', b => { rk = b.dataset.k; rank(); });

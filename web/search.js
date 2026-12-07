@@ -38,28 +38,28 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 const title = s => s.toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
 
 // default provider: the whole site
-function globalProvider(base) {
+export function globalProvider(base) {
   let idx = null; const shards = {};
   const load = async () => idx ||= await (await fetch(base + 'search/index.json')).json();
   return {
     async find(q) {
       const I = await load(); const ql = q.trim().toLowerCase(); const items = [];
       if (ql.length < 2) return items;
-      for (const [slug, name] of I.cities) if (name.toLowerCase().includes(ql)) items.push({ label: name, sub: 'City', href: `${base}cities/${slug}/` });
+      for (const [slug, name, bounds] of I.cities) if (name.toLowerCase().includes(ql)) items.push({ label: name, sub: 'City', href: `${base}cities/${slug}/`, city: { slug, bounds } });
       const seen = new Set();
       for (const [nm, ci, lon, lat] of I.stations) {
         if (!nm.toLowerCase().includes(ql) || seen.has(nm + ci)) continue; seen.add(nm + ci);
         const [slug, cname] = I.cities[ci];
-        items.push({ label: nm, sub: `Station · ${cname}`, href: `${base}cities/${slug}/?station=${encodeURIComponent(nm)}` });
+        items.push({ label: nm, sub: `Station · ${cname}`, href: `${base}cities/${slug}/?at=${lon},${lat}&z=15.5`, at: [lon, lat], z: 15.5 });
         if (items.length > 6) break;
       }
       const a = normAddr(q);
       if (/[A-Z]/.test(a) && a.length >= 4) {
         const k = shardKey(a);
         if (!(k in shards)) { try { const r = await fetch(`${base}search/${k}.json`); shards[k] = r.ok ? await r.json() : []; } catch { shards[k] = []; } }
-        for (const [ad, ci, ain] of matchAddr(shards[k].map(e => [e[0], e]), q)) {
+        for (const [ad, ci, ain, lon, lat] of matchAddr(shards[k].map(e => [e[0], e]), q).reverse()) {
           const [slug, cname] = I.cities[ci];
-          items.unshift({ label: title(ad), sub: cname, href: `${base}cities/${slug}/?lot=${ain}` });
+          items.unshift({ label: title(ad), sub: cname, href: `${base}cities/${slug}/?lot=${ain}&at=${lon},${lat}`, lot: ain, at: [lon, lat], z: 17 });
         }
       }
       return items.slice(0, 8);
@@ -71,7 +71,7 @@ function globalProvider(base) {
       for (const [nm, ci, lon, lat] of I.stations) { const d = toFt(g.lon, g.lat, lon, lat); if (!best || d < best[0]) best = [d, nm, ci]; }
       if (!best) return { note: 'No stations loaded.' };
       const [d, nm, ci] = best; const [slug, cname] = I.cities[ci];
-      if (d < 3300) return { label: g.label || q, sub: `Near ${nm}, ${cname}`, href: `${base}cities/${slug}/?at=${g.lon.toFixed(5)},${g.lat.toFixed(5)}` };
+      if (d < 3300) return { label: g.label || q, sub: `Near ${nm}, ${cname}`, href: `${base}cities/${slug}/?at=${g.lon.toFixed(5)},${g.lat.toFixed(5)}&pick=1`, at: [g.lon, g.lat], z: 17, pickAt: true };
       return { note: `${esc(g.label || q)} is about ${(d / 5280).toFixed(1)} miles from the nearest SB 79 station Densable covers (${esc(nm)}, ${esc(cname)}). SB 79 probably doesn't apply there.` };
     }
   };
@@ -93,6 +93,7 @@ export function initSearch(root, opts = {}) {
   const pick = async (it) => {
     close();
     if (it.pick) return it.pick();
+    if (opts.onPick && opts.onPick(it)) return;
     if (it.href) location.href = it.href;
   };
   const run = async () => {
