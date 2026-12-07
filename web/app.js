@@ -26,6 +26,7 @@ const homes = (p, hs = S.hs, far = S.far) => {
 const Q = new URLSearchParams(location.search);
 const S = { hs: 800, far: false, mode: 'gap', rings: true, d3: 'off', lot: 0, ex: -1, yb: 0, ring: 2640, lk: false, uses: null, sel: null };
 const allUses = $$('#f-use input').map(i => +i.value);
+const MODES_OK = ['gap', 'sb', 'd', 'city'];
 (() => {
   const f = Q.get('f'); if (f) for (const t of f.split('_')) {
     const m = t.match(/^([a-z]+)(.*)$/); if (!m) continue; const [, k, v] = m;
@@ -37,6 +38,7 @@ const allUses = $$('#f-use input').map(i => +i.value);
     else if (t.startsWith('m')) S.mode = t.slice(1); else if (t.startsWith('3')) S.d3 = t.slice(1);
   }
 })();
+if (!MODES_OK.includes(S.mode)) S.mode = 'gap'; if (!['off', 'sb', 'today', 'both'].includes(S.d3)) S.d3 = 'off'; if (!(S.hs >= 500 && S.hs <= 1750)) S.hs = 800;
 const usesOn = () => S.uses && S.uses.size < allUses.length ? S.uses : null;
 function stateQuery() {
   const f = [], v = [];
@@ -197,7 +199,7 @@ function updateView() {
   }
   const seen = new Map();
   for (const f of map.queryRenderedFeatures({ layers: ['lots-f'] })) { const p = f.properties; if (!seen.has(p.id)) seen.set(p.id, { p, at: centre(f.geometry) }); }
-  const all = [...seen.values()]; VIEW = all.filter(x => pass(x.p));
+  const all = [...seen.values()].filter(x => x.p.el); VIEW = all.filter(x => pass(x.p));
   let s = 0, ex = 0, g = 0; const cc = {};
   for (const { p } of VIEW) { const h = homes(p); s += h; ex += p.ex; g += Math.max(0, h - p.ex); cc[p.c] = (cc[p.c] || 0) + 1; }
   const top = Object.entries(cc).sort((a, b) => b[1] - a[1])[0];
@@ -240,7 +242,7 @@ function explain(p) {
 function select(p, at, { fly = true, show = true } = {}) {
   S.selP = p; S.sel = { id: p.id, at };
   map.setFilter('sel', ['==', G('id'), p.id]); explain(p); writeURL();
-  if (show) tab('lot');
+  if (show) { tab('lot'); if (innerWidth < 1100) $('.side3').scrollIntoView({ behavior: 'smooth' }); }
   if (fly) map.flyTo({ center: at, zoom: Math.max(map.getZoom(), 17) });
 }
 function selectAt(id, at) {
@@ -274,7 +276,7 @@ function drawList() {
   const r = rowsNow(), pages = Math.max(1, Math.ceil(r.length / PER)); page = Math.min(page, pages - 1);
   $('#rows').innerHTML = r.slice(page * PER, page * PER + PER).map((x, i) => `<tr><td><button type="button" data-i="${page * PER + i}">${esc(x.p.ad || 'Parcel ' + x.p.id)}</button></td><td>${fmt(x.ex)}</td><td>${fmt(x.s)}</td><td>${x.g ? '+' + fmt(x.g) : '0'}</td><td>${fmt(x.di)}</td></tr>`).join('')
     || `<tr><td colspan="5" class="src">${map.getZoom() < 13 ? 'Zoom in to street level to list lots.' : 'No lots match.'}</td></tr>`;
-  $('#rows').onclick = e => { const b = e.target.closest('button[data-i]'); if (b) { const x = r[+b.dataset.i]; select(x.p, x.at); } };
+  $('#rows').onclick = e => { const b = e.target.closest('button[data-i]'); if (b) { const x = r[+b.dataset.i]; select(x.p, x.at); $('#p-lot').focus(); } };
   $('#pg-info').textContent = r.length ? `${fmt(page * PER + 1)}–${fmt(Math.min(r.length, page * PER + PER))} of ${fmt(r.length)}` : '';
   $('#pg-prev').disabled = page === 0; $('#pg-next').disabled = page >= pages - 1;
 }
@@ -287,8 +289,8 @@ $('#lst-q').addEventListener('input', () => { page = 0; drawList(); });
 const csvCell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v;
 $('#dl-view').onclick = () => {
   const r = rowsNow(); if (!r.length) { toast('Zoom in to street level first'); return; }
-  const head = ['assessor_id', 'address', 'city', 'land_use', 'lot_sq_ft', 'homes_today', 'year_built', 'station', 'tier', 'feet_to_station', 'sb79_height_ft', 'sb79_homes_per_acre', 'sb79_far', `room_for_homes_${S.hs}sf`, 'extra_homes', 'longitude', 'latitude'];
-  const lines = [head.join(',')].concat(r.map(({ p, at, s, g }) => { const [h, dn, fr] = std(p.t, p.di); return [p.id, p.ad || '', cityName(p.c), META.uses[p.u], p.a, p.ex, p.yb || '', META.stations[p.st]?.[0], p.t, p.di, h, dn, fr, s.toFixed(1), g.toFixed(1), at[0].toFixed(6), at[1].toFixed(6)].map(csvCell).join(','); }));
+  const head = ['assessor_id', 'address', 'city', 'land_use', 'lot_sq_ft', 'homes_today', 'year_built', 'station', 'tier', 'feet_to_station', 'sb79_height_ft', 'sb79_homes_per_acre', 'sb79_far', `room_for_homes_${S.hs}sf`, 'extra_homes', 'likely_rebuild', 'land_value', 'building_value', 'longitude', 'latitude'];
+  const lines = [head.join(',')].concat(r.map(({ p, at, s, g }) => { const [h, dn, fr] = std(p.t, p.di); return [p.id, p.ad || '', cityName(p.c), META.uses[p.u], p.a, p.ex, p.yb || '', META.stations[p.st]?.[0], p.t, p.di, h, dn, fr, s.toFixed(1), g.toFixed(1), p.lk ? 'yes' : 'no', p.lv * 1000, p.iv * 1000, at[0].toFixed(6), at[1].toFixed(6)].map(csvCell).join(','); }));
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' })); a.download = `densable-lots-in-view-${r.length}.csv`; a.click();
 };
 
@@ -313,6 +315,7 @@ $('#f-use').addEventListener('change', () => { S.uses = new Set($$('#f-use input
 $('#f-all').onclick = () => { S.uses = null; syncUses(); styleMap(); };
 $('#f-none').onclick = () => { S.uses = new Set(); syncUses(); styleMap(); };
 $('#f-reset').onclick = () => { Object.assign(S, { lot: 0, ex: -1, yb: 0, ring: 2640, lk: false, uses: null }); for (const [k, sel] of Object.entries(F)) $(sel).value = S[k]; $('#f-lk').checked = false; syncUses(); styleMap(); };
+if (cfg.ci >= 0 && !cfg.local) $('#v-mode [data-m=city]')?.remove();
 $$('#v-mode button').forEach(b => { b.setAttribute('aria-pressed', b.dataset.m === S.mode); b.addEventListener('click', () => { S.mode = b.dataset.m; $$('#v-mode button').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#v-note').textContent = MODES[S.mode].note; styleMap(); }); });
 $('#v-note').textContent = MODES[S.mode].note;
 $$('#v-3d button').forEach(b => b.addEventListener('click', () => set3D(b.dataset.d)));
@@ -364,7 +367,7 @@ initSearch($('#app [data-search]'), {
 
 // ---------- map events ----------
 function start() {
-  map.on('moveend', schedule); map.on('idle', schedule);
+  map.on('idle', schedule);
   let hov = '';
   map.on('mousemove', 'lots-f', e => { const id = e.features[0]?.properties.id || ''; if (id !== hov) { hov = id; map.setFilter('lots-h', ['==', G('id'), id]); } map.getCanvas().style.cursor = 'pointer'; });
   map.on('mouseleave', 'lots-f', () => { hov = ''; map.setFilter('lots-h', ['==', G('id'), '']); map.getCanvas().style.cursor = ''; });

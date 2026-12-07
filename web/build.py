@@ -209,7 +209,7 @@ json.dump(dict(cities=[[c["slug"], c["name"], c["bounds"]] for c in CITIES], sta
 for fn in ("style.css", "app.js", "home.js", "search.js"):
     shutil.copy(f"{HERE}/{fn}", f"{DST}/{fn}")
 shutil.copytree(f"{HERE}/vendor", f"{DST}/vendor", dirs_exist_ok=True)
-open(f"{DST}/_headers", "w").write("/tiles/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/tiles-sum/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/data/*\n  Cache-Control: public, max-age=3600\n/search/*\n  Cache-Control: public, max-age=3600\n/vendor/*\n  Cache-Control: public, max-age=604800\n")
+open(f"{DST}/_headers", "w").write("/tiles/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/tiles-sum/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/data/*\n  Cache-Control: public, max-age=3600\n/search/*\n  Cache-Control: public, max-age=3600\n/vendor/*\n  Cache-Control: public, max-age=604800\n/*.js\n  Cache-Control: public, max-age=3600\n/*.css\n  Cache-Control: public, max-age=3600\n")
 
 # map tiles
 if shutil.which("tippecanoe"):
