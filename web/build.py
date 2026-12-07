@@ -99,7 +99,7 @@ def write_city(slug, name, pop, half, rows, stops_named, extra=None):
         cols["ld"] = [-1 if r.get("ld") is None else r["ld"] for r in rows]
         cols["z"] = [zones.index(r.get("z") or "") for r in rows]
     json.dump(dict(stops=stops, uses=uses, zones=zones, cols=cols), open(f"{od}/lots.json", "w"), separators=(",", ":"))
-    json.dump([(r["ad"] or "").title() for r in rows], open(f"{od}/addr.json", "w"), separators=(",", ":"))
+    json.dump([re.sub(r"\s+", " ", r["ad"] or "").strip().title() for r in rows], open(f"{od}/addr.json", "w"), separators=(",", ":"))
     json.dump(summary, open(f"{od}/summary.json", "w"), separators=(",", ":"))
     with open(f"{od}/lots.csv", "w", newline="") as fh:
         w = csv.writer(fh)
@@ -188,7 +188,7 @@ for fn in ("style.css", "app.js", "home.js", "search.js"):
     shutil.copy(f"{HERE}/{fn}", f"{DST}/{fn}")
 shutil.copytree(f"{HERE}/vendor", f"{DST}/vendor", dirs_exist_ok=True)
 
-open(f"{DST}/_headers", "w").write("/tiles/*\n  Cache-Control: public, max-age=86400\n/data/*\n  Cache-Control: public, max-age=3600\n/search/*\n  Cache-Control: public, max-age=3600\n/vendor/*\n  Cache-Control: public, max-age=604800\n")
+open(f"{DST}/_headers", "w").write("/tiles/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/data/*\n  Cache-Control: public, max-age=3600\n/search/*\n  Cache-Control: public, max-age=3600\n/vendor/*\n  Cache-Control: public, max-age=604800\n")
 # map tiles
 if shutil.which("tippecanoe"):
     shutil.rmtree(f"{DST}/tiles", ignore_errors=True)
