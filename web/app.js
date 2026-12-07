@@ -109,7 +109,7 @@ function legend() {
 // ---------- the map ----------
 const coarse = matchMedia('(pointer: coarse)').matches;
 const at0 = Q.get('at')?.split(',').map(Number), lot0 = Q.get('lot'), z0 = +Q.get('z') || 0;
-if ((at0 || lot0) && location.hash) history.replaceState(null, '', location.pathname + location.search);
+if (((at0 || lot0) && location.hash) || /m=[\d.]+\/0\/0\b/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
 const [w, s, e, n] = cfg.bounds;
 const map = new MLMap({
   container: 'map', style: 'https://tiles.openfreemap.org/styles/positron', bounds: [[w, s], [e, n]], fitBoundsOptions: { padding: 30 },
@@ -245,10 +245,11 @@ function explain(p) {
   if (p.ld !== undefined && p.ld >= 0) li.push(p.ld >= dn / 2 ? `City zoning allows ${p.ld} homes per acre, at least half of SB 79's ${dn}, so the city may delay SB 79 here.` : `City zoning allows only ${p.ld} homes per acre, under half of SB 79's ${dn}, so the city can't delay SB 79 here on that ground.`);
   if (n >= 11) li.push('Projects of 11 or more homes must include some affordable homes. Rent-controlled homes occupied in the past 7 years can\'t be torn down.');
   if (p.a >= 435600) li.push('<b>Very large lot.</b> Sites this big, like malls or rail yards, may not build out fully. Check before quoting.');
+  const stLink = META.stpages?.[p.st] ? `<a class="btn-s" href="${BASE}stations/${META.stpages[p.st]}/">${esc(st[0])} page</a>` : '';
   const other = p.c !== cfg.ci ? `<a class="btn-s" href="${BASE}cities/${META.cities[p.c][0]}/?${stateQuery()}">${esc(city)} page</a>` : '';
   $('#lotx').innerHTML = `<div class="ad">${esc(ad)}</div><div class="sub">${esc(city)} · ${esc(use)} · ${fmt(p.a)} sq ft</div>${head}
 <ul>${li.map((t, i) => `<li><i>${i + 1}</i><span>${t}</span></li>`).join('')}</ul>
-<div class="acts"><button class="btn-s pri" type="button" data-share>Copy link to this lot</button><button class="btn-s" type="button" id="x-cite">Copy citation</button><button class="btn-s" type="button" id="x-zoom">Zoom to lot</button>${other}</div>
+<div class="acts"><button class="btn-s pri" type="button" data-share>Copy link to this lot</button><button class="btn-s" type="button" id="x-cite">Copy citation</button><button class="btn-s" type="button" id="x-zoom">Zoom to lot</button>${stLink}${other}</div>
 <details><summary>Assessor details</summary><dl><dt>Assessor ID</dt><dd>${esc(p.id)}</dd><dt>Land value</dt><dd>${money(p.lv)}</dd><dt>Building value</dt><dd>${money(p.iv)}</dd><dt>Year built</dt><dd>${p.yb || '—'}</dd><dt>Station tier</dt><dd>${p.t}</dd><dt>Feet to entrance</dt><dd>${fmt(p.di)}</dd></dl></details>`;
   $('#x-cite').onclick = () => copy(`${ad}, ${city}: under SB 79 the city must allow buildings at least ${h} ft tall, room for about ${fmt(n)} homes at ${fmt(S.hs)} sq ft each (${fmt(p.ex)} today). Source: Densable, ${location.href}`, 'Citation copied');
   $('#x-zoom').onclick = () => map.flyTo({ center: S.sel.at, zoom: 17.5 });
@@ -338,6 +339,8 @@ $('#f-lk').checked = S.lk; $('#f-lk').addEventListener('change', e => { S.lk = e
 const syncUses = () => $$('#f-use input').forEach(i => i.checked = !S.uses || S.uses.has(+i.value));
 syncUses();
 $('#f-use').addEventListener('change', () => { S.uses = new Set($$('#f-use input').filter(i => i.checked).map(i => +i.value)); styleMap(); });
+const indus = $$('#f-use input').filter(i => /industrial/i.test(i.parentElement.textContent));
+if ($('#f-ind')) { $('#f-ind').checked = indus.length && indus.every(i => S.uses && !S.uses.has(+i.value)); $('#f-ind').addEventListener('change', e => { const set = new Set(S.uses || allUses); indus.forEach(i => e.target.checked ? set.delete(+i.value) : set.add(+i.value)); S.uses = set; syncUses(); styleMap(); }); }
 $('#f-all').onclick = () => { S.uses = null; syncUses(); styleMap(); };
 $('#f-none').onclick = () => { S.uses = new Set(); syncUses(); styleMap(); };
 $('#f-reset').onclick = () => { Object.assign(S, { lot: 0, ex: -1, yb: 0, ring: 2640, lk: false, uses: null }); for (const [k, sel] of Object.entries(F)) $(sel).value = S[k]; $('#f-lk').checked = false; syncUses(); styleMap(); };
@@ -367,6 +370,8 @@ if ($('#f-whole')) $('#f-whole').onclick = async () => {
 document.addEventListener('click', e => {
   const fly = e.target.closest('[data-fly]');
   if (fly) { const [x, y] = fly.dataset.fly.split(',').map(Number); map.flyTo({ center: [x, y], zoom: fly.closest('#p-ov') && cfg.ci < 0 ? 12.4 : 15.2 }); if (innerWidth < 1100) $('#map').scrollIntoView({ behavior: 'smooth' }); }
+  const tl = e.target.closest('[data-lot]');
+  if (tl) { selectAt(tl.dataset.lot, tl.dataset.at.split(',').map(Number)); if (innerWidth < 1100) $('#map').scrollIntoView({ behavior: 'smooth' }); }
   const more = e.target.closest('[data-showmore]');
   if (more) { const on = more.getAttribute('aria-expanded') !== 'true'; more.setAttribute('aria-expanded', on); more.textContent = on ? 'Show fewer' : more.textContent.replace('fewer', 'all'); more.closest('.dbl').classList.toggle('all', on); if (!on) more.textContent = 'Show all ' + more.closest('.dbl').querySelectorAll('li').length; }
   if (e.target.closest('[data-share]')) copy(location.href, 'Link copied');
@@ -403,7 +408,8 @@ function start() {
     const sm = map.getZoom() < 13 && map.queryRenderedFeatures(e.point, { layers: ['sum-c'] })[0];
     if (sm) { map.flyTo({ center: sm.geometry.coordinates, zoom: Math.min(map.getZoom() + 2.5, 15) }); return; }
     const f = map.queryRenderedFeatures(e.point, { layers: ['lots-f'] })[0];
-    if (f) select(f.properties, [e.lngLat.lng, e.lngLat.lat], { fly: false });
+    if (f && map.getZoom() < 14) selectAt(f.properties.id, [e.lngLat.lng, e.lngLat.lat]);
+    else if (f) select(f.properties, [e.lngLat.lng, e.lngLat.lat], { fly: false });
   });
   map.on('zoomend', legend);
   // deep links

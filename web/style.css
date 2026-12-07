@@ -261,3 +261,6 @@ button.dr{cursor:pointer}button.dr:hover{background:var(--blue-l)}.dr .nm{overfl
 svg [fill="#3259E8"],svg [fill="#213FC0"]{fill:var(--blue)}svg [fill="#8FA6F5"]{fill:var(--r1)}svg [stroke="#3259E8"]{stroke:var(--blue)}svg [fill="#E3EAFF"]{fill:var(--blue-l)}svg [fill="#F3F6FF"]{fill:var(--band)}svg [fill="#C6D5FF"]{fill:var(--r0)}
 .spark polyline{stroke:var(--blue)}.spark circle{fill:var(--blue)}
 .legend2 .l3{margin-top:8px;padding-top:6px;border-top:1px solid var(--line)}.legend2 .key i+i{margin-left:-4px}
+.tsl{list-style:none;padding:0;margin:0}.tsr{display:grid;grid-template-columns:minmax(0,1fr) 74px;gap:10px;width:100%;border:0;background:none;text-align:left;padding:6px 2px;border-radius:5px;cursor:pointer;font:600 13px var(--sans);color:var(--ink)}.tsr:hover{background:var(--blue-l)}.tsr small{display:block;font:400 11.5px var(--sans);color:#585B6E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tsr .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tsr .v{font:500 12px var(--mono);text-align:right;color:var(--blue-d)}
+.phead .chap-k a{color:inherit}
+.pad .spark{max-width:460px}

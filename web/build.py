@@ -45,7 +45,7 @@ def shard_key(addr):
     return re.sub(r"[^A-Z0-9]", "", w)[:2].lower() or "_"
 clean = lambda s: re.sub(r"\s+", " ", s or "").strip().title()
 
-CITIES, SUMS = [], {}
+CITIES, SUMS, STPAGES = [], {}, []
 SEARCH = collections.defaultdict(list)
 USES, ZONES, STATIONS = [], [""], []        # global lists, indexed from tile properties
 ST_IDX = {}
@@ -132,7 +132,17 @@ def write_city(slug, name, pop, half, rows, stops_named, extra=None):
         if r["el"]:
             sum_fh.write(json.dumps({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(r["lon"], 5), round(r["lat"], 5)]},
                                      "properties": {"s": round(r["s"]), "ex": r["ex"], "g": round(max(0, r["s"] - r["ex"])), "n": 1}}, separators=(",", ":")) + "\n")
+    top = sorted(zone, key=lambda r: -(r["s"] - r["ex"]))[:12]
+    summary["top"] = [dict(id=r["id"], ad=clean(r["ad"]) or f"Parcel {r['id']}", use=r["use"], a=r["a"], ex=r["ex"], s=round(r["s"]), g=round(r["s"] - r["ex"]), st=r["stop"], lon=round(r["lon"], 5), lat=round(r["lat"], 5)) for r in top if r["s"] - r["ex"] > 0]
+    for bs in by_station:
+        rs = [r for r in zone if r["stop"] == bs["station"]]
+        STPAGES.append(dict(slug=re.sub(r"[^a-z0-9]+", "-", f"{slug}-{bs['station']}".lower()).strip("-"), city=name, cslug=slug, ci=ci, half=half, **bs,
+                            hist=[dict(lo=k * 200, extra=round(sum(max(0, r["s"] - r["ex"]) for r in rs if k * 200 < r["di"] <= (k + 1) * 200 or (k == 0 and r["di"] == 0)))) for k in range(14)],
+                            top=[dict(id=r["id"], ad=clean(r["ad"]) or f"Parcel {r['id']}", use=r["use"], a=r["a"], ex=r["ex"], s=round(r["s"]), g=round(r["s"] - r["ex"]), di=r["di"], lon=round(r["lon"], 5), lat=round(r["lat"], 5))
+                                 for r in sorted(rs, key=lambda r: -(r["s"] - r["ex"]))[:15] if r["s"] - r["ex"] > 0],
+                            uses=collections.Counter(r["use"] for r in rs).most_common(4)))
     CITIES.append(dict(slug=slug, name=name, population=pop, half=half, stations=len(by_station), local=has_local, bounds=bounds, **summary["totals"]))
+    json.dump(summary, open(f"{od}/summary.json", "w"), separators=(",", ":"))
     SUMS[slug] = summary
     return summary
 
@@ -163,8 +173,11 @@ NOTES = {
     "los-angeles": "Los Angeles adopted a phased implementation ordinance in June 2026 that pauses SB 79 on most eligible sites until about 2030. The state housing department's review is pending, so these numbers show the law's minimum as written.",
 }
 stop_pts = {}
+# cities whose only "lots" are assessor tax-area mislabels far from the city (Agoura Hills: one Boyle Heights parcel)
+STRAY = {"agoura-hills"}
 if os.path.exists(f"{RDIR}/index.json"):
     for c in json.load(open(f"{RDIR}/index.json"))["cities"]:
+        if c["slug"] in STRAY: continue
         d = f"{RDIR}/{c['slug']}"
         L = json.load(open(f"{d}/lots.json")); A = json.load(open(f"{d}/addr.json")); C = L["cols"]
         geoms = {}
@@ -196,7 +209,8 @@ json.dump({"type": "FeatureCollection", "features": [
     {"type": "Feature", "geometry": {"type": "Point", "coordinates": [lon, lat]},
      "properties": {"i": i, "name": nm, "c": ci, "sb": by_name.get((nm, ci), {}).get("sb79_homes", 0), "g": by_name.get((nm, ci), {}).get("extra", 0)}}
     for i, (nm, ci, lon, lat) in enumerate(STATIONS)]}, open(f"{DST}/data/stations.geojson", "w"), separators=(",", ":"))
-META = dict(cities=[[c["slug"], c["name"], c["half"], c["local"], c["bounds"]] for c in CITIES], uses=USES, zones=ZONES, stations=STATIONS)
+_sps = {(sp["station"], sp["ci"]): sp["slug"] for sp in STPAGES}
+META = dict(cities=[[c["slug"], c["name"], c["half"], c["local"], c["bounds"]] for c in CITIES], uses=USES, zones=ZONES, stations=STATIONS, stpages=[_sps.get((nm, ci), "") for nm, ci, _, _ in STATIONS])
 json.dump(META, open(f"{DST}/data/meta.json", "w"), separators=(",", ":"))
 
 # search index (county-wide)
@@ -214,8 +228,13 @@ open(f"{DST}/_headers", "w").write("/tiles/*\n  Cache-Control: public, max-age=8
 # map tiles
 if shutil.which("tippecanoe"):
     for d in ("tiles", "tiles-sum"): shutil.rmtree(f"{DST}/{d}", ignore_errors=True)
-    subprocess.run(["tippecanoe", "-q", "-e", f"{DST}/tiles", "-l", "lots", "-Z", "13", "-z", "15", "--no-tile-compression",
-                    "--no-feature-limit", "--no-tile-size-limit", "--detect-shared-borders", "--simplification=4", "-P", LOTS_IN], check=True)
+    shutil.rmtree(f"{TMP}/_t13", ignore_errors=True)
+    # z13 tiles carry only what colouring, filters and counts need (they are the heaviest); z14-15 carry everything
+    common = ["--no-tile-compression", "--no-feature-limit", "--no-tile-size-limit", "--detect-shared-borders", "-P"]
+    slim = sum((["-y", k] for k in ("id", "c", "a", "ex", "yb", "t", "di", "el", "u", "lk", "st", "ld")), [])
+    subprocess.run(["tippecanoe", "-q", "-e", f"{TMP}/_t13", "-l", "lots", "-Z", "13", "-z", "13", "--simplification=6", *slim, *common, LOTS_IN], check=True)
+    subprocess.run(["tippecanoe", "-q", "-e", f"{DST}/tiles", "-l", "lots", "-Z", "14", "-z", "15", "--simplification=4", *common, LOTS_IN], check=True)
+    shutil.copytree(f"{TMP}/_t13/13", f"{DST}/tiles/13"); shutil.rmtree(f"{TMP}/_t13")
     subprocess.run(["tippecanoe", "-q", "-e", f"{DST}/tiles-sum", "-l", "sum", "-Z", "7", "-z", "13", "-r1", "--no-tile-compression",
                     "--cluster-distance=30", "--cluster-maxzoom=12", "--accumulate-attribute=s:sum", "--accumulate-attribute=ex:sum",
                     "--accumulate-attribute=g:sum", "--accumulate-attribute=n:sum", SUM_IN], check=True)
@@ -234,10 +253,10 @@ FAV = "data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox
 def page(title, desc, body, nav_on="", light=False, depth=0, head="", footer=True):
     up = "../" * depth
     links = "".join(f'<a href="{up}{href}" class="keep{" on" if nav_on == key else ""}"{" aria-current=page" if nav_on == key else ""}>{label}</a>'
-                    for key, href, label in [("map", "map/", "Map"), ("cities", "cities/", "Cities"), ("method", "method/", "Method")])
+                    for key, href, label in [("map", "map/", "Map"), ("cities", "cities/", "Cities"), ("stations", "stations/", "Stations"), ("method", "method/", "Method")])
     top = "".join(f'<a href="{up}cities/{c["slug"]}/">{E(c["name"])}</a>' for c in CITIES[:4])
     foot = f"""<footer><div class="wrap"><div class="fcols"><div><a class="brand" href="{up or './'}"><span class="mark" aria-hidden="true"></span>Densable</a><p class="fnote" style="margin-top:14px">What California's transit housing law really allows, lot by lot.</p></div>
-<div><h2 class="fh">Explore</h2><a href="{up}map/">County map</a><a href="{up}cities/">All {len(CITIES)} cities</a>{top}</div>
+<div><h2 class="fh">Explore</h2><a href="{up}map/">County map</a><a href="{up}cities/">All {len(CITIES)} cities</a><a href="{up}stations/">All stations</a>{top}</div>
 <div><h2 class="fh">Method</h2><a href="{up}method/">How it works</a><a href="{up}method/#sources">Data sources</a><a href="{up}method/#limits">Limits</a><a href="{up}method/#reuse">Use the data</a></div>
 <div><h2 class="fh">Law</h2><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB79">SB 79 text</a><a href="https://scag.ca.gov/sb79">SCAG stop map</a><a href="https://www.hcd.ca.gov/planning-and-research/sb79-tod">State guidance</a></div></div>
 <p class="fnote">Sources: SCAG SB 79 transit-oriented development map, Los Angeles County Assessor parcels, 2020 Census, City of Beverly Hills zoning and Housing Element, and letters from the California Department of Housing and Community Development. Map data © OpenStreetMap contributors, tiles by OpenFreeMap. Not legal advice.</p></div></footer>""" if footer else ""
@@ -297,6 +316,11 @@ def dumbbells(rows, key, label, fly=True, limit=8, sid="", lo_lab="today", hi_la
     more = f'<button type="button" class="more" data-showmore aria-expanded="false">Show all {len(rows)}</button>' if len(rows) > limit else ""
     filt = f'<label class="sr" for="{sid}">Filter {label}</label><input class="mini" id="{sid}" type="search" placeholder="Filter {len(rows)} {label}" data-filter>' if sid and len(rows) > limit else ""
     return f'<div class="dbl">{filt}<div class="dbh" aria-hidden="true"><span></span><span><i class="d0"></i> {lo_lab} <i class="d1"></i> {hi_lab}</span><span>{v_lab}</span></div><ul>{"".join(out)}</ul>{more}{'<p class="src">The top bar is cut short so the rest stay readable.</p>' if clip else ''}</div>'
+
+def top_html(top, title="Biggest sites"):
+    if not top: return ""
+    rows = "".join(f'<li><button type="button" class="tsr" data-lot="{t["id"]}" data-at="{t["lon"]},{t["lat"]}"><span class="nm">{E(t["ad"])}<small>{E(t["use"])} · {fmt(t["a"])} sq ft{" · " + E(t["st"]) if t.get("st") else ""}</small></span><span class="v">+{fmt(t["g"])}</span></button></li>' for t in top)
+    return f'<div class="ob"><h2>{title}</h2><p class="src">The lots with the most extra homes. Choose one to see it on the map. Big sites may not build out fully; check before quoting.</p><ul class="tsl">{rows}</ul></div>'
 
 def kpis(ct, n_st):
     return f"""<div class="kpis"><div><b>{fmt(ct['sb79_homes'])}</b><span>room for, in homes</span></div><div><b>{fmt(ct['existing'])}</b><span>homes there today</span></div>
@@ -361,7 +385,7 @@ cities_idx = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">
 <div class="filter"><label for="cf" class="sr">Filter cities</label><input id="cf" type="search" placeholder="Filter cities"><span class="src" id="cf-n" aria-live="polite">{TOT['n']} cities</span></div>
 <div class="card" style="overflow-x:auto;padding:4px 18px"><table class="ctable" id="ctable"><caption class="sr">Cities ranked by extra homes. Select a column header to sort.</caption><thead><tr>
 <th scope="col"><button type="button" data-k="0">City</button></th><th scope="col" aria-sort="descending"><button type="button" data-k="1">Extra homes</button></th><th scope="col"><button type="button" data-k="2">Room for</button></th><th scope="col"><button type="button" data-k="3">Today</button></th><th scope="col" class="hide-s"><button type="button" data-k="4">Growth</button></th><th scope="col" class="hide-s"><button type="button" data-k="5">Lots</button></th><th scope="col" class="hide-s"><button type="button" data-k="6">Stations</button></th><th scope="col" class="hide-s"><button type="button" data-k="7">Population</button></th></tr></thead><tbody>{crow}</tbody></table></div>
-<p class="src" style="margin:18px 0 64px">Extra homes add up, lot by lot, how many more homes SB 79 makes room for than stand there today; lots already above the minimum add nothing. Cities with 35,000 people or more get the half-mile ring. Population: 2020 Census. Lots used for government, parks and institutions are not counted. Unincorporated county areas are not covered yet. Growth is left blank where fewer than 100 homes stand today.</p></div>
+<p class="src" style="margin:18px 0 64px">Extra homes add up, lot by lot, how many more homes SB 79 makes room for than stand there today; lots already above the minimum add nothing. Cities with 35,000 people or more get the half-mile ring. Population: 2020 Census. Lots used for government, parks and institutions are not counted. Unincorporated county areas appear as one row. Growth is left blank where fewer than 100 homes stand today.</p></div>
 <script type="module">import {{initSearch}} from '../search.js';document.querySelectorAll('[data-search]').forEach(el=>initSearch(el));
 const tb=document.querySelector('#ctable tbody'),ths=[...document.querySelectorAll('#ctable th')];let sk=1,sd=-1;
 ths.forEach((th,i)=>th.querySelector('button').addEventListener('click',()=>{{sd=sk===i?-sd:(i===0?1:-1);sk=i;ths.forEach(t=>t.removeAttribute('aria-sort'));th.setAttribute('aria-sort',sd>0?'ascending':'descending');
@@ -391,6 +415,7 @@ def app_shell(head_html, overview, cfg, depth, slug=None, uses=None):
 <div><label for="f-ex">Homes there today</label><select id="f-ex"><option value="-1">Any number</option><option value="0">None</option><option value="2">2 or fewer</option><option value="10">10 or fewer</option></select></div>
 <div><label for="f-yb">Built before</label><select id="f-yb"><option value="0">Any year</option><option value="1950">1950</option><option value="1970">1970</option><option value="2000">2000</option></select></div>
 <div><label for="f-ring">Distance to station</label><select id="f-ring"><option value="2640">Whole zone</option><option value="1320">Within ¼ mile</option><option value="200">Within 200 ft</option></select></div></div>
+<label class="tog"><span>Leave out industrial land<small>State guidance applies SB 79 to residential, mixed-use and commercial zones</small></span><input type="checkbox" id="f-ind"></label>
 <label class="tog"><span>Only lots that show signs of redevelopment<small>A rough rule, not a forecast: built before 2000, building worth less than the land, 2 homes or fewer</small></span><input type="checkbox" id="f-lk"></label>
 <fieldset class="fset"><legend>Land use today <button type="button" class="linkbtn" id="f-all">All</button> <button type="button" class="linkbtn" id="f-none">None</button></legend><div class="checks2" id="f-use">{use_opts}</div></fieldset>
 <div class="rowx"><button class="linkbtn" type="button" id="f-reset">Clear filters</button><button class="linkbtn" type="button" data-share>Copy link with these filters</button></div>{whole}</div>
@@ -437,6 +462,7 @@ for ci, c in enumerate(CITIES):
 <div class="ob"><h2>How sure is that number?</h2><p class="src">It depends on home size. From about <b>{fmt(lo_)}</b> homes if they average 1,750 sq ft to <b>{fmt(hi_)}</b> at 500 sq ft.</p>{spark(rng, sm['far_only_800'])}</div>
 <div class="ob"><h2>Where the room is</h2><p class="src">Extra homes by distance from a station, in 200-foot steps. {qshare * 100:.0f}% are within a quarter mile.</p>{hsvg}</div>
 <div class="ob"><h2>By station</h2><p class="src">Choose a station to fly there. Each lot counts toward its strongest station.</p>{st_html}</div>
+{top_html(sm.get("top", []))}
 <div class="ob"><h2>By land use today</h2><p class="src">What stands on these lots now, in the county assessor's categories.</p>{use_html}</div>
 {zone_html}{big}
 <div class="ob"><h2>Use these numbers</h2>{copy_cite("cite", E(cite))} <a class="btn-s" href="../../data/{slug}/lots.csv" download>All lots (CSV)</a> <a class="btn-s" href="../../method/">Method</a></div>"""
@@ -462,6 +488,32 @@ open(f"{DST}/map/index.html", "w").write(page("County map · Densable", "Every l
                ov_map, dict(slug=None, name="Los Angeles County", ci=-1, bounds=allb, local=False, base="../"), 1, None, list(enumerate(USES))),
      "map", light=True, depth=1, head='<link rel="stylesheet" href="../vendor/maplibre-gl.css">', footer=False))
 
+# ---------- station pages ----------
+st_rows = []
+for sp in STPAGES:
+    hs, qs = histo([dict(extra=h["extra"]) for h in sp["hist"]], sp["half"])
+    tier = "Tier 1 · subway or busy rail" if sp["tier"] == 1 else "Tier 2 · light rail or rapid bus"
+    lots_tbl = "".join(f'<tr><td><a href="../../cities/{sp["cslug"]}/?lot={t["id"]}&at={t["lon"]},{t["lat"]}">{E(t["ad"])}</a></td><td class="hide-s">{E(t["use"])}</td><td>{fmt(t["ex"])}</td><td>{fmt(t["s"])}</td><td>+{fmt(t["g"])}</td><td class="hide-s">{fmt(t["di"])}</td></tr>' for t in sp["top"])
+    uses = ", ".join(f"{E(u.lower())} ({n})" for u, n in sp["uses"])
+    body = f"""<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Densable</a> / <a href="../">Stations</a> / <span aria-current="page">{E(sp['station'])}</span></nav>
+<div class="phead"><div><span class="chap-k">{tier} · <a href="../../cities/{sp['cslug']}/">{E(sp['city'])}</a></span><h1 class="h2">{E(sp['station'])}</h1>
+<p class="lead">Lots near this station have room for about <b>{fmt(sp['sb79_homes'])}</b> homes under SB 79, at 800 sq ft each. {fmt(sp['existing'])} stand there today.</p></div>
+<div class="phead-r"><a class="btn blue" href="../../cities/{sp['cslug']}/?at={sp['lon']},{sp['lat']}&z=15.5">Open on the map</a><a class="btn-s" style="margin-top:10px" href="../../cities/{sp['cslug']}/?at={sp['lon']},{sp['lat']}&z=16&v=3sb">See it in 3D</a></div></div>
+{kpis(sp, 1).replace(" · 1 stations", "")}
+<div class="grid2 top"><div class="card pad"><h2 class="h3">Where the room is</h2><p class="src">Extra homes by distance from the station, in 200-foot steps. {qs * 100:.0f}% are within a quarter mile.</p>{hs}</div>
+<div class="card pad"><h2 class="h3">What stands here now</h2><p class="src">Most common land uses on these lots: {uses}.</p><p class="src">Each lot counts toward its strongest station, so lots between two stations appear once.</p></div></div>
+<div class="card pad" style="margin:24px 0 64px"><h2 class="h3">Biggest sites</h2><div style="overflow-x:auto"><table class="ctable"><thead><tr><th scope="col">Lot</th><th scope="col" class="hide-s">Use</th><th scope="col">Today</th><th scope="col">Room</th><th scope="col">Extra</th><th scope="col" class="hide-s">Feet</th></tr></thead><tbody>{lots_tbl}</tbody></table></div></div></div>"""
+    os.makedirs(f"{DST}/stations/{sp['slug']}", exist_ok=True)
+    open(f"{DST}/stations/{sp['slug']}/index.html", "w").write(page(f"{sp['station']} · {sp['city']} · Densable", f"What SB 79 allows near {sp['station']} in {sp['city']}.", body, "stations", light=True, depth=2))
+    st_rows.append(f'<tr data-name="{E((sp["station"] + " " + sp["city"]).lower())}"><td><a href="{sp["slug"]}/">{E(sp["station"])}</a></td><td>{E(sp["city"])}</td><td data-v="{sp["extra"]}">+{fmt(sp["extra"])}</td><td data-v="{sp["sb79_homes"]}" class="hide-s">{fmt(sp["sb79_homes"])}</td><td data-v="{sp["existing"]}" class="hide-s">{fmt(sp["existing"])}</td><td data-v="{sp["tier"]}" class="hide-s">{sp["tier"]}</td></tr>')
+st_idx = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Stations</span><h1 class="h2">{len(STPAGES)} stations, ranked by extra homes</h1><p class="lead">Every qualifying stop in Densable's cities. Each has its own page with its biggest sites, ready to share.</p></div>
+<div class="phead-r"><label for="sf" class="sr">Filter stations</label><input class="mini" id="sf" type="search" placeholder="Filter by station or city"><span class="src" id="sf-n" aria-live="polite">{len(STPAGES)} stations</span></div></div>
+<div class="card" style="overflow-x:auto;padding:4px 18px;margin-bottom:64px"><table class="ctable" id="stable"><caption class="sr">Stations ranked by extra homes</caption><thead><tr><th scope="col">Station</th><th scope="col">City</th><th scope="col">Extra homes</th><th scope="col" class="hide-s">Room for</th><th scope="col" class="hide-s">Today</th><th scope="col" class="hide-s">Tier</th></tr></thead><tbody>{"".join(sorted(st_rows, key=lambda r: -int(re.search(r'data-v="(-?\d+)"', r).group(1))))}</tbody></table></div></div>
+<script>const f=document.getElementById('sf'),rows=[...document.querySelectorAll('#stable tbody tr')];f.addEventListener('input',()=>{{const q=f.value.trim().toLowerCase();let n=0;rows.forEach(r=>{{const s=!q||r.dataset.name.includes(q);r.hidden=!s;n+=s}});document.getElementById('sf-n').textContent=n+' stations'}});</script>"""
+os.makedirs(f"{DST}/stations", exist_ok=True)
+open(f"{DST}/stations/index.html", "w").write(page("Stations · Densable", "Every SB 79 station in Densable, ranked by extra homes.", st_idx, "stations", light=True, depth=1))
+STSLUG = {(sp["station"], sp["ci"]): sp["slug"] for sp in STPAGES}
+
 # ---------- method ----------
 dl = "".join(f'<li data-name="{E(c["name"].lower())}"><a href="../data/{c["slug"]}/lots.csv" download>{E(c["name"])}</a> <span class="src">{fmt(c["lots"])} lots</span></li>' for c in sorted(CITIES, key=lambda c: c["name"]))
 method = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Method</span><h1 class="h2">How Densable counts homes</h1><p class="lead">Four steps, all from public records, rerun every week. The result is checked against the one city that published its own count.</p></div>
@@ -474,7 +526,7 @@ method = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Meth
 <p class="src">Within 200 feet of an entrance, add 20 feet, 40 homes per acre and 1.0 FAR. The outer ring applies only in cities of 35,000 people or more. Projects need at least 5 homes; projects of 11 or more must include some affordable homes, and rent-controlled homes occupied in the past 7 years can't be torn down.</p></div>
 <div class="card pad"><h2 class="h3">Homes per lot: the smaller of two limits</h2><p class="formula">homes = min( acres × homes per acre , lot sq ft × FAR × 0.85 ÷ home size )</p><p class="src">FAR, the floor-area ratio, is the total floor space allowed divided by the lot's size, so FAR 3.5 on a 10,000 sq ft lot allows 35,000 sq ft of building; 85% of it is counted as homes. The default home size is 800 sq ft, and every map lets you change it. Lots that would hold fewer than 5 homes count as zero. <b>Extra homes</b> are room minus homes today, lot by lot, never below zero.</p></div>
 <div class="card pad" id="sources"><h2 class="h3">Sources</h2><ul class="dash"><li>SCAG SB 79 stops and tiers (2026)</li><li>Los Angeles County Assessor parcels (2026 roll)</li><li>2020 Census populations</li><li>City of Beverly Hills zoning layer and Housing Element</li><li>State housing department (HCD) letters</li><li>Street map and buildings © OpenStreetMap contributors, via OpenFreeMap</li></ul></div>
-<div class="card pad" id="limits"><h2 class="h3">Limits</h2><ul class="dash"><li>City zoning is encoded for Beverly Hills only</li><li>Public and institutional lots are left out by land use</li><li>Unincorporated county areas are not covered</li><li>The state density bonus is not added</li><li>Rent-controlled homes are not yet marked lot by lot</li><li>Industrial lots are counted; state guidance applies SB 79 to residential, mixed-use and commercial zones, so untick Industrial in a map's Filter tab to leave them out</li><li>Condo buildings are merged into one lot</li><li>3D heights show SB 79's minimum, not a design</li><li>Not legal advice</li></ul></div></div>
+<div class="card pad" id="limits"><h2 class="h3">Limits</h2><ul class="dash"><li>City zoning is encoded for Beverly Hills only</li><li>Public and institutional lots are left out by land use</li><li>Unincorporated county areas are shown as one area, with the county's 2020 population of about 1 million</li><li>The state density bonus is not added</li><li>Rent-controlled homes are not yet marked lot by lot</li><li>Industrial lots are counted; state guidance applies SB 79 to residential, mixed-use and commercial zones, so untick Industrial in a map's Filter tab to leave them out</li><li>Condo buildings are merged into one lot</li><li>3D heights show SB 79's minimum, not a design</li><li>Not legal advice</li></ul></div></div>
 <div class="card pad" id="reuse" style="margin:24px 0 64px"><div class="rowx" style="justify-content:space-between"><div><h2 class="h3">Download every lot</h2><p class="src">Assessor ID, address, land use, lot size, homes today, station and distance, the SB 79 standard, room for homes at 800 sq ft and extra homes. Free to reuse with credit to Densable. On any map, the List tab also downloads just the lots in view.</p></div>
 <div><label for="dlf" class="sr">Filter cities</label><input class="mini" id="dlf" type="search" placeholder="Filter cities"></div></div><ul class="dlgrid" id="dlg">{dl}</ul></div></div>
 <script>const f=document.getElementById('dlf');f.addEventListener('input',()=>{{const q=f.value.trim().toLowerCase();document.querySelectorAll('#dlg li').forEach(li=>li.hidden=q&&!li.dataset.name.includes(q))}});</script>"""
