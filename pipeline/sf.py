@@ -49,8 +49,17 @@ def soda(ds, where, select, fmt="json", page=50000):
 
 
 # ---------- stations ----------
-def layer_fields(lay):
-    d = get(MTC + lay + "/FeatureServer/0?f=json")
+def layer_url(lay):
+    """The service's first layer (its id is not always 0)."""
+    svc = get(MTC + lay + "/FeatureServer?f=json")
+    ids = [l["id"] for l in svc.get("layers", [])] or [0]
+    print(lay, "layers", [(l.get("id"), l.get("name")) for l in svc.get("layers", [])], str(svc)[:300] if not svc.get("layers") else "", flush=True)
+    return f"{MTC}{lay}/FeatureServer/{ids[0]}"
+
+
+def layer_fields(url):
+    d = get(url + "?f=json")
+    if not d.get("fields"): print("layer info", str(d)[:500], flush=True)
     return [f["name"] for f in d.get("fields", [])]
 
 
@@ -70,7 +79,8 @@ def tier_of(v):
 
 stops = []
 for lay in ("mtc_sb79_tod_access_points", "mtc_sb79_tod_stops"):
-    flds = layer_fields(lay)
+    url = layer_url(lay)
+    flds = layer_fields(url)
     print(lay, flds, flush=True)
     tf = pick(flds, "tier")
     if not tf:
@@ -78,7 +88,7 @@ for lay in ("mtc_sb79_tod_access_points", "mtc_sb79_tod_stops"):
     nf = pick(flds, "stop_name", "station_name", "stn_name", "name")
     lf = pick(flds, "route", "line", "agency")
     mf = pick(flds, "mode")
-    for f in features(MTC + lay + "/FeatureServer/0"):
+    for f in features(url):
         a = f["properties"]; t = tier_of(a.get(tf))
         if t and f.get("geometry"):
             stops.append(dict(tier=t, g=transform(to_ft, shape(f["geometry"])), name=str(a.get(nf) or "").split(" - ")[0].strip() or "Unnamed stop",
