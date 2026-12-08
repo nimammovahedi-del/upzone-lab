@@ -207,7 +207,7 @@ ring_fs = [f for RDIR in RDIRS if os.path.exists(f"{RDIR}/rings.geojson") for f 
 json.dump(rnd({"type": "FeatureCollection", "features": ring_fs}), open(f"{DST}/data/rings.geojson", "w"), separators=(",", ":"))
 # which areas are covered, in words ("Los Angeles County and San Francisco")
 COUNTIES = list(dict.fromkeys(c["county"] for c in CITIES))
-AREA = " and ".join({"Los Angeles": "Los Angeles County"}.get(k, k) for k in COUNTIES)
+AREA = " and ".join({"Los Angeles": "Los Angeles County", "San Diego": "San Diego County"}.get(k, k) for k in COUNTIES)
 # stations with their totals, for the overview and labels
 by_name = {(s["station"], ci): s for ci, c in enumerate(CITIES) for s in SUMS[c["slug"]]["by_station"]}
 json.dump({"type": "FeatureCollection", "features": [
@@ -487,7 +487,7 @@ allb = REG_B.get("Los Angeles") or cbounds(CITIES)
 def _hash(b):
     z = 9.6 if b[2] - b[0] > .6 else 11.6
     return f"#m={z}/{(b[1] + b[3]) / 2:.4f}/{(b[0] + b[2]) / 2:.4f}"
-JUMP = ('<p class="csub jump">Go to ' + " · ".join(f'<a href="{_hash(b)}">{E({"Los Angeles": "Los Angeles County"}.get(k, k))}</a>' for k, b in REG_B.items()) + '</p>') if len(REG_B) > 1 else ""
+JUMP = ('<p class="csub jump">Go to ' + " · ".join(f'<a href="{_hash(b)}">{E({"Los Angeles": "Los Angeles County", "San Diego": "San Diego County"}.get(k, k))}</a>' for k, b in REG_B.items()) + '</p>') if len(REG_B) > 1 else ""
 city_rows = [dict(city=c["name"], sb79_homes=c["sb79_homes"], existing=c["existing"], extra=c["extra"], lon=round((c["bounds"][0] + c["bounds"][2]) / 2, 5), lat=round((c["bounds"][1] + c["bounds"][3]) / 2, 5)) for c in CITIES]
 ctot = dict(sb79_homes=TOT["sb"], existing=TOT["ex"], extra=TOT["g"], lots=TOT["lots"], acres=sum(c["acres"] for c in CITIES))
 ov_map = f"""{kpis(ctot, TOT['st'])}<p class="src">Across {TOT['n']} cities in {E(AREA)}, at 800 sq ft per home. Zoom in to street level to see each lot; the counts above the map follow your view.</p>
