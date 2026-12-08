@@ -232,6 +232,7 @@ json.dump(dict(cities=[[c["slug"], c["name"], c["bounds"]] for c in CITIES], sta
 for fn in ("style.css", "app.js", "home.js", "search.js", "logo.svg"):
     shutil.copy(f"{HERE}/{fn}", f"{DST}/{fn}")
 shutil.copytree(f"{HERE}/vendor", f"{DST}/vendor", dirs_exist_ok=True)
+shutil.copytree(f"{HERE}/img", f"{DST}/img", dirs_exist_ok=True)
 open(f"{DST}/_headers", "w").write("/tiles/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/tiles-sum/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/data/*\n  Cache-Control: public, max-age=3600\n/search/*\n  Cache-Control: public, max-age=3600\n/vendor/*\n  Cache-Control: public, max-age=604800\n/*.js\n  Cache-Control: public, max-age=3600\n/*.css\n  Cache-Control: public, max-age=3600\n")
 
 # map tiles
@@ -341,15 +342,53 @@ pct_local = bl["local_homes"] / bl["sb79_same"] * 100 if bl["sb79_same"] else 0
 top_city = CITIES[0]
 eg = [c for c in CITIES if c["slug"] != "beverly-hills"][:2]
 home_data = json.dumps(dict(cities=[dict(slug=c["slug"], name=c["name"], sb=c["sb79_homes"], ex=c["existing"], g=c["extra"], acres=c["acres"], lots=c["lots"]) for c in CITIES]))
-home = f"""<div class="dark"><div class="wrap"><div class="hero2 tight"><span class="pill">SB 79 · in force since July 1, 2026</span>
-<h1 class="h-hero">What can be built near your station?</h1>
-<p class="lead">California's SB 79 lets taller, denser housing go up near busy transit. Densable shows what it allows on every lot near a station in {E(AREA)}, and how that compares with today.</p>
-{SEARCH_BOX("q-home", "Try an address, like 5900 Wilshire Blvd, or a station")}
-<div class="tries" aria-label="Examples"><span>Try</span><button type="button" data-try="Wilshire / La Cienega">Wilshire / La Cienega</button><button type="button" data-try="{E(eg[0]['name'])}">{E(eg[0]['name'])}</button><button type="button" data-try="Beverly Hills">Beverly Hills</button><a href="map/">Open the map</a></div>
-<div class="stats"><div><b data-count="{TOT['sb']}">{fmt(TOT['sb'])}</b><span>homes of room near transit, at 800 sq ft each</span></div><div><b data-count="{TOT['ex']}">{fmt(TOT['ex'])}</b><span>homes on those lots today</span></div><div><b data-count="{TOT['g']}">{fmt(TOT['g'])}</b><span>extra homes possible, lot by lot</span></div><div><b data-count="{TOT['lots']}">{fmt(TOT['lots'])}</b><span>lots near {TOT['st']} stations in {TOT['n']} cities</span></div></div>
+# room for homes by where each place stands (status as of Dec 2026)
+def _grp(c):
+    if c["slug"] == "beverly-hills": return 4
+    if c["slug"] == "los-angeles": return 1
+    return {"San Diego": 2, "San Francisco": 3}.get(c["county"], 0)
+SPLIT = [["In force", "Most Los Angeles County cities", "s0"], ["Phased in to about 2030", "City of Los Angeles", "s1"],
+         ["Draft map, in court", "San Diego County", "s2"], ["Delayed to 2032, in court", "San Francisco", "s3"], ["Not compliant", "Beverly Hills", "s4"]]
+for i, x in enumerate(SPLIT): x.append(sum(c["sb79_homes"] for c in CITIES if _grp(c) == i))
+SPLIT = [x for x in SPLIT if x[3]]
+open_share = SPLIT[0][3] / TOT["sb"] * 100 if SPLIT[0][0] == "In force" else 0
+stack = "".join(f'<i class="{k}" style="width:{v / TOT["sb"] * 100:.2f}%" title="{E(n)}"></i>' for n, w, k, v in SPLIT)
+legend = "".join(f'<li><i class="{k}" aria-hidden="true"></i><span><b>{E(n)}</b> <small>· {E(w)}</small></span><span class="mono">{v / 1e6:.2f}M</span></li>' for n, w, k, v in SPLIT)
+REGS = []
+for k in COUNTIES:
+    cs = [c for c in CITIES if c["county"] == k]
+    nm = {"Los Angeles": "Los Angeles County", "San Diego": "San Diego County"}.get(k, k)
+    st = {"Los Angeles": "In force; Los Angeles phasing to 2030", "San Francisco": "Delayed to 2032, in court", "San Diego": "Draft map, in court"}.get(k, "")
+    REGS.append((nm, len(cs), sum(c["sb79_homes"] for c in cs), st, cs))
+def _rhref(n, cs):
+    b = [min(c["bounds"][0] for c in cs), min(c["bounds"][1] for c in cs), max(c["bounds"][2] for c in cs), max(c["bounds"][3] for c in cs)]
+    z = 9.6 if b[2] - b[0] > .6 else 11.6
+    return f"cities/{cs[0]['slug']}/" if n == 1 else f"map/#m={z}/{(b[1] + b[3]) / 2:.4f}/{(b[0] + b[2]) / 2:.4f}"
+def _rcard(nm, n, sb, st, cs):
+    href = _rhref(n, cs)
+    cnt = f"{n} cities and areas · " if n > 1 else ""
+    return f'<a class="rcard" href="{href}"><span><b>{E(nm)}</b><small>{cnt}room for {sb / 1e6:.2f}M homes</small><em>{E(st)}</em></span><span aria-hidden="true">→</span></a>'
+rcards = "".join(_rcard(*r) for r in REGS)
+x_times = TOT["sb"] / TOT["ex"]
+home = f"""<div class="hero3"><img class="hero-bg" src="img/hero-map.webp" alt="" width="900" height="584"><div class="wrap"><div class="hero3-in">
+<span class="kick">California SB 79 · in force since July 1, 2026</span>
+<h1 class="h-hero">California now requires taller homes near transit.</h1>
+<p class="lead">SB 79 sets a minimum height and density for lots near busy stations. Densable works out what that means for every one of them, and how it compares with what stands there today.</p>
+{SEARCH_BOX("q-home", "Address, station or city")}
+<div class="rbtns">{"".join(f'<a class="btn-o" href="{_rhref(r[1], r[4])}">{E(r[0])}</a>' for r in REGS)}</div>
 </div></div></div>
 
-<section class="chapter" id="law"><div class="wrap"><div class="chead2"><span class="chap-k">How SB 79 works</span><h2 class="h2">Closer to the station, taller and denser</h2><p class="lead">SB 79 sets a floor, not a ceiling. Try a lot at different distances, then see how many homes fit on it.</p></div>
+<section class="st-law"><div class="wrap"><div class="step-k"><span>1 / 5</span>The law in 30 seconds</div><div class="law3">
+<div class="lcard"><h2>Distance sets the height</h2><p>The closer a lot is to a station entrance, the taller and denser the city must let it be.</p>
+<svg viewBox="0 0 260 170" role="img" aria-label="Rings around a station: within 200 feet add 20 feet; within a quarter mile 65 to 75 feet; within half a mile 55 to 65 feet"><circle cx="90" cy="88" r="78" fill="#EFEBFF" stroke="#A894FF" stroke-dasharray="4 3"/><circle cx="90" cy="88" r="46" fill="#DCD3FF" stroke="#7A5CFA"/><circle cx="90" cy="88" r="16" fill="#A894FF" stroke="#5B3DF5"/><circle cx="90" cy="88" r="5" fill="#14112A"/><g font-family="Roboto Mono,monospace" font-size="10.5" fill="#14112A"><text x="176" y="30">½ mile</text><text x="176" y="44" fill="#55526A">55–65 ft</text><text x="176" y="78">¼ mile</text><text x="176" y="92" fill="#55526A">65–75 ft</text><text x="176" y="126">200 ft</text><text x="176" y="140" fill="#55526A">+20 ft</text></g><path d="M168 36H150M168 84H128M168 132H100" stroke="#A894FF"/></svg></div>
+<div class="lcard"><h2>The line sets the tier</h2><p>Busier rail gets more than light rail or rapid bus. The state's stop maps list every qualifying stop.</p>
+<div class="tiers2"><div><b>Tier 1</b><small>Subway, BART, busy commuter rail</small><span>up to 75 ft</span></div><div><b>Tier 2</b><small>Light rail, Muni Metro, rapid bus</small><span>up to 65 ft</span></div></div>
+<p class="fine">The half-mile ring applies only in cities of 35,000 people or more.</p></div>
+<div class="lcard"><h2>A floor, not a forecast</h2><p>Cities must allow at least this much. Owners decide whether to build, and most lots will not change soon.</p>
+<svg viewBox="0 0 260 120" role="img" aria-label="A house today, the building the city must allow, and a taller dashed outline the city may allow"><path d="M10 104h240" stroke="#14112A" stroke-width="2"/><rect x="30" y="74" width="40" height="30" fill="#C9C5D6"/><path d="M26 76l24-18 24 18" fill="#C9C5D6"/><rect x="110" y="30" width="56" height="74" fill="#5B3DF5"/><rect x="190" y="12" width="44" height="92" fill="none" stroke="#5B3DF5" stroke-dasharray="4 3" stroke-width="1.5"/><g font-family="Roboto Mono,monospace" font-size="10" fill="#55526A"><text x="24" y="118">today</text><text x="104" y="118">must allow</text><text x="190" y="118">may allow</text></g></svg></div>
+</div></div></section>
+
+<section class="chapter white" id="law"><div class="wrap"><div class="step-k"><span>2 / 5</span>Try it on one lot</div><h2 class="h2">A lot zoned for one house can now hold 21 homes.</h2><p class="lead sub">Take a 7,500 sq ft lot 600 feet from a subway entrance. Move it, resize it, or change the home size, and the numbers follow.</p>
 <div class="grid2">
 <div class="panel" id="ringdemo"><h3 class="ph">1 · What the city must allow</h3><div class="ctrl-row"><div class="seg" role="group" aria-label="Station type"><button type="button" aria-pressed="true" data-tier="1">Subway or busy rail</button><button type="button" aria-pressed="false" data-tier="2">Light rail or rapid bus</button></div>
 <div class="seg" role="group" aria-label="City size"><button type="button" aria-pressed="true" data-big="1">35,000+ people</button><button type="button" aria-pressed="false" data-big="0">Smaller city</button></div></div>
@@ -364,24 +403,38 @@ home = f"""<div class="dark"><div class="wrap"><div class="hero2 tight"><span cl
 <p class="say" id="c-say" aria-live="polite"></p><p class="src">Densable counts the smaller of the two limits. Projects need at least 5 homes, so smaller results count as zero.</p></div>
 </div></div></section>
 
-<section class="chapter band" id="region"><div class="wrap"><div class="grid2 top">
-<div class="panel"><span class="chap-k">Across the region</span><h2 class="h3">Where the extra homes are</h2><p class="src" style="margin:6px 0 12px">Every city in a county uses the same station map and parcel records, so the numbers line up.</p><div class="seg" role="group" aria-label="Rank cities by" id="rankby"><button type="button" aria-pressed="true" data-k="g">Extra homes</button><button type="button" aria-pressed="false" data-k="x">Growth over today</button><button type="button" aria-pressed="false" data-k="pa">Per acre</button></div>
-<div class="rank" id="rank" aria-live="polite"></div><div class="rowx"><button class="more" type="button" id="rankmore" aria-expanded="false">Show all cities</button><a class="more" href="cities/">Full table</a></div></div>
-<div class="panel dark2" id="gap"><span class="chap-k">The gap · Beverly Hills</span><h2 class="h3">A city pushed back. The numbers say why.</h2>
-<div class="gap3"><div><span class="label">SB 79 room</span><b class="blue">{fmt(bl['sb79_same'])}</b><small>homes on {bl['lots']} lots with a city zone</small></div><div><span class="label">City zoning</span><b>{fmt(bl['local_homes'])}</b><small>{pct_local:.0f}% of SB 79 on the same lots</small></div><div><span class="label">Half-density test</span><b>{bl['half_pass']}<small style="display:inline"> of {bl['lots']}</small></b><small>lots already allow half of SB 79</small></div></div>
-<ol class="tl2"><li><span class="mono">Oct 10, 2025</span> SB 79 signed</li><li><span class="mono">May 8, 2026</span> State flags the city's plan</li><li><span class="mono">Jul 1, 2026</span> SB 79 in force</li><li><span class="mono">Sep 3, 2026</span> State: not compliant</li><li class="on"><span class="mono">Oct 20, 2026</span> Council began repeal</li></ol>
-<a class="btn blue" href="cities/beverly-hills/">Explore Beverly Hills</a></div>
+<section class="chapter band" id="total"><div class="wrap"><div class="step-k"><span>3 / 5</span>Add up every lot</div><div class="tot2"><div>
+<h2 class="h2">{x_times:.1f} times the homes that stand there today.</h2>
+<p class="lead">Across {fmt(TOT['lots'])} lots near {TOT['st']} stations in {TOT['n']} cities, SB 79's minimums make room for about <b>{TOT['sb'] / 1e6:.2f} million</b> homes at 800 sq ft each. About {TOT['ex'] / 1e6:.2f} million stand there now.</p>
+<div class="cmp"><div><p><b>Homes on these lots today</b><span class="mono" data-count="{TOT['ex']}">{fmt(TOT['ex'])}</span></p><i class="g" style="width:{TOT['ex'] / TOT['sb'] * 100:.1f}%"></i></div>
+<div><p><b>Room for, under SB 79's minimums</b><span class="mono" data-count="{TOT['sb']}">{fmt(TOT['sb'])}</span></p><i style="width:100%"></i></div></div></div>
+<dl class="defs"><div><dt>Room for</dt><dd>Homes SB 79's minimums allow on every lot near a station, at 800 sq ft each.</dd></div><div><dt>Today</dt><dd>Homes on those same lots now, from the county assessor.</dd></div><div><dt>Extra homes</dt><dd>Room minus today, lot by lot, never below zero: about {fmt(TOT['g'])} in all.</dd></div></dl>
 </div></div></section>
 
-<section class="chapter" id="use"><div class="wrap"><div class="chead2"><span class="chap-k">For reporters and advocates</span><h2 class="h2">Built to be checked, cited and shared</h2></div>
-<div class="tools"><div class="tool"><h3>Share a lot</h3><p>Every lot has its own link that opens the map on it, with a plain explanation.</p><a class="act linkbtn" href="map/">Open the map</a></div>
-<div class="tool"><h3>Cite a number</h3><p class="cite" id="cite">Densable analysis of SB 79, Dec. 2026: lots near qualifying stations in {TOT['n']} cities in {AREA} have room for about {fmt(TOT['sb'])} homes at 800 sq ft each, versus {fmt(TOT['ex'])} there today.</p><div class="act"><button class="copy" type="button" data-copy="#cite">Copy citation</button></div></div>
-<div class="tool"><h3>Download the data</h3><p>Every lot in every city as a spreadsheet, or just the lots in your map view.</p><a class="act linkbtn" href="method/#reuse">Get the files</a></div>
-<div class="tool"><h3>Check the method</h3><p>Sources, formulas, a check against Beverly Hills' own count, and the limits.</p><a class="act linkbtn" href="method/">Read the method</a></div></div></div></section>
+<section class="chapter white" id="status"><div class="wrap"><div class="step-k"><span>4 / 5</span>But not all of it is open yet</div>
+<h2 class="h2">Only {open_share:.0f}% of that room is in force today.</h2><p class="lead sub">Cities can delay SB 79 with local plans, and several have. Here is the room for homes by where each place stands, as of December 2026.</p>
+<div class="stack" role="img" aria-label="Room for homes by status: {', '.join(f'{n} {v / 1e6:.2f} million' for n, w, k, v in SPLIT)}">{stack}</div><ul class="slegend">{legend}</ul>
+<p class="fine"><a href="cities/los-angeles/">Los Angeles</a> · <a href="cities/san-francisco/">San Francisco</a> · <a href="cities/beverly-hills/">Beverly Hills</a> · each city page explains its status, with sources.</p></div></section>
+
+<section class="chapter band" id="street"><div class="wrap"><div class="step-k"><span>5 / 5</span>See it on a street</div><h2 class="h2">Grey is today. Violet is what the law allows.</h2>
+<div class="street"><div class="ba" id="ba"><img src="img/street-3d.webp" alt="3D view of lots around Wilshire / La Cienega in Los Angeles, with SB 79's minimum heights in violet" width="1018" height="530"><div class="ba-old" aria-hidden="true"><img src="img/street-3d.webp" alt="" width="1018" height="530"></div>
+<div class="ba-line" aria-hidden="true"><span>⇆</span></div><span class="chip l">Today</span><span class="chip r">Under SB 79</span>
+<span class="pin" style="left:22%;top:30%">1</span><span class="pin" style="left:66%;top:38%">2</span><span class="pin" style="left:84%;top:70%">3</span>
+<label class="sr" for="ba-r">Compare today with SB 79</label><input type="range" id="ba-r" min="0" max="100" value="50"></div>
+<div class="notes"><ol><li><b>Grey blocks</b> are buildings and homes there today.</li><li><b>Each violet band is a storey</b> the law now allows. Darker violet means more extra homes on that lot.</li><li><b>Parks and public land</b> stay flat: they are not counted.</li></ol>
+<p class="fine">Within ¼ mile of the Wilshire / La Cienega subway entrance, these 1,740 lots hold 7,042 homes today and have room for 35,582.</p>
+<a class="btn blue" href="cities/los-angeles/?at=-118.3766,34.0623&z=16&v=3sb">Open this street in 3D</a></div></div></div></section>
+
+<section class="chapter white" id="use"><div class="wrap"><span class="chap-k">Find your place</span><h2 class="h2">Search an address, or start with a region.</h2>
+<div class="rcards">{rcards}</div>
+<div class="find2"><div><span class="chap-k">How Densable counts</span><ol class="how4"><li><b>Find the stations</b>The state's official stop maps mark every qualifying stop and its tier.</li><li><b>Apply the law to each lot</b>Each lot's distance to the nearest entrance sets what SB 79 requires.</li><li><b>Compare with today</b>Homes that fit at 800 sq ft each, minus the homes already there.</li><li><b>Track the pushback</b>Delays, exemptions and lawsuits, city by city.</li></ol>
+<p class="fine">Checked against Beverly Hills, the one city that published its own count: within {abs(round((BH['totals']['sb79_homes'] / REF - 1) * 100))}%. <a href="method/">Method and limits</a> · <a href="method/#reuse">Download every lot</a></p></div>
+<div class="quote"><span class="chap-k">Quote this · checked Dec 2026</span><p class="cite" id="cite">Densable analysis of SB 79, Dec. 2026: lots near qualifying stations in {TOT['n']} cities in {AREA} have room for about {fmt(TOT['sb'])} homes at 800 sq ft each, versus {fmt(TOT['ex'])} there today.</p><button class="copy" type="button" data-copy="#cite">Copy citation</button> <a href="method/">Method and limits →</a></div></div>
+</div></section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script id="homedata" type="application/json">{home_data}</script><script type="module" src="home.js"></script>"""
 open(f"{DST}/index.html", "w").write(page("Densable · What SB 79 allows near transit, lot by lot",
-     f"See what California's SB 79 allows on every lot near a station in {AREA}, compared with today and with city zoning.", home))
+     f"See what California's SB 79 allows on every lot near a station in {AREA}, compared with today and with city zoning.", home, light=True))
 
 # ---------- cities index ----------
 mx = max(c["extra"] for c in CITIES)
