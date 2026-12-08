@@ -27,9 +27,9 @@ CELL_FT = 5000
 JURIS = {
     "SD": ("San Diego", 1386932), "CV": ("Chula Vista", 275487), "OC": ("Oceanside", 174068), "ES": ("Escondido", 151038),
     "CB": ("Carlsbad", 114746), "EC": ("El Cajon", 106215), "VS": ("Vista", 98381), "SM": ("San Marcos", 94833),
-    "EN": ("Encinitas", 62007), "LM": ("La Mesa", 61121), "SN": ("Santee", 60037), "NC": ("National City", 56173),
+    "EN": ("Encinitas", 62007), "LM": ("La Mesa", 61121), "ST": ("Santee", 60037), "NC": ("National City", 56173),
     "PW": ("Poway", 48841), "LG": ("Lemon Grove", 27627), "IB": ("Imperial Beach", 26137), "CO": ("Coronado", 20192),
-    "SB": ("Solana Beach", 12941), "DM": ("Del Mar", 3954),
+    "SO": ("Solana Beach", 12941), "DM": ("Del Mar", 3954),
     "CN": ("Unincorporated San Diego County", 500000),   # about 0.5 million people live outside the 18 cities (2020)
 }
 to_ft = Transformer.from_crs(4326, 2230, always_xy=True).transform     # California zone 6, US feet
@@ -113,15 +113,21 @@ def year(v):
     return y if 1800 < y <= 2026 else None
 
 
-USE1 = {"1": "Residential", "2": "Commercial", "3": "Industrial", "4": "Irrigated Farm", "5": "Miscellaneous",
-        "6": "Recreational", "7": "Institutional", "8": "Government", "9": "Miscellaneous"}
+# NUCLEUS_USE_CD groups (SanGIS parcel metadata): 000 unknown, 06x-07x info, 09x manufactured homes, 1xx residential
+# and condos, 2xx-3xx commercial, 4xx industrial, 5xx irrigated farm, 6xx rural, 7xx institutional,
+# 8xx recreational / government / non-taxable, 9xx government-owned taxable
+USE1 = {"1": "Residential", "2": "Commercial", "3": "Commercial", "4": "Industrial", "5": "Irrigated Farm", "6": "Miscellaneous",
+        "7": "Institutional", "8": "Government", "9": "Government"}
 
 
 def use_of(pr):
-    c = str(pr.get("NUCLEUS_USE_CD") or "").strip()
-    u = USE1.get(c[:1], "Unknown")
-    if (pr.get("TAXSTAT") or "").strip().upper() == "E" and u not in ("Residential",):
-        u = "Government" if u in ("Unknown", "Miscellaneous", "Government") else u
+    c = str(pr.get("NUCLEUS_USE_CD") or "").strip().zfill(3)
+    units = num(pr.get("UNITQTY"))
+    if c[0] == "0":
+        if c[:2] == "09" or units > 0: return "Residential"
+        return "Government" if (pr.get("TAXSTAT") or "").strip().upper() == "N" else "Unknown"
+    u = USE1.get(c[0], "Unknown")
+    if u == "Government" and units > 0: return "Residential"      # non-taxable housing (for example public housing)
     return u
 
 
@@ -156,7 +162,7 @@ for code, parcels in sorted(by_city.items(), key=lambda kv: -len(kv[1])):
         n = pr.get("SITUS_ADDRESS")
         ad = " ".join(str(x).strip() for x in (n if n and str(n) != "0" else "", pr.get("SITUS_PRE_DIR"), pr.get("SITUS_STREET"), pr.get("SITUS_SUFFIX")) if x and str(x).strip())
         merged[key] = dict(id=pr["APN"], ad=ad.upper() if n and str(n) != "0" else "", use=use_of(pr), ud=str(pr.get("NUCLEUS_USE_CD") or ""),
-                           a=round(g.area), ex=units, yb=year(pr.get("YEAR_EFFECTIVE")), lv=int(num(pr.get("ASR_LAND"))), iv=int(num(pr.get("ASR_IMPR"))),
+                           a=round(g.area), ex=units, yb=None, lv=int(num(pr.get("ASR_LAND"))), iv=int(num(pr.get("ASR_IMPR"))),
                            t=s["tier"], stop=s["name"], line=s["mode"], di=round(d), h=h, dn=dens, fr=far,
                            s=round(homes_allowed(g.area, dens, far, A), 1), lon=round(c.x, 6), lat=round(c.y, 6),
                            geom=transform(to_ll, g).simplify(0.000008))
@@ -185,7 +191,7 @@ for code, parcels in sorted(by_city.items(), key=lambda kv: -len(kv[1])):
     json.dump([r["ad"] for r in rows], open(f"{od}/addr.json", "w"), separators=(",", ":"))
     with open(f"{od}/lots.csv", "w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["apn", "address", "land_use", "use_code", "lot_sq_ft", "homes_today", "year_effective", "land_value", "building_value",
+        w.writerow(["apn", "address", "land_use", "use_code", "lot_sq_ft", "homes_today", "year_built_unknown", "land_value", "building_value",
                     "tier", "station", "service", "feet_to_station", "sb79_height_ft", "sb79_homes_per_acre", "sb79_far", "sb79_homes", "counted"])
         for r in rows:
             w.writerow([r["id"], r["ad"], r["use"], r["ud"], r["a"], r["ex"], r["yb"] or "", r["lv"], r["iv"], r["t"], r["stop"], r["line"],
