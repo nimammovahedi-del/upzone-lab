@@ -253,7 +253,7 @@ button.dr{cursor:pointer}button.dr:hover{background:var(--blue-l)}.dr .nm{overfl
 .tries button{background:#E6E2F7;color:var(--ink)}.tries button:hover{background:#DAD4F3}.tries a{color:var(--blue-d)}
 .search .box{box-shadow:0 6px 20px rgba(40,30,90,.12)}
 .dark a:focus-visible,.dark button:focus-visible,.dark input:focus-visible,.dark .search .box:focus-within{outline-color:var(--blue)}
-.mark{background:linear-gradient(135deg,var(--blue) 0 50%,#C9C2EA 50% 100%)}
+.mark{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M4 18 16 12l16 6 12-6v24l-12 6-16-6-12 6Z' fill='%23A894FF'/%3E%3Cpath d='M16 12v24M32 18v24' stroke='%23F3F1FB' stroke-width='1.5'/%3E%3Crect x='18.5' y='3' width='11' height='23' fill='%235B3DF5'/%3E%3C/svg%3E") center/contain no-repeat;width:26px;height:26px;border-radius:0}
 .panel.dark2{background:#fff;color:var(--ink);border:1px solid var(--lav-line)}.dark2 .chap-k{color:var(--blue-d)}.dark2 .label{color:var(--lav-t)}
 .gap3>div{background:var(--lav)}.gap3 b.blue,.big.blue{color:var(--blue-d)}.gap3 small{color:var(--lav-t)}
 .tl2{color:var(--ink)}.tl2 li{border-color:var(--lav-line)}.tl2 li.on{border-color:var(--blue);color:var(--ink)}.tl2 .mono{color:var(--lav-t)}

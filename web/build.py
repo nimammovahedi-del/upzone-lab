@@ -225,7 +225,7 @@ for k, v in SEARCH.items():
 json.dump(dict(cities=[[c["slug"], c["name"], c["bounds"]] for c in CITIES], stations=STATIONS), open(f"{DST}/search/index.json", "w"), separators=(",", ":"))
 
 # static assets
-for fn in ("style.css", "app.js", "home.js", "search.js"):
+for fn in ("style.css", "app.js", "home.js", "search.js", "logo.svg"):
     shutil.copy(f"{HERE}/{fn}", f"{DST}/{fn}")
 shutil.copytree(f"{HERE}/vendor", f"{DST}/vendor", dirs_exist_ok=True)
 open(f"{DST}/_headers", "w").write("/tiles/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/tiles-sum/*\n  Cache-Control: public, max-age=86400\n  Content-Type: application/x-protobuf\n/data/*\n  Cache-Control: public, max-age=3600\n/search/*\n  Cache-Control: public, max-age=3600\n/vendor/*\n  Cache-Control: public, max-age=604800\n/*.js\n  Cache-Control: public, max-age=3600\n/*.css\n  Cache-Control: public, max-age=3600\n")
@@ -254,7 +254,7 @@ os.remove(LOTS_IN); os.remove(SUM_IN)
 CITIES.sort(key=lambda c: -c["extra"])
 TOT = dict(sb=sum(c["sb79_homes"] for c in CITIES), ex=sum(c["existing"] for c in CITIES), lots=sum(c["lots"] for c in CITIES),
            g=sum(c["extra"] for c in CITIES), n=len(CITIES), st=sum(c["stations"] for c in CITIES))
-FAV = "data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='5' fill='%23C3C9D0'/%3E%3Cpath d='M0 0h20L0 20z' fill='%235B3DF5'/%3E%3C/svg%3E"
+FAV = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M4 18 16 12l16 6 12-6v24l-12 6-16-6-12 6Z' fill='%23A894FF'/%3E%3Cpath d='M16 12v24M32 18v24' stroke='%23F3F1FB' stroke-width='1.5'/%3E%3Crect x='18.5' y='3' width='11' height='23' fill='%235B3DF5'/%3E%3C/svg%3E"
 def page(title, desc, body, nav_on="", light=False, depth=0, head="", footer=True):
     up = "../" * depth
     links = "".join(f'<a href="{up}{href}" class="keep{" on" if nav_on == key else ""}"{" aria-current=page" if nav_on == key else ""}>{label}</a>'
