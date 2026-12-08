@@ -352,7 +352,10 @@ SPLIT = [["In force", "Most Los Angeles County cities", "s0"], ["Phased in to ab
 for i, x in enumerate(SPLIT): x.append(sum(c["sb79_homes"] for c in CITIES if _grp(c) == i))
 SPLIT = [x for x in SPLIT if x[3]]
 open_share = SPLIT[0][3] / TOT["sb"] * 100 if SPLIT[0][0] == "In force" else 0
-stack = "".join(f'<i class="{k}" style="width:{v / TOT["sb"] * 100:.2f}%" title="{E(n)}"></i>' for n, w, k, v in SPLIT)
+_lab = lambda v: f"{v / TOT['sb'] * 100:.0f}%" if v / TOT["sb"] >= .08 else ""
+stack = "".join(f'<i class="{k}" style="width:{v / TOT["sb"] * 100:.2f}%" title="{E(n)}">{_lab(v)}</i>' for n, w, k, v in SPLIT)
+_pc = lambda v: f"{v / TOT['sb'] * 100:.0f}%" if v / TOT["sb"] >= .01 else "under 1%"
+stack_sum = ", ".join(f"{_pc(v)} {n[0].lower() + n[1:]} ({w})" for n, w, k, v in SPLIT)
 legend = "".join(f'<li><i class="{k}" aria-hidden="true"></i><span><b>{E(n)}</b> <small>· {E(w)}</small></span><span class="mono">{v / 1e6:.2f}M</span></li>' for n, w, k, v in SPLIT)
 REGS = []
 for k in COUNTIES:
@@ -370,25 +373,28 @@ def _rcard(nm, n, sb, st, cs):
     return f'<a class="rcard" href="{href}"><span><b>{E(nm)}</b><small>{cnt}room for {sb / 1e6:.2f}M homes</small><em>{E(st)}</em></span><span aria-hidden="true">→</span></a>'
 rcards = "".join(_rcard(*r) for r in REGS)
 x_times = TOT["sb"] / TOT["ex"]
-home = f"""<div class="hero3"><img class="hero-bg" src="img/hero-map.webp" alt="" width="900" height="584"><div class="wrap"><div class="hero3-in">
+home = f"""<div class="hero4"><div class="wrap"><div class="h4grid"><div>
 <span class="kick">California SB 79 · in force since July 1, 2026</span>
 <h1 class="h-hero">California now requires taller homes near transit.</h1>
 <p class="lead">SB 79 sets a minimum height and density for lots near busy stations. Densable works out what that means for every one of them, and how it compares with what stands there today.</p>
 {SEARCH_BOX("q-home", "Address, station or city")}
-<div class="rbtns">{"".join(f'<a class="btn-o" href="{_rhref(r[1], r[4])}">{E(r[0])}</a>' for r in REGS)}</div>
-</div></div></div>
+</div><div class="h4vis"><div class="ba" id="ba"><img src="img/street-3d.webp" alt="3D view of lots around Wilshire / La Cienega in Los Angeles, with SB 79's minimum heights in violet" width="1018" height="530"><div class="ba-old" aria-hidden="true"><img src="img/street-3d.webp" alt="" width="1018" height="530"></div>
+<div class="ba-line" aria-hidden="true"><span>⇆</span></div><span class="chip l">Today</span><span class="chip r">Under SB 79</span>
+<span class="pin" style="left:22%;top:30%">1</span><span class="pin" style="left:66%;top:38%">2</span><span class="pin" style="left:84%;top:70%">3</span>
+<label class="sr" for="ba-r">Compare today with SB 79</label><input type="range" id="ba-r" min="0" max="100" value="50"></div>
+<p class="h4cap"><b>Wilshire / La Cienega, Los Angeles.</b> Drag to compare. Grey is what stands today; each violet band is a storey SB 79 now allows. Parks and public land stay flat. <a href="cities/los-angeles/?at=-118.3766,34.0623&z=16&v=3sb">Open this street in 3D</a></p></div></div></div></div>
 
-<section class="st-law"><div class="wrap"><div class="step-k"><span>1 / 5</span>The law in 30 seconds</div><div class="law3">
+<section class="st-law"><div class="wrap"><div class="step-k"><span>1 / 4</span>The law in 30 seconds</div><div class="law3">
 <div class="lcard"><h2>Distance sets the height</h2><p>The closer a lot is to a station entrance, the taller and denser the city must let it be.</p>
-<svg viewBox="0 0 260 170" role="img" aria-label="Rings around a station: within 200 feet add 20 feet; within a quarter mile 65 to 75 feet; within half a mile 55 to 65 feet"><circle cx="90" cy="88" r="78" fill="#EFEBFF" stroke="#A894FF" stroke-dasharray="4 3"/><circle cx="90" cy="88" r="46" fill="#DCD3FF" stroke="#7A5CFA"/><circle cx="90" cy="88" r="16" fill="#A894FF" stroke="#5B3DF5"/><circle cx="90" cy="88" r="5" fill="#14112A"/><g font-family="Roboto Mono,monospace" font-size="10.5" fill="#14112A"><text x="176" y="30">½ mile</text><text x="176" y="44" fill="#55526A">55–65 ft</text><text x="176" y="78">¼ mile</text><text x="176" y="92" fill="#55526A">65–75 ft</text><text x="176" y="126">200 ft</text><text x="176" y="140" fill="#55526A">+20 ft</text></g><path d="M168 36H150M168 84H128M168 132H100" stroke="#A894FF"/></svg></div>
+<svg viewBox="0 0 260 170" role="img" aria-label="Rings around a station: within 200 feet add 20 feet; within a quarter mile 65 to 75 feet; within half a mile 55 to 65 feet"><circle cx="90" cy="88" r="78" fill="#EFEBFF" stroke="#A894FF" stroke-dasharray="4 3"/><circle cx="90" cy="88" r="46" fill="#DCD3FF" stroke="#7A5CFA"/><circle cx="90" cy="88" r="16" fill="#A894FF" stroke="#5B3DF5"/><circle cx="90" cy="88" r="5" fill="#14112A"/><g font-family="Roboto Mono,monospace" font-size="12" fill="#14112A"><text x="176" y="30">½ mile</text><text x="176" y="44" fill="#55526A">55–65 ft</text><text x="176" y="78">¼ mile</text><text x="176" y="92" fill="#55526A">65–75 ft</text><text x="176" y="126">200 ft</text><text x="176" y="140" fill="#55526A">+20 ft</text></g><path d="M168 36H150M168 84H128M168 132H100" stroke="#A894FF"/></svg></div>
 <div class="lcard"><h2>The line sets the tier</h2><p>Busier rail gets more than light rail or rapid bus. The state's stop maps list every qualifying stop.</p>
 <div class="tiers2"><div><b>Tier 1</b><small>Subway, BART, busy commuter rail</small><span>up to 75 ft</span></div><div><b>Tier 2</b><small>Light rail, Muni Metro, rapid bus</small><span>up to 65 ft</span></div></div>
 <p class="fine">The half-mile ring applies only in cities of 35,000 people or more.</p></div>
 <div class="lcard"><h2>A floor, not a forecast</h2><p>Cities must allow at least this much. Owners decide whether to build, and most lots will not change soon.</p>
-<svg viewBox="0 0 260 120" role="img" aria-label="A house today, the building the city must allow, and a taller dashed outline the city may allow"><path d="M10 104h240" stroke="#14112A" stroke-width="2"/><rect x="30" y="74" width="40" height="30" fill="#C9C5D6"/><path d="M26 76l24-18 24 18" fill="#C9C5D6"/><rect x="110" y="30" width="56" height="74" fill="#5B3DF5"/><rect x="190" y="12" width="44" height="92" fill="none" stroke="#5B3DF5" stroke-dasharray="4 3" stroke-width="1.5"/><g font-family="Roboto Mono,monospace" font-size="10" fill="#55526A"><text x="24" y="118">today</text><text x="104" y="118">must allow</text><text x="190" y="118">may allow</text></g></svg></div>
+<svg viewBox="0 0 260 120" role="img" aria-label="A house today, the building the city must allow, and a taller dashed outline the city may allow"><path d="M10 104h240" stroke="#14112A" stroke-width="2"/><rect x="30" y="74" width="40" height="30" fill="#C9C5D6"/><path d="M26 76l24-18 24 18" fill="#C9C5D6"/><rect x="110" y="30" width="56" height="74" fill="#5B3DF5"/><rect x="190" y="12" width="44" height="92" fill="none" stroke="#5B3DF5" stroke-dasharray="4 3" stroke-width="1.5"/><g font-family="Roboto Mono,monospace" font-size="12" fill="#55526A"><text x="24" y="118">today</text><text x="104" y="118">must allow</text><text x="190" y="118">may allow</text></g></svg></div>
 </div></div></section>
 
-<section class="chapter white" id="law"><div class="wrap"><div class="step-k"><span>2 / 5</span>Try it on one lot</div><h2 class="h2">A lot zoned for one house can now hold 21 homes.</h2><p class="lead sub">Take a 7,500 sq ft lot 600 feet from a subway entrance. Move it, resize it, or change the home size, and the numbers follow.</p>
+<section class="chapter white" id="law"><div class="wrap"><div class="step-k"><span>2 / 4</span>Try it on one lot</div><h2 class="h2">A lot zoned for one house can now hold 21 homes.</h2><p class="lead sub">Take a 7,500 sq ft lot 600 feet from a subway entrance. Move it, resize it, or change the home size, and the numbers follow.</p>
 <div class="grid2">
 <div class="panel" id="ringdemo"><h3 class="ph">1 · What the city must allow</h3><div class="ctrl-row"><div class="seg" role="group" aria-label="Station type"><button type="button" aria-pressed="true" data-tier="1">Subway or busy rail</button><button type="button" aria-pressed="false" data-tier="2">Light rail or rapid bus</button></div>
 <div class="seg" role="group" aria-label="City size"><button type="button" aria-pressed="true" data-big="1">35,000+ people</button><button type="button" aria-pressed="false" data-big="0">Smaller city</button></div></div>
@@ -403,7 +409,7 @@ home = f"""<div class="hero3"><img class="hero-bg" src="img/hero-map.webp" alt="
 <p class="say" id="c-say" aria-live="polite"></p><p class="src">Densable counts the smaller of the two limits. Projects need at least 5 homes, so smaller results count as zero.</p></div>
 </div></div></section>
 
-<section class="chapter band" id="total"><div class="wrap"><div class="step-k"><span>3 / 5</span>Add up every lot</div><div class="tot2"><div>
+<section class="chapter band" id="total"><div class="wrap"><div class="step-k"><span>3 / 4</span>Add up every lot</div><div class="tot2"><div>
 <h2 class="h2">{x_times:.1f} times the homes that stand there today.</h2>
 <p class="lead">Across {fmt(TOT['lots'])} lots near {TOT['st']} stations in {TOT['n']} cities, SB 79's minimums make room for about <b>{TOT['sb'] / 1e6:.2f} million</b> homes at 800 sq ft each. About {TOT['ex'] / 1e6:.2f} million stand there now.</p>
 <div class="cmp"><div><p><b>Homes on these lots today</b><span class="mono" data-count="{TOT['ex']}">{fmt(TOT['ex'])}</span></p><i class="g" style="width:{TOT['ex'] / TOT['sb'] * 100:.1f}%"></i></div>
@@ -411,19 +417,12 @@ home = f"""<div class="hero3"><img class="hero-bg" src="img/hero-map.webp" alt="
 <dl class="defs"><div><dt>Room for</dt><dd>Homes SB 79's minimums allow on every lot near a station, at 800 sq ft each.</dd></div><div><dt>Today</dt><dd>Homes on those same lots now, from the county assessor.</dd></div><div><dt>Extra homes</dt><dd>Room minus today, lot by lot, never below zero: about {fmt(TOT['g'])} in all.</dd></div></dl>
 </div></div></section>
 
-<section class="chapter white" id="status"><div class="wrap"><div class="step-k"><span>4 / 5</span>But not all of it is open yet</div>
+<section class="chapter white" id="status"><div class="wrap"><div class="step-k"><span>4 / 4</span>But not all of it is open yet</div>
 <h2 class="h2">Only {open_share:.0f}% of that room is in force today.</h2><p class="lead sub">Cities can delay SB 79 with local plans, and several have. Here is the room for homes by where each place stands, as of December 2026.</p>
-<div class="stack" role="img" aria-label="Room for homes by status: {', '.join(f'{n} {v / 1e6:.2f} million' for n, w, k, v in SPLIT)}">{stack}</div><ul class="slegend">{legend}</ul>
+<div class="stack" role="img" aria-label="Room for homes by status: {', '.join(f'{n} {v / 1e6:.2f} million' for n, w, k, v in SPLIT)}">{stack}</div><p class="stack-sum">{E(stack_sum)}.</p><ul class="slegend">{legend}</ul>
 <p class="fine"><a href="cities/los-angeles/">Los Angeles</a> · <a href="cities/san-francisco/">San Francisco</a> · <a href="cities/beverly-hills/">Beverly Hills</a> · each city page explains its status, with sources.</p></div></section>
 
-<section class="chapter band" id="street"><div class="wrap"><div class="step-k"><span>5 / 5</span>See it on a street</div><h2 class="h2">Grey is today. Violet is what the law allows.</h2>
-<div class="street"><div class="ba" id="ba"><img src="img/street-3d.webp" alt="3D view of lots around Wilshire / La Cienega in Los Angeles, with SB 79's minimum heights in violet" width="1018" height="530"><div class="ba-old" aria-hidden="true"><img src="img/street-3d.webp" alt="" width="1018" height="530"></div>
-<div class="ba-line" aria-hidden="true"><span>⇆</span></div><span class="chip l">Today</span><span class="chip r">Under SB 79</span>
-<span class="pin" style="left:22%;top:30%">1</span><span class="pin" style="left:66%;top:38%">2</span><span class="pin" style="left:84%;top:70%">3</span>
-<label class="sr" for="ba-r">Compare today with SB 79</label><input type="range" id="ba-r" min="0" max="100" value="50"></div>
-<div class="notes"><ol><li><b>Grey blocks</b> are buildings and homes there today.</li><li><b>Each violet band is a storey</b> the law now allows. Darker violet means more extra homes on that lot.</li><li><b>Parks and public land</b> stay flat: they are not counted.</li></ol>
-<p class="fine">Within ¼ mile of the Wilshire / La Cienega subway entrance, these 1,740 lots hold 7,042 homes today and have room for 35,582.</p>
-<a class="btn blue" href="cities/los-angeles/?at=-118.3766,34.0623&z=16&v=3sb">Open this street in 3D</a></div></div></div></section>
+
 
 <section class="chapter white" id="use"><div class="wrap"><span class="chap-k">Find your place</span><h2 class="h2">Search an address, or start with a region.</h2>
 <div class="rcards">{rcards}</div>

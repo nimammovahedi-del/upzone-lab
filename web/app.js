@@ -115,6 +115,12 @@ const map = new MLMap({
   container: 'map', style: 'https://tiles.openfreemap.org/styles/positron', bounds: [[w, s], [e, n]], fitBoundsOptions: { padding: 30 },
   hash: 'm', maxZoom: 18.5, minZoom: 8, attributionControl: { compact: true }, cooperativeGestures: coarse, canvasContextAttributes: { preserveDrawingBuffer: true }, dragRotate: true, maxPitch: 70,
 });
+// loading note: shown while lot tiles load, hidden once the map is idle
+const ld = document.createElement('div'); ld.className = 'maploading'; ld.setAttribute('role', 'status'); ld.textContent = 'Loading lots…';
+document.getElementById('map').appendChild(ld);
+ld.hidden = true; let ldT, ldW; const ldShow = () => { if (!ld.hidden || ldW) return; ldW = setTimeout(() => { ldW = null; ld.hidden = false; ld.textContent = 'Loading lots…'; ldT = setTimeout(() => { ld.textContent = 'Still loading. A slow connection can take a while.'; }, 12000); }, 400); };
+map.on('dataloading', e => { if (e.sourceId === 'lots' || e.sourceId === 'sum') ldShow(); });
+map.on('idle', () => { ld.hidden = true; clearTimeout(ldT); clearTimeout(ldW); ldW = null; });
 map.scrollZoom.setWheelZoomRate(1 / 220); map.scrollZoom.setZoomRate(1 / 80);
 map.addControl(new NavigationControl({ visualizePitch: true }), 'top-right'); map.addControl(new ScaleControl({ unit: 'imperial' }), 'bottom-right');
 const FALLBACK = { version: 8, sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#F2F3F6' } }] };

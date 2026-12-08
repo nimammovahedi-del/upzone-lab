@@ -34,20 +34,20 @@ function drawRings() {
     <circle cx="${cx}" cy="${cy}" r="${q}" fill="#E3EAFF" stroke="#3259E8" stroke-dasharray="5 4" />
     <circle cx="${cx}" cy="${cy}" r="${200 * k + 2}" fill="#C6D5FF" />
     <circle cx="${cx}" cy="${cy}" r="7" fill="#fff" stroke="#3259E8" stroke-width="3" />
-    <text x="${cx}" y="${cy - q - 6}" text-anchor="middle" font-size="11" fill="#454859" font-family="Roboto Mono, monospace">¼ mile</text>
-    ${R.big ? `<text x="${cx}" y="${cy - h - 6}" text-anchor="middle" font-size="11" fill="#454859" font-family="Roboto Mono, monospace">½ mile</text>` : ''}
+    <text x="${cx}" y="${cy - q - 6}" text-anchor="middle" font-size="12" fill="#454859" font-family="Roboto Mono, monospace">¼ mile</text>
+    ${R.big ? `<text x="${cx}" y="${cy - h - 6}" text-anchor="middle" font-size="12" fill="#454859" font-family="Roboto Mono, monospace">½ mile</text>` : ''}
     <rect x="${x - 7}" y="${cy - 7}" width="14" height="14" rx="2" fill="${s ? '#3259E8' : '#A2ABB8'}" stroke="#12131A" stroke-width="1.5" />
     <line x1="${cx}" y1="${cy + 16}" x2="${x}" y2="${cy + 16}" stroke="#12131A" stroke-width="1" />
-    <text x="${(cx + x) / 2}" y="${cy + 30}" text-anchor="middle" font-size="11" fill="#12131A" font-family="Roboto Mono, monospace">${fmt(R.dist)} ft</text>`;
+    <text x="${(cx + x) / 2}" y="${cy + 30}" text-anchor="middle" font-size="12" fill="#12131A" font-family="Roboto Mono, monospace">${fmt(R.dist)} ft</text>`;
   // building vs a two-storey house, scale 0-100 ft
   const base = 215, px = 1.9, H = s ? s[0] : 0;
   const floors = s ? Math.floor(H / 10.5) : 0;
   let win = ''; for (let f = 0; f < floors; f++) win += `<rect x="92" y="${base - (f + 1) * 10.5 * px + 4}" width="76" height="${10.5 * px - 8}" fill="#fff" opacity=".35" />`;
   bld.innerHTML = `<line x1="0" y1="${base}" x2="200" y2="${base}" stroke="#12131A" />
-    ${[25, 50, 75, 100].map(v => `<line x1="0" y1="${base - v * px}" x2="200" y2="${base - v * px}" stroke="#E2E5EB" /><text x="0" y="${base - v * px - 3}" font-size="10" fill="#585B6E" font-family="Roboto Mono, monospace">${v} ft</text>`).join('')}
+    ${[25, 50, 75, 100].map(v => `<line x1="0" y1="${base - v * px}" x2="200" y2="${base - v * px}" stroke="#E2E5EB" /><text x="0" y="${base - v * px - 3}" font-size="12" fill="#585B6E" font-family="Roboto Mono, monospace">${v} ft</text>`).join('')}
     <rect x="22" y="${base - 25 * px}" width="50" height="${25 * px}" fill="#C3C9D0" /><polygon points="18,${base - 25 * px} 47,${base - 34 * px} 76,${base - 25 * px}" fill="#A2ABB8" />
     ${s ? `<rect x="88" y="${base - H * px}" width="84" height="${H * px}" fill="#3259E8" style="transition:all .3s" />${win}` : `<text x="130" y="${base - 20}" text-anchor="middle" font-size="12" fill="#585B6E">no SB 79</text>`}
-    <text x="47" y="${base + 0}" dy="-4" text-anchor="middle" font-size="10" fill="#12131A">house</text>`;
+    <text x="47" y="${base + 0}" dy="-4" text-anchor="middle" font-size="12" fill="#12131A">house</text>`;
   $('#o-dist').textContent = fmt(R.dist) + ' ft';
   $('#o-h').textContent = s ? s[0] + ' ft' : '—'; $('#o-d').textContent = s ? s[1] : '—'; $('#o-f').textContent = s ? s[2] : '—';
   const where = R.dist <= 200 ? 'right next to the entrance, so it gets the 200-foot bonus' : R.dist <= 1320 ? 'inside the quarter-mile ring' : R.dist <= 2640 ? (R.big ? 'inside the half-mile ring' : 'beyond the quarter mile, and smaller cities only get the quarter-mile ring') : 'beyond half a mile';

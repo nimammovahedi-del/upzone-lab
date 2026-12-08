@@ -8,7 +8,7 @@ const PAGES = [['/', 'home', 1440], ['/cities/', 'cities', 1440], ['/cities/los-
   fs.mkdirSync('shots', { recursive: true });
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }); const report = [];
   for (const [path, name, w] of PAGES) {
-    const p = await b.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: 1 }); const errs = [];
+    const phone = w < 600; const p = await b.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: 1, hasTouch: phone, isMobile: phone }); const errs = [];
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text().slice(0, 200)); });
     const t0 = Date.now(); await p.goto(SITE + path, { waitUntil: 'networkidle', timeout: 90000 }).catch(e => errs.push('goto ' + e.message));
     const ready = Date.now() - t0;
@@ -19,7 +19,16 @@ const PAGES = [['/', 'home', 1440], ['/cities/', 'cities', 1440], ['/cities/los-
     await p.addScriptTag({ content: axe });
     const v = await p.evaluate(async () => (await axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'] })).violations.map(x => `${x.impact} ${x.id} (${x.nodes.length}) ${x.nodes.slice(0, 2).map(n => n.target.join(' ')).join(' ; ')}`));
     const tot = await p.$eval('#tot', e => e.textContent).catch(() => '');
-    report.push({ path, name, ready_ms: ready, errors: errs, axe: v, totals: tot });
+    // design checks (from the Dec 2026 design review): no sideways scroll, text >= 12px, 44px tap targets on phones
+    const design = await p.evaluate(phone => {
+      const vis = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && !e.closest('.sr,.maplibregl-ctrl-attrib,[hidden]'); };
+      const lab = e => (e.tagName + (e.id ? '#' + e.id : '') + ' ' + (e.textContent || e.getAttribute('aria-label') || '').trim().slice(0, 24)).trim();
+      const overflow = document.documentElement.scrollWidth - innerWidth;
+      const small = [...document.querySelectorAll('body *')].filter(e => vis(e) && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 12).map(lab);
+      const taps = phone ? [...document.querySelectorAll('a,button,input,select,summary,[role=button]')].filter(e => vis(e) && !e.closest('p,li.dl,td,.fnote,.crumbs')).filter(e => { const r = e.getBoundingClientRect(); return r.height < 44 || r.width < 44; }).map(lab) : [];
+      return { overflow_px: Math.max(0, overflow), small_text: small.length, small_text_eg: [...new Set(small)].slice(0, 6), small_taps: taps.length, small_taps_eg: taps.slice(0, 6) };
+    }, phone);
+    report.push({ path, name, ready_ms: ready, errors: errs, axe: v, totals: tot, design });
   }
   fs.writeFileSync('shots/report.json', JSON.stringify(report, null, 1)); console.log(JSON.stringify(report, null, 1)); await b.close();
 })();
