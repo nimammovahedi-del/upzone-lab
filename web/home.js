@@ -1,4 +1,4 @@
-// Densable landing page: search, the ring explainer, the lot calculator, the city ranking.
+// Densable landing page: search, the ring explainer, the lot calculator, the before/after street.
 import { initSearch } from './search.js';
 const $ = s => document.querySelector(s);
 const fmt = n => Math.round(n).toLocaleString('en-US');
@@ -88,9 +88,15 @@ function rank() {
     + (clip ? `<p class="src" style="margin:8px 0 0">${list[0].name}'s bar is cut short so the others stay readable.</p>` : '');
   $('#rankmore').hidden = list.length <= 8; $('#rankmore').textContent = all ? 'Show fewer' : `Show all ${list.length} cities`;
 }
-seg('#rankby button', b => { rk = b.dataset.k; rank(); });
-$('#rankmore').addEventListener('click', e => { all = !all; e.target.setAttribute('aria-expanded', all); rank(); });
-rank();
+if ($('#rank')) {
+  seg('#rankby button', b => { rk = b.dataset.k; rank(); });
+  $('#rankmore').addEventListener('click', e => { all = !all; e.target.setAttribute('aria-expanded', all); rank(); });
+  rank();
+}
+
+// ---------- 5 · before / after street ----------
+const ba = $('#ba');
+if (ba) $('#ba-r').addEventListener('input', e => ba.style.setProperty('--x', e.target.value + '%'));
 
 // ---------- copy buttons ----------
 document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
