@@ -3,7 +3,7 @@ const { chromium } = require('playwright'); const fs = require('fs');
 const axe = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const SITE = process.env.SITE || 'https://densable.pages.dev';
 const PAGES = [['/', 'home', 1440], ['/cities/', 'cities', 1440], ['/cities/los-angeles/?lot=2242001024', 'la-lot', 1440], ['/map/', 'map', 1440], ['/cities/los-angeles/?at=-118.37620,34.06280&z=16&v=3both', 'la-3d', 1440],
-  ['/cities/beverly-hills/', 'bh', 1440], ['/cities/long-beach/', 'lb-phone', 390], ['/', 'home-phone', 390], ['/method/', 'method', 1440]];
+  ['/cities/beverly-hills/', 'bh', 1440], ['/cities/long-beach/', 'lb-phone', 390], ['/', 'home-phone', 390], ['/method/', 'method', 1440], ['/cities/san-francisco/', 'sf', 1440], ['/cities/san-francisco/?at=-122.41940,37.77490&z=16&v=3both', 'sf-3d', 1440]];
 (async () => {
   fs.mkdirSync('shots', { recursive: true });
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }); const report = [];
