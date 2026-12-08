@@ -1,0 +1,31 @@
+name: SB 79 San Diego County run
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["pipeline/sd.py", ".github/workflows/sd.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "7 11 * * 1"
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: sd, cancel-in-progress: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install shapely pyproj
+      - run: python pipeline/sd.py
+      - name: Publish outputs to the runs-sd branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          du -sh out/sd; cp -r out/sd /tmp/sd
+          git checkout --orphan sd-tmp && git rm -rfq . && git clean -fdxq && cp -r /tmp/sd/* . && git add -A
+          git commit -qm "San Diego run ${GITHUB_SHA::7}" && git push -f origin sd-tmp:runs-sd
+      - name: Rebuild and deploy the site with the new numbers
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run beverly-hills.yml --ref "${GITHUB_REF_NAME}"
