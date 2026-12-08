@@ -1,0 +1,743 @@
+{
+ "slug": "san-diego",
+ "name": "San Diego",
+ "county": "San Diego",
+ "population": 1386932,
+ "half_mile": true,
+ "totals": {
+  "lots": 33204,
+  "acres": 11569.4,
+  "sb79_homes": 1064781,
+  "existing": 185860
+ },
+ "excluded": {
+  "lots": 1456,
+  "acres": 7433.7,
+  "sb79_homes": 767730,
+  "existing": 6078
+ },
+ "by_station": [
+  {
+   "station": "Middletown Station",
+   "lots": 981,
+   "acres": 511.2,
+   "sb79_homes": 48840,
+   "existing": 2082,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Fashion Valley Station",
+   "lots": 278,
+   "acres": 433.7,
+   "sb79_homes": 41900,
+   "existing": 5380,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Pacific Fleet Station",
+   "lots": 71,
+   "acres": 274.4,
+   "sb79_homes": 36766,
+   "existing": 47,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Encanto/62nd St Station",
+   "lots": 1455,
+   "acres": 386.4,
+   "sb79_homes": 33442,
+   "existing": 2568,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Beyer Blvd Station",
+   "lots": 824,
+   "acres": 380.6,
+   "sb79_homes": 32538,
+   "existing": 3743,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Nobel Drive Station",
+   "lots": 163,
+   "acres": 338.3,
+   "sb79_homes": 30769,
+   "existing": 7602,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Iris Avenue Station",
+   "lots": 1043,
+   "acres": 355.5,
+   "sb79_homes": 30544,
+   "existing": 2815,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "San Ysidro Station",
+   "lots": 85,
+   "acres": 334.5,
+   "sb79_homes": 29302,
+   "existing": 177,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Palm Avenue Station",
+   "lots": 541,
+   "acres": 330.1,
+   "sb79_homes": 29221,
+   "existing": 1791,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Union Grantville Station",
+   "lots": 462,
+   "acres": 322.3,
+   "sb79_homes": 28262,
+   "existing": 2173,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "UCSD Health East Station",
+   "lots": 1131,
+   "acres": 329.5,
+   "sb79_homes": 28187,
+   "existing": 2470,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "UTC Station",
+   "lots": 154,
+   "acres": 276.1,
+   "sb79_homes": 26758,
+   "existing": 6507,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Mission Valley Center Station",
+   "lots": 68,
+   "acres": 269.2,
+   "sb79_homes": 25808,
+   "existing": 3676,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Balboa Avenue Station",
+   "lots": 859,
+   "acres": 299.8,
+   "sb79_homes": 25143,
+   "existing": 3978,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Euclid Ave Station",
+   "lots": 948,
+   "acres": 274.8,
+   "sb79_homes": 23853,
+   "existing": 2822,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "UCSD Central Campus Station",
+   "lots": 1,
+   "acres": 169.4,
+   "sb79_homes": 23719,
+   "existing": 22,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Fenton Parkway Station",
+   "lots": 65,
+   "acres": 262.9,
+   "sb79_homes": 23630,
+   "existing": 2894,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Gilman Dr & Mandeville Ln",
+   "lots": 115,
+   "acres": 185.7,
+   "sb79_homes": 23204,
+   "existing": 156,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "32nd/Commercial St Station",
+   "lots": 1784,
+   "acres": 264.6,
+   "sb79_homes": 22558,
+   "existing": 3148,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "25th & Commercial St Station",
+   "lots": 1968,
+   "acres": 253.1,
+   "sb79_homes": 21822,
+   "existing": 4224,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Clairemont Drive Station",
+   "lots": 997,
+   "acres": 257.3,
+   "sb79_homes": 21451,
+   "existing": 1458,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Hazard Center Station",
+   "lots": 180,
+   "acres": 224.7,
+   "sb79_homes": 20699,
+   "existing": 3151,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Rio Vista Station",
+   "lots": 75,
+   "acres": 224.4,
+   "sb79_homes": 20324,
+   "existing": 2530,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "El Cajon Bl & 43rd St",
+   "lots": 1426,
+   "acres": 226.3,
+   "sb79_homes": 19644,
+   "existing": 4927,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Barrio Logan Station",
+   "lots": 337,
+   "acres": 200.8,
+   "sb79_homes": 19352,
+   "existing": 837,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "47th Street Station",
+   "lots": 783,
+   "acres": 202.6,
+   "sb79_homes": 17960,
+   "existing": 1552,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Old Town Station",
+   "lots": 404,
+   "acres": 209.0,
+   "sb79_homes": 17377,
+   "existing": 1658,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Executive Drive Station",
+   "lots": 69,
+   "acres": 190.3,
+   "sb79_homes": 17126,
+   "existing": 2323,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "SDSU Station",
+   "lots": 813,
+   "acres": 181.0,
+   "sb79_homes": 14900,
+   "existing": 2615,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Harborside Station",
+   "lots": 544,
+   "acres": 162.0,
+   "sb79_homes": 14732,
+   "existing": 881,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Mission San Diego Station",
+   "lots": 110,
+   "acres": 165.8,
+   "sb79_homes": 14641,
+   "existing": 2721,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Park Bl & Howard Av",
+   "lots": 1107,
+   "acres": 168.1,
+   "sb79_homes": 14349,
+   "existing": 4562,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Park Bl & University Av",
+   "lots": 876,
+   "acres": 157.8,
+   "sb79_homes": 13753,
+   "existing": 4993,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Convention Center Station",
+   "lots": 62,
+   "acres": 102.1,
+   "sb79_homes": 13600,
+   "existing": 8155,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "12th & Imperial Station (Bayside)",
+   "lots": 13,
+   "acres": 135.6,
+   "sb79_homes": 13544,
+   "existing": 38,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "University Av & Louisiana St",
+   "lots": 1037,
+   "acres": 145.0,
+   "sb79_homes": 13233,
+   "existing": 3516,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Tecolote Road Station",
+   "lots": 577,
+   "acres": 146.9,
+   "sb79_homes": 13058,
+   "existing": 2124,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Morena/Linda Vista Station",
+   "lots": 256,
+   "acres": 150.7,
+   "sb79_homes": 13006,
+   "existing": 2035,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Washington Street Station",
+   "lots": 794,
+   "acres": 153.5,
+   "sb79_homes": 12995,
+   "existing": 1870,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "University Av & Herman Av",
+   "lots": 1114,
+   "acres": 146.6,
+   "sb79_homes": 12153,
+   "existing": 3250,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "El Cajon Bl & 30th St",
+   "lots": 840,
+   "acres": 122.6,
+   "sb79_homes": 10820,
+   "existing": 3739,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "UCSD Health La Jolla Station",
+   "lots": 70,
+   "acres": 121.2,
+   "sb79_homes": 10500,
+   "existing": 180,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "University Av & 30th St",
+   "lots": 826,
+   "acres": 109.4,
+   "sb79_homes": 9884,
+   "existing": 2379,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Stadium Station",
+   "lots": 61,
+   "acres": 114.1,
+   "sb79_homes": 9467,
+   "existing": 135,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "University Av & I-15 Transit Plaza",
+   "lots": 725,
+   "acres": 99.3,
+   "sb79_homes": 8503,
+   "existing": 2621,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "El Cajon Bl & Texas St",
+   "lots": 697,
+   "acres": 91.6,
+   "sb79_homes": 8118,
+   "existing": 3076,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "I-15 Centerline Sta & El Cajon Bl",
+   "lots": 740,
+   "acres": 91.0,
+   "sb79_homes": 7801,
+   "existing": 2209,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "70th Street Station",
+   "lots": 431,
+   "acres": 90.0,
+   "sb79_homes": 7715,
+   "existing": 981,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "County Center/Little Italy Station",
+   "lots": 385,
+   "acres": 83.8,
+   "sb79_homes": 7514,
+   "existing": 6982,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "I-15 Centerline Sta & University Av",
+   "lots": 692,
+   "acres": 86.3,
+   "sb79_homes": 7150,
+   "existing": 1810,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Park & Market Station",
+   "lots": 346,
+   "acres": 71.5,
+   "sb79_homes": 6777,
+   "existing": 8376,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "El Cajon Bl & I-15 Transit Plaza",
+   "lots": 582,
+   "acres": 70.2,
+   "sb79_homes": 5970,
+   "existing": 1683,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Massachusetts Ave Station",
+   "lots": 330,
+   "acres": 70.9,
+   "sb79_homes": 5746,
+   "existing": 331,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Santa Fe Depot",
+   "lots": 22,
+   "acres": 51.2,
+   "sb79_homes": 5238,
+   "existing": 1861,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Park Bl & Naval Hospital",
+   "lots": 1,
+   "acres": 35.9,
+   "sb79_homes": 5032,
+   "existing": 1,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Seaport Village Station",
+   "lots": 25,
+   "acres": 41.2,
+   "sb79_homes": 4194,
+   "existing": 2440,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "El Cajon Bl & Utah St",
+   "lots": 342,
+   "acres": 44.7,
+   "sb79_homes": 4184,
+   "existing": 1547,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Fifth Avenue Station",
+   "lots": 176,
+   "acres": 43.2,
+   "sb79_homes": 4140,
+   "existing": 4097,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "El Cajon Bl & Oregon St",
+   "lots": 282,
+   "acres": 39.6,
+   "sb79_homes": 3594,
+   "existing": 1374,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "4th Av & E St",
+   "lots": 103,
+   "acres": 29.2,
+   "sb79_homes": 3342,
+   "existing": 5075,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "City College Station",
+   "lots": 142,
+   "acres": 34.7,
+   "sb79_homes": 3151,
+   "existing": 2798,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "University Av & Iowa St",
+   "lots": 191,
+   "acres": 29.0,
+   "sb79_homes": 2954,
+   "existing": 1243,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Palomar Street Station",
+   "lots": 4,
+   "acres": 32.4,
+   "sb79_homes": 2592,
+   "existing": 2,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "12th & Imperial Station",
+   "lots": 102,
+   "acres": 27.6,
+   "sb79_homes": 2560,
+   "existing": 2681,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "11th Av & C St",
+   "lots": 77,
+   "acres": 18.7,
+   "sb79_homes": 1816,
+   "existing": 3201,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Civic Center Station",
+   "lots": 84,
+   "acres": 18.2,
+   "sb79_homes": 1810,
+   "existing": 1631,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Courthouse Station",
+   "lots": 57,
+   "acres": 14.8,
+   "sb79_homes": 1593,
+   "existing": 3297,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Gaslamp Quarter Station",
+   "lots": 53,
+   "acres": 14.9,
+   "sb79_homes": 1559,
+   "existing": 2979,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "America Plaza Station",
+   "lots": 16,
+   "acres": 13.4,
+   "sb79_homes": 1480,
+   "existing": 516,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "El Cajon Bl & Arizona St",
+   "lots": 96,
+   "acres": 13.9,
+   "sb79_homes": 1473,
+   "existing": 593,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "VA Medical Center Station",
+   "lots": 8,
+   "acres": 15.4,
+   "sb79_homes": 1282,
+   "existing": 489,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Park Bl & Zoo Pl",
+   "lots": 72,
+   "acres": 11.3,
+   "sb79_homes": 880,
+   "existing": 361,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "Broadway & 3rd Av",
+   "lots": 10,
+   "acres": 7.4,
+   "sb79_homes": 844,
+   "existing": 726,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "11th Av & Broadway",
+   "lots": 29,
+   "acres": 5.5,
+   "sb79_homes": 567,
+   "existing": 837,
+   "tier": 2,
+   "line": "Bus Service"
+  },
+  {
+   "station": "4th Av & Broadway",
+   "lots": 17,
+   "acres": 3.0,
+   "sb79_homes": 369,
+   "existing": 138,
+   "tier": 2,
+   "line": "Bus Service"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 28327,
+   "acres": 6537.2,
+   "sb79_homes": 561332,
+   "existing": 140149
+  },
+  {
+   "use": "Commercial",
+   "lots": 3811,
+   "acres": 3462.7,
+   "sb79_homes": 353972,
+   "existing": 41425
+  },
+  {
+   "use": "Industrial",
+   "lots": 1025,
+   "acres": 1222.3,
+   "sb79_homes": 118939,
+   "existing": 3972
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 12,
+   "acres": 234.2,
+   "sb79_homes": 20743,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 27,
+   "acres": 71.3,
+   "sb79_homes": 6448,
+   "existing": 312
+  },
+  {
+   "use": "Irrigated Farm",
+   "lots": 2,
+   "acres": 41.8,
+   "sb79_homes": 3347,
+   "existing": 2
+  }
+ ],
+ "tiers": {
+  "T2": 33204
+ }
+}

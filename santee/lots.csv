@@ -1,0 +1,455 @@
+apn,address,land_use,use_code,lot_sq_ft,homes_today,year_built_unknown,land_value,building_value,tier,station,service,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+7602391600,,Residential,000,2603388,1,,0,0,2,Santee Town Center Station,Light Rail,1215,65,100,3.0,5976.6,yes
+3810511400,10129 RIVERWALK DR,Government,000,2362630,3,,3089566,7410466,2,Santee Town Center Station,Light Rail,2221,55,80,2.5,4339.1,no (public or institutional)
+7602398600,,Commercial,311,1916063,1,,7051,7051,2,Santee Town Center Station,Light Rail,1714,55,80,2.5,3518.9,yes
+3810404200,,Government,000,1736119,0,,0,0,2,Santee Town Center Station,Light Rail,1587,55,80,2.5,3188.5,no (public or institutional)
+3810508200,,Commercial,200,1334057,0,,13653951,0,2,Santee Town Center Station,Light Rail,829,65,100,3.0,3062.6,yes
+3810511800,,Residential,100,913193,0,,21865085,0,2,Santee Town Center Station,Light Rail,2338,55,80,2.5,1677.1,yes
+3810520100,9846 MISSION GORGE RD,Commercial,213,457400,1,,8871236,10459067,2,Santee Town Center Station,Light Rail,60,85,140,4.0,1470.1,yes
+3810411900,101 TOWN CENTER PKWY,Commercial,210,609431,1,,9066146,8285100,2,Santee Town Center Station,Light Rail,1465,55,80,2.5,1119.2,yes
+3810520500,9910 MISSION GORGE RD,Commercial,240,470142,1,,7520708,19339090,2,Santee Town Center Station,Light Rail,385,65,100,3.0,1079.3,yes
+7738404408,10000 BUENA VISTA AVE,Unknown,069,584177,24,,980699,2347958,2,Santee Town Center Station,Light Rail,1725,55,80,2.5,1072.9,yes
+3810506400,,Commercial,200,441153,0,,6565249,0,2,Santee Town Center Station,Light Rail,730,65,100,3.0,1012.7,yes
+3810520300,9896 MISSION GORGE RD,Commercial,240,294768,1,,5505294,14414518,2,Santee Town Center Station,Light Rail,0,85,140,4.0,947.4,yes
+3810411400,255 TOWN CENTER PKWY,Commercial,210,381149,0,,8287561,4545413,2,Santee Town Center Station,Light Rail,877,65,100,3.0,875.0,yes
+7602393800,101 RIVERVIEW PKWY,Commercial,211,358693,1,,5001516,17755404,2,Santee Town Center Station,Light Rail,752,65,100,3.0,823.4,yes
+3810507500,310 TOWN CENTER PKWY,Residential,160,297012,172,,20124558,46555211,2,Santee Town Center Station,Light Rail,740,65,100,3.0,681.8,yes
+3810506600,,Government,000,293407,0,,0,0,2,Santee Town Center Station,Light Rail,467,65,100,3.0,673.6,no (public or institutional)
+3810403700,170 TOWN CENTER PKWY,Commercial,210,350261,1,,6043729,10119519,2,Santee Town Center Station,Light Rail,2409,55,80,2.5,643.3,yes
+3811608000,,Government,000,327901,0,,0,0,2,Santee Town Center Station,Light Rail,2638,55,80,2.5,602.2,no (public or institutional)
+3810508415,313 CANOE CT,Residential,171,256172,128,,50186520,38991966,2,Santee Town Center Station,Light Rail,974,65,100,3.0,588.1,yes
+3840810100,10233 MISSION GORGE RD,Residential,160,303075,154,,593852,2375505,2,Santee Town Center Station,Light Rail,2054,55,80,2.5,556.6,yes
+3810412300,170 TOWN CENTER PKWY,Commercial,200,291710,0,,4983864,0,2,Santee Town Center Station,Light Rail,1960,55,80,2.5,535.7,yes
+3810520200,9850 MISSION GORGE RD,Commercial,240,166404,1,,2954074,7492450,2,Santee Town Center Station,Light Rail,5,85,140,4.0,534.8,yes
+3816811305,305 WHISPERING WILLOW DR,Residential,171,268537,90,,15058784,25048272,2,Santee Town Center Station,Light Rail,2603,55,80,2.5,493.2,yes
+3815302800,,Residential,190,208576,0,,1817160,389387,2,Santee Town Center Station,Light Rail,1036,65,100,3.0,478.8,yes
+3840917900,10335 MISSION GORGE RD,Commercial,381,253036,1,,5068194,10560000,2,Santee Town Center Station,Light Rail,2627,55,80,2.5,464.7,yes
+3810521100,9820 MISSION GORGE RD,Commercial,240,143396,1,,2548644,5067497,2,Santee Town Center Station,Light Rail,136,85,140,4.0,460.9,yes
+3816822100,9420 CUYAMACA ST,Commercial,370,242212,1,,6251899,7502280,2,Santee Town Center Station,Light Rail,2431,55,80,2.5,444.8,yes
+3843503900,8810 CUYAMACA ST,Industrial,430,240214,0,,2112650,3170058,2,Santee Town Center Station,Light Rail,2034,55,80,2.5,441.2,yes
+3841614800,8701 CUMAYACA ST,Commercial,280,236015,1,,14130131,23801409,2,Gillespie Field Station,Light Rail,2319,55,80,2.5,433.5,yes
+3810403600,,Commercial,200,228991,0,,10200000,0,2,Santee Town Center Station,Light Rail,2626,55,80,2.5,420.6,yes
+3843303300,9643 MISSION GORGE RD,Commercial,370,222861,1,,11032985,7355320,2,Santee Town Center Station,Light Rail,1975,55,80,2.5,409.3,yes
+7738437261,10250 PROSPECT AVE,Residential,091,219217,93,,1843291,1577725,2,Gillespie Field Station,Light Rail,2557,55,80,2.5,402.6,yes
+3816811735,234 BROOKVIEW CT,Residential,172,215029,55,,10764283,17671089,2,Santee Town Center Station,Light Rail,2228,55,80,2.5,394.9,yes
+3841620400,9953 BUENA VISTA AVE,Residential,110,213924,1,,71129,3731,2,Gillespie Field Station,Light Rail,2303,55,80,2.5,392.9,yes
+3816811943,157 RIVER ROCK CT,Residential,115,213418,53,,11074315,15929589,2,Santee Town Center Station,Light Rail,2542,55,80,2.5,392.0,yes
+3810506704,280 RIVERVIEW PKWY,Commercial,300,169615,12,,3022864,11432618,2,Santee Town Center Station,Light Rail,750,65,100,3.0,389.4,yes
+3810508300,,Government,000,159183,0,,0,0,2,Santee Town Center Station,Light Rail,1255,65,100,3.0,365.4,no (public or institutional)
+3840807500,10122 BUENA VISTA AVE,Residential,162,198389,133,,2625159,12768514,2,Santee Town Center Station,Light Rail,2121,55,80,2.5,364.4,yes
+3841801400,8520 ROLAND ACRES DR,Industrial,412,181991,1,,8160000,2244000,2,Gillespie Field Station,Light Rail,2369,55,80,2.5,334.2,yes
+3840430842,8849 TAMBERLY LN,Residential,171,141110,56,,6892122,10977841,2,Santee Town Center Station,Light Rail,1512,55,80,2.5,259.2,yes
+3840806700,10115 MISSION GORGE RD,Industrial,430,137348,1,,4002416,5521228,2,Santee Town Center Station,Light Rail,1550,55,80,2.5,252.2,yes
+3841624207,9920 PROSPECT AVE,Industrial,470,135337,26,,4217850,7914782,2,Gillespie Field Station,Light Rail,1657,55,80,2.5,248.6,yes
+3840430502,9971 MISSION GORGE RD,Institutional,710,105468,2,,1456396,4159020,2,Santee Town Center Station,Light Rail,1140,65,100,3.0,242.1,no (public or institutional)
+3810505700,,Government,000,131117,0,,0,0,2,Santee Town Center Station,Light Rail,1462,55,80,2.5,240.8,no (public or institutional)
+3843403600,9713 MISSION GORGE RD,Commercial,240,129003,1,,812507,1469663,2,Santee Town Center Station,Light Rail,1631,55,80,2.5,236.9,yes
+3843115000,8616 CUYAMACA ST,Industrial,430,127943,1,,3551391,4040871,2,Gillespie Field Station,Light Rail,1859,55,80,2.5,235.0,yes
+3810411500,235 TOWN CENTER PKWY,Commercial,210,101263,1,,2643000,4357000,2,Santee Town Center Station,Light Rail,1294,65,100,3.0,232.5,yes
+3841805600,10027 PROSPECT AVE,Industrial,430,120923,0,,1727692,2959310,2,Gillespie Field Station,Light Rail,1384,55,80,2.5,222.1,yes
+3843114500,,Government,000,120915,0,,0,0,2,Gillespie Field Station,Light Rail,2352,55,80,2.5,222.1,no (public or institutional)
+3810505500,,Government,000,117614,0,,0,0,2,Santee Town Center Station,Light Rail,1571,55,80,2.5,216.0,no (public or institutional)
+3843112100,9702 PROSPECT AVE,Industrial,410,114398,1,,2996215,5889704,2,Gillespie Field Station,Light Rail,1650,55,80,2.5,210.1,yes
+3841800700,10131 PROSPECT AVE,Industrial,410,112359,1,,872269,1963842,2,Gillespie Field Station,Light Rail,1917,55,80,2.5,206.4,yes
+3840200700,8801 OLIVE LN,Industrial,490,109098,0,,94707,39555,2,Santee Town Center Station,Light Rail,2536,55,80,2.5,200.4,yes
+3816812016,209 RIVER PARK DR,Residential,171,108862,33,,6641308,11018906,2,Santee Town Center Station,Light Rail,2112,55,80,2.5,199.9,yes
+3842320300,9463 SLOPE ST,Residential,130,107933,2,,645166,119193,2,Gillespie Field Station,Light Rail,2460,55,80,2.5,198.2,yes
+3815301100,9730 MISSION GORGE RD,Commercial,240,83200,1,,4019366,2143658,2,Santee Town Center Station,Light Rail,1210,65,100,3.0,191.0,yes
+3810413200,270 TOWN CENTER PKWY,Commercial,210,78113,1,,1719156,4695845,2,Santee Town Center Station,Light Rail,1211,65,100,3.0,179.3,yes
+3810521000,9832 MISSION GORGE RD,Commercial,240,74144,1,,1299783,2527647,2,Santee Town Center Station,Light Rail,350,65,100,3.0,170.2,yes
+3840811500,10201 MISSION GORGE RD,Commercial,280,92125,1,,639621,519686,2,Santee Town Center Station,Light Rail,1990,55,80,2.5,169.2,yes
+3810412800,240 TOWN CENTER PKWY,Commercial,210,90563,1,,1997192,4828496,2,Santee Town Center Station,Light Rail,1640,55,80,2.5,166.3,yes
+3840430700,10041 MISSION GORGE RD,Commercial,210,71504,1,,1560600,1820700,2,Santee Town Center Station,Light Rail,1278,65,100,3.0,164.2,yes
+3810520400,381 TOWN CENTER PKWY,Commercial,200,70561,0,,1485691,0,2,Santee Town Center Station,Light Rail,324,65,100,3.0,162.0,yes
+3810412400,215 TOWN CENTER PKWY,Commercial,210,86400,1,,2130833,3669770,2,Santee Town Center Station,Light Rail,1404,55,80,2.5,158.7,yes
+3840422400,9914 BUENA VISTA AVE,Residential,150,86036,40,,3777592,10187596,2,Santee Town Center Station,Light Rail,2080,55,80,2.5,158.0,yes
+3843504100,8778 CUYAMACA ST,Commercial,290,82193,0,,1352800,5636729,2,Santee Town Center Station,Light Rail,2626,55,80,2.5,151.0,yes
+3810506000,,Government,000,80955,0,,0,0,2,Santee Town Center Station,Light Rail,1671,55,80,2.5,148.7,no (public or institutional)
+3810413300,278 TOWN CENTER PKWY,Commercial,210,61837,1,,1368958,2488532,2,Santee Town Center Station,Light Rail,1145,65,100,3.0,142.0,yes
+3841801104,10227 PROSPECT AVE,Industrial,470,76515,4,,2654494,3563715,2,Gillespie Field Station,Light Rail,2243,55,80,2.5,140.5,yes
+3843504000,8790 CUYAMACA ST,Commercial,240,76234,1,,20979,23401,2,Santee Town Center Station,Light Rail,2105,55,80,2.5,140.0,yes
+3840807600,10055 MISSION GORGE RD,Commercial,210,75048,1,,2086099,1763031,2,Santee Town Center Station,Light Rail,1435,55,80,2.5,137.8,yes
+3843403700,9751 MISSION GORGE RD,Commercial,240,74698,1,,886373,2055227,2,Santee Town Center Station,Light Rail,1584,55,80,2.5,137.2,yes
+3810403800,,Commercial,200,74237,0,,587889,0,2,Santee Town Center Station,Light Rail,1438,55,80,2.5,136.3,yes
+3810413700,275 TOWN CENTER PKWY,Commercial,350,58696,1,,2281597,1750993,2,Santee Town Center Station,Light Rail,1124,65,100,3.0,134.7,yes
+3843900600,10054 PROSPECT AVE,Industrial,430,72964,1,,688407,1395211,2,Gillespie Field Station,Light Rail,2010,55,80,2.5,134.0,yes
+3841623300,9944 PROSPECT AVE,Industrial,430,71308,1,,1628760,85369,2,Gillespie Field Station,Light Rail,1715,55,80,2.5,131.0,yes
+3810520800,9812 MISSION GORGE RD,Commercial,350,56341,1,,899608,1544488,2,Santee Town Center Station,Light Rail,773,65,100,3.0,129.3,yes
+3840414800,,Government,000,69255,0,,0,0,2,Santee Town Center Station,Light Rail,1858,55,80,2.5,127.2,no (public or institutional)
+3810520700,9800 MISSION GORGE RD,Commercial,352,53865,1,,874142,1797876,2,Santee Town Center Station,Light Rail,959,65,100,3.0,123.7,yes
+3841624500,9962 PROSPECT AVE,Industrial,430,66389,1,,658480,1085697,2,Gillespie Field Station,Light Rail,1773,55,80,2.5,121.9,yes
+3841624400,10020 PROSPECT AVE,Industrial,430,65562,1,,116537,1189911,2,Gillespie Field Station,Light Rail,1839,55,80,2.5,120.4,yes
+3810520600,9804 MISSION GORGE RD,Commercial,352,52388,0,,873874,1288202,2,Santee Town Center Station,Light Rail,756,65,100,3.0,120.3,yes
+3841622900,10042 PROSPECT AVE,Industrial,460,63393,0,,664504,359654,2,Gillespie Field Station,Light Rail,1916,55,80,2.5,116.4,yes
+3810506100,,Government,000,62788,0,,0,0,2,Santee Town Center Station,Light Rail,1562,55,80,2.5,115.3,no (public or institutional)
+3810521200,9808 MISSION GORGE RD,Commercial,210,50001,1,,801132,1073159,2,Santee Town Center Station,Light Rail,741,65,100,3.0,114.8,yes
+3840431000,8820 TAMBERLY WAY,Commercial,342,62017,1,,1123872,3279801,2,Santee Town Center Station,Light Rail,1396,55,80,2.5,113.9,yes
+3841905000,9959 PROSPECT AVE,Residential,110,49191,1,,652800,45900,2,Gillespie Field Station,Light Rail,1300,65,100,3.0,112.9,yes
+3843403300,9759 MISSION GORGE RD,Commercial,370,60723,1,,590911,1192915,2,Santee Town Center Station,Light Rail,1617,55,80,2.5,111.5,yes
+3843300600,8876 OLIVE LN,Residential,150,59787,36,,1171449,2064691,2,Santee Town Center Station,Light Rail,2614,55,80,2.5,109.8,yes
+3810503700,,Government,000,59500,0,,0,0,2,Santee Town Center Station,Light Rail,1994,55,80,2.5,109.3,no (public or institutional)
+3843504800,8760 CUYAMACA ST,Commercial,280,58947,1,,3501986,5199919,2,Santee Town Center Station,Light Rail,2525,55,80,2.5,108.3,yes
+3810520900,9816 MISSION GORGE RD,Commercial,350,46343,1,,2938155,1844885,2,Santee Town Center Station,Light Rail,612,65,100,3.0,106.4,yes
+3841805800,10049 PROSPECT AVE,Industrial,410,54390,2,,74822,101163,2,Gillespie Field Station,Light Rail,1624,55,80,2.5,99.9,yes
+3810413900,110 TOWN CENTER PKWY,Commercial,210,53323,1,,1775694,1980540,2,Santee Town Center Station,Light Rail,2528,55,80,2.5,97.9,yes
+3843112700,9745 PROSPECT AVE,Commercial,210,53259,1,,1625490,1312896,2,Gillespie Field Station,Light Rail,1476,55,80,2.5,97.8,yes
+3810412700,230 TOWN CENTER PKWY,Commercial,210,51347,1,,1135492,3395865,2,Santee Town Center Station,Light Rail,1821,55,80,2.5,94.3,yes
+3840415600,9811 MISSION GORGE RD,Commercial,270,40969,1,,212303,95733,2,Santee Town Center Station,Light Rail,1235,65,100,3.0,94.1,yes
+3841905200,10009 PROSPECT AVE,Industrial,430,50422,1,,861994,1108279,2,Gillespie Field Station,Light Rail,1338,55,80,2.5,92.6,yes
+3843303700,9621 MISSION GORGE RD,Commercial,210,49322,1,,1610258,2686573,2,Santee Town Center Station,Light Rail,2257,55,80,2.5,90.6,yes
+3840807400,10115 MISSION GORGE RD,Industrial,430,48974,1,,1311644,2002983,2,Santee Town Center Station,Light Rail,1895,55,80,2.5,89.9,yes
+3841906800,9937 PROSPECT AVE,Industrial,430,39117,0,,49921,262497,2,Gillespie Field Station,Light Rail,1282,65,100,3.0,89.8,yes
+3840414300,8867 CUYAMACA ST,Commercial,352,48754,1,,1529089,1961387,2,Santee Town Center Station,Light Rail,1382,55,80,2.5,89.5,yes
+3843115100,,Government,000,47225,0,,0,0,2,Gillespie Field Station,Light Rail,2016,55,80,2.5,86.7,no (public or institutional)
+3810410200,30 TOWN CENTER PKWY,Commercial,392,46690,1,,2503220,1348325,2,Santee Town Center Station,Light Rail,2563,55,80,2.5,85.7,yes
+3843111400,9570 PATHWAY ST,Industrial,430,44738,1,,624116,728142,2,Gillespie Field Station,Light Rail,2170,55,80,2.5,82.2,yes
+3841906700,9925 PROSPECT AVE,Commercial,210,35755,1,,49921,54870,2,Gillespie Field Station,Light Rail,1253,65,100,3.0,82.1,yes
+3810410300,50 TOWN CENTER PKWY,Commercial,210,44485,1,,2040000,1836000,2,Santee Town Center Station,Light Rail,2382,55,80,2.5,81.7,yes
+3840410400,8835 CUYAMACA ST,Commercial,213,44415,1,,2431827,2677243,2,Santee Town Center Station,Light Rail,1649,55,80,2.5,81.6,yes
+3843300500,9575 MISSION GORGE RD,Commercial,210,44319,1,,1079127,517188,2,Santee Town Center Station,Light Rail,2479,55,80,2.5,81.4,yes
+3840414900,8795 CUYAMACA ST,Commercial,210,43994,1,,1407161,378850,2,Santee Town Center Station,Light Rail,2067,55,80,2.5,80.8,yes
+3843111500,9565 PATHWAY ST,Industrial,430,43471,0,,364303,847243,2,Gillespie Field Station,Light Rail,2588,55,80,2.5,79.8,yes
+3815301400,9760 MISSION GORGE RD,Commercial,390,34118,1,,488759,815873,2,Santee Town Center Station,Light Rail,1162,65,100,3.0,78.3,yes
+3840805200,10151 MISSION GORGE RD,Institutional,710,42249,0,,29662,257778,2,Santee Town Center Station,Light Rail,1991,55,80,2.5,77.6,no (public or institutional)
+3843111300,9560 PATHWAY ST,Industrial,430,42148,1,,844465,1241629,2,Gillespie Field Station,Light Rail,2153,55,80,2.5,77.4,yes
+3810410400,70 TOWN CENTER PKWY,Commercial,210,41927,1,,875262,1235619,2,Santee Town Center Station,Light Rail,2392,55,80,2.5,77.0,yes
+3843303400,,Commercial,210,41505,1,,1521617,2703465,2,Santee Town Center Station,Light Rail,2427,55,80,2.5,76.2,yes
+3843502200,8730 CUYAMACA ST,Commercial,310,41422,2,,286763,108019,2,Gillespie Field Station,Light Rail,2594,55,80,2.5,76.1,yes
+3840810400,8824 COTTONWOOD AVE,Institutional,710,40867,1,,514868,807818,2,Santee Town Center Station,Light Rail,2586,55,80,2.5,75.1,no (public or institutional)
+3840415500,8865 CUYAMACA ST,Government,000,40741,0,,0,0,2,Santee Town Center Station,Light Rail,1528,55,80,2.5,74.8,no (public or institutional)
+3843402200,9711 MISSION GORGE RD,Commercial,390,39794,1,,2732598,2698059,2,Santee Town Center Station,Light Rail,1722,55,80,2.5,73.1,yes
+3841906900,9835 PROSPECT AVE,Industrial,400,31371,0,,449291,0,2,Gillespie Field Station,Light Rail,1269,65,100,3.0,72.0,yes
+3843113000,,Industrial,400,38918,0,,1183795,0,2,Gillespie Field Station,Light Rail,1847,55,80,2.5,71.5,yes
+3843112600,9735 PROSPECT AVE,Industrial,400,38830,0,,673487,0,2,Gillespie Field Station,Light Rail,1605,55,80,2.5,71.3,yes
+3810507800,,Residential,190,30937,0,,31066,0,2,Santee Town Center Station,Light Rail,1187,65,100,3.0,71.0,yes
+3841805500,10051 PROSPECT AVE,Industrial,430,37987,1,,921644,671480,2,Gillespie Field Station,Light Rail,1615,55,80,2.5,69.8,yes
+3840430900,10009 MISSION GORGE RD,Commercial,355,30310,1,,3133508,355136,2,Santee Town Center Station,Light Rail,1186,65,100,3.0,69.6,yes
+3810413600,286 TOWN CENTER PKWY,Commercial,390,30005,0,,374586,1571693,2,Santee Town Center Station,Light Rail,1244,65,100,3.0,68.9,yes
+3810413100,262 TOWN CENTER PKWY,Commercial,210,37292,1,,825619,2361187,2,Santee Town Center Station,Light Rail,1500,55,80,2.5,68.5,yes
+3843111600,9545 PATHWAY ST,Industrial,430,36748,1,,735528,1508450,2,Gillespie Field Station,Light Rail,2600,55,80,2.5,67.5,yes
+3840812102,10161 DAYBREAK LN,Residential,171,36134,18,,3937643,6157630,2,Santee Town Center Station,Light Rail,2581,55,80,2.5,66.4,yes
+3840811400,10159 MISSION GORGE RD,Commercial,280,36109,0,,319804,199873,2,Santee Town Center Station,Light Rail,1917,55,80,2.5,66.3,yes
+3840807300,10135 MISSION GORGE RD,Commercial,260,35867,1,,2230141,2854580,2,Santee Town Center Station,Light Rail,1713,55,80,2.5,65.9,yes
+3843503000,8828 CUYAMACA ST,Commercial,210,35840,1,,231021,577589,2,Santee Town Center Station,Light Rail,1913,55,80,2.5,65.8,yes
+3842120100,9515 PRYOR DR,Residential,111,35502,1,,295947,213080,2,Gillespie Field Station,Light Rail,2587,55,80,2.5,65.2,yes
+3843112500,9701 PROSPECT AVE,Residential,110,34503,1,,551275,110252,2,Gillespie Field Station,Light Rail,2081,55,80,2.5,63.4,yes
+3841805000,,Industrial,400,34425,0,,0,0,2,Gillespie Field Station,Light Rail,1765,55,80,2.5,63.2,yes
+3840415300,9822 BUENA VISTA AVE,Commercial,210,34429,1,,2137802,162364,2,Santee Town Center Station,Light Rail,2207,55,80,2.5,63.2,yes
+3810410500,130 TOWN CENTER PKWY,Commercial,210,33946,1,,2244000,1256000,2,Santee Town Center Station,Light Rail,2383,55,80,2.5,62.3,yes
+3810413500,294 TOWN CENTER PKWY,Commercial,210,26999,1,,594276,1299979,2,Santee Town Center Station,Light Rail,1094,65,100,3.0,62.0,yes
+3816811800,199 RIVER PARK DR,Government,860,33665,0,,0,0,2,Santee Town Center Station,Light Rail,2469,55,80,2.5,61.8,no (public or institutional)
+3840812307,10160 BRIGHTWOOD LN,Residential,171,33570,18,,3969667,5905102,2,Santee Town Center Station,Light Rail,2422,55,80,2.5,61.7,yes
+3841614000,9840 PROSPECT AVE,Industrial,430,33356,1,,488600,1205234,2,Gillespie Field Station,Light Rail,1652,55,80,2.5,61.3,yes
+3843111200,9550 PATHWAY ST,Industrial,430,33121,0,,427560,566258,2,Gillespie Field Station,Light Rail,2248,55,80,2.5,60.8,yes
+3810410100,10 TOWN CENTER PKWY,Commercial,210,33130,1,,2403200,768701,2,Santee Town Center Station,Light Rail,2415,55,80,2.5,60.8,yes
+7602391800,9805 PROSPECT AVE,Commercial,210,33058,7,,1355233,1352945,2,Gillespie Field Station,Light Rail,1405,55,80,2.5,60.7,yes
+3843110900,9520 PATHWAY ST,Industrial,430,33008,1,,1082432,995837,2,Gillespie Field Station,Light Rail,2554,55,80,2.5,60.6,yes
+3841801600,10109 PROSPECT AVE,Industrial,400,31916,0,,543359,0,2,Gillespie Field Station,Light Rail,1844,55,80,2.5,58.6,yes
+3815302000,9680 MISSION GORGE RD,Commercial,210,31622,1,,2559225,3332763,2,Santee Town Center Station,Light Rail,1569,55,80,2.5,58.1,yes
+3841802600,10111 PROSPECT AVE,Industrial,410,31332,0,,0,0,2,Gillespie Field Station,Light Rail,1938,55,80,2.5,57.5,yes
+3840805100,10147 MISSION GORGE RD,Commercial,210,31061,1,,500144,500144,2,Santee Town Center Station,Light Rail,1821,55,80,2.5,57.0,yes
+3810507900,,Residential,190,30926,0,,31066,0,2,Santee Town Center Station,Light Rail,1773,55,80,2.5,56.8,yes
+3841800200,10023 PROSPECT AVE,Industrial,430,30392,1,,561471,66407,2,Gillespie Field Station,Light Rail,1522,55,80,2.5,55.8,yes
+3841802700,10111 PROSPECT AVE,Residential,110,30059,1,,0,0,2,Gillespie Field Station,Light Rail,1868,55,80,2.5,55.2,yes
+3840812414,8806 APPLEBLOSSOM CT,Residential,171,29793,18,,3925388,5900052,2,Santee Town Center Station,Light Rail,2577,55,80,2.5,54.7,yes
+3843303600,,Commercial,210,29722,1,,1071036,2013767,2,Santee Town Center Station,Light Rail,2046,55,80,2.5,54.6,yes
+3841904400,8547 CUYAMACA ST,Commercial,200,23533,0,,1352520,0,2,Gillespie Field Station,Light Rail,1240,65,100,3.0,54.0,yes
+3843111100,9540 PATHWAY ST,Industrial,430,29307,1,,938467,1101871,2,Gillespie Field Station,Light Rail,2369,55,80,2.5,53.8,yes
+3843111000,9530 PATHWAY ST,Industrial,430,28496,1,,1230000,1250000,2,Gillespie Field Station,Light Rail,2461,55,80,2.5,52.3,yes
+3810413000,254 TOWN CENTER PKWY,Commercial,350,27876,1,,1606734,647414,2,Santee Town Center Station,Light Rail,1358,55,80,2.5,51.2,yes
+3810411200,285 TOWN CENTER PKWY,Commercial,210,21987,1,,1450172,812095,2,Santee Town Center Station,Light Rail,921,65,100,3.0,50.5,yes
+3842124500,9535 PRYOR DR,Residential,110,26596,1,,248212,43785,2,Gillespie Field Station,Light Rail,2347,55,80,2.5,48.8,yes
+3841805100,10107 PROSPECT AVE,Industrial,410,26482,1,,543359,1026347,2,Gillespie Field Station,Light Rail,1692,55,80,2.5,48.6,yes
+3841614400,9830 PROSPECT AVE,Industrial,410,26433,1,,725107,939824,2,Gillespie Field Station,Light Rail,1664,55,80,2.5,48.5,yes
+3841801300,10273 PROSPECT AVE,Industrial,400,26403,0,,1224000,102000,2,Gillespie Field Station,Light Rail,2629,55,80,2.5,48.5,yes
+3810412900,246 TOWN CENTER PKWY,Commercial,210,26095,1,,1379189,853778,2,Santee Town Center Station,Light Rail,1514,55,80,2.5,47.9,yes
+3810504400,10152 MISSION GORGE RD,Commercial,210,25713,1,,1298917,1061540,2,Santee Town Center Station,Light Rail,1653,55,80,2.5,47.2,yes
+3843302200,9635 MISSION GORGE RD,Commercial,250,25605,0,,886373,1477294,2,Santee Town Center Station,Light Rail,2335,55,80,2.5,47.0,yes
+3843403200,8890 CUYAMACA ST,Commercial,350,25401,1,,1519823,364251,2,Santee Town Center Station,Light Rail,1418,55,80,2.5,46.6,yes
+3840414200,9825 MISSION GORGE RD,Commercial,355,20131,1,,722429,853778,2,Santee Town Center Station,Light Rail,1196,65,100,3.0,46.2,yes
+3810412500,214 TOWN CENTER PKWY,Commercial,210,25119,1,,557134,1199165,2,Santee Town Center Station,Light Rail,1833,55,80,2.5,46.1,yes
+3843402900,9763 MISSION GORGE RD,Commercial,240,24995,1,,339769,244778,2,Santee Town Center Station,Light Rail,1710,55,80,2.5,45.9,yes
+3840414400,,Commercial,200,24362,0,,1249379,0,2,Santee Town Center Station,Light Rail,1783,55,80,2.5,44.7,yes
+3810507100,,Government,000,23842,0,,0,0,2,Santee Town Center Station,Light Rail,1650,55,80,2.5,43.8,no (public or institutional)
+3843113800,8606 CUYAMACA ST,Commercial,200,22993,0,,1082432,0,2,Gillespie Field Station,Light Rail,1751,55,80,2.5,42.2,yes
+3843504700,8770 CUYAMACA ST,Commercial,280,22849,1,,909242,920066,2,Santee Town Center Station,Light Rail,2531,55,80,2.5,42.0,yes
+3816822500,9490 CUYAMACA ST,Commercial,210,22848,1,,1379000,946000,2,Santee Town Center Station,Light Rail,2419,55,80,2.5,42.0,yes
+3843504604,8772 CUYAMACA ST,Commercial,300,22674,6,,971774,1713238,2,Santee Town Center Station,Light Rail,2447,55,80,2.5,41.6,yes
+3810411300,295 TOWN CENTER PKWY,Commercial,200,17870,0,,418165,41807,2,Santee Town Center Station,Light Rail,888,65,100,3.0,41.0,yes
+3841905400,9941 PROSPECT AVE,Industrial,410,17560,1,,442124,268873,2,Gillespie Field Station,Light Rail,1271,65,100,3.0,40.3,yes
+3843403500,8876 CUYAMACA ST,Commercial,352,21527,1,,465975,423235,2,Santee Town Center Station,Light Rail,1542,55,80,2.5,39.5,yes
+3810411800,,Residential,192,21206,0,,0,0,2,Santee Town Center Station,Light Rail,2325,55,80,2.5,38.9,yes
+3844602200,9915 BUENA VISTA AVE,Residential,110,20947,1,,58860,121154,2,Santee Town Center Station,Light Rail,2417,55,80,2.5,38.5,yes
+3843302600,9675 MISSION GORGE RD,Commercial,210,20987,0,,716480,1026719,2,Santee Town Center Station,Light Rail,1877,55,80,2.5,38.5,yes
+3842124700,9537 PRYOR DR,Residential,111,20394,1,,317664,530424,2,Gillespie Field Station,Light Rail,2244,55,80,2.5,37.5,yes
+3841904800,9919 PROSPECT AVE,Industrial,410,16203,1,,294354,441537,2,Gillespie Field Station,Light Rail,1247,65,100,3.0,37.2,yes
+3841805700,10229 PROSPECT AVE,Commercial,210,19904,1,,335971,459754,2,Gillespie Field Station,Light Rail,2538,55,80,2.5,36.6,yes
+3810413800,140 TOWN CENTER PKWY,Commercial,350,19120,1,,1425348,681462,2,Santee Town Center Station,Light Rail,2367,55,80,2.5,35.1,yes
+3843303500,9655 MISSION GORGE RD,Commercial,355,19055,0,,561365,716480,2,Santee Town Center Station,Light Rail,2056,55,80,2.5,35.0,yes
+3840812201,8788 ASPENGLOW PL,Residential,171,18187,8,,2017375,2965174,2,Santee Town Center Station,Light Rail,2533,55,80,2.5,33.4,yes
+3841906100,8517 PASEO DR,Residential,110,14452,1,,103924,7981,2,Gillespie Field Station,Light Rail,1179,65,100,3.0,33.2,yes
+3841092100,10308 MISSION GORGE RD,Commercial,355,17896,1,,1210284,746640,2,Santee Town Center Station,Light Rail,2527,55,80,2.5,32.9,yes
+3841614900,,Unknown,000,17699,0,,0,0,2,Gillespie Field Station,Light Rail,1869,55,80,2.5,32.5,yes
+3840813201,1305 LAS BRISAS DR,Residential,171,17624,3,,508013,580239,2,Santee Town Center Station,Light Rail,2595,55,80,2.5,32.4,yes
+3841907500,9915 PROSPECT AVE,Commercial,210,17442,1,,1107306,272088,2,Gillespie Field Station,Light Rail,1397,55,80,2.5,32.0,yes
+3841906500,9945 PROSPECT AVE,Industrial,410,17300,1,,447985,517355,2,Gillespie Field Station,Light Rail,1498,55,80,2.5,31.8,yes
+3842129800,9519 PASEO DE LOS CASTILLOS,Residential,111,17229,1,,417805,529871,2,Gillespie Field Station,Light Rail,2285,55,80,2.5,31.6,yes
+3841903500,9851 PROSPECT AVE,Industrial,430,17163,1,,580291,522260,2,Gillespie Field Station,Light Rail,1357,55,80,2.5,31.5,yes
+3843402600,9771 MISSION GORGE RD,Commercial,390,17151,1,,590911,1103880,2,Santee Town Center Station,Light Rail,1513,55,80,2.5,31.5,yes
+3840411601,9842 MISSION GREENS CT,Residential,171,17103,4,,638727,458018,2,Santee Town Center Station,Light Rail,1924,55,80,2.5,31.4,yes
+3840813304,1307 LAS BRISAS DR,Residential,171,17028,8,,2270333,2406568,2,Santee Town Center Station,Light Rail,2511,55,80,2.5,31.3,yes
+3810412000,225 TOWN CENTER PKWY,Commercial,210,16930,1,,435408,1540681,2,Santee Town Center Station,Light Rail,1579,55,80,2.5,31.1,yes
+3842123500,9555 PRYOR DR,Residential,111,16597,1,,210949,175022,2,Gillespie Field Station,Light Rail,2237,55,80,2.5,30.5,yes
+3842124800,9539 PRYOR DR,Residential,111,16433,1,,429413,383050,2,Gillespie Field Station,Light Rail,2161,55,80,2.5,30.2,yes
+3841010800,10306 PARK AVE,Residential,110,16288,1,,24943,19995,2,Santee Town Center Station,Light Rail,2399,55,80,2.5,29.9,yes
+3842123200,8561 RHONE RD,Residential,111,16164,1,,328710,101139,2,Gillespie Field Station,Light Rail,2519,55,80,2.5,29.7,yes
+3842127900,9511 PASEO DE LOS CASTILLOS,Residential,111,15802,1,,213523,314009,2,Gillespie Field Station,Light Rail,1965,55,80,2.5,29.0,yes
+3842310300,8510 RHONE RD,Residential,130,15422,2,,530604,159181,2,Gillespie Field Station,Light Rail,2540,55,80,2.5,28.3,yes
+3841621700,8745 RHODES CT,Residential,112,15295,2,,398237,401081,2,Santee Town Center Station,Light Rail,2527,55,80,2.5,28.1,yes
+3815301600,9708 MISSION GORGE RD,Commercial,350,15278,0,,394049,942311,2,Santee Town Center Station,Light Rail,1571,55,80,2.5,28.1,yes
+3840412302,9846 MISSION VIEJO CT,Residential,171,15111,4,,262591,345275,2,Santee Town Center Station,Light Rail,1606,55,80,2.5,27.8,yes
+3841621400,10025 BUENA VISTA AVE,Residential,110,14905,1,,13630,73768,2,Santee Town Center Station,Light Rail,2499,55,80,2.5,27.4,yes
+3840412202,9845 MISSION VIEJO CT,Residential,171,14792,4,,383619,659813,2,Santee Town Center Station,Light Rail,1707,55,80,2.5,27.2,yes
+3841011600,10328 PARK AVE,Residential,110,14596,1,,126367,151634,2,Santee Town Center Station,Light Rail,2632,55,80,2.5,26.8,yes
+3840412104,9851 MISSION VIEJO CT,Residential,171,14534,4,,474221,687128,2,Santee Town Center Station,Light Rail,1783,55,80,2.5,26.7,yes
+3842310100,8522 RHONE RD,Residential,111,14488,1,,237539,247432,2,Gillespie Field Station,Light Rail,2568,55,80,2.5,26.6,yes
+3840411502,9843 MISSION GREENS CT,Residential,171,14460,4,,469153,534595,2,Santee Town Center Station,Light Rail,2037,55,80,2.5,26.6,yes
+3840813408,1401 KATIE LN,Residential,171,14423,8,,2297138,2426146,2,Santee Town Center Station,Light Rail,2454,55,80,2.5,26.5,yes
+3841900600,9905 PROSPECT AVE,Commercial,280,14333,1,,171314,116488,2,Gillespie Field Station,Light Rail,1380,55,80,2.5,26.3,yes
+3810410900,245 TOWN CENTER PKWY,Commercial,392,14233,1,,572000,1578000,2,Santee Town Center Station,Light Rail,1448,55,80,2.5,26.1,yes
+3842310200,8514 RHONE RD,Residential,110,14106,1,,65841,81097,2,Gillespie Field Station,Light Rail,2553,55,80,2.5,25.9,yes
+3840411402,9849 MISSION GREENS CT,Residential,171,14124,4,,504438,624187,2,Santee Town Center Station,Light Rail,2113,55,80,2.5,25.9,yes
+3840412903,9838 MISSION VEGA RD,Residential,171,14111,4,,602942,733025,2,Santee Town Center Station,Light Rail,1399,55,80,2.5,25.9,yes
+3815302100,9650 MISSION GORGE RD,Commercial,350,14051,0,,156493,222183,2,Santee Town Center Station,Light Rail,1915,55,80,2.5,25.8,yes
+3840412802,9841 MISSION VEGA RD,Residential,171,13876,4,,146294,350329,2,Santee Town Center Station,Light Rail,1460,55,80,2.5,25.5,yes
+3841907300,9855 PROSPECT AVE,Commercial,210,13820,1,,384730,947036,2,Gillespie Field Station,Light Rail,1357,55,80,2.5,25.4,yes
+3840410700,8733 CUYAMACA ST,Commercial,200,13791,0,,503330,0,2,Santee Town Center Station,Light Rail,2318,55,80,2.5,25.3,yes
+3840413503,9837 MISSION GORGE RD,Residential,171,10911,4,,257957,399907,2,Santee Town Center Station,Light Rail,1169,65,100,3.0,25.0,yes
+3842125800,9552 CORTE DE LA DONNA,Residential,111,13599,1,,305675,491786,2,Gillespie Field Station,Light Rail,2094,55,80,2.5,25.0,yes
+3841800900,8534 HUBBLES LN,Commercial,210,13529,1,,146570,60794,2,Gillespie Field Station,Light Rail,2198,55,80,2.5,24.8,yes
+3841802900,10205 PROSPECT AVE,Commercial,210,13432,1,,541216,189425,2,Gillespie Field Station,Light Rail,2380,55,80,2.5,24.7,yes
+3841615100,,Unknown,000,13337,0,,0,0,2,Gillespie Field Station,Light Rail,1911,55,80,2.5,24.5,yes
+3810412600,218 TOWN CENTER PKWY,Commercial,200,13364,0,,291832,0,2,Santee Town Center Station,Light Rail,1966,55,80,2.5,24.5,yes
+3842127000,8577 PASEO DE LOS CASTILLOS,Residential,111,13281,1,,339272,366059,2,Gillespie Field Station,Light Rail,2436,55,80,2.5,24.4,yes
+3840421302,8830 MISSION VEGA CT,Residential,171,13211,4,,388973,661292,2,Santee Town Center Station,Light Rail,1598,55,80,2.5,24.3,yes
+3842126900,9521 PRYOR DR,Residential,111,13128,1,,267721,342042,2,Gillespie Field Station,Light Rail,2490,55,80,2.5,24.1,yes
+3841612700,8617 CUYAMACA ST,Residential,110,13141,0,,591897,0,2,Gillespie Field Station,Light Rail,1677,55,80,2.5,24.1,yes
+3841800100,10017 PROSPECT AVE,Commercial,210,13047,1,,283751,603733,2,Gillespie Field Station,Light Rail,1653,55,80,2.5,24.0,yes
+3841805200,8539 HUBBLES LN,Commercial,210,12962,1,,241082,97931,2,Gillespie Field Station,Light Rail,2310,55,80,2.5,23.8,yes
+3815301700,9714 MISSION GORGE RD,Commercial,350,12825,1,,143125,451620,2,Santee Town Center Station,Light Rail,1504,55,80,2.5,23.6,yes
+3841610900,9908 PROSPECT AVE,Residential,110,12788,1,,621596,44161,2,Gillespie Field Station,Light Rail,1632,55,80,2.5,23.5,yes
+3842123400,9543 PRYOR DR,Residential,111,12734,1,,250989,250989,2,Gillespie Field Station,Light Rail,2351,55,80,2.5,23.4,yes
+3840802500,10106 BUENA VISTA AVE,Residential,111,12511,1,,323323,377001,2,Santee Town Center Station,Light Rail,2493,55,80,2.5,23.0,yes
+3840413004,9846 MISSION VEGA RD,Residential,171,9754,4,,431928,720400,2,Santee Town Center Station,Light Rail,1266,65,100,3.0,22.4,yes
+3840205100,9620 MACCOOL LN,Residential,111,12180,1,,267247,145488,2,Santee Town Center Station,Light Rail,2604,55,80,2.5,22.4,yes
+3841612400,8625 CUYAMACA ST,Industrial,460,12052,1,,276221,136472,2,Gillespie Field Station,Light Rail,1852,55,80,2.5,22.1,yes
+3840415400,8781 CUYAMACA ST,Commercial,210,11796,1,,1461282,27060,2,Santee Town Center Station,Light Rail,2233,55,80,2.5,21.7,yes
+3843504500,8774 CUYAMACA ST,Commercial,210,11620,1,,865945,590944,2,Santee Town Center Station,Light Rail,2408,55,80,2.5,21.3,yes
+3843112900,9746 PROSPECT AVE,Commercial,210,11503,0,,92388,184803,2,Gillespie Field Station,Light Rail,1821,55,80,2.5,21.1,yes
+3842125700,9544 CORTE DE LA DONNA,Residential,111,11481,1,,219921,291251,2,Gillespie Field Station,Light Rail,2189,55,80,2.5,21.1,yes
+3815302400,9720 MISSION GORGE RD,Commercial,240,11439,1,,125994,897001,2,Santee Town Center Station,Light Rail,1383,55,80,2.5,21.0,yes
+3840204300,,Residential,100,11191,0,,155792,0,2,Santee Town Center Station,Light Rail,2500,55,80,2.5,20.6,yes
+3840204100,9630 MACCOOL LN,Residential,130,11194,4,,435050,516984,2,Santee Town Center Station,Light Rail,2551,55,80,2.5,20.6,yes
+3841805300,8518 HUBBLES LN,Residential,110,11155,1,,226146,58622,2,Gillespie Field Station,Light Rail,2133,55,80,2.5,20.5,yes
+3841804700,8504 HUBBLES LN,Industrial,410,11117,0,,74008,30157,2,Gillespie Field Station,Light Rail,2073,55,80,2.5,20.4,yes
+3840413201,9857 MISSION GORGE RD,Residential,171,8742,4,,383218,754632,2,Santee Town Center Station,Light Rail,1131,65,100,3.0,20.1,yes
+3842127100,8571 PASEO DE LOS CASTILLOS,Residential,111,10923,1,,312109,427971,2,Gillespie Field Station,Light Rail,2408,55,80,2.5,20.1,yes
+3810413400,282 TOWN CENTER PKWY,Commercial,200,10920,0,,371422,0,2,Santee Town Center Station,Light Rail,1428,55,80,2.5,20.1,yes
+3840411801,9858 MISSION GREENS CT,Residential,171,10897,4,,408227,743518,2,Santee Town Center Station,Light Rail,1905,55,80,2.5,20.0,yes
+3841906600,9943 PROSPECT AVE,Industrial,430,10913,0,,158694,251314,2,Gillespie Field Station,Light Rail,1405,55,80,2.5,20.0,yes
+3842123800,8565 RHONE RD,Residential,111,10892,1,,355438,287856,2,Gillespie Field Station,Light Rail,2531,55,80,2.5,20.0,yes
+3842123700,8571 RHONE RD,Residential,111,10856,1,,100540,249350,2,Gillespie Field Station,Light Rail,2558,55,80,2.5,19.9,yes
+3842127800,9509 PASEO DE LOS CASTILLOS,Residential,111,10829,1,,232364,301445,2,Gillespie Field Station,Light Rail,2059,55,80,2.5,19.9,yes
+3841903700,9825 PROSPECT AVE,Industrial,410,10690,1,,290034,16306,2,Gillespie Field Station,Light Rail,1396,55,80,2.5,19.6,yes
+3841622300,8709 RHODES CT,Residential,111,10581,1,,510000,102000,2,Gillespie Field Station,Light Rail,2517,55,80,2.5,19.4,yes
+3840413103,9858 MISSION VEGA RD,Residential,171,8465,4,,338605,643991,2,Santee Town Center Station,Light Rail,1254,65,100,3.0,19.4,yes
+3840412503,9860 MISSION VIEJO CT,Residential,171,10485,4,,657698,573107,2,Santee Town Center Station,Light Rail,1574,55,80,2.5,19.3,yes
+3842125900,9555 CORTE DE LA DONNA,Residential,111,10526,1,,288755,488944,2,Gillespie Field Station,Light Rail,2056,55,80,2.5,19.3,yes
+3840420504,9905 MISSION GORGE RD,Residential,171,8351,4,,573173,440091,2,Santee Town Center Station,Light Rail,1116,65,100,3.0,19.2,yes
+3840421003,9932 MISSION VEGA RD,Residential,171,8372,4,,419115,542543,2,Santee Town Center Station,Light Rail,1252,65,100,3.0,19.2,yes
+3841622100,8721 RHODES CT,Residential,110,10380,1,,87873,152685,2,Gillespie Field Station,Light Rail,2627,55,80,2.5,19.1,yes
+3841620500,8704 RHODES CT,Residential,110,10400,1,,285735,446495,2,Gillespie Field Station,Light Rail,2401,55,80,2.5,19.1,yes
+3842123600,9553 PRYOR DR,Residential,110,10378,1,,112675,86666,2,Gillespie Field Station,Light Rail,2315,55,80,2.5,19.1,yes
+3842125300,8558 PASEO DE LOS CASTILLOS,Residential,111,10391,1,,320418,471748,2,Gillespie Field Station,Light Rail,2418,55,80,2.5,19.1,yes
+3841622400,8705 RHODES CT,Residential,111,10367,1,,292461,81885,2,Gillespie Field Station,Light Rail,2461,55,80,2.5,19.0,yes
+3842128000,9513 PASEO DE LOS CASTILLOS,Residential,111,10266,1,,395114,381311,2,Gillespie Field Station,Light Rail,1983,55,80,2.5,18.9,yes
+3841621600,10045 BUENA VISTA AVE,Residential,109,10157,2,,865945,432972,2,Santee Town Center Station,Light Rail,2559,55,80,2.5,18.7,yes
+3841621500,10039 BUENA VISTA AVE,Residential,111,10199,1,,118021,327423,2,Santee Town Center Station,Light Rail,2536,55,80,2.5,18.7,yes
+3841612500,8617 CUYAMACA ST,Commercial,273,10197,1,,503109,2387718,2,Gillespie Field Station,Light Rail,1803,55,80,2.5,18.7,yes
+3841621200,8748 RHODES CT,Residential,111,10114,1,,25713,18868,2,Santee Town Center Station,Light Rail,2626,55,80,2.5,18.6,yes
+3841620800,8720 RHODES CT,Residential,110,10127,1,,80278,117378,2,Gillespie Field Station,Light Rail,2572,55,80,2.5,18.6,yes
+3840420404,9913 MISSION GORGE RD,Residential,171,8116,4,,290693,488391,2,Santee Town Center Station,Light Rail,1116,65,100,3.0,18.6,yes
+3840420103,9931 MISSION GORGE RD,Residential,171,8086,4,,513941,539554,2,Santee Town Center Station,Light Rail,1128,65,100,3.0,18.6,yes
+3840420302,9919 MISSION GORGE RD,Residential,171,8046,4,,629851,645669,2,Santee Town Center Station,Light Rail,1117,65,100,3.0,18.5,yes
+3843603300,8708 LIND VERN CT,Residential,110,10063,1,,13630,31305,2,Gillespie Field Station,Light Rail,2533,55,80,2.5,18.5,yes
+3840411903,9859 MISSION VIEJO CT,Residential,171,10006,4,,404034,538623,2,Santee Town Center Station,Light Rail,1775,55,80,2.5,18.4,yes
+3840413403,9845 MISSION GORGE RD,Residential,171,7998,4,,365527,470237,2,Santee Town Center Station,Light Rail,1153,65,100,3.0,18.4,yes
+3841620600,8710 RHODES CT,Residential,110,9924,1,,65661,82964,2,Gillespie Field Station,Light Rail,2461,55,80,2.5,18.2,yes
+3840410801,9848 BUENA VISTA AVE,Residential,171,9928,4,,361903,629710,2,Santee Town Center Station,Light Rail,2260,55,80,2.5,18.2,yes
+3840421701,8845 MISSION GREENS RD,Residential,171,9918,4,,541999,480139,2,Santee Town Center Station,Light Rail,1419,55,80,2.5,18.2,yes
+3840413301,9851 MISSION GORGE RD,Residential,171,7906,4,,410818,500202,2,Santee Town Center Station,Light Rail,1140,65,100,3.0,18.2,yes
+3841622200,8715 RHODES CT,Residential,111,9843,1,,203584,170749,2,Gillespie Field Station,Light Rail,2573,55,80,2.5,18.1,yes
+3840412603,9859 MISSION VEGA RD,Residential,171,9833,4,,399972,672398,2,Santee Town Center Station,Light Rail,1430,55,80,2.5,18.1,yes
+3840421203,8833 MISSION VEGA CT,Residential,171,9848,4,,300191,542412,2,Santee Town Center Station,Light Rail,1386,55,80,2.5,18.1,yes
+3841612600,8617 CUYAMACA ST,Commercial,200,9860,0,,443921,0,2,Gillespie Field Station,Light Rail,1697,55,80,2.5,18.1,yes
+3841620900,8726 RHODES CT,Residential,110,9812,1,,26122,103994,2,Gillespie Field Station,Light Rail,2630,55,80,2.5,18.0,yes
+3841620700,8716 RHODES CT,Residential,111,9821,1,,29983,195195,2,Gillespie Field Station,Light Rail,2516,55,80,2.5,18.0,yes
+3840420901,9926 MISSION VEGA RD,Residential,171,7841,4,,396379,598260,2,Santee Town Center Station,Light Rail,1246,65,100,3.0,18.0,yes
+3841621300,10015 BUENA VISTA AVE,Residential,112,9733,2,,103924,292021,2,Santee Town Center Station,Light Rail,2483,55,80,2.5,17.9,yes
+3840411201,9861 MISSION GREENS CT,Residential,171,9764,4,,560087,779285,2,Santee Town Center Station,Light Rail,2105,55,80,2.5,17.9,yes
+3840420202,9925 MISSION GORGE RD,Residential,171,7815,4,,651642,801129,2,Santee Town Center Station,Light Rail,1121,65,100,3.0,17.9,yes
+3815302200,9750 MISSION GORGE RD,Commercial,310,7816,0,,104659,524161,2,Santee Town Center Station,Light Rail,1078,65,100,3.0,17.9,yes
+3840420804,9920 MISSION VEGA RD,Residential,171,7695,4,,220729,447523,2,Santee Town Center Station,Light Rail,1243,65,100,3.0,17.7,yes
+3840803400,8827 BLUE BOY LN,Residential,110,9568,1,,9671,110386,2,Santee Town Center Station,Light Rail,2060,55,80,2.5,17.6,yes
+3815302700,9640 MISSION GORGE RD,Commercial,240,9588,1,,124560,1207843,2,Santee Town Center Station,Light Rail,1911,55,80,2.5,17.6,yes
+3840202100,9669 MACCOOL LN,Residential,111,9601,1,,194399,360084,2,Santee Town Center Station,Light Rail,2410,55,80,2.5,17.6,yes
+3840202200,9663 MAC COOL LN,Residential,110,9601,1,,9863,31305,2,Santee Town Center Station,Light Rail,2449,55,80,2.5,17.6,yes
+3840201900,9657 MAC COOL LN,Residential,110,9600,1,,116122,83211,2,Santee Town Center Station,Light Rail,2488,55,80,2.5,17.6,yes
+3840201800,9651 MACCOOL LN,Residential,111,9600,1,,498342,276857,2,Santee Town Center Station,Light Rail,2528,55,80,2.5,17.6,yes
+3840201700,9645 MACCOOL LN,Residential,111,9600,1,,351720,280198,2,Santee Town Center Station,Light Rail,2569,55,80,2.5,17.6,yes
+3840201600,9639 MACCOOL LN,Residential,111,9606,1,,364345,242896,2,Santee Town Center Station,Light Rail,2611,55,80,2.5,17.6,yes
+3840203200,9670 MAC COOL LN,Residential,130,9599,4,,9863,94944,2,Santee Town Center Station,Light Rail,2289,55,80,2.5,17.6,yes
+3840203100,9664 MAC COOL LN,Residential,130,9599,4,,16061,34619,2,Santee Town Center Station,Light Rail,2329,55,80,2.5,17.6,yes
+3840203400,9650 MAC COOL LN,Residential,111,9600,1,,172195,345523,2,Santee Town Center Station,Light Rail,2371,55,80,2.5,17.6,yes
+3840204000,9646 MAC COOL LN,Residential,120,9600,2,,196136,294208,2,Santee Town Center Station,Light Rail,2413,55,80,2.5,17.6,yes
+3840204200,9642 MACCOOL LN,Residential,130,9600,4,,146570,208456,2,Santee Town Center Station,Light Rail,2456,55,80,2.5,17.6,yes
+3840421604,8842 MISSION VEGA CT,Residential,171,9553,4,,467446,604239,2,Santee Town Center Station,Light Rail,1420,55,80,2.5,17.5,yes
+3840420701,9914 MISSION VEGA RD,Residential,171,7594,4,,335454,325253,2,Santee Town Center Station,Light Rail,1243,65,100,3.0,17.4,yes
+3841011200,10314 PARK AVE,Residential,110,9491,1,,103924,149977,2,Santee Town Center Station,Light Rail,2483,55,80,2.5,17.4,yes
+3840804400,8826 BLUE BOY LN,Residential,111,9350,1,,71029,122556,2,Santee Town Center Station,Light Rail,2003,55,80,2.5,17.2,yes
+3842124300,8551 RHONE RD,Residential,110,9330,1,,33667,59350,2,Gillespie Field Station,Light Rail,2559,55,80,2.5,17.1,yes
+3840420603,9906 MISSION VEGA RD,Residential,171,7445,4,,347049,515530,2,Santee Town Center Station,Light Rail,1244,65,100,3.0,17.1,yes
+3841011700,10326 PARK AVE,Residential,111,9294,1,,165820,140942,2,Santee Town Center Station,Light Rail,2583,55,80,2.5,17.1,yes
+3840411303,9855 MISSION GREENS CT,Residential,171,9273,4,,349989,579217,2,Santee Town Center Station,Light Rail,2125,55,80,2.5,17.0,yes
+3840412401,9852 MISSION VIEJO CT,Residential,171,9233,4,,317905,436897,2,Santee Town Center Station,Light Rail,1584,55,80,2.5,17.0,yes
+3843603500,8703 LIND VERN CT,Residential,110,9270,1,,95603,143428,2,Gillespie Field Station,Light Rail,2609,55,80,2.5,17.0,yes
+3841903300,8541 PASEO DR,Residential,130,7425,2,,118061,133136,2,Gillespie Field Station,Light Rail,1260,65,100,3.0,17.0,yes
+3842125400,8550 PASEO DE LOS CASTILLOS,Residential,111,9250,1,,308843,588275,2,Gillespie Field Station,Light Rail,2352,55,80,2.5,17.0,yes
+3841011100,10318 PARK AVE,Residential,110,9207,1,,11988,15049,2,Santee Town Center Station,Light Rail,2534,55,80,2.5,16.9,yes
+3810410700,205 TOWN CENTER PKWY,Commercial,210,9227,1,,420000,420000,2,Santee Town Center Station,Light Rail,1708,55,80,2.5,16.9,yes
+3840411101,9860 BUENA VISTA AVE,Residential,171,9133,4,,464313,442422,2,Santee Town Center Station,Light Rail,2236,55,80,2.5,16.8,yes
+3840412001,9855 MISSION VIEJO CT,Residential,171,9128,4,,296467,431689,2,Santee Town Center Station,Light Rail,1800,55,80,2.5,16.8,yes
+3840802400,8781 BLUE BOY LN,Residential,109,9141,2,,204350,677948,2,Santee Town Center Station,Light Rail,2419,55,80,2.5,16.8,yes
+3843603400,8702 LIND VERN CT,Residential,120,9142,2,,213080,307783,2,Gillespie Field Station,Light Rail,2533,55,80,2.5,16.8,yes
+3842128100,9515 PASEO DE LOS CASTILLOS,Residential,111,9102,1,,265642,306723,2,Gillespie Field Station,Light Rail,2018,55,80,2.5,16.7,yes
+3840412701,9847 MISSION VEGA RD,Residential,171,8977,4,,340352,605608,2,Santee Town Center Station,Light Rail,1475,55,80,2.5,16.5,yes
+3840421904,8837 MISSION GREENS RD,Residential,171,9009,4,,630673,566386,2,Santee Town Center Station,Light Rail,1579,55,80,2.5,16.5,yes
+3840802300,8793 BLUE BOY LN,Residential,110,8977,1,,67603,118169,2,Santee Town Center Station,Light Rail,2345,55,80,2.5,16.5,yes
+3840803200,8809 BLUE BOY LN,Residential,110,8945,1,,43772,147907,2,Santee Town Center Station,Light Rail,2203,55,80,2.5,16.4,yes
+3844602100,8744 SUMMERCREST LN,Residential,111,8852,1,,74364,133128,2,Santee Town Center Station,Light Rail,2417,55,80,2.5,16.3,yes
+3842125600,9536 CORTE DE LA DONNA,Residential,111,8879,1,,262954,309761,2,Gillespie Field Station,Light Rail,2263,55,80,2.5,16.3,yes
+3841802000,10155 PROSPECT AVE,Residential,000,8829,1,,0,0,2,Gillespie Field Station,Light Rail,2330,55,80,2.5,16.2,yes
+3840803300,8821 BLUE BOY LN,Residential,110,8815,1,,9863,37440,2,Santee Town Center Station,Light Rail,2134,55,80,2.5,16.2,yes
+3840802900,8810 BLUEBOY LN,Residential,110,8795,1,,9863,36262,2,Santee Town Center Station,Light Rail,2148,55,80,2.5,16.2,yes
+3842310500,8508 RHONE RD,Residential,111,8795,1,,355285,463240,2,Gillespie Field Station,Light Rail,2569,55,80,2.5,16.2,yes
+3842129700,9527 PRYOR DR,Residential,111,8809,1,,263845,470100,2,Gillespie Field Station,Light Rail,2529,55,80,2.5,16.2,yes
+3842231700,8530 RHONE RD,Residential,111,8794,1,,246815,386508,2,Gillespie Field Station,Light Rail,2616,55,80,2.5,16.2,yes
+3840421801,8841 MISSION GREENS RD,Residential,171,8775,4,,267427,509306,2,Santee Town Center Station,Light Rail,1504,55,80,2.5,16.1,yes
+3840803100,8801 BLUE BOY LN,Residential,110,8740,1,,23062,157583,2,Santee Town Center Station,Light Rail,2274,55,80,2.5,16.1,yes
+3841902700,8546 HACIENDA RD,Residential,110,6976,1,,117575,13037,2,Gillespie Field Station,Light Rail,1307,65,100,3.0,16.0,yes
+3842231600,8534 RHONE RD,Residential,111,8701,1,,266350,296655,2,Gillespie Field Station,Light Rail,2640,55,80,2.5,16.0,yes
+3840804500,8818 BLUE BOY LN,Residential,111,8631,1,,210150,125453,2,Santee Town Center Station,Light Rail,2078,55,80,2.5,15.9,yes
+3841091400,10317 PARK AVE,Residential,130,8644,4,,262573,386988,2,Santee Town Center Station,Light Rail,2591,55,80,2.5,15.9,yes
+3841803100,8515 HUBBLES LN,Residential,110,8587,1,,99554,47770,2,Gillespie Field Station,Light Rail,2184,55,80,2.5,15.8,yes
+3841091200,8921 COTTONWOOD AVE,Residential,130,8627,3,,714000,331500,2,Santee Town Center Station,Light Rail,2495,55,80,2.5,15.8,yes
+3841091300,10315 PARK AVE,Residential,109,8546,2,,201580,359801,2,Santee Town Center Station,Light Rail,2543,55,80,2.5,15.7,yes
+3844601000,8703 SUMMERCREST LN,Residential,110,8464,1,,88024,121034,2,Gillespie Field Station,Light Rail,2423,55,80,2.5,15.5,yes
+3841901000,,Commercial,200,6697,0,,71947,0,2,Gillespie Field Station,Light Rail,1259,65,100,3.0,15.4,yes
+3841091500,10325 PARK AVE,Residential,110,8298,1,,114923,8821,2,Santee Town Center Station,Light Rail,2639,55,80,2.5,15.2,yes
+3841903900,8549 PASEO DR,Residential,110,8203,1,,177566,247409,2,Gillespie Field Station,Light Rail,1338,55,80,2.5,15.1,yes
+3815302600,9660 MISSION GORGE RD,Commercial,240,8093,1,,103620,853797,2,Santee Town Center Station,Light Rail,1781,55,80,2.5,14.9,yes
+3841804900,8523 HUBBLES LN,Residential,110,7978,1,,127947,32478,2,Gillespie Field Station,Light Rail,2226,55,80,2.5,14.7,yes
+3840422004,8833 MISSION GREENS RD,Residential,171,7996,4,,440186,545076,2,Santee Town Center Station,Light Rail,1656,55,80,2.5,14.7,yes
+3840805500,8770 BLUE BOY LN,Residential,111,7980,1,,187551,287579,2,Santee Town Center Station,Light Rail,2484,55,80,2.5,14.7,yes
+3841805400,8531 HUBBLES LN,Residential,120,7970,2,,356964,111550,2,Gillespie Field Station,Light Rail,2267,55,80,2.5,14.6,yes
+3844600500,9925 SUMMERTREE LN,Residential,111,7906,1,,612000,285600,2,Gillespie Field Station,Light Rail,2561,55,80,2.5,14.5,yes
+3840421402,8834 MISSION VEGA CT,Residential,171,7882,4,,290457,443879,2,Santee Town Center Station,Light Rail,1553,55,80,2.5,14.5,yes
+3840411004,9856 BUENA VISTA AVE,Residential,171,7834,4,,439842,610028,2,Santee Town Center Station,Light Rail,2243,55,80,2.5,14.4,yes
+3840805300,8802 BLUE BOY LN,Residential,111,7831,1,,247849,323290,2,Santee Town Center Station,Light Rail,2221,55,80,2.5,14.4,yes
+3842127700,9507 PASEO DE LOS CASTILLOS,Residential,111,7855,1,,319371,379252,2,Gillespie Field Station,Light Rail,2152,55,80,2.5,14.4,yes
+3840806600,8778 BLUE BOY LN,Residential,110,7760,1,,23535,68306,2,Santee Town Center Station,Light Rail,2418,55,80,2.5,14.3,yes
+3842126700,8517 RHONE RD,Residential,111,7788,1,,321541,319014,2,Gillespie Field Station,Light Rail,2440,55,80,2.5,14.3,yes
+3840806800,8792 BLUE BOY LN,Residential,111,7734,1,,530604,318362,2,Santee Town Center Station,Light Rail,2287,55,80,2.5,14.2,yes
+3840806500,8786 BLUE BOY LN,Residential,110,7666,1,,153266,658244,2,Santee Town Center Station,Light Rail,2353,55,80,2.5,14.1,yes
+3815302300,9740 MISSION GORGE RD,Commercial,240,6158,1,,83609,529812,2,Santee Town Center Station,Light Rail,1170,65,100,3.0,14.1,yes
+3841904000,8557 PASEO DR,Residential,111,7659,1,,414030,126967,2,Gillespie Field Station,Light Rail,1425,55,80,2.5,14.1,yes
+3840410901,9852 BUENA VISTA AVE,Residential,171,7621,4,,267129,379891,2,Santee Town Center Station,Light Rail,2250,55,80,2.5,14.0,yes
+3840421502,8838 MISSION VEGA CT,Residential,171,7556,4,,595413,587262,2,Santee Town Center Station,Light Rail,1489,55,80,2.5,13.9,yes
+3841614700,,Industrial,400,7564,0,,180711,0,2,Gillespie Field Station,Light Rail,1901,55,80,2.5,13.9,yes
+3843901500,8617 LOUIS LN,Residential,110,7537,1,,12458,29899,2,Gillespie Field Station,Light Rail,2211,55,80,2.5,13.8,yes
+3841900900,8538 S HACIENDA RD,Residential,110,5959,1,,94049,47016,2,Gillespie Field Station,Light Rail,1258,65,100,3.0,13.7,yes
+3843901600,8611 LOUIS LN,Residential,111,7398,1,,307211,187738,2,Gillespie Field Station,Light Rail,2165,55,80,2.5,13.6,yes
+3840411703,9850 MISSION GREENS CT,Residential,171,7413,4,,533033,492894,2,Santee Town Center Station,Light Rail,1915,55,80,2.5,13.6,yes
+3843901200,8635 LOUIS LN,Residential,111,7343,1,,232114,255327,2,Gillespie Field Station,Light Rail,2356,55,80,2.5,13.5,yes
+3843901400,8625 LOUIS LN,Residential,111,7309,1,,226008,380149,2,Gillespie Field Station,Light Rail,2260,55,80,2.5,13.4,yes
+3843901300,8629 LOUIS LN,Residential,111,7265,1,,118817,379277,2,Gillespie Field Station,Light Rail,2308,55,80,2.5,13.3,yes
+3841804100,8526 BRACS DR,Industrial,430,7239,1,,156809,284874,2,Gillespie Field Station,Light Rail,1567,55,80,2.5,13.3,yes
+3842124100,9516 PILOTS LN,Residential,111,7183,1,,210150,93254,2,Gillespie Field Station,Light Rail,2486,55,80,2.5,13.2,yes
+3842124000,8541 RHONE RD,Residential,111,7109,1,,445707,254689,2,Gillespie Field Station,Light Rail,2466,55,80,2.5,13.1,yes
+3842126000,9543 CORTE DE LA DONNA,Residential,111,7083,1,,277276,520480,2,Gillespie Field Station,Light Rail,2096,55,80,2.5,13.0,yes
+3842127500,9503 PASEO DE LOS CASTILLOS,Residential,111,7103,1,,401352,471151,2,Gillespie Field Station,Light Rail,2281,55,80,2.5,13.0,yes
+3844503800,8615 IAN WAY,Residential,111,7000,1,,447565,228693,2,Gillespie Field Station,Light Rail,2568,55,80,2.5,12.9,yes
+3844503700,8621 IAN WAY,Residential,111,7014,1,,429792,286521,2,Gillespie Field Station,Light Rail,2611,55,80,2.5,12.9,yes
+3842128200,9514 PASEO DE LOS CASTILLOS,Residential,110,7003,1,,319196,377900,2,Gillespie Field Station,Light Rail,2215,55,80,2.5,12.9,yes
+3842310600,8506 RHONE RD,Residential,111,7017,1,,390429,372581,2,Gillespie Field Station,Light Rail,2560,55,80,2.5,12.9,yes
+3842127400,9501 PASEO DE LOS CASTILLOS,Residential,111,6972,1,,276875,457018,2,Gillespie Field Station,Light Rail,2364,55,80,2.5,12.8,yes
+3842127600,9505 PASEO DE LOS CASTILLOS,Residential,111,6949,1,,258373,480071,2,Gillespie Field Station,Light Rail,2213,55,80,2.5,12.8,yes
+3841091100,8925 COTTONWOOD AVE,Residential,130,6979,4,,832320,478584,2,Santee Town Center Station,Light Rail,2457,55,80,2.5,12.8,yes
+3841903200,8565 PASEO DR,Residential,110,6907,1,,0,0,2,Gillespie Field Station,Light Rail,1503,55,80,2.5,12.7,yes
+3844504000,10208 PROSPECT AVE,Residential,111,6868,1,,750000,175000,2,Gillespie Field Station,Light Rail,2494,55,80,2.5,12.6,yes
+3844503900,8609 IAN WAY,Residential,110,6841,1,,58627,184842,2,Gillespie Field Station,Light Rail,2526,55,80,2.5,12.6,yes
+3841801800,8511 HUBBLES LN,Residential,111,6880,1,,143786,78392,2,Gillespie Field Station,Light Rail,2153,55,80,2.5,12.6,yes
+3841902800,8547 S HACIENDA RD,Residential,110,5397,1,,63948,47959,2,Gillespie Field Station,Light Rail,1308,65,100,3.0,12.4,yes
+3844600300,9910 SUMMERTREE LN,Residential,111,6681,1,,202851,304278,2,Santee Town Center Station,Light Rail,2510,55,80,2.5,12.3,yes
+3844602000,8740 SUMMERCREST LN,Residential,110,6621,1,,103866,169305,2,Gillespie Field Station,Light Rail,2621,55,80,2.5,12.2,yes
+3842128600,9500 PASEO DE LOS CASTILLOS,Residential,111,6627,1,,375386,563080,2,Gillespie Field Station,Light Rail,2493,55,80,2.5,12.2,yes
+3844600400,9920 SUMMERTREE LN,Residential,111,6552,1,,454124,187292,2,Santee Town Center Station,Light Rail,2514,55,80,2.5,12.0,yes
+3844502100,8602 IAN WAY,Residential,111,6429,1,,318601,246961,2,Gillespie Field Station,Light Rail,2373,55,80,2.5,11.8,yes
+3843604300,10051 BUENA VISTA AVE,Residential,111,6422,1,,358824,209774,2,Santee Town Center Station,Light Rail,2583,55,80,2.5,11.8,yes
+3844601900,8736 SUMMERCREST LN,Residential,111,6375,1,,280317,297117,2,Gillespie Field Station,Light Rail,2559,55,80,2.5,11.7,yes
+3844601600,8724 SUMMERCREST LN,Residential,112,6367,2,,282483,525114,2,Gillespie Field Station,Light Rail,2355,55,80,2.5,11.7,yes
+3842310700,8504 RHONE RD,Residential,111,6371,1,,238786,436408,2,Gillespie Field Station,Light Rail,2554,55,80,2.5,11.7,yes
+3841801900,8544 HUBBLES LN,Residential,110,6318,1,,171647,301865,2,Gillespie Field Station,Light Rail,2285,55,80,2.5,11.6,yes
+3844601700,8728 SUMMERCREST LN,Residential,110,6343,1,,93648,157104,2,Gillespie Field Station,Light Rail,2440,55,80,2.5,11.6,yes
+3844600800,8729 SUMMERCREST LN,Residential,111,6329,1,,180809,289931,2,Gillespie Field Station,Light Rail,2488,55,80,2.5,11.6,yes
+3841610800,8627 HACIENDA RD,Residential,111,6330,1,,411081,152249,2,Gillespie Field Station,Light Rail,1843,55,80,2.5,11.6,yes
+3844502400,8620 IAN WAY,Residential,110,6247,1,,368698,474024,2,Gillespie Field Station,Light Rail,2506,55,80,2.5,11.5,yes
+3844502000,8605 FIONA WAY,Residential,111,6269,1,,115297,166545,2,Gillespie Field Station,Light Rail,2314,55,80,2.5,11.5,yes
+3844600200,9935 BUENA VISTA AVE,Residential,111,6239,1,,206019,343371,2,Santee Town Center Station,Light Rail,2423,55,80,2.5,11.5,yes
+3844601800,8732 SUMMERCREST LN,Residential,110,6264,1,,85567,132451,2,Gillespie Field Station,Light Rail,2499,55,80,2.5,11.5,yes
+3844600900,8719 SUMMERCREST LN,Residential,110,6222,1,,100056,170438,2,Gillespie Field Station,Light Rail,2429,55,80,2.5,11.4,yes
+3844502500,8626 IAN WAY,Residential,110,6167,1,,298929,342408,2,Gillespie Field Station,Light Rail,2552,55,80,2.5,11.3,yes
+3844600600,8739 SUMMERCREST LN,Residential,111,6161,1,,183981,232806,2,Gillespie Field Station,Light Rail,2604,55,80,2.5,11.3,yes
+3842310800,9464 SLOPE ST,Residential,111,6135,1,,487093,378850,2,Gillespie Field Station,Light Rail,2571,55,80,2.5,11.3,yes
+3844502300,8614 IAN WAY,Residential,111,6122,1,,432972,189425,2,Gillespie Field Station,Light Rail,2462,55,80,2.5,11.2,yes
+3844502200,8608 IAN WAY,Residential,111,6080,1,,157612,118208,2,Gillespie Field Station,Light Rail,2418,55,80,2.5,11.2,yes
+3844501700,8623 FIONA WAY,Residential,110,6114,1,,15049,28719,2,Gillespie Field Station,Light Rail,2441,55,80,2.5,11.2,yes
+3844600100,9941 BUENA VISTA AVE,Residential,111,6108,1,,147328,239573,2,Santee Town Center Station,Light Rail,2427,55,80,2.5,11.2,yes
+3844600700,8735 SUMMERCREST LN,Residential,111,6109,1,,317031,329828,2,Gillespie Field Station,Light Rail,2548,55,80,2.5,11.2,yes
+3844502600,8632 IAN WAY,Residential,111,6068,1,,469053,304879,2,Gillespie Field Station,Light Rail,2597,55,80,2.5,11.1,yes
+3842128900,8544 PASEO DE LOS CASTILLOS,Residential,111,6050,1,,219526,474763,2,Gillespie Field Station,Light Rail,2308,55,80,2.5,11.1,yes
+3842128700,8538 PASEO DE LOS CASTILLOS,Residential,111,6050,1,,372000,566000,2,Gillespie Field Station,Light Rail,2261,55,80,2.5,11.1,yes
+3842128500,9502 PASEO DE LOS CASTILLOS,Residential,111,6032,1,,275831,282398,2,Gillespie Field Station,Light Rail,2432,55,80,2.5,11.1,yes
+3842128400,9504 PASEO DE LOS CASTILLOS,Residential,111,6019,1,,352631,415339,2,Gillespie Field Station,Light Rail,2364,55,80,2.5,11.1,yes
+3842128300,9506 PASEO DE LOS CASTILLOS,Residential,111,6023,1,,333044,394022,2,Gillespie Field Station,Light Rail,2301,55,80,2.5,11.1,yes
+3844501900,8611 FIONA WAY,Residential,110,5951,1,,96750,146430,2,Gillespie Field Station,Light Rail,2352,55,80,2.5,10.9,yes
+3841614500,,Commercial,200,5891,0,,72499,0,2,Gillespie Field Station,Light Rail,1839,55,80,2.5,10.8,yes
+3844501800,8617 FIONA WAY,Residential,111,5826,1,,273000,512000,2,Gillespie Field Station,Light Rail,2397,55,80,2.5,10.7,yes
+3844501600,8629 FIONA WAY,Residential,110,5822,1,,403482,288188,2,Gillespie Field Station,Light Rail,2489,55,80,2.5,10.7,yes
+3844501500,8635 FIONA WAY,Residential,111,5846,1,,323983,188985,2,Gillespie Field Station,Light Rail,2535,55,80,2.5,10.7,yes
+3841903800,9833 PROSPECT AVE,Industrial,400,5851,0,,159515,0,2,Gillespie Field Station,Light Rail,1483,55,80,2.5,10.7,yes
+3842121400,8537 RHONE RD,Residential,111,5752,1,,612000,219300,2,Gillespie Field Station,Light Rail,2478,55,80,2.5,10.6,yes
+3844500400,8622 FIONA WAY,Residential,111,5710,1,,221577,206067,2,Gillespie Field Station,Light Rail,2349,55,80,2.5,10.5,yes
+3841611000,9860 PROSPECT AVE,Residential,110,5646,1,,0,0,2,Gillespie Field Station,Light Rail,1631,55,80,2.5,10.4,yes
+3843901700,10112 PROSPECT AVE,Residential,111,5585,1,,217523,221872,2,Gillespie Field Station,Light Rail,2149,55,80,2.5,10.3,yes
+3844500600,8634 FIONA WAY,Residential,110,5530,1,,94049,139511,2,Gillespie Field Station,Light Rail,2446,55,80,2.5,10.2,yes
+3844500100,8604 FIONA WAY,Residential,110,5558,1,,55184,113620,2,Gillespie Field Station,Light Rail,2209,55,80,2.5,10.2,yes
+3844500500,8628 FIONA WAY,Residential,110,5486,1,,125598,340230,2,Gillespie Field Station,Light Rail,2399,55,80,2.5,10.1,yes
+3841615000,,Unknown,000,5509,0,,0,0,2,Gillespie Field Station,Light Rail,1906,55,80,2.5,10.1,yes
+3844500200,8610 FIONA WAY,Residential,111,5442,1,,382070,397277,2,Gillespie Field Station,Light Rail,2257,55,80,2.5,10.0,yes
+3844500300,8616 FIONA WAY,Residential,111,5310,1,,221577,247430,2,Gillespie Field Station,Light Rail,2303,55,80,2.5,9.8,yes
+3841613900,8619 HACIENDA RD,Residential,110,5064,1,,326330,220269,2,Gillespie Field Station,Light Rail,1744,55,80,2.5,9.3,yes
+3815302500,9710 MISSION GORGE RD,Commercial,240,4947,0,,63893,405458,2,Santee Town Center Station,Light Rail,1531,55,80,2.5,9.1,yes
+3840807000,10120 BUENA VISTA AVE,Residential,111,3961,1,,337717,225145,2,Santee Town Center Station,Light Rail,2595,55,80,2.5,7.3,yes
+3841903400,,Residential,190,3082,0,,0,0,2,Gillespie Field Station,Light Rail,1359,55,80,2.5,5.7,yes
+3815302900,,Government,000,2192,0,,0,0,2,Santee Town Center Station,Light Rail,1019,65,100,3.0,5.0,no (public or institutional)

@@ -1,0 +1,65 @@
+{
+ "slug": "national-city",
+ "name": "National City",
+ "county": "San Diego",
+ "population": 56173,
+ "half_mile": true,
+ "totals": {
+  "lots": 1031,
+  "acres": 452.3,
+  "sb79_homes": 37398,
+  "existing": 2456
+ },
+ "excluded": {
+  "lots": 149,
+  "acres": 350.0,
+  "sb79_homes": 37901,
+  "existing": 219
+ },
+ "by_station": [
+  {
+   "station": "24th Street Station",
+   "lots": 502,
+   "acres": 334.4,
+   "sb79_homes": 28039,
+   "existing": 1102,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "8th Street Station",
+   "lots": 529,
+   "acres": 117.9,
+   "sb79_homes": 9359,
+   "existing": 1354,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 297,
+   "acres": 243.1,
+   "sb79_homes": 20262,
+   "existing": 161
+  },
+  {
+   "use": "Commercial",
+   "lots": 265,
+   "acres": 114.4,
+   "sb79_homes": 9662,
+   "existing": 652
+  },
+  {
+   "use": "Residential",
+   "lots": 469,
+   "acres": 94.8,
+   "sb79_homes": 7474,
+   "existing": 1643
+  }
+ ],
+ "tiers": {
+  "T2": 1031
+ }
+}

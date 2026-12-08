@@ -1,0 +1,117 @@
+{
+ "slug": "oceanside",
+ "name": "Oceanside",
+ "county": "San Diego",
+ "population": 174068,
+ "half_mile": true,
+ "totals": {
+  "lots": 4718,
+  "acres": 1907.5,
+  "sb79_homes": 168944,
+  "existing": 17439
+ },
+ "excluded": {
+  "lots": 238,
+  "acres": 1291.5,
+  "sb79_homes": 120439,
+  "existing": 57
+ },
+ "by_station": [
+  {
+   "station": "Rancho Del Oro Station",
+   "lots": 576,
+   "acres": 390.5,
+   "sb79_homes": 36038,
+   "existing": 1518,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "College Blvd Station",
+   "lots": 1120,
+   "acres": 396.4,
+   "sb79_homes": 34367,
+   "existing": 1276,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Crouch St Station",
+   "lots": 659,
+   "acres": 363.4,
+   "sb79_homes": 31973,
+   "existing": 1977,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Coast Hwy Station",
+   "lots": 952,
+   "acres": 258.8,
+   "sb79_homes": 23179,
+   "existing": 2870,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "El Camino Real Station",
+   "lots": 176,
+   "acres": 208.3,
+   "sb79_homes": 18342,
+   "existing": 1398,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Oceanside Transit Center",
+   "lots": 989,
+   "acres": 161.8,
+   "sb79_homes": 13801,
+   "existing": 6980,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Melrose Dr Station",
+   "lots": 246,
+   "acres": 128.3,
+   "sb79_homes": 11244,
+   "existing": 1420,
+   "tier": 2,
+   "line": "Commuter Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 4127,
+   "acres": 1135.9,
+   "sb79_homes": 97671,
+   "existing": 14566
+  },
+  {
+   "use": "Commercial",
+   "lots": 408,
+   "acres": 369.7,
+   "sb79_homes": 34658,
+   "existing": 1755
+  },
+  {
+   "use": "Industrial",
+   "lots": 181,
+   "acres": 357.6,
+   "sb79_homes": 32187,
+   "existing": 532
+  },
+  {
+   "use": "Unknown",
+   "lots": 2,
+   "acres": 44.3,
+   "sb79_homes": 4427,
+   "existing": 586
+  }
+ ],
+ "tiers": {
+  "T2": 4718
+ }
+}

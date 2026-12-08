@@ -1,0 +1,74 @@
+{
+ "slug": "escondido",
+ "name": "Escondido",
+ "county": "San Diego",
+ "population": 151038,
+ "half_mile": true,
+ "totals": {
+  "lots": 747,
+  "acres": 467.2,
+  "sb79_homes": 40509,
+  "existing": 2576
+ },
+ "excluded": {
+  "lots": 60,
+  "acres": 141.6,
+  "sb79_homes": 13477,
+  "existing": 7
+ },
+ "by_station": [
+  {
+   "station": "Escondido Transit Center",
+   "lots": 580,
+   "acres": 312.1,
+   "sb79_homes": 26556,
+   "existing": 2450,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Nordahl Rd Station",
+   "lots": 166,
+   "acres": 155.0,
+   "sb79_homes": 13941,
+   "existing": 126,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Park & Market Station",
+   "lots": 1,
+   "acres": 0.1,
+   "sb79_homes": 12,
+   "existing": 0,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 250,
+   "acres": 230.7,
+   "sb79_homes": 20420,
+   "existing": 189
+  },
+  {
+   "use": "Commercial",
+   "lots": 177,
+   "acres": 144.3,
+   "sb79_homes": 12178,
+   "existing": 569
+  },
+  {
+   "use": "Residential",
+   "lots": 320,
+   "acres": 92.1,
+   "sb79_homes": 7912,
+   "existing": 1818
+  }
+ ],
+ "tiers": {
+  "T2": 747
+ }
+}

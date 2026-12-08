@@ -1,0 +1,802 @@
+apn,address,land_use,use_code,lot_sq_ft,homes_today,year_built_unknown,land_value,building_value,tier,station,service,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+7740111119,250 LA CRESTA HEIGHTS RD,Residential,091,972721,2,,0,361123,2,Encanto/62nd St Station,Light Rail,290,65,100,3.0,2233.1,yes
+2284001600,657 N COUNTRY CLUB LN,Residential,100,897388,0,,1444458,0,2,Nordahl Rd Station,Commuter Rail,1697,55,80,2.5,1648.1,yes
+2320301500,762 COUNTRY CLUB LN,Residential,100,522438,0,,854116,0,2,Nordahl Rd Station,Commuter Rail,2618,55,80,2.5,959.5,yes
+1841813300,2102 VICTORY DR,Residential,111,385962,1,,557530,69687,2,Buena Creek Station,Commuter Rail,1099,65,100,3.0,886.0,yes
+1842802600,,Residential,100,448364,0,,581400,0,2,Buena Creek Station,Commuter Rail,2499,55,80,2.5,823.4,yes
+2284002200,,Residential,100,398083,0,,640583,0,2,Nordahl Rd Station,Commuter Rail,1430,55,80,2.5,731.1,yes
+1841630300,2130 S SANTA FE AVE,Residential,160,217514,100,,5682226,16987493,2,Buena Creek Station,Commuter Rail,197,85,140,4.0,699.1,yes
+1840405300,,Government,000,208998,0,,0,0,2,Buena Creek Station,Commuter Rail,0,85,140,4.0,671.7,no (public or institutional)
+1841222500,2229 PRIMROSE AVE,Residential,100,258641,0,,386427,0,2,Buena Creek Station,Commuter Rail,1113,65,100,3.0,593.8,yes
+1840403700,2001 HARTWRIGHT RD,Commercial,320,141596,53,,1442989,842147,2,Buena Creek Station,Commuter Rail,140,85,140,4.0,455.1,yes
+1841810400,340 ESTRELITA DR,Irrigated Farm,580,245533,1,,207910,279906,2,Buena Creek Station,Commuter Rail,1733,55,80,2.5,450.9,yes
+2170820800,2357 S SANTA FE AVE,Residential,100,241394,0,,6367248,0,2,Buena Creek Station,Commuter Rail,2362,55,80,2.5,443.3,yes
+1841630400,2130 S SANTA FE AVE,Residential,160,190401,100,,5327087,16987493,2,Buena Creek Station,Commuter Rail,502,65,100,3.0,437.1,yes
+1841812200,2103 VICTORY DR,Residential,111,184083,1,,487829,83626,2,Buena Creek Station,Commuter Rail,953,65,100,3.0,422.6,yes
+1841812800,2022 VICTORY DR,Residential,111,227706,1,,371422,341708,2,Buena Creek Station,Commuter Rail,1620,55,80,2.5,418.2,yes
+1841814200,,Irrigated Farm,580,221188,0,,265302,50937,2,Buena Creek Station,Commuter Rail,1969,55,80,2.5,406.2,yes
+1841331700,2244 S SANTA FE AVE,Industrial,430,212277,1,,1521676,3701814,2,Buena Creek Station,Commuter Rail,1397,55,80,2.5,389.9,yes
+1841620300,1971 BUENA CREEK RD,Residential,111,153846,1,,225366,11376,2,Buena Creek Station,Commuter Rail,591,65,100,3.0,353.2,yes
+1843027300,,Government,861,140425,0,,0,0,2,Buena Creek Station,Commuter Rail,1282,65,100,3.0,322.4,no (public or institutional)
+1841812600,2018 VICTORY DR,Residential,111,138121,1,,44973,36262,2,Buena Creek Station,Commuter Rail,1275,65,100,3.0,317.1,yes
+1841918200,2305 BELLA VISTA DR,Residential,100,150680,0,,878452,93775,2,Buena Creek Station,Commuter Rail,2579,55,80,2.5,276.7,yes
+1841810300,262 ESTRELITA DR,Residential,111,146189,1,,717806,139378,2,Buena Creek Station,Commuter Rail,1509,55,80,2.5,268.5,yes
+1840500600,2124 BUENA CREEK RD,Residential,110,141288,1,,376240,156761,2,Buena Creek Station,Commuter Rail,2229,55,80,2.5,259.5,yes
+1840404600,1863 DEVON PL,Commercial,291,112197,71,,2865261,10930442,2,Buena Creek Station,Commuter Rail,784,65,100,3.0,257.6,yes
+1841813000,2028 VICTORY DR,Residential,111,127655,1,,238265,184755,2,Buena Creek Station,Commuter Rail,1967,55,80,2.5,234.4,yes
+1840610500,2015 BUENA CREEK RD,Residential,111,101704,1,,455129,159294,2,Buena Creek Station,Commuter Rail,908,65,100,3.0,233.5,yes
+1841814800,1927 VICTORY DR,Residential,111,101255,1,,530604,106120,2,Buena Creek Station,Commuter Rail,1167,65,100,3.0,232.4,yes
+1841212500,148 ROBELINI DR,Industrial,430,95156,536,,1118311,1136348,2,Buena Creek Station,Commuter Rail,469,65,100,3.0,218.4,yes
+1840615100,2072 BUENA CREEK RD,Residential,110,91970,1,,223822,125072,2,Buena Creek Station,Commuter Rail,1290,65,100,3.0,211.1,yes
+1841620200,,Residential,100,85995,0,,27535,0,2,Buena Creek Station,Commuter Rail,702,65,100,3.0,197.4,yes
+1840404500,1863 DEVON PL,Commercial,291,84943,71,,2122416,0,2,Buena Creek Station,Commuter Rail,1018,65,100,3.0,195.0,yes
+2172601400,2466 BELLA VISTA DR,Residential,100,105359,0,,540600,0,2,Buena Creek Station,Commuter Rail,2314,55,80,2.5,193.5,yes
+1841814300,2106 VICTORY DR,Residential,130,101730,2,,199795,78374,2,Buena Creek Station,Commuter Rail,1794,55,80,2.5,186.8,yes
+1840240500,,Government,000,101407,0,,0,0,2,Buena Creek Station,Commuter Rail,1906,55,80,2.5,186.2,no (public or institutional)
+1841814900,1932 VICTORY DR,Residential,111,101232,1,,697200,132800,2,Buena Creek Station,Commuter Rail,1349,55,80,2.5,185.9,yes
+4992504400,8725 BROADWAY,Commercial,240,100581,1,,4783051,3006484,2,Spring Street Station,Light Rail,2559,55,80,2.5,184.7,yes
+1843016000,,Government,860,99523,0,,0,0,2,Buena Creek Station,Commuter Rail,1890,55,80,2.5,182.8,no (public or institutional)
+1840400400,1822 YORK DR,Residential,100,73854,0,,780861,0,2,Buena Creek Station,Commuter Rail,1285,65,100,3.0,169.5,yes
+1841810100,262 ESTRELITA DR,Irrigated Farm,560,92004,0,,458559,1392,2,Buena Creek Station,Commuter Rail,1327,55,80,2.5,169.0,yes
+2320301600,2627 GINGER WAY,Residential,111,91487,1,,1122000,816000,2,Nordahl Rd Station,Commuter Rail,2632,55,80,2.5,168.0,yes
+1831423102,134 CALLE QUINN,Residential,172,91072,9,,1728949,3358722,2,Buena Creek Station,Commuter Rail,2286,55,80,2.5,167.3,yes
+1841814700,,Government,000,72442,0,,0,0,2,Buena Creek Station,Commuter Rail,1194,65,100,3.0,166.3,no (public or institutional)
+1840611000,1890 CATHAN LN,Residential,111,89535,1,,303617,735336,2,Buena Creek Station,Commuter Rail,2152,55,80,2.5,164.4,yes
+1831512900,1812 ANNA LN,Institutional,710,88358,0,,320288,689267,2,Buena Creek Station,Commuter Rail,1968,55,80,2.5,162.3,no (public or institutional)
+2172610300,2218 CHERIMOYA DR,Residential,110,88276,1,,215863,71947,2,Buena Creek Station,Commuter Rail,1727,55,80,2.5,162.1,yes
+4992504600,3743 FAIRWAY DR,Residential,160,87749,68,,6494592,9551496,2,Spring Street Station,Light Rail,2566,55,80,2.5,161.2,yes
+1840613100,1802 HARTWRIGHT RD,Residential,110,80642,1,,307453,266088,2,Buena Creek Station,Commuter Rail,1361,55,80,2.5,148.1,yes
+1831511000,1864 ANNA LN,Residential,110,80552,1,,151414,39954,2,Buena Creek Station,Commuter Rail,1731,55,80,2.5,147.9,yes
+1841212000,206 ROBELINI DR,Residential,111,63118,1,,503330,51415,2,Buena Creek Station,Commuter Rail,716,65,100,3.0,144.9,yes
+1841630600,2101 S SANTA FE AVE,Residential,000,44826,27,,0,0,2,Buena Creek Station,Commuter Rail,55,85,140,4.0,144.1,yes
+2283903800,2638 GINGER WAY,Residential,110,77681,1,,70435,250920,2,Nordahl Rd Station,Commuter Rail,1784,55,80,2.5,142.7,yes
+2171024900,,Industrial,400,77327,0,,271221,0,2,Buena Creek Station,Commuter Rail,2571,55,80,2.5,142.0,yes
+1840403400,1868 DEVON PL,Residential,111,61042,1,,222848,30727,2,Buena Creek Station,Commuter Rail,512,65,100,3.0,140.1,yes
+2170410400,321 MORGAN PL,Residential,111,75536,1,,534559,356359,2,Buena Creek Station,Commuter Rail,2387,55,80,2.5,138.7,yes
+2172601100,2317 CHERIMOYA DR,Industrial,410,75257,1,,1298917,692756,2,Buena Creek Station,Commuter Rail,1812,55,80,2.5,138.2,yes
+1840500500,2104 BUENA CREEK RD,Residential,112,74679,1,,238260,728887,2,Buena Creek Station,Commuter Rail,2153,55,80,2.5,137.2,yes
+1841811200,588 ESTRELITA DR,Residential,112,74327,2,,659011,109961,2,Buena Creek Station,Commuter Rail,2346,55,80,2.5,136.5,yes
+1840612100,1805 HARTWRIGHT RD,Residential,111,73767,1,,189287,201139,2,Buena Creek Station,Commuter Rail,1351,55,80,2.5,135.5,yes
+1841813800,414 ESTRELITA DR,Residential,111,73029,1,,406202,243720,2,Buena Creek Station,Commuter Rail,2296,55,80,2.5,134.1,yes
+2172601200,,Industrial,400,72171,0,,35075,0,2,Buena Creek Station,Commuter Rail,2156,55,80,2.5,132.5,yes
+1841213900,2140 PRIMROSE AVE,Residential,099,55845,1,,446588,168121,2,Buena Creek Station,Commuter Rail,1104,65,100,3.0,128.2,yes
+1841214000,2144 PRIMROSE AVE,Residential,111,55604,1,,427063,277288,2,Buena Creek Station,Commuter Rail,909,65,100,3.0,127.6,yes
+1841918000,2241 BELLA VISTA DR,Residential,111,68845,1,,103768,159044,2,Buena Creek Station,Commuter Rail,2617,55,80,2.5,126.4,yes
+1840611600,1744 HARTWRIGHT RD,Residential,111,66852,1,,21602,238671,2,Buena Creek Station,Commuter Rail,1502,55,80,2.5,122.8,yes
+1841620500,1945 BUENA CREEK RD,Residential,109,38128,2,,350000,150000,2,Buena Creek Station,Commuter Rail,47,85,140,4.0,122.5,yes
+1841911500,2351 BELLA VISTA DR,Residential,110,66554,1,,41212,103484,2,Buena Creek Station,Commuter Rail,2579,55,80,2.5,122.2,yes
+2172601800,,Government,000,66465,0,,0,0,2,Buena Creek Station,Commuter Rail,1959,55,80,2.5,122.1,no (public or institutional)
+2172610100,,Government,000,66424,0,,0,0,2,Buena Creek Station,Commuter Rail,1566,55,80,2.5,122.0,no (public or institutional)
+2172601500,2390 CHERIMOYA DR,Residential,111,65702,1,,153686,186356,2,Buena Creek Station,Commuter Rail,2571,55,80,2.5,120.7,yes
+1840615000,2076 BUENA CREEK RD,Residential,110,52197,1,,418838,544522,2,Buena Creek Station,Commuter Rail,1242,65,100,3.0,119.8,yes
+1832112800,,Residential,100,64919,0,,195952,0,2,Buena Creek Station,Commuter Rail,1748,55,80,2.5,119.2,yes
+1840612300,1823 HARTWRIGHT RD,Residential,110,51247,1,,239846,143903,2,Buena Creek Station,Commuter Rail,1191,65,100,3.0,117.6,yes
+1841812400,1947 VICTORY DR,Residential,110,50650,1,,61949,12458,2,Buena Creek Station,Commuter Rail,1083,65,100,3.0,116.3,yes
+1840614400,2050 BUENA VILLAGE DR,Residential,112,62977,1,,754378,624454,2,Buena Creek Station,Commuter Rail,1927,55,80,2.5,115.7,yes
+1840505400,1616 YORK DR,Residential,111,62950,1,,184425,184425,2,Buena Creek Station,Commuter Rail,2583,55,80,2.5,115.6,yes
+1840401900,1850 YORK DR,Residential,100,49480,0,,1415000,0,2,Buena Creek Station,Commuter Rail,1286,65,100,3.0,113.6,yes
+1840614200,2022 BUENA VILLAGE DR,Residential,111,60879,1,,263765,799824,2,Buena Creek Station,Commuter Rail,1877,55,80,2.5,111.8,yes
+1841640600,,Government,000,47936,0,,0,0,2,Buena Creek Station,Commuter Rail,248,65,100,3.0,110.0,no (public or institutional)
+1842600900,2145 BUENA CREEK RD,Residential,110,59309,1,,146678,331618,2,Buena Creek Station,Commuter Rail,2316,55,80,2.5,108.9,yes
+1840614600,,Residential,100,58899,0,,514154,0,2,Buena Creek Station,Commuter Rail,1509,55,80,2.5,108.2,yes
+1841610300,1923 HARTWRIGHT RD,Residential,111,46876,1,,568669,284333,2,Buena Creek Station,Commuter Rail,511,65,100,3.0,107.6,yes
+1840613200,,Residential,100,46424,0,,144892,0,2,Buena Creek Station,Commuter Rail,1217,65,100,3.0,106.6,yes
+2170812400,,Residential,100,56767,0,,124289,0,2,Buena Creek Station,Commuter Rail,2466,55,80,2.5,104.3,yes
+1841610500,1910 HARTWRIGHT RD,Residential,111,44863,1,,406202,203100,2,Buena Creek Station,Commuter Rail,548,65,100,3.0,103.0,yes
+1841113200,1944 S SANTA FE AVE,Commercial,370,43732,0,,524972,453013,2,Buena Creek Station,Commuter Rail,1266,65,100,3.0,100.4,yes
+1840615300,1979 VALINDO WAY,Residential,111,43671,1,,146528,304183,2,Buena Creek Station,Commuter Rail,869,65,100,3.0,100.3,yes
+1840503600,2148 BUENA CREEK RD,Residential,120,54440,2,,155495,209241,2,Buena Creek Station,Commuter Rail,2377,55,80,2.5,100.0,yes
+1840611700,1733 HARTWRIGHT RD,Residential,111,53906,1,,678300,321300,2,Buena Creek Station,Commuter Rail,1503,55,80,2.5,99.0,yes
+1841810900,542 ESTRELITA DR,Residential,111,53910,1,,425343,371131,2,Buena Creek Station,Commuter Rail,2295,55,80,2.5,99.0,yes
+2284001500,420 COUNTRY CLUB DR,Residential,100,53807,0,,82893,0,2,Nordahl Rd Station,Commuter Rail,1599,55,80,2.5,98.8,yes
+1840612000,1789 HARTWRIGHT RD,Residential,110,52982,1,,280299,523040,2,Buena Creek Station,Commuter Rail,1581,55,80,2.5,97.3,yes
+1831510100,1902 S SANTA FE AVE,Commercial,210,52669,1,,928466,23209,2,Buena Creek Station,Commuter Rail,1812,55,80,2.5,96.7,yes
+1841810700,530 ESTRELITA DR,Residential,111,51962,1,,328390,43141,2,Buena Creek Station,Commuter Rail,2263,55,80,2.5,95.4,yes
+1840502600,2138 BUENA CREEK RD,Residential,111,51233,1,,530604,175099,2,Buena Creek Station,Commuter Rail,2547,55,80,2.5,94.1,yes
+1840614300,2036 BUENA VILLAGE DR,Residential,112,50569,2,,612938,742701,2,Buena Creek Station,Commuter Rail,1885,55,80,2.5,92.9,yes
+1831423700,104 HANNALEI DR,Industrial,430,50459,0,,445982,561600,2,Buena Creek Station,Commuter Rail,2335,55,80,2.5,92.7,yes
+2172601300,2362 CHERIMOYA DR,Residential,110,49535,1,,21405,28719,2,Buena Creek Station,Commuter Rail,2374,55,80,2.5,91.0,yes
+2172610200,2246 CHERIMOYA DR,Residential,109,48898,2,,330981,267054,2,Buena Creek Station,Commuter Rail,1886,55,80,2.5,89.8,yes
+1841221700,2183 PRIMROSE AVE,Residential,111,38810,1,,34048,229745,2,Buena Creek Station,Commuter Rail,928,65,100,3.0,89.1,yes
+1840213200,1777 MONTGOMERY DR,Residential,099,48071,1,,162858,154231,2,Buena Creek Station,Commuter Rail,2557,55,80,2.5,88.3,yes
+1841810200,,Residential,100,47846,0,,112859,0,2,Buena Creek Station,Commuter Rail,1572,55,80,2.5,87.9,yes
+1840611900,1732 HARTWRIGHT RD,Residential,111,47716,1,,557756,221985,2,Buena Creek Station,Commuter Rail,1892,55,80,2.5,87.6,yes
+1840614100,2010 BUENA VILLAGE DR,Residential,111,47535,1,,329144,855784,2,Buena Creek Station,Commuter Rail,1836,55,80,2.5,87.3,yes
+1840403900,1822 DEVON PL,Residential,110,37897,1,,30598,100126,2,Buena Creek Station,Commuter Rail,1046,65,100,3.0,87.0,yes
+1840615600,2044 BUENA CREEK RD,Residential,111,37912,1,,47653,270032,2,Buena Creek Station,Commuter Rail,1147,65,100,3.0,87.0,yes
+1841812000,2026 VICTORY DR,Residential,111,47288,1,,148042,271562,2,Buena Creek Station,Commuter Rail,2295,55,80,2.5,86.8,yes
+1841120700,110 EL VALLE OPULENTO,Residential,109,37743,2,,541216,152710,2,Buena Creek Station,Commuter Rail,877,65,100,3.0,86.6,yes
+2170820400,2323 S SANTA FE AVE,Industrial,410,47024,0,,102712,374209,2,Buena Creek Station,Commuter Rail,2045,55,80,2.5,86.4,yes
+1840222500,1665 YORK DR,Residential,109,46515,2,,266386,429410,2,Buena Creek Station,Commuter Rail,2119,55,80,2.5,85.4,yes
+2283903500,481 ROSS DR,Residential,111,46467,1,,187561,312163,2,Nordahl Rd Station,Commuter Rail,1643,55,80,2.5,85.3,yes
+2172611000,2520 BELLA VISTA DR,Residential,111,46190,1,,328363,197017,2,Buena Creek Station,Commuter Rail,2076,55,80,2.5,84.8,yes
+1840611500,1738 HARTWRIGHT RD,Residential,111,46035,1,,307387,307387,2,Buena Creek Station,Commuter Rail,1939,55,80,2.5,84.5,yes
+1831421800,116 HANNALEI DR,Residential,110,45948,1,,254240,15976,2,Buena Creek Station,Commuter Rail,2602,55,80,2.5,84.4,yes
+1840611800,1726 HARTWRIGHT RD,Residential,110,45982,1,,27300,204926,2,Buena Creek Station,Commuter Rail,1897,55,80,2.5,84.4,yes
+2170304300,2255 PRIMROSE AVE,Residential,111,45922,1,,910261,73955,2,Buena Creek Station,Commuter Rail,1571,55,80,2.5,84.3,yes
+1841610900,1960 BUENA CREEK RD,Residential,111,36561,1,,457776,140454,2,Buena Creek Station,Commuter Rail,251,65,100,3.0,83.9,yes
+2284002300,558 COUNTRY CLUB LN,Residential,100,45656,0,,69076,0,2,Nordahl Rd Station,Commuter Rail,1437,55,80,2.5,83.8,yes
+1841613300,,Government,000,36494,0,,0,0,2,Buena Creek Station,Commuter Rail,601,65,100,3.0,83.8,no (public or institutional)
+1840400800,1866 DEVON PL,Residential,110,36351,1,,244293,43958,2,Buena Creek Station,Commuter Rail,550,65,100,3.0,83.5,yes
+1842901100,,Government,860,36268,0,,0,0,2,Buena Creek Station,Commuter Rail,714,65,100,3.0,83.3,no (public or institutional)
+1841810800,526 ESTRELITA DR,Residential,111,45119,1,,90153,265328,2,Buena Creek Station,Commuter Rail,2587,55,80,2.5,82.9,yes
+2283903400,509 ROSS DR,Residential,111,44501,1,,357023,644223,2,Nordahl Rd Station,Commuter Rail,1833,55,80,2.5,81.7,yes
+1832112700,233 EL VALLE OPULENTO,Residential,110,44182,1,,86666,60659,2,Buena Creek Station,Commuter Rail,1925,55,80,2.5,81.1,yes
+1840613000,1750 HARTWRIGHT RD,Residential,110,44093,1,,305388,257556,2,Buena Creek Station,Commuter Rail,1609,55,80,2.5,81.0,yes
+1841811100,,Residential,100,44098,0,,97190,0,2,Buena Creek Station,Commuter Rail,2322,55,80,2.5,81.0,yes
+1841913700,2543 BELLA VISTA DR,Residential,120,44026,2,,101016,336653,2,Buena Creek Station,Commuter Rail,2235,55,80,2.5,80.9,yes
+2283903300,511 ROSS DR,Residential,110,43730,1,,119916,236647,2,Nordahl Rd Station,Commuter Rail,1871,55,80,2.5,80.3,yes
+1841813100,,Residential,100,43584,0,,143539,0,2,Buena Creek Station,Commuter Rail,2098,55,80,2.5,80.0,yes
+1840212900,1901 YORK DR,Residential,111,43429,1,,180646,360566,2,Buena Creek Station,Commuter Rail,2048,55,80,2.5,79.8,yes
+1840405400,,Government,000,34277,0,,0,0,2,Buena Creek Station,Commuter Rail,714,65,100,3.0,78.7,no (public or institutional)
+2172610600,239 ESTRELITA DR,Residential,110,42700,1,,137964,206962,2,Buena Creek Station,Commuter Rail,1816,55,80,2.5,78.4,yes
+2283902000,2635 GINGER WAY,Residential,110,42633,1,,24238,43326,2,Nordahl Rd Station,Commuter Rail,2379,55,80,2.5,78.3,yes
+1841221600,2155 PRIMROSE AVE,Residential,110,34071,1,,29011,17406,2,Buena Creek Station,Commuter Rail,1090,65,100,3.0,78.2,yes
+1841311600,180 PALMYRA DR,Residential,112,34025,1,,173354,239041,2,Buena Creek Station,Commuter Rail,960,65,100,3.0,78.1,yes
+2172610700,275 ESTRELITA DR,Residential,111,42281,1,,275077,495518,2,Buena Creek Station,Commuter Rail,1902,55,80,2.5,77.7,yes
+1840501000,2126 BUENA CREEK RD,Residential,111,42239,1,,133969,313195,2,Buena Creek Station,Commuter Rail,2333,55,80,2.5,77.6,yes
+2172611300,2528 BELLA VISTA DR,Residential,111,41991,1,,440000,385000,2,Buena Creek Station,Commuter Rail,2108,55,80,2.5,77.1,yes
+1840501900,2128 BUENA CREEK RD,Residential,110,41662,1,,31154,134736,2,Buena Creek Station,Commuter Rail,2631,55,80,2.5,76.5,yes
+1841310900,2148 S SANTA FE AVE,Residential,110,33131,1,,111694,83706,2,Buena Creek Station,Commuter Rail,519,65,100,3.0,76.1,yes
+1840404400,1818 DEVON PL,Residential,111,32985,1,,256230,293015,2,Buena Creek Station,Commuter Rail,1121,65,100,3.0,75.7,yes
+1841910600,425 ESTRELITA DR,Residential,111,40853,1,,273126,242644,2,Buena Creek Station,Commuter Rail,2500,55,80,2.5,75.0,yes
+1841620400,,Residential,100,32441,0,,225000,0,2,Buena Creek Station,Commuter Rail,490,65,100,3.0,74.5,yes
+1841213800,,Government,000,32280,0,,0,0,2,Buena Creek Station,Commuter Rail,459,65,100,3.0,74.1,no (public or institutional)
+1841812100,560 ESTRELITA DR,Residential,111,40336,1,,275077,137536,2,Buena Creek Station,Commuter Rail,2479,55,80,2.5,74.1,yes
+1841613200,1928 BUENA CREEK RD,Residential,130,22763,4,,81967,476985,2,Buena Creek Station,Commuter Rail,105,85,140,4.0,73.2,yes
+1842601600,2106 WALNUT LN,Residential,111,39867,1,,816000,408000,2,Buena Creek Station,Commuter Rail,2155,55,80,2.5,73.2,yes
+1841110800,145 EL VALLE OPULENTO,Residential,111,31168,1,,434562,620807,2,Buena Creek Station,Commuter Rail,1218,65,100,3.0,71.6,yes
+1841813600,360 ESTRELITA DR,Residential,111,39008,1,,384730,207160,2,Buena Creek Station,Commuter Rail,2156,55,80,2.5,71.6,yes
+1840502100,2130 BUENA CREEK RD,Residential,110,38852,1,,124557,101898,2,Buena Creek Station,Commuter Rail,2604,55,80,2.5,71.4,yes
+4991512700,8501 THUNDERBIRD LN,Residential,120,38811,2,,324729,400498,2,Spring Street Station,Light Rail,2583,55,80,2.5,71.3,yes
+1841613100,1960 HARTWRIGHT RD,Residential,120,22017,2,,85646,157379,2,Buena Creek Station,Commuter Rail,188,85,140,4.0,70.8,yes
+1842601500,2120 WALNUT LN,Residential,110,38268,1,,140580,296297,2,Buena Creek Station,Commuter Rail,2287,55,80,2.5,70.3,yes
+1841620600,,Government,000,30504,0,,0,0,2,Buena Creek Station,Commuter Rail,312,65,100,3.0,70.0,no (public or institutional)
+1841311500,172 PALMYRA DR,Residential,111,30333,1,,649458,140716,2,Buena Creek Station,Commuter Rail,867,65,100,3.0,69.6,yes
+1841612400,1972 BUENA CREEK RD,Residential,111,29943,1,,426501,319876,2,Buena Creek Station,Commuter Rail,489,65,100,3.0,68.7,yes
+2283901200,529 ROSS DR,Residential,111,36868,1,,598290,430017,2,Nordahl Rd Station,Commuter Rail,2167,55,80,2.5,67.7,yes
+1841611700,1974 BUENA CREEK RD,Residential,110,29046,1,,105929,180094,2,Buena Creek Station,Commuter Rail,509,65,100,3.0,66.7,yes
+1840213300,1783 MONTGOMERY DR,Residential,111,35486,1,,757701,324729,2,Buena Creek Station,Commuter Rail,2552,55,80,2.5,65.2,yes
+2172610500,,Residential,190,35467,0,,99660,1642,2,Buena Creek Station,Commuter Rail,1720,55,80,2.5,65.1,yes
+1842802800,606 ESTRELITA DR,Residential,112,35406,2,,159173,406931,2,Buena Creek Station,Commuter Rail,2419,55,80,2.5,65.0,yes
+1840612500,1835 HARTWRIGHT RD,Residential,110,28186,1,,80835,146741,2,Buena Creek Station,Commuter Rail,1057,65,100,3.0,64.7,yes
+1841123000,161 ROBELINI DR,Residential,120,28080,2,,331223,331223,2,Buena Creek Station,Commuter Rail,973,65,100,3.0,64.5,yes
+1841813500,,Residential,100,34978,0,,120568,0,2,Buena Creek Station,Commuter Rail,2136,55,80,2.5,64.2,yes
+1841111300,131 EL VALLE OPULENTO,Residential,130,27844,2,,77670,108751,2,Buena Creek Station,Commuter Rail,1052,65,100,3.0,63.9,yes
+2283903600,504 ROSS DR,Residential,111,34588,1,,355059,553347,2,Nordahl Rd Station,Commuter Rail,1837,55,80,2.5,63.5,yes
+1841612500,1968 BUENA CREEK RD,Residential,110,27444,1,,23535,91406,2,Buena Creek Station,Commuter Rail,479,65,100,3.0,63.0,yes
+1841320900,176 ESTRELITA DR,Residential,110,27411,1,,84503,52810,2,Buena Creek Station,Commuter Rail,1278,65,100,3.0,62.9,yes
+1840614700,2033 BUENA VILLAGE DR * Y,Residential,112,34140,2,,594023,686838,2,Buena Creek Station,Commuter Rail,1780,55,80,2.5,62.7,yes
+1841342300,2260 PRIMROSE AVE,Residential,140,33983,12,,457373,1215319,2,Buena Creek Station,Commuter Rail,1537,55,80,2.5,62.4,yes
+2283904300,475 ROSS DR,Residential,110,33565,1,,112675,171254,2,Nordahl Rd Station,Commuter Rail,1642,55,80,2.5,61.6,yes
+1840223300,1627 YORK DR,Residential,110,33532,1,,106962,230805,2,Buena Creek Station,Commuter Rail,2508,55,80,2.5,61.6,yes
+1840224000,1741 COSTA VERDE LN,Residential,111,33376,1,,325089,336596,2,Buena Creek Station,Commuter Rail,2209,55,80,2.5,61.3,yes
+2172611100,2514 BELLA VISTA DR,Residential,111,33245,1,,96081,178076,2,Buena Creek Station,Commuter Rail,2240,55,80,2.5,61.1,yes
+1840221800,1852 MONTGOMERY DR,Residential,111,33248,1,,241153,294746,2,Buena Creek Station,Commuter Rail,1929,55,80,2.5,61.1,yes
+1841330900,133 ESTRELITA DR,Residential,111,26556,1,,348037,145014,2,Buena Creek Station,Commuter Rail,1030,65,100,3.0,61.0,yes
+1831422300,114 HANNALEI DR,Industrial,490,33168,1,,406202,81181,2,Buena Creek Station,Commuter Rail,2420,55,80,2.5,60.9,yes
+2170312600,2265 PRIMROSE AVE,Residential,111,33120,1,,76237,93179,2,Buena Creek Station,Commuter Rail,1709,55,80,2.5,60.8,yes
+1840612700,1851 HARTWRIGHT RD,Residential,110,26424,1,,191877,92571,2,Buena Creek Station,Commuter Rail,955,65,100,3.0,60.7,yes
+1842601700,2105 BUENA CREEK RD,Residential,113,32922,1,,124139,372433,2,Buena Creek Station,Commuter Rail,2044,55,80,2.5,60.5,yes
+1841331600,2236 S SANTA FE AVE,Industrial,430,26224,1,,435061,130511,2,Buena Creek Station,Commuter Rail,1210,65,100,3.0,60.2,yes
+1842802500,610 ESTRELITA DR,Residential,111,32361,1,,230402,263317,2,Buena Creek Station,Commuter Rail,2567,55,80,2.5,59.4,yes
+1841221100,2183 PRIMROSE AVE,Residential,100,25849,0,,203149,0,2,Buena Creek Station,Commuter Rail,926,65,100,3.0,59.3,yes
+1841814400,1940 VICTORY DR,Residential,111,32303,1,,568669,166333,2,Buena Creek Station,Commuter Rail,1813,55,80,2.5,59.3,yes
+1842600100,2167 BUENA CREEK RD,Residential,111,32252,1,,612000,295800,2,Buena Creek Station,Commuter Rail,2600,55,80,2.5,59.2,yes
+1840403200,1750 YORK DR,Residential,111,25748,1,,541008,291312,2,Buena Creek Station,Commuter Rail,1284,65,100,3.0,59.1,yes
+1841915700,2555 BELLA VISTA DR,Residential,111,32092,1,,543580,515704,2,Buena Creek Station,Commuter Rail,2364,55,80,2.5,58.9,yes
+1840615200,1980 VALINDO WAY,Residential,111,25539,1,,816000,510000,2,Buena Creek Station,Commuter Rail,1093,65,100,3.0,58.6,yes
+1840404300,1814 DEVON PL,Residential,111,25148,1,,445902,214031,2,Buena Creek Station,Commuter Rail,1251,65,100,3.0,57.7,yes
+1841611300,1930 HARTWRIGHT RD,Residential,111,25084,1,,295449,248174,2,Buena Creek Station,Commuter Rail,470,65,100,3.0,57.6,yes
+1841213200,2065 ABELIA LN,Residential,110,24838,1,,517108,278796,2,Buena Creek Station,Commuter Rail,547,65,100,3.0,57.0,yes
+2172602600,2336 CHERIMOYA DR,Residential,111,30964,1,,284588,224380,2,Buena Creek Station,Commuter Rail,2264,55,80,2.5,56.9,yes
+1840614500,2011 BUENA VILLAGE DR,Residential,111,30966,1,,220994,113626,2,Buena Creek Station,Commuter Rail,1631,55,80,2.5,56.9,yes
+2283904200,347 ROSS DR,Residential,110,30837,1,,97334,116810,2,Nordahl Rd Station,Commuter Rail,1497,55,80,2.5,56.6,yes
+2283900700,518 ROSS DR,Residential,111,30733,1,,755563,119930,2,Nordahl Rd Station,Commuter Rail,2147,55,80,2.5,56.4,yes
+2283901400,530 ROSS DR,Residential,111,30641,1,,238642,263765,2,Nordahl Rd Station,Commuter Rail,2338,55,80,2.5,56.3,yes
+1841110900,147 EL VALLE OPULENTO,Residential,110,24448,1,,42237,43570,2,Buena Creek Station,Commuter Rail,1217,65,100,3.0,56.1,yes
+2283902300,542 ROSS DR,Residential,111,30467,1,,248178,136159,2,Nordahl Rd Station,Commuter Rail,2436,55,80,2.5,56.0,yes
+1841112600,241 EL VALLE OPULENTO,Residential,110,30489,1,,150107,234554,2,Buena Creek Station,Commuter Rail,1572,55,80,2.5,56.0,yes
+1840212800,1820 S SANTA FE AVE,Residential,111,30403,1,,306466,42900,2,Buena Creek Station,Commuter Rail,2262,55,80,2.5,55.8,yes
+1840610900,1848 CATHAN LN,Residential,111,30374,1,,790169,192130,2,Buena Creek Station,Commuter Rail,2298,55,80,2.5,55.8,yes
+2283901300,524 ROSS DR,Residential,110,30238,1,,198269,153338,2,Nordahl Rd Station,Commuter Rail,2242,55,80,2.5,55.5,yes
+1841915300,2565 BELLA VISTA DR,Residential,110,30214,1,,116971,343631,2,Buena Creek Station,Commuter Rail,2151,55,80,2.5,55.5,yes
+1841916200,341 ESTRELITA DR,Residential,111,30196,1,,446205,195213,2,Buena Creek Station,Commuter Rail,2497,55,80,2.5,55.5,yes
+1841916100,337 ESTRELITA DR,Residential,111,30243,1,,117849,242185,2,Buena Creek Station,Commuter Rail,2406,55,80,2.5,55.5,yes
+1840212300,1850 S SANTA FE AVE,Industrial,430,30092,1,,591076,834077,2,Buena Creek Station,Commuter Rail,2073,55,80,2.5,55.3,yes
+1841610400,,Residential,190,17221,0,,0,0,2,Buena Creek Station,Commuter Rail,103,85,140,4.0,55.3,yes
+2284000600,430 COUNTRY CLUB DR,Residential,111,29865,1,,267591,217757,2,Nordahl Rd Station,Commuter Rail,1339,55,80,2.5,54.8,yes
+1840221100,1870 MONTGOMERY DR,Residential,112,29860,2,,362238,205266,2,Buena Creek Station,Commuter Rail,1738,55,80,2.5,54.8,yes
+1841123100,215 ROBELINI DR,Residential,111,23845,1,,222149,143160,2,Buena Creek Station,Commuter Rail,1116,65,100,3.0,54.7,yes
+1840214100,1821 YORK DR,Residential,110,29750,1,,240517,138289,2,Buena Creek Station,Commuter Rail,1681,55,80,2.5,54.6,yes
+1840404800,1854 DEVON PL,Residential,110,23754,1,,79633,222390,2,Buena Creek Station,Commuter Rail,623,65,100,3.0,54.5,yes
+1840615500,2016 BUENA CREEK RD,Residential,111,23726,1,,447598,530376,2,Buena Creek Station,Commuter Rail,1069,65,100,3.0,54.5,yes
+2283902400,610 ROSS DR,Residential,111,29595,1,,203021,310099,2,Nordahl Rd Station,Commuter Rail,2533,55,80,2.5,54.4,yes
+1841610200,1911 HARTWRIGHT RD,Residential,111,23678,1,,170749,78144,2,Buena Creek Station,Commuter Rail,668,65,100,3.0,54.4,yes
+1841124300,246 EL VALLE OPULENTO,Residential,110,29485,1,,103337,161387,2,Buena Creek Station,Commuter Rail,1827,55,80,2.5,54.1,yes
+1840404700,1850 DEVON PL,Residential,110,23579,1,,105705,137421,2,Buena Creek Station,Commuter Rail,771,65,100,3.0,54.1,yes
+2172600600,259 APPLE BLOSSOM LN,Residential,111,29379,1,,324898,398754,2,Buena Creek Station,Commuter Rail,2410,55,80,2.5,54.0,yes
+1841221400,2231 PRIMROSE AVE,Residential,110,23537,1,,144700,316853,2,Buena Creek Station,Commuter Rail,1317,65,100,3.0,54.0,yes
+2170821100,2312 PRIMROSE AVE,Residential,111,29351,1,,42642,112101,2,Buena Creek Station,Commuter Rail,2070,55,80,2.5,53.9,yes
+1841344000,2270 PRIMROSE AVE,Residential,140,29180,11,,722113,3897420,2,Buena Creek Station,Commuter Rail,1619,55,80,2.5,53.6,yes
+2170820100,2300 S SANTA FE AVE,Industrial,400,29138,0,,203107,0,2,Buena Creek Station,Commuter Rail,1884,55,80,2.5,53.5,yes
+1841612300,1980 BUENA CREEK RD,Residential,110,23177,1,,156761,188113,2,Buena Creek Station,Commuter Rail,523,65,100,3.0,53.2,yes
+2284000300,544 COUNTRY CLUB DR,Residential,111,28859,1,,261379,152683,2,Nordahl Rd Station,Commuter Rail,1636,55,80,2.5,53.0,yes
+1840404900,1842 DEVON PL,Residential,111,23100,1,,290031,101508,2,Buena Creek Station,Commuter Rail,966,65,100,3.0,53.0,yes
+1841343600,2224 PRIMROSE AVE,Residential,140,23031,12,,666446,914024,2,Buena Creek Station,Commuter Rail,1190,65,100,3.0,52.9,yes
+1841211900,2184 PRIMROSE AVE,Residential,110,22977,1,,173358,295756,2,Buena Creek Station,Commuter Rail,681,65,100,3.0,52.7,yes
+1840222900,1764 MONTGOMERY DR,Residential,111,28645,1,,170345,611956,2,Buena Creek Station,Commuter Rail,2341,55,80,2.5,52.6,yes
+1840403100,1752 YORK DR,Residential,110,22923,1,,244450,658249,2,Buena Creek Station,Commuter Rail,1186,65,100,3.0,52.6,yes
+2284000200,526 COUNTRY CLUB DR,Residential,111,28591,1,,217523,310332,2,Nordahl Rd Station,Commuter Rail,1812,55,80,2.5,52.5,yes
+1840223000,1762 MONTGOMERY DR,Residential,110,28599,1,,142513,322529,2,Buena Creek Station,Commuter Rail,2486,55,80,2.5,52.5,yes
+1841124200,244 EL VALLE OPULENTO,Residential,111,28540,1,,529643,208929,2,Buena Creek Station,Commuter Rail,1704,55,80,2.5,52.4,yes
+1840614800,2082 BUENA CREEK RD,Residential,110,28334,1,,137404,229020,2,Buena Creek Station,Commuter Rail,1676,55,80,2.5,52.0,yes
+1840612800,1859 HARTWRIGHT RD,Residential,120,22500,2,,426501,497584,2,Buena Creek Station,Commuter Rail,890,65,100,3.0,51.7,yes
+1840501200,1622 YORK DR,Residential,111,27984,1,,432972,650540,2,Buena Creek Station,Commuter Rail,2440,55,80,2.5,51.4,yes
+1841813900,422 ESTRELITA DR,Residential,099,27989,1,,199682,186380,2,Buena Creek Station,Commuter Rail,2341,55,80,2.5,51.4,yes
+2172602500,2322 CHERIMOYA DR,Residential,111,27724,1,,612000,387600,2,Buena Creek Station,Commuter Rail,2201,55,80,2.5,50.9,yes
+1841610100,1903 HARTWRIGHT RD,Residential,110,22080,1,,317263,350927,2,Buena Creek Station,Commuter Rail,744,65,100,3.0,50.7,yes
+1840612900,1865 HARTWRIGHT RD,Residential,111,22102,1,,474753,142424,2,Buena Creek Station,Commuter Rail,823,65,100,3.0,50.7,yes
+2170820307,116 AZALEA DR,Industrial,470,27542,8,,1012273,1265105,2,Buena Creek Station,Commuter Rail,2064,55,80,2.5,50.6,yes
+1841916000,345 ESTRELITA DR,Residential,110,27489,1,,103211,268315,2,Buena Creek Station,Commuter Rail,2320,55,80,2.5,50.5,yes
+1842602400,2137 LAKESIDE RD,Residential,110,27399,1,,332495,665037,2,Buena Creek Station,Commuter Rail,2517,55,80,2.5,50.3,yes
+2283902500,618 ROSS DR,Residential,110,27280,1,,93257,197097,2,Nordahl Rd Station,Commuter Rail,2627,55,80,2.5,50.1,yes
+1840223200,1623 YORK DR,Residential,112,27305,2,,295451,494906,2,Buena Creek Station,Commuter Rail,2372,55,80,2.5,50.1,yes
+1840612600,1841 HARTWRIGHT RD,Residential,110,21780,1,,211301,50691,2,Buena Creek Station,Commuter Rail,1035,65,100,3.0,50.0,yes
+1840614900,2078 BUENA CREEK RD,Residential,109,27223,2,,369302,548717,2,Buena Creek Station,Commuter Rail,1573,55,80,2.5,50.0,yes
+1841110700,149 EL VALLE OPULENTO,Residential,100,27126,0,,105325,0,2,Buena Creek Station,Commuter Rail,1466,55,80,2.5,49.8,yes
+1841213600,2004 ABELIA LN,Residential,111,21597,1,,120528,124245,2,Buena Creek Station,Commuter Rail,869,65,100,3.0,49.6,yes
+1840504900,1620 YORK DR,Residential,111,27033,1,,136927,204986,2,Buena Creek Station,Commuter Rail,2572,55,80,2.5,49.6,yes
+1841343500,2212 PRIMROSE AVE,Residential,140,21559,12,,512466,826354,2,Buena Creek Station,Commuter Rail,1092,65,100,3.0,49.5,yes
+1840613700,1852 HARTWRIGHT RD,Residential,110,21533,1,,112838,48261,2,Buena Creek Station,Commuter Rail,928,65,100,3.0,49.4,yes
+1840211100,1787 MONTGOMERY DR,Residential,109,26664,2,,487861,141999,2,Buena Creek Station,Commuter Rail,2464,55,80,2.5,49.0,yes
+1840231500,1646 YORK DR,Residential,109,26619,2,,327207,747039,2,Buena Creek Station,Commuter Rail,2158,55,80,2.5,48.9,yes
+2284000400,510 W COUNTRY CLUB DR,Residential,110,26595,1,,65479,129318,2,Nordahl Rd Station,Commuter Rail,1496,55,80,2.5,48.8,yes
+1841915900,335 ESTRELITA DR,Residential,111,26551,1,,518105,198720,2,Buena Creek Station,Commuter Rail,2225,55,80,2.5,48.8,yes
+1840223700,1781 COSTA VERDE LN,Residential,111,26524,1,,119044,397153,2,Buena Creek Station,Commuter Rail,2273,55,80,2.5,48.7,yes
+1841213100,2025 ABELIA LN,Residential,110,21082,1,,221471,241616,2,Buena Creek Station,Commuter Rail,606,65,100,3.0,48.4,yes
+1841921400,2511 BELLA VISTA DR,Residential,110,26122,1,,57729,145764,2,Buena Creek Station,Commuter Rail,2404,55,80,2.5,48.0,yes
+2170311600,2277 PRIMROSE AVE,Residential,111,26101,1,,109055,88133,2,Buena Creek Station,Commuter Rail,1880,55,80,2.5,47.9,yes
+1840223500,1631 YORK DR,Residential,111,26087,1,,239313,176653,2,Buena Creek Station,Commuter Rail,2451,55,80,2.5,47.9,yes
+1840505200,1620 YORK DR,Residential,111,26064,1,,215996,440602,2,Buena Creek Station,Commuter Rail,2434,55,80,2.5,47.9,yes
+1842602500,2142 LAKEVIEW RD,Residential,110,26058,1,,32488,180015,2,Buena Creek Station,Commuter Rail,2631,55,80,2.5,47.9,yes
+1840405000,1846 DEVON PL,Residential,111,20843,1,,290031,456800,2,Buena Creek Station,Commuter Rail,932,65,100,3.0,47.8,yes
+1840613800,1961 VALINDO WAY,Residential,110,20826,1,,162858,81420,2,Buena Creek Station,Commuter Rail,936,65,100,3.0,47.8,yes
+1832112900,266 EL VALLE OPULENTO,Residential,110,25986,1,,291749,277158,2,Buena Creek Station,Commuter Rail,1963,55,80,2.5,47.7,yes
+2284000700,412 COUNTRY CLUB DR,Residential,111,20678,1,,441631,226334,2,Nordahl Rd Station,Commuter Rail,1303,65,100,3.0,47.5,yes
+2283900600,510 ROSS DR,Residential,110,25799,1,,19995,41679,2,Nordahl Rd Station,Commuter Rail,2053,55,80,2.5,47.4,yes
+1840505000,1620 YORK DR,Residential,110,25792,1,,274280,388014,2,Buena Creek Station,Commuter Rail,2562,55,80,2.5,47.4,yes
+1840223400,1629 YORK DR,Residential,110,25679,1,,145969,295909,2,Buena Creek Station,Commuter Rail,2476,55,80,2.5,47.2,yes
+1840615400,2014 BUENA CREEK RD,Residential,111,20574,1,,286470,252909,2,Buena Creek Station,Commuter Rail,949,65,100,3.0,47.2,yes
+1831512400,1823 ANNA LN,Residential,111,25642,1,,468180,114444,2,Buena Creek Station,Commuter Rail,2303,55,80,2.5,47.1,yes
+1841342100,2280 PRIMROSE AVE,Residential,140,25643,15,,1115125,1254518,2,Buena Creek Station,Commuter Rail,1705,55,80,2.5,47.1,yes
+2170311200,319 PRIMROSE PL,Residential,111,25575,1,,184322,131654,2,Buena Creek Station,Commuter Rail,1919,55,80,2.5,47.0,yes
+1841343800,2232 PRIMROSE AVE,Residential,140,20427,12,,567666,1186222,2,Buena Creek Station,Commuter Rail,1317,65,100,3.0,46.9,yes
+1841901600,599 ESTRELITA DR,Residential,111,25564,1,,497584,362525,2,Buena Creek Station,Commuter Rail,2629,55,80,2.5,46.9,yes
+1840613600,1968 VALINDO WAY,Residential,110,20439,1,,89929,270684,2,Buena Creek Station,Commuter Rail,1067,65,100,3.0,46.9,yes
+1841211700,2190 PRIMROSE AVE,Residential,111,20398,1,,346505,470731,2,Buena Creek Station,Commuter Rail,747,65,100,3.0,46.8,yes
+1840213900,1833 YORK DR,Residential,111,25132,1,,583664,244077,2,Buena Creek Station,Commuter Rail,1687,55,80,2.5,46.2,yes
+1832114600,254 EL VALLE OPULENTO,Residential,111,24809,1,,403627,358184,2,Buena Creek Station,Commuter Rail,1944,55,80,2.5,45.6,yes
+1840223800,1774 COSTA VERDE LN,Residential,111,24841,1,,526018,412284,2,Buena Creek Station,Commuter Rail,2198,55,80,2.5,45.6,yes
+1842601400,2125 WALNUT LN,Residential,110,24853,1,,95458,240447,2,Buena Creek Station,Commuter Rail,2393,55,80,2.5,45.6,yes
+1841311900,160 PALMYRA DR,Residential,111,19730,1,,165740,231622,2,Buena Creek Station,Commuter Rail,805,65,100,3.0,45.3,yes
+1841115700,169 EL VALLE OPULENTO,Residential,109,24602,2,,535500,198900,2,Buena Creek Station,Commuter Rail,1382,55,80,2.5,45.2,yes
+1841111800,123 EL VALLE OPULENTO,Residential,110,19657,1,,16222,18816,2,Buena Creek Station,Commuter Rail,904,65,100,3.0,45.1,yes
+2172611400,2522 BELLA VISTA DR,Residential,111,24547,1,,362539,362539,2,Buena Creek Station,Commuter Rail,2000,55,80,2.5,45.1,yes
+1841901800,510 HOLLY LN,Residential,110,24477,1,,102758,159853,2,Buena Creek Station,Commuter Rail,2625,55,80,2.5,45.0,yes
+1841921300,2495 BELLA VISTA DR,Residential,111,24433,1,,352243,257404,2,Buena Creek Station,Commuter Rail,2484,55,80,2.5,44.9,yes
+1840231900,1668 YORK DR,Residential,111,24464,1,,243941,266902,2,Buena Creek Station,Commuter Rail,2029,55,80,2.5,44.9,yes
+1840223900,1768 COSTA VERDE LN,Residential,110,24423,1,,215863,287822,2,Buena Creek Station,Commuter Rail,2098,55,80,2.5,44.9,yes
+1840214000,1863 MONTGOMERY DR,Residential,110,24314,1,,93212,282927,2,Buena Creek Station,Commuter Rail,1809,55,80,2.5,44.7,yes
+1840215800,1869 YORK DR,Residential,112,24296,1,,688500,382500,2,Buena Creek Station,Commuter Rail,1747,55,80,2.5,44.6,yes
+1840222800,1766 MONTGOMERY DR,Residential,111,24229,1,,1020000,517932,2,Buena Creek Station,Commuter Rail,2402,55,80,2.5,44.5,yes
+1841114000,1922 S SANTA FE AVE,Commercial,210,24098,1,,348849,19998,2,Buena Creek Station,Commuter Rail,1691,55,80,2.5,44.3,yes
+1841111100,141 EL VALLE OPULENTO,Residential,111,19212,1,,568276,189425,2,Buena Creek Station,Commuter Rail,1218,65,100,3.0,44.1,yes
+1840211300,1801 MONTGOMERY DR,Residential,110,24000,1,,97705,97705,2,Buena Creek Station,Commuter Rail,2171,55,80,2.5,44.1,yes
+1840223600,1778 MONTGOMERY DR,Residential,111,23933,1,,458193,71764,2,Buena Creek Station,Commuter Rail,2288,55,80,2.5,44.0,yes
+2170311000,327 PRIMROSE PL,Residential,112,23852,2,,319038,541422,2,Buena Creek Station,Commuter Rail,1844,55,80,2.5,43.8,yes
+1840505300,1620 YORK DR,Residential,111,23856,1,,500575,44690,2,Buena Creek Station,Commuter Rail,2434,55,80,2.5,43.8,yes
+2172600900,2310 CHERIMOYA DR,Residential,111,23768,1,,275820,241741,2,Buena Creek Station,Commuter Rail,2052,55,80,2.5,43.7,yes
+2171022300,,Government,000,23610,0,,0,0,2,Buena Creek Station,Commuter Rail,2516,55,80,2.5,43.4,no (public or institutional)
+1841111000,153 EL VALLE OPULENTO,Residential,110,18887,1,,47642,87076,2,Buena Creek Station,Commuter Rail,1233,65,100,3.0,43.4,yes
+1840231800,1664 YORK DR,Residential,111,23482,1,,109965,343603,2,Buena Creek Station,Commuter Rail,2014,55,80,2.5,43.1,yes
+1840231000,1710 YORK DR,Residential,111,23307,1,,207242,244923,2,Buena Creek Station,Commuter Rail,1762,55,80,2.5,42.8,yes
+1841115200,136 HESMAY DR,Residential,120,23233,2,,253753,189753,2,Buena Creek Station,Commuter Rail,1591,55,80,2.5,42.7,yes
+1840213700,1853 MONTGOMERY DR,Residential,109,23259,2,,429660,669499,2,Buena Creek Station,Commuter Rail,1922,55,80,2.5,42.7,yes
+1842600700,2152 RAMONA LN,Residential,111,23259,1,,377187,377187,2,Buena Creek Station,Commuter Rail,2600,55,80,2.5,42.7,yes
+1841611200,1936 HARTWRIGHT RD,Residential,110,18570,1,,162858,97705,2,Buena Creek Station,Commuter Rail,409,65,100,3.0,42.6,yes
+1840403000,1758 YORK DR,Residential,110,23222,1,,19995,52547,2,Buena Creek Station,Commuter Rail,1374,55,80,2.5,42.6,yes
+1840214300,1806 S SANTA FE AVE,Residential,111,23167,1,,210150,147105,2,Buena Creek Station,Commuter Rail,2438,55,80,2.5,42.5,yes
+1841122200,219 ROBELINI DR,Residential,111,18501,1,,583664,238771,2,Buena Creek Station,Commuter Rail,1209,65,100,3.0,42.5,yes
+1840505100,1620 YORK DR,Residential,110,23118,1,,343244,575347,2,Buena Creek Station,Commuter Rail,2549,55,80,2.5,42.5,yes
+2170812700,2346 PRIMROSE AVE,Residential,130,23095,3,,418139,366267,2,Buena Creek Station,Commuter Rail,2261,55,80,2.5,42.4,yes
+1840402600,1730 YORK DR,Residential,111,23006,1,,190957,112309,2,Buena Creek Station,Commuter Rail,1593,55,80,2.5,42.3,yes
+1840231200,1638 YORK DR,Residential,111,23015,1,,169810,105533,2,Buena Creek Station,Commuter Rail,2351,55,80,2.5,42.3,yes
+2284000500,446 COUNTRY CLUB DR,Residential,110,23001,1,,15759,47572,2,Nordahl Rd Station,Commuter Rail,1410,55,80,2.5,42.2,yes
+1832113000,262 EL VALLE OPULENTO,Residential,111,22955,1,,58878,171777,2,Buena Creek Station,Commuter Rail,1844,55,80,2.5,42.2,yes
+1841312000,140 PALMYRA DR,Residential,111,18391,1,,294208,55159,2,Buena Creek Station,Commuter Rail,719,65,100,3.0,42.2,yes
+2283903000,,Residential,100,22927,0,,14409,0,2,Nordahl Rd Station,Commuter Rail,2023,55,80,2.5,42.1,yes
+1841921200,2487 BELLA VISTA DR,Residential,111,22903,1,,222937,289917,2,Buena Creek Station,Commuter Rail,2591,55,80,2.5,42.1,yes
+1840221700,1844 MONTGOMERY DR,Residential,110,22910,1,,85284,132897,2,Buena Creek Station,Commuter Rail,1955,55,80,2.5,42.1,yes
+1841114500,1907 NORTHBROOK CT,Residential,111,22950,1,,153300,308045,2,Buena Creek Station,Commuter Rail,1514,55,80,2.5,42.1,yes
+2283903100,515 ROSS DR,Residential,110,22756,1,,18816,44507,2,Nordahl Rd Station,Commuter Rail,2058,55,80,2.5,41.8,yes
+1841342400,2240 PRIMROSE AVE,Residential,140,22770,10,,352831,1045435,2,Buena Creek Station,Commuter Rail,1427,55,80,2.5,41.8,yes
+1840231400,1654 YORK DR,Residential,111,22782,2,,234260,956399,2,Buena Creek Station,Commuter Rail,2183,55,80,2.5,41.8,yes
+1840613900,1864 HARTWRIGHT RD,Residential,110,18190,1,,62919,101165,2,Buena Creek Station,Commuter Rail,821,65,100,3.0,41.8,yes
+1831510900,1854 ANNA LN,Residential,111,22690,1,,197019,65536,2,Buena Creek Station,Commuter Rail,1984,55,80,2.5,41.7,yes
+1841122100,223 ROBELINI DR,Residential,111,18142,1,,561000,173400,2,Buena Creek Station,Commuter Rail,1276,65,100,3.0,41.6,yes
+1841221000,,Residential,100,18060,0,,11513,0,2,Buena Creek Station,Commuter Rail,935,65,100,3.0,41.5,yes
+1841915400,2561 BELLA VISTA DR,Residential,110,22614,1,,112675,173354,2,Buena Creek Station,Commuter Rail,2360,55,80,2.5,41.5,yes
+1840222300,1655 YORK DR,Residential,110,22519,1,,19995,44973,2,Buena Creek Station,Commuter Rail,2191,55,80,2.5,41.4,yes
+1840223100,1760 MONTGOMERY DR,Residential,111,22500,1,,239665,432384,2,Buena Creek Station,Commuter Rail,2535,55,80,2.5,41.3,yes
+1842602100,2117 LAKEVIEW RD,Residential,110,22454,1,,114236,229343,2,Buena Creek Station,Commuter Rail,2578,55,80,2.5,41.2,yes
+1841111200,137 EL VALLE OPULENTO,Residential,111,17898,1,,496834,110406,2,Buena Creek Station,Commuter Rail,1131,65,100,3.0,41.1,yes
+1840230700,1704 YORK DR,Residential,111,22301,1,,166113,167274,2,Buena Creek Station,Commuter Rail,1756,55,80,2.5,41.0,yes
+1840402500,1732 YORK DR,Residential,110,22325,1,,27535,54169,2,Buena Creek Station,Commuter Rail,1460,55,80,2.5,41.0,yes
+1840231700,1624 YORK DR,Residential,111,22244,1,,585714,275286,2,Buena Creek Station,Commuter Rail,2464,55,80,2.5,40.9,yes
+1842601900,2120 LAKEVIEW RD,Residential,111,22248,1,,714000,408000,2,Buena Creek Station,Commuter Rail,2421,55,80,2.5,40.9,yes
+1841343900,125 PALMYRA DR,Residential,140,17793,13,,313056,691431,2,Buena Creek Station,Commuter Rail,1006,65,100,3.0,40.8,yes
+1841340500,2241 S SANTA FE AVE,Industrial,410,22157,1,,832320,364140,2,Buena Creek Station,Commuter Rail,1383,55,80,2.5,40.7,yes
+2284001800,320 COUNTRY CLUB DR,Residential,110,17681,1,,47426,172282,2,Nordahl Rd Station,Commuter Rail,1267,65,100,3.0,40.6,yes
+1840221600,1725 YORK DR,Residential,111,22123,1,,294991,489566,2,Buena Creek Station,Commuter Rail,1744,55,80,2.5,40.6,yes
+1842601100,2181 LAKESIDE RD,Residential,110,22096,1,,185822,690944,2,Buena Creek Station,Commuter Rail,2519,55,80,2.5,40.6,yes
+1840614000,1975 VALINDO WAY,Residential,111,17624,1,,192169,108894,2,Buena Creek Station,Commuter Rail,830,65,100,3.0,40.5,yes
+1840611100,1847 CATHAN LN,Residential,111,21996,1,,306466,345592,2,Buena Creek Station,Commuter Rail,2153,55,80,2.5,40.4,yes
+1841220700,2225 PRIMROSE AVE,Residential,111,17605,1,,186616,106631,2,Buena Creek Station,Commuter Rail,1169,65,100,3.0,40.4,yes
+1841340600,2253 S SANTA FE AVE,Industrial,410,21947,0,,249978,372897,2,Buena Creek Station,Commuter Rail,1483,55,80,2.5,40.3,yes
+1840611200,1863 CATHAN LN,Residential,110,21950,1,,122599,161133,2,Buena Creek Station,Commuter Rail,2143,55,80,2.5,40.3,yes
+2170411400,2434 PRIMROSE AVE,Residential,111,21882,1,,98127,361535,2,Buena Creek Station,Commuter Rail,2602,55,80,2.5,40.2,yes
+1840611300,1875 CATHAN LN,Residential,111,21898,1,,679173,153875,2,Buena Creek Station,Commuter Rail,2143,55,80,2.5,40.2,yes
+1840230800,1702 YORK DR,Residential,111,21882,1,,136837,162680,2,Buena Creek Station,Commuter Rail,1916,55,80,2.5,40.2,yes
+1840401800,1864 YORK DR,Residential,100,21906,0,,57648,0,2,Buena Creek Station,Commuter Rail,1363,55,80,2.5,40.2,yes
+1840402200,1840 YORK DR,Residential,100,21906,0,,660000,0,2,Buena Creek Station,Commuter Rail,1445,55,80,2.5,40.2,yes
+2170412200,2390 PRIMROSE AVE,Residential,111,21847,1,,348173,255327,2,Buena Creek Station,Commuter Rail,2172,55,80,2.5,40.1,yes
+1840110600,1610 YORK DR,Residential,111,21833,1,,72129,249054,2,Buena Creek Station,Commuter Rail,2615,55,80,2.5,40.1,yes
+1841915200,325 ESTRELITA DR,Residential,111,21845,1,,612000,306000,2,Buena Creek Station,Commuter Rail,2142,55,80,2.5,40.1,yes
+1841916600,2533 BELLA VISTA DR,Residential,110,21791,1,,123325,303057,2,Buena Creek Station,Commuter Rail,2397,55,80,2.5,40.0,yes
+2172600800,235 APPLE BLOSSOM LN,Residential,111,21720,1,,80517,220790,2,Buena Creek Station,Commuter Rail,2220,55,80,2.5,39.9,yes
+1840214500,1758 S SANTA FE AVE,Residential,111,21720,1,,423612,203100,2,Buena Creek Station,Commuter Rail,2630,55,80,2.5,39.9,yes
+1841112800,225 EL VALLE OPULENTO,Residential,110,21684,1,,248250,330256,2,Buena Creek Station,Commuter Rail,1484,55,80,2.5,39.8,yes
+1840220400,1635 YORK DR,Residential,111,21601,1,,179358,333100,2,Buena Creek Station,Commuter Rail,2330,55,80,2.5,39.7,yes
+1841917900,353 ESTRELITA DR,Residential,111,21641,1,,295947,520868,2,Buena Creek Station,Commuter Rail,2398,55,80,2.5,39.7,yes
+1841921500,2515 BELLA VISTA DR,Residential,111,21549,1,,497584,234574,2,Buena Creek Station,Commuter Rail,2584,55,80,2.5,39.6,yes
+1841917800,359 ESTRELLITA DR,Residential,111,21552,1,,138671,637775,2,Buena Creek Station,Commuter Rail,2439,55,80,2.5,39.6,yes
+1840222100,1737 YORK DR,Residential,109,21403,2,,422995,566004,2,Buena Creek Station,Commuter Rail,1656,55,80,2.5,39.3,yes
+1840222400,1671 YORK DR,Residential,111,21347,1,,566000,359000,2,Buena Creek Station,Commuter Rail,2054,55,80,2.5,39.2,yes
+2284000900,344 COUNTRY CLUB DR,Residential,111,17016,1,,376026,146230,2,Nordahl Rd Station,Commuter Rail,1278,65,100,3.0,39.1,yes
+1841814100,448 ESTRELITA DR,Residential,111,21263,1,,557523,362388,2,Buena Creek Station,Commuter Rail,2566,55,80,2.5,39.1,yes
+1840613500,1952 VALINDO WAY,Residential,111,17010,1,,254747,147948,2,Buena Creek Station,Commuter Rail,1056,65,100,3.0,39.0,yes
+1841123600,160 EL VALLE OPULENTO,Residential,111,16960,1,,559390,387736,2,Buena Creek Station,Commuter Rail,1238,65,100,3.0,38.9,yes
+2172600700,247 APPLE BLOSSOM LN,Residential,112,21151,2,,156638,403390,2,Buena Creek Station,Commuter Rail,2327,55,80,2.5,38.8,yes
+1831512100,1851 ANNA LN,Residential,110,21140,1,,28947,67205,2,Buena Creek Station,Commuter Rail,2273,55,80,2.5,38.8,yes
+1831422500,108 HANNALEI DR,Residential,110,21108,1,,378846,514156,2,Buena Creek Station,Commuter Rail,2605,55,80,2.5,38.8,yes
+1840230900,1714 YORK DR,Residential,110,21152,1,,138675,86666,2,Buena Creek Station,Commuter Rail,1889,55,80,2.5,38.8,yes
+1840215700,1885 YORK DR,Residential,111,20908,1,,106308,79727,2,Buena Creek Station,Commuter Rail,1914,55,80,2.5,38.4,yes
+1832113200,,Residential,100,20935,0,,295800,0,2,Buena Creek Station,Commuter Rail,2107,55,80,2.5,38.4,yes
+1840613400,1946 VALINDO WAY,Residential,111,16698,1,,409952,68321,2,Buena Creek Station,Commuter Rail,1055,65,100,3.0,38.3,yes
+2170821400,2286 PRIMROSE AVE,Residential,140,20792,15,,853067,1276763,2,Buena Creek Station,Commuter Rail,1803,55,80,2.5,38.2,yes
+1840213100,1754 S SANTA FE AVE,Residential,111,20824,1,,450967,149936,2,Buena Creek Station,Commuter Rail,2608,55,80,2.5,38.2,yes
+1840222000,1749 YORK DR,Residential,111,20785,1,,323561,194144,2,Buena Creek Station,Commuter Rail,1594,55,80,2.5,38.2,yes
+1841813400,402 ESTRELITA DR,Residential,111,20808,1,,641147,148088,2,Buena Creek Station,Commuter Rail,2305,55,80,2.5,38.2,yes
+1841910400,377 ESTRELITA DR,Residential,099,20804,1,,301187,22308,2,Buena Creek Station,Commuter Rail,2444,55,80,2.5,38.2,yes
+1832113100,258 EL VALLE OPULENTO,Residential,110,20752,1,,163835,698448,2,Buena Creek Station,Commuter Rail,2032,55,80,2.5,38.1,yes
+1841915100,2573 BELLA VISTA DR,Residential,110,20745,1,,89816,236583,2,Buena Creek Station,Commuter Rail,2055,55,80,2.5,38.1,yes
+2172611500,2524 BELLA VISTA DR,Residential,110,20559,1,,125779,209652,2,Buena Creek Station,Commuter Rail,2058,55,80,2.5,37.8,yes
+1840215300,1847 YORK DR,Residential,111,20527,1,,246808,395250,2,Buena Creek Station,Commuter Rail,1698,55,80,2.5,37.7,yes
+1840214200,1802 S SANTA FE AVE,Residential,110,20434,1,,98781,315859,2,Buena Creek Station,Commuter Rail,2417,55,80,2.5,37.5,yes
+1841221800,,Residential,100,20300,0,,203149,0,2,Buena Creek Station,Commuter Rail,1547,55,80,2.5,37.3,yes
+2284001000,332 COUNTRY CLUB DR,Residential,111,16139,1,,250069,186300,2,Nordahl Rd Station,Commuter Rail,1277,65,100,3.0,37.0,yes
+1841114600,159 EL VALLE OPULENTO,Residential,110,20153,1,,73472,128593,2,Buena Creek Station,Commuter Rail,1325,55,80,2.5,37.0,yes
+1841814000,436 ESTRELITA DR,Residential,111,20142,1,,404322,238545,2,Buena Creek Station,Commuter Rail,2459,55,80,2.5,37.0,yes
+2284002000,304 COUNTRY CLUB DR,Residential,111,16072,1,,243572,125072,2,Nordahl Rd Station,Commuter Rail,1257,65,100,3.0,36.9,yes
+1840212400,1830 S SANTA FE AVE,Commercial,210,20066,1,,300337,175910,2,Buena Creek Station,Commuter Rail,2281,55,80,2.5,36.9,yes
+1841910500,403 ESTRELITA DR,Residential,110,20100,1,,100305,126019,2,Buena Creek Station,Commuter Rail,2460,55,80,2.5,36.9,yes
+1840221500,1717 YORK DR,Residential,111,20064,1,,17191,50834,2,Buena Creek Station,Commuter Rail,1817,55,80,2.5,36.8,yes
+1840211700,1837 MONTGOMERY DR,Residential,109,19958,2,,272573,303992,2,Buena Creek Station,Commuter Rail,2014,55,80,2.5,36.7,yes
+1831512200,1833 ANNA LN,Residential,130,19783,4,,348043,628511,2,Buena Creek Station,Commuter Rail,2282,55,80,2.5,36.3,yes
+1841110300,173 EL VALLE OPULENTO,Residential,130,19769,4,,290034,426742,2,Buena Creek Station,Commuter Rail,1436,55,80,2.5,36.3,yes
+1840231600,1626 YORK DR,Residential,112,19648,2,,300317,224404,2,Buena Creek Station,Commuter Rail,2464,55,80,2.5,36.1,yes
+1841124600,126 EL COPA LN,Residential,111,15707,1,,607243,165611,2,Buena Creek Station,Commuter Rail,1139,65,100,3.0,36.1,yes
+2170810500,253 LAVENDER LN,Residential,110,19360,1,,86193,161631,2,Buena Creek Station,Commuter Rail,2290,55,80,2.5,35.6,yes
+1840214400,1808 S SANTA FE AVE,Residential,111,19353,1,,79939,272370,2,Buena Creek Station,Commuter Rail,2479,55,80,2.5,35.5,yes
+1841112400,,Residential,100,15446,0,,64643,0,2,Buena Creek Station,Commuter Rail,729,65,100,3.0,35.5,yes
+1841210100,246 ROBELINI DR,Residential,111,19220,1,,520000,150000,2,Buena Creek Station,Commuter Rail,1489,55,80,2.5,35.3,yes
+1842601800,2101 WALNUT LN,Residential,111,19232,1,,129032,526269,2,Buena Creek Station,Commuter Rail,2244,55,80,2.5,35.3,yes
+1840221900,1761 YORK DR,Residential,111,19170,1,,126244,149689,2,Buena Creek Station,Commuter Rail,1534,55,80,2.5,35.2,yes
+1840404100,1720 YORK DR,Residential,110,19053,1,,31305,85275,2,Buena Creek Station,Commuter Rail,1614,55,80,2.5,35.0,yes
+2170310900,2367 PRIMROSE AVE,Residential,109,18927,2,,257130,269827,2,Buena Creek Station,Commuter Rail,2007,55,80,2.5,34.8,yes
+2170311500,2339 PRIMROSE AVE,Residential,110,18909,1,,456022,393314,2,Buena Creek Station,Commuter Rail,2032,55,80,2.5,34.7,yes
+1840231100,1642 YORK DR,Residential,110,18832,1,,17403,73024,2,Buena Creek Station,Commuter Rail,2331,55,80,2.5,34.6,yes
+4691004000,,Government,000,14924,0,,0,0,2,70th Street Station,Light Rail,590,65,100,3.0,34.3,no (public or institutional)
+1841213000,2011 ABELIA LN,Residential,110,14929,1,,89073,133615,2,Buena Creek Station,Commuter Rail,686,65,100,3.0,34.3,yes
+1840610700,2095 BUENA CREEK RD,Residential,110,18629,1,,213855,541992,2,Buena Creek Station,Commuter Rail,1895,55,80,2.5,34.2,yes
+1831511400,1962 ANNA LN,Residential,110,18585,1,,83105,207803,2,Buena Creek Station,Commuter Rail,1860,55,80,2.5,34.1,yes
+1831422200,112 HANNALEI DR,Residential,111,18590,1,,134289,34223,2,Buena Creek Station,Commuter Rail,2584,55,80,2.5,34.1,yes
+1841320300,153 PALMYRA DR,Residential,111,14875,1,,236360,202382,2,Buena Creek Station,Commuter Rail,958,65,100,3.0,34.1,yes
+2284000800,404 COUNTRY CLUB DR,Residential,111,14832,1,,471802,168499,2,Nordahl Rd Station,Commuter Rail,1288,65,100,3.0,34.0,yes
+1842602000,2108 LAKEVIEW RD,Residential,111,18484,1,,546210,347493,2,Buena Creek Station,Commuter Rail,2371,55,80,2.5,33.9,yes
+1842602200,2105 LAKEVIEW RD,Residential,113,18327,1,,275200,681124,2,Buena Creek Station,Commuter Rail,2516,55,80,2.5,33.7,yes
+1841320100,124 ESTRELITA DR,Residential,111,14607,1,,426529,140358,2,Buena Creek Station,Commuter Rail,939,65,100,3.0,33.5,yes
+2170412100,2378 PRIMROSE AVE,Residential,111,18180,1,,300014,302322,2,Buena Creek Station,Commuter Rail,2172,55,80,2.5,33.4,yes
+1841211000,2157 S SANTA FE AVE,Residential,140,14549,6,,57407,305614,2,Buena Creek Station,Commuter Rail,560,65,100,3.0,33.4,yes
+2283901900,2625 GINGER WAY,Residential,111,18135,1,,210150,118208,2,Nordahl Rd Station,Commuter Rail,2433,55,80,2.5,33.3,yes
+1841211100,117 PALMYRA DR,Residential,130,14520,2,,87838,253796,2,Buena Creek Station,Commuter Rail,654,65,100,3.0,33.3,yes
+1841211200,115 PALMYRA DR,Residential,110,14495,1,,99660,66434,2,Buena Creek Station,Commuter Rail,749,65,100,3.0,33.3,yes
+1841916500,2535 BELLA VISTA DR,Residential,111,18088,1,,117563,347992,2,Buena Creek Station,Commuter Rail,2418,55,80,2.5,33.2,yes
+1831510700,145 HESMAY DR,Residential,111,17944,1,,184322,73591,2,Buena Creek Station,Commuter Rail,1770,55,80,2.5,33.0,yes
+1841322000,193 PALMYRA DR,Residential,111,14270,1,,256933,170956,2,Buena Creek Station,Commuter Rail,1255,65,100,3.0,32.8,yes
+2284001400,424 COUNTRY CLUB DR,Residential,111,17803,1,,226084,257484,2,Nordahl Rd Station,Commuter Rail,1506,55,80,2.5,32.7,yes
+1841122000,227 ROBELINI DR,Residential,111,17797,1,,15049,28719,2,Buena Creek Station,Commuter Rail,1346,55,80,2.5,32.7,yes
+1841222100,,Residential,100,14158,0,,203149,0,2,Buena Creek Station,Commuter Rail,1154,65,100,3.0,32.5,yes
+2170310800,333 PRIMROSE PL,Residential,109,17655,2,,390429,283480,2,Buena Creek Station,Commuter Rail,1842,55,80,2.5,32.4,yes
+1840404200,1734 YORK DR,Residential,111,17654,1,,236360,184652,2,Buena Creek Station,Commuter Rail,1519,55,80,2.5,32.4,yes
+1841332700,149 ESTRELITA DR,Residential,109,14099,2,,378439,340773,2,Buena Creek Station,Commuter Rail,1219,65,100,3.0,32.4,yes
+2170730100,417 DENNIS DR,Residential,111,17586,1,,169056,230535,2,Buena Creek Station,Commuter Rail,2620,55,80,2.5,32.3,yes
+1841124000,234 EL VALLE OPULENTO,Residential,111,17348,1,,371173,581363,2,Buena Creek Station,Commuter Rail,1709,55,80,2.5,31.9,yes
+1841222000,,Residential,100,13824,0,,203149,0,2,Buena Creek Station,Commuter Rail,1281,65,100,3.0,31.7,yes
+1841111900,1978 S SANTA FE AVE,Commercial,200,13722,0,,111550,11153,2,Buena Creek Station,Commuter Rail,848,65,100,3.0,31.5,yes
+1840211800,1835 MONTGOMERY DR,Residential,111,17140,1,,17403,49921,2,Buena Creek Station,Commuter Rail,2023,55,80,2.5,31.5,yes
+1841222400,2213 PRIMROSE AVE,Residential,111,13690,1,,139491,268710,2,Buena Creek Station,Commuter Rail,1065,65,100,3.0,31.4,yes
+1841121900,231 ROBELINI DR,Residential,110,17097,1,,15049,42385,2,Buena Creek Station,Commuter Rail,1416,55,80,2.5,31.4,yes
+1841340700,2259 S SANTA FE AVE,Industrial,410,17002,1,,500409,639109,2,Buena Creek Station,Commuter Rail,1581,55,80,2.5,31.2,yes
+1831511300,1966 ANNA LN,Residential,111,16823,1,,73707,181200,2,Buena Creek Station,Commuter Rail,1725,55,80,2.5,30.9,yes
+1841122700,194 EL VALLE OPULENTO,Residential,111,16732,1,,426501,305658,2,Buena Creek Station,Commuter Rail,1324,55,80,2.5,30.7,yes
+4691003900,5117 73RD ST,Residential,130,13333,2,,250069,536405,2,70th Street Station,Light Rail,615,65,100,3.0,30.6,yes
+1840220600,1703 YORK DR,Residential,111,16648,1,,596203,132487,2,Buena Creek Station,Commuter Rail,1978,55,80,2.5,30.6,yes
+1840400500,1803 DEVON PL,Residential,130,16583,5,,918000,408000,2,Buena Creek Station,Commuter Rail,1361,55,80,2.5,30.5,yes
+1840211200,1791 MONTGOMERY DR,Residential,111,16622,1,,88567,302049,2,Buena Creek Station,Commuter Rail,2396,55,80,2.5,30.5,yes
+1841122500,114 EL VALLE OPULENTO,Residential,110,13200,1,,13630,48747,2,Buena Creek Station,Commuter Rail,935,65,100,3.0,30.3,yes
+1831512300,1831 ANNA LN,Residential,111,16437,1,,162491,133409,2,Buena Creek Station,Commuter Rail,2300,55,80,2.5,30.2,yes
+1842602700,2161 BUENA CREEK RD,Residential,110,16429,1,,666000,215000,2,Buena Creek Station,Commuter Rail,2517,55,80,2.5,30.2,yes
+1831512000,1961 ANNA LN,Residential,110,16401,1,,65130,118065,2,Buena Creek Station,Commuter Rail,1862,55,80,2.5,30.1,yes
+2170821200,2293 S SANTA FE AVE,Industrial,410,16348,1,,535500,255000,2,Buena Creek Station,Commuter Rail,1879,55,80,2.5,30.0,yes
+2170410300,2358 PRIMROSE AVE,Residential,110,16274,1,,311599,294288,2,Buena Creek Station,Commuter Rail,2348,55,80,2.5,29.9,yes
+1840401400,1744 YORK DR,Residential,110,16258,1,,60041,69280,2,Buena Creek Station,Commuter Rail,1454,55,80,2.5,29.9,yes
+1841122800,206 EL VALLE OPULENTO,Residential,111,16252,1,,124774,72233,2,Buena Creek Station,Commuter Rail,1446,55,80,2.5,29.8,yes
+2283901800,2615 GINGER WAY,Residential,111,16193,1,,550000,268000,2,Nordahl Rd Station,Commuter Rail,2426,55,80,2.5,29.7,yes
+1841331300,165 ESTRELITA DR,Residential,110,12829,1,,203707,236293,2,Buena Creek Station,Commuter Rail,1302,65,100,3.0,29.5,yes
+1831510500,143 HESMAY DR,Residential,111,16008,1,,183882,128769,2,Buena Creek Station,Commuter Rail,1778,55,80,2.5,29.4,yes
+1841121800,235 ROBELINI DR,Residential,110,16024,1,,85646,130192,2,Buena Creek Station,Commuter Rail,1485,55,80,2.5,29.4,yes
+1841123400,152 EL VALLE OPULENTO,Residential,110,12780,1,,67923,105749,2,Buena Creek Station,Commuter Rail,1157,65,100,3.0,29.3,yes
+1840211600,1825 MONTGOMERY DR,Residential,111,15844,1,,714000,316200,2,Buena Creek Station,Commuter Rail,2110,55,80,2.5,29.1,yes
+2170821300,121 AZALEA DR,Residential,140,15712,10,,628023,849087,2,Buena Creek Station,Commuter Rail,1901,55,80,2.5,28.9,yes
+1841812500,1935 VICTORY DR,Residential,111,12566,1,,269383,86360,2,Buena Creek Station,Commuter Rail,1230,65,100,3.0,28.8,yes
+1841122400,126 EL VALLE OPULENTO,Residential,111,12456,1,,194645,336705,2,Buena Creek Station,Commuter Rail,1010,65,100,3.0,28.6,yes
+1841123300,134 EL VALLE OPULENTO,Residential,111,12433,1,,478271,170810,2,Buena Creek Station,Commuter Rail,1113,65,100,3.0,28.5,yes
+1841343700,2233 S SANTA FE AVE,Residential,140,12330,8,,828655,757628,2,Buena Creek Station,Commuter Rail,1288,65,100,3.0,28.3,yes
+4918000900,9222 WISTER DR,Residential,111,15330,1,,229415,482986,2,Amaya Drive Station,Light Rail,2629,55,80,2.5,28.2,yes
+1841212800,2151 S SANTA FE AVE,Residential,130,12275,4,,59724,203107,2,Buena Creek Station,Commuter Rail,505,65,100,3.0,28.2,yes
+1841112500,1990 S SANTA FE AVE,Commercial,210,12293,1,,408000,331500,2,Buena Creek Station,Commuter Rail,671,65,100,3.0,28.2,yes
+1832114500,252 EL VALLE OPULENTO,Residential,111,15355,1,,188401,194682,2,Buena Creek Station,Commuter Rail,1860,55,80,2.5,28.2,yes
+1841212100,156 ROBELINI DR,Residential,111,12204,1,,612000,193800,2,Buena Creek Station,Commuter Rail,813,65,100,3.0,28.0,yes
+1841312400,186 PALMYRA DR,Residential,120,12213,2,,39341,118447,2,Buena Creek Station,Commuter Rail,1174,65,100,3.0,28.0,yes
+2170411800,2408 PRIMROSE AVE,Residential,111,15124,1,,259558,299491,2,Buena Creek Station,Commuter Rail,2300,55,80,2.5,27.8,yes
+2170810800,250 LAVENDER LN,Residential,111,15131,1,,84706,127067,2,Buena Creek Station,Commuter Rail,2588,55,80,2.5,27.8,yes
+2170411900,2386 PRIMROSE AVE,Residential,111,15106,1,,660278,173187,2,Buena Creek Station,Commuter Rail,2288,55,80,2.5,27.7,yes
+1841123500,142 EL VALLE OPULENTO,Residential,111,12046,1,,74888,170079,2,Buena Creek Station,Commuter Rail,1088,65,100,3.0,27.7,yes
+2170812500,2354 PRIMROSE AVE,Residential,110,15032,1,,62585,191558,2,Buena Creek Station,Commuter Rail,2230,55,80,2.5,27.6,yes
+1841124400,134 EL COPA LN,Residential,109,11990,2,,150674,313091,2,Buena Creek Station,Commuter Rail,1248,65,100,3.0,27.5,yes
+1831511500,1964 ANNA LN,Residential,111,14900,1,,124317,159714,2,Buena Creek Station,Commuter Rail,1860,55,80,2.5,27.4,yes
+2170730300,407 DENNIS DR,Residential,111,14859,1,,504110,445668,2,Buena Creek Station,Commuter Rail,2480,55,80,2.5,27.3,yes
+1831511700,1971 ANNA LN,Residential,111,14854,1,,140168,141083,2,Buena Creek Station,Commuter Rail,1727,55,80,2.5,27.3,yes
+1840211500,1811 MONTGOMERY DR,Residential,110,14861,1,,57729,97000,2,Buena Creek Station,Commuter Rail,2202,55,80,2.5,27.3,yes
+2170412000,2380 PRIMROSE AVE,Residential,109,14790,2,,816000,408000,2,Buena Creek Station,Commuter Rail,2277,55,80,2.5,27.2,yes
+2170312700,2271 PRIMROSE AVE,Residential,111,14787,1,,562440,21224,2,Buena Creek Station,Commuter Rail,1825,55,80,2.5,27.2,yes
+2170311400,2347 PRIMROSE AVE,Residential,111,14736,1,,340072,460924,2,Buena Creek Station,Commuter Rail,1996,55,80,2.5,27.1,yes
+1831423000,,Government,000,14753,0,,0,0,2,Buena Creek Station,Commuter Rail,2200,55,80,2.5,27.1,no (public or institutional)
+2170730800,2419 PRIMROSE AVE,Residential,111,14589,1,,102053,193801,2,Buena Creek Station,Commuter Rail,2580,55,80,2.5,26.8,yes
+2170730200,411 DENNIS DR,Residential,111,14603,1,,187268,236683,2,Buena Creek Station,Commuter Rail,2557,55,80,2.5,26.8,yes
+1841124500,128 EL COPA LN,Residential,110,11654,1,,69724,107658,2,Buena Creek Station,Commuter Rail,1233,65,100,3.0,26.8,yes
+1841340800,2285 S SANTA FE AVE,Industrial,460,14518,1,,149220,133157,2,Buena Creek Station,Commuter Rail,1680,55,80,2.5,26.7,yes
+1840402000,,Residential,190,14458,0,,15000,0,2,Buena Creek Station,Commuter Rail,1486,55,80,2.5,26.6,yes
+1841340900,2287 S SANTA FE AVE,Industrial,460,14510,1,,212241,84896,2,Buena Creek Station,Commuter Rail,1779,55,80,2.5,26.6,yes
+2283902700,623 ROSS DR,Residential,111,14386,1,,243123,347322,2,Nordahl Rd Station,Commuter Rail,2584,55,80,2.5,26.4,yes
+1840220700,1705 YORK DR,Residential,111,14381,1,,408000,408000,2,Buena Creek Station,Commuter Rail,1903,55,80,2.5,26.4,yes
+1831512500,124 WOODLAND DR,Residential,111,14156,1,,307647,99528,2,Buena Creek Station,Commuter Rail,2285,55,80,2.5,26.0,yes
+1841212900,2003 ABELIA LN,Residential,110,11265,1,,153686,184425,2,Buena Creek Station,Commuter Rail,793,65,100,3.0,25.9,yes
+1840405100,,Government,000,14097,0,,0,0,2,Buena Creek Station,Commuter Rail,1660,55,80,2.5,25.9,no (public or institutional)
+1841114700,1964 S SANTA FE AVE,Commercial,210,11234,1,,571200,550800,2,Buena Creek Station,Commuter Rail,1106,65,100,3.0,25.8,yes
+2283901100,2628 GINGER WAY,Residential,110,13954,1,,33946,90576,2,Nordahl Rd Station,Commuter Rail,2155,55,80,2.5,25.6,yes
+1841331900,2202 S SANTA FE AVE,Commercial,210,11096,1,,124575,381391,2,Buena Creek Station,Commuter Rail,1005,65,100,3.0,25.5,yes
+1841114800,1968 S SANTA FE AVE,Industrial,400,11049,0,,510000,0,2,Buena Creek Station,Commuter Rail,1024,65,100,3.0,25.4,yes
+1841211300,111 PALMYRA DR,Residential,140,11074,7,,88033,277419,2,Buena Creek Station,Commuter Rail,851,65,100,3.0,25.4,yes
+2170412300,2412 PRIMROSE AVE,Residential,111,13724,1,,236360,283636,2,Buena Creek Station,Commuter Rail,2374,55,80,2.5,25.2,yes
+1840221300,1830 MONTGOMERY DR,Residential,110,13654,1,,30836,107443,2,Buena Creek Station,Commuter Rail,2081,55,80,2.5,25.1,yes
+1841221900,,Residential,100,13678,0,,203149,0,2,Buena Creek Station,Commuter Rail,1396,55,80,2.5,25.1,yes
+2170810300,2338 PRIMROSE AVE,Residential,111,13627,1,,404461,88781,2,Buena Creek Station,Commuter Rail,2286,55,80,2.5,25.0,yes
+1841213500,2012 ABELIA LN,Residential,110,10905,1,,94572,94572,2,Buena Creek Station,Commuter Rail,831,65,100,3.0,25.0,yes
+1840240700,,Government,000,13627,0,,0,0,2,Buena Creek Station,Commuter Rail,1902,55,80,2.5,25.0,no (public or institutional)
+1841620700,,Government,000,10891,0,,0,0,2,Buena Creek Station,Commuter Rail,312,65,100,3.0,25.0,no (public or institutional)
+1840211900,1839 MONTGOMERY DR,Residential,111,13555,1,,409948,271929,2,Buena Creek Station,Commuter Rail,2030,55,80,2.5,24.9,yes
+1841213300,2028 ABELIA LN,Residential,110,10731,1,,95929,102326,2,Buena Creek Station,Commuter Rail,767,65,100,3.0,24.6,yes
+1831511200,1968 ANNA LN,Residential,111,13412,1,,210533,513740,2,Buena Creek Station,Commuter Rail,1725,55,80,2.5,24.6,yes
+1831511900,1963 ANNA LN,Residential,111,13411,1,,665690,281430,2,Buena Creek Station,Commuter Rail,1870,55,80,2.5,24.6,yes
+2170410200,2356 PRIMROSE AVE,Residential,111,13300,1,,409947,273296,2,Buena Creek Station,Commuter Rail,2183,55,80,2.5,24.4,yes
+2170410100,2360 PRIMROSE AVE,Residential,111,13154,1,,290031,243914,2,Buena Creek Station,Commuter Rail,2201,55,80,2.5,24.2,yes
+2170821000,2314 PRIMROSE AVE,Residential,110,13197,1,,36731,97261,2,Buena Creek Station,Commuter Rail,2247,55,80,2.5,24.2,yes
+2170411500,2422 PRIMROSE AVE,Residential,111,12976,1,,884340,442170,2,Buena Creek Station,Commuter Rail,2579,55,80,2.5,23.8,yes
+1841124100,242 EL VALLE OPULENTO,Residential,111,12825,1,,93646,230678,2,Buena Creek Station,Commuter Rail,1641,55,80,2.5,23.6,yes
+1841613500,1906 BUENA CREEK RD,Residential,120,10288,2,,227884,253845,2,Buena Creek Station,Commuter Rail,320,65,100,3.0,23.6,yes
+1840611400,,Residential,192,12749,0,,10922,0,2,Buena Creek Station,Commuter Rail,1766,55,80,2.5,23.4,yes
+1840211400,1805 MONTGOMERY DR,Residential,111,12701,1,,306936,195668,2,Buena Creek Station,Commuter Rail,2287,55,80,2.5,23.3,yes
+1840221000,1775 YORK DR,Residential,111,12674,1,,579641,82804,2,Buena Creek Station,Commuter Rail,1594,55,80,2.5,23.3,yes
+1841213400,2020 ABELIA LN,Residential,110,10069,1,,251207,99222,2,Buena Creek Station,Commuter Rail,798,65,100,3.0,23.1,yes
+1840211000,1785 MONTGOMERY DR,Residential,111,12574,1,,488643,366476,2,Buena Creek Station,Commuter Rail,2479,55,80,2.5,23.1,yes
+1841123700,182 EL VALLE OPULENTO,Residential,111,12537,1,,435046,253776,2,Buena Creek Station,Commuter Rail,1328,55,80,2.5,23.0,yes
+1841125200,238 EL VALLE OPULENTO,Residential,111,12544,1,,368118,195213,2,Buena Creek Station,Commuter Rail,1585,55,80,2.5,23.0,yes
+1841113400,1936 S SANTA FE AVE,Residential,120,12477,2,,80229,60610,2,Buena Creek Station,Commuter Rail,1477,55,80,2.5,22.9,yes
+2170306700,296 LOBELIA DR,Residential,111,12239,1,,355136,171647,2,Buena Creek Station,Commuter Rail,1825,55,80,2.5,22.5,yes
+1831511800,1973 ANNA LN,Residential,111,12185,1,,191527,158973,2,Buena Creek Station,Commuter Rail,1736,55,80,2.5,22.4,yes
+1841613400,1902 BUENA CREEK RD,Residential,120,9719,2,,130672,235219,2,Buena Creek Station,Commuter Rail,264,65,100,3.0,22.3,yes
+4918001000,9230 WISTER DR,Residential,110,12061,1,,19995,111798,2,Amaya Drive Station,Light Rail,2621,55,80,2.5,22.2,yes
+2170311100,2357 PRIMROSE AVE,Residential,111,12077,1,,64051,38429,2,Buena Creek Station,Commuter Rail,2058,55,80,2.5,22.2,yes
+2170730900,2421 PRIMROSE AVE,Residential,111,12053,1,,418139,348450,2,Buena Creek Station,Commuter Rail,2628,55,80,2.5,22.1,yes
+1841125300,218 EL VALLE OPULENTO,Residential,110,12035,1,,151241,393296,2,Buena Creek Station,Commuter Rail,1529,55,80,2.5,22.1,yes
+1841211400,230 ROBELINI DR,Residential,100,11965,0,,203149,0,2,Buena Creek Station,Commuter Rail,1341,55,80,2.5,22.0,yes
+1841113100,,Commercial,200,9594,0,,448800,0,2,Buena Creek Station,Commuter Rail,1193,65,100,3.0,22.0,yes
+1841313400,142 BOSNA PL,Residential,110,9588,1,,34003,68681,2,Buena Creek Station,Commuter Rail,611,65,100,3.0,22.0,yes
+1840400900,1864 DEVON PL,Residential,110,9468,1,,93179,56745,2,Buena Creek Station,Commuter Rail,497,65,100,3.0,21.7,yes
+2170810100,2326 PRIMROSE AVE,Residential,109,11712,2,,100681,373910,2,Buena Creek Station,Commuter Rail,2289,55,80,2.5,21.5,yes
+2170303800,256 LOBELIA DR,Residential,110,11688,1,,156249,133749,2,Buena Creek Station,Commuter Rail,1728,55,80,2.5,21.5,yes
+1840110700,1612 YORK DR,Residential,111,11715,1,,401913,281338,2,Buena Creek Station,Commuter Rail,2609,55,80,2.5,21.5,yes
+2170311800,2327 PRIMROSE AVE,Residential,110,11633,1,,39810,79633,2,Buena Creek Station,Commuter Rail,2096,55,80,2.5,21.4,yes
+2170810600,267 LAVENDER LN,Residential,111,11660,1,,362238,354390,2,Buena Creek Station,Commuter Rail,2484,55,80,2.5,21.4,yes
+1841313600,,Residential,110,9327,1,,37100,195297,2,Buena Creek Station,Commuter Rail,792,65,100,3.0,21.4,yes
+1841125100,226 N EL VALLE OPULENTO,Residential,110,11579,1,,66434,172760,2,Buena Creek Station,Commuter Rail,1639,55,80,2.5,21.3,yes
+2170812600,2350 PRIMROSE AVE,Residential,111,11561,1,,210655,164570,2,Buena Creek Station,Commuter Rail,2235,55,80,2.5,21.2,yes
+2170306400,268 LOBELIA DR,Residential,109,11553,2,,355419,295783,2,Buena Creek Station,Commuter Rail,1740,55,80,2.5,21.2,yes
+1841125000,212 EL VALLE OPULENTO,Residential,111,11557,1,,67761,172448,2,Buena Creek Station,Commuter Rail,1568,55,80,2.5,21.2,yes
+2170306500,280 LOBELIA DR,Residential,110,11494,1,,76237,152160,2,Buena Creek Station,Commuter Rail,1748,55,80,2.5,21.1,yes
+2170303500,254 LOBELIA DR,Residential,111,11442,1,,582806,217094,2,Buena Creek Station,Commuter Rail,1726,55,80,2.5,21.0,yes
+2170411600,2420 PRIMROSE AVE,Residential,111,11332,1,,240274,240274,2,Buena Creek Station,Commuter Rail,2479,55,80,2.5,20.8,yes
+2283901700,603 ROSS DR,Residential,111,11244,1,,80496,65261,2,Nordahl Rd Station,Commuter Rail,2469,55,80,2.5,20.7,yes
+1841310100,2152 S SANTA FE AVE,Residential,120,9005,2,,46690,207172,2,Buena Creek Station,Commuter Rail,501,65,100,3.0,20.7,yes
+1841312500,2221 LOVEENY DR,Residential,120,9019,2,,67761,71153,2,Buena Creek Station,Commuter Rail,1133,65,100,3.0,20.7,yes
+1841320700,183 PALMYRA DR,Residential,130,8997,2,,530604,84896,2,Buena Creek Station,Commuter Rail,1206,65,100,3.0,20.7,yes
+2170304700,228 LOBELIA DR,Residential,110,11150,1,,11513,61714,2,Buena Creek Station,Commuter Rail,1649,55,80,2.5,20.5,yes
+1841321000,164 ESTRELITA DR,Residential,111,8951,1,,153734,166545,2,Buena Creek Station,Commuter Rail,1232,65,100,3.0,20.5,yes
+2170304500,238 LOBELIA DR,Residential,111,11127,1,,351003,397043,2,Buena Creek Station,Commuter Rail,1685,55,80,2.5,20.4,yes
+1841332100,157 ESTRELITA DR,Residential,111,8880,1,,426501,63973,2,Buena Creek Station,Commuter Rail,1264,65,100,3.0,20.4,yes
+2170317500,2289 PRIMROSE AVE,Residential,130,11045,2,,87814,281661,2,Buena Creek Station,Commuter Rail,1987,55,80,2.5,20.3,yes
+1841122600,190 EL VALLE OPULENTO,Residential,110,11052,1,,63376,101415,2,Buena Creek Station,Commuter Rail,1368,55,80,2.5,20.3,yes
+1841314500,18 PALMYRA DR,Residential,110,8826,1,,111349,188451,2,Buena Creek Station,Commuter Rail,851,65,100,3.0,20.3,yes
+1841322200,177 _E PALMYRA DR,Residential,109,8820,2,,102487,269393,2,Buena Creek Station,Commuter Rail,1157,65,100,3.0,20.2,yes
+1841332600,147 ESTRELITA DR,Residential,111,8795,1,,335546,194844,2,Buena Creek Station,Commuter Rail,1151,65,100,3.0,20.2,yes
+1841115400,1928 S SANTA FE AVE,Residential,110,10919,1,,171152,46074,2,Buena Creek Station,Commuter Rail,1528,55,80,2.5,20.1,yes
+2170306600,284 LOBELIA DR,Residential,111,10910,1,,404258,151572,2,Buena Creek Station,Commuter Rail,1795,55,80,2.5,20.0,yes
+2170820900,2318 PRIMROSE AVE,Residential,110,10829,1,,78147,208926,2,Buena Creek Station,Commuter Rail,2272,55,80,2.5,19.9,yes
+1840110800,1614 YORK DR,Residential,110,10793,1,,368617,230830,2,Buena Creek Station,Commuter Rail,2607,55,80,2.5,19.8,yes
+1841313500,,Residential,110,8577,1,,37083,193584,2,Buena Creek Station,Commuter Rail,681,65,100,3.0,19.7,yes
+1840215400,1873 YORK DR,Government,000,10667,0,,0,0,2,Buena Creek Station,Commuter Rail,1829,55,80,2.5,19.6,no (public or institutional)
+1841312600,2215 LOVEENY DR,Residential,120,8554,2,,263432,316146,2,Buena Creek Station,Commuter Rail,1095,65,100,3.0,19.6,yes
+1841112000,117 EL VALLE OPULENTO,Residential,110,8495,1,,9863,18816,2,Buena Creek Station,Commuter Rail,856,65,100,3.0,19.5,yes
+1843020200,2154 SAVONA CT,Residential,099,8493,1,,245174,110324,2,Buena Creek Station,Commuter Rail,1256,65,100,3.0,19.5,yes
+1841332000,151 ESTRELITA DR,Residential,099,8457,2,,142542,209336,2,Buena Creek Station,Commuter Rail,1237,65,100,3.0,19.4,yes
+2170311700,2331 PRIMROSE AVE,Residential,111,10504,1,,331460,114825,2,Buena Creek Station,Commuter Rail,2086,55,80,2.5,19.3,yes
+1840402100,,Residential,190,8365,0,,10000,0,2,Buena Creek Station,Commuter Rail,1285,65,100,3.0,19.2,yes
+1841331800,,Industrial,400,10447,0,,93414,0,2,Buena Creek Station,Commuter Rail,1554,55,80,2.5,19.2,yes
+1841122900,208 EL VALLE OPULENTO,Residential,110,10419,1,,63376,104585,2,Buena Creek Station,Commuter Rail,1498,55,80,2.5,19.1,yes
+2170303700,260 LOBELIA DR,Residential,111,10410,1,,163280,158037,2,Buena Creek Station,Commuter Rail,1729,55,80,2.5,19.1,yes
+2170304600,234 LOBELIA DR,Residential,111,10409,1,,158200,415932,2,Buena Creek Station,Commuter Rail,1777,55,80,2.5,19.1,yes
+2170305900,286 LOBELIA DR,Residential,111,10405,1,,512727,299089,2,Buena Creek Station,Commuter Rail,1887,55,80,2.5,19.1,yes
+4918001100,9242 WISTER DR,Residential,110,10349,1,,132740,169837,2,Amaya Drive Station,Light Rail,2617,55,80,2.5,19.0,yes
+2170306100,272 LOBELIA DR,Residential,111,10341,1,,230113,221434,2,Buena Creek Station,Commuter Rail,1861,55,80,2.5,19.0,yes
+2170317600,2295 PRIMROSE AVE,Residential,111,10267,1,,101455,214971,2,Buena Creek Station,Commuter Rail,2049,55,80,2.5,18.9,yes
+2170304800,232 LOBELIA DR,Residential,110,10313,1,,161940,161940,2,Buena Creek Station,Commuter Rail,1749,55,80,2.5,18.9,yes
+2170306000,276 LOBELIA DR,Residential,111,10316,1,,496834,185711,2,Buena Creek Station,Commuter Rail,1872,55,80,2.5,18.9,yes
+2172610400,205 ESTRELITA DR,Residential,110,10295,1,,71420,28228,2,Buena Creek Station,Commuter Rail,1697,55,80,2.5,18.9,yes
+2170810200,2332 PRIMROSE AVE,Residential,110,10225,1,,89885,166959,2,Buena Creek Station,Commuter Rail,2290,55,80,2.5,18.8,yes
+1831510800,147 HESMAY DR,Residential,110,10241,1,,169646,50881,2,Buena Creek Station,Commuter Rail,1750,55,80,2.5,18.8,yes
+2170306800,290 LOBELIA DR,Residential,110,10226,1,,37440,88103,2,Buena Creek Station,Commuter Rail,1964,55,80,2.5,18.8,yes
+1841114900,179 EL VALLE OPULENTO,Residential,111,10192,1,,244923,94197,2,Buena Creek Station,Commuter Rail,1449,55,80,2.5,18.7,yes
+1841114300,150 HESMAY DR,Residential,110,10170,1,,183876,269691,2,Buena Creek Station,Commuter Rail,1639,55,80,2.5,18.7,yes
+1841115600,1906 NORTHBROOK CT,Residential,111,10113,1,,331223,270497,2,Buena Creek Station,Commuter Rail,1572,55,80,2.5,18.6,yes
+1841115500,1902 NORTHBROOK CT,Residential,111,10069,1,,261036,231883,2,Buena Creek Station,Commuter Rail,1572,55,80,2.5,18.5,yes
+2170412400,2414 PRIMROSE AVE,Residential,111,10028,1,,284446,319280,2,Buena Creek Station,Commuter Rail,2470,55,80,2.5,18.4,yes
+2170412500,2416 PRIMROSE AVE,Residential,111,10039,1,,197490,243572,2,Buena Creek Station,Commuter Rail,2494,55,80,2.5,18.4,yes
+2170303400,250 LOBELIA DR,Residential,111,10000,1,,217529,217529,2,Buena Creek Station,Commuter Rail,1711,55,80,2.5,18.4,yes
+1841115000,177 EL VALLE OPULENTO,Residential,111,9969,1,,225061,118654,2,Buena Creek Station,Commuter Rail,1538,55,80,2.5,18.3,yes
+2170312100,,Residential,100,9833,0,,19886,0,2,Buena Creek Station,Commuter Rail,2133,55,80,2.5,18.1,yes
+1841312700,2203 LOVEENY DR,Residential,120,7888,2,,67761,76237,2,Buena Creek Station,Commuter Rail,1059,65,100,3.0,18.1,yes
+1842601000,,Residential,190,9845,0,,11273,18675,2,Buena Creek Station,Commuter Rail,2518,55,80,2.5,18.1,yes
+1841211500,234 ROBELINI DR,Residential,111,9628,1,,358824,165611,2,Buena Creek Station,Commuter Rail,1420,55,80,2.5,17.7,yes
+1841314400,2210 BOSNA PL,Residential,111,7676,1,,83048,202810,2,Buena Creek Station,Commuter Rail,756,65,100,3.0,17.6,yes
+1841112700,183 EL VALLE OPULENTO,Residential,110,9522,1,,107850,148525,2,Buena Creek Station,Commuter Rail,1490,55,80,2.5,17.5,yes
+1831512700,144 WOODLAND DR,Residential,110,9504,1,,16223,65936,2,Buena Creek Station,Commuter Rail,2443,55,80,2.5,17.5,yes
+1841322100,175 PALMYRA DR,Residential,110,7635,1,,84706,110126,2,Buena Creek Station,Commuter Rail,1115,65,100,3.0,17.5,yes
+1840405200,,Government,000,9493,0,,0,0,2,Buena Creek Station,Commuter Rail,1631,55,80,2.5,17.4,no (public or institutional)
+1841112300,1988 S SANTA FE AVE,Residential,120,7519,2,,216485,430807,2,Buena Creek Station,Commuter Rail,753,65,100,3.0,17.3,yes
+1841113700,1930 S SANTA FE AVE,Commercial,210,9369,1,,263558,165486,2,Buena Creek Station,Commuter Rail,1562,55,80,2.5,17.2,yes
+2170810400,225 LAVENDER LN,Residential,110,9332,1,,152320,128883,2,Buena Creek Station,Commuter Rail,2408,55,80,2.5,17.1,yes
+1841321800,158 ESTRELITA DR,Residential,111,7448,1,,292264,78864,2,Buena Creek Station,Commuter Rail,1083,65,100,3.0,17.1,yes
+1841314600,2218 BOSNA PL,Residential,110,7427,1,,49666,166113,2,Buena Creek Station,Commuter Rail,807,65,100,3.0,17.1,yes
+1840403500,,Residential,100,7373,0,,33871,0,2,Buena Creek Station,Commuter Rail,455,65,100,3.0,16.9,yes
+1843020100,2158 SAVONA CT,Residential,099,7341,1,,213523,100479,2,Buena Creek Station,Commuter Rail,1307,65,100,3.0,16.9,yes
+2283900200,335 ROSS DR,Residential,100,9138,0,,59215,0,2,Nordahl Rd Station,Commuter Rail,1470,55,80,2.5,16.8,yes
+7601842900,109 WOODLAND DR,Residential,000,9068,4,,0,0,2,Buena Creek Station,Commuter Rail,2119,55,80,2.5,16.7,yes
+1841321200,160 ESTRELITA DR,Residential,110,7281,1,,11273,11273,2,Buena Creek Station,Commuter Rail,1155,65,100,3.0,16.7,yes
+1841112200,111 EL VALLE OPULENTO,Residential,110,7170,1,,9863,32488,2,Buena Creek Station,Commuter Rail,816,65,100,3.0,16.5,yes
+1841114100,1922 S SANTA FE AVE,Commercial,210,8878,1,,130030,4995,2,Buena Creek Station,Commuter Rail,1621,55,80,2.5,16.3,yes
+1831512800,152 WOODLAND DR,Residential,111,8879,1,,16222,28719,2,Buena Creek Station,Commuter Rail,2515,55,80,2.5,16.3,yes
+1831510200,114 WOODLAND DR,Commercial,210,8829,1,,150674,180809,2,Buena Creek Station,Commuter Rail,2095,55,80,2.5,16.2,yes
+1843014000,2213 GALVANI LN,Residential,099,8840,1,,624240,217443,2,Buena Creek Station,Commuter Rail,2491,55,80,2.5,16.2,yes
+1841113300,1936 S SANTA FE AVE,Residential,000,8775,1,,0,0,2,Buena Creek Station,Commuter Rail,1478,55,80,2.5,16.1,yes
+1843024900,2199 VERONA HILLS CT,Residential,099,8750,1,,111048,155725,2,Buena Creek Station,Commuter Rail,2434,55,80,2.5,16.1,yes
+1841314300,2206 BOSNA PL,Residential,110,7031,1,,148918,164598,2,Buena Creek Station,Commuter Rail,682,65,100,3.0,16.1,yes
+1843022200,2132 FIORI DR,Residential,099,8569,1,,76464,135946,2,Buena Creek Station,Commuter Rail,1898,55,80,2.5,15.7,yes
+1841310200,2158 S SANTA FE AVE,Residential,120,6750,2,,45681,208185,2,Buena Creek Station,Commuter Rail,564,65,100,3.0,15.5,yes
+1841310300,2162 S SANTA FE AVE,Residential,130,6750,4,,45581,203107,2,Buena Creek Station,Commuter Rail,614,65,100,3.0,15.5,yes
+1841310400,2170 S SANTA FE AVE,Residential,130,6750,4,,45581,203107,2,Buena Creek Station,Commuter Rail,664,65,100,3.0,15.5,yes
+1841111700,1974 S SANTA FE AVE,Residential,110,6756,1,,130320,20900,2,Buena Creek Station,Commuter Rail,942,65,100,3.0,15.5,yes
+1841112100,1984 S SANTA FE AVE,Commercial,350,6741,1,,209774,11040,2,Buena Creek Station,Commuter Rail,803,65,100,3.0,15.5,yes
+1841330300,,Residential,100,6750,0,,67761,0,2,Buena Creek Station,Commuter Rail,1110,65,100,3.0,15.5,yes
+1841330400,,Residential,100,6750,0,,67761,0,2,Buena Creek Station,Commuter Rail,1160,65,100,3.0,15.5,yes
+1841321100,162 ESTRELITA DR,Residential,110,6707,1,,51381,152491,2,Buena Creek Station,Commuter Rail,1193,65,100,3.0,15.4,yes
+1841331500,181 ESTRELITA DR,Residential,111,8255,1,,360810,254216,2,Buena Creek Station,Commuter Rail,1417,55,80,2.5,15.2,yes
+1843010200,2216 SAN REMO CIR,Residential,099,8205,1,,180809,161220,2,Buena Creek Station,Commuter Rail,2053,55,80,2.5,15.1,yes
+1843012200,2256 DANTE TER,Residential,099,8197,1,,250069,137536,2,Buena Creek Station,Commuter Rail,2585,55,80,2.5,15.1,yes
+1843020300,2150 SAVONA CT,Residential,099,6551,1,,238642,125600,2,Buena Creek Station,Commuter Rail,1298,65,100,3.0,15.0,yes
+1841322300,165 PALMYRA DR,Residential,110,6554,1,,40997,174415,2,Buena Creek Station,Commuter Rail,1039,65,100,3.0,15.0,yes
+1841322400,171 PALMYRA DR,Residential,110,6470,1,,41062,179878,2,Buena Creek Station,Commuter Rail,1077,65,100,3.0,14.9,yes
+1841213700,,Commercial,200,6454,0,,76170,0,2,Buena Creek Station,Commuter Rail,494,65,100,3.0,14.8,yes
+1841321900,2257 LOVEENY LN,Residential,110,6467,1,,49266,184572,2,Buena Creek Station,Commuter Rail,1299,65,100,3.0,14.8,yes
+1841321700,154 ESTRELITA DR,Residential,120,6388,2,,170794,310884,2,Buena Creek Station,Commuter Rail,1118,65,100,3.0,14.7,yes
+1831512600,136 WOODLAND DR,Residential,110,7933,1,,120568,42089,2,Buena Creek Station,Commuter Rail,2381,55,80,2.5,14.6,yes
+1843013900,2217 GALVANI LN,Residential,099,7912,1,,91623,128627,2,Buena Creek Station,Commuter Rail,2554,55,80,2.5,14.5,yes
+1841321500,,Residential,100,6323,0,,7500,0,2,Buena Creek Station,Commuter Rail,1054,65,100,3.0,14.5,yes
+1843023300,2142 VERONA HILLS CT,Residential,095,7785,1,,209083,84935,2,Buena Creek Station,Commuter Rail,1972,55,80,2.5,14.3,yes
+1843020700,2138 SAVONA CT,Residential,099,7748,1,,355136,112457,2,Buena Creek Station,Commuter Rail,1566,55,80,2.5,14.2,yes
+1841113600,1932 S SANTA FE AVE,Commercial,217,7700,1,,312120,520200,2,Buena Creek Station,Commuter Rail,1536,55,80,2.5,14.1,yes
+1843010300,2224 SAN REMO CIR,Residential,099,7656,1,,170749,118208,2,Buena Creek Station,Commuter Rail,2126,55,80,2.5,14.1,yes
+1843010700,2256 SAN REMO CIR,Residential,099,7691,1,,348173,168281,2,Buena Creek Station,Commuter Rail,2300,55,80,2.5,14.1,yes
+2283902800,,Residential,190,7592,0,,0,0,2,Nordahl Rd Station,Commuter Rail,2474,55,80,2.5,13.9,yes
+1841113800,,Government,000,7567,0,,0,0,2,Buena Creek Station,Commuter Rail,1623,55,80,2.5,13.9,no (public or institutional)
+1843021800,2156 FIORI DR,Residential,099,7454,1,,97575,133969,2,Buena Creek Station,Commuter Rail,1628,55,80,2.5,13.7,yes
+1831510600,135 HESMAY DR,Residential,111,7363,1,,334654,72505,2,Buena Creek Station,Commuter Rail,1783,55,80,2.5,13.5,yes
+1843013800,2231 GALVANI LN,Residential,099,7222,1,,87152,171549,2,Buena Creek Station,Commuter Rail,2602,55,80,2.5,13.3,yes
+1843013300,2274 GALVANI LN,Residential,099,7022,1,,362614,324729,2,Buena Creek Station,Commuter Rail,2636,55,80,2.5,12.9,yes
+1843023600,2118 VERONA HILLS CT,Residential,095,6995,1,,102780,102780,2,Buena Creek Station,Commuter Rail,2178,55,80,2.5,12.8,yes
+1841321600,150 ESTRELITA DR,Residential,110,5516,1,,9863,17403,2,Buena Creek Station,Commuter Rail,1026,65,100,3.0,12.7,yes
+1840230400,,Residential,192,6848,0,,133,0,2,Buena Creek Station,Commuter Rail,2311,55,80,2.5,12.6,yes
+1843022100,2138 FIORI DR,Residential,099,6877,1,,237566,131284,2,Buena Creek Station,Commuter Rail,1825,55,80,2.5,12.6,yes
+1841111600,1972 S SANTA FE AVE,Commercial,210,5427,1,,105647,52810,2,Buena Creek Station,Commuter Rail,988,65,100,3.0,12.5,yes
+1843024800,2191 VERONA HILLS CT,Residential,099,6794,1,,118651,141721,2,Buena Creek Station,Commuter Rail,2361,55,80,2.5,12.5,yes
+1843022000,2144 FIORI DR,Residential,099,6809,1,,341347,193427,2,Buena Creek Station,Commuter Rail,1759,55,80,2.5,12.5,yes
+1843023900,2101 BOLERO LN,Residential,099,6738,1,,312901,176360,2,Buena Creek Station,Commuter Rail,2455,55,80,2.5,12.4,yes
+1843011000,2280 SAN REMO CIR,Residential,099,6742,1,,572220,130050,2,Buena Creek Station,Commuter Rail,2101,55,80,2.5,12.4,yes
+1843023800,2102 VERONA HILLS CT,Residential,099,6758,1,,251128,169878,2,Buena Creek Station,Commuter Rail,2318,55,80,2.5,12.4,yes
+1843012800,2204 GALVANI LN,Residential,095,6723,1,,245174,183876,2,Buena Creek Station,Commuter Rail,2394,55,80,2.5,12.3,yes
+1843024300,2189 BOLERO LN,Residential,099,6698,1,,69678,123887,2,Buena Creek Station,Commuter Rail,2209,55,80,2.5,12.3,yes
+1843011100,2288 SAN REMO CIR,Residential,099,6694,1,,72798,125909,2,Buena Creek Station,Commuter Rail,2028,55,80,2.5,12.3,yes
+1843022600,2108 FIORI DR,Residential,099,6671,1,,552040,121447,2,Buena Creek Station,Commuter Rail,2082,55,80,2.5,12.3,yes
+1843010900,2272 SAN REMO CIR,Residential,099,6628,1,,80739,148892,2,Buena Creek Station,Commuter Rail,2171,55,80,2.5,12.2,yes
+1843012600,2280 DANTE TER,Residential,099,6640,1,,324960,174084,2,Buena Creek Station,Commuter Rail,2370,55,80,2.5,12.2,yes
+1843010100,2208 SAN REMO CIR,Residential,099,6597,1,,284453,227563,2,Buena Creek Station,Commuter Rail,1997,55,80,2.5,12.1,yes
+1843011200,2296 SAN REMO CIR,Residential,099,6607,1,,156761,94049,2,Buena Creek Station,Commuter Rail,1983,55,80,2.5,12.1,yes
+1843021100,2112 SAVONA CT,Residential,099,6564,1,,324960,164800,2,Buena Creek Station,Commuter Rail,1742,55,80,2.5,12.1,yes
+1843021200,2104 SAVONA CT,Residential,099,6572,1,,319160,133464,2,Buena Creek Station,Commuter Rail,1803,55,80,2.5,12.1,yes
+1843023500,2126 VERONA HILLS CT,Residential,095,6575,1,,86666,130008,2,Buena Creek Station,Commuter Rail,2110,55,80,2.5,12.1,yes
+1843022500,2114 FIORI DR,Residential,099,6607,1,,570695,207523,2,Buena Creek Station,Commuter Rail,2024,55,80,2.5,12.1,yes
+1843023700,2110 VERONA HILLS CT,Residential,099,6613,1,,284453,227449,2,Buena Creek Station,Commuter Rail,2250,55,80,2.5,12.1,yes
+1843020500,2142 SAVONA CT,Residential,099,6550,1,,250069,137536,2,Buena Creek Station,Commuter Rail,1437,55,80,2.5,12.0,yes
+1843020400,2146 SAVONA CT,Residential,099,6500,1,,250984,162491,2,Buena Creek Station,Commuter Rail,1377,55,80,2.5,11.9,yes
+1843021900,2150 FIORI DR,Residential,099,6460,1,,125151,163798,2,Buena Creek Station,Commuter Rail,1687,55,80,2.5,11.9,yes
+1841320200,141 PALMYRA DR,Residential,111,5168,1,,225061,168793,2,Buena Creek Station,Commuter Rail,941,65,100,3.0,11.9,yes
+1843023400,2134 VERONA HILLS CT,Residential,095,6438,1,,95495,110699,2,Buena Creek Station,Commuter Rail,2036,55,80,2.5,11.8,yes
+1843012300,2262 DANTE TER,Residential,099,6407,1,,120082,146168,2,Buena Creek Station,Commuter Rail,2524,55,80,2.5,11.8,yes
+1843012500,2274 DANTE TER,Residential,099,6419,1,,206809,177263,2,Buena Creek Station,Commuter Rail,2430,55,80,2.5,11.8,yes
+1843022700,2102 FIORI DR,Residential,099,6420,1,,757701,85510,2,Buena Creek Station,Commuter Rail,2152,55,80,2.5,11.8,yes
+1841115300,,Residential,190,6349,0,,0,0,2,Buena Creek Station,Commuter Rail,1786,55,80,2.5,11.7,yes
+1843020600,2140 SAVONA CT,Residential,099,6389,1,,572220,130050,2,Buena Creek Station,Commuter Rail,1499,55,80,2.5,11.7,yes
+1843025800,2187 FIORI DR,Residential,099,6397,1,,510000,253980,2,Buena Creek Station,Commuter Rail,1930,55,80,2.5,11.7,yes
+1840401200,1764 YORK DR,Residential,111,6343,1,,446682,235246,2,Buena Creek Station,Commuter Rail,1383,55,80,2.5,11.6,yes
+1843011300,2202 DANTE TER,Residential,095,6300,1,,171152,107957,2,Buena Creek Station,Commuter Rail,2035,55,80,2.5,11.6,yes
+1843010800,2264 SAN REMO CIR,Residential,099,6261,1,,341347,125158,2,Buena Creek Station,Commuter Rail,2233,55,80,2.5,11.5,yes
+1843021000,2120 SAVONA CT,Residential,099,6264,1,,289789,156968,2,Buena Creek Station,Commuter Rail,1693,55,80,2.5,11.5,yes
+1843011700,2226 DANTE TER,Residential,099,6230,1,,79584,153241,2,Buena Creek Station,Commuter Rail,2299,55,80,2.5,11.4,yes
+1843012400,2268 DANTE TER,Residential,099,6187,1,,399479,145988,2,Buena Creek Station,Commuter Rail,2480,55,80,2.5,11.4,yes
+1843021700,2162 FIORI DR,Residential,099,6220,1,,477543,180405,2,Buena Creek Station,Commuter Rail,1677,55,80,2.5,11.4,yes
+1843012700,2286 DANTE TER,Residential,099,6224,1,,120082,134907,2,Buena Creek Station,Commuter Rail,2337,55,80,2.5,11.4,yes
+4991511600,3726 FAIRWAY DR,Residential,110,6144,1,,349189,376036,2,Spring Street Station,Light Rail,2581,55,80,2.5,11.3,yes
+1843023100,2158 VERONA HILLS CT,Residential,095,6135,1,,97705,113992,2,Buena Creek Station,Commuter Rail,2050,55,80,2.5,11.3,yes
+1843011400,2208 DANTE TER,Residential,099,6133,1,,442255,56902,2,Buena Creek Station,Commuter Rail,2116,55,80,2.5,11.3,yes
+4991511700,3720 FAIRWAY DR,Residential,110,6084,1,,63985,88112,2,Spring Street Station,Light Rail,2604,55,80,2.5,11.2,yes
+4991511800,3714 FAIRWAY DR,Residential,111,6109,1,,500000,325000,2,Spring Street Station,Light Rail,2630,55,80,2.5,11.2,yes
+1843010400,2232 SAN REMO CIR,Residential,099,6043,1,,318589,200255,2,Buena Creek Station,Commuter Rail,2181,55,80,2.5,11.1,yes
+1843020800,2136 SAVONA CT,Residential,099,6059,1,,406741,145271,2,Buena Creek Station,Commuter Rail,1617,55,80,2.5,11.1,yes
+1843011500,2214 DANTE TER,Residential,095,6022,1,,114828,126312,2,Buena Creek Station,Commuter Rail,2184,55,80,2.5,11.1,yes
+1843021400,2180 FIORI DR,Residential,099,6018,1,,107153,108689,2,Buena Creek Station,Commuter Rail,1815,55,80,2.5,11.1,yes
+1843025900,2199 FIORI DR,Residential,099,6044,1,,344603,128650,2,Buena Creek Station,Commuter Rail,1990,55,80,2.5,11.1,yes
+1843022900,2174 VERONA HILLS CT,Residential,095,6006,1,,120082,146732,2,Buena Creek Station,Commuter Rail,2170,55,80,2.5,11.0,yes
+1843024600,2169 VERONA HILLS CT,Residential,099,6011,1,,307458,245966,2,Buena Creek Station,Commuter Rail,2239,55,80,2.5,11.0,yes
+1843011800,2232 DANTE TER,Residential,099,5975,1,,114828,127071,2,Buena Creek Station,Commuter Rail,2375,55,80,2.5,11.0,yes
+1843012100,2250 DANTE TER,Residential,099,5995,1,,128054,149403,2,Buena Creek Station,Commuter Rail,2528,55,80,2.5,11.0,yes
+1843023000,2166 VERONA HILLS CT,Residential,099,5935,1,,541216,119066,2,Buena Creek Station,Commuter Rail,2103,55,80,2.5,10.9,yes
+1843022400,2120 FIORI DR,Residential,099,5913,1,,77637,138031,2,Buena Creek Station,Commuter Rail,1979,55,80,2.5,10.9,yes
+1841331400,,Residential,100,5938,0,,106120,0,2,Buena Creek Station,Commuter Rail,1373,55,80,2.5,10.9,yes
+1843024200,2173 BOLERO LN,Residential,099,5872,1,,94504,103098,2,Buena Creek Station,Commuter Rail,2259,55,80,2.5,10.8,yes
+1843015000,2203 DANTE TER,Residential,099,5882,1,,210655,96762,2,Buena Creek Station,Commuter Rail,2173,55,80,2.5,10.8,yes
+1843014600,2241 DANTE TER,Residential,099,5859,1,,514870,215764,2,Buena Creek Station,Commuter Rail,2369,55,80,2.5,10.8,yes
+1843025700,2175 FIORI DR,Residential,099,5888,1,,213523,106757,2,Buena Creek Station,Commuter Rail,1881,55,80,2.5,10.8,yes
+4991512600,3732 FAIRWAY DR,Residential,111,5803,1,,79077,97882,2,Spring Street Station,Light Rail,2572,55,80,2.5,10.7,yes
+1843024100,2151 BOLERO LN,Residential,099,5805,1,,111922,119916,2,Buena Creek Station,Commuter Rail,2327,55,80,2.5,10.7,yes
+1843012000,2244 DANTE TER,Residential,099,5832,1,,284453,229838,2,Buena Creek Station,Commuter Rail,2474,55,80,2.5,10.7,yes
+1843021500,2174 FIORI DR,Residential,099,5802,1,,95599,133886,2,Buena Creek Station,Commuter Rail,1764,55,80,2.5,10.7,yes
+1843025600,2173 FIORI DR,Residential,099,5811,1,,502355,60723,2,Buena Creek Station,Commuter Rail,1839,55,80,2.5,10.7,yes
+1843020900,2132 SAVONA CT,Residential,099,5764,1,,550000,200000,2,Buena Creek Station,Commuter Rail,1652,55,80,2.5,10.6,yes
+1843011600,2220 DANTE TER,Residential,095,5793,1,,89563,105849,2,Buena Creek Station,Commuter Rail,2244,55,80,2.5,10.6,yes
+1843022800,2182 VERONA HILLS CT,Residential,095,5704,1,,85827,120172,2,Buena Creek Station,Commuter Rail,2240,55,80,2.5,10.5,yes
+1843015800,2203 SAN REMO CIR,Residential,099,5724,1,,240855,48676,2,Buena Creek Station,Commuter Rail,1963,55,80,2.5,10.5,yes
+1843014900,2209 DANTE TER,Residential,099,5698,1,,28010,19292,2,Buena Creek Station,Commuter Rail,2214,55,80,2.5,10.5,yes
+1843011900,2238 DANTE TER,Residential,099,5722,1,,112572,124580,2,Buena Creek Station,Commuter Rail,2427,55,80,2.5,10.5,yes
+1843021600,2168 FIORI DR,Residential,099,5731,1,,402987,80044,2,Buena Creek Station,Commuter Rail,1721,55,80,2.5,10.5,yes
+1843015300,2285 SAN REMO CIR,Residential,099,5648,1,,341363,197485,2,Buena Creek Station,Commuter Rail,2044,55,80,2.5,10.4,yes
+1843021300,2186 FIORI DR,Residential,099,5680,1,,112018,126244,2,Buena Creek Station,Commuter Rail,1875,55,80,2.5,10.4,yes
+1843024400,2157 VERONA HILLS CT,Residential,099,5602,1,,416155,129327,2,Buena Creek Station,Commuter Rail,2142,55,80,2.5,10.3,yes
+1843024700,2177 VERONA HILLS CT,Residential,099,5534,1,,226084,150720,2,Buena Creek Station,Commuter Rail,2303,55,80,2.5,10.2,yes
+1843014800,2215 DANTE TER,Residential,099,5579,1,,109601,204399,2,Buena Creek Station,Commuter Rail,2270,55,80,2.5,10.2,yes
+1843014700,2219 DANTE TER,Residential,099,5517,1,,355366,160234,2,Buena Creek Station,Commuter Rail,2321,55,80,2.5,10.1,yes
+1843024500,2165 VERONA HILLS CT,Residential,099,5442,1,,84088,118960,2,Buena Creek Station,Commuter Rail,2186,55,80,2.5,10.0,yes
+1843015600,2211 SAN REMO CIR,Residential,099,5437,1,,125366,123330,2,Buena Creek Station,Commuter Rail,2082,55,80,2.5,10.0,yes
+1843015700,2205 SAN REMO CIR,Residential,099,5422,1,,571179,208080,2,Buena Creek Station,Commuter Rail,2025,55,80,2.5,10.0,yes
+1843025100,2111 FIORI DR,Residential,099,5471,1,,426501,163490,2,Buena Creek Station,Commuter Rail,2006,55,80,2.5,10.0,yes
+1843023200,2150 VERONA HILLS CT,Residential,095,5380,1,,109928,131745,2,Buena Creek Station,Commuter Rail,2017,55,80,2.5,9.9,yes
+1843027200,2199 SAVONA CT,Residential,099,5371,1,,410071,171332,2,Buena Creek Station,Commuter Rail,1762,55,80,2.5,9.9,yes
+1843026000,2101 SAVONA CT,Residential,099,5377,1,,500000,155000,2,Buena Creek Station,Commuter Rail,1778,55,80,2.5,9.9,yes
+1843025300,2121 FIORI DR,Residential,099,5411,1,,364103,174084,2,Buena Creek Station,Commuter Rail,1895,55,80,2.5,9.9,yes
+1843010600,2248 SAN REMO CIR,Residential,099,5314,1,,77690,116549,2,Buena Creek Station,Commuter Rail,2261,55,80,2.5,9.8,yes
+1843025400,2123 FIORI DR,Residential,099,5361,1,,66265,124259,2,Buena Creek Station,Commuter Rail,1858,55,80,2.5,9.8,yes
+1843013000,2232 GALVANI LN,Residential,095,5294,1,,195878,180809,2,Buena Creek Station,Commuter Rail,2510,55,80,2.5,9.7,yes
+1843013200,2260 GALVANI LN,Residential,099,5272,1,,258719,165606,2,Buena Creek Station,Commuter Rail,2597,55,80,2.5,9.7,yes
+1843024000,2125 BOLERO LN,Residential,099,5309,1,,255672,186582,2,Buena Creek Station,Commuter Rail,2386,55,80,2.5,9.7,yes
+1843010500,2240 SAN REMO CIR,Residential,099,5274,1,,319160,203100,2,Buena Creek Station,Commuter Rail,2219,55,80,2.5,9.7,yes
+1843014100,2289 DANTE TER,Residential,099,5260,1,,253565,193192,2,Buena Creek Station,Commuter Rail,2226,55,80,2.5,9.7,yes
+1841814500,,Government,000,4204,0,,0,0,2,Buena Creek Station,Commuter Rail,1182,65,100,3.0,9.7,no (public or institutional)
+1843012900,2218 GALVANI LN,Residential,099,5205,1,,290143,184529,2,Buena Creek Station,Commuter Rail,2459,55,80,2.5,9.6,yes
+1843015400,2277 SAN REMO CIR,Residential,099,5251,1,,375591,108759,2,Buena Creek Station,Commuter Rail,2105,55,80,2.5,9.6,yes
+1843026100,2109 SAVONA CT,Residential,099,5216,1,,237566,128783,2,Buena Creek Station,Commuter Rail,1708,55,80,2.5,9.6,yes
+1843014300,2277 DANTE TER,Residential,099,5205,1,,120082,126086,2,Buena Creek Station,Commuter Rail,2331,55,80,2.5,9.6,yes
+1843025000,2103 FIORI DR,Residential,099,5201,1,,358825,143526,2,Buena Creek Station,Commuter Rail,2073,55,80,2.5,9.6,yes
+1843013100,2246 GALVANI LN,Residential,099,5134,1,,267943,227752,2,Buena Creek Station,Commuter Rail,2555,55,80,2.5,9.4,yes
+1843022300,2126 FIORI DR,Residential,099,5137,1,,510000,275400,2,Buena Creek Station,Commuter Rail,1955,55,80,2.5,9.4,yes
+1843025200,2115 FIORI DR,Residential,099,5114,1,,210949,90397,2,Buena Creek Station,Commuter Rail,1948,55,80,2.5,9.4,yes
+1843027100,2191 SAVONA CT,Residential,099,5048,1,,77620,112127,2,Buena Creek Station,Commuter Rail,1697,55,80,2.5,9.3,yes
+1843014400,2269 DANTE TER,Residential,099,5069,1,,118392,97617,2,Buena Creek Station,Commuter Rail,2379,55,80,2.5,9.3,yes
+1843015500,2243 SAN REMO CIR,Residential,099,5025,1,,213523,37676,2,Buena Creek Station,Commuter Rail,2152,55,80,2.5,9.2,yes
+1843026300,2125 SAVONA CT,Residential,099,4881,1,,325543,139092,2,Buena Creek Station,Commuter Rail,1606,55,80,2.5,9.0,yes
+1843026500,2141 SAVONA CT,Residential,099,4873,1,,250069,125032,2,Buena Creek Station,Commuter Rail,1524,55,80,2.5,9.0,yes
+1843015100,2299 SAN REMO CIR,Residential,099,4838,1,,471305,248505,2,Buena Creek Station,Commuter Rail,1920,55,80,2.5,8.9,yes
+1843015200,2293 SAN REMO CIR,Residential,099,4820,1,,341347,155879,2,Buena Creek Station,Commuter Rail,1983,55,80,2.5,8.9,yes
+1843026900,2175 SAVONA CT,Residential,099,4822,1,,120908,141579,2,Buena Creek Station,Commuter Rail,1584,55,80,2.5,8.9,yes
+1843026200,2117 SAVONA CT,Residential,099,4839,1,,550800,204000,2,Buena Creek Station,Commuter Rail,1654,55,80,2.5,8.9,yes
+1843026400,2133 SAVONA CT,Residential,099,4798,1,,110994,116549,2,Buena Creek Station,Commuter Rail,1565,55,80,2.5,8.8,yes
+1843026700,2159 SAVONA CT,Residential,099,4779,1,,545700,204000,2,Buena Creek Station,Commuter Rail,1496,55,80,2.5,8.8,yes
+1843026800,2167 SAVONA CT,Residential,099,4728,1,,290143,208903,2,Buena Creek Station,Commuter Rail,1534,55,80,2.5,8.7,yes
+1843014200,2283 DANTE TER,Residential,099,4601,1,,284453,227563,2,Buena Creek Station,Commuter Rail,2286,55,80,2.5,8.5,yes
+1843026600,2145 SAVONA CT,Residential,099,4554,1,,384852,94815,2,Buena Creek Station,Commuter Rail,1470,55,80,2.5,8.4,yes
+1843025500,2169 FIORI DR,Residential,099,4557,1,,530604,185711,2,Buena Creek Station,Commuter Rail,1806,55,80,2.5,8.4,yes
+1843015900,2201 SAN REMO CIR,Residential,099,4590,1,,106663,127227,2,Buena Creek Station,Commuter Rail,1916,55,80,2.5,8.4,yes
+1843014500,2265 DANTE TER,Residential,099,4339,1,,468180,260100,2,Buena Creek Station,Commuter Rail,2426,55,80,2.5,8.0,yes
+1843027000,2183 SAVONA CT,Residential,099,4283,1,,530604,169793,2,Buena Creek Station,Commuter Rail,1642,55,80,2.5,7.9,yes
+1841113900,1922 S SANTA FE AVE,Commercial,200,4212,0,,58761,0,2,Buena Creek Station,Commuter Rail,1681,55,80,2.5,7.7,yes
+4991512500,3738 FAIRWAY DR,Residential,111,3976,1,,59698,145895,2,Spring Street Station,Light Rail,2566,55,80,2.5,7.3,yes
+1840612400,,Residential,100,3160,0,,0,0,2,Buena Creek Station,Commuter Rail,1035,65,100,3.0,7.3,yes
+1841814600,,Government,000,3195,0,,0,0,2,Buena Creek Station,Commuter Rail,1256,65,100,3.0,7.3,no (public or institutional)
+1840612200,,Residential,190,2847,0,,0,0,2,Buena Creek Station,Commuter Rail,1218,65,100,3.0,6.5,yes
+2284002100,,Government,900,2538,0,,2516,0,2,Nordahl Rd Station,Commuter Rail,1195,65,100,3.0,5.8,no (public or institutional)
+1842602600,,Residential,100,2881,0,,10200,0,2,Buena Creek Station,Commuter Rail,2609,55,80,2.5,5.3,yes
+2284001900,,Government,900,1106,0,,2080,0,2,Nordahl Rd Station,Commuter Rail,1248,65,100,3.0,0.0,no (public or institutional)
+2170820200,,Industrial,400,2404,0,,21299,0,2,Buena Creek Station,Commuter Rail,1916,55,80,2.5,0.0,yes
+2171022400,,Industrial,400,847,0,,910,0,2,Buena Creek Station,Commuter Rail,2557,55,80,2.5,0.0,yes
+1840613300,,Residential,190,1516,0,,0,0,2,Buena Creek Station,Commuter Rail,1350,55,80,2.5,0.0,yes
+1842901000,124 PALMYRA DR,Residential,114,776,1,,156136,130591,2,Buena Creek Station,Commuter Rail,797,65,100,3.0,0.0,yes
+1842900100,102 PALMYRA DR,Residential,114,1379,1,,184827,115155,2,Buena Creek Station,Commuter Rail,881,65,100,3.0,0.0,yes
+1842900200,104 PALMYRA DR,Residential,114,1437,1,,278760,111502,2,Buena Creek Station,Commuter Rail,849,65,100,3.0,0.0,yes
+1842900300,106 PALMYRA DR,Residential,114,1455,1,,209774,109302,2,Buena Creek Station,Commuter Rail,817,65,100,3.0,0.0,yes
+1842900400,108 PALMYRA DR,Residential,171,1192,1,,112378,179818,2,Buena Creek Station,Commuter Rail,791,65,100,3.0,0.0,yes
+1842900600,114 PALMYRA DR,Residential,114,1231,1,,16598,66271,2,Buena Creek Station,Commuter Rail,739,65,100,3.0,0.0,yes
+1842900700,118 PALMYRA DR,Residential,114,824,1,,229813,98799,2,Buena Creek Station,Commuter Rail,737,65,100,3.0,0.0,yes
+1842900800,120 PALMYRA DR,Residential,114,780,1,,112290,108669,2,Buena Creek Station,Commuter Rail,758,65,100,3.0,0.0,yes
+1842900900,122 PALMYRA DR,Residential,114,846,1,,26259,72103,2,Buena Creek Station,Commuter Rail,776,65,100,3.0,0.0,yes
+1842900500,112 PALMYRA DR,Residential,114,1325,1,,44185,102543,2,Buena Creek Station,Commuter Rail,741,65,100,3.0,0.0,yes
+1841610800,,Residential,190,1967,0,,0,0,2,Buena Creek Station,Commuter Rail,468,65,100,3.0,0.0,yes

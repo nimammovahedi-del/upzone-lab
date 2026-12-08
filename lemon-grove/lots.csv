@@ -1,0 +1,723 @@
+apn,address,land_use,use_code,lot_sq_ft,homes_today,year_built_unknown,land_value,building_value,tier,station,service,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+4800219100,7530 BROADWAY,Commercial,213,439340,1,,12141490,10265064,2,Lemon Grove Depot,Light Rail,1097,65,100,3.0,1008.6,yes
+7602376300,3131 SCHOOL LN,Commercial,343,367813,1,,0,0,2,Lemon Grove Depot,Light Rail,1246,65,100,3.0,844.4,yes
+4754801202,3605 GROVE ST,Residential,170,320836,161,,21093800,23675676,2,Lemon Grove Depot,Light Rail,1082,65,100,3.0,736.5,yes
+5765230600,,Government,000,270650,0,,0,0,2,Massachusetts Ave Station,Light Rail,267,65,100,3.0,621.3,no (public or institutional)
+5764003300,,Government,850,208752,0,,40024,0,2,Massachusetts Ave Station,Light Rail,1203,65,100,3.0,479.2,no (public or institutional)
+5763010200,1801 MASSACHUSETTS AVE,Commercial,210,191038,0,,1657528,1256707,2,Massachusetts Ave Station,Light Rail,303,65,100,3.0,438.6,yes
+4754201600,3611 LEMON GROVE AVE,Commercial,380,167713,2,,1188748,11690339,2,Lemon Grove Depot,Light Rail,537,65,100,3.0,385.0,yes
+5763020100,1790 SAN ALTOS PL,Government,850,113123,0,,693702,0,2,Massachusetts Ave Station,Light Rail,97,85,140,4.0,363.6,no (public or institutional)
+4802011100,,Government,000,156807,0,,0,0,2,Lemon Grove Depot,Light Rail,698,65,100,3.0,360.0,no (public or institutional)
+5765230500,,Government,000,71185,0,,0,0,2,Massachusetts Ave Station,Light Rail,0,85,140,4.0,228.8,no (public or institutional)
+4802030500,3205 LEMON GROVE AVE,Commercial,250,96036,1,,2397000,4263000,2,Lemon Grove Depot,Light Rail,853,65,100,3.0,220.5,yes
+4801040600,3280 OLIVE ST,Residential,160,84873,64,,4045000,10070000,2,Lemon Grove Depot,Light Rail,758,65,100,3.0,194.8,yes
+4801711800,3240 OLIVE ST,Residential,150,74953,50,,5953376,7246882,2,Lemon Grove Depot,Light Rail,1011,65,100,3.0,172.1,yes
+4802711600,3099 LEMON GROVE AVE,Commercial,250,74405,2,,1740840,1392672,2,Lemon Grove Depot,Light Rail,1168,65,100,3.0,170.8,yes
+4801050800,7663 BROADWAY,Commercial,210,73492,1,,795757,1501349,2,Lemon Grove Depot,Light Rail,523,65,100,3.0,168.7,yes
+4800434200,100 CITRONICA LN,Residential,160,51587,84,,10824321,26814007,2,Lemon Grove Depot,Light Rail,91,85,140,4.0,165.8,yes
+4801740100,3240 MAIN ST,Government,000,71522,0,,0,0,2,Lemon Grove Depot,Light Rail,854,65,100,3.0,164.2,no (public or institutional)
+4754201300,,Government,000,64591,0,,0,0,2,Lemon Grove Depot,Light Rail,516,65,100,3.0,148.3,no (public or institutional)
+4801330400,7963 BROADWAY,Commercial,210,50837,1,,325187,1068548,2,Lemon Grove Depot,Light Rail,1052,65,100,3.0,116.7,yes
+5762140200,,Government,000,49542,0,,0,0,2,Massachusetts Ave Station,Light Rail,727,65,100,3.0,113.7,no (public or institutional)
+5763030300,,Government,850,34792,0,,0,0,2,Massachusetts Ave Station,Light Rail,37,85,140,4.0,111.8,no (public or institutional)
+4754300600,,Government,000,48535,0,,0,0,2,Lemon Grove Depot,Light Rail,1063,65,100,3.0,111.4,no (public or institutional)
+4801730100,3185 OLIVE ST,Government,000,48493,0,,0,0,2,Lemon Grove Depot,Light Rail,1240,65,100,3.0,111.3,no (public or institutional)
+4800812500,,Commercial,200,48489,0,,2013321,0,2,Lemon Grove Depot,Light Rail,1140,65,100,3.0,111.3,yes
+4754022700,7752 NORTH AVE,Government,000,47552,0,,0,0,2,Lemon Grove Depot,Light Rail,464,65,100,3.0,109.2,no (public or institutional)
+4801050200,7675 BROADWAY,Commercial,200,46155,0,,855346,23623,2,Lemon Grove Depot,Light Rail,619,65,100,3.0,106.0,yes
+4800432100,,Government,000,32491,0,,0,0,2,Lemon Grove Depot,Light Rail,0,85,140,4.0,104.4,no (public or institutional)
+4801040400,7645 PACIFIC AVE,Residential,150,44459,42,,1883325,1575843,2,Lemon Grove Depot,Light Rail,941,65,100,3.0,102.1,yes
+4800812400,,Commercial,200,42809,0,,1418430,0,2,Lemon Grove Depot,Light Rail,1312,65,100,3.0,98.3,yes
+4801310700,7988 BROADWAY,Commercial,200,42177,0,,1445040,34133,2,Lemon Grove Depot,Light Rail,1185,65,100,3.0,96.8,yes
+4800218900,7582 BROADWAY,Commercial,210,40646,1,,1836000,2172600,2,Lemon Grove Depot,Light Rail,1099,65,100,3.0,93.3,yes
+4802030300,3205 LEMON GROVE AVE,Commercial,250,40393,0,,945874,0,2,Lemon Grove Depot,Light Rail,722,65,100,3.0,92.7,yes
+4801113600,3475 LEMON GROVE AVE,Commercial,210,28018,1,,1205804,1045027,2,Lemon Grove Depot,Light Rail,113,85,140,4.0,90.1,yes
+4801030300,,Government,000,38273,0,,0,0,2,Lemon Grove Depot,Light Rail,264,65,100,3.0,87.9,no (public or institutional)
+4800431300,7770 BROADWAY,Commercial,210,26665,1,,967152,910261,2,Lemon Grove Depot,Light Rail,91,85,140,4.0,85.7,yes
+4801113400,7946 BROADWAY,Residential,160,37112,66,,1656120,7303608,2,Lemon Grove Depot,Light Rail,793,65,100,3.0,85.2,yes
+4801120100,7801 BROADWAY,Commercial,210,36838,1,,937150,1199739,2,Lemon Grove Depot,Light Rail,286,65,100,3.0,84.6,yes
+4800433500,7765 NORTH AVE,Residential,153,25592,56,,1250376,2907128,2,Lemon Grove Depot,Light Rail,178,85,140,4.0,82.3,yes
+4754711500,7872 NORTH AVE,Commercial,320,35533,34,,3091425,99366,2,Lemon Grove Depot,Light Rail,633,65,100,3.0,81.6,yes
+4801750200,,Government,000,34539,0,,0,0,2,Lemon Grove Depot,Light Rail,902,65,100,3.0,79.3,no (public or institutional)
+4754201100,6000 LEMON GROVE AVE,Commercial,380,34085,1,,218750,165405,2,Lemon Grove Depot,Light Rail,1110,65,100,3.0,78.2,yes
+4801113300,7938 BROADWAY,Government,000,31742,0,,0,0,2,Lemon Grove Depot,Light Rail,687,65,100,3.0,72.9,no (public or institutional)
+4801121600,7863 BROADWAY,Commercial,217,30919,0,,751558,607639,2,Lemon Grove Depot,Light Rail,406,65,100,3.0,71.0,yes
+4802030100,3285 LEMON GROVE AVE,Commercial,390,30269,1,,1061208,955087,2,Lemon Grove Depot,Light Rail,532,65,100,3.0,69.5,yes
+4802030200,3275 LEMON GROVE AVE,Commercial,250,28623,1,,751000,1399000,2,Lemon Grove Depot,Light Rail,630,65,100,3.0,65.7,yes
+4802240800,3242 KEMPF ST,Residential,140,25055,6,,142301,209553,2,Lemon Grove Depot,Light Rail,1320,65,100,3.0,57.5,yes
+4754010500,7672 NORTH AVE,Commercial,200,24829,0,,496576,0,2,Lemon Grove Depot,Light Rail,659,65,100,3.0,57.0,yes
+4800431400,7702 BROADWAY,Commercial,210,24582,1,,996640,1219671,2,Lemon Grove Depot,Light Rail,254,65,100,3.0,56.4,yes
+4801040300,3265 BUENA VISTA AVE,Residential,150,24249,18,,122511,327546,2,Lemon Grove Depot,Light Rail,1174,65,100,3.0,55.7,yes
+4754713000,7845 LEMON GROVE WAY,Industrial,430,24057,1,,565220,879233,2,Lemon Grove Depot,Light Rail,652,65,100,3.0,55.2,yes
+5763530400,7317 CANTON DR,Residential,111,23261,1,,390429,167325,2,Massachusetts Ave Station,Light Rail,655,65,100,3.0,53.4,yes
+4753821500,7622 NORTH AVE,Commercial,210,23160,1,,1351500,255000,2,Lemon Grove Depot,Light Rail,961,65,100,3.0,53.2,yes
+4801310600,7968 BROADWAY,Commercial,210,23011,1,,282784,528482,2,Lemon Grove Depot,Light Rail,1054,65,100,3.0,52.8,yes
+4754300400,7968 LEMON GROVE AVE,Industrial,460,22731,1,,269329,0,2,Lemon Grove Depot,Light Rail,1159,65,100,3.0,52.2,yes
+4801021600,3274 MAIN ST,Residential,150,22671,20,,738641,1698891,2,Lemon Grove Depot,Light Rail,730,65,100,3.0,52.0,yes
+5763620100,1645 ANGELUS AVE,Residential,111,22407,1,,147328,193451,2,Massachusetts Ave Station,Light Rail,341,65,100,3.0,51.4,yes
+4800432000,,Government,000,15795,0,,0,0,2,Lemon Grove Depot,Light Rail,15,85,140,4.0,50.8,no (public or institutional)
+5763530300,7311 CANTON DR,Residential,110,21430,1,,65445,137043,2,Massachusetts Ave Station,Light Rail,528,65,100,3.0,49.2,yes
+4800412400,7614 LEMON AVE,Industrial,430,20795,0,,167868,628489,2,Lemon Grove Depot,Light Rail,850,65,100,3.0,47.7,yes
+5763620200,1639 ANGELUS AVE,Residential,111,20419,1,,121704,257612,2,Massachusetts Ave Station,Light Rail,326,65,100,3.0,46.9,yes
+4801113500,3434 GROVE ST,Commercial,210,19972,1,,1025863,724137,2,Lemon Grove Depot,Light Rail,849,65,100,3.0,45.8,yes
+5764321100,1655 LARWOOD RD,Residential,111,19804,1,,348450,376672,2,Massachusetts Ave Station,Light Rail,1183,65,100,3.0,45.5,yes
+4800411000,3570 OLIVE ST,Industrial,410,19231,1,,1124799,1750993,2,Lemon Grove Depot,Light Rail,538,65,100,3.0,44.1,yes
+4802240600,3264 KEMPF ST,Residential,110,19184,1,,115936,92943,2,Lemon Grove Depot,Light Rail,1253,65,100,3.0,44.0,yes
+5762110700,2034 EL PRADO AVE,Residential,110,18928,1,,83048,124587,2,Massachusetts Ave Station,Light Rail,1097,65,100,3.0,43.5,yes
+5762110600,2020 EL PRADO AVE,Residential,110,18869,1,,38143,87869,2,Massachusetts Ave Station,Light Rail,1029,65,100,3.0,43.3,yes
+4753821000,7620 NORTH AVE,Commercial,310,18805,1,,546518,331223,2,Lemon Grove Depot,Light Rail,1052,65,100,3.0,43.2,yes
+4800433900,7701 NORTH AVE,Residential,163,18518,80,,1393000,3157000,2,Lemon Grove Depot,Light Rail,312,65,100,3.0,42.5,yes
+5762110800,2038 EL PRADO AVE,Residential,130,18213,2,,141080,170867,2,Massachusetts Ave Station,Light Rail,1171,65,100,3.0,41.8,yes
+5764210100,7335 CANTON DR,Residential,110,17960,1,,175047,250069,2,Massachusetts Ave Station,Light Rail,905,65,100,3.0,41.2,yes
+5763620300,1633 ANGELUS AVE,Residential,110,17729,1,,20936,53693,2,Massachusetts Ave Station,Light Rail,325,65,100,3.0,40.7,yes
+5762110300,2010 EL PRADO AVE,Residential,111,17731,1,,541216,248958,2,Massachusetts Ave Station,Light Rail,902,65,100,3.0,40.7,yes
+5761020900,7324 SAN PASQUAL ST,Residential,110,17728,1,,18819,77493,2,Massachusetts Ave Station,Light Rail,983,65,100,3.0,40.7,yes
+5763620400,1627 ANGELUS AVE,Residential,110,17355,1,,59149,99295,2,Massachusetts Ave Station,Light Rail,328,65,100,3.0,39.8,yes
+5764002000,1863 BAKERSFIELD ST,Residential,120,17085,2,,341426,405448,2,Massachusetts Ave Station,Light Rail,1012,65,100,3.0,39.2,yes
+5763620500,1621 ANGELUS AVE,Residential,110,17035,1,,130869,102820,2,Massachusetts Ave Station,Light Rail,353,65,100,3.0,39.1,yes
+5763530500,7323 CANTON DR,Residential,110,16504,1,,35936,89557,2,Massachusetts Ave Station,Light Rail,748,65,100,3.0,37.9,yes
+4800422300,7696 MAIN ST,Commercial,210,16381,1,,634844,1214487,2,Lemon Grove Depot,Light Rail,444,65,100,3.0,37.6,yes
+5763610300,1632 ANGELUS AVE,Residential,111,11629,1,,337277,112482,2,Massachusetts Ave Station,Light Rail,119,85,140,4.0,37.4,yes
+5763610100,1644 ANGELUS AVE,Residential,111,11545,1,,169876,222148,2,Massachusetts Ave Station,Light Rail,136,85,140,4.0,37.1,yes
+4801040100,3297 BUENA VISTA AVE,Residential,130,16137,4,,473281,414055,2,Lemon Grove Depot,Light Rail,1064,65,100,3.0,37.0,yes
+5764220100,7336 CANTON DR,Residential,110,16082,1,,78074,85882,2,Massachusetts Ave Station,Light Rail,914,65,100,3.0,36.9,yes
+5762140300,,Government,000,16052,0,,0,0,2,Massachusetts Ave Station,Light Rail,732,65,100,3.0,36.9,no (public or institutional)
+5763520700,7312 CANTON DR,Residential,111,16003,1,,122390,178029,2,Massachusetts Ave Station,Light Rail,575,65,100,3.0,36.7,yes
+5763610200,1638 ANGELUS AVE,Residential,110,11331,1,,335546,195731,2,Massachusetts Ave Station,Light Rail,118,85,140,4.0,36.4,yes
+4754722800,7984 LESTER AVE,Residential,130,15728,3,,416866,295219,2,Lemon Grove Depot,Light Rail,886,65,100,3.0,36.1,yes
+4801010500,3308 MAIN ST,Commercial,210,15699,1,,364345,720413,2,Lemon Grove Depot,Light Rail,456,65,100,3.0,36.0,yes
+4801010400,3338 MAIN ST,Commercial,210,15456,0,,119919,29899,2,Lemon Grove Depot,Light Rail,357,65,100,3.0,35.5,yes
+5763620600,1615 ANGELUS AVE,Residential,111,15304,1,,579096,313902,2,Massachusetts Ave Station,Light Rail,381,65,100,3.0,35.1,yes
+4802240100,7955 GOLDEN AVE,Residential,111,15179,1,,209148,162969,2,Lemon Grove Depot,Light Rail,1159,65,100,3.0,34.8,yes
+4801310100,3465 GROVE ST,Commercial,310,15075,1,,263318,131654,2,Lemon Grove Depot,Light Rail,1061,65,100,3.0,34.6,yes
+4754711000,3688 GROVE ST,Commercial,200,15084,0,,217526,0,2,Lemon Grove Depot,Light Rail,1089,65,100,3.0,34.6,yes
+5760910900,2002 SAN PASQUAL CT,Residential,111,14957,1,,110370,165563,2,Massachusetts Ave Station,Light Rail,1141,65,100,3.0,34.3,yes
+5764210200,7343 CANTON DR,Residential,111,14939,1,,128110,165263,2,Massachusetts Ave Station,Light Rail,993,65,100,3.0,34.3,yes
+5761940600,1848 EL PRADO AVE,Residential,110,14799,1,,121344,114404,2,Massachusetts Ave Station,Light Rail,533,65,100,3.0,34.0,yes
+5763610400,1622 ANGELUS AVE,Residential,111,10565,1,,183879,203580,2,Massachusetts Ave Station,Light Rail,150,85,140,4.0,34.0,yes
+5763610500,1620 ANGELUS AVE,Residential,111,10586,1,,351445,248950,2,Massachusetts Ave Station,Light Rail,185,85,140,4.0,34.0,yes
+5763520300,7324 CANTON DR,Residential,110,14796,1,,236352,158057,2,Massachusetts Ave Station,Light Rail,765,65,100,3.0,34.0,yes
+5763520400,7330 CANTON DR,Residential,110,14790,1,,21645,53462,2,Massachusetts Ave Station,Light Rail,841,65,100,3.0,34.0,yes
+5763530600,7329 CANTON DR,Residential,111,14780,1,,150274,182944,2,Massachusetts Ave Station,Light Rail,830,65,100,3.0,33.9,yes
+4802240700,3254 KEMPF ST,Residential,130,14748,3,,327956,546596,2,Lemon Grove Depot,Light Rail,1289,65,100,3.0,33.9,yes
+5763510100,1650 ANGELUS AVE,Residential,110,10513,1,,23061,96527,2,Massachusetts Ave Station,Light Rail,182,85,140,4.0,33.8,yes
+4801120600,7895 BROADWAY,Commercial,210,14736,1,,613836,1371804,2,Lemon Grove Depot,Light Rail,598,65,100,3.0,33.8,yes
+4802240200,7965 GOLDEN AVE,Residential,120,14643,2,,541216,259782,2,Lemon Grove Depot,Light Rail,1224,65,100,3.0,33.6,yes
+5762111100,2014 EL PRADO AVE,Residential,110,14559,1,,144379,383680,2,Massachusetts Ave Station,Light Rail,962,65,100,3.0,33.4,yes
+4801121100,7945 BROADWAY,Commercial,210,14534,1,,803865,267946,2,Lemon Grove Depot,Light Rail,866,65,100,3.0,33.4,yes
+4802240300,7979 GOLDEN AVE,Residential,120,14548,2,,378033,631153,2,Lemon Grove Depot,Light Rail,1291,65,100,3.0,33.4,yes
+4754711400,7930 NORTH AVE,Commercial,320,14492,10,,852901,165611,2,Lemon Grove Depot,Light Rail,825,65,100,3.0,33.3,yes
+4800431600,3485 OLIVE ST,Residential,150,14451,18,,3572025,4870944,2,Lemon Grove Depot,Light Rail,262,65,100,3.0,33.2,yes
+5761020100,2050 BONITA ST,Residential,111,14224,1,,117608,136425,2,Massachusetts Ave Station,Light Rail,1291,65,100,3.0,32.7,yes
+5763510200,1656 ANGELUS AVE,Residential,110,14204,1,,35316,97482,2,Massachusetts Ave Station,Light Rail,237,65,100,3.0,32.6,yes
+5763620800,1603 ANGELUS AVE,Residential,111,14216,1,,150720,231109,2,Massachusetts Ave Station,Light Rail,460,65,100,3.0,32.6,yes
+4801120800,7919 BROADWAY,Commercial,210,14117,1,,586500,612000,2,Lemon Grove Depot,Light Rail,704,65,100,3.0,32.4,yes
+5763520200,7318 CANTON DR,Residential,110,13889,1,,21645,47105,2,Massachusetts Ave Station,Light Rail,670,65,100,3.0,31.9,yes
+5763620700,1609 ANGELUS AVE,Residential,110,13869,1,,283751,235453,2,Massachusetts Ave Station,Light Rail,417,65,100,3.0,31.8,yes
+5764001900,,Residential,120,13671,2,,215918,256408,2,Massachusetts Ave Station,Light Rail,1013,65,100,3.0,31.4,yes
+4801330500,7979 BROADWAY,Commercial,350,13632,1,,147142,399189,2,Lemon Grove Depot,Light Rail,1207,65,100,3.0,31.3,yes
+4754300300,7958 LEMON GROVE WAY,Commercial,310,13620,1,,564806,144478,2,Lemon Grove Depot,Light Rail,1122,65,100,3.0,31.3,yes
+4801750100,,Government,000,13594,0,,0,0,2,Lemon Grove Depot,Light Rail,905,65,100,3.0,31.2,no (public or institutional)
+4754711300,7952 NORTH AVE,Industrial,410,13577,1,,526650,526650,2,Lemon Grove Depot,Light Rail,903,65,100,3.0,31.2,yes
+4801121000,7939 BROADWAY,Commercial,210,13546,1,,319038,504447,2,Lemon Grove Depot,Light Rail,811,65,100,3.0,31.1,yes
+5763530100,1657 ANGELUS AVE,Residential,111,13430,1,,94806,219568,2,Massachusetts Ave Station,Light Rail,409,65,100,3.0,30.8,yes
+4801121200,7949 BROADWAY,Commercial,210,13381,1,,226015,336717,2,Lemon Grove Depot,Light Rail,921,65,100,3.0,30.7,yes
+4801120900,7931 BROADWAY,Commercial,210,13225,1,,806310,728280,2,Lemon Grove Depot,Light Rail,772,65,100,3.0,30.4,yes
+4753821100,7666 NORTH AVE,Industrial,460,13255,1,,438000,71024,2,Lemon Grove Depot,Light Rail,872,65,100,3.0,30.4,yes
+5763530200,1651 ANGELUS AVE,Residential,110,13195,1,,23061,47338,2,Massachusetts Ave Station,Light Rail,367,65,100,3.0,30.3,yes
+4801011200,7771 BROADWAY,Commercial,210,13177,0,,125104,181837,2,Lemon Grove Depot,Light Rail,284,65,100,3.0,30.3,yes
+5761020500,2044 BONITA ST,Residential,111,13169,1,,261027,166764,2,Massachusetts Ave Station,Light Rail,1258,65,100,3.0,30.2,yes
+4800218000,7584 NORTH AVE,Industrial,410,13092,1,,284695,121429,2,Lemon Grove Depot,Light Rail,1219,65,100,3.0,30.1,yes
+4753820900,7642 NORTH AVE,Residential,111,13125,1,,703580,108242,2,Lemon Grove Depot,Light Rail,877,65,100,3.0,30.1,yes
+5761020300,2036 BONITA ST,Residential,110,12957,1,,63905,119745,2,Massachusetts Ave Station,Light Rail,1197,65,100,3.0,29.7,yes
+5763720100,1543 ANGELUS AVE,Residential,111,12825,1,,329772,257969,2,Massachusetts Ave Station,Light Rail,696,65,100,3.0,29.4,yes
+5764230500,1685 WATWOOD RD,Residential,111,12796,1,,404802,214305,2,Massachusetts Ave Station,Light Rail,1233,65,100,3.0,29.4,yes
+5763721300,1525 ANGELUS AVE,Residential,110,12731,1,,19523,85059,2,Massachusetts Ave Station,Light Rail,904,65,100,3.0,29.2,yes
+5761910100,1914 EL PRADO AVE,Residential,110,12671,1,,22114,46153,2,Massachusetts Ave Station,Light Rail,654,65,100,3.0,29.1,yes
+5763620900,1561 ANGELUS AVE,Residential,110,12591,1,,69254,144991,2,Massachusetts Ave Station,Light Rail,516,65,100,3.0,28.9,yes
+5763721500,1537 ANGELUS AVE,Residential,110,12327,1,,19523,50868,2,Massachusetts Ave Station,Light Rail,764,65,100,3.0,28.3,yes
+5764002800,1829 BAKERSFIELD ST,Residential,120,12315,2,,441631,193213,2,Massachusetts Ave Station,Light Rail,964,65,100,3.0,28.3,yes
+5763621000,1555 ANGELUS AVE,Residential,110,12304,1,,19523,58427,2,Massachusetts Ave Station,Light Rail,574,65,100,3.0,28.2,yes
+5763721400,1531 ANGELUS AVE,Residential,110,12295,1,,111348,135330,2,Massachusetts Ave Station,Light Rail,834,65,100,3.0,28.2,yes
+5760822700,2035 BERRYLAND CT,Residential,110,12271,1,,174272,377569,2,Massachusetts Ave Station,Light Rail,1175,65,100,3.0,28.2,yes
+5763721100,1515 ANGELUS AVE,Residential,111,12248,1,,471301,249696,2,Massachusetts Ave Station,Light Rail,1048,65,100,3.0,28.1,yes
+5761821100,1958 CALLE ENTRE,Residential,111,12196,1,,173135,207765,2,Massachusetts Ave Station,Light Rail,997,65,100,3.0,28.0,yes
+5762130900,2069 EL PRADO AVE,Residential,130,12111,1,,446205,234256,2,Massachusetts Ave Station,Light Rail,1257,65,100,3.0,27.8,yes
+5764230300,1673 WATWOOD RD,Residential,110,12051,1,,24476,53462,2,Massachusetts Ave Station,Light Rail,1155,65,100,3.0,27.7,yes
+4800412500,7657 NORTH AVE,Industrial,430,12058,0,,572220,447372,2,Lemon Grove Depot,Light Rail,712,65,100,3.0,27.7,yes
+5763721200,1519 ANGELUS AVE,Residential,111,12039,1,,612000,346800,2,Massachusetts Ave Station,Light Rail,977,65,100,3.0,27.6,yes
+5761020200,2040 BONITA ST,Residential,120,12041,2,,22586,29899,2,Massachusetts Ave Station,Light Rail,1227,65,100,3.0,27.6,yes
+4754712500,7817 LEMON GROVE WAY,Commercial,310,11965,0,,283846,212878,2,Lemon Grove Depot,Light Rail,527,65,100,3.0,27.5,yes
+5763721000,1507 ANGELUS AVE,Residential,111,11931,1,,253211,262833,2,Massachusetts Ave Station,Light Rail,1121,65,100,3.0,27.4,yes
+4754721000,7907 NORTH AVE,Commercial,210,11947,1,,386388,241491,2,Lemon Grove Depot,Light Rail,669,65,100,3.0,27.4,yes
+5762130800,2057 EL PRADO AVE,Residential,110,11878,1,,19995,29899,2,Massachusetts Ave Station,Light Rail,1183,65,100,3.0,27.3,yes
+4754300200,7950 LEMON GROVE WAY,Commercial,310,11722,1,,472856,45963,2,Lemon Grove Depot,Light Rail,1086,65,100,3.0,26.9,yes
+4753821300,7636 NORTH AVE,Industrial,430,11713,1,,739500,306000,2,Lemon Grove Depot,Light Rail,920,65,100,3.0,26.9,yes
+4802010100,3276 ACACIA ST,Residential,111,11689,1,,19995,93406,2,Lemon Grove Depot,Light Rail,878,65,100,3.0,26.8,yes
+4754721800,7956 LESTER AVE,Commercial,210,11675,1,,639798,426529,2,Lemon Grove Depot,Light Rail,803,65,100,3.0,26.8,yes
+5764320600,1607 SVEA CT,Residential,111,11616,1,,351385,189635,2,Massachusetts Ave Station,Light Rail,1317,65,100,3.0,26.7,yes
+4802020100,3275 ACACIA ST,Residential,111,11648,1,,487093,107159,2,Lemon Grove Depot,Light Rail,1048,65,100,3.0,26.7,yes
+4801020900,7735 PACIFIC AVE,Commercial,210,11644,1,,423606,601248,2,Lemon Grove Depot,Light Rail,652,65,100,3.0,26.7,yes
+5763720900,1501 ANGELUS AVE,Residential,111,11569,1,,25418,33667,2,Massachusetts Ave Station,Light Rail,1191,65,100,3.0,26.6,yes
+5760911000,2006 SAN PASQUAL CT,Residential,110,11574,1,,83048,166113,2,Massachusetts Ave Station,Light Rail,1235,65,100,3.0,26.6,yes
+5762011500,1922 EL PRADO AVE,Residential,110,11444,1,,72211,212915,2,Massachusetts Ave Station,Light Rail,678,65,100,3.0,26.3,yes
+5764230400,1679 WATWOOD RD,Residential,111,11438,1,,382817,219558,2,Massachusetts Ave Station,Light Rail,1202,65,100,3.0,26.3,yes
+5761941100,1862 COSTADA CT,Residential,110,11408,1,,23535,55579,2,Massachusetts Ave Station,Light Rail,690,65,100,3.0,26.2,yes
+5762130500,2035 EL PRADO AVE,Residential,111,11262,1,,334654,245412,2,Massachusetts Ave Station,Light Rail,964,65,100,3.0,25.9,yes
+5762130700,2051 EL PRADO AVE,Residential,111,11275,1,,487093,178600,2,Massachusetts Ave Station,Light Rail,1111,65,100,3.0,25.9,yes
+4754721900,7936 LESTER AVE,Industrial,430,11257,1,,264977,533270,2,Lemon Grove Depot,Light Rail,722,65,100,3.0,25.8,yes
+4754300900,,Industrial,400,11254,0,,362238,0,2,Lemon Grove Depot,Light Rail,1000,65,100,3.0,25.8,yes
+5761941200,1850 COSTADA CT,Residential,111,11187,1,,52859,132196,2,Massachusetts Ave Station,Light Rail,816,65,100,3.0,25.7,yes
+5762130600,2039 EL PRADO AVE,Residential,120,11101,2,,99183,232663,2,Massachusetts Ave Station,Light Rail,1038,65,100,3.0,25.5,yes
+5762011000,1962 EL PRADO AVE,Residential,110,11062,1,,118783,177540,2,Massachusetts Ave Station,Light Rail,795,65,100,3.0,25.4,yes
+5763420300,1810 ELDORA ST,Residential,120,11073,2,,203584,208315,2,Massachusetts Ave Station,Light Rail,1069,65,100,3.0,25.4,yes
+4801120400,7875 BROADWAY,Commercial,210,11041,1,,1020000,229500,2,Lemon Grove Depot,Light Rail,529,65,100,3.0,25.3,yes
+5762010900,1970 EL PRADO AVE,Residential,111,10985,1,,565000,135000,2,Massachusetts Ave Station,Light Rail,836,65,100,3.0,25.2,yes
+4801120700,7905 BROADWAY,Commercial,210,10887,1,,192169,192169,2,Lemon Grove Depot,Light Rail,659,65,100,3.0,25.0,yes
+5762020100,1979 EL PRADO AVE,Residential,110,10834,1,,162024,243670,2,Massachusetts Ave Station,Light Rail,773,65,100,3.0,24.9,yes
+4800421900,7644 BROADWAY,Industrial,460,10857,1,,426496,277222,2,Lemon Grove Depot,Light Rail,742,65,100,3.0,24.9,yes
+5763621100,1549 ANGELUS AVE,Residential,110,10811,1,,184281,307150,2,Massachusetts Ave Station,Light Rail,637,65,100,3.0,24.8,yes
+4801040200,3291 BUENA VISTA AVE,Residential,130,10750,2,,290034,290034,2,Lemon Grove Depot,Light Rail,1141,65,100,3.0,24.7,yes
+5761021400,7302 SAN PASQUAL ST,Residential,111,10707,1,,221576,161012,2,Massachusetts Ave Station,Light Rail,1137,65,100,3.0,24.6,yes
+5763610800,1602 ANGELUS AVE,Residential,111,10679,1,,600211,220662,2,Massachusetts Ave Station,Light Rail,373,65,100,3.0,24.5,yes
+5761021300,7306 SAN PASQUAL ST,Residential,110,10568,1,,169559,251207,2,Massachusetts Ave Station,Light Rail,1127,65,100,3.0,24.3,yes
+5763710400,1524 ANGELUS AVE,Residential,110,10537,1,,99654,170495,2,Massachusetts Ave Station,Light Rail,860,65,100,3.0,24.2,yes
+5763710500,1518 ANGELUS AVE,Residential,110,10534,1,,140203,236603,2,Massachusetts Ave Station,Light Rail,936,65,100,3.0,24.2,yes
+4754722200,7890 LESTER AVE,Industrial,410,10532,0,,189434,178892,2,Lemon Grove Depot,Light Rail,551,65,100,3.0,24.2,yes
+5760911100,2003 SAN PASQUAL CT,Residential,110,10497,1,,105937,183903,2,Massachusetts Ave Station,Light Rail,1304,65,100,3.0,24.1,yes
+5763610700,1608 ANGELUS AVE,Residential,110,10475,1,,23295,46390,2,Massachusetts Ave Station,Light Rail,305,65,100,3.0,24.0,yes
+5763710700,1506 ANGELUS AVE,Residential,111,10430,1,,232024,230574,2,Massachusetts Ave Station,Light Rail,1086,65,100,3.0,23.9,yes
+4801020200,3288 MAIN ST,Commercial,210,10425,1,,423893,301187,2,Lemon Grove Depot,Light Rail,601,65,100,3.0,23.9,yes
+5763610600,1618 ANGELUS AVE,Residential,110,10378,1,,77698,79915,2,Massachusetts Ave Station,Light Rail,241,65,100,3.0,23.8,yes
+5763710600,1512 ANGELUS AVE,Residential,110,10380,1,,313600,548299,2,Massachusetts Ave Station,Light Rail,1011,65,100,3.0,23.8,yes
+5762821000,1712 COSTADA CT,Residential,110,10356,1,,120540,251635,2,Massachusetts Ave Station,Light Rail,1209,65,100,3.0,23.8,yes
+4754300800,7926 LEMON GROVE WAY,Industrial,430,10331,1,,362238,289519,2,Lemon Grove Depot,Light Rail,1056,65,100,3.0,23.7,yes
+5763710100,1542 ANGELUS AVE,Residential,111,10230,1,,487093,292797,2,Massachusetts Ave Station,Light Rail,654,65,100,3.0,23.5,yes
+4754022900,7704 NORTH AVE,Industrial,430,10221,1,,414325,473516,2,Lemon Grove Depot,Light Rail,565,65,100,3.0,23.5,yes
+5763611000,1554 ANGELUS AVE,Residential,111,10194,1,,489778,270222,2,Massachusetts Ave Station,Light Rail,513,65,100,3.0,23.4,yes
+5762821100,1724 COSTADA CT,Residential,111,10181,1,,386857,204807,2,Massachusetts Ave Station,Light Rail,1114,65,100,3.0,23.4,yes
+5764003000,1847 BAKERSFIELD ST,Residential,110,10131,1,,29561,86619,2,Massachusetts Ave Station,Light Rail,1134,65,100,3.0,23.3,yes
+4800422200,7608 BROADWAY,Commercial,210,10133,1,,105849,179141,2,Lemon Grove Depot,Light Rail,941,65,100,3.0,23.3,yes
+5763610900,1560 ANGELUS AVE,Residential,110,10120,1,,144277,113616,2,Massachusetts Ave Station,Light Rail,446,65,100,3.0,23.2,yes
+5761920100,1901 EL PRADO AVE,Residential,110,10109,1,,70043,112721,2,Massachusetts Ave Station,Light Rail,457,65,100,3.0,23.2,yes
+4754722500,7846 LESTER AVE,Industrial,460,10123,1,,535905,509110,2,Lemon Grove Depot,Light Rail,339,65,100,3.0,23.2,yes
+5764002700,1827 BAKERSFIELD ST,Residential,110,10061,1,,193192,217342,2,Massachusetts Ave Station,Light Rail,979,65,100,3.0,23.1,yes
+4801021500,3260 MAIN ST,Residential,130,9875,2,,498795,341636,2,Lemon Grove Depot,Light Rail,821,65,100,3.0,22.7,yes
+5762011100,1954 EL PRADO AVE,Residential,110,9829,1,,21405,46153,2,Massachusetts Ave Station,Light Rail,764,65,100,3.0,22.6,yes
+5764000100,1825 ENSENADA ST,Residential,111,9848,1,,459212,190246,2,Massachusetts Ave Station,Light Rail,923,65,100,3.0,22.6,yes
+5764210300,1686 WATWOOD RD,Residential,111,9840,1,,460033,243546,2,Massachusetts Ave Station,Light Rail,1086,65,100,3.0,22.6,yes
+5762011400,1930 EL PRADO AVE,Residential,111,9802,1,,198002,278856,2,Massachusetts Ave Station,Light Rail,699,65,100,3.0,22.5,yes
+5766120700,1637 WATWOOD RD,Residential,110,9820,1,,126100,157627,2,Massachusetts Ave Station,Light Rail,747,65,100,3.0,22.5,yes
+4801050100,7607 BROADWAY,Commercial,214,9810,1,,295449,200904,2,Lemon Grove Depot,Light Rail,967,65,100,3.0,22.5,yes
+4754710500,7927 N LEMON GROVE WAY,Commercial,200,9791,0,,355438,0,2,Lemon Grove Depot,Light Rail,872,65,100,3.0,22.5,yes
+4801710800,7694 CHURCH ST,Residential,111,9776,1,,246530,360131,2,Lemon Grove Depot,Light Rail,1147,65,100,3.0,22.4,yes
+5763710800,1500 ANGELUS AVE,Residential,110,9705,1,,138456,142052,2,Massachusetts Ave Station,Light Rail,1161,65,100,3.0,22.3,yes
+5762010600,7255 SAN PASQUAL ST,Residential,110,9694,1,,171619,254979,2,Massachusetts Ave Station,Light Rail,1012,65,100,3.0,22.3,yes
+5762821900,1711 COSTADA CT,Residential,110,9682,1,,122946,283441,2,Massachusetts Ave Station,Light Rail,1086,65,100,3.0,22.2,yes
+4754710400,7919 LEMON GROVE WAY,Residential,111,9621,1,,459701,61290,2,Lemon Grove Depot,Light Rail,825,65,100,3.0,22.1,yes
+4754722400,7868 LESTER AVE,Commercial,211,9567,1,,189605,181922,2,Lemon Grove Depot,Light Rail,413,65,100,3.0,22.0,yes
+5763611100,1548 ANGELUS AVE,Residential,111,9540,1,,362541,195213,2,Massachusetts Ave Station,Light Rail,587,65,100,3.0,21.9,yes
+4754722300,7872 LESTER AVE,Residential,130,9551,3,,386427,336743,2,Lemon Grove Depot,Light Rail,481,65,100,3.0,21.9,yes
+5762010500,7247 SAN PASQUAL ST,Residential,110,9475,1,,19995,41908,2,Massachusetts Ave Station,Light Rail,1096,65,100,3.0,21.8,yes
+5761910200,1906 EL PRADO AVE,Residential,111,9387,1,,206321,296785,2,Massachusetts Ave Station,Light Rail,627,65,100,3.0,21.6,yes
+5763710300,1530 ANGELUS AVE,Residential,111,9356,1,,324278,244630,2,Massachusetts Ave Station,Light Rail,793,65,100,3.0,21.5,yes
+5764230200,1667 WATWOOD RD,Residential,110,9348,1,,64656,137721,2,Massachusetts Ave Station,Light Rail,1099,65,100,3.0,21.5,yes
+4801711200,7652 CHURCH ST,Residential,130,9347,2,,604888,297138,2,Lemon Grove Depot,Light Rail,1265,65,100,3.0,21.5,yes
+5762010800,1978 EL PRADO AVE,Residential,111,9318,1,,426501,141454,2,Massachusetts Ave Station,Light Rail,880,65,100,3.0,21.4,yes
+5764002900,1837 BAKERSFIELD ST,Residential,110,9329,1,,29561,86619,2,Massachusetts Ave Station,Light Rail,1074,65,100,3.0,21.4,yes
+5762020300,1965 EL PRADO AVE,Residential,110,9271,1,,27300,66423,2,Massachusetts Ave Station,Light Rail,668,65,100,3.0,21.3,yes
+5766120500,1625 WATWOOD RD,Residential,111,9254,1,,88174,164414,2,Massachusetts Ave Station,Light Rail,741,65,100,3.0,21.2,yes
+5764320200,1614 SVEA CT,Residential,111,9214,1,,535173,106245,2,Massachusetts Ave Station,Light Rail,1148,65,100,3.0,21.2,yes
+5761620900,1902 MASSACHUSETTS AVE,Residential,111,9208,1,,177735,243564,2,Massachusetts Ave Station,Light Rail,964,65,100,3.0,21.1,yes
+5764220200,7342 CANTON DR,Residential,111,9195,1,,369866,220814,2,Massachusetts Ave Station,Light Rail,1004,65,100,3.0,21.1,yes
+5763710200,1536 ANGELUS AVE,Residential,110,9167,1,,121464,118187,2,Massachusetts Ave Station,Light Rail,728,65,100,3.0,21.0,yes
+5764210400,1674 WATWOOD RD,Residential,111,9149,1,,418317,223101,2,Massachusetts Ave Station,Light Rail,1048,65,100,3.0,21.0,yes
+5764321000,1623 SVEA CT,Residential,110,9130,1,,102952,151861,2,Massachusetts Ave Station,Light Rail,1107,65,100,3.0,21.0,yes
+4801711000,7672 CHURCH ST,Residential,130,9140,2,,99554,136233,2,Lemon Grove Depot,Light Rail,1201,65,100,3.0,21.0,yes
+4801711100,7664 CHURCH ST,Residential,130,9131,2,,33424,68070,2,Lemon Grove Depot,Light Rail,1232,65,100,3.0,21.0,yes
+5766220700,1634 LARWOOD RD,Residential,110,9119,1,,77698,86579,2,Massachusetts Ave Station,Light Rail,887,65,100,3.0,20.9,yes
+5766210700,1546 LARWOOD RD,Residential,111,9102,1,,357087,508850,2,Massachusetts Ave Station,Light Rail,955,65,100,3.0,20.9,yes
+5761711400,1998 CALLE ENTRE,Residential,111,9053,1,,606161,265194,2,Massachusetts Ave Station,Light Rail,1307,65,100,3.0,20.8,yes
+5766120300,1613 WATWOOD RD,Residential,110,9040,1,,299416,548485,2,Massachusetts Ave Station,Light Rail,757,65,100,3.0,20.8,yes
+4800411400,7666 LEMON AVE,Industrial,430,9071,1,,281540,402987,2,Lemon Grove Depot,Light Rail,591,65,100,3.0,20.8,yes
+4754720900,7885 NORTH AVE,Industrial,430,9064,1,,285631,216705,2,Lemon Grove Depot,Light Rail,597,65,100,3.0,20.8,yes
+5762020400,1957 EL PRADO AVE,Residential,110,9026,1,,198838,320055,2,Massachusetts Ave Station,Light Rail,624,65,100,3.0,20.7,yes
+5766220100,1600 LARWOOD RD,Residential,111,9033,1,,56185,87805,2,Massachusetts Ave Station,Light Rail,903,65,100,3.0,20.7,yes
+4754711100,3612 GROVE ST,Residential,110,9013,1,,504594,119646,2,Lemon Grove Depot,Light Rail,983,65,100,3.0,20.7,yes
+5762020200,1971 EL PRADO AVE,Residential,110,8976,1,,268511,597468,2,Massachusetts Ave Station,Light Rail,719,65,100,3.0,20.6,yes
+5766220600,1630 LARWOOD RD,Residential,110,8994,1,,317710,228889,2,Massachusetts Ave Station,Light Rail,863,65,100,3.0,20.6,yes
+4801710900,7686 CHURCH ST,Residential,111,8966,1,,140724,341888,2,Lemon Grove Depot,Light Rail,1173,65,100,3.0,20.6,yes
+4801711300,7644 CHURCH ST,Residential,130,8955,2,,594276,307750,2,Lemon Grove Depot,Light Rail,1300,65,100,3.0,20.6,yes
+5762110100,7380 SAN PASQUAL ST,Residential,111,8939,1,,319096,299521,2,Massachusetts Ave Station,Light Rail,905,65,100,3.0,20.5,yes
+5762011300,1938 EL PRADO AVE,Residential,110,8881,1,,21405,176427,2,Massachusetts Ave Station,Light Rail,721,65,100,3.0,20.4,yes
+5766111000,1642 WATWOOD RD,Residential,110,8877,1,,51725,110723,2,Massachusetts Ave Station,Light Rail,636,65,100,3.0,20.4,yes
+5766120600,1631 WATWOOD RD,Residential,111,8907,1,,550000,250000,2,Massachusetts Ave Station,Light Rail,741,65,100,3.0,20.4,yes
+5766220300,1612 LARWOOD RD,Residential,111,8866,1,,137653,287204,2,Massachusetts Ave Station,Light Rail,876,65,100,3.0,20.4,yes
+4754721200,7937 NORTH AVE,Commercial,210,8903,1,,263318,197488,2,Lemon Grove Depot,Light Rail,776,65,100,3.0,20.4,yes
+4754710700,7959 LEMON GROVE WAY,Industrial,430,8896,0,,211779,302179,2,Lemon Grove Depot,Light Rail,961,65,100,3.0,20.4,yes
+5762020800,1925 EL PRADO AVE,Residential,110,8835,1,,113000,259920,2,Massachusetts Ave Station,Light Rail,518,65,100,3.0,20.3,yes
+5764320800,1615 SVEA CT,Residential,110,8824,1,,87636,131468,2,Massachusetts Ave Station,Light Rail,1206,65,100,3.0,20.3,yes
+5766120900,1649 WATWOOD RD,Residential,111,8819,1,,222834,293618,2,Massachusetts Ave Station,Light Rail,853,65,100,3.0,20.2,yes
+5762821300,1748 COSTADA CT,Residential,110,8768,1,,92977,151093,2,Massachusetts Ave Station,Light Rail,1024,65,100,3.0,20.1,yes
+5762020500,1949 EL PRADO AVE,Residential,110,8735,1,,85699,129829,2,Massachusetts Ave Station,Light Rail,587,65,100,3.0,20.1,yes
+5766230200,1609 LARWOOD RD,Residential,111,8765,1,,39092,257534,2,Massachusetts Ave Station,Light Rail,1066,65,100,3.0,20.1,yes
+4802711500,3146 SCHOOL LN,Government,000,8752,1,,14000,14000,2,Lemon Grove Depot,Light Rail,1191,65,100,3.0,20.1,no (public or institutional)
+4754710600,7941 LEMON GROVE WAY,Industrial,400,8766,0,,199455,0,2,Lemon Grove Depot,Light Rail,919,65,100,3.0,20.1,yes
+5762821200,1736 COSTADA CT,Residential,111,8696,1,,557134,238771,2,Massachusetts Ave Station,Light Rail,1069,65,100,3.0,20.0,yes
+5766220400,1618 LARWOOD RD,Residential,110,8727,1,,112324,139878,2,Massachusetts Ave Station,Light Rail,867,65,100,3.0,20.0,yes
+5764320300,1608 SVEA CT,Residential,110,8729,1,,166118,299707,2,Massachusetts Ave Station,Light Rail,1183,65,100,3.0,20.0,yes
+5765230400,,Government,000,8721,0,,0,0,2,Massachusetts Ave Station,Light Rail,304,65,100,3.0,20.0,no (public or institutional)
+4801740200,3225 OLIVE ST,Residential,000,8695,2,,20221,20221,2,Lemon Grove Depot,Light Rail,1078,65,100,3.0,20.0,yes
+5763411200,1745 LEMON GROVE AVE,Residential,111,8649,1,,244826,139899,2,Massachusetts Ave Station,Light Rail,446,65,100,3.0,19.9,yes
+5764320400,1602 SVEA CT,Residential,110,8685,1,,25418,56287,2,Massachusetts Ave Station,Light Rail,1264,65,100,3.0,19.9,yes
+5761821000,1973 LA CORTA ST,Residential,110,8638,1,,95684,113864,2,Massachusetts Ave Station,Light Rail,928,65,100,3.0,19.8,yes
+5762011200,1946 EL PRADO AVE,Residential,111,8582,1,,390429,167325,2,Massachusetts Ave Station,Light Rail,741,65,100,3.0,19.7,yes
+5766120100,1601 WATWOOD RD,Residential,110,8569,1,,32488,53693,2,Massachusetts Ave Station,Light Rail,787,65,100,3.0,19.7,yes
+5766220500,1624 LARWOOD RD,Residential,111,8589,1,,369791,199117,2,Massachusetts Ave Station,Light Rail,863,65,100,3.0,19.7,yes
+5766211000,1528 LARWOOD RD,Residential,110,8583,1,,58333,105932,2,Massachusetts Ave Station,Light Rail,1105,65,100,3.0,19.7,yes
+4802020300,3259 ACACIA ST,Residential,109,8588,2,,114098,329785,2,Lemon Grove Depot,Light Rail,1121,65,100,3.0,19.7,yes
+5763220600,1657 SAN ALTOS PL,Residential,110,8520,1,,246249,503773,2,Massachusetts Ave Station,Light Rail,539,65,100,3.0,19.6,yes
+5766230300,1615 LARWOOD RD,Residential,110,8547,1,,108421,132518,2,Massachusetts Ave Station,Light Rail,1054,65,100,3.0,19.6,yes
+5763440300,1745 ELDORA ST,Residential,111,8480,1,,118208,151704,2,Massachusetts Ave Station,Light Rail,573,65,100,3.0,19.5,yes
+5766120400,1619 WATWOOD RD,Residential,111,8486,1,,496834,200389,2,Massachusetts Ave Station,Light Rail,746,65,100,3.0,19.5,yes
+4802020500,3245 ACACIA ST,Residential,111,8486,1,,503325,184011,2,Lemon Grove Depot,Light Rail,1197,65,100,3.0,19.5,yes
+5761941000,1851 COSTADA CT,Residential,110,8432,1,,251118,177260,2,Massachusetts Ave Station,Light Rail,672,65,100,3.0,19.4,yes
+5766210100,1519 WATWOOD RD,Residential,111,8431,1,,176506,217352,2,Massachusetts Ave Station,Light Rail,1128,65,100,3.0,19.4,yes
+5763220900,1639 SAN ALTOS PL,Residential,110,8435,1,,106023,113233,2,Massachusetts Ave Station,Light Rail,726,65,100,3.0,19.4,yes
+5763440400,1765 ELDORA ST,Residential,110,8434,1,,22586,37218,2,Massachusetts Ave Station,Light Rail,629,65,100,3.0,19.4,yes
+5764230100,1661 WATWOOD RD,Residential,110,8455,1,,147309,299062,2,Massachusetts Ave Station,Light Rail,1033,65,100,3.0,19.4,yes
+5766121000,1653 WATWOOD RD,Residential,110,8461,1,,154116,319393,2,Massachusetts Ave Station,Light Rail,914,65,100,3.0,19.4,yes
+5766211200,1516 LARWOOD RD,Residential,111,8471,1,,37199,68306,2,Massachusetts Ave Station,Light Rail,1213,65,100,3.0,19.4,yes
+4801050600,7621 BROADWAY,Commercial,210,8448,4,,251207,359227,2,Lemon Grove Depot,Light Rail,943,65,100,3.0,19.4,yes
+4801121400,7944 GOLDEN AVE,Commercial,280,8464,1,,195952,274338,2,Lemon Grove Depot,Light Rail,1015,65,100,3.0,19.4,yes
+5762821400,1760 COSTADA CT,Residential,111,8409,1,,297004,127711,2,Massachusetts Ave Station,Light Rail,981,65,100,3.0,19.3,yes
+5763220800,1645 SAN ALTOS PL,Residential,110,8414,1,,99660,112952,2,Massachusetts Ave Station,Light Rail,662,65,100,3.0,19.3,yes
+5763320400,1603 SAN ALTOS PL,Residential,110,8409,1,,149099,306652,2,Massachusetts Ave Station,Light Rail,1094,65,100,3.0,19.3,yes
+5762010700,7305 SAN PASQUAL ST,Residential,111,8398,1,,193071,235977,2,Massachusetts Ave Station,Light Rail,940,65,100,3.0,19.3,yes
+5763411100,1774 ELDORA ST,Residential,120,8425,2,,161180,201052,2,Massachusetts Ave Station,Light Rail,605,65,100,3.0,19.3,yes
+5766120800,1645 WATWOOD RD,Residential,110,8396,1,,27773,52769,2,Massachusetts Ave Station,Light Rail,794,65,100,3.0,19.3,yes
+4802020700,3229 ACACIA ST,Residential,130,8390,2,,157612,200962,2,Lemon Grove Depot,Light Rail,1280,65,100,3.0,19.3,yes
+5761910300,1879 MASSACHUSETTS AVE,Residential,111,8384,1,,226269,227294,2,Massachusetts Ave Station,Light Rail,776,65,100,3.0,19.2,yes
+5763221000,1633 SAN ALTOS PL,Residential,111,8359,1,,515100,204000,2,Massachusetts Ave Station,Light Rail,787,65,100,3.0,19.2,yes
+5763320100,1621 SAN ALTOS PL,Residential,110,8375,1,,60684,107237,2,Massachusetts Ave Station,Light Rail,908,65,100,3.0,19.2,yes
+5760822600,2045 BERRYLAND CT,Residential,111,8379,1,,356964,189635,2,Massachusetts Ave Station,Light Rail,1313,65,100,3.0,19.2,yes
+5763822000,1857 ENSENADA ST,Residential,120,8345,2,,45550,105647,2,Massachusetts Ave Station,Light Rail,1270,65,100,3.0,19.2,yes
+4802011000,3206 ACACIA ST,Residential,111,8373,1,,121244,317291,2,Lemon Grove Depot,Light Rail,1302,65,100,3.0,19.2,yes
+5762821500,1802 COSTADA CT,Residential,110,8323,1,,383850,223201,2,Massachusetts Ave Station,Light Rail,942,65,100,3.0,19.1,yes
+5763320200,1615 SAN ALTOS PL,Residential,111,8300,1,,364103,210746,2,Massachusetts Ave Station,Light Rail,970,65,100,3.0,19.1,yes
+5763320300,1609 SAN ALTOS PL,Residential,110,8335,1,,183378,380980,2,Massachusetts Ave Station,Light Rail,1031,65,100,3.0,19.1,yes
+5766220200,1606 LARWOOD RD,Residential,110,8305,1,,21645,60158,2,Massachusetts Ave Station,Light Rail,889,65,100,3.0,19.1,yes
+5766211100,1522 LARWOOD RD,Residential,111,8302,1,,289789,578943,2,Massachusetts Ave Station,Light Rail,1159,65,100,3.0,19.1,yes
+4802020400,3253 ACACIA ST,Residential,110,8338,1,,320529,416690,2,Lemon Grove Depot,Light Rail,1158,65,100,3.0,19.1,yes
+4754721300,7951 NORTH AVE,Industrial,410,8302,1,,194090,211386,2,Lemon Grove Depot,Light Rail,846,65,100,3.0,19.1,yes
+5763220100,1687 SAN ALTOS PL,Residential,110,8279,1,,73856,130868,2,Massachusetts Ave Station,Light Rail,231,65,100,3.0,19.0,yes
+5763220700,1651 SAN ALTOS PL,Residential,111,8271,1,,441631,223023,2,Massachusetts Ave Station,Light Rail,601,65,100,3.0,19.0,yes
+5763310300,1606 SAN ALTOS PL,Residential,111,8281,1,,107271,144463,2,Massachusetts Ave Station,Light Rail,1063,65,100,3.0,19.0,yes
+5764320100,1629 LARWOOD RD,Residential,111,8273,1,,121016,80880,2,Massachusetts Ave Station,Light Rail,1047,65,100,3.0,19.0,yes
+4802010500,3246 ACACIA ST,Residential,110,8272,1,,97705,154709,2,Lemon Grove Depot,Light Rail,1060,65,100,3.0,19.0,yes
+4802020200,3267 ACACIA ST,Residential,110,8256,1,,177346,225264,2,Lemon Grove Depot,Light Rail,1086,65,100,3.0,19.0,yes
+5762821600,1814 COSTADA CT,Residential,111,8237,1,,21405,47572,2,Massachusetts Ave Station,Light Rail,904,65,100,3.0,18.9,yes
+5763220500,1663 SAN ALTOS PL,Residential,110,8241,1,,94212,142940,2,Massachusetts Ave Station,Light Rail,479,65,100,3.0,18.9,yes
+5763221100,1627 SAN ALTOS PL,Residential,110,8245,1,,21405,51578,2,Massachusetts Ave Station,Light Rail,848,65,100,3.0,18.9,yes
+5762110200,2004 EL PRADO AVE,Residential,110,8218,1,,49921,99387,2,Massachusetts Ave Station,Light Rail,851,65,100,3.0,18.9,yes
+5766120200,1607 WATWOOD RD,Residential,111,8246,1,,432972,292256,2,Massachusetts Ave Station,Light Rail,770,65,100,3.0,18.9,yes
+5764320900,1619 SVEA CT,Residential,110,8223,1,,24476,47572,2,Massachusetts Ave Station,Light Rail,1153,65,100,3.0,18.9,yes
+4802010300,3260 ACACIA ST,Residential,111,8250,1,,177748,212577,2,Lemon Grove Depot,Light Rail,973,65,100,3.0,18.9,yes
+4801740400,3205 OLIVE ST,Government,000,8245,0,,0,0,2,Lemon Grove Depot,Light Rail,1196,65,100,3.0,18.9,no (public or institutional)
+5762930100,1701 EL PRADO AVE,Residential,110,8196,1,,97319,154102,2,Massachusetts Ave Station,Light Rail,1090,65,100,3.0,18.8,yes
+5763220200,1681 SAN ALTOS PL,Residential,110,8184,1,,83127,128605,2,Massachusetts Ave Station,Light Rail,295,65,100,3.0,18.8,yes
+4802010200,3268 ACACIA ST,Residential,110,8208,1,,131129,229919,2,Lemon Grove Depot,Light Rail,933,65,100,3.0,18.8,yes
+4802020600,3237 ACACIA ST,Residential,111,8188,1,,196013,286183,2,Lemon Grove Depot,Light Rail,1238,65,100,3.0,18.8,yes
+5763320500,1589 SAN ALTOS PL,Residential,111,8150,1,,60314,81217,2,Massachusetts Ave Station,Light Rail,1157,65,100,3.0,18.7,yes
+5763320600,1583 SAN ALTOS PL,Residential,110,8125,1,,153541,230314,2,Massachusetts Ave Station,Light Rail,1218,65,100,3.0,18.7,yes
+5763320700,1577 SAN ALTOS PL,Residential,110,8145,1,,21405,52523,2,Massachusetts Ave Station,Light Rail,1279,65,100,3.0,18.7,yes
+5763220400,1669 SAN ALTOS PL,Residential,111,8142,1,,104000,181582,2,Massachusetts Ave Station,Light Rail,416,65,100,3.0,18.7,yes
+4802010700,3230 ACACIA ST,Residential,111,8126,1,,104687,237093,2,Lemon Grove Depot,Light Rail,1154,65,100,3.0,18.7,yes
+4800217900,7580 NORTH AVE,Industrial,400,8129,0,,326400,0,2,Lemon Grove Depot,Light Rail,1296,65,100,3.0,18.7,yes
+4754010200,3632 OLIVE ST,Residential,111,8124,1,,430590,138010,2,Lemon Grove Depot,Light Rail,786,65,100,3.0,18.7,yes
+5762830400,1808 EL PRADO AVE,Residential,111,8107,1,,23061,47105,2,Massachusetts Ave Station,Light Rail,749,65,100,3.0,18.6,yes
+5762822300,1742 EL PRADO AVE,Residential,111,8092,1,,239274,275528,2,Massachusetts Ave Station,Light Rail,864,65,100,3.0,18.6,yes
+5764320700,1611 SVEA CT,Residential,110,8100,1,,115260,234960,2,Massachusetts Ave Station,Light Rail,1263,65,100,3.0,18.6,yes
+5766121100,1657 WATWOOD RD,Residential,110,8090,1,,161531,391886,2,Massachusetts Ave Station,Light Rail,973,65,100,3.0,18.6,yes
+4802010400,3254 ACACIA ST,Residential,110,8096,1,,19995,40024,2,Lemon Grove Depot,Light Rail,1017,65,100,3.0,18.6,yes
+5762950500,1672 EL PRADO AVE,Residential,111,8044,1,,429789,233465,2,Massachusetts Ave Station,Light Rail,1284,65,100,3.0,18.5,yes
+5762110900,2020 BONITA ST,Residential,110,8049,1,,68204,110864,2,Massachusetts Ave Station,Light Rail,1292,65,100,3.0,18.5,yes
+5762111000,2004 BONITA ST,Residential,111,8080,1,,196764,290871,2,Massachusetts Ave Station,Light Rail,1245,65,100,3.0,18.5,yes
+5766110900,1638 WATWOOD RD,Residential,110,8070,1,,238600,330078,2,Massachusetts Ave Station,Light Rail,590,65,100,3.0,18.5,yes
+4801050400,7604 PACIFIC AVE,Residential,140,8040,6,,698700,710940,2,Lemon Grove Depot,Light Rail,1036,65,100,3.0,18.5,yes
+5766110800,1632 WATWOOD RD,Residential,110,8013,1,,120517,231264,2,Massachusetts Ave Station,Light Rail,583,65,100,3.0,18.4,yes
+4802010800,3222 ACACIA ST,Residential,111,8027,1,,81275,203246,2,Lemon Grove Depot,Light Rail,1203,65,100,3.0,18.4,yes
+5763430300,1805 ELDORA ST,Residential,111,7987,1,,175430,215123,2,Massachusetts Ave Station,Light Rail,1010,65,100,3.0,18.3,yes
+5762830200,1824 EL PRADO AVE,Residential,111,7911,1,,194259,207523,2,Massachusetts Ave Station,Light Rail,656,65,100,3.0,18.2,yes
+5762920500,1832 RAMON ST,Residential,111,7924,1,,130672,241753,2,Massachusetts Ave Station,Light Rail,1176,65,100,3.0,18.2,yes
+5762010300,7231 SAN PASQUAL ST,Residential,110,7911,1,,310813,388521,2,Massachusetts Ave Station,Light Rail,1247,65,100,3.0,18.2,yes
+5762822700,1710 EL PRADO AVE,Residential,110,7891,1,,36965,79386,2,Massachusetts Ave Station,Light Rail,1075,65,100,3.0,18.1,yes
+5763440200,1731 ELDORA ST,Residential,111,7891,1,,572220,215102,2,Massachusetts Ave Station,Light Rail,505,65,100,3.0,18.1,yes
+4802010600,3238 ACACIA ST,Residential,111,7903,1,,131342,137911,2,Lemon Grove Depot,Light Rail,1107,65,100,3.0,18.1,yes
+5762020900,1917 EL PRADO AVE,Residential,110,7843,1,,162450,188417,2,Massachusetts Ave Station,Light Rail,507,65,100,3.0,18.0,yes
+5763820100,1850 BAKERSFIELD ST,Residential,120,7835,2,,509796,287410,2,Massachusetts Ave Station,Light Rail,1159,65,100,3.0,18.0,yes
+5764220600,7402 CANTON DR,Residential,111,7847,1,,419550,226334,2,Massachusetts Ave Station,Light Rail,1265,65,100,3.0,18.0,yes
+5763440500,1775 ENSENADA ST,Residential,111,7824,1,,561000,83640,2,Massachusetts Ave Station,Light Rail,682,65,100,3.0,18.0,yes
+4801050700,7624 PACIFIC AVE,Residential,130,7835,2,,143663,100118,2,Lemon Grove Depot,Light Rail,896,65,100,3.0,18.0,yes
+4800412600,7667 NORTH AVE,Residential,111,7853,1,,497579,304233,2,Lemon Grove Depot,Light Rail,661,65,100,3.0,18.0,yes
+4754710800,7967 LEMON GROVE WAY,Industrial,460,7784,1,,187642,300243,2,Lemon Grove Depot,Light Rail,1013,65,100,3.0,17.9,yes
+5763220300,1675 SAN ALTOS PL,Residential,110,7764,1,,53867,94811,2,Massachusetts Ave Station,Light Rail,356,65,100,3.0,17.8,yes
+5762010200,7223 SAN PASQUAL ST,Residential,110,7750,1,,106434,155078,2,Massachusetts Ave Station,Light Rail,1318,65,100,3.0,17.8,yes
+5763420100,1850 ELDORA ST,Residential,130,7763,3,,127161,143166,2,Massachusetts Ave Station,Light Rail,1289,65,100,3.0,17.8,yes
+5766210900,1534 LARWOOD RD,Residential,111,7756,1,,253781,319477,2,Massachusetts Ave Station,Light Rail,1057,65,100,3.0,17.8,yes
+4801710200,3241 BUENA VISTA AVE,Residential,111,7759,1,,150854,211203,2,Lemon Grove Depot,Light Rail,1310,65,100,3.0,17.8,yes
+4754722000,7912 LESTER AVE,Commercial,210,7770,1,,191004,258353,2,Lemon Grove Depot,Light Rail,667,65,100,3.0,17.8,yes
+5763811900,1860 ENSENADA ST,Residential,111,7712,1,,483586,160091,2,Massachusetts Ave Station,Light Rail,1280,65,100,3.0,17.7,yes
+5766230100,7502 DEVILLE DR,Residential,110,7696,1,,122344,192712,2,Massachusetts Ave Station,Light Rail,1077,65,100,3.0,17.7,yes
+4802010900,3214 ACACIA ST,Residential,120,7729,2,,39555,200972,2,Lemon Grove Depot,Light Rail,1253,65,100,3.0,17.7,yes
+5762821800,1700 COSTADA CT,Residential,111,7679,1,,487093,216485,2,Massachusetts Ave Station,Light Rail,1184,65,100,3.0,17.6,yes
+5763430700,1850 ENSENADA ST,Residential,110,7663,1,,109398,178752,2,Massachusetts Ave Station,Light Rail,1160,65,100,3.0,17.6,yes
+5763812000,1856 ENSENADA ST,Residential,111,7667,1,,319160,174084,2,Massachusetts Ave Station,Light Rail,1220,65,100,3.0,17.6,yes
+4754010300,3618 OLIVE AVE,Residential,140,7647,5,,275077,412619,2,Lemon Grove Depot,Light Rail,751,65,100,3.0,17.6,yes
+5761940700,1840 EL PRADO AVE,Residential,111,7620,1,,247511,288148,2,Massachusetts Ave Station,Light Rail,576,65,100,3.0,17.5,yes
+5766230400,1621 LARWOOD RD,Residential,110,7617,1,,22114,59966,2,Massachusetts Ave Station,Light Rail,1048,65,100,3.0,17.5,yes
+5766210800,1540 LARWOOD RD,Residential,110,7639,1,,83035,84789,2,Massachusetts Ave Station,Light Rail,1013,65,100,3.0,17.5,yes
+5763330100,1586 SAN ALTOS PL,Residential,110,7583,1,,159910,360951,2,Massachusetts Ave Station,Light Rail,1203,65,100,3.0,17.4,yes
+5762010400,7239 SAN PASQUAL ST,Residential,111,7591,1,,604644,94055,2,Massachusetts Ave Station,Light Rail,1179,65,100,3.0,17.4,yes
+5763720200,1550 WATWOOD RD,Residential,111,7593,1,,407162,94815,2,Massachusetts Ave Station,Light Rail,750,65,100,3.0,17.4,yes
+5764210500,1662 WATWOOD RD,Residential,111,7595,1,,70875,199959,2,Massachusetts Ave Station,Light Rail,980,65,100,3.0,17.4,yes
+5766210600,1549 WATWOOD RD,Residential,110,7558,1,,83737,127841,2,Massachusetts Ave Station,Light Rail,877,65,100,3.0,17.4,yes
+4801113200,7800 BROADWAY,Commercial,210,5429,1,,664107,482986,2,Lemon Grove Depot,Light Rail,128,85,140,4.0,17.4,yes
+4800420800,7661 LEMON AVE,Residential,130,7562,3,,432972,378850,2,Lemon Grove Depot,Light Rail,634,65,100,3.0,17.4,yes
+4800412200,3515 BUENA VISTA AVE,Industrial,410,7587,1,,398237,256008,2,Lemon Grove Depot,Light Rail,997,65,100,3.0,17.4,yes
+5761940800,1832 EL PRADO AVE,Residential,111,7530,1,,157988,190903,2,Massachusetts Ave Station,Light Rail,614,65,100,3.0,17.3,yes
+5762020600,1941 EL PRADO AVE,Residential,110,7514,1,,20231,67603,2,Massachusetts Ave Station,Light Rail,561,65,100,3.0,17.3,yes
+5763210100,1684 SAN ALTOS PL,Residential,111,7522,1,,216112,93282,2,Massachusetts Ave Station,Light Rail,321,65,100,3.0,17.3,yes
+4801011100,7761 BROADWAY,Commercial,210,7543,0,,74903,112615,2,Lemon Grove Depot,Light Rail,366,65,100,3.0,17.3,yes
+4754722700,3521 LEMON GROVE AVE,Commercial,350,7516,0,,172627,268334,2,Lemon Grove Depot,Light Rail,208,65,100,3.0,17.3,yes
+5762821700,1826 COSTADA CT,Residential,110,7502,1,,323553,210307,2,Massachusetts Ave Station,Light Rail,870,65,100,3.0,17.2,yes
+5763720300,1544 WATWOOD RD,Residential,111,7508,1,,200052,237566,2,Massachusetts Ave Station,Light Rail,807,65,100,3.0,17.2,yes
+5764321200,1659 LARWOOD RD,Residential,111,7513,1,,135800,231886,2,Massachusetts Ave Station,Light Rail,1293,65,100,3.0,17.2,yes
+4801010600,7716 PACIFIC AVE,Commercial,360,7483,1,,257342,15918,2,Lemon Grove Depot,Light Rail,562,65,100,3.0,17.2,yes
+4754720300,,Commercial,310,7499,0,,178256,0,2,Lemon Grove Depot,Light Rail,276,65,100,3.0,17.2,yes
+5764410100,1668 LARWOOD RD,Residential,110,7444,1,,58087,110930,2,Massachusetts Ave Station,Light Rail,1230,65,100,3.0,17.1,yes
+4800410300,7619 NORTH AVE,Residential,130,7469,2,,303621,193213,2,Lemon Grove Depot,Light Rail,936,65,100,3.0,17.1,yes
+5763720800,1514 WATWOOD RD,Residential,110,7411,1,,113000,226015,2,Massachusetts Ave Station,Light Rail,1105,65,100,3.0,17.0,yes
+5761930100,1851 EL PRADO AVE,Residential,110,7394,1,,22586,44507,2,Massachusetts Ave Station,Light Rail,399,65,100,3.0,17.0,yes
+5764310400,1656 LARWOOD RD,Residential,110,7389,1,,257178,496276,2,Massachusetts Ave Station,Light Rail,1115,65,100,3.0,17.0,yes
+5761940900,1839 COSTADA CT,Residential,110,7341,1,,60922,114429,2,Massachusetts Ave Station,Light Rail,690,65,100,3.0,16.9,yes
+5762940100,1671 EL PRADO AVE,Residential,111,7340,1,,264821,205646,2,Massachusetts Ave Station,Light Rail,1224,65,100,3.0,16.9,yes
+5762822400,1734 EL PRADO AVE,Residential,111,7383,1,,286962,291061,2,Massachusetts Ave Station,Light Rail,914,65,100,3.0,16.9,yes
+5763720500,1532 WATWOOD RD,Residential,111,7377,1,,329432,168782,2,Massachusetts Ave Station,Light Rail,921,65,100,3.0,16.9,yes
+5766111400,1658 WATWOOD RD,Residential,110,7360,1,,109991,146658,2,Massachusetts Ave Station,Light Rail,909,65,100,3.0,16.9,yes
+5761940500,1850 MASSACHUSETTS AVE,Residential,110,7338,1,,171619,257431,2,Massachusetts Ave Station,Light Rail,532,65,100,3.0,16.8,yes
+5761720100,1941 MASSACHUSETTS AVE,Residential,111,7320,1,,245244,295742,2,Massachusetts Ave Station,Light Rail,1111,65,100,3.0,16.8,yes
+5761611500,1892 PRIMERA ST,Residential,111,7336,1,,147716,254436,2,Massachusetts Ave Station,Light Rail,1208,65,100,3.0,16.8,yes
+5764220300,7348 CANTON DR,Residential,111,7335,1,,204035,105526,2,Massachusetts Ave Station,Light Rail,1077,65,100,3.0,16.8,yes
+5763430600,1845 ELDORA ST,Residential,110,7302,1,,48628,75888,2,Massachusetts Ave Station,Light Rail,1272,65,100,3.0,16.8,yes
+5766210400,1537 WATWOOD RD,Residential,111,7336,1,,24476,58884,2,Massachusetts Ave Station,Light Rail,968,65,100,3.0,16.8,yes
+5764310100,1638 LARWOOD RD,Residential,111,7302,1,,506457,268639,2,Massachusetts Ave Station,Light Rail,947,65,100,3.0,16.8,yes
+4800420100,3473 BUENA VISTA AVE,Industrial,430,7328,1,,468894,435401,2,Lemon Grove Depot,Light Rail,991,65,100,3.0,16.8,yes
+4801050500,7615 BROADWAY,Residential,140,7325,4,,219802,307728,2,Lemon Grove Depot,Light Rail,993,65,100,3.0,16.8,yes
+4801740300,3210 MAIN ST,Residential,000,7334,1,,0,0,2,Lemon Grove Depot,Light Rail,1141,65,100,3.0,16.8,yes
+4754723000,7973 NORTH AVE,Commercial,210,7328,1,,568911,227563,2,Lemon Grove Depot,Light Rail,910,65,100,3.0,16.8,yes
+4753820300,7658 NORTH AVE,Residential,110,7303,1,,586500,76500,2,Lemon Grove Depot,Light Rail,829,65,100,3.0,16.8,yes
+5761820200,1909 LA CORTA ST,Residential,110,7285,1,,88389,260135,2,Massachusetts Ave Station,Light Rail,811,65,100,3.0,16.7,yes
+5761910400,1867 MASSACHUSETTS AVE,Residential,110,7276,1,,147716,221577,2,Massachusetts Ave Station,Light Rail,689,65,100,3.0,16.7,yes
+5761910500,1855 MASSACHUSETTS AVE,Residential,110,7268,1,,95333,130008,2,Massachusetts Ave Station,Light Rail,596,65,100,3.0,16.7,yes
+5761620400,1861 PRIMERA ST,Residential,111,7277,1,,583664,106120,2,Massachusetts Ave Station,Light Rail,1078,65,100,3.0,16.7,yes
+5762920200,1808 RAMON ST,Residential,111,7265,1,,319160,162479,2,Massachusetts Ave Station,Light Rail,1296,65,100,3.0,16.7,yes
+4801020300,3276 MAIN ST,Commercial,217,7290,1,,775000,505000,2,Lemon Grove Depot,Light Rail,676,65,100,3.0,16.7,yes
+5766110200,1562 WATWOOD RD,Residential,111,7230,1,,533800,266899,2,Massachusetts Ave Station,Light Rail,652,65,100,3.0,16.6,yes
+5766111100,1646 WATWOOD RD,Residential,110,7243,1,,31305,129401,2,Massachusetts Ave Station,Light Rail,707,65,100,3.0,16.6,yes
+5766240100,1523 LARWOOD RD,Residential,110,7226,1,,23061,48280,2,Massachusetts Ave Station,Light Rail,1317,65,100,3.0,16.6,yes
+5763440900,1821 ENSENADA ST,Residential,111,7198,1,,441631,82804,2,Massachusetts Ave Station,Light Rail,876,65,100,3.0,16.5,yes
+5766110100,1556 WATWOOD RD,Residential,111,7186,1,,261027,297281,2,Massachusetts Ave Station,Light Rail,699,65,100,3.0,16.5,yes
+4800411500,7660 LEMON AVE,Industrial,430,7198,1,,215294,402987,2,Lemon Grove Depot,Light Rail,654,65,100,3.0,16.5,yes
+5762840100,1827 EL PRADO AVE,Residential,111,7158,1,,280129,318390,2,Massachusetts Ave Station,Light Rail,534,65,100,3.0,16.4,yes
+5761620500,1869 PRIMERA ST,Residential,111,7127,1,,22115,64443,2,Massachusetts Ave Station,Light Rail,1071,65,100,3.0,16.4,yes
+5763210200,1678 SAN ALTOS PL,Residential,110,7125,1,,59024,157530,2,Massachusetts Ave Station,Light Rail,371,65,100,3.0,16.4,yes
+5766110300,1602 WATWOOD RD,Residential,111,7150,1,,530604,143263,2,Massachusetts Ave Station,Light Rail,625,65,100,3.0,16.4,yes
+5766240500,1547 LARWOOD RD,Residential,111,7165,1,,315041,86418,2,Massachusetts Ave Station,Light Rail,1147,65,100,3.0,16.4,yes
+4800420200,,Commercial,200,7122,0,,97602,0,2,Lemon Grove Depot,Light Rail,938,65,100,3.0,16.4,yes
+5762822600,1718 EL PRADO AVE,Residential,110,7099,1,,22114,43562,2,Massachusetts Ave Station,Light Rail,1022,65,100,3.0,16.3,yes
+5762020700,1933 EL PRADO AVE,Residential,110,7101,1,,20231,52754,2,Massachusetts Ave Station,Light Rail,541,65,100,3.0,16.3,yes
+5762920300,1816 RAMON ST,Residential,110,7121,1,,23061,43562,2,Massachusetts Ave Station,Light Rail,1251,65,100,3.0,16.3,yes
+5763210300,1672 SAN ALTOS PL,Residential,110,7106,1,,21405,39789,2,Massachusetts Ave Station,Light Rail,424,65,100,3.0,16.3,yes
+5763440600,1803 ENSENADA ST,Residential,110,7087,1,,22586,27773,2,Massachusetts Ave Station,Light Rail,735,65,100,3.0,16.3,yes
+5766210200,1525 WATWOOD RD,Residential,110,7097,1,,261025,348035,2,Massachusetts Ave Station,Light Rail,1073,65,100,3.0,16.3,yes
+5764310200,1644 LARWOOD RD,Residential,111,7120,1,,23295,95641,2,Massachusetts Ave Station,Light Rail,1005,65,100,3.0,16.3,yes
+4800421000,7679 LEMON AVE,Commercial,210,7097,1,,519566,205661,2,Lemon Grove Depot,Light Rail,537,65,100,3.0,16.3,yes
+4754711900,7850 NORTH AVE,Industrial,410,7090,1,,213523,383089,2,Lemon Grove Depot,Light Rail,596,65,100,3.0,16.3,yes
+4800410200,7611 NORTH AVE,Residential,130,7109,2,,226785,245174,2,Lemon Grove Depot,Light Rail,986,65,100,3.0,16.3,yes
+4801110800,7865 LESTER AVE,Residential,000,7075,1,,0,0,2,Lemon Grove Depot,Light Rail,417,65,100,3.0,16.2,yes
+4800411600,7656 LEMON AVE,Industrial,430,7067,1,,215294,215294,2,Lemon Grove Depot,Light Rail,704,65,100,3.0,16.2,yes
+4800410400,7623 NORTH AVE,Residential,130,7043,2,,261129,220507,2,Lemon Grove Depot,Light Rail,891,65,100,3.0,16.2,yes
+4754010800,3648 OLIVE ST,Industrial,411,7059,1,,230837,419059,2,Lemon Grove Depot,Light Rail,827,65,100,3.0,16.2,yes
+5763720700,1520 WATWOOD RD,Residential,110,7024,1,,172547,587275,2,Massachusetts Ave Station,Light Rail,1045,65,100,3.0,16.1,yes
+5762820700,1719 LA CORTA ST,Residential,111,7029,1,,334654,195213,2,Massachusetts Ave Station,Light Rail,1222,65,100,3.0,16.1,yes
+4800420700,7655 LEMON AVE,Commercial,210,6992,1,,129478,78189,2,Lemon Grove Depot,Light Rail,689,65,100,3.0,16.1,yes
+4800410600,7639 NORTH AVE,Residential,130,7033,2,,192037,59079,2,Lemon Grove Depot,Light Rail,797,65,100,3.0,16.1,yes
+5762820600,1727 LA CORTA ST,Residential,111,6948,1,,238132,576868,2,Massachusetts Ave Station,Light Rail,1175,65,100,3.0,16.0,yes
+5761620300,1853 PRIMERA ST,Residential,111,6973,1,,259632,334788,2,Massachusetts Ave Station,Light Rail,1099,65,100,3.0,16.0,yes
+5762920400,1824 RAMON ST,Residential,111,6951,1,,291754,233402,2,Massachusetts Ave Station,Light Rail,1201,65,100,3.0,16.0,yes
+5764220500,7360 CANTON DR,Residential,110,6966,1,,21645,90119,2,Massachusetts Ave Station,Light Rail,1203,65,100,3.0,16.0,yes
+5764310300,1650 LARWOOD RD,Residential,111,6979,1,,306112,438487,2,Massachusetts Ave Station,Light Rail,1060,65,100,3.0,16.0,yes
+4801110600,7847 LESTER AVE,Industrial,410,6975,1,,390286,160290,2,Lemon Grove Depot,Light Rail,317,65,100,3.0,16.0,yes
+4800420300,7621 LEMON AVE,Industrial,430,6985,0,,189452,86374,2,Lemon Grove Depot,Light Rail,888,65,100,3.0,16.0,yes
+4801010900,,Commercial,200,6954,0,,62412,0,2,Lemon Grove Depot,Light Rail,431,65,100,3.0,16.0,yes
+5763720600,1526 WATWOOD RD,Residential,111,6924,1,,179152,261565,2,Massachusetts Ave Station,Light Rail,983,65,100,3.0,15.9,yes
+5761021500,7334 SAN PASQUAL ST,Residential,111,6926,1,,164570,177738,2,Massachusetts Ave Station,Light Rail,996,65,100,3.0,15.9,yes
+5761720500,1983 CALLE ENTRE,Residential,111,6884,1,,217523,239274,2,Massachusetts Ave Station,Light Rail,1168,65,100,3.0,15.8,yes
+5761941300,1838 COSTADA CT,Residential,110,6890,1,,187551,290080,2,Massachusetts Ave Station,Light Rail,850,65,100,3.0,15.8,yes
+5762830300,1816 EL PRADO AVE,Residential,110,6880,1,,22820,81063,2,Massachusetts Ave Station,Light Rail,704,65,100,3.0,15.8,yes
+5762822500,1726 EL PRADO AVE,Residential,110,6892,1,,35316,74436,2,Massachusetts Ave Station,Light Rail,969,65,100,3.0,15.8,yes
+5762820200,1809 LA CORTA ST,Residential,110,6881,1,,45227,17962,2,Massachusetts Ave Station,Light Rail,1007,65,100,3.0,15.8,yes
+5763210400,1666 SAN ALTOS PL,Residential,110,6893,1,,197160,140631,2,Massachusetts Ave Station,Light Rail,479,65,100,3.0,15.8,yes
+4801010700,,Commercial,360,6897,1,,257342,0,2,Lemon Grove Depot,Light Rail,516,65,100,3.0,15.8,yes
+4800410100,3575 BUENA VISTA AVE,Commercial,310,6897,1,,636724,424483,2,Lemon Grove Depot,Light Rail,1034,65,100,3.0,15.8,yes
+5761811000,1967 CALLE ENTRE,Residential,110,6831,1,,23061,57702,2,Massachusetts Ave Station,Light Rail,1046,65,100,3.0,15.7,yes
+5761810100,1933 MASSACHUSETTS AVE,Residential,111,6821,1,,386427,253937,2,Massachusetts Ave Station,Light Rail,1066,65,100,3.0,15.7,yes
+5764220400,7354 CANTON DR,Residential,110,6835,1,,52864,112541,2,Massachusetts Ave Station,Light Rail,1140,65,100,3.0,15.7,yes
+5766111300,1654 WATWOOD RD,Residential,111,6857,1,,167477,203639,2,Massachusetts Ave Station,Light Rail,845,65,100,3.0,15.7,yes
+4801110700,7859 LESTER AVE,Residential,000,6850,1,,0,0,2,Lemon Grove Depot,Light Rail,367,65,100,3.0,15.7,yes
+4801110900,7883 LESTER AVE,Government,000,6818,0,,0,0,2,Lemon Grove Depot,Light Rail,469,65,100,3.0,15.7,no (public or institutional)
+4800420600,7645 LEMON AVE,Commercial,210,6848,1,,303621,193213,2,Lemon Grove Depot,Light Rail,740,65,100,3.0,15.7,yes
+4800411700,7648 LEMON AVE,Industrial,410,6858,1,,153110,360901,2,Lemon Grove Depot,Light Rail,753,65,100,3.0,15.7,yes
+4800411800,7636 LEMON AVE,Commercial,390,6849,1,,408000,428400,2,Lemon Grove Depot,Light Rail,801,65,100,3.0,15.7,yes
+4800411200,,Industrial,430,6822,1,,411324,562864,2,Lemon Grove Depot,Light Rail,510,65,100,3.0,15.7,yes
+5761940200,1874 MASSACHUSETTS AVE,Residential,111,6784,1,,292024,335781,2,Massachusetts Ave Station,Light Rail,752,65,100,3.0,15.6,yes
+5763330200,1580 SAN ALTOS PL,Residential,111,6774,1,,457731,91545,2,Massachusetts Ave Station,Light Rail,1268,65,100,3.0,15.6,yes
+5763431300,1840 ENSENADA ST,Residential,110,6787,1,,147102,183876,2,Massachusetts Ave Station,Light Rail,1101,65,100,3.0,15.6,yes
+5763440700,1807 ENSENADA ST,Residential,111,6804,1,,390429,147246,2,Massachusetts Ave Station,Light Rail,782,65,100,3.0,15.6,yes
+5766110500,1614 WATWOOD RD,Residential,111,6804,1,,380946,167325,2,Massachusetts Ave Station,Light Rail,597,65,100,3.0,15.6,yes
+4800420400,7631 LEMON AVE,Commercial,210,6780,1,,303621,182172,2,Lemon Grove Depot,Light Rail,838,65,100,3.0,15.6,yes
+4800411100,3536 OLIVE ST,Industrial,430,6815,1,,411324,0,2,Lemon Grove Depot,Light Rail,464,65,100,3.0,15.6,yes
+5761941600,1835 LA CORTA ST,Residential,111,6754,1,,33845,54366,2,Massachusetts Ave Station,Light Rail,873,65,100,3.0,15.5,yes
+5761941700,1841 LA CORTA ST,Residential,111,6761,1,,261025,304531,2,Massachusetts Ave Station,Light Rail,851,65,100,3.0,15.5,yes
+5762820400,1741 LA CORTA ST,Residential,111,6749,1,,350448,187738,2,Massachusetts Ave Station,Light Rail,1087,65,100,3.0,15.5,yes
+5761021600,7322 SAN PASQUAL ST,Residential,110,6762,1,,20468,102427,2,Massachusetts Ave Station,Light Rail,1038,65,100,3.0,15.5,yes
+5763440800,1815 ENSENADA ST,Residential,130,6735,2,,329075,178480,2,Massachusetts Ave Station,Light Rail,828,65,100,3.0,15.5,yes
+5766110700,1626 WATWOOD RD,Residential,110,6738,1,,65867,127089,2,Massachusetts Ave Station,Light Rail,583,65,100,3.0,15.5,yes
+5766111200,1650 WATWOOD RD,Residential,111,6754,1,,151405,197488,2,Massachusetts Ave Station,Light Rail,780,65,100,3.0,15.5,yes
+5766240400,1541 LARWOOD RD,Residential,111,6770,1,,101004,246075,2,Massachusetts Ave Station,Light Rail,1187,65,100,3.0,15.5,yes
+4801111000,7891 LESTER AVE,Residential,000,6752,1,,0,0,2,Lemon Grove Depot,Light Rail,519,65,100,3.0,15.5,yes
+4801111100,7917 LESTER AVE,Government,000,6745,0,,0,0,2,Lemon Grove Depot,Light Rail,590,65,100,3.0,15.5,no (public or institutional)
+4801112600,7846 BROADWAY,Commercial,210,6771,1,,127819,300052,2,Lemon Grove Depot,Light Rail,318,65,100,3.0,15.5,yes
+4801112700,7836 BROADWAY,Commercial,350,6752,1,,195878,404367,2,Lemon Grove Depot,Light Rail,269,65,100,3.0,15.5,yes
+4754400400,3722 GROVE ST,Residential,110,6754,1,,158420,30485,2,Lemon Grove Depot,Light Rail,1281,65,100,3.0,15.5,yes
+4800412700,7637 NORTH AVE,Commercial,210,6771,1,,336600,612000,2,Lemon Grove Depot,Light Rail,843,65,100,3.0,15.5,yes
+5762820300,1801 LA CORTA ST,Residential,110,6706,1,,100790,106835,2,Massachusetts Ave Station,Light Rail,1046,65,100,3.0,15.4,yes
+5762820800,1711 LA CORTA ST,Residential,110,6706,1,,93796,140703,2,Massachusetts Ave Station,Light Rail,1269,65,100,3.0,15.4,yes
+5763430200,1803 ELDORA ST,Residential,110,6702,1,,153450,184140,2,Massachusetts Ave Station,Light Rail,920,65,100,3.0,15.4,yes
+5763431200,1814 ENSENADA ST,Residential,120,6725,2,,105611,149018,2,Massachusetts Ave Station,Light Rail,842,65,100,3.0,15.4,yes
+5764310500,1662 LARWOOD RD,Residential,110,6726,1,,120539,256152,2,Massachusetts Ave Station,Light Rail,1175,65,100,3.0,15.4,yes
+4801020800,3277 OLIVE ST,Residential,140,6713,5,,524978,734429,2,Lemon Grove Depot,Light Rail,740,65,100,3.0,15.4,yes
+4800431500,,Commercial,200,6708,0,,292713,0,2,Lemon Grove Depot,Light Rail,255,65,100,3.0,15.4,yes
+4754020500,3631 OLIVE ST,Commercial,210,6711,1,,449209,184013,2,Lemon Grove Depot,Light Rail,694,65,100,3.0,15.4,yes
+5761930200,1843 EL PRADO AVE,Residential,111,6644,1,,348173,234434,2,Massachusetts Ave Station,Light Rail,442,65,100,3.0,15.3,yes
+5761950400,1818 LA CORTA ST,Residential,111,6661,1,,292887,522113,2,Massachusetts Ave Station,Light Rail,1079,65,100,3.0,15.3,yes
+5762820100,1817 LA CORTA ST,Residential,110,6664,1,,175175,404400,2,Massachusetts Ave Station,Light Rail,971,65,100,3.0,15.3,yes
+5762820500,1735 LA CORTA ST,Residential,111,6651,1,,168183,229342,2,Massachusetts Ave Station,Light Rail,1130,65,100,3.0,15.3,yes
+5761720200,1911 PRIMERA ST,Residential,111,6666,1,,497918,205661,2,Massachusetts Ave Station,Light Rail,1086,65,100,3.0,15.3,yes
+5761620200,1845 PRIMERA ST,Residential,111,6650,1,,127802,194753,2,Massachusetts Ave Station,Light Rail,1122,65,100,3.0,15.3,yes
+5763411000,1786 ELDORA ST,Residential,111,6651,1,,348104,442598,2,Massachusetts Ave Station,Light Rail,792,65,100,3.0,15.3,yes
+5766210300,1531 WATWOOD RD,Residential,111,6684,1,,427949,281262,2,Massachusetts Ave Station,Light Rail,1021,65,100,3.0,15.3,yes
+5764410200,1674 LARWOOD RD,Residential,110,6676,1,,169556,332503,2,Massachusetts Ave Station,Light Rail,1293,65,100,3.0,15.3,yes
+5762822200,1747 COSTADA CT,Residential,111,6620,1,,190903,269900,2,Massachusetts Ave Station,Light Rail,924,65,100,3.0,15.2,yes
+5762840500,1749 EL PRADO AVE,Residential,111,6642,1,,408507,160091,2,Massachusetts Ave Station,Light Rail,749,65,100,3.0,15.2,yes
+5761810500,1926 LA CORTA ST,Residential,110,6618,1,,98981,162697,2,Massachusetts Ave Station,Light Rail,982,65,100,3.0,15.2,yes
+5761820400,1925 LA CORTA ST,Residential,110,6610,1,,252056,462345,2,Massachusetts Ave Station,Light Rail,818,65,100,3.0,15.2,yes
+5763411900,1859 LEMON GROVE AVE,Residential,111,6619,1,,95330,95330,2,Massachusetts Ave Station,Light Rail,970,65,100,3.0,15.2,yes
+4801050300,3315 BUENA VISTA AVE,Commercial,210,6642,1,,698700,428400,2,Lemon Grove Depot,Light Rail,1085,65,100,3.0,15.2,yes
+4801112800,7826 BROADWAY,Commercial,210,6635,1,,321300,545700,2,Lemon Grove Depot,Light Rail,222,65,100,3.0,15.2,yes
+4800821000,7583 PACIFIC AVE,Residential,110,6636,1,,23764,38616,2,Lemon Grove Depot,Light Rail,1309,65,100,3.0,15.2,yes
+5762920600,1702 EL PRADO AVE,Residential,111,6567,1,,204353,208029,2,Massachusetts Ave Station,Light Rail,1141,65,100,3.0,15.1,yes
+5761941500,1829 LA CORTA ST,Residential,110,6591,1,,120539,256152,2,Massachusetts Ave Station,Light Rail,904,65,100,3.0,15.1,yes
+5763210500,1660 SAN ALTOS PL,Residential,110,6577,1,,133121,326575,2,Massachusetts Ave Station,Light Rail,538,65,100,3.0,15.1,yes
+5763210600,1654 SAN ALTOS PL,Residential,111,6583,1,,293188,370034,2,Massachusetts Ave Station,Light Rail,594,65,100,3.0,15.1,yes
+5761021200,7312 SAN PASQUAL ST,Residential,110,6586,1,,17403,24943,2,Massachusetts Ave Station,Light Rail,1083,65,100,3.0,15.1,yes
+5766210500,1543 WATWOOD RD,Residential,110,6558,1,,107575,53896,2,Massachusetts Ave Station,Light Rail,921,65,100,3.0,15.1,yes
+4754710900,7967 LEMON GROVE WAY,Industrial,460,6596,0,,168877,0,2,Lemon Grove Depot,Light Rail,1054,65,100,3.0,15.1,yes
+5761820500,1933 LA CORTA ST,Residential,111,6545,1,,454932,170599,2,Massachusetts Ave Station,Light Rail,828,65,100,3.0,15.0,yes
+5761620100,1837 PRIMERA ST,Residential,110,6521,1,,22586,48280,2,Massachusetts Ave Station,Light Rail,1148,65,100,3.0,15.0,yes
+5763210800,1642 SAN ALTOS PL,Residential,120,6533,2,,284922,328219,2,Massachusetts Ave Station,Light Rail,711,65,100,3.0,15.0,yes
+5763310200,1612 SAN ALTOS PL,Residential,111,6555,1,,150275,190785,2,Massachusetts Ave Station,Light Rail,1002,65,100,3.0,15.0,yes
+5766110400,1608 WATWOOD RD,Residential,110,6514,1,,24706,47799,2,Massachusetts Ave Station,Light Rail,608,65,100,3.0,15.0,yes
+4800421100,7687 LEMON AVE,Residential,111,6544,1,,390000,910000,2,Lemon Grove Depot,Light Rail,489,65,100,3.0,15.0,yes
+4801010800,3343 OLIVE ST,Commercial,210,6521,0,,32488,17403,2,Lemon Grove Depot,Light Rail,474,65,100,3.0,15.0,yes
+4754720400,7825 NORTH AVE,Industrial,460,6545,1,,245000,165000,2,Lemon Grove Depot,Light Rail,408,65,100,3.0,15.0,yes
+5763720400,1538 WATWOOD RD,Residential,110,6500,1,,95273,157838,2,Massachusetts Ave Station,Light Rail,866,65,100,3.0,14.9,yes
+5762810600,1722 LA CORTA ST,Residential,111,6497,1,,264819,418139,2,Massachusetts Ave Station,Light Rail,1318,65,100,3.0,14.9,yes
+5761611600,1884 PRIMERA ST,Residential,110,6492,1,,238285,321688,2,Massachusetts Ave Station,Light Rail,1225,65,100,3.0,14.9,yes
+5761620600,1877 PRIMERA ST,Residential,110,6484,1,,313421,420059,2,Massachusetts Ave Station,Light Rail,1083,65,100,3.0,14.9,yes
+5763210900,1636 SAN ALTOS PL,Residential,110,6495,1,,153231,175129,2,Massachusetts Ave Station,Light Rail,768,65,100,3.0,14.9,yes
+4800821100,3296 BUENA VISTA AVE,Residential,130,6470,2,,24943,49921,2,Lemon Grove Depot,Light Rail,1257,65,100,3.0,14.9,yes
+4800420500,7637 LEMON AVE,Commercial,210,6499,1,,401584,167325,2,Lemon Grove Depot,Light Rail,790,65,100,3.0,14.9,yes
+5762940200,1659 EL PRADO AVE,Residential,110,6467,1,,22114,44032,2,Massachusetts Ave Station,Light Rail,1293,65,100,3.0,14.8,yes
+5762840200,1819 EL PRADO AVE,Residential,111,6426,1,,323000,458000,2,Massachusetts Ave Station,Light Rail,590,65,100,3.0,14.8,yes
+5762840900,1717 EL PRADO AVE,Residential,111,6443,1,,163344,209083,2,Massachusetts Ave Station,Light Rail,974,65,100,3.0,14.8,yes
+5761820600,1941 LA CORTA ST,Residential,111,6462,1,,170749,216721,2,Massachusetts Ave Station,Light Rail,843,65,100,3.0,14.8,yes
+5761820800,1957 LA CORTA ST,Residential,110,6429,1,,67603,101415,2,Massachusetts Ave Station,Light Rail,881,65,100,3.0,14.8,yes
+5762810200,1802 LA CORTA ST,Residential,110,6439,1,,241463,511992,2,Massachusetts Ave Station,Light Rail,1148,65,100,3.0,14.8,yes
+5763211000,1630 SAN ALTOS PL,Residential,111,6466,1,,187551,268825,2,Massachusetts Ave Station,Light Rail,827,65,100,3.0,14.8,yes
+5763310100,1618 SAN ALTOS PL,Residential,111,6468,1,,144675,180617,2,Massachusetts Ave Station,Light Rail,944,65,100,3.0,14.8,yes
+5762131600,2017 EL PRADO AVE,Residential,111,6450,1,,165246,177064,2,Massachusetts Ave Station,Light Rail,840,65,100,3.0,14.8,yes
+5766110600,1620 WATWOOD RD,Residential,110,6457,1,,245676,300475,2,Massachusetts Ave Station,Light Rail,586,65,100,3.0,14.8,yes
+5762830500,1803 COSTADA CT,Residential,111,6397,1,,204960,273285,2,Massachusetts Ave Station,Light Rail,829,65,100,3.0,14.7,yes
+5762810500,1730 LA CORTA ST,Residential,111,6401,1,,358412,190014,2,Massachusetts Ave Station,Light Rail,1271,65,100,3.0,14.7,yes
+5762820900,1703 LA CORTA ST,Residential,110,6397,1,,93179,118430,2,Massachusetts Ave Station,Light Rail,1306,65,100,3.0,14.7,yes
+5761611300,1950 MASSACHUSETTS AVE,Residential,111,6418,1,,161811,242719,2,Massachusetts Ave Station,Light Rail,1253,65,100,3.0,14.7,yes
+5763210700,1648 SAN ALTOS PL,Residential,110,6403,1,,78774,163756,2,Massachusetts Ave Station,Light Rail,653,65,100,3.0,14.7,yes
+5762130100,2005 EL PRADO AVE,Residential,110,6423,1,,85685,108069,2,Massachusetts Ave Station,Light Rail,774,65,100,3.0,14.7,yes
+5763430500,1825 ELDORA ST,Residential,111,6404,1,,91937,115450,2,Massachusetts Ave Station,Light Rail,1192,65,100,3.0,14.7,yes
+5763410800,1816 NOBLE ST,Residential,120,6384,2,,135601,241082,2,Massachusetts Ave Station,Light Rail,908,65,100,3.0,14.7,yes
+5762130200,1904 MAIN ST,Residential,120,6415,2,,292695,550546,2,Massachusetts Ave Station,Light Rail,751,65,100,3.0,14.7,yes
+5762131700,1924 MAIN ST,Residential,111,6383,1,,203100,289097,2,Massachusetts Ave Station,Light Rail,815,65,100,3.0,14.7,yes
+5762822100,1735 COSTADA CT,Residential,110,6358,1,,237048,589152,2,Massachusetts Ave Station,Light Rail,980,65,100,3.0,14.6,yes
+5761810300,1908 LA CORTA ST,Residential,110,6340,1,,133399,168601,2,Massachusetts Ave Station,Light Rail,973,65,100,3.0,14.6,yes
+5761820700,1947 LA CORTA ST,Residential,111,6379,1,,429472,145014,2,Massachusetts Ave Station,Light Rail,861,65,100,3.0,14.6,yes
+5763420200,1840 ELDORA ST,Residential,110,6348,1,,107574,130634,2,Massachusetts Ave Station,Light Rail,1236,65,100,3.0,14.6,yes
+5763410900,1804 ELDORA ST,Residential,111,6345,1,,432972,276020,2,Massachusetts Ave Station,Light Rail,856,65,100,3.0,14.6,yes
+4801121700,7955 BROADWAY,Commercial,210,6340,1,,386427,496834,2,Lemon Grove Depot,Light Rail,986,65,100,3.0,14.6,yes
+4754722900,3562 GROVE ST,Commercial,210,6358,1,,287060,358824,2,Lemon Grove Depot,Light Rail,977,65,100,3.0,14.6,yes
+5762830100,1827 COSTADA CT,Residential,111,6318,1,,569757,236042,2,Massachusetts Ave Station,Light Rail,743,65,100,3.0,14.5,yes
+5762840300,1811 EL PRADO AVE,Residential,111,6299,1,,263005,376741,2,Massachusetts Ave Station,Light Rail,643,65,100,3.0,14.5,yes
+5762810300,1746 LA CORTA ST,Residential,110,6320,1,,62133,103573,2,Massachusetts Ave Station,Light Rail,1187,65,100,3.0,14.5,yes
+5761720400,1927 PRIMERA ST,Residential,111,6295,1,,341334,438964,2,Massachusetts Ave Station,Light Rail,1120,65,100,3.0,14.5,yes
+5763211100,1624 SAN ALTOS PL,Residential,111,6299,1,,517514,278066,2,Massachusetts Ave Station,Light Rail,886,65,100,3.0,14.5,yes
+5761820900,1965 LA CORTA ST,Residential,110,6261,1,,184645,240779,2,Massachusetts Ave Station,Light Rail,902,65,100,3.0,14.4,yes
+5761941400,1823 LA CORTA ST,Residential,111,6278,1,,415870,149385,2,Massachusetts Ave Station,Light Rail,938,65,100,3.0,14.4,yes
+5761611400,1938 MASSACHUSETTS AVE,Residential,109,6279,2,,608634,575280,2,Massachusetts Ave Station,Light Rail,1187,65,100,3.0,14.4,yes
+5763410700,1830 NOBLE ST,Residential,110,6259,1,,95929,94338,2,Massachusetts Ave Station,Light Rail,958,65,100,3.0,14.4,yes
+5761930300,1835 EL PRADO AVE,Residential,111,6245,1,,67550,139131,2,Massachusetts Ave Station,Light Rail,487,65,100,3.0,14.3,yes
+5762840600,1741 EL PRADO AVE,Residential,111,6249,1,,531645,124859,2,Massachusetts Ave Station,Light Rail,806,65,100,3.0,14.3,yes
+5762841000,1709 EL PRADO AVE,Residential,110,6238,1,,60041,62114,2,Massachusetts Ave Station,Light Rail,1032,65,100,3.0,14.3,yes
+5761710900,1957 MASSACHUSETTS AVE,Residential,111,6222,1,,426499,199032,2,Massachusetts Ave Station,Light Rail,1253,65,100,3.0,14.3,yes
+5761612000,1852 PRIMERA ST,Residential,110,6226,1,,126380,386752,2,Massachusetts Ave Station,Light Rail,1267,65,100,3.0,14.3,yes
+5766240300,1535 LARWOOD RD,Residential,110,6233,1,,162320,135260,2,Massachusetts Ave Station,Light Rail,1231,65,100,3.0,14.3,yes
+5761810800,1950 LA CORTA ST,Residential,111,6177,1,,54870,103511,2,Massachusetts Ave Station,Light Rail,1025,65,100,3.0,14.2,yes
+5761940400,1858 MASSACHUSETTS AVE,Residential,111,6197,1,,175990,180275,2,Massachusetts Ave Station,Light Rail,611,65,100,3.0,14.2,yes
+4800420900,7671 LEMON AVE,Residential,111,6193,1,,307783,118377,2,Lemon Grove Depot,Light Rail,589,65,100,3.0,14.2,yes
+5762830600,1815 COSTADA CT,Residential,111,6146,1,,154721,197456,2,Massachusetts Ave Station,Light Rail,785,65,100,3.0,14.1,yes
+5762840700,1733 EL PRADO AVE,Residential,110,6160,1,,76781,154477,2,Massachusetts Ave Station,Light Rail,862,65,100,3.0,14.1,yes
+5762840800,1725 EL PRADO AVE,Residential,111,6123,1,,584513,277049,2,Massachusetts Ave Station,Light Rail,918,65,100,3.0,14.1,yes
+5761710800,1965 MASSACHUSETTS AVE,Residential,110,6144,1,,62133,101617,2,Massachusetts Ave Station,Light Rail,1320,65,100,3.0,14.1,yes
+5761612200,1836 PRIMERA ST,Residential,110,6123,1,,168708,341943,2,Massachusetts Ave Station,Light Rail,1301,65,100,3.0,14.1,yes
+5763411600,1795 LEMON GROVE AVE,Residential,110,6150,1,,293469,376531,2,Massachusetts Ave Station,Light Rail,743,65,100,3.0,14.1,yes
+5761820300,1917 LA CORTA ST,Residential,111,6110,1,,164181,236423,2,Massachusetts Ave Station,Light Rail,812,65,100,3.0,14.0,yes
+5761950300,1826 LA CORTA ST,Residential,110,6117,1,,126886,78173,2,Massachusetts Ave Station,Light Rail,1047,65,100,3.0,14.0,yes
+5762521100,1821 PRIMERA ST,Residential,110,6105,1,,22114,49694,2,Massachusetts Ave Station,Light Rail,1204,65,100,3.0,14.0,yes
+4754720600,7841 NORTH AVE,Residential,110,6091,1,,591600,137700,2,Lemon Grove Depot,Light Rail,471,65,100,3.0,14.0,yes
+4754720700,7845 NORTH AVE,Industrial,430,6113,0,,232007,15662,2,Lemon Grove Depot,Light Rail,512,65,100,3.0,14.0,yes
+5761810900,1975 CALLE ENTRE,Residential,110,6052,1,,22114,43562,2,Massachusetts Ave Station,Light Rail,1111,65,100,3.0,13.9,yes
+5761950100,1842 LA CORTA ST,Residential,111,6070,1,,335656,176360,2,Massachusetts Ave Station,Light Rail,994,65,100,3.0,13.9,yes
+5762810100,1810 LA CORTA ST,Residential,110,6058,1,,257406,267185,2,Massachusetts Ave Station,Light Rail,1114,65,100,3.0,13.9,yes
+5761611800,1868 PRIMERA ST,Residential,110,6063,1,,22115,67375,2,Massachusetts Ave Station,Light Rail,1243,65,100,3.0,13.9,yes
+5762521000,1813 PRIMERA ST,Residential,110,6073,1,,76056,76056,2,Massachusetts Ave Station,Light Rail,1233,65,100,3.0,13.9,yes
+5761711600,1982 CALLE ENTRE,Residential,111,5996,1,,256635,205038,2,Massachusetts Ave Station,Light Rail,1196,65,100,3.0,13.8,yes
+5762840400,1805 EL PRADO AVE,Residential,110,6004,1,,108192,129001,2,Massachusetts Ave Station,Light Rail,696,65,100,3.0,13.8,yes
+5762810400,1738 LA CORTA ST,Residential,111,6033,1,,83556,225682,2,Massachusetts Ave Station,Light Rail,1229,65,100,3.0,13.8,yes
+5761711000,1922 PRIMERA ST,Residential,110,6030,1,,22114,56413,2,Massachusetts Ave Station,Light Rail,1260,65,100,3.0,13.8,yes
+5761720300,1919 PRIMERA ST,Residential,110,6006,1,,122946,257093,2,Massachusetts Ave Station,Light Rail,1104,65,100,3.0,13.8,yes
+5762520900,1805 PRIMERA ST,Residential,110,5994,1,,80064,176661,2,Massachusetts Ave Station,Light Rail,1264,65,100,3.0,13.8,yes
+5762131800,2033 EL PRADO AVE,Residential,110,6003,1,,130625,195938,2,Massachusetts Ave Station,Light Rail,910,65,100,3.0,13.8,yes
+5766240200,1529 LARWOOD RD,Residential,111,6024,1,,209624,273352,2,Massachusetts Ave Station,Light Rail,1274,65,100,3.0,13.8,yes
+5763411400,1759 LEMON GROVE AVE,Residential,111,6019,1,,105469,145229,2,Massachusetts Ave Station,Light Rail,597,65,100,3.0,13.8,yes
+4801111200,,Government,000,6027,0,,0,0,2,Lemon Grove Depot,Light Rail,641,65,100,3.0,13.8,no (public or institutional)
+4754020600,3619 OLIVE ST,Residential,110,5994,1,,284107,71024,2,Lemon Grove Depot,Light Rail,661,65,100,3.0,13.8,yes
+5761711500,1990 CALLE ENTRE,Residential,111,5954,1,,441631,227990,2,Massachusetts Ave Station,Light Rail,1252,65,100,3.0,13.7,yes
+5761810600,1934 LA CORTA ST,Residential,111,5964,1,,467731,297268,2,Massachusetts Ave Station,Light Rail,994,65,100,3.0,13.7,yes
+5761810700,1942 LA CORTA ST,Residential,110,5962,1,,22586,43326,2,Massachusetts Ave Station,Light Rail,1008,65,100,3.0,13.7,yes
+5761820100,1901 LA CORTA ST,Residential,111,5972,1,,397054,201174,2,Massachusetts Ave Station,Light Rail,851,65,100,3.0,13.7,yes
+5761940300,1866 MASSACHUSETTS AVE,Residential,111,5953,1,,465276,269724,2,Massachusetts Ave Station,Light Rail,683,65,100,3.0,13.7,yes
+5763430400,1815 ELDORA ST,Residential,111,5965,1,,79197,106559,2,Massachusetts Ave Station,Light Rail,1103,65,100,3.0,13.7,yes
+4754722600,7834 LESTER AVE,Industrial,430,5974,1,,237012,288258,2,Lemon Grove Depot,Light Rail,277,65,100,3.0,13.7,yes
+4754723100,7867 NORTH AVE,Industrial,430,5957,1,,386427,287060,2,Lemon Grove Depot,Light Rail,555,65,100,3.0,13.7,yes
+5761950200,1834 LA CORTA ST,Residential,110,5944,1,,69788,162430,2,Massachusetts Ave Station,Light Rail,1019,65,100,3.0,13.6,yes
+5761711100,1930 PRIMERA ST,Residential,111,5915,1,,22114,62619,2,Massachusetts Ave Station,Light Rail,1280,65,100,3.0,13.6,yes
+5762520800,1763 PRIMERA ST,Residential,110,5904,1,,21645,43796,2,Massachusetts Ave Station,Light Rail,1296,65,100,3.0,13.6,yes
+5762521200,1829 PRIMERA ST,Residential,110,5932,1,,95330,104000,2,Massachusetts Ave Station,Light Rail,1178,65,100,3.0,13.6,yes
+5763411500,1775 LEMON GROVE AVE,Residential,110,5911,1,,21481,50328,2,Massachusetts Ave Station,Light Rail,669,65,100,3.0,13.6,yes
+5761821200,1966 CALLE ENTRE,Residential,111,5899,1,,379272,200791,2,Massachusetts Ave Station,Light Rail,1089,65,100,3.0,13.5,yes
+5761821300,1974 CALLE ENTRE,Residential,110,5880,1,,91112,169690,2,Massachusetts Ave Station,Light Rail,1143,65,100,3.0,13.5,yes
+5761810200,1925 MASSACHUSETTS AVE,Residential,109,5877,2,,372690,454411,2,Massachusetts Ave Station,Light Rail,1030,65,100,3.0,13.5,yes
+5761711200,1938 PRIMERA ST,Residential,111,5880,1,,407162,167325,2,Massachusetts Ave Station,Light Rail,1298,65,100,3.0,13.5,yes
+5761611900,1860 PRIMERA ST,Residential,110,5878,1,,193691,271174,2,Massachusetts Ave Station,Light Rail,1254,65,100,3.0,13.5,yes
+5763411700,1819 LEMON GROVE AVE,Residential,110,5901,1,,67761,79626,2,Massachusetts Ave Station,Light Rail,819,65,100,3.0,13.5,yes
+5763411800,1837 LEMON GROVE AVE,Residential,111,5818,1,,245951,241488,2,Massachusetts Ave Station,Light Rail,895,65,100,3.0,13.4,yes
+5761940100,1847 LA CORTA ST,Residential,110,5773,1,,105062,221623,2,Massachusetts Ave Station,Light Rail,827,65,100,3.0,13.3,yes
+5761611700,1876 PRIMERA ST,Residential,110,5806,1,,160138,238642,2,Massachusetts Ave Station,Light Rail,1236,65,100,3.0,13.3,yes
+5761612100,1844 PRIMERA ST,Residential,110,5798,1,,100672,111897,2,Massachusetts Ave Station,Light Rail,1283,65,100,3.0,13.3,yes
+5763430100,1795 ELDORA ST,Residential,120,5789,2,,586500,204000,2,Massachusetts Ave Station,Light Rail,818,65,100,3.0,13.3,yes
+4800821200,3292 BUENA VISTA AVE,Residential,130,5797,2,,105466,228942,2,Lemon Grove Depot,Light Rail,1315,65,100,3.0,13.3,yes
+4801120500,7885 BROADWAY,Commercial,210,5805,0,,151896,87932,2,Lemon Grove Depot,Light Rail,575,65,100,3.0,13.3,yes
+4753820200,7664 NORTH AVE,Residential,110,5805,1,,24943,7500,2,Lemon Grove Depot,Light Rail,793,65,100,3.0,13.3,yes
+5763821600,,Residential,190,5738,0,,1379,0,2,Massachusetts Ave Station,Light Rail,1261,65,100,3.0,13.2,yes
+5762131900,1932 MAIN ST,Residential,120,5725,2,,175047,225061,2,Massachusetts Ave Station,Light Rail,890,65,100,3.0,13.1,yes
+5763440100,1715 ELDORA ST,Residential,111,5647,1,,109332,149864,2,Massachusetts Ave Station,Light Rail,414,65,100,3.0,13.0,yes
+5762822000,1723 COSTADA CT,Residential,111,5614,1,,217523,246526,2,Massachusetts Ave Station,Light Rail,1036,65,100,3.0,12.9,yes
+5763521100,7308 CANTON DR,Residential,120,5600,2,,122946,174742,2,Massachusetts Ave Station,Light Rail,538,65,100,3.0,12.9,yes
+4800421700,7662 BROADWAY,Commercial,210,5616,0,,206075,257628,2,Lemon Grove Depot,Light Rail,641,65,100,3.0,12.9,yes
+5762221500,1918 NOBLE ST,Residential,112,5582,2,,102487,252383,2,Massachusetts Ave Station,Light Rail,1308,65,100,3.0,12.8,yes
+4754722100,7902 LESTER AVE,Residential,130,5587,4,,127912,174282,2,Lemon Grove Depot,Light Rail,627,65,100,3.0,12.8,yes
+4754720100,7815 LEMON GROVE AVE,Industrial,400,5580,0,,275000,0,2,Lemon Grove Depot,Light Rail,387,65,100,3.0,12.8,yes
+4800421800,7652 BROADWAY,Commercial,210,5549,1,,459000,153000,2,Lemon Grove Depot,Light Rail,692,65,100,3.0,12.7,yes
+4754720200,7815 NORTH AVE,Industrial,460,5507,1,,280000,235000,2,Lemon Grove Depot,Light Rail,334,65,100,3.0,12.6,yes
+5761810400,1916 LA CORTA ST,Residential,110,5402,1,,91971,126242,2,Massachusetts Ave Station,Light Rail,975,65,100,3.0,12.4,yes
+5762221600,1904 NOBLE ST,Residential,120,5404,2,,261027,362539,2,Massachusetts Ave Station,Light Rail,1258,65,100,3.0,12.4,yes
+5763410200,1896 NOBLE ST,Residential,111,5381,1,,260100,255320,2,Massachusetts Ave Station,Light Rail,1207,65,100,3.0,12.4,yes
+4800421600,,Commercial,200,5404,0,,141080,0,2,Lemon Grove Depot,Light Rail,592,65,100,3.0,12.4,yes
+4754022800,3643 OLIVE ST,Industrial,410,5410,1,,334654,557756,2,Lemon Grove Depot,Light Rail,738,65,100,3.0,12.4,yes
+5761620700,1918 MASSACHUSETTS AVE,Residential,110,5337,1,,78074,118097,2,Massachusetts Ave Station,Light Rail,1076,65,100,3.0,12.3,yes
+4800422000,7626 BROADWAY,Commercial,210,5357,1,,188401,236134,2,Lemon Grove Depot,Light Rail,841,65,100,3.0,12.3,yes
+5763410300,1882 NOBLE ST,Residential,110,5257,1,,91576,132033,2,Massachusetts Ave Station,Light Rail,1157,65,100,3.0,12.1,yes
+5763410500,1852 NOBLE ST,Residential,110,5264,1,,17877,35553,2,Massachusetts Ave Station,Light Rail,1058,65,100,3.0,12.1,yes
+5761620800,1910 MASSACHUSETTS AVE,Residential,111,5205,1,,504900,214200,2,Massachusetts Ave Station,Light Rail,1024,65,100,3.0,11.9,yes
+5763410400,1868 NOBLE ST,Residential,111,5184,1,,144559,240935,2,Massachusetts Ave Station,Light Rail,1108,65,100,3.0,11.9,yes
+5763410600,1846 NOBLE ST,Residential,110,5168,1,,47979,92125,2,Massachusetts Ave Station,Light Rail,1011,65,100,3.0,11.9,yes
+4801120200,3307 LEMON GROVE AVE,Commercial,350,5180,1,,238642,301445,2,Lemon Grove Depot,Light Rail,422,65,100,3.0,11.9,yes
+4754400600,,Residential,100,5141,0,,133002,0,2,Lemon Grove Depot,Light Rail,1262,65,100,3.0,11.8,yes
+4800422100,7612 BROADWAY,Commercial,210,5114,1,,56986,128101,2,Lemon Grove Depot,Light Rail,890,65,100,3.0,11.7,yes
+4754400500,7980 LEMON GROVE WAY,Commercial,280,5091,1,,153686,115260,2,Lemon Grove Depot,Light Rail,1219,65,100,3.0,11.7,yes
+4801040500,,Residential,100,5051,0,,135000,0,2,Lemon Grove Depot,Light Rail,1046,65,100,3.0,11.6,yes
+5762221800,1939 LEMON GROVE AVE,Residential,111,5010,1,,167108,290155,2,Massachusetts Ave Station,Light Rail,1293,65,100,3.0,11.5,yes
+4754711700,3630 GROVE ST,Residential,111,4952,1,,208080,78030,2,Lemon Grove Depot,Light Rail,1038,65,100,3.0,11.4,yes
+5763521200,7304 CANTON DR,Residential,111,4928,1,,192100,245895,2,Massachusetts Ave Station,Light Rail,481,65,100,3.0,11.3,yes
+4800411300,7680 LEMON AVE,Residential,110,4879,1,,236756,100619,2,Lemon Grove Depot,Light Rail,557,65,100,3.0,11.2,yes
+5763412000,1869 LEMON GROVE AVE,Residential,110,4855,1,,125600,190916,2,Massachusetts Ave Station,Light Rail,1043,65,100,3.0,11.1,yes
+4754022400,,Government,000,4828,0,,0,0,2,Lemon Grove Depot,Light Rail,456,65,100,3.0,11.1,no (public or institutional)
+5763412200,1905 LEMON GROVE AVE,Residential,111,4792,1,,441631,88324,2,Massachusetts Ave Station,Light Rail,1143,65,100,3.0,11.0,yes
+5763410100,1915 LEMON GROVE AVE,Residential,111,4802,1,,79658,76752,2,Massachusetts Ave Station,Light Rail,1194,65,100,3.0,11.0,yes
+4801113000,7816 BROADWAY,Commercial,350,3383,1,,92206,43021,2,Lemon Grove Depot,Light Rail,175,85,140,4.0,10.9,yes
+4801030400,,Government,000,4768,0,,0,0,2,Lemon Grove Depot,Light Rail,662,65,100,3.0,10.9,no (public or institutional)
+5763412100,1883 LEMON GROVE AVE,Residential,110,4674,1,,43469,98581,2,Massachusetts Ave Station,Light Rail,1094,65,100,3.0,10.7,yes
+5762221700,1925 LEMON GROVE AVE,Residential,110,4648,1,,17403,29899,2,Massachusetts Ave Station,Light Rail,1245,65,100,3.0,10.7,yes
+5762111200,2018 EL PRADO AVE,Residential,111,4604,1,,333720,383114,2,Massachusetts Ave Station,Light Rail,982,65,100,3.0,10.6,yes
+4801112900,7820 BROADWAY,Commercial,210,3312,1,,337595,243819,2,Lemon Grove Depot,Light Rail,198,85,140,4.0,10.6,yes
+4801113100,7810 BROADWAY,Commercial,210,3221,1,,362238,241491,2,Lemon Grove Depot,Light Rail,153,85,140,4.0,10.4,yes
+4754711800,3632 GROVE ST,Residential,130,4529,4,,208080,312120,2,Lemon Grove Depot,Light Rail,1018,65,100,3.0,10.4,yes
+5763431000,1830 ENSENADA ST,Residential,111,4358,1,,417201,83661,2,Massachusetts Ave Station,Light Rail,1059,65,100,3.0,10.0,yes
+4801112200,7874 BROADWAY,Government,000,3970,0,,0,0,2,Lemon Grove Depot,Light Rail,442,65,100,3.0,9.1,no (public or institutional)
+5763431100,1820 ENSENADA ST,Residential,110,3938,1,,137536,175672,2,Massachusetts Ave Station,Light Rail,1009,65,100,3.0,9.0,yes
+4801112400,7860 BROADWAY,Commercial,210,3868,1,,295947,260432,2,Lemon Grove Depot,Light Rail,392,65,100,3.0,8.9,yes
+4800421300,3460 OLIVE ST,Commercial,200,3779,0,,220814,0,2,Lemon Grove Depot,Light Rail,441,65,100,3.0,8.7,yes
+4754201400,,Industrial,400,3777,0,,12338,0,2,Lemon Grove Depot,Light Rail,924,65,100,3.0,8.7,yes
+4801111600,7904 BROADWAY,Commercial,210,3511,1,,341347,284453,2,Lemon Grove Depot,Light Rail,592,65,100,3.0,8.1,yes
+4801011000,,Commercial,200,3531,0,,37440,0,2,Lemon Grove Depot,Light Rail,432,65,100,3.0,8.1,yes
+4801111800,7892 BROADWAY,Commercial,210,3381,1,,334937,334937,2,Lemon Grove Depot,Light Rail,542,65,100,3.0,7.8,yes
+4801112000,7888 BROADWAY,Commercial,210,3401,1,,348173,294784,2,Lemon Grove Depot,Light Rail,491,65,100,3.0,7.8,yes
+4801111500,7914 BROADWAY,Commercial,210,3388,0,,58648,30365,2,Lemon Grove Depot,Light Rail,618,65,100,3.0,7.8,yes
+4801111700,7896 BROADWAY,Commercial,210,3339,0,,130601,195923,2,Lemon Grove Depot,Light Rail,566,65,100,3.0,7.7,yes
+4801112100,7880 BROADWAY,Commercial,210,3374,1,,128110,140922,2,Lemon Grove Depot,Light Rail,466,65,100,3.0,7.7,yes
+4801112500,7850 BROADWAY,Commercial,210,3374,1,,93772,112529,2,Lemon Grove Depot,Light Rail,367,65,100,3.0,7.7,yes
+4801111900,7890 BROADWAY,Commercial,210,3312,1,,262693,315236,2,Lemon Grove Depot,Light Rail,517,65,100,3.0,7.6,yes
+4801111400,7918 BROADWAY,Commercial,210,3264,1,,238771,268631,2,Lemon Grove Depot,Light Rail,643,65,100,3.0,7.5,yes
+4754720500,7839 NORTH AVE,Industrial,430,3264,1,,13630,28719,2,Lemon Grove Depot,Light Rail,450,65,100,3.0,7.5,yes
+4801112300,7870 BROADWAY,Commercial,210,2897,1,,125000,125000,2,Lemon Grove Depot,Light Rail,421,65,100,3.0,6.7,yes
+4801111300,7920 BROADWAY,Commercial,210,2916,1,,332928,312120,2,Lemon Grove Depot,Light Rail,667,65,100,3.0,6.7,yes
+4800421200,3482 OLIVE ST,Commercial,200,2879,0,,15049,0,2,Lemon Grove Depot,Light Rail,442,65,100,3.0,6.6,yes
+4753821700,,Industrial,400,2742,0,,11835,0,2,Lemon Grove Depot,Light Rail,863,65,100,3.0,6.3,yes
+4800433800,,Residential,100,1975,0,,60369,0,2,Lemon Grove Depot,Light Rail,140,85,140,4.0,6.3,yes
+4754021500,3607 OLIVE ST,Residential,110,2359,1,,9863,19995,2,Lemon Grove Depot,Light Rail,657,65,100,3.0,5.4,yes
+4800434000,7705 NORTH AVE,Commercial,210,2331,1,,122584,245174,2,Lemon Grove Depot,Light Rail,385,65,100,3.0,5.4,yes
+4754721100,7907 NORTH AVE,Commercial,200,2141,0,,96592,0,2,Lemon Grove Depot,Light Rail,760,65,100,3.0,0.0,yes
+4754022500,7764 NORTH AVE,Government,000,1924,0,,30913,0,2,Lemon Grove Depot,Light Rail,452,65,100,3.0,0.0,no (public or institutional)
+4754023000,,Government,000,1782,0,,0,0,2,Lemon Grove Depot,Light Rail,551,65,100,3.0,0.0,no (public or institutional)
+4800434100,7715 NORTH AVE,Commercial,210,1432,1,,73548,153230,2,Lemon Grove Depot,Light Rail,336,65,100,3.0,0.0,yes
+4800433600,7755 NORTH AVE,Commercial,210,2029,1,,156291,437627,2,Lemon Grove Depot,Light Rail,311,65,100,3.0,0.0,yes

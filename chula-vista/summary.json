@@ -1,0 +1,90 @@
+{
+ "slug": "chula-vista",
+ "name": "Chula Vista",
+ "county": "San Diego",
+ "population": 275487,
+ "half_mile": true,
+ "totals": {
+  "lots": 1322,
+  "acres": 1053.3,
+  "sb79_homes": 92746,
+  "existing": 9469
+ },
+ "excluded": {
+  "lots": 114,
+  "acres": 472.0,
+  "sb79_homes": 41203,
+  "existing": 5
+ },
+ "by_station": [
+  {
+   "station": "Palomar Street Station",
+   "lots": 416,
+   "acres": 401.4,
+   "sb79_homes": 34849,
+   "existing": 2535,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "H Street Station",
+   "lots": 514,
+   "acres": 360.9,
+   "sb79_homes": 31207,
+   "existing": 3626,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "E Street Station",
+   "lots": 389,
+   "acres": 283.1,
+   "sb79_homes": 26062,
+   "existing": 3308,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Palm Avenue Station",
+   "lots": 3,
+   "acres": 7.9,
+   "sb79_homes": 628,
+   "existing": 0,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Commercial",
+   "lots": 267,
+   "acres": 484.3,
+   "sb79_homes": 43694,
+   "existing": 3644
+  },
+  {
+   "use": "Residential",
+   "lots": 911,
+   "acres": 323.5,
+   "sb79_homes": 28097,
+   "existing": 5361
+  },
+  {
+   "use": "Industrial",
+   "lots": 139,
+   "acres": 217.0,
+   "sb79_homes": 18491,
+   "existing": 67
+  },
+  {
+   "use": "Unknown",
+   "lots": 5,
+   "acres": 28.5,
+   "sb79_homes": 2464,
+   "existing": 397
+  }
+ ],
+ "tiers": {
+  "T2": 1322
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "slug": "vista",
+ "name": "Vista",
+ "county": "San Diego",
+ "population": 98381,
+ "half_mile": true,
+ "totals": {
+  "lots": 2914,
+  "acres": 1039.4,
+  "sb79_homes": 89496,
+  "existing": 5829
+ },
+ "excluded": {
+  "lots": 132,
+  "acres": 218.9,
+  "sb79_homes": 19358,
+  "existing": 79
+ },
+ "by_station": [
+  {
+   "station": "Civic Center - Vista Station",
+   "lots": 1133,
+   "acres": 420.8,
+   "sb79_homes": 35861,
+   "existing": 1908,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Vista Transit Center",
+   "lots": 1161,
+   "acres": 376.0,
+   "sb79_homes": 31953,
+   "existing": 2622,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Melrose Dr Station",
+   "lots": 572,
+   "acres": 188.6,
+   "sb79_homes": 17365,
+   "existing": 1261,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Buena Creek Station",
+   "lots": 48,
+   "acres": 54.0,
+   "sb79_homes": 4318,
+   "existing": 38,
+   "tier": 2,
+   "line": "Commuter Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 2515,
+   "acres": 732.8,
+   "sb79_homes": 62743,
+   "existing": 5297
+  },
+  {
+   "use": "Commercial",
+   "lots": 320,
+   "acres": 217.1,
+   "sb79_homes": 18853,
+   "existing": 478
+  },
+  {
+   "use": "Industrial",
+   "lots": 76,
+   "acres": 79.2,
+   "sb79_homes": 7077,
+   "existing": 53
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 1,
+   "acres": 8.7,
+   "sb79_homes": 700,
+   "existing": 1
+  },
+  {
+   "use": "Irrigated Farm",
+   "lots": 2,
+   "acres": 1.5,
+   "sb79_homes": 122,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 2914
+ }
+}

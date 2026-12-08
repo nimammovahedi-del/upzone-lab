@@ -1,0 +1,1437 @@
+apn,address,land_use,use_code,lot_sq_ft,homes_today,year_built_unknown,land_value,building_value,tier,station,service,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+5650102900,1000 GUNPOWDER POINT DR,Government,858,7282629,0,,0,0,2,E Street Station,Light Rail,1704,55,80,2.5,13374.9,no (public or institutional)
+5670110500,,Commercial,200,2494511,0,,0,0,2,E Street Station,Light Rail,894,65,100,3.0,5726.6,yes
+5650103000,,Commercial,200,1721295,1,,27179844,11305786,2,E Street Station,Light Rail,941,65,100,3.0,3951.5,yes
+5720105300,515 BROADWAY,Commercial,230,1125486,1,,44762700,25500000,2,H Street Station,Light Rail,1965,55,80,2.5,2067.0,yes
+7600480101,550 MARINA PKWY,Residential,830,1064687,1,,1475000,1475000,2,H Street Station,Light Rail,2217,55,80,2.5,1955.3,yes
+7600480003,,Government,000,1052731,1,,0,0,2,H Street Station,Light Rail,1653,55,80,2.5,1933.4,no (public or institutional)
+7600480002,,Government,000,1048065,0,,0,0,2,H Street Station,Light Rail,1464,55,80,2.5,1924.8,no (public or institutional)
+5713304200,,Industrial,400,745856,0,,20566211,0,2,H Street Station,Light Rail,766,65,100,3.0,1712.3,yes
+7600483100,1000 H ST,Commercial,262,824411,1600,,50649229,716658166,2,H Street Station,Light Rail,2178,55,80,2.5,1514.1,yes
+5672010200,401 OAKLAWN AVE,Residential,160,657366,352,,27866571,23167640,2,H Street Station,Light Rail,559,65,100,3.0,1509.1,yes
+5713303300,,Commercial,200,813542,0,,22881623,0,2,H Street Station,Light Rail,1959,55,80,2.5,1494.1,yes
+7600483200,1000 H ST,Commercial,262,776578,1,,37409846,379409400,2,H Street Station,Light Rail,2016,55,80,2.5,1426.2,yes
+6220310500,652 PALOMAR ST,Commercial,240,594459,1,,10799907,14277207,2,Palomar Street Station,Light Rail,288,65,100,3.0,1364.7,yes
+5713303100,555 MARINA PKWY,Government,000,537365,0,,0,0,2,H Street Station,Light Rail,945,65,100,3.0,1233.6,no (public or institutional)
+7761820463,1100 INDUSTRIAL BLVD,Residential,091,533629,141,,1106215,1280142,2,Palomar Street Station,Light Rail,981,65,100,3.0,1225.0,yes
+5670102700,,Government,858,656783,0,,0,0,2,E Street Station,Light Rail,1779,55,80,2.5,1206.2,no (public or institutional)
+6182803200,1232 BROADWAY,Commercial,370,509882,1,,1762894,9689877,2,Palomar Street Station,Light Rail,1079,65,100,3.0,1170.5,yes
+6182007100,1150 BROADWAY,Commercial,210,481456,1,,8440118,13939194,2,Palomar Street Station,Light Rail,1073,65,100,3.0,1105.3,yes
+7600480001,,Government,000,596956,0,,0,0,2,H Street Station,Light Rail,2315,55,80,2.5,1096.3,no (public or institutional)
+5713303200,,Commercial,200,596421,0,,4045032,0,2,H Street Station,Light Rail,1776,55,80,2.5,1095.4,yes
+7761820410,1100 INDUSTRIAL BLVD,Unknown,069,575525,248,,1468319,9704983,2,Palomar Street Station,Light Rail,2102,55,80,2.5,1057.0,yes
+6182006100,1130 BROADWAY,Commercial,213,559730,1,,8865484,14217975,2,Palomar Street Station,Light Rail,1511,55,80,2.5,1028.0,yes
+7602356700,,Commercial,200,411767,0,,0,0,2,H Street Station,Light Rail,558,65,100,3.0,945.3,yes
+5670102900,830 LAGOON DR,Commercial,210,509213,1,,8139248,47765235,2,E Street Station,Light Rail,1380,55,80,2.5,935.2,yes
+5713302300,,Government,000,394672,0,,0,0,2,H Street Station,Light Rail,805,65,100,3.0,906.0,no (public or institutional)
+5713303500,795 H ST,Industrial,410,393624,1,,6072443,9637794,2,H Street Station,Light Rail,431,65,100,3.0,903.6,yes
+5670902800,677 G ST,Commercial,320,385908,178,,11836669,3512163,2,H Street Station,Light Rail,1243,65,100,3.0,885.9,yes
+6182106100,550 OXFORD ST,Residential,160,454977,202,,1686039,5251845,2,Palomar Street Station,Light Rail,2286,55,80,2.5,835.6,yes
+6182904400,1250 5TH AVE,Residential,160,411754,224,,3911956,7939080,2,Palomar Street Station,Light Rail,2552,55,80,2.5,756.2,yes
+6221021800,2240 MAIN ST,Industrial,430,404509,0,,4157613,6972012,2,Palomar Street Station,Light Rail,2478,55,80,2.5,742.9,yes
+6182006000,690 OXFORD ST,Commercial,280,323214,1,,6583207,7399522,2,Palomar Street Station,Light Rail,721,65,100,3.0,742.0,yes
+5713304700,,Industrial,410,403828,2,,6549963,6666809,2,H Street Station,Light Rail,1376,55,80,2.5,741.6,yes
+5710301800,715 I ST,Government,000,317990,0,,0,0,2,H Street Station,Light Rail,888,65,100,3.0,730.0,no (public or institutional)
+6170800700,1045 BAY BLVD,Industrial,430,374802,1,,840673,4148714,2,Palomar Street Station,Light Rail,2114,55,80,2.5,688.3,yes
+6182002700,,Government,000,298574,0,,0,0,2,Palomar Street Station,Light Rail,747,65,100,3.0,685.4,no (public or institutional)
+7756531246,100 WOODLAWN AVE,Unknown,069,287200,144,,15770313,4951458,2,E Street Station,Light Rail,893,65,100,3.0,659.3,yes
+5670903000,731 G ST,Commercial,320,286630,149,,8539049,922698,2,H Street Station,Light Rail,1039,65,100,3.0,658.0,yes
+6221901600,,Government,000,355570,0,,0,0,2,Palm Avenue Station,Light Rail,2621,55,80,2.5,653.0,no (public or institutional)
+6182000500,681 NAPLES ST,Government,000,348363,0,,0,0,2,Palomar Street Station,Light Rail,1396,55,80,2.5,639.8,no (public or institutional)
+5652300300,670 FLOWER ST,Government,000,277603,0,,0,0,2,E Street Station,Light Rail,775,65,100,3.0,637.3,no (public or institutional)
+5670312700,707 F ST,Government,000,268019,1,,198733,0,2,E Street Station,Light Rail,392,65,100,3.0,615.3,no (public or institutional)
+5670312600,,Government,000,187452,0,,0,0,2,E Street Station,Light Rail,35,85,140,4.0,602.5,no (public or institutional)
+6221112600,2400 MAIN ST,Industrial,430,320648,1,,15154050,21571004,2,Palomar Street Station,Light Rail,2444,55,80,2.5,588.9,yes
+5670322100,,Commercial,320,254853,10,,1766807,177978,2,E Street Station,Light Rail,1299,65,100,3.0,585.1,yes
+6170800800,1101 BAY BLVD,Commercial,210,316002,1,,2164411,7921958,2,Palomar Street Station,Light Rail,1914,55,80,2.5,580.4,yes
+6220810602,,Government,867,252559,1,,3035546,2344279,2,Palomar Street Station,Light Rail,1080,65,100,3.0,579.8,no (public or institutional)
+6182803500,687 PALOMAR ST,Commercial,210,235432,1,,3052765,5061810,2,Palomar Street Station,Light Rail,241,65,100,3.0,540.5,yes
+6182005900,670 OXFORD ST,Government,000,226766,0,,0,0,2,Palomar Street Station,Light Rail,858,65,100,3.0,520.6,no (public or institutional)
+6221902100,2387 FAIVRE ST,Industrial,430,280672,0,,1627393,1132656,2,Palm Avenue Station,Light Rail,2421,55,80,2.5,515.5,yes
+5720106000,561 BROADWAY,Unknown,000,275280,0,,0,0,2,H Street Station,Light Rail,2323,55,80,2.5,505.6,yes
+6220206800,765 PALOMAR ST,Commercial,200,156808,0,,6700000,0,2,Palomar Street Station,Light Rail,97,85,140,4.0,504.0,yes
+6182803400,657 PALOMAR ST,Industrial,430,219480,0,,3013697,5386999,2,Palomar Street Station,Light Rail,657,65,100,3.0,503.9,yes
+6221115400,675 ANITA ST,Industrial,430,272957,1,,3135451,5563703,2,Palomar Street Station,Light Rail,1884,55,80,2.5,501.3,yes
+5713301600,,Government,000,217916,0,,0,0,2,H Street Station,Light Rail,710,65,100,3.0,500.3,no (public or institutional)
+6220812801,,Government,867,155028,0,,0,0,2,Palomar Street Station,Light Rail,19,85,140,4.0,498.3,no (public or institutional)
+5670903100,677 G ST,Commercial,320,266066,76,,6884313,539470,2,E Street Station,Light Rail,1364,55,80,2.5,488.6,yes
+5713303600,,Industrial,400,263725,0,,6765201,0,2,H Street Station,Light Rail,1543,55,80,2.5,484.3,yes
+6182105000,555 NAPLES ST,Residential,160,262444,103,,8054287,7873723,2,Palomar Street Station,Light Rail,2632,55,80,2.5,482.0,yes
+6170110500,,Government,000,242340,0,,0,0,2,Palomar Street Station,Light Rail,2316,55,80,2.5,445.1,no (public or institutional)
+5670110100,,Government,000,192709,0,,0,0,2,E Street Station,Light Rail,742,65,100,3.0,442.4,no (public or institutional)
+5710300800,708 H ST,Commercial,320,188164,80,,9894000,320868,2,H Street Station,Light Rail,389,65,100,3.0,432.0,yes
+5670324800,667 F ST,Residential,160,187943,136,,8700837,12567879,2,E Street Station,Light Rail,992,65,100,3.0,431.5,yes
+5650100800,,Government,000,234797,0,,0,0,2,E Street Station,Light Rail,1489,55,80,2.5,431.2,no (public or institutional)
+6182910500,555 OXFORD ST,Residential,163,234256,132,,5916000,13668000,2,Palomar Street Station,Light Rail,2290,55,80,2.5,430.2,yes
+5713304100,,Industrial,400,186362,0,,7423117,0,2,H Street Station,Light Rail,751,65,100,3.0,427.8,yes
+5671902900,,Government,000,132894,0,,0,0,2,H Street Station,Light Rail,44,85,140,4.0,427.1,no (public or institutional)
+6221903300,,Government,000,226229,0,,0,0,2,Palm Avenue Station,Light Rail,2386,55,80,2.5,415.5,no (public or institutional)
+6221022400,1650 INDUSTRIAL BLVD,Industrial,430,224631,1,,1698737,7354254,2,Palomar Street Station,Light Rail,2081,55,80,2.5,412.5,yes
+5672000200,616 G ST,Residential,160,173085,132,,6419448,8268974,2,H Street Station,Light Rail,1271,65,100,3.0,397.3,yes
+6170110300,1120 BAY BLVD,Industrial,410,215697,1,,2651301,3554527,2,Palomar Street Station,Light Rail,2494,55,80,2.5,396.1,yes
+5652902900,,Government,858,214475,0,,0,0,2,E Street Station,Light Rail,1635,55,80,2.5,393.9,no (public or institutional)
+5670102800,,Government,800,210792,0,,3893773,0,2,E Street Station,Light Rail,2510,55,80,2.5,387.1,no (public or institutional)
+5670100700,,Industrial,400,167163,0,,3378788,0,2,H Street Station,Light Rail,1278,65,100,3.0,383.8,yes
+5670902000,352 BROADWAY,Commercial,320,206964,8,,3392292,700107,2,H Street Station,Light Rail,1610,55,80,2.5,380.1,yes
+5670320900,245 WOODLAWN AVE,Residential,160,165393,134,,10672839,16434587,2,E Street Station,Light Rail,656,65,100,3.0,379.7,yes
+6221117600,605 ANITA ST,Industrial,440,206420,1,,1715762,3386771,2,Palomar Street Station,Light Rail,2568,55,80,2.5,379.1,yes
+6221022600,1640 INDUSTRIAL BLVD,Industrial,400,205753,0,,1806231,0,2,Palomar Street Station,Light Rail,2027,55,80,2.5,377.9,yes
+6182901400,1255 BROADWAY,Residential,160,205277,148,,5010585,6516841,2,Palomar Street Station,Light Rail,1932,55,80,2.5,377.0,yes
+6182901200,1225 BROADWAY,Residential,160,204274,154,,17686800,11444400,2,Palomar Street Station,Light Rail,1933,55,80,2.5,375.2,yes
+5652905310,720 SHORELINE RD,Residential,171,192406,90,,24554965,29838661,2,E Street Station,Light Rail,1600,55,80,2.5,353.4,yes
+6221115800,649 ANITA ST,Industrial,430,192309,1,,3074822,3427145,2,Palomar Street Station,Light Rail,2028,55,80,2.5,353.2,yes
+6220433700,1403 BROADWAY,Industrial,460,186215,1,,5373510,6464462,2,Palomar Street Station,Light Rail,2298,55,80,2.5,342.0,yes
+6220820800,,Government,000,148904,0,,0,0,2,Palomar Street Station,Light Rail,1072,65,100,3.0,341.8,no (public or institutional)
+5670900200,744 F ST,Government,000,146488,0,,0,0,2,E Street Station,Light Rail,1050,65,100,3.0,336.3,no (public or institutional)
+6221903000,,Government,000,178972,0,,0,0,2,Palm Avenue Station,Light Rail,2322,55,80,2.5,328.7,no (public or institutional)
+5672200100,540 G ST,Government,000,178205,0,,0,0,2,H Street Station,Light Rail,2640,55,80,2.5,327.3,no (public or institutional)
+6220912400,600 ANITA ST,Commercial,320,176432,123,,350157,4328083,2,Palomar Street Station,Light Rail,1911,55,80,2.5,324.0,yes
+6221115700,635 ANITA ST,Industrial,460,175488,0,,1661277,872163,2,Palomar Street Station,Light Rail,2211,55,80,2.5,322.3,yes
+5710500600,534 BROADWAY,Commercial,210,175055,1,,1527764,3248152,2,H Street Station,Light Rail,1370,55,80,2.5,321.5,yes
+5670223000,390 BAY BLVD,Industrial,490,139479,1,,2760201,1987344,2,H Street Station,Light Rail,1091,65,100,3.0,320.2,yes
+6220811300,,Government,000,139405,0,,0,0,2,Palomar Street Station,Light Rail,498,65,100,3.0,320.0,no (public or institutional)
+5670325500,640 E ST,Commercial,216,135040,5,,1982459,2078787,2,E Street Station,Light Rail,722,65,100,3.0,310.0,yes
+5672200300,,Government,000,167859,0,,0,0,2,H Street Station,Light Rail,2571,55,80,2.5,308.3,no (public or institutional)
+6170110700,1150 BAY BLVD,Industrial,430,165703,1,,1506787,2198754,2,Palomar Street Station,Light Rail,2396,55,80,2.5,304.3,yes
+6221022900,,Government,000,158800,0,,0,0,2,Palomar Street Station,Light Rail,1679,55,80,2.5,291.6,no (public or institutional)
+5713303700,,Industrial,400,158795,0,,8086404,0,2,H Street Station,Light Rail,1519,55,80,2.5,291.6,yes
+5652903900,,Government,000,126665,0,,0,0,2,E Street Station,Light Rail,756,65,100,3.0,290.8,no (public or institutional)
+6220431100,,Government,000,158245,0,,0,0,2,Palomar Street Station,Light Rail,2383,55,80,2.5,290.6,no (public or institutional)
+5670904900,670 F ST,Residential,160,124637,77,,3981076,9668335,2,E Street Station,Light Rail,1205,65,100,3.0,286.1,yes
+5670900500,706 F ST,Residential,160,123876,125,,1728897,3300367,2,E Street Station,Light Rail,1129,65,100,3.0,284.4,yes
+5670311800,,Government,000,88413,0,,0,0,2,E Street Station,Light Rail,0,85,140,4.0,284.2,no (public or institutional)
+6182803300,651 PALOMAR ST,Commercial,250,120866,1,,1958901,7108350,2,Palomar Street Station,Light Rail,557,65,100,3.0,277.5,yes
+6220812500,,Government,000,85634,0,,0,0,2,Palomar Street Station,Light Rail,0,85,140,4.0,275.2,no (public or institutional)
+6220711400,1350 INDUSTRIAL BLVD,Residential,100,116229,0,,2959492,0,2,Palomar Street Station,Light Rail,470,65,100,3.0,266.8,yes
+5670324400,285 WOODLAWN AVE,Residential,160,115908,117,,9719933,11737477,2,E Street Station,Light Rail,894,65,100,3.0,266.1,yes
+5653103300,,Commercial,200,108534,0,,200795,0,2,E Street Station,Light Rail,1205,65,100,3.0,249.2,yes
+6182803800,1210 BROADWAY,Commercial,210,135002,1,,4047000,5953000,2,Palomar Street Station,Light Rail,1327,55,80,2.5,247.9,yes
+5650102700,,Government,858,132550,0,,0,0,2,E Street Station,Light Rail,1828,55,80,2.5,243.4,no (public or institutional)
+6220717300,778 DOROTHY ST,Government,000,105163,0,,0,0,2,Palomar Street Station,Light Rail,812,65,100,3.0,241.4,no (public or institutional)
+5670101900,980 LAGOON DR,Government,000,131370,0,,0,0,2,E Street Station,Light Rail,2616,55,80,2.5,241.3,no (public or institutional)
+5653103200,,Commercial,200,101297,0,,3413486,0,2,E Street Station,Light Rail,847,65,100,3.0,232.5,yes
+5670321400,230 BROADWAY,Commercial,260,99949,91,,2274736,2528341,2,E Street Station,Light Rail,1229,65,100,3.0,229.5,yes
+5653102600,745 E ST,Commercial,260,98083,176,,2871220,6200464,2,E Street Station,Light Rail,468,65,100,3.0,225.2,yes
+5713301900,630 BAY BLVD,Industrial,430,122175,1,,2100000,6950000,2,H Street Station,Light Rail,1789,55,80,2.5,224.4,yes
+5672001900,466 BROADWAY,Commercial,320,97006,0,,1178313,34624,2,H Street Station,Light Rail,1226,65,100,3.0,222.7,yes
+5652302700,,Government,000,121055,0,,0,0,2,E Street Station,Light Rail,1344,55,80,2.5,222.3,no (public or institutional)
+5670213800,225 BAY BLVD,Commercial,260,96782,114,,4440000,5560000,2,E Street Station,Light Rail,391,65,100,3.0,222.2,yes
+6220913500,578 ANITA ST,Residential,160,120451,84,,5989065,8996400,2,Palomar Street Station,Light Rail,2291,55,80,2.5,221.2,yes
+6220820900,,Commercial,320,119483,0,,150072,0,2,Palomar Street Station,Light Rail,1813,55,80,2.5,219.4,yes
+5623001500,,Government,858,114665,0,,0,0,2,E Street Station,Light Rail,2062,55,80,2.5,210.6,no (public or institutional)
+7757107304,681 I ST,Unknown,069,91404,1,,507774,184059,2,H Street Station,Light Rail,1109,65,100,3.0,209.8,yes
+6220812302,698 ANITA ST,Government,867,90729,0,,1267933,2230725,2,Palomar Street Station,Light Rail,1131,65,100,3.0,208.3,no (public or institutional)
+5670900300,740 F ST,Industrial,430,89977,0,,437602,816397,2,E Street Station,Light Rail,1054,65,100,3.0,206.6,yes
+5672004900,454 BROADWAY,Commercial,210,89506,1,,1526391,2414943,2,H Street Station,Light Rail,1240,65,100,3.0,205.5,yes
+6220728400,750 ANITA ST,Residential,163,88389,96,,4130318,9274957,2,Palomar Street Station,Light Rail,1318,65,100,3.0,202.9,yes
+6220433500,1483 BROADWAY,Industrial,430,110093,0,,1149433,2648162,2,Palomar Street Station,Light Rail,2560,55,80,2.5,202.2,yes
+5653101700,707 E ST,Commercial,350,86987,1,,2666000,2134000,2,E Street Station,Light Rail,469,65,100,3.0,199.7,yes
+5670904300,,Government,000,85660,0,,0,0,2,H Street Station,Light Rail,1039,65,100,3.0,196.6,no (public or institutional)
+5670220100,798 LAGOON DR,Industrial,400,85192,0,,1846395,0,2,E Street Station,Light Rail,1163,65,100,3.0,195.6,yes
+5710502200,510 BROADWAY,Commercial,210,106446,1,,3905032,4434085,2,H Street Station,Light Rail,1433,55,80,2.5,195.5,yes
+6221023300,775 ANITA ST,Industrial,430,103813,0,,799530,3006270,2,Palomar Street Station,Light Rail,1702,55,80,2.5,190.7,yes
+6220512200,,Industrial,400,103641,0,,1065909,0,2,Palomar Street Station,Light Rail,1623,55,80,2.5,190.3,yes
+6182904800,548 PALOMAR ST,Residential,160,103552,78,,424169,1737549,2,Palomar Street Station,Light Rail,2567,55,80,2.5,190.2,yes
+5652300200,699 E ST,Commercial,260,82527,100,,2841358,7385508,2,E Street Station,Light Rail,617,65,100,3.0,189.5,yes
+6182803600,689 PALOMAR ST,Commercial,210,80903,1,,2843586,900280,2,Palomar Street Station,Light Rail,353,65,100,3.0,185.7,yes
+5670321500,240 BROADWAY,Commercial,320,80791,0,,804104,101898,2,E Street Station,Light Rail,1253,65,100,3.0,185.5,yes
+5650101200,,Government,000,80633,0,,0,0,2,E Street Station,Light Rail,799,65,100,3.0,185.1,no (public or institutional)
+5670311700,710 E ST,Commercial,260,80449,76,,5303917,4004109,2,E Street Station,Light Rail,290,65,100,3.0,184.7,yes
+6220412700,1402 BROADWAY,Commercial,210,99296,1,,2971382,212241,2,Palomar Street Station,Light Rail,1722,55,80,2.5,182.4,yes
+5670213700,271 BAY BLVD,Commercial,210,79354,1,,1921762,640583,2,E Street Station,Light Rail,478,65,100,3.0,182.2,yes
+5650101501,,Government,000,78879,0,,0,0,2,E Street Station,Light Rail,991,65,100,3.0,181.1,no (public or institutional)
+6221022800,1668 INDUSTRIAL BLVD,Industrial,430,98216,1,,386965,1362257,2,Palomar Street Station,Light Rail,2284,55,80,2.5,180.4,yes
+6220310600,624 PALOMAR ST,Commercial,240,77594,1,,1032307,7036079,2,Palomar Street Station,Light Rail,989,65,100,3.0,178.1,yes
+5670101800,,Government,000,96233,0,,0,0,2,E Street Station,Light Rail,2333,55,80,2.5,176.7,no (public or institutional)
+6220412800,,Government,000,95036,0,,0,0,2,Palomar Street Station,Light Rail,1663,55,80,2.5,174.5,no (public or institutional)
+6221023700,1616 INDUSTRIAL BLVD,Industrial,430,94851,1,,799530,2720706,2,Palomar Street Station,Light Rail,1668,55,80,2.5,174.2,yes
+6221022700,1664 INDUSTRIAL BLVD,Industrial,430,93518,1,,1232687,2192403,2,Palomar Street Station,Light Rail,2098,55,80,2.5,171.8,yes
+6220207200,750 ADA ST,Residential,140,53105,18,,819234,1911550,2,Palomar Street Station,Light Rail,189,85,140,4.0,170.7,yes
+5653102800,,Government,000,74295,0,,0,0,2,E Street Station,Light Rail,273,65,100,3.0,170.6,no (public or institutional)
+6220812902,,Government,867,52817,0,,0,0,2,Palomar Street Station,Light Rail,0,85,140,4.0,169.8,no (public or institutional)
+6220913800,1486 BROADWAY,Residential,150,91415,60,,4274453,6381494,2,Palomar Street Station,Light Rail,2163,55,80,2.5,167.9,yes
+6221024200,789 ANITA ST,Industrial,430,90145,3,,0,0,2,Palomar Street Station,Light Rail,1798,55,80,2.5,165.6,yes
+6182104000,1105 BROADWAY,Commercial,210,89995,0,,1567718,2390780,2,Palomar Street Station,Light Rail,2590,55,80,2.5,165.3,yes
+6182802200,635 OXFORD ST,Industrial,430,71523,1,,4244832,2812201,2,Palomar Street Station,Light Rail,1130,65,100,3.0,164.2,yes
+6220432000,527 ORANGE AVE,Residential,110,87392,1,,742845,84896,2,Palomar Street Station,Light Rail,2373,55,80,2.5,160.5,yes
+6221011900,1606 FRONTAGE RD,Industrial,430,87288,1,,677787,1457268,2,Palomar Street Station,Light Rail,2211,55,80,2.5,160.3,yes
+6220714200,724 DOROTHY ST,Institutional,710,69670,0,,304678,304678,2,Palomar Street Station,Light Rail,717,65,100,3.0,159.9,no (public or institutional)
+5650102800,,Government,858,86611,0,,0,0,2,E Street Station,Light Rail,1787,55,80,2.5,159.1,no (public or institutional)
+6220820600,,Commercial,320,85657,0,,200043,0,2,Palomar Street Station,Light Rail,1642,55,80,2.5,157.3,yes
+6221115302,681 ANITA ST,Industrial,470,83112,8,,3408445,5163697,2,Palomar Street Station,Light Rail,1803,55,80,2.5,152.6,yes
+5672004100,627 H ST,Commercial,210,66053,1,,3250984,3525542,2,H Street Station,Light Rail,1226,65,100,3.0,151.6,yes
+6221023500,753 ANITA ST,Industrial,430,80069,0,,639621,1742992,2,Palomar Street Station,Light Rail,1668,55,80,2.5,147.1,yes
+5670321000,632 E ST,Commercial,260,64060,86,,2230262,5485221,2,E Street Station,Light Rail,1226,65,100,3.0,147.1,yes
+5670901900,,Commercial,320,79975,45,,2179253,63583,2,E Street Station,Light Rail,1981,55,80,2.5,146.9,yes
+6222303900,675 MARSAT CT,Industrial,412,63687,1,,1436046,2482490,2,Palomar Street Station,Light Rail,903,65,100,3.0,146.2,yes
+5713301500,,Government,000,79412,0,,0,0,2,H Street Station,Light Rail,2296,55,80,2.5,145.8,no (public or institutional)
+6221116200,2380 MAIN ST,Industrial,410,77755,1,,942036,1413058,2,Palomar Street Station,Light Rail,2367,55,80,2.5,142.8,yes
+6182003500,,Government,000,76378,0,,0,0,2,Palomar Street Station,Light Rail,2090,55,80,2.5,140.3,no (public or institutional)
+6222303800,680 MARSAT CT,Industrial,412,60985,1,,1405704,2417497,2,Palomar Street Station,Light Rail,706,65,100,3.0,140.0,yes
+6182106300,1177 BROADWAY,Commercial,240,76188,0,,1270874,1448395,2,Palomar Street Station,Light Rail,2203,55,80,2.5,139.9,yes
+7756531206,100 WOODLAWN AVE,Residential,091,58321,58,,2275656,2838863,2,E Street Station,Light Rail,776,65,100,3.0,133.9,yes
+5670213600,285 BAY BLVD,Commercial,348,57387,1,,1921762,1872893,2,E Street Station,Light Rail,672,65,100,3.0,131.7,yes
+5672603301,,Government,867,40248,0,,0,0,2,H Street Station,Light Rail,9,85,140,4.0,129.4,no (public or institutional)
+6220433200,1355 BROADWAY,Commercial,210,69914,1,,383023,1045437,2,Palomar Street Station,Light Rail,2152,55,80,2.5,128.4,yes
+5713302000,660 BAY BLVD,Commercial,211,69109,1,,2150000,3550000,2,H Street Station,Light Rail,2214,55,80,2.5,126.9,yes
+5670212900,215 BAY BLVD,Commercial,311,55255,0,,2722731,27060,2,E Street Station,Light Rail,399,65,100,3.0,126.8,yes
+6182006300,644 NAPLES,Commercial,200,67696,0,,1740876,1740876,2,Palomar Street Station,Light Rail,2153,55,80,2.5,124.3,yes
+5720104500,585 I ST,Commercial,350,67393,1,,3060000,2040000,2,H Street Station,Light Rail,2472,55,80,2.5,123.8,yes
+5670211100,,Government,000,53546,0,,0,0,2,E Street Station,Light Rail,698,65,100,3.0,122.9,no (public or institutional)
+6220725900,1561 FRONTAGE RD,Industrial,430,66553,0,,836402,159294,2,Palomar Street Station,Light Rail,1554,55,80,2.5,122.2,yes
+5672602800,,Government,000,37803,0,,0,0,2,H Street Station,Light Rail,0,85,140,4.0,121.5,no (public or institutional)
+5672603201,,Government,867,37572,0,,0,0,2,H Street Station,Light Rail,0,85,140,4.0,120.8,no (public or institutional)
+5713302200,610 BAY BLVD,Commercial,210,65266,2,,0,0,2,H Street Station,Light Rail,1593,55,80,2.5,119.9,yes
+6182803100,,Government,000,52095,0,,0,0,2,Palomar Street Station,Light Rail,258,65,100,3.0,119.6,no (public or institutional)
+5670325300,260 BROADWAY,Residential,160,65109,62,,3363375,11592847,2,E Street Station,Light Rail,1624,55,80,2.5,119.6,yes
+5670221600,,Government,000,52033,0,,0,0,2,E Street Station,Light Rail,1262,65,100,3.0,119.5,no (public or institutional)
+6182006600,1142 BROADWAY,Commercial,210,63747,1,,1740876,1601606,2,Palomar Street Station,Light Rail,2018,55,80,2.5,117.1,yes
+6220412400,1424 BROADWAY,Commercial,320,63724,3,,2103888,156868,2,Palomar Street Station,Light Rail,1775,55,80,2.5,117.0,yes
+6222304200,645 MARSAT CT,Industrial,412,50507,1,,1162995,1923088,2,Palomar Street Station,Light Rail,1163,65,100,3.0,115.9,yes
+6221021200,779 ANITA ST,Industrial,430,61317,0,,112615,427371,2,Palomar Street Station,Light Rail,1786,55,80,2.5,112.6,yes
+5670223600,310 BAY BLVD,Industrial,400,48909,0,,1105326,0,2,E Street Station,Light Rail,1139,65,100,3.0,112.3,yes
+5652302800,150 BROADWAY,Government,000,60442,0,,0,0,2,E Street Station,Light Rail,1719,55,80,2.5,111.0,no (public or institutional)
+5670901600,330 BROADWAY,Commercial,320,60344,28,,663606,182677,2,E Street Station,Light Rail,1833,55,80,2.5,110.8,yes
+6182006500,1120 BROADWAY,Commercial,210,60142,1,,1740876,2321170,2,Palomar Street Station,Light Rail,2198,55,80,2.5,110.5,yes
+5652402814,569 E ST,Residential,171,59381,40,,4872220,6128898,2,E Street Station,Light Rail,2312,55,80,2.5,109.1,yes
+5670903600,660 F ST,Residential,150,47335,41,,2500755,3265739,2,E Street Station,Light Rail,1284,65,100,3.0,108.7,yes
+6220812702,,Government,867,33568,0,,0,0,2,Palomar Street Station,Light Rail,150,85,140,4.0,107.9,no (public or institutional)
+6220310400,622 PALOMAR ST,Government,000,46509,0,,0,0,2,Palomar Street Station,Light Rail,1271,65,100,3.0,106.8,no (public or institutional)
+5710301500,,Government,000,46464,0,,0,0,2,H Street Station,Light Rail,276,65,100,3.0,106.7,no (public or institutional)
+5652503200,545 E ST,Residential,150,58042,50,,3622417,5735375,2,E Street Station,Light Rail,2572,55,80,2.5,106.6,yes
+5653102400,,Government,000,46374,0,,0,0,2,E Street Station,Light Rail,890,65,100,3.0,106.5,no (public or institutional)
+6220411900,,Commercial,320,57436,0,,99875,0,2,Palomar Street Station,Light Rail,1832,55,80,2.5,105.5,yes
+5670110400,965 LAGOON DR,Government,000,56661,0,,0,0,2,E Street Station,Light Rail,2619,55,80,2.5,104.1,no (public or institutional)
+5710301900,,Government,000,44942,0,,0,0,2,H Street Station,Light Rail,275,65,100,3.0,103.2,no (public or institutional)
+6182007200,1170 BROADWAY,Commercial,210,56081,1,,1740876,2401822,2,Palomar Street Station,Light Rail,1908,55,80,2.5,103.0,yes
+6221023400,767 ANITA ST,Industrial,430,55954,0,,479710,1423176,2,Palomar Street Station,Light Rail,1678,55,80,2.5,102.8,yes
+6220432400,577 PALOMAR ST,Commercial,320,55878,46,,1394398,837702,2,Palomar Street Station,Light Rail,2393,55,80,2.5,102.6,yes
+6221116000,2320 MAIN ST,Industrial,430,55677,1,,1053308,493733,2,Palomar Street Station,Light Rail,2504,55,80,2.5,102.3,yes
+5653102700,725 E ST,Commercial,350,44575,0,,1035951,934379,2,E Street Station,Light Rail,344,65,100,3.0,102.3,yes
+6220920500,1501 BROADWAY,Residential,153,55369,42,,3700499,3270661,2,Palomar Street Station,Light Rail,2605,55,80,2.5,101.7,yes
+6220912600,602 ANITA ST,Residential,150,55060,35,,555160,1866051,2,Palomar Street Station,Light Rail,2318,55,80,2.5,101.1,yes
+6221110500,609 ANITA ST,Industrial,430,55008,1,,2489593,757701,2,Palomar Street Station,Light Rail,2412,55,80,2.5,101.0,yes
+6220202901,774 ADA ST,Residential,171,43902,14,,2528005,3693516,2,Palomar Street Station,Light Rail,426,65,100,3.0,100.8,yes
+6220204900,1225 EAST FRONTAGE RD,Commercial,320,42411,0,,689075,174168,2,Palomar Street Station,Light Rail,741,65,100,3.0,97.4,yes
+6220714609,815 ADA ST,Residential,171,42385,14,,1289033,1880985,2,Palomar Street Station,Light Rail,1013,65,100,3.0,97.3,yes
+6182901500,1285 BROADWAY,Commercial,250,52773,1,,2727000,3998000,2,Palomar Street Station,Light Rail,1954,55,80,2.5,96.9,yes
+5710610800,535 WOODLAWN AVE,Residential,150,41721,27,,2230262,2044386,2,H Street Station,Light Rail,748,65,100,3.0,95.8,yes
+5713304000,,Industrial,400,51660,0,,2637101,0,2,H Street Station,Light Rail,1334,55,80,2.5,94.9,yes
+5652301700,174 BROADWAY,Commercial,320,51571,2,,1548402,0,2,E Street Station,Light Rail,1526,55,80,2.5,94.7,yes
+6220207702,778 ADA ST,Residential,171,41024,21,,5561602,5770914,2,Palomar Street Station,Light Rail,601,65,100,3.0,94.2,yes
+5652904000,24 WOODLAWN AVE,Residential,150,50970,33,,1103880,1950207,2,E Street Station,Light Rail,2253,55,80,2.5,93.6,yes
+6220720800,753 DOROTHY ST,Residential,140,40456,5,,1225882,735528,2,Palomar Street Station,Light Rail,1059,65,100,3.0,92.9,yes
+6221116300,687 ANITA ST,Industrial,430,50224,1,,1624817,1972993,2,Palomar Street Station,Light Rail,1756,55,80,2.5,92.2,yes
+5670902100,366 BROADWAY,Commercial,210,50080,1,,2218985,3409661,2,H Street Station,Light Rail,2104,55,80,2.5,92.0,yes
+6220710605,777 ADA ST,Residential,171,39891,12,,2916348,2225180,2,Palomar Street Station,Light Rail,600,65,100,3.0,91.6,yes
+6221012300,1696 FRONTAGE RD,Industrial,490,49527,1,,1338620,2827837,2,Palomar Street Station,Light Rail,2425,55,80,2.5,91.0,yes
+6182911200,1215 BROADWAY,Commercial,210,49416,1,,2627035,2262484,2,Palomar Street Station,Light Rail,1976,55,80,2.5,90.8,yes
+5670511100,553 F ST,Commercial,290,47629,99,,611564,1812106,2,E Street Station,Light Rail,2467,55,80,2.5,87.5,yes
+5652904300,54 WOODLAWN AVE,Residential,150,47418,37,,2422615,3291598,2,E Street Station,Light Rail,2108,55,80,2.5,87.1,yes
+6220207100,746 ADA ST,Residential,130,26924,12,,257588,776172,2,Palomar Street Station,Light Rail,134,85,140,4.0,86.5,yes
+5710901200,,Government,000,46713,0,,0,0,2,H Street Station,Light Rail,1586,55,80,2.5,85.8,no (public or institutional)
+5710901000,,Government,000,46484,0,,0,0,2,H Street Station,Light Rail,1586,55,80,2.5,85.4,no (public or institutional)
+5672004000,610 G ST,Residential,140,45694,33,,994511,2418492,2,H Street Station,Light Rail,1688,55,80,2.5,83.9,yes
+6182004601,696 NAPLES ST,Industrial,410,45228,1,,1137827,1413750,2,Palomar Street Station,Light Rail,2090,55,80,2.5,83.1,yes
+5670223500,340 BAY BLVD,Industrial,400,45058,0,,1036241,0,2,E Street Station,Light Rail,1515,55,80,2.5,82.8,yes
+5670904800,394 BROADWAY,Commercial,260,45100,87,,3346555,4300322,2,H Street Station,Light Rail,1853,55,80,2.5,82.8,yes
+5713304400,,Industrial,400,44170,0,,1190674,0,2,H Street Station,Light Rail,1594,55,80,2.5,81.1,yes
+5670903900,600 F ST,Commercial,210,43874,1,,979720,1268603,2,E Street Station,Light Rail,1871,55,80,2.5,80.6,yes
+5672003900,486 BROADWAY,Commercial,360,43675,0,,1387162,0,2,H Street Station,Light Rail,1612,55,80,2.5,80.2,yes
+6220112700,873 PALOMAR ST,Commercial,270,43616,1,,1324297,1196602,2,Palomar Street Station,Light Rail,1790,55,80,2.5,80.1,yes
+5710611100,545 WOODLAWN AVE,Residential,150,34760,32,,2509043,2439350,2,H Street Station,Light Rail,919,65,100,3.0,79.8,yes
+5652904500,,Government,900,42942,0,,12429,0,2,E Street Station,Light Rail,2626,55,80,2.5,78.9,no (public or institutional)
+6221902200,2387 FAIVRE ST,Industrial,400,42715,0,,226015,0,2,Palm Avenue Station,Light Rail,2323,55,80,2.5,78.4,yes
+5653101600,765 E ST,Commercial,273,34130,1,,2703123,0,2,E Street Station,Light Rail,275,65,100,3.0,78.4,yes
+5670904200,636 F ST,Residential,150,42432,32,,1446569,2094517,2,E Street Station,Light Rail,1705,55,80,2.5,77.9,yes
+6220720900,745 DOROTHY ST,Residential,130,33868,3,,612938,367762,2,Palomar Street Station,Light Rail,1036,65,100,3.0,77.7,yes
+6220430500,1375 BROADWAY,Government,000,41567,0,,0,0,2,Palomar Street Station,Light Rail,2175,55,80,2.5,76.3,no (public or institutional)
+5670901500,310 BROADWAY,Commercial,210,41145,1,,1672692,882908,2,E Street Station,Light Rail,1957,55,80,2.5,75.6,yes
+6182901800,570 PALOMAR ST,Residential,150,41069,20,,645935,3340481,2,Palomar Street Station,Light Rail,2271,55,80,2.5,75.4,yes
+5651703200,107 BROADWAY,Industrial,460,40983,0,,1122907,291761,2,E Street Station,Light Rail,2341,55,80,2.5,75.3,yes
+6220723600,780 ANITA ST,Residential,110,40970,1,,167800,103719,2,Palomar Street Station,Light Rail,1426,55,80,2.5,75.2,yes
+6220723700,806 ANITA ST,Residential,130,40869,4,,447730,111922,2,Palomar Street Station,Light Rail,1486,55,80,2.5,75.1,yes
+6182006400,1100 BROADWAY,Commercial,350,39685,1,,1160583,464197,2,Palomar Street Station,Light Rail,2450,55,80,2.5,72.9,yes
+5710302001,,Government,867,31680,0,,0,0,2,H Street Station,Light Rail,304,65,100,3.0,72.7,no (public or institutional)
+6220520100,,Industrial,400,39429,0,,375000,0,2,Palomar Street Station,Light Rail,1771,55,80,2.5,72.4,yes
+6220710800,755 ADA ST,Residential,111,31508,1,,412739,111550,2,Palomar Street Station,Light Rail,495,65,100,3.0,72.3,yes
+6222304800,629 MARSAT CT,Industrial,412,39055,1,,761335,1031639,2,Palomar Street Station,Light Rail,1460,55,80,2.5,71.7,yes
+6220723500,770 ANITA ST,Residential,130,38751,2,,48280,40107,2,Palomar Street Station,Light Rail,1380,55,80,2.5,71.2,yes
+5713300300,,Government,000,29968,0,,0,0,2,H Street Station,Light Rail,1169,65,100,3.0,68.8,no (public or institutional)
+5670324900,255 WOODLAWN AVE,Residential,150,29748,26,,2070846,3217210,2,E Street Station,Light Rail,715,65,100,3.0,68.3,yes
+6182100300,1131 BROADWAY,Commercial,210,36723,1,,568276,703580,2,Palomar Street Station,Light Rail,2476,55,80,2.5,67.4,yes
+5670324500,200 BROADWAY,Commercial,210,36723,1,,872531,1555708,2,E Street Station,Light Rail,1697,55,80,2.5,67.4,yes
+6220714900,835 ADA ST,Residential,130,29221,2,,268914,86114,2,Palomar Street Station,Light Rail,1135,65,100,3.0,67.1,yes
+5670902300,380 BROADWAY,Commercial,200,36347,0,,864562,52523,2,H Street Station,Light Rail,1930,55,80,2.5,66.8,yes
+5672003600,430 BROADWAY,Commercial,210,36318,1,,450088,250106,2,H Street Station,Light Rail,1632,55,80,2.5,66.7,yes
+5670213202,,Government,000,28913,0,,0,0,2,E Street Station,Light Rail,995,65,100,3.0,66.4,no (public or institutional)
+6182006800,1190 BROADWAY,Commercial,270,36125,1,,531637,407599,2,Palomar Street Station,Light Rail,1798,55,80,2.5,66.3,yes
+6220207801,806 ADA ST,Residential,171,28550,16,,5150174,4138955,2,Palomar Street Station,Light Rail,828,65,100,3.0,65.5,yes
+5670324200,,Commercial,320,35407,1,,543606,10009,2,E Street Station,Light Rail,1815,55,80,2.5,65.0,yes
+5713303000,,Government,000,28116,0,,0,0,2,H Street Station,Light Rail,1317,65,100,3.0,64.5,no (public or institutional)
+6220207300,1264 INDUSTRIAL BLVD,Residential,111,19932,1,,206317,309478,2,Palomar Street Station,Light Rail,94,85,140,4.0,64.1,yes
+5651701500,565 FLOWER ST,Residential,140,34838,10,,1624817,1044524,2,E Street Station,Light Rail,2469,55,80,2.5,64.0,yes
+6182803900,1208 BROADWAY,Commercial,210,34753,1,,2164864,2525487,2,Palomar Street Station,Light Rail,1663,55,80,2.5,63.8,yes
+5672200200,,Government,000,34642,0,,0,0,2,H Street Station,Light Rail,2626,55,80,2.5,63.6,no (public or institutional)
+6222304700,608 MARSAT CT,Industrial,412,34501,1,,518901,856504,2,Palomar Street Station,Light Rail,1693,55,80,2.5,63.4,yes
+5670312500,,Government,000,19597,0,,0,0,2,E Street Station,Light Rail,3,85,140,4.0,63.0,no (public or institutional)
+5710502500,621 I ST,Commercial,370,34064,1,,1910174,2290321,2,H Street Station,Light Rail,2113,55,80,2.5,62.6,yes
+5710901301,,Government,867,34028,0,,0,0,2,H Street Station,Light Rail,1586,55,80,2.5,62.5,no (public or institutional)
+6182103500,1137 BROADWAY,Commercial,360,33992,1,,2164864,2827853,2,Palomar Street Station,Light Rail,2377,55,80,2.5,62.4,yes
+5670901800,338 BROADWAY,Commercial,320,33578,22,,1143007,0,2,E Street Station,Light Rail,2053,55,80,2.5,61.7,yes
+6220620700,1590 W FRONTAGE RD,Industrial,410,33020,1,,568911,455129,2,Palomar Street Station,Light Rail,2060,55,80,2.5,60.6,yes
+5670411700,225 BROADWAY,Commercial,210,32953,1,,664504,1458461,2,E Street Station,Light Rail,1924,55,80,2.5,60.5,yes
+5672004600,476 BROADWAY,Commercial,210,32465,1,,2849343,1899562,2,H Street Station,Light Rail,1610,55,80,2.5,59.6,yes
+6170602400,1160 WALNUT AVE,Government,000,32311,0,,0,0,2,Palomar Street Station,Light Rail,1345,55,80,2.5,59.3,no (public or institutional)
+6222304600,616 MARSAT CT,Industrial,412,31959,0,,782962,922566,2,Palomar Street Station,Light Rail,1563,55,80,2.5,58.7,yes
+5651703100,570 D ST,Residential,150,31935,22,,1027096,1819813,2,E Street Station,Light Rail,2539,55,80,2.5,58.7,yes
+5670223100,360 BAY BLVD,Industrial,400,31853,0,,1104080,0,2,H Street Station,Light Rail,1611,55,80,2.5,58.5,yes
+5670311100,240 WOODLAWN AVE,Commercial,210,25387,0,,195633,304212,2,E Street Station,Light Rail,452,65,100,3.0,58.3,yes
+5670312300,,Government,000,18036,0,,0,0,2,E Street Station,Light Rail,19,85,140,4.0,58.0,no (public or institutional)
+6182101400,1181 BROADWAY,Commercial,210,30716,1,,1040400,653943,2,Palomar Street Station,Light Rail,2141,55,80,2.5,56.4,yes
+5672004700,625 H ST,Commercial,350,30701,1,,4085650,265302,2,H Street Station,Light Rail,1483,55,80,2.5,56.4,yes
+5652401000,566 FLOWER ST,Residential,140,30685,12,,99660,299015,2,E Street Station,Light Rail,2365,55,80,2.5,56.4,yes
+6220620500,1550 W FRONTAGE RD,Industrial,410,30617,0,,74903,262497,2,Palomar Street Station,Light Rail,1968,55,80,2.5,56.2,yes
+5652904100,30 WOODLAWN AVE,Residential,150,30524,21,,462588,1003136,2,E Street Station,Light Rail,2351,55,80,2.5,56.1,yes
+6182803700,1288 BROADWAY,Commercial,350,30483,0,,941798,1196860,2,Palomar Street Station,Light Rail,1693,55,80,2.5,56.0,yes
+5670213300,,Government,000,24292,0,,0,0,2,E Street Station,Light Rail,819,65,100,3.0,55.8,no (public or institutional)
+5652402300,556 FLOWER ST,Residential,140,30309,12,,487492,446053,2,E Street Station,Light Rail,2464,55,80,2.5,55.7,yes
+5652500100,548 FLOWER ST,Residential,140,30253,7,,1024044,663350,2,E Street Station,Light Rail,2561,55,80,2.5,55.6,yes
+5670902900,691 G ST,Residential,130,24114,2,,557756,97048,2,H Street Station,Light Rail,1187,65,100,3.0,55.4,yes
+5652401701,575 E ST,Residential,171,29824,20,,2487806,3555587,2,E Street Station,Light Rail,2212,55,80,2.5,54.8,yes
+5671010100,333 BROADWAY,Commercial,260,29763,45,,2122416,3952999,2,E Street Station,Light Rail,2413,55,80,2.5,54.7,yes
+5652400900,576 FLOWER ST,Residential,150,29711,22,,615638,919460,2,E Street Station,Light Rail,2268,55,80,2.5,54.6,yes
+6220433300,585 PALOMAR ST,Commercial,350,29600,0,,1083555,566190,2,Palomar Street Station,Light Rail,2047,55,80,2.5,54.4,yes
+6182005600,1060 COLORADO AVE,Industrial,410,29606,1,,1214487,1435304,2,Palomar Street Station,Light Rail,2618,55,80,2.5,54.4,yes
+5670221700,350 BAY BLVD,Industrial,400,29635,0,,653142,0,2,E Street Station,Light Rail,1637,55,80,2.5,54.4,yes
+5670312200,,Government,000,23635,0,,0,0,2,E Street Station,Light Rail,720,65,100,3.0,54.3,no (public or institutional)
+5670313000,230 WOODLAWN AVE,Commercial,260,23378,39,,690823,314009,2,E Street Station,Light Rail,398,65,100,3.0,53.7,yes
+5671902700,695 H ST,Commercial,350,23139,1,,861676,550900,2,H Street Station,Light Rail,483,65,100,3.0,53.1,yes
+6220913200,1502 BROADWAY,Commercial,210,28751,0,,319804,486039,2,Palomar Street Station,Light Rail,2502,55,80,2.5,52.8,yes
+5710501100,568 BROADWAY,Commercial,210,28692,1,,1639768,3142889,2,H Street Station,Light Rail,1985,55,80,2.5,52.7,yes
+6182003300,699 OXFORD ST,Government,000,22914,0,,0,0,2,Palomar Street Station,Light Rail,720,65,100,3.0,52.6,no (public or institutional)
+6220711600,708 DOROTHY ST,Residential,110,22928,1,,114966,198548,2,Palomar Street Station,Light Rail,759,65,100,3.0,52.6,yes
+6182901900,560 PALOMAR ST,Institutional,710,28568,0,,145132,167516,2,Palomar Street Station,Light Rail,2415,55,80,2.5,52.5,no (public or institutional)
+5672201200,455 SMITH AVE,Residential,130,28566,4,,631196,484200,2,H Street Station,Light Rail,2561,55,80,2.5,52.5,yes
+5670223300,364 BAY BLVD,Industrial,400,28399,0,,952540,0,2,H Street Station,Light Rail,1530,55,80,2.5,52.2,yes
+5672010300,685 H ST,Commercial,270,22579,1,,337666,67298,2,H Street Station,Light Rail,724,65,100,3.0,51.8,yes
+6220206900,801 PALOMAR ST,Commercial,260,22530,37,,895776,1048881,2,Palomar Street Station,Light Rail,978,65,100,3.0,51.7,yes
+6220207000,1225 FRONTAGE RD,Commercial,320,22454,0,,414005,115977,2,Palomar Street Station,Light Rail,988,65,100,3.0,51.5,yes
+5720105400,571 BROADWAY,Commercial,355,27948,1,,3417000,1678410,2,H Street Station,Light Rail,2215,55,80,2.5,51.3,yes
+5670222800,368 BAY BLVD,Industrial,400,27923,0,,944852,0,2,H Street Station,Light Rail,1457,55,80,2.5,51.3,yes
+5710300900,720 H ST,Commercial,270,22258,1,,1185083,224199,2,H Street Station,Light Rail,343,65,100,3.0,51.1,yes
+5672005000,,Commercial,200,27748,0,,405560,0,2,H Street Station,Light Rail,1594,55,80,2.5,51.0,yes
+6220433400,1327 BROADWAY,Commercial,350,27641,0,,327348,670523,2,Palomar Street Station,Light Rail,2064,55,80,2.5,50.8,yes
+5713304500,,Industrial,400,27500,0,,730641,0,2,H Street Station,Light Rail,1753,55,80,2.5,50.5,yes
+5652400800,,Residential,100,27509,0,,112615,0,2,E Street Station,Light Rail,2181,55,80,2.5,50.5,yes
+5652400700,590 FLOWER ST,Residential,140,27349,8,,112615,55874,2,E Street Station,Light Rail,2094,55,80,2.5,50.2,yes
+5713304300,,Industrial,400,27143,0,,719817,0,2,H Street Station,Light Rail,1499,55,80,2.5,49.8,yes
+5652302300,625 E ST,Commercial,350,27101,1,,299969,169538,2,E Street Station,Light Rail,1542,55,80,2.5,49.8,yes
+5651701700,577 FLOWER ST,Residential,150,27126,20,,666273,999415,2,E Street Station,Light Rail,2309,55,80,2.5,49.8,yes
+6182004202,,Government,867,21545,0,,0,0,2,Palomar Street Station,Light Rail,720,65,100,3.0,49.5,no (public or institutional)
+5652301300,631 E ST,Commercial,210,26956,1,,1019331,472957,2,E Street Station,Light Rail,1352,55,80,2.5,49.5,yes
+6182005500,1080 COLORADO AVE,Industrial,410,26883,0,,450367,581732,2,Palomar Street Station,Light Rail,2425,55,80,2.5,49.4,yes
+5670325200,618 E ST,Commercial,210,26843,1,,571231,787787,2,E Street Station,Light Rail,1526,55,80,2.5,49.3,yes
+5652401800,585 E ST,Residential,150,26725,26,,3572025,2922566,2,E Street Station,Light Rail,2123,55,80,2.5,49.1,yes
+5710501200,580 BROADWAY,Commercial,200,26640,0,,1485691,0,2,H Street Station,Light Rail,2076,55,80,2.5,48.9,yes
+5710502100,646 H ST,Commercial,210,21294,1,,651386,729043,2,H Street Station,Light Rail,1276,65,100,3.0,48.9,yes
+5672322300,481 BROADWAY,Commercial,210,26486,1,,2601000,1368126,2,H Street Station,Light Rail,1929,55,80,2.5,48.6,yes
+5670904700,,Government,000,20857,0,,0,0,2,H Street Station,Light Rail,1039,65,100,3.0,47.9,no (public or institutional)
+5672000300,644 G ST,Institutional,710,26080,1,,487093,324729,2,H Street Station,Light Rail,1454,55,80,2.5,47.9,no (public or institutional)
+6220511000,,Industrial,400,25990,0,,260000,0,2,Palomar Street Station,Light Rail,1887,55,80,2.5,47.7,yes
+5670901700,,Commercial,320,25872,8,,414491,0,2,E Street Station,Light Rail,1905,55,80,2.5,47.5,yes
+6220206500,795 PALOMAR ST,Commercial,200,20629,0,,970000,0,2,Palomar Street Station,Light Rail,859,65,100,3.0,47.4,yes
+5670323200,275 WOODLAWN AVE,Residential,150,20550,20,,162564,362659,2,E Street Station,Light Rail,865,65,100,3.0,47.2,yes
+5670323100,265 WOODLAWN AVE,Residential,140,20011,14,,1065414,3255978,2,E Street Station,Light Rail,798,65,100,3.0,45.9,yes
+5652904600,,Government,000,24964,0,,0,0,2,E Street Station,Light Rail,2606,55,80,2.5,45.8,no (public or institutional)
+6182910300,585 OXFORD ST,Residential,140,24444,18,,406237,1239081,2,Palomar Street Station,Light Rail,2142,55,80,2.5,44.9,yes
+5670904500,,Government,000,19341,0,,0,0,2,H Street Station,Light Rail,1040,65,100,3.0,44.4,no (public or institutional)
+5652300100,698 FLOWER ST,Residential,140,19154,12,,803843,1205767,2,E Street Station,Light Rail,936,65,100,3.0,44.0,yes
+5711231400,600 BROADWAY,Commercial,210,23835,1,,768701,832758,2,H Street Station,Light Rail,2328,55,80,2.5,43.8,yes
+5651701600,573 FLOWER ST,Residential,150,23829,20,,666273,999415,2,E Street Station,Light Rail,2394,55,80,2.5,43.8,yes
+5670320100,696 E ST,Commercial,350,19058,0,,625387,517768,2,E Street Station,Light Rail,597,65,100,3.0,43.8,yes
+6170602200,,Industrial,400,23782,0,,757279,0,2,Palomar Street Station,Light Rail,1583,55,80,2.5,43.7,yes
+5710610900,692 H ST,Commercial,260,18907,42,,938374,3959671,2,H Street Station,Light Rail,768,65,100,3.0,43.4,yes
+5670325000,215 WOODLAWN AVE,Commercial,360,18859,1,,859000,311000,2,E Street Station,Light Rail,596,65,100,3.0,43.3,yes
+6222300100,1596 JAYKEN WAY,Industrial,412,23508,1,,525857,905137,2,Palomar Street Station,Light Rail,1747,55,80,2.5,43.2,yes
+5672010600,655 H ST,Commercial,210,18547,1,,305361,244296,2,H Street Station,Light Rail,1115,65,100,3.0,42.6,yes
+6221110400,615 ANITA ST,Residential,140,23135,8,,67605,82452,2,Palomar Street Station,Light Rail,2332,55,80,2.5,42.5,yes
+6170602500,,Government,000,18488,0,,0,0,2,Palomar Street Station,Light Rail,1247,65,100,3.0,42.4,no (public or institutional)
+5670320500,,Commercial,250,18449,0,,565220,0,2,E Street Station,Light Rail,625,65,100,3.0,42.4,yes
+6220521300,1480 FRONTAGE RD,Industrial,411,22929,1,,1115517,1277266,2,Palomar Street Station,Light Rail,1736,55,80,2.5,42.1,yes
+5710301200,730 H ST,Commercial,210,18323,0,,215952,273445,2,H Street Station,Light Rail,277,65,100,3.0,42.1,yes
+5670325100,610 E ST,Commercial,350,22942,1,,673980,984176,2,E Street Station,Light Rail,1586,55,80,2.5,42.1,yes
+5670321100,626 E ST,Commercial,350,22690,1,,724479,301865,2,E Street Station,Light Rail,1448,55,80,2.5,41.7,yes
+6220728300,1544 INDUSTRIAL BLVD,Residential,120,18128,2,,156761,125405,2,Palomar Street Station,Light Rail,1160,65,100,3.0,41.6,yes
+5651703600,119 BROADWAY,Residential,140,22558,12,,901940,1005799,2,E Street Station,Light Rail,2357,55,80,2.5,41.4,yes
+6222304900,1547 JAYKEN WAY,Industrial,412,22462,0,,295449,562549,2,Palomar Street Station,Light Rail,1525,55,80,2.5,41.3,yes
+6222300200,1580 JAYKEN WAY,Industrial,412,22390,1,,505645,1126925,2,Palomar Street Station,Light Rail,1623,55,80,2.5,41.1,yes
+6222300400,1548 JAYKEN WAY,Industrial,412,22355,1,,505645,921037,2,Palomar Street Station,Light Rail,1393,55,80,2.5,41.1,yes
+6182802000,1206 BROADWAY,Commercial,350,22361,1,,1306797,1633495,2,Palomar Street Station,Light Rail,1766,55,80,2.5,41.1,yes
+5652402600,193 BROADWAY,Commercial,350,22394,1,,702157,708738,2,E Street Station,Light Rail,1968,55,80,2.5,41.1,yes
+5651701000,566 D ST,Residential,140,22382,9,,896155,406863,2,E Street Station,Light Rail,2636,55,80,2.5,41.1,yes
+6222300300,1564 JAYKEN WAY,Industrial,412,22342,1,,505645,1126925,2,Palomar Street Station,Light Rail,1503,55,80,2.5,41.0,yes
+6170712800,1165 WALNUT AVE,Industrial,430,17626,0,,32488,155037,2,Palomar Street Station,Light Rail,1248,65,100,3.0,40.5,yes
+5710500700,530 BROADWAY,Commercial,390,21988,1,,358301,812644,2,H Street Station,Light Rail,1798,55,80,2.5,40.4,yes
+6182901700,1295 BROADWAY,Commercial,200,21881,0,,1125000,0,2,Palomar Street Station,Light Rail,2101,55,80,2.5,40.2,yes
+6220200500,781 PALOMAR ST,Residential,100,17259,0,,810000,0,2,Palomar Street Station,Light Rail,739,65,100,3.0,39.6,yes
+6182802300,,Government,000,17232,0,,0,0,2,Palomar Street Station,Light Rail,250,65,100,3.0,39.6,no (public or institutional)
+5651703000,589 FLOWER ST,Residential,140,21577,14,,632867,873962,2,E Street Station,Light Rail,2215,55,80,2.5,39.6,yes
+6220521100,,Industrial,400,21417,0,,957952,0,2,Palomar Street Station,Light Rail,1687,55,80,2.5,39.3,yes
+5650521600,50 MADISON AVE,Residential,110,21267,1,,79386,27110,2,E Street Station,Light Rail,2269,55,80,2.5,39.1,yes
+6182101600,564 OXFORD ST,Commercial,210,21244,0,,232422,478113,2,Palomar Street Station,Light Rail,2084,55,80,2.5,39.0,yes
+5650600600,81 MADISON AVE,Residential,140,21252,8,,1435304,971590,2,E Street Station,Light Rail,2329,55,80,2.5,39.0,yes
+5650601407,621 D ST,Residential,171,21171,16,,1610815,2431253,2,E Street Station,Light Rail,2165,55,80,2.5,38.9,yes
+6220723900,817 DOROTHY ST,Residential,110,21067,1,,89404,118221,2,Palomar Street Station,Light Rail,1409,55,80,2.5,38.7,yes
+5650600800,85 MADISON AVE,Residential,140,21020,10,,788081,650168,2,E Street Station,Light Rail,2245,55,80,2.5,38.6,yes
+5670511200,553 F ST,Commercial,290,20983,0,,249140,0,2,E Street Station,Light Rail,2398,55,80,2.5,38.5,yes
+5652301000,181 BROADWAY,Commercial,320,20748,9,,688967,613202,2,E Street Station,Light Rail,1330,55,80,2.5,38.1,yes
+5720803500,601 BROADWAY,Commercial,210,20618,1,,816000,346800,2,H Street Station,Light Rail,2517,55,80,2.5,37.9,yes
+6170721200,1180 INDUSTRIAL BLVD,Government,000,16415,0,,0,0,2,Palomar Street Station,Light Rail,580,65,100,3.0,37.7,no (public or institutional)
+6221023800,691 ANITA ST,Industrial,430,20435,0,,248520,415958,2,Palomar Street Station,Light Rail,1732,55,80,2.5,37.5,yes
+6220722400,725 BELVIA LN,Residential,110,16273,1,,21405,66627,2,Palomar Street Station,Light Rail,1296,65,100,3.0,37.4,yes
+7600480102,550 TIDELANDS AVE,Commercial,351,20238,1,,225000,225000,2,H Street Station,Light Rail,2506,55,80,2.5,37.2,yes
+5710622100,666 H ST,Commercial,350,16152,0,,280130,512973,2,H Street Station,Light Rail,946,65,100,3.0,37.1,yes
+5670325400,690 E ST,Commercial,311,16139,0,,256235,0,2,E Street Station,Light Rail,907,65,100,3.0,37.1,yes
+5672122100,429 BROADWAY,Commercial,210,20141,1,,935788,1104080,2,H Street Station,Light Rail,1992,55,80,2.5,37.0,yes
+5720803400,619 BROADWAY,Commercial,350,20070,0,,274758,688345,2,H Street Station,Light Rail,2613,55,80,2.5,36.9,yes
+5650311800,40 OAKLAWN AVE,Residential,140,20058,14,,2164864,2408410,2,E Street Station,Light Rail,2442,55,80,2.5,36.8,yes
+5672322400,569 H ST,Commercial,355,19914,1,,1654941,2175945,2,H Street Station,Light Rail,2244,55,80,2.5,36.6,yes
+6170601600,800 PALOMAR ST,Commercial,270,15812,1,,1316633,221294,2,Palomar Street Station,Light Rail,1028,65,100,3.0,36.3,yes
+6220728200,,Commercial,200,15825,0,,133246,0,2,Palomar Street Station,Light Rail,1152,65,100,3.0,36.3,yes
+6220726100,805 DOROTHY ST,Residential,110,19620,1,,91514,43863,2,Palomar Street Station,Light Rail,1320,55,80,2.5,36.0,yes
+6220716200,802 DOROTHY ST,Residential,130,15672,2,,186838,97474,2,Palomar Street Station,Light Rail,1178,65,100,3.0,36.0,yes
+6220207500,1256 INDUSTRIAL BLVD,Residential,109,11207,2,,163344,551885,2,Palomar Street Station,Light Rail,162,85,140,4.0,36.0,yes
+5670310600,700 E ST,Commercial,350,15670,1,,914754,264057,2,E Street Station,Light Rail,433,65,100,3.0,36.0,yes
+6220716300,804 DOROTHY ST,Residential,130,15573,2,,268762,294817,2,Palomar Street Station,Light Rail,1084,65,100,3.0,35.8,yes
+5710502400,502 BROADWAY,Commercial,350,19520,0,,1003428,992670,2,H Street Station,Light Rail,1722,55,80,2.5,35.8,yes
+5671402400,399 BROADWAY,Commercial,210,19491,1,,1080934,1591821,2,H Street Station,Light Rail,2188,55,80,2.5,35.8,yes
+5672122000,435 BROADWAY,Commercial,210,19461,0,,845334,691632,2,H Street Station,Light Rail,1961,55,80,2.5,35.7,yes
+5713304600,,Industrial,400,19445,0,,849708,0,2,H Street Station,Light Rail,1460,55,80,2.5,35.7,yes
+5650311900,45 WOODLAWN AVE,Residential,130,19428,3,,147979,141149,2,E Street Station,Light Rail,2286,55,80,2.5,35.7,yes
+5650600900,82 BROADWAY,Commercial,210,19378,0,,175066,24943,2,E Street Station,Light Rail,2374,55,80,2.5,35.6,yes
+5670531500,285 BROADWAY,Commercial,250,19305,1,,1393350,1540260,2,E Street Station,Light Rail,2109,55,80,2.5,35.5,yes
+5650311300,30 OAKLAWN AVE,Residential,130,19353,4,,659937,518978,2,E Street Station,Light Rail,2545,55,80,2.5,35.5,yes
+5650310200,33 WOODLAWN AVE,Residential,140,19176,8,,266502,379375,2,E Street Station,Light Rail,2391,55,80,2.5,35.2,yes
+6182003901,,Government,867,19068,0,,0,0,2,Palomar Street Station,Light Rail,1393,55,80,2.5,35.0,no (public or institutional)
+5650600400,70 BROADWAY,Commercial,260,19049,41,,614785,1844382,2,E Street Station,Light Rail,2536,55,80,2.5,35.0,yes
+6220710400,799 ADA ST,Residential,111,15185,1,,607243,69555,2,Palomar Street Station,Light Rail,865,65,100,3.0,34.9,yes
+6222301900,1496 JAYKEN WAY,Industrial,412,15145,1,,353951,863472,2,Palomar Street Station,Light Rail,1154,65,100,3.0,34.8,yes
+6220205100,,Commercial,200,15087,0,,709000,0,2,Palomar Street Station,Light Rail,803,65,100,3.0,34.6,yes
+6182910400,577 OXFORD ST,Residential,140,18856,12,,1461282,1948377,2,Palomar Street Station,Light Rail,2227,55,80,2.5,34.6,yes
+5670320400,235 WOODLAWN AVE,Commercial,260,15061,46,,489856,565220,2,E Street Station,Light Rail,607,65,100,3.0,34.6,yes
+6221903100,,Industrial,400,18738,0,,105466,0,2,Palm Avenue Station,Light Rail,2322,55,80,2.5,34.4,yes
+5710622200,662 H ST,Commercial,210,14813,1,,348682,232441,2,H Street Station,Light Rail,1066,65,100,3.0,34.0,yes
+5710611000,698 H ST,Commercial,210,14683,1,,1298917,730641,2,H Street Station,Light Rail,683,65,100,3.0,33.7,yes
+6220726000,809 DOROTHY ST,Residential,110,18277,1,,94565,141851,2,Palomar Street Station,Light Rail,1365,55,80,2.5,33.6,yes
+6222303400,1595 JAYKEN WAY,Industrial,412,18309,1,,883263,794937,2,Palomar Street Station,Light Rail,1879,55,80,2.5,33.6,yes
+5672001500,444 BROADWAY,Commercial,350,18209,0,,435416,108832,2,H Street Station,Light Rail,1748,55,80,2.5,33.4,yes
+5672112300,580 G ST,Residential,150,18195,28,,545336,888464,2,H Street Station,Light Rail,2296,55,80,2.5,33.4,yes
+5652900700,42 WOODLAWN AVE,Residential,150,18149,17,,998121,1178987,2,E Street Station,Light Rail,2267,55,80,2.5,33.3,yes
+5672010500,665 H ST,Commercial,210,14444,1,,888613,413070,2,H Street Station,Light Rail,1017,65,100,3.0,33.2,yes
+5710400600,502 WOODLAWN AVE,Residential,140,14477,15,,1254518,975733,2,H Street Station,Light Rail,513,65,100,3.0,33.2,yes
+5652502900,553 E ST,Residential,140,17862,6,,969000,581400,2,E Street Station,Light Rail,2511,55,80,2.5,32.8,yes
+6182003100,,Government,000,17798,0,,0,0,2,Palomar Street Station,Light Rail,1393,55,80,2.5,32.7,no (public or institutional)
+5672005300,416 BROADWAY,Commercial,210,17794,1,,2059380,1160046,2,H Street Station,Light Rail,1821,55,80,2.5,32.7,yes
+7762202110,1225 FRONTAGE RD,Unknown,069,14193,4,,351902,285099,2,Palomar Street Station,Light Rail,1021,65,100,3.0,32.6,yes
+5650310100,698 SEA VALE ST,Residential,140,17771,5,,659937,813717,2,E Street Station,Light Rail,2496,55,80,2.5,32.6,yes
+6220110100,,Industrial,400,17635,0,,175000,0,2,Palomar Street Station,Light Rail,2101,55,80,2.5,32.4,yes
+5670902200,372 BROADWAY,Commercial,260,17662,22,,1171956,1302174,2,H Street Station,Light Rail,2050,55,80,2.5,32.4,yes
+6222303200,1563 JAYKEN WAY,Industrial,412,17602,0,,391471,510398,2,Palomar Street Station,Light Rail,1654,55,80,2.5,32.3,yes
+6182803000,,Government,000,14037,0,,0,0,2,Palomar Street Station,Light Rail,288,65,100,3.0,32.2,no (public or institutional)
+6220715500,807 ADA ST,Residential,120,13972,2,,42649,288479,2,Palomar Street Station,Light Rail,965,65,100,3.0,32.1,yes
+6222303300,1579 JAYKEN WAY,Industrial,412,17493,0,,399302,354101,2,Palomar Street Station,Light Rail,1763,55,80,2.5,32.1,yes
+5652303100,196 BROADWAY,Commercial,270,17248,1,,1017546,324764,2,E Street Station,Light Rail,1726,55,80,2.5,31.7,yes
+6222301800,656 MARSAT CT,Industrial,412,13773,1,,303384,710856,2,Palomar Street Station,Light Rail,1085,65,100,3.0,31.6,yes
+6220611000,,Industrial,400,17132,0,,160000,0,2,Palomar Street Station,Light Rail,2040,55,80,2.5,31.5,yes
+5653300300,591 D ST,Residential,140,17126,12,,1160583,1624817,2,E Street Station,Light Rail,2583,55,80,2.5,31.5,yes
+6220722300,719 BELVIA LN,Residential,111,13696,1,,22586,119979,2,Palomar Street Station,Light Rail,1300,65,100,3.0,31.4,yes
+6220717600,783 ADA ST,Residential,120,13638,2,,348173,435216,2,Palomar Street Station,Light Rail,770,65,100,3.0,31.3,yes
+5710400100,544 WOODLAWN AVE,Residential,140,13611,15,,1254518,975733,2,H Street Station,Light Rail,890,65,100,3.0,31.2,yes
+6220620100,,Industrial,400,16867,0,,165000,0,2,Palomar Street Station,Light Rail,2139,55,80,2.5,31.0,yes
+6170601700,,Commercial,311,13523,0,,627810,0,2,Palomar Street Station,Light Rail,1103,65,100,3.0,31.0,yes
+6222301700,664 MARSAT CT,Industrial,412,13506,1,,303384,550694,2,Palomar Street Station,Light Rail,1018,65,100,3.0,31.0,yes
+5653102900,,Government,000,13491,0,,0,0,2,E Street Station,Light Rail,284,65,100,3.0,31.0,no (public or institutional)
+6220120100,,Industrial,400,16697,0,,160000,0,2,Palomar Street Station,Light Rail,2097,55,80,2.5,30.7,yes
+5711110100,696 I ST,Residential,140,16648,12,,232565,355092,2,H Street Station,Light Rail,1695,55,80,2.5,30.6,yes
+5711110200,616 OAKLAWN AVE,Residential,140,16658,11,,335143,831802,2,H Street Station,Light Rail,1811,55,80,2.5,30.6,yes
+6222301600,664 MARSAT CT,Industrial,412,13308,1,,303384,550694,2,Palomar Street Station,Light Rail,956,65,100,3.0,30.5,yes
+5653300100,77 BROADWAY,Commercial,210,16569,0,,393783,79582,2,E Street Station,Light Rail,2570,55,80,2.5,30.4,yes
+6220726500,779 DOROTHY ST,Residential,120,13195,2,,882440,290559,2,Palomar Street Station,Light Rail,1106,65,100,3.0,30.3,yes
+6182100600,1135 BROADWAY,Commercial,210,16415,1,,918000,714000,2,Palomar Street Station,Light Rail,2427,55,80,2.5,30.1,yes
+5713301200,,Government,000,13113,0,,0,0,2,H Street Station,Light Rail,761,65,100,3.0,30.1,no (public or institutional)
+5670321600,236 BROADWAY,Commercial,210,16271,1,,664776,406245,2,E Street Station,Light Rail,1696,55,80,2.5,29.9,yes
+6182100200,1125 BROADWAY,Commercial,210,16236,1,,378966,169877,2,Palomar Street Station,Light Rail,2525,55,80,2.5,29.8,yes
+6220610100,883 DOROTHY ST,Residential,130,16160,2,,485794,176651,2,Palomar Street Station,Light Rail,1963,55,80,2.5,29.7,yes
+5671902800,689 H ST,Commercial,350,12937,0,,597927,137966,2,H Street Station,Light Rail,638,65,100,3.0,29.7,yes
+5710400300,528 WOODLAWN AVE,Residential,140,12935,15,,1254518,975733,2,H Street Station,Light Rail,724,65,100,3.0,29.7,yes
+6220122400,,Industrial,400,16090,0,,160000,0,2,Palomar Street Station,Light Rail,2100,55,80,2.5,29.6,yes
+6220723000,743 BELVIA LN,Residential,130,12838,2,,24055,173347,2,Palomar Street Station,Light Rail,1301,65,100,3.0,29.5,yes
+5671010300,309 BROADWAY,Commercial,210,16012,1,,928466,707954,2,E Street Station,Light Rail,2276,55,80,2.5,29.4,yes
+5671030903,573 PARK WAY,Residential,171,15999,10,,1318747,1890078,2,H Street Station,Light Rail,2586,55,80,2.5,29.4,yes
+6220727100,781 DOROTHY ST,Residential,120,12743,2,,380909,664694,2,Palomar Street Station,Light Rail,1171,65,100,3.0,29.3,yes
+6220717700,785 ADA ST,Residential,120,12708,2,,348173,435216,2,Palomar Street Station,Light Rail,793,65,100,3.0,29.2,yes
+5672200500,461 SMITH AVE,Residential,130,15885,3,,226015,460309,2,H Street Station,Light Rail,2557,55,80,2.5,29.2,yes
+6220716700,764 DOROTHY ST,Residential,110,12686,1,,71583,287131,2,Palomar Street Station,Light Rail,762,65,100,3.0,29.1,yes
+6220716800,760 DOROTHY ST,Residential,120,12685,2,,57094,320836,2,Palomar Street Station,Light Rail,725,65,100,3.0,29.1,yes
+6220412600,1430 BROADWAY,Industrial,460,15779,1,,62798,3760,2,Palomar Street Station,Light Rail,2189,55,80,2.5,29.0,yes
+5710400500,512 WOODLAWN AVE,Residential,140,12600,15,,1254518,975733,2,H Street Station,Light Rail,581,65,100,3.0,28.9,yes
+6220716100,824 DOROTHY ST,Residential,120,12563,2,,90772,242069,2,Palomar Street Station,Light Rail,1122,65,100,3.0,28.8,yes
+6182902000,554 PALOMAR ST,Residential,111,15595,1,,525399,108506,2,Palomar Street Station,Light Rail,2513,55,80,2.5,28.6,yes
+5650321700,39 OAKLAWN AVE,Residential,140,15547,9,,947036,1586285,2,E Street Station,Light Rail,2528,55,80,2.5,28.6,yes
+5672010400,673 H ST,Commercial,210,12405,1,,883263,292580,2,H Street Station,Light Rail,933,65,100,3.0,28.5,yes
+5710400200,536 WOODLAWN AVE,Residential,140,12330,15,,1254518,975733,2,H Street Station,Light Rail,809,65,100,3.0,28.3,yes
+6170720500,1187 TRENTON AVE,Residential,130,12293,2,,119720,130534,2,Palomar Street Station,Light Rail,573,65,100,3.0,28.2,yes
+6220811800,,Government,000,12240,0,,0,0,2,Palomar Street Station,Light Rail,690,65,100,3.0,28.1,no (public or institutional)
+5710400400,520 WOODLAWN AVE,Residential,140,12238,15,,1254518,975733,2,H Street Station,Light Rail,652,65,100,3.0,28.1,yes
+5651703300,580 D ST,Residential,140,15152,9,,683285,655950,2,E Street Station,Light Rail,2523,55,80,2.5,27.8,yes
+5671031000,571 PARK WAY,Residential,111,15056,1,,178303,42567,2,H Street Station,Light Rail,2631,55,80,2.5,27.7,yes
+6170601200,,Industrial,400,15038,0,,339769,0,2,Palomar Street Station,Light Rail,1528,55,80,2.5,27.6,yes
+6222302100,1413 JAYKEN WAY,Industrial,412,12025,1,,850000,750000,2,Palomar Street Station,Light Rail,1279,65,100,3.0,27.6,yes
+6220726900,789 DOROTHY ST,Residential,130,11958,2,,163280,223570,2,Palomar Street Station,Light Rail,1310,65,100,3.0,27.5,yes
+5710500800,556 BROADWAY,Commercial,350,14935,1,,346000,1189000,2,H Street Station,Light Rail,1892,55,80,2.5,27.4,yes
+5671010400,303 BROADWAY,Commercial,350,14938,1,,841421,470034,2,E Street Station,Light Rail,2223,55,80,2.5,27.4,yes
+5651701300,557 FLOWER ST,Residential,140,14808,7,,210536,331127,2,E Street Station,Light Rail,2622,55,80,2.5,27.2,yes
+6220715000,810 DOROTHY ST,Residential,120,11799,2,,411264,384623,2,Palomar Street Station,Light Rail,1008,65,100,3.0,27.1,yes
+6220812402,,Government,867,14707,0,,220910,0,2,Palomar Street Station,Light Rail,1556,55,80,2.5,27.0,no (public or institutional)
+5720804800,586 I ST,Residential,110,14672,1,,409155,213044,2,H Street Station,Light Rail,2629,55,80,2.5,26.9,yes
+5671030800,577 PARK WAY,Residential,130,14641,4,,396125,311103,2,H Street Station,Light Rail,2544,55,80,2.5,26.9,yes
+6170800900,,Industrial,400,14401,0,,117456,0,2,Palomar Street Station,Light Rail,1907,55,80,2.5,26.4,yes
+6220110200,895 PALOMAR ST,Institutional,790,14398,1,,848966,419177,2,Palomar Street Station,Light Rail,2106,55,80,2.5,26.4,no (public or institutional)
+5652301200,647 E ST,Commercial,210,11517,1,,466646,1030553,2,E Street Station,Light Rail,1273,65,100,3.0,26.4,yes
+6220721100,733 DOROTHY ST,Residential,111,11471,1,,300656,91954,2,Palomar Street Station,Light Rail,1017,65,100,3.0,26.3,yes
+5670900400,736 F ST,Industrial,460,11437,1,,1326510,318362,2,E Street Station,Light Rail,1102,65,100,3.0,26.3,yes
+5672310100,453 BROADWAY,Commercial,210,14289,1,,1504500,1147500,2,H Street Station,Light Rail,1936,55,80,2.5,26.2,yes
+6220202600,792 ADA ST,Residential,130,11365,2,,145999,249251,2,Palomar Street Station,Light Rail,750,65,100,3.0,26.1,yes
+6222304400,632 MARSAT CT,Industrial,412,14219,1,,326694,424705,2,Palomar Street Station,Light Rail,1421,55,80,2.5,26.1,yes
+6220724700,735 DOROTHY ST,Residential,130,11321,2,,69503,241097,2,Palomar Street Station,Light Rail,1023,65,100,3.0,26.0,yes
+6220716000,820 DOROTHY ST,Residential,120,11239,2,,179358,172953,2,Palomar Street Station,Light Rail,1196,65,100,3.0,25.8,yes
+6220725100,742 BELVIA LN,Residential,110,11163,1,,488155,81818,2,Palomar Street Station,Light Rail,1181,65,100,3.0,25.6,yes
+5672700402,464 COLORADO AVE,Residential,171,7956,4,,251721,416207,2,H Street Station,Light Rail,174,85,140,4.0,25.6,yes
+5653102000,,Government,000,11162,0,,0,0,2,E Street Station,Light Rail,301,65,100,3.0,25.6,no (public or institutional)
+6220206200,1225 EAST FRONTAGE RD,Commercial,320,11104,0,,215462,0,2,Palomar Street Station,Light Rail,1073,65,100,3.0,25.5,yes
+6220721200,729 DOROTHY ST,Residential,120,11119,2,,423212,288916,2,Palomar Street Station,Light Rail,1015,65,100,3.0,25.5,yes
+5710501400,625 I ST,Residential,140,13897,8,,603733,941826,2,H Street Station,Light Rail,2038,55,80,2.5,25.5,yes
+6220725500,735 BELVIA LN,Residential,111,11077,1,,700000,160000,2,Palomar Street Station,Light Rail,1298,65,100,3.0,25.4,yes
+5651701400,559 FLOWER ST,Residential,140,13818,8,,642287,450967,2,E Street Station,Light Rail,2578,55,80,2.5,25.4,yes
+5672700502,468 COLORADO AVE,Residential,171,7857,4,,436833,761026,2,H Street Station,Light Rail,101,85,140,4.0,25.3,yes
+5671010200,317 BROADWAY,Commercial,210,13669,1,,783392,783392,2,E Street Station,Light Rail,2348,55,80,2.5,25.1,yes
+5652402700,593 E ST,Commercial,380,13690,1,,122912,546657,2,E Street Station,Light Rail,2035,55,80,2.5,25.1,yes
+5672110100,405 BROADWAY,Commercial,210,13635,1,,326391,307313,2,H Street Station,Light Rail,2098,55,80,2.5,25.0,yes
+6220511100,875 ADA ST,Residential,110,13487,1,,32488,33667,2,Palomar Street Station,Light Rail,1810,55,80,2.5,24.8,yes
+6220712400,715 ADA ST,Residential,111,10804,1,,188401,219802,2,Palomar Street Station,Light Rail,378,65,100,3.0,24.8,yes
+5650511400,78 OAKLAWN AVE,Residential,140,13493,7,,223862,380568,2,E Street Station,Light Rail,1979,55,80,2.5,24.8,yes
+6220620400,,Industrial,400,13339,0,,130000,0,2,Palomar Street Station,Light Rail,2232,55,80,2.5,24.5,yes
+6220717200,798 DOROTHY ST,Residential,110,10659,1,,17326,96560,2,Palomar Street Station,Light Rail,1136,65,100,3.0,24.5,yes
+5670411600,201 BROADWAY,Commercial,210,13338,1,,1055370,1233972,2,E Street Station,Light Rail,1925,55,80,2.5,24.5,yes
+6222304300,624 MARSAT CT,Industrial,412,13216,1,,641193,641193,2,Palomar Street Station,Light Rail,1498,55,80,2.5,24.3,yes
+5650321000,639 CHULA VISTA ST,Residential,140,13246,6,,1061208,721621,2,E Street Station,Light Rail,2451,55,80,2.5,24.3,yes
+5672312200,471 BROADWAY,Commercial,380,13186,0,,410885,422519,2,H Street Station,Light Rail,1930,55,80,2.5,24.2,yes
+6170710300,,Industrial,400,10488,0,,167889,0,2,Palomar Street Station,Light Rail,1011,65,100,3.0,24.1,yes
+6220715600,1493 FRONTAGE RD,Residential,110,10378,1,,52072,56598,2,Palomar Street Station,Light Rail,1261,65,100,3.0,23.8,yes
+5671401900,581 G ST,Residential,130,12953,3,,54870,19995,2,H Street Station,Light Rail,2364,55,80,2.5,23.8,yes
+5671400300,590 PARK WAY,Commercial,210,12948,0,,94944,130056,2,H Street Station,Light Rail,2338,55,80,2.5,23.8,yes
+5671402300,580 PARK WAY,Residential,110,12959,1,,54870,14816,2,H Street Station,Light Rail,2425,55,80,2.5,23.8,yes
+6170721300,1193 TRENTON AVE,Residential,110,10308,1,,41185,27535,2,Palomar Street Station,Light Rail,476,65,100,3.0,23.7,yes
+6182904100,1299 BROADWAY,Commercial,350,12918,1,,696950,696950,2,Palomar Street Station,Light Rail,1986,55,80,2.5,23.7,yes
+6220715800,814 DOROTHY ST,Residential,120,10264,4,,116653,332749,2,Palomar Street Station,Light Rail,1296,65,100,3.0,23.6,yes
+6220721900,,Commercial,200,10300,0,,200461,0,2,Palomar Street Station,Light Rail,1310,65,100,3.0,23.6,yes
+6220717100,794 DOROTHY ST,Residential,120,10231,2,,152491,220269,2,Palomar Street Station,Light Rail,1092,65,100,3.0,23.5,yes
+6220510200,,Industrial,400,12731,0,,165000,0,2,Palomar Street Station,Light Rail,2146,55,80,2.5,23.4,yes
+6220716600,762 DOROTHY ST,Residential,120,10205,2,,142189,213286,2,Palomar Street Station,Light Rail,836,65,100,3.0,23.4,yes
+6170721000,1190 INDUSTRIAL BLVD,Residential,111,10132,1,,210150,111639,2,Palomar Street Station,Light Rail,489,65,100,3.0,23.3,yes
+5711230600,616 BROADWAY,Commercial,210,12630,1,,105073,74903,2,H Street Station,Light Rail,2493,55,80,2.5,23.2,yes
+5672110200,590 G ST,Commercial,210,12585,1,,173374,102141,2,H Street Station,Light Rail,2200,55,80,2.5,23.1,yes
+6220611300,869 DOROTHY ST,Residential,110,12526,1,,256230,44835,2,Palomar Street Station,Light Rail,1798,55,80,2.5,23.0,yes
+6220410500,,Government,000,12441,0,,0,0,2,Palomar Street Station,Light Rail,1702,55,80,2.5,22.8,no (public or institutional)
+6220710700,751 ADA ST,Residential,110,9920,1,,147254,577971,2,Palomar Street Station,Light Rail,542,65,100,3.0,22.8,yes
+5650320700,653 CHULA VISTA ST,Residential,130,12409,4,,458193,678530,2,E Street Station,Light Rail,2332,55,80,2.5,22.8,yes
+6220510600,,Industrial,400,12064,0,,155000,0,2,Palomar Street Station,Light Rail,2110,55,80,2.5,22.2,yes
+5670530400,265 BROADWAY,Commercial,310,12114,0,,164934,87926,2,E Street Station,Light Rail,2024,55,80,2.5,22.2,yes
+6220727300,775 DOROTHY ST,Residential,120,9570,2,,711009,288034,2,Palomar Street Station,Light Rail,1254,65,100,3.0,22.0,yes
+5651623100,110 BROADWAY,Commercial,210,11989,1,,199337,252744,2,E Street Station,Light Rail,2172,55,80,2.5,22.0,yes
+5651611201,146 MADISON AVE,Residential,172,11958,4,,362656,729539,2,E Street Station,Light Rail,1655,55,80,2.5,22.0,yes
+6220120300,885 STELLA ST,Residential,130,11902,2,,221584,147720,2,Palomar Street Station,Light Rail,1970,55,80,2.5,21.9,yes
+5671030100,355 BROADWAY,Commercial,390,11906,1,,223907,245588,2,H Street Station,Light Rail,2482,55,80,2.5,21.9,yes
+5671030300,365 BROADWAY,Commercial,310,11930,0,,384380,470000,2,H Street Station,Light Rail,2388,55,80,2.5,21.9,yes
+5670902500,396 BROADWAY,Commercial,350,11886,0,,197453,85147,2,H Street Station,Light Rail,1971,55,80,2.5,21.8,yes
+5670411900,241 BROADWAY,Commercial,210,11792,1,,574227,612510,2,E Street Station,Light Rail,1935,55,80,2.5,21.7,yes
+5650511900,661 D ST,Residential,140,11777,5,,260035,251369,2,E Street Station,Light Rail,1780,55,80,2.5,21.6,yes
+6220725400,731 BELVIA LN,Residential,109,9242,2,,413625,238703,2,Palomar Street Station,Light Rail,1296,65,100,3.0,21.2,yes
+6220726400,777 DOROTHY ST,Residential,120,9225,2,,452627,232114,2,Palomar Street Station,Light Rail,1193,65,100,3.0,21.2,yes
+6170720400,1185 TRENTON AVE,Residential,130,9130,3,,306766,199676,2,Palomar Street Station,Light Rail,664,65,100,3.0,21.0,yes
+6220726600,797 DOROTHY ST,Residential,120,9096,2,,165740,186380,2,Palomar Street Station,Light Rail,1242,65,100,3.0,20.9,yes
+6220716900,760 DOROTHY ST,Residential,120,9124,2,,406202,232114,2,Palomar Street Station,Light Rail,790,65,100,3.0,20.9,yes
+5711122000,609 OAKLAWN AVE,Residential,130,11376,4,,120166,162916,2,H Street Station,Light Rail,1856,55,80,2.5,20.9,yes
+5670530100,249 BROADWAY,Commercial,210,11350,0,,274094,327682,2,E Street Station,Light Rail,1978,55,80,2.5,20.8,yes
+6220727600,783 DOROTHY ST,Residential,120,9021,2,,143539,133969,2,Palomar Street Station,Light Rail,1251,65,100,3.0,20.7,yes
+5672112200,415 BROADWAY,Commercial,210,11290,1,,985134,361208,2,H Street Station,Light Rail,2045,55,80,2.5,20.7,yes
+6220715400,803 ADA ST,Residential,110,8992,1,,74993,117847,2,Palomar Street Station,Light Rail,930,65,100,3.0,20.6,yes
+5711210700,620 W MANOR DR,Residential,110,11211,1,,28947,32488,2,H Street Station,Light Rail,2117,55,80,2.5,20.6,yes
+6220207400,1262 INDUSTRIAL BLVD,Residential,111,8925,1,,261056,391585,2,Palomar Street Station,Light Rail,291,65,100,3.0,20.5,yes
+6170600100,,Industrial,400,11043,0,,403299,0,2,Palomar Street Station,Light Rail,1510,55,80,2.5,20.3,yes
+5650320100,660 SEA VALE ST,Residential,150,11028,11,,843302,522706,2,E Street Station,Light Rail,2606,55,80,2.5,20.3,yes
+6220726700,793 DOROTHY ST,Residential,120,8791,2,,160764,241150,2,Palomar Street Station,Light Rail,1308,65,100,3.0,20.2,yes
+6220722100,1590 INDUSTRIAL BLVD,Residential,111,11022,1,,85942,64941,2,Palomar Street Station,Light Rail,1511,55,80,2.5,20.2,yes
+5650320500,43 OAKLAWN AVE,Residential,130,11004,4,,162475,142162,2,E Street Station,Light Rail,2474,55,80,2.5,20.2,yes
+5650320600,49 OAKLAWN AVE,Residential,140,10996,6,,274443,714646,2,E Street Station,Light Rail,2419,55,80,2.5,20.2,yes
+6220721300,721 DOROTHY ST,Residential,130,8750,2,,19237,20001,2,Palomar Street Station,Light Rail,1015,65,100,3.0,20.1,yes
+5672600101,736 G ST,Residential,171,8709,4,,328976,512494,2,H Street Station,Light Rail,872,65,100,3.0,20.0,yes
+6170710400,1187 WALNUT AVE,Industrial,430,8679,1,,139104,103924,2,Palomar Street Station,Light Rail,962,65,100,3.0,19.9,yes
+6220206400,822 ADA ST,Residential,120,8649,2,,147476,80923,2,Palomar Street Station,Light Rail,1109,65,100,3.0,19.9,yes
+6220714000,758 DOROTHY ST,Residential,120,8655,2,,521172,368828,2,Palomar Street Station,Light Rail,876,65,100,3.0,19.9,yes
+5670324300,298 BROADWAY,Commercial,360,10835,0,,217690,43520,2,E Street Station,Light Rail,1941,55,80,2.5,19.9,yes
+6170711300,1160 TRENTON AVE,Residential,130,8606,4,,193161,478333,2,Palomar Street Station,Light Rail,814,65,100,3.0,19.8,yes
+6170710700,1197 WALNUT AVE,Industrial,430,8642,1,,329967,779410,2,Palomar Street Station,Light Rail,855,65,100,3.0,19.8,yes
+6220727400,773 DOROTHY ST,Residential,120,8618,2,,438062,227563,2,Palomar Street Station,Light Rail,1318,65,100,3.0,19.8,yes
+6182101500,1187 BROADWAY,Commercial,350,10791,0,,116728,366828,2,Palomar Street Station,Light Rail,2120,55,80,2.5,19.8,yes
+5650601200,98 BROADWAY,Commercial,210,10768,0,,190686,268703,2,E Street Station,Light Rail,2298,55,80,2.5,19.8,yes
+6170710600,1197 WALNUT AVE,Industrial,430,8578,1,,375481,563222,2,Palomar Street Station,Light Rail,899,65,100,3.0,19.7,yes
+6220724300,734 BELVIA LN,Residential,110,8534,1,,153686,76836,2,Palomar Street Station,Light Rail,1200,65,100,3.0,19.6,yes
+6220722000,1576 INDUSTRIAL BLVD,Commercial,210,10676,1,,152376,82179,2,Palomar Street Station,Light Rail,1411,55,80,2.5,19.6,yes
+5710500900,560 BROADWAY,Commercial,350,10662,1,,568452,653394,2,H Street Station,Light Rail,1931,55,80,2.5,19.6,yes
+5651622700,142 BROADWAY,Commercial,210,10602,0,,149852,36436,2,E Street Station,Light Rail,1940,55,80,2.5,19.5,yes
+5650520200,650 CHULA VISTA ST,Residential,111,10594,1,,222148,81013,2,E Street Station,Light Rail,2225,55,80,2.5,19.5,yes
+6220715900,816 DOROTHY ST,Residential,111,8450,1,,295832,113781,2,Palomar Street Station,Light Rail,1252,65,100,3.0,19.4,yes
+6220714400,754 DOROTHY ST,Residential,110,8430,1,,32737,33387,2,Palomar Street Station,Light Rail,856,65,100,3.0,19.4,yes
+5650400600,47 MADISON AVE,Residential,140,10574,6,,188113,282175,2,E Street Station,Light Rail,2640,55,80,2.5,19.4,yes
+5653300200,91 BROADWAY,Commercial,260,10578,15,,1623648,1623648,2,E Street Station,Light Rail,2502,55,80,2.5,19.4,yes
+5650511300,80 OAKLAWN AVE,Residential,140,10484,5,,883263,480274,2,E Street Station,Light Rail,1927,55,80,2.5,19.3,yes
+5672701001,443 COLORADO AVE,Residential,171,8311,4,,272026,553226,2,H Street Station,Light Rail,460,65,100,3.0,19.1,yes
+5672002400,647 H ST,Commercial,210,8276,0,,125104,125104,2,H Street Station,Light Rail,1237,65,100,3.0,19.0,yes
+5672701102,444 WOODLAWN AVE,Residential,171,8283,4,,487369,487584,2,H Street Station,Light Rail,513,65,100,3.0,19.0,yes
+5671030600,355 BROADWAY,Residential,120,10359,2,,441631,198733,2,H Street Station,Light Rail,2573,55,80,2.5,19.0,yes
+5651611000,135 JEFFERSON AVE,Residential,130,10328,4,,639753,454934,2,E Street Station,Light Rail,1586,55,80,2.5,19.0,yes
+5650321102,46 MADISON AVE,Residential,172,10329,3,,241508,1039148,2,E Street Station,Light Rail,2514,55,80,2.5,19.0,yes
+5650510500,85 WOODLAWN AVE,Residential,120,10347,2,,676260,208080,2,E Street Station,Light Rail,1860,55,80,2.5,19.0,yes
+6222302000,1497 JAYKEN WAY,Industrial,410,10315,1,,338088,374313,2,Palomar Street Station,Light Rail,1339,55,80,2.5,18.9,yes
+5650520500,85 OAKLAWN AVE,Residential,140,10308,6,,966070,524437,2,E Street Station,Light Rail,2041,55,80,2.5,18.9,yes
+5671030700,583 PARK WAY,Residential,140,10295,10,,625537,938307,2,H Street Station,Light Rail,2501,55,80,2.5,18.9,yes
+6220207600,1260 INDUSTRIAL BLVD,Residential,111,5858,1,,140354,171543,2,Palomar Street Station,Light Rail,94,85,140,4.0,18.8,yes
+5672701406,464 WOODLAWN AVE,Residential,171,8202,4,,552498,385062,2,H Street Station,Light Rail,349,65,100,3.0,18.8,yes
+5650520600,87 OAKLAWN AVE,Residential,110,10219,1,,111922,57552,2,E Street Station,Light Rail,1993,55,80,2.5,18.8,yes
+5672600401,424 COLORADO AVE,Residential,171,8163,4,,263001,463182,2,H Street Station,Light Rail,635,65,100,3.0,18.7,yes
+5650520100,660 CHULA VISTA ST,Residential,110,10180,1,,212314,339722,2,E Street Station,Light Rail,2179,55,80,2.5,18.7,yes
+5650520400,83 OAKLAWN AVE,Residential,111,10179,1,,253776,159514,2,E Street Station,Light Rail,2087,55,80,2.5,18.7,yes
+5671030500,587 PARK WAY,Residential,100,10161,0,,306466,0,2,H Street Station,Light Rail,2459,55,80,2.5,18.7,yes
+6220611200,868 ELISE ST,Residential,110,10115,1,,153686,87591,2,Palomar Street Station,Light Rail,1917,55,80,2.5,18.6,yes
+6220727700,785 DOROTHY ST,Residential,120,8095,2,,19995,68780,2,Palomar Street Station,Light Rail,1309,65,100,3.0,18.6,yes
+5650510200,688 CHULA VISTA ST,Residential,140,10125,6,,920066,541216,2,E Street Station,Light Rail,2043,55,80,2.5,18.6,yes
+5650311600,44 OAKLAWN AVE,Residential,130,10139,4,,150676,421908,2,E Street Station,Light Rail,2390,55,80,2.5,18.6,yes
+6220611100,,Industrial,400,10085,0,,125000,0,2,Palomar Street Station,Light Rail,1978,55,80,2.5,18.5,yes
+5672601301,716 G ST,Residential,171,8074,4,,619959,803470,2,H Street Station,Light Rail,930,65,100,3.0,18.5,yes
+5672601502,416 WOODLAWN AVE,Residential,171,8045,4,,384947,494229,2,H Street Station,Light Rail,783,65,100,3.0,18.5,yes
+5672601201,724 G ST,Residential,171,8065,4,,458271,579652,2,H Street Station,Light Rail,902,65,100,3.0,18.5,yes
+5672600302,416 COLORADO AVE,Residential,171,8068,4,,659143,567412,2,H Street Station,Light Rail,715,65,100,3.0,18.5,yes
+5710500400,516 MADISON AVE,Residential,140,10017,8,,513343,664038,2,H Street Station,Light Rail,1336,55,80,2.5,18.4,yes
+5672701204,450 WOODLAWN AVE,Residential,171,8023,4,,281097,341388,2,H Street Station,Light Rail,450,65,100,3.0,18.4,yes
+5672700703,463 COLORADO AVE,Residential,171,8019,4,,268462,407608,2,H Street Station,Light Rail,268,65,100,3.0,18.4,yes
+5672600202,410 COLORADO AVE,Residential,171,8025,4,,471433,474891,2,H Street Station,Light Rail,793,65,100,3.0,18.4,yes
+5672600603,436 COLORADO AVE,Residential,171,8025,4,,589223,607755,2,H Street Station,Light Rail,480,65,100,3.0,18.4,yes
+5650511200,86 OAKLAWN AVE,Residential,130,10025,3,,257645,382867,2,E Street Station,Light Rail,1878,55,80,2.5,18.4,yes
+5672700904,449 COLORADO AVE,Residential,171,7954,4,,464004,615538,2,H Street Station,Light Rail,390,65,100,3.0,18.3,yes
+5672700104,444 COLORADO AVE,Residential,171,7959,4,,262735,458866,2,H Street Station,Light Rail,402,65,100,3.0,18.3,yes
+5672602304,704 G ST,Residential,171,7990,4,,150423,300708,2,H Street Station,Light Rail,991,65,100,3.0,18.3,yes
+5672601603,424 WOODLAWN AVE,Residential,171,7953,4,,451540,671374,2,H Street Station,Light Rail,711,65,100,3.0,18.3,yes
+5672601004,415 COLORADO AVE,Residential,171,7985,4,,178255,381317,2,H Street Station,Light Rail,749,65,100,3.0,18.3,yes
+5672601101,409 COLORADO AVE,Residential,171,7975,4,,331313,531552,2,H Street Station,Light Rail,825,65,100,3.0,18.3,yes
+5650510600,89 WOODLAWN AVE,Residential,130,9985,4,,267052,247968,2,E Street Station,Light Rail,1808,55,80,2.5,18.3,yes
+5672700304,456 COLORADO AVE,Residential,171,7910,4,,532473,639138,2,H Street Station,Light Rail,251,65,100,3.0,18.2,yes
+5672601404,410 WOODLAWN AVE,Residential,171,7911,4,,645288,913410,2,H Street Station,Light Rail,856,65,100,3.0,18.2,yes
+5672600904,423 COLORADO AVE,Residential,171,7926,4,,398179,650182,2,H Street Station,Light Rail,674,65,100,3.0,18.2,yes
+5650321300,40 MADISON AVE,Residential,110,9937,1,,35074,44969,2,E Street Station,Light Rail,2609,55,80,2.5,18.2,yes
+6170710100,1173 WALNUT AVE,Residential,120,7901,2,,153624,62694,2,Palomar Street Station,Light Rail,1112,65,100,3.0,18.1,yes
+6220727800,787 DOROTHY ST,Residential,120,9788,2,,180809,183822,2,Palomar Street Station,Light Rail,1362,55,80,2.5,18.0,yes
+5672701302,456 WOODLAWN AVE,Residential,171,7856,4,,420808,392088,2,H Street Station,Light Rail,396,65,100,3.0,18.0,yes
+5672700202,450 COLORADO AVE,Residential,171,7844,4,,671348,781602,2,H Street Station,Light Rail,327,65,100,3.0,18.0,yes
+5672600502,430 COLORADO AVE,Residential,171,7848,4,,496501,651293,2,H Street Station,Light Rail,558,65,100,3.0,18.0,yes
+6220721600,1522 INDUSTRIAL BLVD,Residential,130,7810,2,,18816,72795,2,Palomar Street Station,Light Rail,1089,65,100,3.0,17.9,yes
+6220714500,752 DOROTHY ST,Residential,111,7787,1,,182945,104536,2,Palomar Street Station,Light Rail,839,65,100,3.0,17.9,yes
+5672700801,455 COLORADO AVE,Residential,171,7818,4,,145445,227984,2,H Street Station,Light Rail,326,65,100,3.0,17.9,yes
+5672601703,430 WOODLAWN AVE,Residential,171,7800,4,,200611,460450,2,H Street Station,Light Rail,641,65,100,3.0,17.9,yes
+5651703500,115 BROADWAY,Commercial,210,9759,1,,539795,124993,2,E Street Station,Light Rail,2280,55,80,2.5,17.9,yes
+5650510300,77 WOODLAWN AVE,Residential,130,9742,3,,137048,171314,2,E Street Station,Light Rail,1962,55,80,2.5,17.9,yes
+5672600802,429 COLORADO AVE,Residential,171,7750,4,,230309,325260,2,H Street Station,Light Rail,600,65,100,3.0,17.8,yes
+5650521300,86 MADISON AVE,Residential,140,9712,6,,812407,580291,2,E Street Station,Light Rail,2138,55,80,2.5,17.8,yes
+5650600500,76 BROADWAY,Commercial,210,9687,1,,359362,490044,2,E Street Station,Light Rail,2408,55,80,2.5,17.8,yes
+6170712200,1197 PALOMAR ST,Industrial,430,7707,1,,278763,0,2,Palomar Street Station,Light Rail,791,65,100,3.0,17.7,yes
+5650510100,694 CHULA VISTA ST,Residential,130,9597,4,,683400,825600,2,E Street Station,Light Rail,2015,55,80,2.5,17.6,yes
+5650311700,46 OAKLAWN AVE,Residential,130,9565,3,,256735,236984,2,E Street Station,Light Rail,2341,55,80,2.5,17.6,yes
+5672701501,468 WOODLAWN AVE,Residential,171,7643,4,,225720,469458,2,H Street Station,Light Rail,318,65,100,3.0,17.5,yes
+5651611100,147 JEFFERSON AVE,Residential,110,9509,2,,168950,246710,2,E Street Station,Light Rail,1543,55,80,2.5,17.5,yes
+5650520300,81 OAKLAWN AVE,Residential,130,9527,4,,1298917,703580,2,E Street Station,Light Rail,2135,55,80,2.5,17.5,yes
+5650321200,44 MADISON AVE,Residential,130,9535,4,,557160,454187,2,E Street Station,Light Rail,2563,55,80,2.5,17.5,yes
+5650510400,81 WOODLAWN AVE,Residential,120,9536,2,,115459,131430,2,E Street Station,Light Rail,1913,55,80,2.5,17.5,yes
+5650600700,80 BROADWAY,Commercial,280,9520,0,,191877,175881,2,E Street Station,Light Rail,2454,55,80,2.5,17.5,yes
+6170712000,1140 TRENTON AVE,Residential,130,7572,4,,413999,244718,2,Palomar Street Station,Light Rail,998,65,100,3.0,17.4,yes
+6170712500,1169 WALNUT AVE,Residential,110,7586,1,,95929,63948,2,Palomar Street Station,Light Rail,1202,65,100,3.0,17.4,yes
+5711130100,656 I ST,Residential,111,9491,1,,369791,142225,2,H Street Station,Light Rail,1940,55,80,2.5,17.4,yes
+5672700602,467 COLORADO AVE,Residential,171,7591,4,,801269,570007,2,H Street Station,Light Rail,227,65,100,3.0,17.4,yes
+5672602001,423 WOODLAWN AVE,Residential,171,7490,4,,413030,327424,2,H Street Station,Light Rail,790,65,100,3.0,17.2,yes
+6170711400,1152 TRENTON AVE,Residential,130,7442,2,,210949,188344,2,Palomar Street Station,Light Rail,866,65,100,3.0,17.1,yes
+5672310600,570 ROOSEVELT ST,Residential,130,9338,2,,557756,167325,2,H Street Station,Light Rail,2245,55,80,2.5,17.1,yes
+5652400100,151 BROADWAY,Commercial,210,9320,1,,214146,250510,2,E Street Station,Light Rail,2070,55,80,2.5,17.1,yes
+5670520400,274 ASH AVE,Residential,130,9273,4,,73844,108664,2,E Street Station,Light Rail,2215,55,80,2.5,17.0,yes
+5672701703,463 WOODLAWN AVE,Residential,171,7367,4,,412725,523243,2,H Street Station,Light Rail,492,65,100,3.0,16.9,yes
+5672702001,443 WOODLAWN AVE,Residential,171,7345,4,,199045,382655,2,H Street Station,Light Rail,615,65,100,3.0,16.9,yes
+5650521400,82 MADISON AVE,Residential,111,9218,1,,197488,57923,2,E Street Station,Light Rail,2183,55,80,2.5,16.9,yes
+6170711600,1142 TRENTON AVE,Residential,130,7299,3,,42150,73729,2,Palomar Street Station,Light Rail,953,65,100,3.0,16.8,yes
+6220912100,612 ANITA ST,Residential,111,9134,1,,185563,238582,2,Palomar Street Station,Light Rail,2268,55,80,2.5,16.8,yes
+6220713100,746 DOROTHY ST,Residential,120,7299,2,,422394,366273,2,Palomar Street Station,Light Rail,837,65,100,3.0,16.8,yes
+5711120200,676 I ST,Residential,111,9165,1,,29895,141798,2,H Street Station,Light Rail,1817,55,80,2.5,16.8,yes
+5672310700,562 ROOSEVELT ST,Residential,130,9156,2,,308437,220309,2,H Street Station,Light Rail,2321,55,80,2.5,16.8,yes
+5672701801,455 WOODLAWN AVE,Residential,171,7303,4,,681717,515979,2,H Street Station,Light Rail,525,65,100,3.0,16.8,yes
+5672601801,435 WOODLAWN AVE,Residential,171,7311,4,,274425,651655,2,H Street Station,Light Rail,669,65,100,3.0,16.8,yes
+5672602101,415 WOODLAWN AVE,Residential,171,7321,4,,264843,522010,2,H Street Station,Light Rail,856,65,100,3.0,16.8,yes
+5670520200,258 ASH AVE,Residential,130,9169,4,,184425,222848,2,E Street Station,Light Rail,2171,55,80,2.5,16.8,yes
+6170720300,1183 TRENTON AVE,Residential,130,7286,2,,107185,86059,2,Palomar Street Station,Light Rail,733,65,100,3.0,16.7,yes
+5711122100,682 I ST,Residential,130,9073,4,,89788,304239,2,H Street Station,Light Rail,1773,55,80,2.5,16.7,yes
+5672602203,409 WOODLAWN AVE,Residential,171,7254,4,,449166,641476,2,H Street Station,Light Rail,923,65,100,3.0,16.7,yes
+5670520600,286 ASH AVE,Residential,130,9075,4,,758548,496404,2,E Street Station,Light Rail,2270,55,80,2.5,16.7,yes
+5650521500,78 MADISON AVE,Residential,130,9098,3,,159896,176171,2,E Street Station,Light Rail,2226,55,80,2.5,16.7,yes
+6170712600,1171 WALNUT AVE,Residential,130,7212,4,,153686,290475,2,Palomar Street Station,Light Rail,1159,65,100,3.0,16.6,yes
+6170601800,,Industrial,400,7227,0,,313905,0,2,Palomar Street Station,Light Rail,1200,65,100,3.0,16.6,yes
+5672601901,429 WOODLAWN AVE,Residential,171,7239,4,,579235,588879,2,H Street Station,Light Rail,729,65,100,3.0,16.6,yes
+5670520100,254 ASH AVE,Residential,130,9045,4,,56996,89519,2,E Street Station,Light Rail,2153,55,80,2.5,16.6,yes
+5670520500,278 ASH AVE,Residential,140,9018,6,,955087,1036646,2,E Street Station,Light Rail,2243,55,80,2.5,16.6,yes
+5652402400,,Commercial,270,9060,0,,525276,0,2,E Street Station,Light Rail,1945,55,80,2.5,16.6,yes
+5711230700,624 BROADWAY,Commercial,210,8993,1,,120824,183210,2,H Street Station,Light Rail,2542,55,80,2.5,16.5,yes
+5672701902,449 WOODLAWN AVE,Residential,171,7179,4,,362935,452545,2,H Street Station,Light Rail,566,65,100,3.0,16.5,yes
+6170711000,1194 TRENTON AVE,Residential,140,7154,7,,339763,467173,2,Palomar Street Station,Light Rail,700,65,100,3.0,16.4,yes
+6220710900,747 ADA ST,Residential,110,7144,1,,16422,42385,2,Palomar Street Station,Light Rail,448,65,100,3.0,16.4,yes
+6220711000,741 ADA ST,Residential,110,7154,1,,16422,75073,2,Palomar Street Station,Light Rail,410,65,100,3.0,16.4,yes
+5711120700,631 OAKLAWN AVE,Residential,109,8907,2,,312414,331451,2,H Street Station,Light Rail,2113,55,80,2.5,16.4,yes
+6220511900,863 ADA ST,Residential,130,8869,3,,174017,514803,2,Palomar Street Station,Light Rail,1663,55,80,2.5,16.3,yes
+6170711500,1150 TRENTON AVE,Residential,130,7101,4,,203412,263689,2,Palomar Street Station,Light Rail,911,65,100,3.0,16.3,yes
+5711020100,605 COLORADO AVE,Residential,111,8850,1,,645000,200000,2,H Street Station,Light Rail,1605,55,80,2.5,16.3,yes
+5650520700,655 D ST,Residential,130,8877,2,,380906,154570,2,E Street Station,Light Rail,1900,55,80,2.5,16.3,yes
+6220520800,878 DOROTHY ST,Residential,110,8835,1,,150674,256149,2,Palomar Street Station,Light Rail,1959,55,80,2.5,16.2,yes
+6170710200,1187 WALNUT AVE,Industrial,400,7037,0,,111922,0,2,Palomar Street Station,Light Rail,1071,65,100,3.0,16.2,yes
+5711131000,645 JEFFERSON AVE,Residential,111,8832,1,,155363,186182,2,H Street Station,Light Rail,2420,55,80,2.5,16.2,yes
+5711210800,624 W MANOR DR,Residential,111,8825,1,,190404,77347,2,H Street Station,Light Rail,2188,55,80,2.5,16.2,yes
+5651702600,147 BROADWAY,Commercial,380,8803,0,,351413,58553,2,E Street Station,Light Rail,2134,55,80,2.5,16.2,yes
+5711430300,665 JEFFERSON AVE,Residential,111,8771,1,,246041,181628,2,H Street Station,Light Rail,2587,55,80,2.5,16.1,yes
+6220726800,791 DOROTHY ST,Residential,120,8721,2,,146059,164653,2,Palomar Street Station,Light Rail,1372,55,80,2.5,16.0,yes
+5672320900,555 H ST,Commercial,210,8731,0,,299702,276644,2,H Street Station,Light Rail,2441,55,80,2.5,16.0,yes
+5711130700,631 JEFFERSON AVE,Residential,111,8696,1,,236353,258507,2,H Street Station,Light Rail,2258,55,80,2.5,16.0,yes
+5711121400,630 JEFFERSON AVE,Residential,110,8704,1,,45211,107296,2,H Street Station,Light Rail,2168,55,80,2.5,16.0,yes
+5651621900,,Commercial,200,8725,0,,282606,0,2,E Street Station,Light Rail,2048,55,80,2.5,16.0,yes
+6220721400,717 DOROTHY ST,Residential,110,6928,1,,16848,29899,2,Palomar Street Station,Light Rail,1017,65,100,3.0,15.9,yes
+5711021800,604 WOODLAWN AVE,Residential,109,8640,2,,99660,440835,2,H Street Station,Light Rail,1620,55,80,2.5,15.9,yes
+5670520300,268 ASH AVE,Residential,130,8684,4,,772855,645886,2,E Street Station,Light Rail,2192,55,80,2.5,15.9,yes
+5651510700,125 WOODLAWN AVE,Residential,130,6936,3,,624974,316082,2,E Street Station,Light Rail,1311,65,100,3.0,15.9,yes
+5711110300,620 OAKLAWN AVE,Residential,130,8607,2,,418139,292697,2,H Street Station,Light Rail,1932,55,80,2.5,15.8,yes
+5711420300,665 OAKLAWN AVE,Residential,130,8583,2,,234045,288906,2,H Street Station,Light Rail,2463,55,80,2.5,15.8,yes
+5710620500,521 OAKLAWN AVE,Residential,111,6893,1,,402987,215294,2,H Street Station,Light Rail,1031,65,100,3.0,15.8,yes
+5711120400,615 OAKLAWN AVE,Residential,110,8613,1,,28010,55109,2,H Street Station,Light Rail,1941,55,80,2.5,15.8,yes
+5711210600,618 W MANOR DR,Residential,110,8610,1,,382616,136647,2,H Street Station,Light Rail,2127,55,80,2.5,15.8,yes
+5713300200,,Government,000,8597,0,,0,0,2,H Street Station,Light Rail,1327,55,80,2.5,15.8,no (public or institutional)
+5651622800,100 BROADWAY,Commercial,281,8610,1,,902026,1317978,2,E Street Station,Light Rail,2236,55,80,2.5,15.8,yes
+5651511100,143 WOODLAWN AVE,Residential,109,6880,2,,369791,329049,2,E Street Station,Light Rail,1134,65,100,3.0,15.8,yes
+6220611400,862 ELISE ST,Residential,110,8526,1,,122946,76836,2,Palomar Street Station,Light Rail,1873,55,80,2.5,15.7,yes
+5711130300,611 JEFFERSON AVE,Residential,111,8537,1,,183882,111639,2,H Street Station,Light Rail,2049,55,80,2.5,15.7,yes
+5711130600,625 JEFFERSON AVE,Residential,111,8562,1,,98982,401663,2,H Street Station,Light Rail,2205,55,80,2.5,15.7,yes
+5711130800,635 JEFFERSON AVE,Residential,111,8545,1,,244253,346474,2,H Street Station,Light Rail,2313,55,80,2.5,15.7,yes
+5711420200,659 OAKLAWN AVE,Residential,111,8544,1,,34135,132001,2,H Street Station,Light Rail,2404,55,80,2.5,15.7,yes
+5711420500,675 OAKLAWN AVE,Residential,110,8555,1,,409944,286960,2,H Street Station,Light Rail,2581,55,80,2.5,15.7,yes
+5672320800,556 OTIS ST,Residential,130,8546,2,,157000,170818,2,H Street Station,Light Rail,2435,55,80,2.5,15.7,yes
+5672000900,400 BROADWAY,Commercial,210,8569,1,,238915,117940,2,H Street Station,Light Rail,1923,55,80,2.5,15.7,yes
+5650512000,96 OAKLAWN AVE,Residential,110,8569,1,,31305,27425,2,E Street Station,Light Rail,1827,55,80,2.5,15.7,yes
+5672121100,428 SMITH AVE,Residential,130,8554,2,,362238,241491,2,H Street Station,Light Rail,2489,55,80,2.5,15.7,yes
+5651510900,135 WOODLAWN AVE,Residential,110,6817,1,,59623,214469,2,E Street Station,Light Rail,1222,65,100,3.0,15.7,yes
+6220511800,867 ADA ST,Residential,110,8483,1,,174019,246527,2,Palomar Street Station,Light Rail,1714,55,80,2.5,15.6,yes
+6170711900,1136 TRENTON AVE,Residential,130,6782,4,,400199,258519,2,Palomar Street Station,Light Rail,1046,65,100,3.0,15.6,yes
+6183110100,1304 CRANN AVE,Residential,111,8481,1,,101851,176591,2,Palomar Street Station,Light Rail,2625,55,80,2.5,15.6,yes
+5711421900,658 JEFFERSON AVE,Residential,109,8476,2,,161015,492783,2,H Street Station,Light Rail,2452,55,80,2.5,15.6,yes
+5710621600,522 JEFFERSON AVE,Residential,110,6815,1,,39125,110182,2,H Street Station,Light Rail,1122,65,100,3.0,15.6,yes
+5711120500,621 OAKLAWN AVE,Residential,111,8480,1,,165740,203412,2,H Street Station,Light Rail,1999,55,80,2.5,15.6,yes
+5711121000,645 OAKLAWN AVE,Residential,111,8499,1,,26357,46629,2,H Street Station,Light Rail,2287,55,80,2.5,15.6,yes
+5711420400,669 OAKLAWN AVE,Residential,111,8507,1,,28010,44973,2,H Street Station,Light Rail,2523,55,80,2.5,15.6,yes
+5710621000,547 OAKLAWN AVE,Residential,110,6778,1,,355415,213249,2,H Street Station,Light Rail,1215,65,100,3.0,15.6,yes
+5711130500,621 JEFFERSON AVE,Residential,110,8433,1,,28010,42150,2,H Street Station,Light Rail,2153,55,80,2.5,15.5,yes
+5711130400,615 JEFFERSON AVE,Residential,111,8462,1,,206877,183715,2,H Street Station,Light Rail,2100,55,80,2.5,15.5,yes
+5711430100,655 JEFFERSON AVE,Residential,110,8421,1,,110646,219883,2,H Street Station,Light Rail,2477,55,80,2.5,15.5,yes
+5711430200,659 JEFFERSON AVE,Residential,111,8465,1,,398068,311345,2,H Street Station,Light Rail,2531,55,80,2.5,15.5,yes
+5711130200,650 I ST,Residential,110,8430,1,,324729,205873,2,H Street Station,Light Rail,1983,55,80,2.5,15.5,yes
+5711110800,646 OAKLAWN AVE,Residential,109,8439,2,,418165,353391,2,H Street Station,Light Rail,2227,55,80,2.5,15.5,yes
+5711420100,655 OAKLAWN AVE,Residential,110,8433,1,,29899,67233,2,H Street Station,Light Rail,2346,55,80,2.5,15.5,yes
+5711110500,630 OAKLAWN AVE,Residential,110,8449,1,,127912,129869,2,H Street Station,Light Rail,2048,55,80,2.5,15.5,yes
+5672701604,467 WOODLAWN AVE,Residential,171,6743,4,,282819,424142,2,H Street Station,Light Rail,472,65,100,3.0,15.5,yes
+5650521200,92 MADISON AVE,Residential,130,8458,4,,236423,242991,2,E Street Station,Light Rail,2099,55,80,2.5,15.5,yes
+6170600200,1150 WALNUT AVE,Commercial,210,8401,2,,290143,197297,2,Palomar Street Station,Light Rail,1466,55,80,2.5,15.4,yes
+5711120900,639 OAKLAWN AVE,Residential,109,8394,3,,238906,538978,2,H Street Station,Light Rail,2229,55,80,2.5,15.4,yes
+5711410500,674 OAKLAWN AVE,Residential,111,8365,1,,254552,100343,2,H Street Station,Light Rail,2527,55,80,2.5,15.4,yes
+5651511000,139 WOODLAWN AVE,Residential,130,6728,2,,507876,336743,2,E Street Station,Light Rail,1178,65,100,3.0,15.4,yes
+5670213500,,Government,000,6701,0,,0,0,2,E Street Station,Light Rail,967,65,100,3.0,15.4,no (public or institutional)
+6220512000,859 ADA ST,Residential,130,8322,2,,319317,270608,2,Palomar Street Station,Light Rail,1618,55,80,2.5,15.3,yes
+6220510100,,Industrial,400,8328,0,,65000,0,2,Palomar Street Station,Light Rail,2169,55,80,2.5,15.3,yes
+6220713700,768 DOROTHY ST,Residential,110,6657,1,,133958,297411,2,Palomar Street Station,Light Rail,928,65,100,3.0,15.3,yes
+5711421700,668 JEFFERSON AVE,Residential,110,8341,1,,188401,219802,2,H Street Station,Light Rail,2569,55,80,2.5,15.3,yes
+5711121700,614 JEFFERSON AVE,Residential,110,8351,1,,81420,96076,2,H Street Station,Light Rail,2002,55,80,2.5,15.3,yes
+5710800100,645 I ST,Residential,120,8308,2,,194682,195307,2,H Street Station,Light Rail,1899,55,80,2.5,15.3,yes
+5711120600,625 OAKLAWN AVE,Residential,110,8337,1,,42620,46153,2,H Street Station,Light Rail,2056,55,80,2.5,15.3,yes
+5711410100,654 OAKLAWN AVE,Residential,120,8337,2,,230402,186881,2,H Street Station,Light Rail,2288,55,80,2.5,15.3,yes
+5711410400,668 OAKLAWN AVE,Residential,111,8326,1,,341622,327956,2,H Street Station,Light Rail,2467,55,80,2.5,15.3,yes
+5650511600,680 CHULA VISTA ST,Residential,130,8309,2,,650000,143000,2,E Street Station,Light Rail,2076,55,80,2.5,15.3,yes
+5672111000,557 VANCE ST,Residential,130,8351,2,,483364,595675,2,H Street Station,Light Rail,2534,55,80,2.5,15.3,yes
+6170712700,1132 TRENTON AVE,Residential,120,6621,2,,271391,137074,2,Palomar Street Station,Light Rail,1115,65,100,3.0,15.2,yes
+5710501000,562 BROADWAY,Commercial,350,8255,0,,348618,104353,2,H Street Station,Light Rail,1961,55,80,2.5,15.2,yes
+5711121100,646 JEFFERSON AVE,Residential,111,8261,1,,171392,240580,2,H Street Station,Light Rail,2338,55,80,2.5,15.2,yes
+5711421600,674 JEFFERSON AVE,Residential,110,8263,1,,148578,87394,2,H Street Station,Light Rail,2627,55,80,2.5,15.2,yes
+5711421800,664 JEFFERSON AVE,Residential,111,8290,1,,170749,72233,2,H Street Station,Light Rail,2511,55,80,2.5,15.2,yes
+5711121600,620 JEFFERSON AVE,Residential,110,8303,1,,35075,47338,2,H Street Station,Light Rail,2058,55,80,2.5,15.2,yes
+6220511200,871 ADA ST,Residential,110,8228,1,,408000,255000,2,Palomar Street Station,Light Rail,1762,55,80,2.5,15.1,yes
+6170602300,,Industrial,400,8205,0,,103397,0,2,Palomar Street Station,Light Rail,1384,55,80,2.5,15.1,yes
+5711121900,664 I ST,Residential,110,8219,1,,294739,284020,2,H Street Station,Light Rail,1874,55,80,2.5,15.1,yes
+5711110600,634 OAKLAWN AVE,Residential,109,8226,2,,108207,187982,2,H Street Station,Light Rail,2107,55,80,2.5,15.1,yes
+5711110700,638 OAKLAWN AVE,Residential,112,8223,2,,186835,310694,2,H Street Station,Light Rail,2168,55,80,2.5,15.1,yes
+5711120800,635 OAKLAWN AVE,Residential,110,8214,1,,219586,238036,2,H Street Station,Light Rail,2173,55,80,2.5,15.1,yes
+5711410200,658 OAKLAWN AVE,Residential,111,8201,1,,469775,152321,2,H Street Station,Light Rail,2349,55,80,2.5,15.1,yes
+5710620700,533 OAKLAWN AVE,Residential,111,6583,1,,164041,229423,2,H Street Station,Light Rail,1099,65,100,3.0,15.1,yes
+5670324700,673 F ST,Residential,110,6585,1,,77973,105507,2,E Street Station,Light Rail,1249,65,100,3.0,15.1,yes
+5651511500,138 OAKLAWN AVE,Residential,130,6577,2,,235219,101923,2,E Street Station,Light Rail,1252,65,100,3.0,15.1,yes
+5651511600,134 OAKLAWN AVE,Residential,111,6588,1,,496834,160091,2,E Street Station,Light Rail,1293,65,100,3.0,15.1,yes
+6220122800,864 ADA ST,Residential,110,8161,1,,98504,32426,2,Palomar Street Station,Light Rail,1627,55,80,2.5,15.0,yes
+6170711200,1180 TRENTON AVE,Residential,130,6520,4,,307783,464637,2,Palomar Street Station,Light Rail,776,65,100,3.0,15.0,yes
+6220204100,818 ADA ST,Residential,120,6513,2,,122123,73910,2,Palomar Street Station,Light Rail,1058,65,100,3.0,15.0,yes
+6220713500,766 DOROTHY ST,Residential,110,6554,1,,156147,346957,2,Palomar Street Station,Light Rail,909,65,100,3.0,15.0,yes
+5711422000,654 JEFFERSON AVE,Residential,111,8154,1,,300626,267830,2,H Street Station,Light Rail,2395,55,80,2.5,15.0,yes
+5710621100,548 JEFFERSON AVE,Residential,110,6537,1,,101068,162119,2,H Street Station,Light Rail,1294,65,100,3.0,15.0,yes
+5711130900,641 JEFFERSON AVE,Residential,110,8175,1,,84706,184977,2,H Street Station,Light Rail,2368,55,80,2.5,15.0,yes
+5711410300,662 OAKLAWN AVE,Residential,109,8154,2,,275077,268963,2,H Street Station,Light Rail,2408,55,80,2.5,15.0,yes
+5711410600,678 OAKLAWN AVE,Residential,110,8175,1,,117224,224054,2,H Street Station,Light Rail,2591,55,80,2.5,15.0,yes
+5710720100,553 OAKLAWN AVE,Residential,110,6517,1,,102462,120766,2,H Street Station,Light Rail,1259,65,100,3.0,15.0,yes
+5650310900,671 CHULA VISTA ST,Residential,130,8145,3,,587623,177648,2,E Street Station,Light Rail,2277,55,80,2.5,15.0,yes
+5670901100,640 F ST,Residential,140,8172,4,,246935,412043,2,E Street Station,Light Rail,1656,55,80,2.5,15.0,yes
+6170711100,1190 TRENTON AVE,Residential,130,6493,4,,307783,464637,2,Palomar Street Station,Light Rail,740,65,100,3.0,14.9,yes
+6220721500,1510 INDUSTRIAL BLVD,Residential,111,6495,1,,317709,219938,2,Palomar Street Station,Light Rail,1022,65,100,3.0,14.9,yes
+5711121300,634 JEFFERSON AVE,Residential,111,8101,1,,606157,151539,2,H Street Station,Light Rail,2227,55,80,2.5,14.9,yes
+5711121500,624 JEFFERSON AVE,Residential,120,8136,2,,18816,49920,2,H Street Station,Light Rail,2113,55,80,2.5,14.9,yes
+5710720200,557 OAKLAWN AVE,Residential,111,6478,1,,600000,277777,2,H Street Station,Light Rail,1303,65,100,3.0,14.9,yes
+5651510800,131 WOODLAWN AVE,Residential,110,6512,1,,468515,115146,2,E Street Station,Light Rail,1268,65,100,3.0,14.9,yes
+5650601300,,Commercial,200,8099,0,,147348,8650,2,E Street Station,Light Rail,2370,55,80,2.5,14.9,yes
+5711121200,640 JEFFERSON AVE,Residential,111,8035,1,,327970,355303,2,H Street Station,Light Rail,2282,55,80,2.5,14.8,yes
+5711210300,632 I ST,Residential,110,8062,1,,95929,111922,2,H Street Station,Light Rail,2104,55,80,2.5,14.8,yes
+5710620600,527 OAKLAWN AVE,Residential,110,6447,1,,66525,153635,2,H Street Station,Light Rail,1065,65,100,3.0,14.8,yes
+5711220600,625 W MANOR DR,Residential,110,8043,1,,238642,192169,2,H Street Station,Light Rail,2356,55,80,2.5,14.8,yes
+5710620900,543 OAKLAWN AVE,Residential,111,6430,1,,26122,46629,2,H Street Station,Light Rail,1174,65,100,3.0,14.8,yes
+5651511300,681 FLOWER ST,Residential,130,6450,3,,25659,67838,2,E Street Station,Light Rail,1177,65,100,3.0,14.8,yes
+6220520700,874 DOROTHY ST,Residential,110,8030,1,,150674,195878,2,Palomar Street Station,Light Rail,1914,55,80,2.5,14.7,yes
+5711110400,624 OAKLAWN AVE,Residential,110,8015,1,,129047,139900,2,H Street Station,Light Rail,1990,55,80,2.5,14.7,yes
+5711221000,628 E MANOR DR,Residential,111,8006,1,,221062,306145,2,H Street Station,Light Rail,2470,55,80,2.5,14.7,yes
+5672121200,442 SMITH AVE,Residential,140,7991,8,,883263,662447,2,H Street Station,Light Rail,2466,55,80,2.5,14.7,yes
+5652302400,,Residential,890,7979,1,,217027,5800,2,E Street Station,Light Rail,1489,55,80,2.5,14.7,yes
+6220713600,770 DOROTHY ST,Residential,120,6351,2,,390429,172560,2,Palomar Street Station,Light Rail,950,65,100,3.0,14.6,yes
+5710621300,536 JEFFERSON AVE,Residential,110,6338,1,,93857,236360,2,H Street Station,Light Rail,1220,65,100,3.0,14.6,yes
+5710620800,537 OAKLAWN AVE,Residential,110,6350,1,,180277,224215,2,H Street Station,Light Rail,1136,65,100,3.0,14.6,yes
+5650600100,624 CHULA VISTA ST,Residential,110,7935,1,,261354,153079,2,E Street Station,Light Rail,2415,55,80,2.5,14.6,yes
+5710621500,526 JEFFERSON AVE,Residential,110,6301,1,,56874,124048,2,H Street Station,Light Rail,1154,65,100,3.0,14.5,yes
+5711210900,628 W MANOR DR,Residential,110,7885,1,,28947,52991,2,H Street Station,Light Rail,2261,55,80,2.5,14.5,yes
+5672503300,547 OTIS ST,Residential,130,7905,2,,543580,380505,2,H Street Station,Light Rail,2553,55,80,2.5,14.5,yes
+5672502000,545 H ST,Commercial,210,7894,1,,338530,426756,2,H Street Station,Light Rail,2618,55,80,2.5,14.5,yes
+5651521200,145 OAKLAWN AVE,Residential,130,6324,3,,116274,164454,2,E Street Station,Light Rail,1305,65,100,3.0,14.5,yes
+5710621400,532 JEFFERSON AVE,Residential,110,6283,1,,150674,219836,2,H Street Station,Light Rail,1186,65,100,3.0,14.4,yes
+5711210400,600 I ESPLANADE,Residential,111,7814,1,,280643,222863,2,H Street Station,Light Rail,2151,55,80,2.5,14.4,yes
+6220431700,559 ORANGE AVE,Residential,110,7805,1,,312343,245412,2,Palomar Street Station,Light Rail,2607,55,80,2.5,14.3,yes
+6181201600,1086 WOODLAWN AVE,Residential,110,7796,1,,32014,76318,2,Palomar Street Station,Light Rail,2265,55,80,2.5,14.3,yes
+5710621200,542 JEFFERSON AVE,Residential,110,6233,1,,26357,39555,2,H Street Station,Light Rail,1256,65,100,3.0,14.3,yes
+5672503200,541 OTIS ST,Residential,130,7790,2,,598958,304733,2,H Street Station,Light Rail,2615,55,80,2.5,14.3,yes
+5670510500,273 ASH AVE,Residential,130,7805,4,,235143,525175,2,E Street Station,Light Rail,2379,55,80,2.5,14.3,yes
+5670430400,215 ASH AVE,Residential,111,7760,1,,663000,122400,2,E Street Station,Light Rail,2273,55,80,2.5,14.3,yes
+6181200900,1087 COLORADO AVE,Residential,110,7740,1,,86666,86666,2,Palomar Street Station,Light Rail,2246,55,80,2.5,14.2,yes
+5672310900,556 ROOSEVELT ST,Residential,130,7733,2,,107754,88352,2,H Street Station,Light Rail,2444,55,80,2.5,14.2,yes
+5711030800,645 WOODLAWN AVE,Residential,111,7714,1,,28474,77328,2,H Street Station,Light Rail,2174,55,80,2.5,14.2,yes
+5711321800,654 WOODLAWN AVE,Residential,110,7728,1,,140292,77151,2,H Street Station,Light Rail,2258,55,80,2.5,14.2,yes
+5670430500,221 ASH AVE,Residential,111,7732,1,,612000,163200,2,E Street Station,Light Rail,2274,55,80,2.5,14.2,yes
+5670740500,211 BEECH AVE,Residential,110,7739,1,,124266,183351,2,E Street Station,Light Rail,2577,55,80,2.5,14.2,yes
+6181202200,1060 WOODLAWN AVE,Residential,110,7651,1,,19995,24943,2,Palomar Street Station,Light Rail,2554,55,80,2.5,14.1,yes
+5711230100,622 I ST,Residential,109,7665,2,,477543,233120,2,H Street Station,Light Rail,2250,55,80,2.5,14.1,yes
+5710630500,521 JEFFERSON AVE,Residential,110,6150,1,,25892,32488,2,H Street Station,Light Rail,1266,65,100,3.0,14.1,yes
+5711021000,644 WOODLAWN AVE,Residential,110,7679,1,,71233,103783,2,H Street Station,Light Rail,2122,55,80,2.5,14.1,yes
+5670430600,225 ASH AVE,Residential,110,7685,1,,27535,28719,2,E Street Station,Light Rail,2276,55,80,2.5,14.1,yes
+5672110900,556 G ST,Residential,130,7668,3,,454786,334398,2,H Street Station,Light Rail,2577,55,80,2.5,14.1,yes
+5670323700,653 F ST,Residential,111,7666,1,,508739,303078,2,E Street Station,Light Rail,1379,55,80,2.5,14.1,yes
+6220520600,870 DOROTHY ST,Residential,111,7607,1,,466140,28560,2,Palomar Street Station,Light Rail,1871,55,80,2.5,14.0,yes
+5711020900,645 COLORADO AVE,Residential,111,7632,1,,192040,214198,2,H Street Station,Light Rail,2110,55,80,2.5,14.0,yes
+5711320100,655 COLORADO AVE,Residential,110,7615,1,,102657,122680,2,H Street Station,Light Rail,2249,55,80,2.5,14.0,yes
+5710620400,515 OAKLAWN AVE,Residential,120,6107,2,,116068,178617,2,H Street Station,Light Rail,1003,65,100,3.0,14.0,yes
+5670430700,231 ASH AVE,Residential,110,7647,1,,202767,256930,2,E Street Station,Light Rail,2279,55,80,2.5,14.0,yes
+5670730400,544 DAVIDSON ST,Residential,130,7625,3,,187551,337595,2,E Street Station,Light Rail,2615,55,80,2.5,14.0,yes
+6181200400,1065 COLORADO AVE,Residential,110,7544,1,,571575,207775,2,Palomar Street Station,Light Rail,2487,55,80,2.5,13.9,yes
+5672322200,591 H ST,Commercial,210,7586,1,,695570,1316301,2,H Street Station,Light Rail,1939,55,80,2.5,13.9,yes
+5710630100,652 H ST,Commercial,210,6068,1,,295216,107935,2,H Street Station,Light Rail,1187,65,100,3.0,13.9,yes
+5711210100,646 I ST,Residential,111,7575,1,,353529,168727,2,H Street Station,Light Rail,2023,55,80,2.5,13.9,yes
+5710610300,532 OAKLAWN AVE,Residential,110,6049,1,,238642,181493,2,H Street Station,Light Rail,979,65,100,3.0,13.9,yes
+5672502100,549 H ST,Commercial,280,7553,1,,552040,883263,2,H Street Station,Light Rail,2559,55,80,2.5,13.9,yes
+5670510300,265 ASH AVE,Residential,130,7580,4,,283239,490531,2,E Street Station,Light Rail,2347,55,80,2.5,13.9,yes
+5670510400,269 ASH AVE,Residential,130,7547,4,,473516,781304,2,E Street Station,Light Rail,2362,55,80,2.5,13.9,yes
+5670510600,274 BEECH AVE,Residential,130,7567,4,,308586,499001,2,E Street Station,Light Rail,2497,55,80,2.5,13.9,yes
+6220712500,719 ADA ST,Residential,120,5997,2,,118488,177738,2,Palomar Street Station,Light Rail,378,65,100,3.0,13.8,yes
+6181200200,1057 COLORADO AVE,Residential,110,7520,1,,169877,176411,2,Palomar Street Station,Light Rail,2585,55,80,2.5,13.8,yes
+5710610200,528 OAKLAWN AVE,Residential,110,6003,1,,177142,328657,2,H Street Station,Light Rail,939,65,100,3.0,13.8,yes
+5710710200,558 OAKLAWN AVE,Residential,110,5991,1,,66664,83643,2,H Street Station,Light Rail,1205,65,100,3.0,13.8,yes
+5672312100,555 OTIS ST,Residential,130,7506,2,,174283,232959,2,H Street Station,Light Rail,2443,55,80,2.5,13.8,yes
+5713303800,,Industrial,400,7540,0,,42448,0,2,H Street Station,Light Rail,1471,55,80,2.5,13.8,yes
+5670430900,245 ASH AVE,Residential,111,7502,1,,273185,91058,2,E Street Station,Light Rail,2292,55,80,2.5,13.8,yes
+5670741000,235 BEECH AVE,Residential,110,7533,1,,204791,47833,2,E Street Station,Light Rail,2585,55,80,2.5,13.8,yes
+6181202100,1064 WOODLAWN AVE,Residential,111,7457,1,,236756,213080,2,Palomar Street Station,Light Rail,2505,55,80,2.5,13.7,yes
+6181202300,1056 WOODLAWN AVE,Residential,111,7452,1,,246530,403379,2,Palomar Street Station,Light Rail,2603,55,80,2.5,13.7,yes
+5710630300,511 JEFFERSON AVE,Residential,110,5980,1,,44973,24943,2,H Street Station,Light Rail,1221,65,100,3.0,13.7,yes
+5710610400,538 OAKLAWN AVE,Residential,110,5956,1,,80403,122897,2,H Street Station,Light Rail,1021,65,100,3.0,13.7,yes
+5670740700,221 BEECH AVE,Residential,110,7482,1,,140977,72291,2,E Street Station,Light Rail,2577,55,80,2.5,13.7,yes
+5670740900,231 BEECH AVE,Residential,110,7480,1,,27535,36262,2,E Street Station,Light Rail,2581,55,80,2.5,13.7,yes
+6181200300,1061 COLORADO AVE,Residential,111,7406,1,,200964,75357,2,Palomar Street Station,Light Rail,2537,55,80,2.5,13.6,yes
+6181201000,1091 COLORADO AVE,Residential,111,7418,1,,466258,221221,2,Palomar Street Station,Light Rail,2197,55,80,2.5,13.6,yes
+6181201400,1094 WOODLAWN AVE,Residential,110,7432,1,,19995,72673,2,Palomar Street Station,Light Rail,2168,55,80,2.5,13.6,yes
+5710630200,507 JEFFERSON AVE,Residential,111,5933,1,,371422,259995,2,H Street Station,Light Rail,1203,65,100,3.0,13.6,yes
+5710630400,517 JEFFERSON AVE,Residential,111,5921,1,,513396,220814,2,H Street Station,Light Rail,1243,65,100,3.0,13.6,yes
+5710610600,548 OAKLAWN AVE,Residential,111,5926,1,,255327,279697,2,H Street Station,Light Rail,1110,65,100,3.0,13.6,yes
+5710620300,511 OAKLAWN AVE,Residential,120,5904,2,,278876,323386,2,H Street Station,Light Rail,980,65,100,3.0,13.6,yes
+5710610500,542 OAKLAWN AVE,Residential,110,5931,1,,94049,148918,2,H Street Station,Light Rail,1065,65,100,3.0,13.6,yes
+5710710300,562 OAKLAWN AVE,Residential,110,5905,1,,63814,138151,2,H Street Station,Light Rail,1254,65,100,3.0,13.6,yes
+5710710400,568 OAKLAWN AVE,Residential,110,5926,1,,192040,236360,2,H Street Station,Light Rail,1305,65,100,3.0,13.6,yes
+5711231200,619 E MANOR DR,Residential,110,7430,1,,294781,235820,2,H Street Station,Light Rail,2410,55,80,2.5,13.6,yes
+5670430800,235 ASH AVE,Residential,110,7432,1,,27535,36262,2,E Street Station,Light Rail,2285,55,80,2.5,13.6,yes
+5670740800,225 BEECH AVE,Residential,111,7391,1,,215796,215503,2,E Street Station,Light Rail,2578,55,80,2.5,13.6,yes
+5670431000,565 DAVIDSON ST,Residential,111,7386,1,,572220,166464,2,E Street Station,Light Rail,2355,55,80,2.5,13.6,yes
+5650511800,70 OAKLAWN AVE,Residential,110,7382,1,,115579,109762,2,E Street Station,Light Rail,2144,55,80,2.5,13.6,yes
+6181200100,689 CRESTED BUTTE ST,Residential,111,7352,1,,572220,78030,2,Palomar Street Station,Light Rail,2636,55,80,2.5,13.5,yes
+5710630600,527 JEFFERSON AVE,Residential,111,5893,1,,25892,113534,2,H Street Station,Light Rail,1294,65,100,3.0,13.5,yes
+5710710100,552 OAKLAWN AVE,Residential,111,5894,1,,342319,78989,2,H Street Station,Light Rail,1157,65,100,3.0,13.5,yes
+5671902100,473 WOODLAWN AVE,Residential,120,5891,2,,614916,191306,2,H Street Station,Light Rail,464,65,100,3.0,13.5,yes
+5670430100,568 E ST,Residential,109,7338,2,,610194,323668,2,E Street Station,Light Rail,2274,55,80,2.5,13.5,yes
+5651511200,147 WOODLAWN AVE,Residential,111,5882,1,,375481,199117,2,E Street Station,Light Rail,1100,65,100,3.0,13.5,yes
+6181200500,1071 COLORADO AVE,Residential,110,7299,1,,21880,56996,2,Palomar Street Station,Light Rail,2439,55,80,2.5,13.4,yes
+6181200600,1073 COLORADO AVE,Residential,110,7305,1,,45267,136711,2,Palomar Street Station,Light Rail,2391,55,80,2.5,13.4,yes
+6181321900,1074 JEFFERSON AVE,Residential,111,7319,1,,79280,307195,2,Palomar Street Station,Light Rail,2600,55,80,2.5,13.4,yes
+6181311600,1086 OAKLAWN AVE,Residential,111,7322,1,,196051,88480,2,Palomar Street Station,Light Rail,2344,55,80,2.5,13.4,yes
+6181201200,682 NAPLES ST,Residential,110,7314,1,,20001,44804,2,Palomar Street Station,Light Rail,2111,55,80,2.5,13.4,yes
+5710621700,516 JEFFERSON AVE,Residential,120,5834,2,,27535,42385,2,H Street Station,Light Rail,1098,65,100,3.0,13.4,yes
+5711230800,631 E MANOR DR,Commercial,217,7292,1,,473516,355136,2,H Street Station,Light Rail,2582,55,80,2.5,13.4,yes
+5670430300,211 ASH AVE,Residential,111,7307,1,,250152,46075,2,E Street Station,Light Rail,2273,55,80,2.5,13.4,yes
+5670740600,215 BEECH AVE,Residential,110,7319,1,,104513,118882,2,E Street Station,Light Rail,2577,55,80,2.5,13.4,yes
+5670741100,245 BEECH AVE,Residential,110,7289,1,,206444,331707,2,E Street Station,Light Rail,2591,55,80,2.5,13.4,yes
+5670431100,561 DAVIDSON ST,Residential,110,7290,1,,191392,95684,2,E Street Station,Light Rail,2415,55,80,2.5,13.4,yes
+5670323600,653 F ST,Residential,111,7305,1,,245174,91935,2,E Street Station,Light Rail,1341,55,80,2.5,13.4,yes
+6181312200,1062 OAKLAWN AVE,Residential,111,7248,1,,90839,194352,2,Palomar Street Station,Light Rail,2624,55,80,2.5,13.3,yes
+6181320900,1085 OAKLAWN AVE,Residential,110,7233,1,,58430,188528,2,Palomar Street Station,Light Rail,2411,55,80,2.5,13.3,yes
+6181321100,1093 OAKLAWN AVE,Residential,110,7233,1,,78374,125405,2,Palomar Street Station,Light Rail,2320,55,80,2.5,13.3,yes
+6181201900,1072 WOODLAWN AVE,Residential,110,7251,1,,19995,32488,2,Palomar Street Station,Light Rail,2409,55,80,2.5,13.3,yes
+6181202000,1068 WOODLAWN AVE,Residential,110,7264,1,,62351,152938,2,Palomar Street Station,Light Rail,2457,55,80,2.5,13.3,yes
+5711210200,638 I ST,Residential,120,7251,2,,319038,494277,2,H Street Station,Light Rail,2064,55,80,2.5,13.3,yes
+5710802300,619 WHITNEY ST,Residential,120,7216,2,,426499,355415,2,H Street Station,Light Rail,1996,55,80,2.5,13.3,yes
+5672500200,540 OTIS ST,Residential,130,7215,2,,454621,335553,2,H Street Station,Light Rail,2612,55,80,2.5,13.3,yes
+5670510100,255 ASH AVE,Residential,130,7250,4,,245303,377645,2,E Street Station,Light Rail,2322,55,80,2.5,13.3,yes
+5670730500,265 BEECH AVE,Residential,110,7255,1,,62314,59512,2,E Street Station,Light Rail,2639,55,80,2.5,13.3,yes
+5651622000,126 BROADWAY,Commercial,310,7230,1,,238642,31394,2,E Street Station,Light Rail,2090,55,80,2.5,13.3,yes
+5651610400,115 JEFFERSON AVE,Residential,120,7263,2,,199125,117035,2,E Street Station,Light Rail,1810,55,80,2.5,13.3,yes
+5651610700,127 JEFFERSON AVE,Residential,110,7218,1,,154516,283481,2,E Street Station,Light Rail,1701,55,80,2.5,13.3,yes
+5651511400,142 OAKLAWN AVE,Residential,130,5801,2,,386388,205266,2,E Street Station,Light Rail,1216,65,100,3.0,13.3,yes
+6220111800,872 STELLA ST,Residential,110,7204,1,,78162,80282,2,Palomar Street Station,Light Rail,1770,55,80,2.5,13.2,yes
+6220310700,610 BROADWAY,Commercial,200,7172,0,,75394,0,2,Palomar Street Station,Light Rail,1653,55,80,2.5,13.2,yes
+6181200800,1081 COLORADO AVE,Residential,111,7197,1,,32488,73884,2,Palomar Street Station,Light Rail,2296,55,80,2.5,13.2,yes
+6181311900,1074 OAKLAWN AVE,Residential,110,7195,1,,88599,132407,2,Palomar Street Station,Light Rail,2481,55,80,2.5,13.2,yes
+6181201500,1090 WOODLAWN AVE,Residential,111,7209,1,,346641,135316,2,Palomar Street Station,Light Rail,2217,55,80,2.5,13.2,yes
+5711030900,704 I ST,Residential,109,7190,2,,162491,290263,2,H Street Station,Light Rail,1662,55,80,2.5,13.2,yes
+5710501600,633 I ST,Residential,130,7195,3,,241491,374313,2,H Street Station,Light Rail,1963,55,80,2.5,13.2,yes
+5711230400,609 E MANOR DR,Residential,110,7164,1,,22586,48987,2,H Street Station,Light Rail,2324,55,80,2.5,13.2,yes
+5710610100,522 OAKLAWN AVE,Residential,111,5753,1,,170749,164181,2,H Street Station,Light Rail,904,65,100,3.0,13.2,yes
+5670510700,270 BEECH AVE,Residential,130,7164,4,,1173000,612000,2,E Street Station,Light Rail,2481,55,80,2.5,13.2,yes
+6181321400,1096 JEFFERSON AVE,Residential,110,7113,1,,21179,43796,2,Palomar Street Station,Light Rail,2372,55,80,2.5,13.1,yes
+6181321600,1086 JEFFERSON AVE,Residential,110,7120,1,,53086,69161,2,Palomar Street Station,Light Rail,2469,55,80,2.5,13.1,yes
+6181312100,1066 OAKLAWN AVE,Residential,111,7155,1,,210150,210150,2,Palomar Street Station,Light Rail,2576,55,80,2.5,13.1,yes
+6181201700,1082 WOODLAWN AVE,Residential,111,7155,1,,390335,96819,2,Palomar Street Station,Light Rail,2316,55,80,2.5,13.1,yes
+6181310900,1085 WOODLAWN AVE,Residential,111,7135,1,,84150,274316,2,Palomar Street Station,Light Rail,2307,55,80,2.5,13.1,yes
+5711221200,638 E MANOR DR,Residential,112,7136,2,,83048,127328,2,H Street Station,Light Rail,2542,55,80,2.5,13.1,yes
+5670510200,564 DAVIDSON ST,Residential,130,7142,4,,969000,612000,2,E Street Station,Light Rail,2382,55,80,2.5,13.1,yes
+5650310600,689 CHULA VISTA ST,Residential,130,7128,2,,474441,289275,2,E Street Station,Light Rail,2215,55,80,2.5,13.1,yes
+5650400800,621 CHULA VISTA ST,Residential,130,7136,4,,119916,151896,2,E Street Station,Light Rail,2587,55,80,2.5,13.1,yes
+6181200700,1079 COLORADO AVE,Residential,110,7084,1,,18816,46153,2,Palomar Street Station,Light Rail,2344,55,80,2.5,13.0,yes
+6181312000,1070 OAKLAWN AVE,Residential,111,7071,1,,147716,391639,2,Palomar Street Station,Light Rail,2529,55,80,2.5,13.0,yes
+5672500100,548 OTIS ST,Residential,110,7056,1,,281025,270801,2,H Street Station,Light Rail,2553,55,80,2.5,13.0,yes
+5710802400,618 WHITNEY ST,Residential,120,7062,2,,454932,321295,2,H Street Station,Light Rail,2027,55,80,2.5,13.0,yes
+5671902300,481 WOODLAWN AVE,Residential,120,5649,2,,177738,153381,2,H Street Station,Light Rail,463,65,100,3.0,13.0,yes
+5670431500,226 BEECH AVE,Residential,110,7051,1,,27535,28719,2,E Street Station,Light Rail,2402,55,80,2.5,13.0,yes
+5670431600,220 BEECH AVE,Residential,111,7079,1,,612000,173400,2,E Street Station,Light Rail,2401,55,80,2.5,13.0,yes
+5670431700,216 BEECH AVE,Residential,110,7053,1,,86192,93758,2,E Street Station,Light Rail,2400,55,80,2.5,13.0,yes
+5670510800,266 BEECH AVE,Residential,130,7056,4,,358137,807895,2,E Street Station,Light Rail,2467,55,80,2.5,13.0,yes
+6220111200,886 STELLA ST,Residential,109,7049,1,,250069,87520,2,Palomar Street Station,Light Rail,2049,55,80,2.5,12.9,yes
+6220717400,789 ADA ST,Residential,120,5608,2,,348173,435216,2,Palomar Street Station,Light Rail,810,65,100,3.0,12.9,yes
+6170720200,1181 TRENTON AVE,Residential,110,5598,1,,132608,42417,2,Palomar Street Station,Light Rail,803,65,100,3.0,12.9,yes
+6181311400,1094 OAKLAWN AVE,Residential,111,7023,1,,140023,183558,2,Palomar Street Station,Light Rail,2251,55,80,2.5,12.9,yes
+6181320600,1075 OAKLAWN AVE,Residential,111,7044,1,,192035,236353,2,Palomar Street Station,Light Rail,2547,55,80,2.5,12.9,yes
+6181310200,1057 WOODLAWN AVE,Residential,111,7024,1,,300330,201647,2,Palomar Street Station,Light Rail,2640,55,80,2.5,12.9,yes
+6181310400,1065 WOODLAWN AVE,Residential,111,7033,1,,200964,87952,2,Palomar Street Station,Light Rail,2543,55,80,2.5,12.9,yes
+6181201100,686 NAPLES ST,Residential,111,7029,1,,18816,33667,2,Palomar Street Station,Light Rail,2106,55,80,2.5,12.9,yes
+5710501500,627 I ST,Residential,130,7009,3,,38846,90227,2,H Street Station,Light Rail,2000,55,80,2.5,12.9,yes
+5671902200,477 WOODLAWN AVE,Residential,120,5633,2,,295439,236352,2,H Street Station,Light Rail,463,65,100,3.0,12.9,yes
+5670431400,230 BEECH AVE,Residential,112,7048,2,,103848,239402,2,E Street Station,Light Rail,2405,55,80,2.5,12.9,yes
+5671030400,375 BROADWAY,Commercial,210,6998,1,,306466,24513,2,H Street Station,Light Rail,2354,55,80,2.5,12.9,yes
+6181321500,1090 JEFFERSON AVE,Residential,110,6977,1,,19995,67501,2,Palomar Street Station,Light Rail,2425,55,80,2.5,12.8,yes
+6181311500,1090 OAKLAWN AVE,Residential,110,6954,1,,150676,167252,2,Palomar Street Station,Light Rail,2297,55,80,2.5,12.8,yes
+6181321000,1089 OAKLAWN AVE,Residential,110,6948,1,,19995,47572,2,Palomar Street Station,Light Rail,2367,55,80,2.5,12.8,yes
+6181201800,1076 WOODLAWN AVE,Residential,110,6943,1,,19995,66681,2,Palomar Street Station,Light Rail,2363,55,80,2.5,12.8,yes
+6181310300,1061 WOODLAWN AVE,Residential,111,6992,1,,183882,299469,2,Palomar Street Station,Light Rail,2592,55,80,2.5,12.8,yes
+6181310600,1073 WOODLAWN AVE,Residential,111,6976,1,,204983,64051,2,Palomar Street Station,Light Rail,2447,55,80,2.5,12.8,yes
+6181311000,1089 WOODLAWN AVE,Residential,111,6959,1,,203019,269729,2,Palomar Street Station,Light Rail,2259,55,80,2.5,12.8,yes
+5711221400,646 E MANOR DR,Residential,111,6991,1,,170092,142024,2,H Street Station,Light Rail,2631,55,80,2.5,12.8,yes
+5711220400,639 W MANOR DR,Residential,111,6959,1,,206813,251131,2,H Street Station,Light Rail,2468,55,80,2.5,12.8,yes
+5710802700,583 MADISON AVE,Residential,120,6943,2,,551828,212241,2,H Street Station,Light Rail,1907,55,80,2.5,12.8,yes
+5670420900,240 ASH AVE,Residential,111,6946,1,,192169,96081,2,E Street Station,Light Rail,2121,55,80,2.5,12.8,yes
+5670903800,626 F ST,Residential,120,6972,2,,159896,258237,2,E Street Station,Light Rail,1820,55,80,2.5,12.8,yes
+5651611500,124 MADISON AVE,Residential,111,6951,1,,386427,90533,2,E Street Station,Light Rail,1802,55,80,2.5,12.8,yes
+6220723100,740 ANITA ST,Residential,111,6901,1,,186793,64608,2,Palomar Street Station,Light Rail,1500,55,80,2.5,12.7,yes
+6181321700,1082 JEFFERSON AVE,Residential,110,6924,1,,121344,256188,2,Palomar Street Station,Light Rail,2514,55,80,2.5,12.7,yes
+6181320400,1065 OAKLAWN AVE,Residential,110,6926,1,,74071,148212,2,Palomar Street Station,Light Rail,2639,55,80,2.5,12.7,yes
+5711230300,605 I ESPLANADE,Residential,111,6914,1,,153734,134517,2,H Street Station,Light Rail,2284,55,80,2.5,12.7,yes
+5671902400,487 WOODLAWN AVE,Residential,120,5520,2,,475428,290937,2,H Street Station,Light Rail,470,65,100,3.0,12.7,yes
+5650521000,639 D ST,Residential,130,6939,4,,970486,651406,2,E Street Station,Light Rail,2044,55,80,2.5,12.7,yes
+6181320800,1081 OAKLAWN AVE,Residential,111,6872,1,,183882,229432,2,Palomar Street Station,Light Rail,2459,55,80,2.5,12.6,yes
+6181310500,1069 WOODLAWN AVE,Residential,110,6836,1,,143873,36255,2,Palomar Street Station,Light Rail,2495,55,80,2.5,12.6,yes
+6181310800,1083 WOODLAWN AVE,Residential,111,6874,1,,173008,169562,2,Palomar Street Station,Light Rail,2356,55,80,2.5,12.6,yes
+5710801500,619 MANKATO ST,Commercial,311,6844,0,,200000,0,2,H Street Station,Light Rail,1863,55,80,2.5,12.6,yes
+5711220200,647 W MANOR DR,Residential,111,6876,1,,234456,207657,2,H Street Station,Light Rail,2560,55,80,2.5,12.6,yes
+5670420700,230 ASH AVE,Residential,111,6857,1,,56198,69793,2,E Street Station,Light Rail,2109,55,80,2.5,12.6,yes
+5670430200,564 E ST,Residential,111,6857,1,,612000,173400,2,E Street Station,Light Rail,2340,55,80,2.5,12.6,yes
+5651610500,117 JEFFERSON AVE,Residential,110,6848,1,,136777,154453,2,E Street Station,Light Rail,1773,55,80,2.5,12.6,yes
+5651511800,124 OAKLAWN AVE,Residential,130,6855,3,,176411,519658,2,E Street Station,Light Rail,1377,55,80,2.5,12.6,yes
+5651611800,114 MADISON AVE,Residential,140,6885,5,,920066,653096,2,E Street Station,Light Rail,1905,55,80,2.5,12.6,yes
+6181311700,1082 OAKLAWN AVE,Residential,111,6829,1,,196013,107151,2,Palomar Street Station,Light Rail,2392,55,80,2.5,12.5,yes
+5711121800,610 JEFFERSON AVE,Residential,111,6785,1,,573052,201629,2,H Street Station,Light Rail,1960,55,80,2.5,12.5,yes
+5711221300,642 E MANOR DR,Residential,110,6783,1,,238707,147434,2,H Street Station,Light Rail,2587,55,80,2.5,12.5,yes
+5711220300,643 W MANOR DR,Residential,111,6824,1,,164181,105072,2,H Street Station,Light Rail,2514,55,80,2.5,12.5,yes
+5672311900,563 OTIS ST,Residential,130,6795,2,,540466,147915,2,H Street Station,Light Rail,2337,55,80,2.5,12.5,yes
+5711330400,665 WOODLAWN AVE,Residential,110,6804,1,,25418,42385,2,H Street Station,Light Rail,2424,55,80,2.5,12.5,yes
+5670431300,236 BEECH AVE,Residential,111,6812,1,,135384,213707,2,E Street Station,Light Rail,2410,55,80,2.5,12.5,yes
+5650310500,693 CHULA VISTA ST,Residential,110,6825,1,,27773,52333,2,E Street Station,Light Rail,2196,55,80,2.5,12.5,yes
+5651610100,101 JEFFERSON AVE,Residential,111,6782,1,,106207,267146,2,E Street Station,Light Rail,1923,55,80,2.5,12.5,yes
+5651510400,115 WOODLAWN AVE,Residential,130,6803,3,,195881,354098,2,E Street Station,Light Rail,1448,55,80,2.5,12.5,yes
+6220121700,874 ADA ST,Residential,112,6773,2,,286844,281432,2,Palomar Street Station,Light Rail,1773,55,80,2.5,12.4,yes
+6220724400,821 DOROTHY ST,Residential,110,6758,1,,16539,35075,2,Palomar Street Station,Light Rail,1460,55,80,2.5,12.4,yes
+6220111100,884 STELLA ST,Residential,110,6764,1,,27300,32014,2,Palomar Street Station,Light Rail,1997,55,80,2.5,12.4,yes
+6181320500,1069 OAKLAWN AVE,Residential,111,6733,1,,331223,303621,2,Palomar Street Station,Light Rail,2593,55,80,2.5,12.4,yes
+5710801700,622 MANKATO ST,Residential,120,6744,2,,95929,148698,2,H Street Station,Light Rail,1865,55,80,2.5,12.4,yes
+5710801900,567 MADISON AVE,Residential,120,6731,2,,218420,172915,2,H Street Station,Light Rail,1754,55,80,2.5,12.4,yes
+5670420600,226 ASH AVE,Residential,111,6740,1,,259599,92710,2,E Street Station,Light Rail,2105,55,80,2.5,12.4,yes
+5670431800,212 BEECH AVE,Residential,111,6739,1,,204983,138360,2,E Street Station,Light Rail,2401,55,80,2.5,12.4,yes
+5672000400,628 G ST,Residential,111,6755,1,,368026,140716,2,H Street Station,Light Rail,1601,55,80,2.5,12.4,yes
+5651610800,129 JEFFERSON AVE,Residential,120,6735,2,,135260,185356,2,E Street Station,Light Rail,1667,55,80,2.5,12.4,yes
+5651512100,112 OAKLAWN AVE,Residential,130,6756,3,,203107,71069,2,E Street Station,Light Rail,1508,55,80,2.5,12.4,yes
+5651512300,106 OAKLAWN AVE,Residential,111,6759,1,,106150,168893,2,E Street Station,Light Rail,1597,55,80,2.5,12.4,yes
+5651520400,113 OAKLAWN AVE,Residential,110,6760,1,,108832,82004,2,E Street Station,Light Rail,1610,55,80,2.5,12.4,yes
+5651612100,102 MADISON AVE,Residential,130,6747,3,,204619,275482,2,E Street Station,Light Rail,2013,55,80,2.5,12.4,yes
+6220121600,872 ADA ST,Residential,111,6703,1,,151043,131342,2,Palomar Street Station,Light Rail,1722,55,80,2.5,12.3,yes
+6220121900,880 ADA ST,Residential,110,6696,1,,130276,8126,2,Palomar Street Station,Light Rail,1873,55,80,2.5,12.3,yes
+6220111900,887 PALOMAR ST,Residential,110,6687,1,,108832,43520,2,Palomar Street Station,Light Rail,2055,55,80,2.5,12.3,yes
+6220717500,779 ADA ST,Residential,120,5343,2,,348173,435216,2,Palomar Street Station,Light Rail,725,65,100,3.0,12.3,yes
+6170720800,1196 INDUSTRIAL BLVD,Residential,110,5337,1,,141080,15662,2,Palomar Street Station,Light Rail,384,65,100,3.0,12.3,yes
+6181411600,1086 MADISON AVE,Residential,109,6674,2,,676260,265302,2,Palomar Street Station,Light Rail,2625,55,80,2.5,12.3,yes
+5672321500,,Commercial,200,6680,0,,618284,0,2,H Street Station,Light Rail,2094,55,80,2.5,12.3,yes
+5710720700,583 OAKLAWN AVE,Residential,110,6699,1,,110025,126893,2,H Street Station,Light Rail,1545,55,80,2.5,12.3,yes
+5711220800,622 MANOR DR,Residential,110,6721,1,,57479,80634,2,H Street Station,Light Rail,2351,55,80,2.5,12.3,yes
+5711330500,671 WOODLAWN AVE,Residential,111,6677,1,,401584,206369,2,H Street Station,Light Rail,2489,55,80,2.5,12.3,yes
+5670420400,216 ASH AVE,Residential,111,6672,1,,222148,142434,2,E Street Station,Light Rail,2103,55,80,2.5,12.3,yes
+5651610200,105 JEFFERSON AVE,Residential,111,6716,1,,270433,212544,2,E Street Station,Light Rail,1886,55,80,2.5,12.3,yes
+5651610600,121 JEFFERSON AVE,Residential,120,6705,2,,624240,291312,2,E Street Station,Light Rail,1738,55,80,2.5,12.3,yes
+5651520700,125 OAKLAWN AVE,Residential,110,6708,1,,24943,22586,2,E Street Station,Light Rail,1488,55,80,2.5,12.3,yes
+5672111200,565 VANCE ST,Residential,111,6695,1,,236983,46075,2,H Street Station,Light Rail,2437,55,80,2.5,12.3,yes
+5651510200,105 WOODLAWN AVE,Residential,130,6698,3,,262707,159489,2,E Street Station,Light Rail,1542,55,80,2.5,12.3,yes
+6220510300,,Industrial,400,6618,0,,80000,0,2,Palomar Street Station,Light Rail,2135,55,80,2.5,12.2,yes
+6181311100,1093 WOODLAWN AVE,Residential,111,6664,1,,479238,275561,2,Palomar Street Station,Light Rail,2214,55,80,2.5,12.2,yes
+5672321400,577 H ST,Commercial,350,6661,1,,620806,413871,2,H Street Station,Light Rail,2145,55,80,2.5,12.2,yes
+5710721000,673 I ST,Residential,110,6637,1,,27067,48561,2,H Street Station,Light Rail,1700,55,80,2.5,12.2,yes
+5710720600,577 OAKLAWN AVE,Residential,109,6620,2,,384852,345477,2,H Street Station,Light Rail,1494,55,80,2.5,12.2,yes
+5711211300,646 W MANOR DR,Residential,111,6669,1,,386857,119469,2,H Street Station,Light Rail,2468,55,80,2.5,12.2,yes
+5711211100,638 W MANOR DR,Residential,110,6666,1,,70280,106000,2,H Street Station,Light Rail,2373,55,80,2.5,12.2,yes
+5711220100,651 W MANOR DR,Residential,110,6664,1,,135601,188344,2,H Street Station,Light Rail,2606,55,80,2.5,12.2,yes
+5670510900,560 DAVIDSON ST,Residential,130,6635,4,,456521,790609,2,E Street Station,Light Rail,2444,55,80,2.5,12.2,yes
+5651610900,133 JEFFERSON AVE,Residential,111,6628,1,,169559,251207,2,E Street Station,Light Rail,1635,55,80,2.5,12.2,yes
+5651512000,118 OAKLAWN AVE,Residential,111,6650,1,,561000,91800,2,E Street Station,Light Rail,1464,55,80,2.5,12.2,yes
+5651520500,117 OAKLAWN AVE,Residential,111,6647,1,,190903,146182,2,E Street Station,Light Rail,1569,55,80,2.5,12.2,yes
+5651520800,129 OAKLAWN AVE,Residential,130,6626,3,,192169,216237,2,E Street Station,Light Rail,1448,55,80,2.5,12.2,yes
+5651520900,133 OAKLAWN AVE,Residential,120,6631,2,,144018,102915,2,E Street Station,Light Rail,1409,55,80,2.5,12.2,yes
+5711320300,665 COLORADO AVE,Residential,110,6583,1,,275077,206307,2,H Street Station,Light Rail,2384,55,80,2.5,12.1,yes
+5710801800,626 MANKATO ST,Residential,120,6578,2,,101303,165423,2,H Street Station,Light Rail,1801,55,80,2.5,12.1,yes
+5711220500,633 W MANOR DR,Residential,110,6594,1,,25660,74189,2,H Street Station,Light Rail,2425,55,80,2.5,12.1,yes
+5711510100,654 W MANOR DR,Residential,111,6589,1,,236756,319622,2,H Street Station,Light Rail,2563,55,80,2.5,12.1,yes
+5710720300,563 OAKLAWN AVE,Residential,110,6603,1,,327956,191307,2,H Street Station,Light Rail,1349,55,80,2.5,12.1,yes
+5710800700,566 MADISON AVE,Residential,120,6604,2,,228888,190275,2,H Street Station,Light Rail,1644,55,80,2.5,12.1,yes
+5670420800,234 ASH AVE,Residential,110,6583,1,,167482,58767,2,E Street Station,Light Rail,2114,55,80,2.5,12.1,yes
+5670420500,220 ASH AVE,Residential,110,6568,1,,149569,155337,2,E Street Station,Light Rail,2103,55,80,2.5,12.1,yes
+5670421000,577 DAVIDSON ST,Residential,111,6600,1,,395425,205575,2,E Street Station,Light Rail,2130,55,80,2.5,12.1,yes
+5650320900,649 CHULA VISTA ST,Residential,111,6609,1,,550800,112200,2,E Street Station,Light Rail,2420,55,80,2.5,12.1,yes
+5650600300,618 CHULA VISTA ST,Residential,120,6570,2,,112825,184221,2,E Street Station,Light Rail,2496,55,80,2.5,12.1,yes
+5651521800,126 JEFFERSON AVE,Residential,120,6612,2,,561000,265200,2,E Street Station,Light Rail,1572,55,80,2.5,12.1,yes
+5651520300,109 OAKLAWN AVE,Residential,130,6567,3,,97803,403839,2,E Street Station,Light Rail,1652,55,80,2.5,12.1,yes
+5651520600,121 OAKLAWN AVE,Residential,111,6566,1,,561000,91800,2,E Street Station,Light Rail,1528,55,80,2.5,12.1,yes
+5651521000,137 OAKLAWN AVE,Residential,111,6584,1,,510000,102000,2,E Street Station,Light Rail,1372,55,80,2.5,12.1,yes
+5651611300,138 MADISON AVE,Residential,111,6577,1,,242496,174293,2,E Street Station,Light Rail,1709,55,80,2.5,12.1,yes
+5672111600,581 VANCE ST,Residential,130,6586,3,,156381,118623,2,H Street Station,Light Rail,2247,55,80,2.5,12.1,yes
+5672120400,584 VANCE ST,Commercial,311,6566,1,,307902,18110,2,H Street Station,Light Rail,2147,55,80,2.5,12.1,yes
+5651510600,121 WOODLAWN AVE,Residential,130,6589,2,,135601,195878,2,E Street Station,Light Rail,1358,55,80,2.5,12.1,yes
+6220120800,,Industrial,400,6514,0,,16222,0,2,Palomar Street Station,Light Rail,1769,55,80,2.5,12.0,yes
+6220122100,,Industrial,400,6529,0,,114706,0,2,Palomar Street Station,Light Rail,1972,55,80,2.5,12.0,yes
+6181321800,1078 JEFFERSON AVE,Residential,111,6513,1,,19995,133354,2,Palomar Street Station,Light Rail,2558,55,80,2.5,12.0,yes
+5711320400,671 COLORADO AVE,Residential,110,6536,1,,25419,72100,2,H Street Station,Light Rail,2449,55,80,2.5,12.0,yes
+5710801600,618 MANKATO ST,Residential,120,6523,2,,132449,169241,2,H Street Station,Light Rail,1894,55,80,2.5,12.0,yes
+5710720800,587 OAKLAWN AVE,Residential,110,6553,1,,26122,74759,2,H Street Station,Light Rail,1597,55,80,2.5,12.0,yes
+5711221100,632 E MANOR DR,Residential,111,6537,1,,196403,122750,2,H Street Station,Light Rail,2501,55,80,2.5,12.0,yes
+5711510200,658 W MANOR DR,Residential,111,6535,1,,646712,161678,2,H Street Station,Light Rail,2613,55,80,2.5,12.0,yes
+5672312000,557 OTIS ST,Residential,130,6526,2,,191392,130135,2,H Street Station,Light Rail,2391,55,80,2.5,12.0,yes
+5672311400,585 OTIS ST,Residential,120,6557,2,,214460,218701,2,H Street Station,Light Rail,2086,55,80,2.5,12.0,yes
+5710802500,622 WHITNEY ST,Residential,120,6547,2,,244381,163193,2,H Street Station,Light Rail,2013,55,80,2.5,12.0,yes
+5670420300,212 ASH AVE,Residential,111,6531,1,,103280,259170,2,E Street Station,Light Rail,2103,55,80,2.5,12.0,yes
+5670432000,206 BEECH AVE,Residential,111,6530,1,,189597,177282,2,E Street Station,Light Rail,2459,55,80,2.5,12.0,yes
+5670740400,205 BEECH AVE,Residential,111,6554,1,,266480,133237,2,E Street Station,Light Rail,2579,55,80,2.5,12.0,yes
+5670511000,256 BEECH AVE,Residential,130,6550,4,,1144440,795906,2,E Street Station,Light Rail,2500,55,80,2.5,12.0,yes
+5671400100,383 BROADWAY,Commercial,310,6549,0,,105073,0,2,H Street Station,Light Rail,2287,55,80,2.5,12.0,yes
+5651522100,112 JEFFERSON AVE,Residential,111,6547,1,,582624,104040,2,E Street Station,Light Rail,1689,55,80,2.5,12.0,yes
+5651610300,109 JEFFERSON AVE,Residential,130,6548,3,,867000,178500,2,E Street Station,Light Rail,1849,55,80,2.5,12.0,yes
+5651520200,105 OAKLAWN AVE,Residential,130,6513,2,,212004,183864,2,E Street Station,Light Rail,1694,55,80,2.5,12.0,yes
+5672111700,585 VANCE ST,Residential,120,6556,2,,247621,278575,2,H Street Station,Light Rail,2198,55,80,2.5,12.0,yes
+5651510300,109 WOODLAWN AVE,Residential,120,6544,2,,212574,107852,2,E Street Station,Light Rail,1495,55,80,2.5,12.0,yes
+6220121800,876 ADA ST,Industrial,430,6502,0,,68956,159032,2,Palomar Street Station,Light Rail,1825,55,80,2.5,11.9,yes
+6181311800,1078 OAKLAWN AVE,Residential,111,6488,1,,594276,137957,2,Palomar Street Station,Light Rail,2438,55,80,2.5,11.9,yes
+6181320700,1077 OAKLAWN AVE,Residential,111,6506,1,,90350,253916,2,Palomar Street Station,Light Rail,2504,55,80,2.5,11.9,yes
+6181201300,1098 WOODLAWN AVE,Residential,110,6474,1,,20001,67698,2,Palomar Street Station,Light Rail,2121,55,80,2.5,11.9,yes
+5672321000,557 H ST,Commercial,210,6485,1,,557560,550589,2,H Street Station,Light Rail,2393,55,80,2.5,11.9,yes
+5710721700,568 JEFFERSON AVE,Residential,111,6484,1,,328242,107704,2,H Street Station,Light Rail,1465,55,80,2.5,11.9,yes
+5710720400,567 OAKLAWN AVE,Residential,110,6477,1,,108256,161934,2,H Street Station,Light Rail,1398,55,80,2.5,11.9,yes
+5710720500,573 OAKLAWN AVE,Residential,110,6494,1,,82412,147045,2,H Street Station,Light Rail,1445,55,80,2.5,11.9,yes
+5710800900,554 MADISON AVE,Residential,120,6496,2,,278296,216248,2,H Street Station,Light Rail,1570,55,80,2.5,11.9,yes
+5672310300,586 ROOSEVELT ST,Residential,130,6491,4,,607243,571511,2,H Street Station,Light Rail,2095,55,80,2.5,11.9,yes
+5710801400,,Commercial,311,6498,0,,220000,0,2,H Street Station,Light Rail,1801,55,80,2.5,11.9,yes
+5671030200,357 BROADWAY,Commercial,210,6480,0,,91325,11827,2,H Street Station,Light Rail,2447,55,80,2.5,11.9,yes
+5671400200,389 BROADWAY,Commercial,210,6467,0,,130276,337941,2,H Street Station,Light Rail,2253,55,80,2.5,11.9,yes
+5671401500,561 G ST,Residential,130,6470,4,,63948,167889,2,H Street Station,Light Rail,2589,55,80,2.5,11.9,yes
+5671401600,565 G ST,Residential,140,6471,7,,119916,311805,2,H Street Station,Light Rail,2544,55,80,2.5,11.9,yes
+5671401700,567 G ST,Residential,110,6471,1,,282608,280253,2,H Street Station,Light Rail,2498,55,80,2.5,11.9,yes
+5671401800,571 G ST,Residential,112,6473,2,,290143,313355,2,H Street Station,Light Rail,2454,55,80,2.5,11.9,yes
+5671402000,585 G ST,Commercial,210,6474,0,,75612,61949,2,H Street Station,Light Rail,2320,55,80,2.5,11.9,yes
+5651511900,120 OAKLAWN AVE,Residential,130,6484,2,,27535,37440,2,E Street Station,Light Rail,1421,55,80,2.5,11.9,yes
+5671400601,,Residential,171,6474,3,,204218,489610,2,H Street Station,Light Rail,2512,55,80,2.5,11.9,yes
+5671400700,570 PARK WAY,Residential,111,6471,1,,203242,153557,2,H Street Station,Light Rail,2556,55,80,2.5,11.9,yes
+5671400800,566 PARK WAY,Residential,130,6471,3,,113230,137765,2,H Street Station,Light Rail,2600,55,80,2.5,11.9,yes
+5672111800,589 VANCE ST,Commercial,280,6503,1,,292256,368238,2,H Street Station,Light Rail,2150,55,80,2.5,11.9,yes
+5671401400,,Residential,100,6469,0,,47959,0,2,H Street Station,Light Rail,2634,55,80,2.5,11.9,yes
+6220122000,884 ADA ST,Residential,120,6421,2,,217342,289789,2,Palomar Street Station,Light Rail,1923,55,80,2.5,11.8,yes
+6170601900,1180 WALNUT AVE,Commercial,210,5150,1,,248958,270608,2,Palomar Street Station,Light Rail,1154,65,100,3.0,11.8,yes
+5711010100,602 COLORADO AVE,Residential,111,6441,1,,541216,254370,2,H Street Station,Light Rail,1587,55,80,2.5,11.8,yes
+5710722000,552 JEFFERSON AVE,Residential,110,6404,1,,52684,49024,2,H Street Station,Light Rail,1336,55,80,2.5,11.8,yes
+5710721400,582 JEFFERSON AVE,Residential,110,6410,1,,102780,171314,2,H Street Station,Light Rail,1608,55,80,2.5,11.8,yes
+5711211000,632 W MANOR DR,Residential,111,6401,1,,241491,120744,2,H Street Station,Light Rail,2326,55,80,2.5,11.8,yes
+5710800500,574 MADISON AVE,Residential,109,6419,2,,612000,239700,2,H Street Station,Light Rail,1725,55,80,2.5,11.8,yes
+5672320200,578 OTIS ST,Residential,130,6433,3,,35075,77501,2,H Street Station,Light Rail,2139,55,80,2.5,11.8,yes
+5710802200,623 WHITNEY ST,Residential,120,6440,2,,27535,44973,2,H Street Station,Light Rail,1931,55,80,2.5,11.8,yes
+5711321600,668 WOODLAWN AVE,Residential,111,6423,1,,474753,198733,2,H Street Station,Light Rail,2396,55,80,2.5,11.8,yes
+5670431200,555 DAVIDSON ST,Residential,112,6440,2,,274260,368864,2,E Street Station,Light Rail,2476,55,80,2.5,11.8,yes
+5670431900,560 E ST,Residential,110,6404,1,,95007,118443,2,E Street Station,Light Rail,2402,55,80,2.5,11.8,yes
+5651521600,134 JEFFERSON AVE,Residential,130,6432,2,,465988,243123,2,E Street Station,Light Rail,1498,55,80,2.5,11.8,yes
+5651522000,118 JEFFERSON AVE,Residential,111,6411,1,,217523,216071,2,E Street Station,Light Rail,1649,55,80,2.5,11.8,yes
+5651511700,128 OAKLAWN AVE,Residential,110,6424,1,,166545,165263,2,E Street Station,Light Rail,1335,55,80,2.5,11.8,yes
+5651512200,110 OAKLAWN AVE,Residential,130,6425,4,,217238,263189,2,E Street Station,Light Rail,1553,55,80,2.5,11.8,yes
+5651612000,106 MADISON AVE,Residential,130,6419,3,,742845,477543,2,E Street Station,Light Rail,1976,55,80,2.5,11.8,yes
+5672111400,573 VANCE ST,Residential,130,6438,2,,642600,255000,2,H Street Station,Light Rail,2341,55,80,2.5,11.8,yes
+5651510500,117 WOODLAWN AVE,Residential,111,6452,1,,157989,72405,2,E Street Station,Light Rail,1404,55,80,2.5,11.8,yes
+6220120400,883 STELLA ST,Residential,110,6378,1,,16222,3731,2,Palomar Street Station,Light Rail,1920,55,80,2.5,11.7,yes
+6181410800,1081 JEFFERSON AVE,Residential,110,6344,1,,20001,32643,2,Palomar Street Station,Light Rail,2603,55,80,2.5,11.7,yes
+6181310700,1077 WOODLAWN AVE,Residential,111,6367,1,,355303,289948,2,Palomar Street Station,Light Rail,2403,55,80,2.5,11.7,yes
+5711310400,666 COLORADO AVE,Residential,111,6375,1,,221055,140671,2,H Street Station,Light Rail,2374,55,80,2.5,11.7,yes
+5711310500,670 COLORADO AVE,Residential,110,6377,1,,157612,187823,2,H Street Station,Light Rail,2438,55,80,2.5,11.7,yes
+5672321300,573 H ST,Commercial,210,6370,1,,689785,477543,2,H Street Station,Light Rail,2196,55,80,2.5,11.7,yes
+5710721300,588 JEFFERSON AVE,Residential,111,6344,1,,229853,131210,2,H Street Station,Light Rail,1658,55,80,2.5,11.7,yes
+5711211200,642 W MANOR DR,Residential,110,6354,1,,146907,226015,2,H Street Station,Light Rail,2422,55,80,2.5,11.7,yes
+5710720900,593 OAKLAWN AVE,Residential,110,6345,1,,87763,110640,2,H Street Station,Light Rail,1648,55,80,2.5,11.7,yes
+5710800400,580 MADISON AVE,Residential,120,6382,2,,28010,45686,2,H Street Station,Light Rail,1767,55,80,2.5,11.7,yes
+5672320400,572 OTIS ST,Residential,110,6367,1,,407162,150591,2,H Street Station,Light Rail,2239,55,80,2.5,11.7,yes
+5672320600,564 OTIS ST,Residential,130,6373,2,,172253,107169,2,H Street Station,Light Rail,2337,55,80,2.5,11.7,yes
+5711030200,615 WOODLAWN AVE,Residential,111,6377,1,,205310,114970,2,H Street Station,Light Rail,1823,55,80,2.5,11.7,yes
+5650400700,629 CHULA VISTA ST,Residential,110,6391,1,,221415,35119,2,E Street Station,Light Rail,2552,55,80,2.5,11.7,yes
+5672110700,564 G ST,Residential,130,6344,3,,618366,435473,2,H Street Station,Light Rail,2482,55,80,2.5,11.7,yes
+5670420100,584 E ST,Commercial,280,6373,1,,627254,541725,2,E Street Station,Light Rail,2104,55,80,2.5,11.7,yes
+5651521500,138 JEFFERSON AVE,Residential,112,6395,2,,124166,212370,2,E Street Station,Light Rail,1463,55,80,2.5,11.7,yes
+5651612200,134 MADISON AVE,Residential,120,6385,2,,196831,232217,2,E Street Station,Light Rail,1740,55,80,2.5,11.7,yes
+5651620800,129 MADISON AVE,Residential,120,6380,2,,217564,251185,2,E Street Station,Light Rail,1919,55,80,2.5,11.7,yes
+5672120900,566 VANCE ST,Residential,130,6395,2,,465049,512925,2,H Street Station,Light Rail,2392,55,80,2.5,11.7,yes
+6220610300,873 DOROTHY ST,Residential,110,6342,1,,166000,8996,2,Palomar Street Station,Light Rail,1875,55,80,2.5,11.6,yes
+6220728100,1559 FRONTAGE RD,Residential,120,6318,2,,210890,286809,2,Palomar Street Station,Light Rail,1587,55,80,2.5,11.6,yes
+6181410900,1085 JEFFERSON AVE,Residential,111,6300,1,,351873,85377,2,Palomar Street Station,Light Rail,2561,55,80,2.5,11.6,yes
+6181411000,1089 JEFFERSON AVE,Residential,111,6342,1,,64978,198724,2,Palomar Street Station,Light Rail,2517,55,80,2.5,11.6,yes
+6181411400,1094 MADISON AVE,Residential,110,6304,1,,183422,379015,2,Palomar Street Station,Light Rail,2543,55,80,2.5,11.6,yes
+6181411500,1090 MADISON AVE,Residential,110,6298,1,,91300,321646,2,Palomar Street Station,Light Rail,2583,55,80,2.5,11.6,yes
+5710721500,578 JEFFERSON AVE,Residential,111,6341,1,,162759,301183,2,H Street Station,Light Rail,1559,55,80,2.5,11.6,yes
+5711120300,670 I ST,Residential,111,6331,1,,76430,110722,2,H Street Station,Light Rail,1847,55,80,2.5,11.6,yes
+5710721100,665 I ST,Residential,110,6328,1,,397229,236942,2,H Street Station,Light Rail,1757,55,80,2.5,11.6,yes
+5711210500,608 W MANOR DR,Residential,109,6301,2,,398066,268011,2,H Street Station,Light Rail,2195,55,80,2.5,11.6,yes
+5710802000,573 MADISON AVE,Residential,120,6339,2,,612000,239700,2,H Street Station,Light Rail,1804,55,80,2.5,11.6,yes
+5710800200,590 MADISON AVE,Residential,120,6313,2,,28719,46629,2,H Street Station,Light Rail,1853,55,80,2.5,11.6,yes
+5672310400,580 ROOSEVELT ST,Residential,110,6338,1,,307902,102632,2,H Street Station,Light Rail,2147,55,80,2.5,11.6,yes
+5711030400,625 WOODLAWN AVE,Residential,111,6313,1,,113983,64242,2,H Street Station,Light Rail,1940,55,80,2.5,11.6,yes
+5711321500,670 WOODLAWN AVE,Residential,111,6330,1,,302961,113605,2,H Street Station,Light Rail,2461,55,80,2.5,11.6,yes
+5711330200,655 WOODLAWN AVE,Residential,111,6329,1,,79790,93577,2,H Street Station,Light Rail,2305,55,80,2.5,11.6,yes
+5650310400,695 CHULA VISTA ST,Residential,130,6333,5,,736240,572007,2,E Street Station,Light Rail,2179,55,80,2.5,11.6,yes
+5650521100,94 MADISON AVE,Residential,130,6320,4,,550000,550000,2,E Street Station,Light Rail,2090,55,80,2.5,11.6,yes
+5651611600,120 MADISON AVE,Residential,140,6330,5,,828060,552040,2,E Street Station,Light Rail,1837,55,80,2.5,11.6,yes
+5672121400,563 ROOSEVELT ST,Residential,111,6295,1,,177868,171026,2,H Street Station,Light Rail,2366,55,80,2.5,11.6,yes
+5672120700,574 VANCE ST,Residential,110,6328,1,,91353,74225,2,H Street Station,Light Rail,2294,55,80,2.5,11.6,yes
+6170720900,1194 INDUSTRIAL BLVD,Residential,111,5018,1,,249613,208010,2,Palomar Street Station,Light Rail,442,65,100,3.0,11.5,yes
+5710721600,572 JEFFERSON AVE,Residential,109,6256,2,,150612,248133,2,H Street Station,Light Rail,1512,55,80,2.5,11.5,yes
+5710721900,558 JEFFERSON AVE,Residential,110,6288,1,,25892,55360,2,H Street Station,Light Rail,1378,55,80,2.5,11.5,yes
+5711211400,650 W MANOR DR,Residential,111,6238,1,,131654,89654,2,H Street Station,Light Rail,2518,55,80,2.5,11.5,yes
+5710800600,570 MADISON AVE,Residential,120,6278,2,,73940,85074,2,H Street Station,Light Rail,1686,55,80,2.5,11.5,yes
+5710801200,553 MADISON AVE,Residential,120,6271,2,,28474,45686,2,H Street Station,Light Rail,1666,55,80,2.5,11.5,yes
+5710800300,584 MADISON AVE,Residential,120,6265,2,,27300,49694,2,H Street Station,Light Rail,1810,55,80,2.5,11.5,yes
+5672121600,573 ROOSEVELT ST,Residential,130,6284,2,,29899,40024,2,H Street Station,Light Rail,2268,55,80,2.5,11.5,yes
+5672121800,581 ROOSEVELT ST,Residential,120,6239,2,,504852,307553,2,H Street Station,Light Rail,2168,55,80,2.5,11.5,yes
+5672121900,585 ROOSEVELT ST,Residential,190,6278,0,,184425,38407,2,H Street Station,Light Rail,2118,55,80,2.5,11.5,yes
+5710802600,626 WHITNEY ST,Residential,120,6240,2,,95929,143903,2,H Street Station,Light Rail,1951,55,80,2.5,11.5,yes
+5711030600,635 WOODLAWN AVE,Residential,111,6271,1,,624240,130050,2,H Street Station,Light Rail,2056,55,80,2.5,11.5,yes
+5671013400,315 ASH AVE,Residential,130,6257,3,,930739,492160,2,E Street Station,Light Rail,2524,55,80,2.5,11.5,yes
+5650310700,685 CHULA VISTA ST,Residential,111,6235,1,,265407,54746,2,E Street Station,Light Rail,2236,55,80,2.5,11.5,yes
+5650400900,617 CHULA VISTA ST,Residential,120,6256,2,,113628,373927,2,E Street Station,Light Rail,2627,55,80,2.5,11.5,yes
+5651521700,130 JEFFERSON AVE,Residential,130,6238,3,,462937,736240,2,E Street Station,Light Rail,1535,55,80,2.5,11.5,yes
+5651522300,108 JEFFERSON AVE,Residential,130,6272,3,,54029,121729,2,E Street Station,Light Rail,1769,55,80,2.5,11.5,yes
+5651611700,116 MADISON AVE,Residential,130,6266,3,,168782,205646,2,E Street Station,Light Rail,1870,55,80,2.5,11.5,yes
+5651620400,115 MADISON AVE,Residential,130,6239,3,,62412,19995,2,E Street Station,Light Rail,2044,55,80,2.5,11.5,yes
+5651620700,125 MADISON AVE,Residential,110,6237,1,,282362,144316,2,E Street Station,Light Rail,1950,55,80,2.5,11.5,yes
+5672111300,569 VANCE ST,Residential,130,6244,2,,36221,184614,2,H Street Station,Light Rail,2390,55,80,2.5,11.5,yes
+5672120500,580 VANCE ST,Residential,130,6237,3,,29899,134523,2,H Street Station,Light Rail,2201,55,80,2.5,11.5,yes
+6220120700,,Industrial,400,6216,0,,16222,0,2,Palomar Street Station,Light Rail,1821,55,80,2.5,11.4,yes
+5711320700,687 COLORADO AVE,Residential,111,6206,1,,259815,86089,2,H Street Station,Light Rail,2633,55,80,2.5,11.4,yes
+5710801000,550 MADISON AVE,Residential,120,6190,2,,162527,122137,2,H Street Station,Light Rail,1536,55,80,2.5,11.4,yes
+5672311700,571 OTIS ST,Residential,130,6218,2,,165740,218478,2,H Street Station,Light Rail,2238,55,80,2.5,11.4,yes
+5710802100,627 WHITNEY ST,Residential,120,6195,2,,27535,44973,2,H Street Station,Light Rail,1859,55,80,2.5,11.4,yes
+5711330300,661 WOODLAWN AVE,Residential,109,6216,2,,432972,351789,2,H Street Station,Light Rail,2364,55,80,2.5,11.4,yes
+5711330600,675 WOODLAWN AVE,Residential,110,6209,1,,150674,285049,2,H Street Station,Light Rail,2552,55,80,2.5,11.4,yes
+5711330700,681 WOODLAWN AVE,Residential,110,6229,1,,121537,164638,2,H Street Station,Light Rail,2611,55,80,2.5,11.4,yes
+5671011200,336 ASH AVE,Residential,120,6219,2,,101898,118850,2,E Street Station,Light Rail,2574,55,80,2.5,11.4,yes
+5671012500,325 ASH AVE,Residential,130,6193,3,,930739,492160,2,E Street Station,Light Rail,2605,55,80,2.5,11.4,yes
+5671013500,305 ASH AVE,Residential,120,6197,2,,119911,181592,2,E Street Station,Light Rail,2478,55,80,2.5,11.4,yes
+5671010800,318 ASH AVE,Residential,120,6197,2,,66616,108762,2,E Street Station,Light Rail,2433,55,80,2.5,11.4,yes
+5651522200,110 JEFFERSON AVE,Residential,130,6212,2,,295947,295947,2,E Street Station,Light Rail,1730,55,80,2.5,11.4,yes
+5651621000,137 MADISON AVE,Residential,130,6197,3,,610194,504073,2,E Street Station,Light Rail,1863,55,80,2.5,11.4,yes
+5672111500,577 VANCE ST,Residential,120,6192,2,,251207,345407,2,H Street Station,Light Rail,2296,55,80,2.5,11.4,yes
+6220510400,,Industrial,400,6172,0,,80000,0,2,Palomar Street Station,Light Rail,2125,55,80,2.5,11.3,yes
+5711010200,608 COLORADO AVE,Residential,111,6177,1,,484500,102000,2,H Street Station,Light Rail,1652,55,80,2.5,11.3,yes
+5711310200,654 COLORADO AVE,Residential,110,6155,1,,236420,131342,2,H Street Station,Light Rail,2251,55,80,2.5,11.3,yes
+5710721800,562 JEFFERSON AVE,Residential,111,6179,1,,181128,158478,2,H Street Station,Light Rail,1421,55,80,2.5,11.3,yes
+5710730500,577 JEFFERSON AVE,Residential,110,6167,1,,25892,32488,2,H Street Station,Light Rail,1662,55,80,2.5,11.3,yes
+5710801300,627 MANKATO ST,Residential,120,6161,2,,87443,142792,2,H Street Station,Light Rail,1724,55,80,2.5,11.3,yes
+5710710500,572 OAKLAWN AVE,Residential,111,6172,1,,97705,300765,2,H Street Station,Light Rail,1357,55,80,2.5,11.3,yes
+5710800800,560 MADISON AVE,Residential,120,6167,2,,573264,198126,2,H Street Station,Light Rail,1607,55,80,2.5,11.3,yes
+5672311500,581 OTIS ST,Residential,120,6152,2,,427758,495341,2,H Street Station,Light Rail,2138,55,80,2.5,11.3,yes
+5672311600,575 OTIS ST,Residential,130,6176,2,,184425,215167,2,H Street Station,Light Rail,2189,55,80,2.5,11.3,yes
+5672320500,568 OTIS ST,Residential,130,6133,2,,375481,250320,2,H Street Station,Light Rail,2289,55,80,2.5,11.3,yes
+5672311300,,Commercial,200,6172,0,,114448,0,2,H Street Station,Light Rail,2037,55,80,2.5,11.3,yes
+5711030300,621 WOODLAWN AVE,Residential,110,6149,1,,95929,127912,2,H Street Station,Light Rail,1883,55,80,2.5,11.3,yes
+5711030700,641 WOODLAWN AVE,Residential,110,6140,1,,66126,102494,2,H Street Station,Light Rail,2115,55,80,2.5,11.3,yes
+5672320300,,Residential,120,6179,2,,27535,114264,2,H Street Station,Light Rail,2190,55,80,2.5,11.3,yes
+5650310800,679 CHULA VISTA ST,Residential,111,6151,1,,197025,117418,2,E Street Station,Light Rail,2256,55,80,2.5,11.3,yes
+5650600200,622 CHULA VISTA ST,Residential,111,6140,1,,550000,80000,2,E Street Station,Light Rail,2460,55,80,2.5,11.3,yes
+5651521300,659 FLOWER ST,Residential,130,6138,2,,158327,205830,2,E Street Station,Light Rail,1400,55,80,2.5,11.3,yes
+5651611900,110 MADISON AVE,Residential,130,6176,3,,146570,252434,2,E Street Station,Light Rail,1942,55,80,2.5,11.3,yes
+5651612300,128 MADISON AVE,Residential,110,6146,1,,218669,297728,2,E Street Station,Light Rail,1771,55,80,2.5,11.3,yes
+5672120800,572 VANCE ST,Residential,110,6165,1,,166490,95013,2,H Street Station,Light Rail,2343,55,80,2.5,11.3,yes
+5671011300,340 ASH AVE,Residential,120,6154,2,,274724,9647,2,E Street Station,Light Rail,2632,55,80,2.5,11.3,yes
+5671013200,563 CENTER ST,Residential,120,6128,2,,209083,130672,2,E Street Station,Light Rail,2634,55,80,2.5,11.3,yes
+6170710900,1198 TRENTON AVE,Residential,120,4862,2,,204980,601704,2,Palomar Street Station,Light Rail,666,65,100,3.0,11.2,yes
+6220728000,1553 FRONTAGE RD,Residential,120,6116,2,,309514,197964,2,Palomar Street Station,Light Rail,1510,55,80,2.5,11.2,yes
+6181411100,1093 JEFFERSON AVE,Residential,111,6077,1,,64643,86192,2,Palomar Street Station,Light Rail,2477,55,80,2.5,11.2,yes
+6181311200,1097 WOODLAWN AVE,Residential,111,6084,1,,403246,313066,2,Palomar Street Station,Light Rail,2177,55,80,2.5,11.2,yes
+5711320500,675 COLORADO AVE,Residential,111,6088,1,,33667,89429,2,H Street Station,Light Rail,2514,55,80,2.5,11.2,yes
+5710730200,591 JEFFERSON AVE,Residential,111,6097,1,,510000,102000,2,H Street Station,Light Rail,1801,55,80,2.5,11.2,yes
+5672310500,576 ROOSEVELT ST,Residential,110,6085,1,,113637,211298,2,H Street Station,Light Rail,2197,55,80,2.5,11.2,yes
+5671010600,308 ASH AVE,Residential,120,6103,2,,261575,178495,2,E Street Station,Light Rail,2370,55,80,2.5,11.2,yes
+5672001000,408 BROADWAY,Commercial,210,6083,0,,89992,47572,2,H Street Station,Light Rail,1900,55,80,2.5,11.2,yes
+5670531200,273 BROADWAY,Commercial,310,6121,0,,234266,27310,2,E Street Station,Light Rail,2057,55,80,2.5,11.2,yes
+5650511500,76 OAKLAWN AVE,Residential,110,6092,1,,80835,17294,2,E Street Station,Light Rail,2054,55,80,2.5,11.2,yes
+5651620200,105 MADISON AVE,Residential,130,6078,4,,271678,422611,2,E Street Station,Light Rail,2111,55,80,2.5,11.2,yes
+5651620300,109 MADISON AVE,Residential,110,6101,1,,117563,142647,2,E Street Station,Light Rail,2077,55,80,2.5,11.2,yes
+5672111100,561 VANCE ST,Residential,130,6077,2,,239972,176821,2,H Street Station,Light Rail,2487,55,80,2.5,11.2,yes
+5672121000,562 VANCE ST,Residential,130,6118,3,,412005,415104,2,H Street Station,Light Rail,2441,55,80,2.5,11.2,yes
+5651510100,101 WOODLAWN AVE,Residential,110,6108,1,,92206,168901,2,E Street Station,Light Rail,1589,55,80,2.5,11.2,yes
+5650521700,653 D ST,Residential,100,6105,0,,110406,0,2,E Street Station,Light Rail,1946,55,80,2.5,11.2,yes
+5670412000,,Commercial,200,6113,0,,287098,0,2,E Street Station,Light Rail,1948,55,80,2.5,11.2,yes
+6220122900,865 STELLA ST,Industrial,430,6030,0,,48256,215952,2,Palomar Street Station,Light Rail,1720,55,80,2.5,11.1,yes
+6220610200,879 DOROTHY ST,Industrial,410,6035,1,,137029,214094,2,Palomar Street Station,Light Rail,1923,55,80,2.5,11.1,yes
+5711010700,632 COLORADO AVE,Residential,110,6050,1,,111608,106280,2,H Street Station,Light Rail,1951,55,80,2.5,11.1,yes
+5711010900,642 COLORADO AVE,Residential,110,6063,1,,25418,33897,2,H Street Station,Light Rail,2071,55,80,2.5,11.1,yes
+5711310600,676 COLORADO AVE,Residential,110,6026,1,,224827,95454,2,H Street Station,Light Rail,2503,55,80,2.5,11.1,yes
+5711310700,680 COLORADO AVE,Residential,110,6029,1,,25892,94812,2,H Street Station,Light Rail,2564,55,80,2.5,11.1,yes
+5711320600,681 COLORADO AVE,Residential,111,6059,1,,560000,320000,2,H Street Station,Light Rail,2574,55,80,2.5,11.1,yes
+5711010500,622 COLORADO AVE,Residential,111,6043,1,,535168,175838,2,H Street Station,Light Rail,1832,55,80,2.5,11.1,yes
+5710730400,581 JEFFERSON AVE,Residential,110,6030,1,,32246,73182,2,H Street Station,Light Rail,1708,55,80,2.5,11.1,yes
+5672121700,577 ROOSEVELT ST,Residential,120,6025,2,,28719,429542,2,H Street Station,Light Rail,2219,55,80,2.5,11.1,yes
+5672311800,569 OTIS ST,Residential,110,6049,1,,28719,59194,2,H Street Station,Light Rail,2288,55,80,2.5,11.1,yes
+5671011000,328 ASH AVE,Residential,120,6050,2,,27535,44973,2,E Street Station,Light Rail,2501,55,80,2.5,11.1,yes
+5671011100,332 ASH AVE,Residential,120,6045,2,,474753,281540,2,E Street Station,Light Rail,2537,55,80,2.5,11.1,yes
+5651521900,122 JEFFERSON AVE,Residential,130,6037,4,,489122,441315,2,E Street Station,Light Rail,1611,55,80,2.5,11.1,yes
+5651620500,119 MADISON AVE,Residential,130,6034,4,,551062,362539,2,E Street Station,Light Rail,2013,55,80,2.5,11.1,yes
+5651620600,121 MADISON AVE,Residential,130,6037,4,,40024,92579,2,E Street Station,Light Rail,1982,55,80,2.5,11.1,yes
+5672120600,578 VANCE ST,Residential,130,6064,2,,29899,49921,2,H Street Station,Light Rail,2247,55,80,2.5,11.1,yes
+6181311300,1098 OAKLAWN AVE,Residential,111,6000,1,,551828,159181,2,Palomar Street Station,Light Rail,2210,55,80,2.5,11.0,yes
+5711320200,661 COLORADO AVE,Residential,110,5971,1,,368952,245966,2,H Street Station,Light Rail,2324,55,80,2.5,11.0,yes
+5710630800,537 JEFFERSON AVE,Residential,111,5975,1,,386857,125158,2,H Street Station,Light Rail,1354,55,80,2.5,11.0,yes
+5710730100,653 I ST,Residential,110,5969,1,,147317,148696,2,H Street Station,Light Rail,1849,55,80,2.5,11.0,yes
+5710710700,580 OAKLAWN AVE,Residential,109,5963,2,,150720,239081,2,H Street Station,Light Rail,1465,55,80,2.5,11.0,yes
+5672310800,560 ROOSEVELT ST,Residential,130,5970,2,,90503,82964,2,H Street Station,Light Rail,2396,55,80,2.5,11.0,yes
+5672320700,562 OTIS ST,Residential,130,6013,2,,143879,235166,2,H Street Station,Light Rail,2387,55,80,2.5,11.0,yes
+5711321700,662 WOODLAWN AVE,Residential,110,5985,1,,334922,206101,2,H Street Station,Light Rail,2336,55,80,2.5,11.0,yes
+5711330100,651 WOODLAWN AVE,Residential,110,6010,1,,93976,102956,2,H Street Station,Light Rail,2248,55,80,2.5,11.0,yes
+5711021300,630 WOODLAWN AVE,Residential,111,5970,1,,432972,254974,2,H Street Station,Light Rail,1946,55,80,2.5,11.0,yes
+5711021500,620 WOODLAWN AVE,Residential,111,5975,1,,248283,69254,2,H Street Station,Light Rail,1828,55,80,2.5,11.0,yes
+5671010900,322 ASH AVE,Residential,120,5993,2,,179211,30146,2,E Street Station,Light Rail,2467,55,80,2.5,11.0,yes
+5670531300,281 BROADWAY,Industrial,411,5986,1,,487093,589925,2,E Street Station,Light Rail,2083,55,80,2.5,11.0,yes
+5651520100,668 D ST,Residential,111,6011,1,,235218,156809,2,E Street Station,Light Rail,1736,55,80,2.5,11.0,yes
+5671013700,562 F ST,Residential,120,5978,2,,99235,140587,2,E Street Station,Light Rail,2581,55,80,2.5,11.0,yes
+5671013800,558 F ST,Residential,120,5991,2,,277029,320322,2,E Street Station,Light Rail,2639,55,80,2.5,11.0,yes
+5672110600,568 G ST,Residential,111,5986,1,,294746,170525,2,H Street Station,Light Rail,2435,55,80,2.5,11.0,yes
+5672121300,559 ROOSEVELT ST,Residential,130,5986,2,,126775,145793,2,H Street Station,Light Rail,2418,55,80,2.5,11.0,yes
+5672121500,567 ROOSEVELT ST,Residential,130,5982,2,,250069,312590,2,H Street Station,Light Rail,2317,55,80,2.5,11.0,yes
+5651620100,,Residential,100,5991,0,,742845,0,2,E Street Station,Light Rail,2146,55,80,2.5,11.0,yes
+6220722500,722 ANITA ST,Residential,111,5918,1,,216475,436165,2,Palomar Street Station,Light Rail,1502,55,80,2.5,10.9,yes
+5711310100,650 COLORADO AVE,Residential,111,5913,1,,267708,79442,2,H Street Station,Light Rail,2191,55,80,2.5,10.9,yes
+5711310300,660 COLORADO AVE,Residential,111,5938,1,,25893,72330,2,H Street Station,Light Rail,2314,55,80,2.5,10.9,yes
+5711010300,612 COLORADO AVE,Residential,110,5952,1,,197019,144477,2,H Street Station,Light Rail,1714,55,80,2.5,10.9,yes
+5711020500,625 COLORADO AVE,Residential,111,5910,1,,234456,167332,2,H Street Station,Light Rail,1871,55,80,2.5,10.9,yes
+5711020600,631 COLORADO AVE,Residential,110,5912,1,,25418,35783,2,H Street Station,Light Rail,1931,55,80,2.5,10.9,yes
+5710721200,592 JEFFERSON AVE,Residential,110,5920,1,,97705,138427,2,H Street Station,Light Rail,1709,55,80,2.5,10.9,yes
+5710630700,531 JEFFERSON AVE,Residential,111,5949,1,,212560,171294,2,H Street Station,Light Rail,1323,55,80,2.5,10.9,yes
+5710630900,541 JEFFERSON AVE,Residential,111,5960,1,,153734,115297,2,H Street Station,Light Rail,1387,55,80,2.5,10.9,yes
+5710730300,587 JEFFERSON AVE,Residential,111,5957,1,,600000,190000,2,H Street Station,Light Rail,1755,55,80,2.5,10.9,yes
+5710710800,588 OAKLAWN AVE,Residential,110,5914,1,,25892,30836,2,H Street Station,Light Rail,1518,55,80,2.5,10.9,yes
+5711021100,640 WOODLAWN AVE,Residential,110,5917,1,,150676,176293,2,H Street Station,Light Rail,2064,55,80,2.5,10.9,yes
+5711021200,634 WOODLAWN AVE,Residential,111,5917,1,,360814,105466,2,H Street Station,Light Rail,2005,55,80,2.5,10.9,yes
+5711021600,614 WOODLAWN AVE,Residential,111,5939,1,,520200,156060,2,H Street Station,Light Rail,1769,55,80,2.5,10.9,yes
+5711030500,631 WOODLAWN AVE,Residential,110,5958,1,,25418,35553,2,H Street Station,Light Rail,1999,55,80,2.5,10.9,yes
+5671010700,312 ASH AVE,Residential,120,5942,2,,276737,69167,2,E Street Station,Light Rail,2402,55,80,2.5,10.9,yes
+5670530300,261 BROADWAY,Commercial,210,5958,0,,127912,407752,2,E Street Station,Light Rail,2010,55,80,2.5,10.9,yes
+5651623000,116 BROADWAY,Commercial,210,5941,0,,60063,89751,2,E Street Station,Light Rail,2142,55,80,2.5,10.9,yes
+5651512400,682 D ST,Residential,130,5918,2,,172953,172953,2,E Street Station,Light Rail,1643,55,80,2.5,10.9,yes
+5670520800,583 F ST,Residential,130,5924,3,,138314,130027,2,E Street Station,Light Rail,2299,55,80,2.5,10.9,yes
+5651620900,133 MADISON AVE,Residential,111,5960,1,,432972,167776,2,E Street Station,Light Rail,1892,55,80,2.5,10.9,yes
+6220715700,828 DOROTHY ST,Residential,111,5862,1,,196013,169876,2,Palomar Street Station,Light Rail,1378,55,80,2.5,10.8,yes
+6220711100,725 ADA ST,Residential,111,4716,1,,145169,437203,2,Palomar Street Station,Light Rail,392,65,100,3.0,10.8,yes
+5711010800,636 COLORADO AVE,Residential,110,5861,1,,25418,69976,2,H Street Station,Light Rail,2013,55,80,2.5,10.8,yes
+5711020700,635 COLORADO AVE,Residential,110,5886,1,,79729,96977,2,H Street Station,Light Rail,1991,55,80,2.5,10.8,yes
+5711020800,639 COLORADO AVE,Residential,111,5897,1,,263317,98740,2,H Street Station,Light Rail,2050,55,80,2.5,10.8,yes
+5711020300,615 COLORADO AVE,Residential,111,5855,1,,117442,227201,2,H Street Station,Light Rail,1753,55,80,2.5,10.8,yes
+5710730600,571 JEFFERSON AVE,Residential,110,5907,1,,290526,393999,2,H Street Station,Light Rail,1618,55,80,2.5,10.8,yes
+5710730700,567 JEFFERSON AVE,Residential,110,5863,1,,375108,152501,2,H Street Station,Light Rail,1577,55,80,2.5,10.8,yes
+5710730800,561 JEFFERSON AVE,Residential,110,5856,1,,25892,44032,2,H Street Station,Light Rail,1536,55,80,2.5,10.8,yes
+5710631000,547 JEFFERSON AVE,Residential,110,5858,1,,89563,135006,2,H Street Station,Light Rail,1422,55,80,2.5,10.8,yes
+5710731000,551 JEFFERSON AVE,Residential,110,5883,1,,28947,80929,2,H Street Station,Light Rail,1459,55,80,2.5,10.8,yes
+5710710600,578 OAKLAWN AVE,Residential,110,5907,1,,112860,128538,2,H Street Station,Light Rail,1411,55,80,2.5,10.8,yes
+5711021400,624 WOODLAWN AVE,Residential,111,5869,1,,206807,231919,2,H Street Station,Light Rail,1887,55,80,2.5,10.8,yes
+5711321400,676 WOODLAWN AVE,Residential,111,5885,1,,348035,290029,2,H Street Station,Light Rail,2525,55,80,2.5,10.8,yes
+5651621600,140 BROADWAY,Industrial,460,5857,1,,435061,362548,2,E Street Station,Light Rail,1987,55,80,2.5,10.8,yes
+5650520900,647 D ST,Residential,120,5908,2,,202360,96090,2,E Street Station,Light Rail,2011,55,80,2.5,10.8,yes
+5671013600,568 F ST,Residential,120,5901,2,,76210,83604,2,E Street Station,Light Rail,2526,55,80,2.5,10.8,yes
+5650521800,,Residential,100,5907,0,,110406,0,2,E Street Station,Light Rail,1979,55,80,2.5,10.8,yes
+5671013300,569 CENTER ST,Residential,120,5903,2,,275820,232913,2,E Street Station,Light Rail,2580,55,80,2.5,10.8,yes
+5672001100,,Commercial,210,5903,0,,87397,0,2,H Street Station,Light Rail,1879,55,80,2.5,10.8,yes
+5711010400,618 COLORADO AVE,Residential,110,5801,1,,25418,37279,2,H Street Station,Light Rail,1774,55,80,2.5,10.7,yes
+5711010600,626 COLORADO AVE,Residential,110,5829,1,,224751,287263,2,H Street Station,Light Rail,1894,55,80,2.5,10.7,yes
+5711020400,619 COLORADO AVE,Residential,110,5812,1,,123768,150289,2,H Street Station,Light Rail,1813,55,80,2.5,10.7,yes
+5710711000,679 I ST,Residential,110,5829,1,,177314,110328,2,H Street Station,Light Rail,1628,55,80,2.5,10.7,yes
+5672110800,560 G ST,Residential,130,5839,3,,113992,179141,2,H Street Station,Light Rail,2531,55,80,2.5,10.7,yes
+5711011000,646 COLORADO AVE,Residential,111,5749,1,,73379,110776,2,H Street Station,Light Rail,2133,55,80,2.5,10.6,yes
+5711020200,609 COLORADO AVE,Residential,110,5790,1,,96280,129261,2,H Street Station,Light Rail,1694,55,80,2.5,10.6,yes
+5711021700,610 WOODLAWN AVE,Residential,112,5774,2,,209083,158488,2,H Street Station,Light Rail,1710,55,80,2.5,10.6,yes
+5711321300,680 WOODLAWN AVE,Residential,111,5746,1,,419418,122946,2,H Street Station,Light Rail,2586,55,80,2.5,10.6,yes
+5651522400,658 D ST,Residential,130,5773,3,,546592,614916,2,E Street Station,Light Rail,1810,55,80,2.5,10.6,yes
+5671010500,582 F ST,Commercial,310,5746,1,,348173,0,2,E Street Station,Light Rail,2342,55,80,2.5,10.6,yes
+5711310800,686 COLORADO AVE,Residential,111,5720,1,,241491,169042,2,H Street Station,Light Rail,2625,55,80,2.5,10.5,yes
+5672321600,,Commercial,200,5713,0,,618284,0,2,H Street Station,Light Rail,2050,55,80,2.5,10.5,yes
+5710730900,557 JEFFERSON AVE,Residential,111,5704,1,,217118,129176,2,H Street Station,Light Rail,1497,55,80,2.5,10.5,yes
+5710710900,592 OAKLAWN AVE,Residential,110,5741,1,,276483,72405,2,H Street Station,Light Rail,1574,55,80,2.5,10.5,yes
+5651521100,141 OAKLAWN AVE,Residential,130,5723,2,,375956,172649,2,E Street Station,Light Rail,1340,55,80,2.5,10.5,yes
+5651621100,143 MADISON AVE,Residential,110,5724,1,,232913,137908,2,E Street Station,Light Rail,1838,55,80,2.5,10.5,yes
+6181321200,1097 OAKLAWN AVE,Residential,111,5603,1,,459000,249900,2,Palomar Street Station,Light Rail,2291,55,80,2.5,10.3,yes
+6181321300,632 NAPLES ST,Residential,111,5547,1,,246525,340785,2,Palomar Street Station,Light Rail,2345,55,80,2.5,10.2,yes
+5670420200,204 ASH AVE,Residential,110,5577,1,,27535,31305,2,E Street Station,Light Rail,2162,55,80,2.5,10.2,yes
+5670411500,245 BROADWAY,Commercial,210,5539,0,,69724,95642,2,E Street Station,Light Rail,1956,55,80,2.5,10.2,yes
+6220722700,734 ANITA ST,Residential,111,5484,1,,362159,132789,2,Palomar Street Station,Light Rail,1499,55,80,2.5,10.1,yes
+6220722800,738 ANITA ST,Residential,110,5503,1,,18798,131341,2,Palomar Street Station,Light Rail,1499,55,80,2.5,10.1,yes
+5672004400,625 H ST,Commercial,350,5473,0,,955087,0,2,H Street Station,Light Rail,1528,55,80,2.5,10.1,yes
+5711220700,619 W MANOR DR,Residential,110,5480,1,,56781,121549,2,H Street Station,Light Rail,2347,55,80,2.5,10.1,yes
+5672310200,590 ROOSEVELT ST,Residential,130,5487,3,,348631,295449,2,H Street Station,Light Rail,2050,55,80,2.5,10.1,yes
+5651521400,140 JEFFERSON AVE,Residential,130,5504,3,,225213,216961,2,E Street Station,Light Rail,1432,55,80,2.5,10.1,yes
+5652302500,647 E ST,Commercial,200,4395,0,,159213,0,2,E Street Station,Light Rail,1312,65,100,3.0,10.1,yes
+6181411200,626 NAPLES ST,Residential,111,5373,1,,200052,175047,2,Palomar Street Station,Light Rail,2448,55,80,2.5,9.9,yes
+5670520900,579 F ST,Residential,110,5405,1,,29899,29899,2,E Street Station,Light Rail,2353,55,80,2.5,9.9,yes
+5650320800,651 CHULA VISTA ST,Residential,110,5320,1,,182857,86177,2,E Street Station,Light Rail,2392,55,80,2.5,9.8,yes
+6220122300,892 ADA ST,Residential,111,5269,1,,133728,72647,2,Palomar Street Station,Light Rail,2061,55,80,2.5,9.7,yes
+6220722600,728 ANITA ST,Residential,110,5271,1,,170605,272990,2,Palomar Street Station,Light Rail,1500,55,80,2.5,9.7,yes
+6181411300,1098 MADISON AVE,Residential,110,5294,1,,251548,245916,2,Palomar Street Station,Light Rail,2507,55,80,2.5,9.7,yes
+5650511000,675 D ST,Residential,120,5298,2,,434493,172344,2,E Street Station,Light Rail,1760,55,80,2.5,9.7,yes
+5651621200,147 MADISON AVE,Residential,110,5214,1,,150275,87549,2,E Street Station,Light Rail,1816,55,80,2.5,9.6,yes
+6181421200,1097 MADISON AVE,Residential,111,5186,1,,180382,135140,2,Palomar Street Station,Light Rail,2625,55,80,2.5,9.5,yes
+5711220900,624 E MANOR DR,Residential,111,5180,1,,398066,234573,2,H Street Station,Light Rail,2414,55,80,2.5,9.5,yes
+5711031000,605 WOODLAWN AVE,Residential,111,5153,1,,22586,32722,2,H Street Station,Light Rail,1727,55,80,2.5,9.5,yes
+5711031100,609 WOODLAWN AVE,Residential,110,5192,1,,83388,122062,2,H Street Station,Light Rail,1775,55,80,2.5,9.5,yes
+6220122200,890 ADA ST,Residential,110,5021,1,,114706,84518,2,Palomar Street Station,Light Rail,2023,55,80,2.5,9.2,yes
+6220722200,710 ANITA ST,Residential,111,5036,1,,153909,172033,2,Palomar Street Station,Light Rail,1506,55,80,2.5,9.2,yes
+5650510900,677 D ST,Residential,130,4888,2,,143903,93055,2,E Street Station,Light Rail,1742,55,80,2.5,9.0,yes
+5651701900,583 FLOWER ST,Residential,110,4887,1,,171619,75310,2,E Street Station,Light Rail,2298,55,80,2.5,9.0,yes
+5650510700,95 WOODLAWN AVE,Residential,110,4911,1,,217416,356124,2,E Street Station,Light Rail,1709,55,80,2.5,9.0,yes
+6220510800,,Industrial,400,4753,0,,65000,0,2,Palomar Street Station,Light Rail,2059,55,80,2.5,8.7,yes
+5651702500,,Commercial,380,4705,0,,175697,0,2,E Street Station,Light Rail,2179,55,80,2.5,8.6,yes
+5650510800,679 D ST,Residential,110,4659,1,,408794,57124,2,E Street Station,Light Rail,1726,55,80,2.5,8.6,yes
+5652400500,169 BROADWAY AVE,Commercial,310,4694,0,,54827,17547,2,E Street Station,Light Rail,2020,55,80,2.5,8.6,yes
+5652402100,199 BROADWAY,Commercial,270,4632,0,,269041,153734,2,E Street Station,Light Rail,1958,55,80,2.5,8.5,yes
+5651621800,132 BROADWAY,Commercial,210,4580,1,,245981,240514,2,E Street Station,Light Rail,2026,55,80,2.5,8.4,yes
+5651702200,123 BROADWAY,Residential,111,4596,1,,527340,43860,2,E Street Station,Light Rail,2254,55,80,2.5,8.4,yes
+5650511700,74 OAKLAWN AVE,Residential,130,4554,3,,295947,356319,2,E Street Station,Light Rail,2106,55,80,2.5,8.4,yes
+5651702300,131 BROADWAY,Commercial,380,4446,0,,175697,117122,2,E Street Station,Light Rail,2228,55,80,2.5,8.2,yes
+5652400200,,Commercial,310,4445,1,,355000,0,2,E Street Station,Light Rail,2053,55,80,2.5,8.2,yes
+5672010100,,Residential,190,3514,0,,0,0,2,H Street Station,Light Rail,562,65,100,3.0,8.1,yes
+6220120200,889 STELLA ST,Residential,111,4333,1,,169042,161718,2,Palomar Street Station,Light Rail,2026,55,80,2.5,8.0,yes
+5652400600,173 BROADWAY,Commercial,210,4330,1,,97943,34808,2,E Street Station,Light Rail,2006,55,80,2.5,8.0,yes
+5651702000,585 FLOWER ST,Residential,110,4351,1,,103639,141528,2,E Street Station,Light Rail,2262,55,80,2.5,8.0,yes
+5651702400,,Commercial,200,4300,0,,175697,0,2,E Street Station,Light Rail,2204,55,80,2.5,7.9,yes
+6220112300,868 STELLA ST,Industrial,400,4262,0,,31212,0,2,Palomar Street Station,Light Rail,1696,55,80,2.5,7.8,yes
+5711231500,637 E MANOR DR,Residential,111,4274,1,,168793,206307,2,H Street Station,Light Rail,2622,55,80,2.5,7.8,yes
+5652402500,183 BROADWAY,Commercial,210,4253,1,,42141,82452,2,E Street Station,Light Rail,1993,55,80,2.5,7.8,yes
+5672321800,493 BROADWAY,Commercial,200,4206,0,,524437,0,2,H Street Station,Light Rail,1934,55,80,2.5,7.7,yes
+5670902700,629 G ST,Residential,110,4173,1,,275459,183540,2,H Street Station,Light Rail,1817,55,80,2.5,7.7,yes
+5670320700,,Commercial,260,3358,0,,138157,0,2,E Street Station,Light Rail,803,65,100,3.0,7.7,yes
+6220510700,,Industrial,400,4060,0,,65000,0,2,Palomar Street Station,Light Rail,2086,55,80,2.5,7.5,yes
+6220510900,,Industrial,400,3963,0,,65000,0,2,Palomar Street Station,Light Rail,2036,55,80,2.5,7.3,yes
+6220430700,1385 BROADWAY,Commercial,210,3894,0,,100038,322455,2,Palomar Street Station,Light Rail,2329,55,80,2.5,7.2,yes
+6170710500,,Industrial,430,3108,1,,119469,0,2,Palomar Street Station,Light Rail,945,65,100,3.0,7.1,yes
+5670530200,259 BROADWAY,Commercial,217,3823,1,,313905,345608,2,E Street Station,Light Rail,2001,55,80,2.5,7.0,yes
+6220716400,,Residential,100,2872,0,,17746,0,2,Palomar Street Station,Light Rail,900,65,100,3.0,6.6,yes
+5672321700,,Commercial,200,3578,0,,276020,0,2,H Street Station,Light Rail,1996,55,80,2.5,6.6,yes
+5672603101,,Government,867,2743,0,,0,0,2,H Street Station,Light Rail,879,65,100,3.0,6.3,no (public or institutional)
+5672602600,,Government,000,2725,0,,0,0,2,H Street Station,Light Rail,879,65,100,3.0,6.3,no (public or institutional)
+6221024000,,Commercial,200,3401,0,,574,0,2,Palomar Street Station,Light Rail,2543,55,80,2.5,6.2,yes
+6220121500,868 ADA ST,Residential,110,3307,1,,18488,34516,2,Palomar Street Station,Light Rail,1698,55,80,2.5,6.1,yes
+6220510500,,Industrial,400,3304,0,,50000,0,2,Palomar Street Station,Light Rail,2121,55,80,2.5,6.1,yes
+6220122600,865 STELLA ST,Industrial,430,3256,0,,24902,0,2,Palomar Street Station,Light Rail,1668,55,80,2.5,6.0,yes
+6220112500,881 PALOMAR ST,Industrial,400,3257,0,,43881,3115,2,Palomar Street Station,Light Rail,2031,55,80,2.5,6.0,yes
+5672603001,,Government,867,2606,0,,0,0,2,H Street Station,Light Rail,879,65,100,3.0,6.0,no (public or institutional)
+5670530700,277 BROADWAY,Commercial,210,3278,0,,41212,37440,2,E Street Station,Light Rail,2074,55,80,2.5,6.0,yes
+6220120500,,Industrial,400,3182,0,,43905,0,2,Palomar Street Station,Light Rail,1895,55,80,2.5,5.8,yes
+6220120600,,Industrial,400,3116,0,,43905,0,2,Palomar Street Station,Light Rail,1870,55,80,2.5,5.7,yes
+6220112600,881 PALOMAR ST,Industrial,400,3102,0,,43881,3115,2,Palomar Street Station,Light Rail,2007,55,80,2.5,5.7,yes
+5651621700,136 BROADWAY,Commercial,210,3000,1,,163446,109324,2,E Street Station,Light Rail,2012,55,80,2.5,5.5,yes
+5651622100,120 BROADWAY,Commercial,310,3021,0,,29899,19995,2,E Street Station,Light Rail,2127,55,80,2.5,5.5,yes
+6220410600,,Government,000,2891,0,,0,0,2,Palomar Street Station,Light Rail,1989,55,80,2.5,5.3,no (public or institutional)
+5670531000,283 BROADWAY,Commercial,210,2844,1,,204762,87002,2,E Street Station,Light Rail,2101,55,80,2.5,5.2,yes
+5672112000,595 VANCE ST,Commercial,311,2792,0,,163280,12555,2,H Street Station,Light Rail,2107,55,80,2.5,5.1,yes
+6170801000,,Residential,100,1375,0,,12903,0,2,Palomar Street Station,Light Rail,1910,55,80,2.5,0.0,yes
+6220512100,,Industrial,400,2371,0,,86593,0,2,Palomar Street Station,Light Rail,1616,55,80,2.5,0.0,yes
+6220913900,,Residential,190,2710,0,,4681,0,2,Palomar Street Station,Light Rail,2154,55,80,2.5,0.0,yes
+6221023202,,Government,867,1818,0,,0,0,2,Palomar Street Station,Light Rail,1694,55,80,2.5,0.0,no (public or institutional)
+6182001200,,Government,000,297,0,,0,0,2,Palomar Street Station,Light Rail,1551,55,80,2.5,0.0,no (public or institutional)
+6182004701,,Government,850,1104,0,,0,0,2,Palomar Street Station,Light Rail,2090,55,80,2.5,0.0,no (public or institutional)
+5670103000,,Government,000,75,0,,0,0,2,H Street Station,Light Rail,1756,55,80,2.5,0.0,no (public or institutional)
+5672004800,625 H ST,Residential,193,1000,0,,0,0,2,H Street Station,Light Rail,1483,55,80,2.5,0.0,yes
+5713303900,,Industrial,400,432,0,,42448,0,2,H Street Station,Light Rail,1521,55,80,2.5,0.0,yes
+5713301800,,Government,000,1231,0,,0,0,2,H Street Station,Light Rail,2371,55,80,2.5,0.0,no (public or institutional)
+5652400300,165 BROADWAY,Commercial,310,2432,1,,175000,170000,2,E Street Station,Light Rail,2044,55,80,2.5,0.0,yes
+5670321700,246 BROADWAY,Commercial,210,1825,1,,405912,97418,2,E Street Station,Light Rail,1787,55,80,2.5,0.0,yes
+5652400400,,Commercial,200,2185,0,,24943,0,2,E Street Station,Light Rail,2036,55,80,2.5,0.0,yes
+5671014000,,Government,000,434,0,,0,0,2,H Street Station,Light Rail,2635,55,80,2.5,0.0,no (public or institutional)
+5652904400,,Government,000,1238,0,,0,0,2,E Street Station,Light Rail,1595,55,80,2.5,0.0,no (public or institutional)

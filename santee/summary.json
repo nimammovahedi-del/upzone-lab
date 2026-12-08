@@ -1,0 +1,72 @@
+{
+ "slug": "santee",
+ "name": "Santee",
+ "county": "San Diego",
+ "population": 60037,
+ "half_mile": true,
+ "totals": {
+  "lots": 434,
+  "acres": 565.2,
+  "sb79_homes": 50366,
+  "existing": 1729
+ },
+ "excluded": {
+  "lots": 20,
+  "acres": 134.5,
+  "sb79_homes": 11015,
+  "existing": 6
+ },
+ "by_station": [
+  {
+   "station": "Santee Town Center Station",
+   "lots": 236,
+   "acres": 460.5,
+   "sb79_homes": 41876,
+   "existing": 1424,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Gillespie Field Station",
+   "lots": 198,
+   "acres": 104.6,
+   "sb79_homes": 8490,
+   "existing": 305,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Commercial",
+   "lots": 127,
+   "acres": 285.9,
+   "sb79_homes": 26314,
+   "existing": 121
+  },
+  {
+   "use": "Residential",
+   "lots": 253,
+   "acres": 203.0,
+   "sb79_homes": 17903,
+   "existing": 1523
+  },
+  {
+   "use": "Industrial",
+   "lots": 50,
+   "acres": 62.0,
+   "sb79_homes": 5008,
+   "existing": 61
+  },
+  {
+   "use": "Unknown",
+   "lots": 4,
+   "acres": 14.2,
+   "sb79_homes": 1140,
+   "existing": 24
+  }
+ ],
+ "tiers": {
+  "T2": 434
+ }
+}
