@@ -1,0 +1,279 @@
+[
+ {
+  "path": "/",
+  "name": "home",
+  "ready_ms": 1034,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 0,
+   "small_text_eg": [],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/",
+  "name": "cities",
+  "ready_ms": 1113,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 0,
+   "small_text_eg": [],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/los-angeles/?lot=2242001024",
+  "name": "la-lot",
+  "ready_ms": 3272,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 100 ft"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/map/",
+  "name": "map",
+  "ready_ms": 1442,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 5 mi"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/los-angeles/?at=-118.37620,34.06280&z=16&v=3both",
+  "name": "la-3d",
+  "ready_ms": 2534,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 300 ft"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/beverly-hills/",
+  "name": "bh",
+  "ready_ms": 1502,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 500 ft"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/long-beach/",
+  "name": "lb-phone",
+  "ready_ms": 1423,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 1 mi"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/",
+  "name": "home-phone",
+  "ready_ms": 846,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 0,
+   "small_text_eg": [],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/method/",
+  "name": "method",
+  "ready_ms": 907,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 0,
+   "small_text_eg": [],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/san-francisco/",
+  "name": "sf",
+  "ready_ms": 1419,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 3000 ft"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/stations/",
+  "name": "stations",
+  "ready_ms": 919,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 0,
+   "small_text_eg": [],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/stations/san-francisco-glen-park/",
+  "name": "station-page",
+  "ready_ms": 930,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 0,
+   "small_text_eg": [],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/san-francisco/",
+  "name": "sf-phone",
+  "ready_ms": 1236,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 2 mi"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/map/",
+  "name": "map-phone",
+  "ready_ms": 1350,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 10 mi"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/san-diego/",
+  "name": "sd",
+  "ready_ms": 1308,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 3 mi"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/san-diego/?at=-117.16110,32.71570&z=16&v=3both",
+  "name": "sd-3d",
+  "ready_ms": 2551,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 300 ft"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ },
+ {
+  "path": "/cities/san-francisco/?at=-122.41940,37.77490&z=16&v=3both",
+  "name": "sf-3d",
+  "ready_ms": 2645,
+  "errors": [],
+  "axe": [],
+  "totals": "",
+  "design": {
+   "overflow_px": 0,
+   "small_text": 1,
+   "small_text_eg": [
+    "DIV 300 ft"
+   ],
+   "small_taps": 0,
+   "small_taps_eg": []
+  }
+ }
+]
