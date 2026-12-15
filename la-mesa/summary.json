@@ -1,0 +1,110 @@
+{
+ "slug": "la-mesa",
+ "name": "La Mesa",
+ "county": "San Diego",
+ "population": 61121,
+ "half_mile": true,
+ "totals": {
+  "lots": 4763,
+  "acres": 1465.8,
+  "sb79_homes": 127389,
+  "existing": 11712
+ },
+ "excluded": {
+  "lots": 194,
+  "acres": 329.5,
+  "sb79_homes": 32439,
+  "existing": 235
+ },
+ "by_station": [
+  {
+   "station": "Grossmont Station",
+   "lots": 753,
+   "acres": 327.9,
+   "sb79_homes": 29597,
+   "existing": 1933,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "La Mesa Blvd Station",
+   "lots": 1289,
+   "acres": 292.6,
+   "sb79_homes": 25391,
+   "existing": 3127,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "70th Street Station",
+   "lots": 855,
+   "acres": 265.8,
+   "sb79_homes": 22762,
+   "existing": 2866,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Spring Street Station",
+   "lots": 814,
+   "acres": 263.3,
+   "sb79_homes": 22653,
+   "existing": 1595,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Amaya Drive Station",
+   "lots": 750,
+   "acres": 231.3,
+   "sb79_homes": 20187,
+   "existing": 1835,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Lemon Grove Depot",
+   "lots": 276,
+   "acres": 79.0,
+   "sb79_homes": 6336,
+   "existing": 330,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "UCSD Health East Station",
+   "lots": 26,
+   "acres": 5.8,
+   "sb79_homes": 463,
+   "existing": 26,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 4387,
+   "acres": 1138.9,
+   "sb79_homes": 97034,
+   "existing": 11143
+  },
+  {
+   "use": "Commercial",
+   "lots": 357,
+   "acres": 317.1,
+   "sb79_homes": 29552,
+   "existing": 552
+  },
+  {
+   "use": "Industrial",
+   "lots": 19,
+   "acres": 9.8,
+   "sb79_homes": 803,
+   "existing": 17
+  }
+ ],
+ "tiers": {
+  "T2": 4763
+ }
+}

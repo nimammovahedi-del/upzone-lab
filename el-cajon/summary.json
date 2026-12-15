@@ -1,0 +1,74 @@
+{
+ "slug": "el-cajon",
+ "name": "El Cajon",
+ "county": "San Diego",
+ "population": 106215,
+ "half_mile": true,
+ "totals": {
+  "lots": 1716,
+  "acres": 850.5,
+  "sb79_homes": 75369,
+  "existing": 4959
+ },
+ "excluded": {
+  "lots": 104,
+  "acres": 679.2,
+  "sb79_homes": 79935,
+  "existing": 263
+ },
+ "by_station": [
+  {
+   "station": "Arnele Avenue Station",
+   "lots": 672,
+   "acres": 346.7,
+   "sb79_homes": 30586,
+   "existing": 2333,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "El Cajon Station",
+   "lots": 994,
+   "acres": 350.4,
+   "sb79_homes": 30126,
+   "existing": 2538,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Gillespie Field Station",
+   "lots": 50,
+   "acres": 153.4,
+   "sb79_homes": 14657,
+   "existing": 88,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1376,
+   "acres": 374.4,
+   "sb79_homes": 31646,
+   "existing": 3786
+  },
+  {
+   "use": "Industrial",
+   "lots": 169,
+   "acres": 294.7,
+   "sb79_homes": 26853,
+   "existing": 932
+  },
+  {
+   "use": "Commercial",
+   "lots": 171,
+   "acres": 181.4,
+   "sb79_homes": 16870,
+   "existing": 241
+  }
+ ],
+ "tiers": {
+  "T2": 1716
+ }
+}

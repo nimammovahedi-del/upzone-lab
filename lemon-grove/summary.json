@@ -1,0 +1,65 @@
+{
+ "slug": "lemon-grove",
+ "name": "Lemon Grove",
+ "county": "San Diego",
+ "population": 27627,
+ "half_mile": false,
+ "totals": {
+  "lots": 692,
+  "acres": 191.4,
+  "sb79_homes": 19323,
+  "existing": 1422
+ },
+ "excluded": {
+  "lots": 30,
+  "acres": 32.8,
+  "sb79_homes": 3521,
+  "existing": 1
+ },
+ "by_station": [
+  {
+   "station": "Lemon Grove Depot",
+   "lots": 244,
+   "acres": 100.2,
+   "sb79_homes": 10140,
+   "existing": 952,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Massachusetts Ave Station",
+   "lots": 448,
+   "acres": 91.2,
+   "sb79_homes": 9183,
+   "existing": 470,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 531,
+   "acres": 117.8,
+   "sb79_homes": 11917,
+   "existing": 1256
+  },
+  {
+   "use": "Commercial",
+   "lots": 116,
+   "acres": 63.9,
+   "sb79_homes": 6441,
+   "existing": 134
+  },
+  {
+   "use": "Industrial",
+   "lots": 45,
+   "acres": 9.6,
+   "sb79_homes": 965,
+   "existing": 32
+  }
+ ],
+ "tiers": {
+  "T2": 692
+ }
+}

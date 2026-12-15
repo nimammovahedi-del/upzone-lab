@@ -1,0 +1,137 @@
+{
+ "cities": [
+  {
+   "slug": "san-diego",
+   "name": "San Diego",
+   "county": "San Diego",
+   "population": 1386932,
+   "lots": 33211,
+   "acres": 12526.2,
+   "sb79_homes": 1165172,
+   "existing": 188518,
+   "stations": 74
+  },
+  {
+   "slug": "oceanside",
+   "name": "Oceanside",
+   "county": "San Diego",
+   "population": 174068,
+   "lots": 4720,
+   "acres": 2006.6,
+   "sb79_homes": 178896,
+   "existing": 17447,
+   "stations": 7
+  },
+  {
+   "slug": "la-mesa",
+   "name": "La Mesa",
+   "county": "San Diego",
+   "population": 61121,
+   "lots": 4763,
+   "acres": 1465.8,
+   "sb79_homes": 127389,
+   "existing": 11712,
+   "stations": 7
+  },
+  {
+   "slug": "chula-vista",
+   "name": "Chula Vista",
+   "county": "San Diego",
+   "population": 275487,
+   "lots": 1323,
+   "acres": 1059.2,
+   "sb79_homes": 93338,
+   "existing": 9469,
+   "stations": 4
+  },
+  {
+   "slug": "vista",
+   "name": "Vista",
+   "county": "San Diego",
+   "population": 98381,
+   "lots": 2916,
+   "acres": 1041.1,
+   "sb79_homes": 89644,
+   "existing": 5833,
+   "stations": 4
+  },
+  {
+   "slug": "san-marcos",
+   "name": "San Marcos",
+   "county": "San Diego",
+   "population": 94833,
+   "lots": 1298,
+   "acres": 1020.4,
+   "sb79_homes": 88646,
+   "existing": 6954,
+   "stations": 4
+  },
+  {
+   "slug": "el-cajon",
+   "name": "El Cajon",
+   "county": "San Diego",
+   "population": 106215,
+   "lots": 1716,
+   "acres": 850.5,
+   "sb79_homes": 75369,
+   "existing": 4959,
+   "stations": 3
+  },
+  {
+   "slug": "santee",
+   "name": "Santee",
+   "county": "San Diego",
+   "population": 60037,
+   "lots": 434,
+   "acres": 559.3,
+   "sb79_homes": 49785,
+   "existing": 1730,
+   "stations": 2
+  },
+  {
+   "slug": "unincorporated-san-diego-county",
+   "name": "Unincorporated San Diego County",
+   "county": "San Diego",
+   "population": 500000,
+   "lots": 774,
+   "acres": 528.0,
+   "sb79_homes": 45850,
+   "existing": 1946,
+   "stations": 6
+  },
+  {
+   "slug": "escondido",
+   "name": "Escondido",
+   "county": "San Diego",
+   "population": 151038,
+   "lots": 747,
+   "acres": 467.2,
+   "sb79_homes": 40509,
+   "existing": 2576,
+   "stations": 3
+  },
+  {
+   "slug": "national-city",
+   "name": "National City",
+   "county": "San Diego",
+   "population": 56173,
+   "lots": 1027,
+   "acres": 340.4,
+   "sb79_homes": 28445,
+   "existing": 2453,
+   "stations": 2
+  },
+  {
+   "slug": "lemon-grove",
+   "name": "Lemon Grove",
+   "county": "San Diego",
+   "population": 27627,
+   "lots": 692,
+   "acres": 191.4,
+   "sb79_homes": 19323,
+   "existing": 1422,
+   "stations": 2
+  }
+ ],
+ "missing_population": []
+}

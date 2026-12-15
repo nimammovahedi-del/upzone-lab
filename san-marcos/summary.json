@@ -1,0 +1,97 @@
+{
+ "slug": "san-marcos",
+ "name": "San Marcos",
+ "county": "San Diego",
+ "population": 94833,
+ "half_mile": true,
+ "totals": {
+  "lots": 1298,
+  "acres": 1020.4,
+  "sb79_homes": 88646,
+  "existing": 6954
+ },
+ "excluded": {
+  "lots": 142,
+  "acres": 903.6,
+  "sb79_homes": 90971,
+  "existing": 1288
+ },
+ "by_station": [
+  {
+   "station": "Palomar College Station",
+   "lots": 274,
+   "acres": 267.1,
+   "sb79_homes": 23385,
+   "existing": 1880,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "San Marcos Civic Center Station",
+   "lots": 433,
+   "acres": 265.7,
+   "sb79_homes": 22797,
+   "existing": 2433,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Nordahl Rd Station",
+   "lots": 223,
+   "acres": 244.7,
+   "sb79_homes": 21247,
+   "existing": 1139,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Cal State San Marcos Station",
+   "lots": 368,
+   "acres": 242.9,
+   "sb79_homes": 21218,
+   "existing": 1502,
+   "tier": 2,
+   "line": "Commuter Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 971,
+   "acres": 536.9,
+   "sb79_homes": 45134,
+   "existing": 5036
+  },
+  {
+   "use": "Commercial",
+   "lots": 139,
+   "acres": 241.0,
+   "sb79_homes": 21946,
+   "existing": 1092
+  },
+  {
+   "use": "Industrial",
+   "lots": 180,
+   "acres": 215.6,
+   "sb79_homes": 19119,
+   "existing": 826
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 3,
+   "acres": 21.3,
+   "sb79_homes": 1993,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 5,
+   "acres": 5.7,
+   "sb79_homes": 454,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1298
+ }
+}
