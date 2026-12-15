@@ -1,0 +1,63 @@
+{
+ "slug": "cerritos",
+ "name": "Cerritos",
+ "county": "Los Angeles",
+ "population": 49578,
+ "half_mile": true,
+ "totals": {
+  "lots": 411,
+  "acres": 182.8,
+  "sb79_homes": 15131,
+  "existing": 446
+ },
+ "excluded": {
+  "lots": 5,
+  "acres": 13.8,
+  "sb79_homes": 1126,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Pioneer",
+   "lots": 411,
+   "acres": 182.8,
+   "sb79_homes": 15131,
+   "existing": 446,
+   "tier": 2,
+   "line": "SE Gateway"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Commercial",
+   "lots": 34,
+   "acres": 119.2,
+   "sb79_homes": 9976,
+   "existing": 55
+  },
+  {
+   "use": "Residential",
+   "lots": 370,
+   "acres": 54.2,
+   "sb79_homes": 4364,
+   "existing": 391
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 4,
+   "acres": 8.0,
+   "sb79_homes": 686,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 3,
+   "acres": 1.3,
+   "sb79_homes": 106,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 411
+ }
+}

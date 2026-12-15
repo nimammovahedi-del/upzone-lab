@@ -1,0 +1,49 @@
+{
+ "slug": "santa-fe-springs",
+ "name": "Santa Fe Springs",
+ "county": "Los Angeles",
+ "population": 19219,
+ "half_mile": false,
+ "totals": {
+  "lots": 40,
+  "acres": 36.5,
+  "sb79_homes": 3977,
+  "existing": 262
+ },
+ "excluded": {
+  "lots": 1,
+  "acres": 0.6,
+  "sb79_homes": 61,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Norwalk/Washington",
+   "lots": 40,
+   "acres": 36.5,
+   "sb79_homes": 3977,
+   "existing": 262,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Commercial",
+   "lots": 34,
+   "acres": 28.7,
+   "sb79_homes": 3199,
+   "existing": 43
+  },
+  {
+   "use": "Residential",
+   "lots": 6,
+   "acres": 7.8,
+   "sb79_homes": 778,
+   "existing": 219
+  }
+ ],
+ "tiers": {
+  "T2": 40
+ }
+}

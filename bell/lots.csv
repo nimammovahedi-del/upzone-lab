@@ -1,0 +1,200 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+6324019016,3601 FLORENCE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,32281,4,1942,1024044,568911,2,Florence/Salt Lake,SE Gateway,318,65,100,3.0,74.1,yes
+6324022017,3601 SMITH ST,Residential,Five or more apartments,28707,10,1952,66984,94998,2,Florence/Salt Lake,SE Gateway,1262,65,100,3.0,65.9,yes
+6225002025,3806 FLORENCE AVE,Residential,Two Units,16532,2,1924,96541,50567,2,Florence/Salt Lake,SE Gateway,1075,65,100,3.0,38.0,yes
+6324032015,3743 FLORENCE AVE,Commercial,Parking Lots (Commercial Use Properties),16537,1,2013,1420552,118377,2,Florence/Salt Lake,SE Gateway,897,65,100,3.0,38.0,yes
+6324032025,3665 FLORENCE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",16537,0,1936,918000,357000,2,Florence/Salt Lake,SE Gateway,538,65,100,3.0,38.0,yes
+6225002008,3748 FLORENCE AVE,Residential,Five or more apartments,16391,6,1920,96541,102778,2,Florence/Salt Lake,SE Gateway,971,65,100,3.0,37.6,yes
+6325042014,3831 FLORENCE AVE,Commercial,Service Stations,16125,0,1989,83740,129911,2,Florence/Salt Lake,SE Gateway,1200,65,100,3.0,37.0,yes
+6324022016,3611 SMITH ST,Residential,Five or more apartments,14898,6,1953,34469,96747,2,Florence/Salt Lake,SE Gateway,1259,65,100,3.0,34.2,yes
+6324023007,6934 CALIFORNIA AVE,Residential,Five or more apartments,12052,7,1950,883263,883263,2,Florence/Salt Lake,SE Gateway,1062,65,100,3.0,27.7,yes
+6324020004,6913 CALIFORNIA AVE,Residential,Single,11043,1,1901,25471,32053,2,Florence/Salt Lake,SE Gateway,1314,65,100,3.0,25.4,yes
+6324032019,3715 FLORENCE AVE,Commercial,"Srvc Shps:Radio, TV, Refrig, Pnt Shp",11025,1,1936,43735,18436,2,Florence/Salt Lake,SE Gateway,691,65,100,3.0,25.3,yes
+6225002009,3740 FLORENCE AVE,Commercial,Stores,10987,0,1948,632516,232114,2,Florence/Salt Lake,SE Gateway,872,65,100,3.0,25.2,yes
+6324029016,3617 ANITA DR,Residential,Single,10333,1,1942,682200,95800,2,Florence/Salt Lake,SE Gateway,808,65,100,3.0,23.7,yes
+6324020003,6917 CALIFORNIA AVE,Residential,Two Units,9925,2,1989,230798,287248,2,Florence/Salt Lake,SE Gateway,1266,65,100,3.0,22.8,yes
+6225001019,7211 BEAR AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",9711,0,1975,110501,333085,2,Florence/Salt Lake,SE Gateway,763,65,100,3.0,22.3,yes
+6324023006,3577 BECK AVE,Residential,Five or more apartments,9471,5,1960,23007,77440,2,Florence/Salt Lake,SE Gateway,971,65,100,3.0,21.7,yes
+6324031005,3649 FLORENCE AVE,Commercial,Professional Buildings,9416,1,1950,159896,159896,2,Florence/Salt Lake,SE Gateway,413,65,100,3.0,21.6,yes
+6324019001,6931 CALIFORNIA AVE,Residential,Single,8993,1,1942,346730,114942,2,Florence/Salt Lake,SE Gateway,1115,65,100,3.0,20.6,yes
+6324020002,6923 CALIFORNIA AVE,Residential,Single,8947,1,1922,242064,48262,2,Florence/Salt Lake,SE Gateway,1217,65,100,3.0,20.5,yes
+6324024013,3604 SMITH ST,Residential,Four Units (Any Combination),8932,4,1948,331500,810900,2,Florence/Salt Lake,SE Gateway,1117,65,100,3.0,20.5,yes
+6324019002,6937 CALIFORNIA AVE,Residential,Single,8528,1,1941,89344,144343,2,Florence/Salt Lake,SE Gateway,1064,65,100,3.0,19.6,yes
+6225002007,3816 FLORENCE AVE,Commercial,Store Combination,8499,5,1950,568911,179205,2,Florence/Salt Lake,SE Gateway,1182,65,100,3.0,19.5,yes
+6324019003,6941 CALIFORNIA AVE,Residential,Two Units,8477,2,1941,522260,359779,2,Florence/Salt Lake,SE Gateway,1009,65,100,3.0,19.5,yes
+6324031001,3623 FLORENCE AVE,Commercial,Stores,8473,2,1948,173354,303380,2,Florence/Salt Lake,SE Gateway,322,65,100,3.0,19.5,yes
+6324020001,6927 CALIFORNIA AVE,Residential,Two Units,8226,2,1959,23469,43652,2,Florence/Salt Lake,SE Gateway,1169,65,100,3.0,18.9,yes
+6324031006,3632 WEIK AVE,Residential,Two Units,8252,2,1955,23004,53015,2,Florence/Salt Lake,SE Gateway,573,65,100,3.0,18.9,yes
+6324031007,3630 WEIK AVE,Residential,Two Units,8205,2,1952,455323,355315,2,Florence/Salt Lake,SE Gateway,490,65,100,3.0,18.8,yes
+6225002006,3822 FLORENCE AVE,Residential,Three Units (Any Combination),7918,3,1923,398802,145014,2,Florence/Salt Lake,SE Gateway,1236,65,100,3.0,18.2,yes
+6324029017,3621 ANITA DR,Residential,Single,7379,1,1942,220018,130429,2,Florence/Salt Lake,SE Gateway,774,65,100,3.0,16.9,yes
+6324024001,3619 BECK AVE,Residential,Three Units (Any Combination),7239,3,1957,83480,128164,2,Florence/Salt Lake,SE Gateway,971,65,100,3.0,16.6,yes
+6324024009,6933 ORCHARD AVE,Residential,Two Units,7250,2,1923,354999,236665,2,Florence/Salt Lake,SE Gateway,1119,65,100,3.0,16.6,yes
+6324027013,3727 BECK AVE,Residential,Single,7250,1,1922,348173,87041,2,Florence/Salt Lake,SE Gateway,1240,65,100,3.0,16.6,yes
+6324027014,3721 BECK AVE,Residential,Single,7250,1,1925,170228,128834,2,Florence/Salt Lake,SE Gateway,1210,65,100,3.0,16.6,yes
+6324027015,3717 BECK AVE,Residential,Two Units,7250,2,1960,209218,259358,2,Florence/Salt Lake,SE Gateway,1181,65,100,3.0,16.6,yes
+6324027016,3711 BECK AVE,Residential,Two Units,7250,2,1941,105406,211977,2,Florence/Salt Lake,SE Gateway,1153,65,100,3.0,16.6,yes
+6324027017,3707 BECK AVE,Residential,Five or more apartments,7251,5,1960,507876,430590,2,Florence/Salt Lake,SE Gateway,1127,65,100,3.0,16.6,yes
+6324028017,7007 BEAR AVE,Residential,Single,7250,1,1976,26643,86980,2,Florence/Salt Lake,SE Gateway,1171,65,100,3.0,16.6,yes
+6324028018,7011 BEAR AVE,Residential,Two Units,7251,2,1955,121028,191314,2,Florence/Salt Lake,SE Gateway,1138,65,100,3.0,16.6,yes
+6324028019,3722 BECK AVE,Residential,Three Units (Any Combination),7250,3,1924,301865,265641,2,Florence/Salt Lake,SE Gateway,1102,65,100,3.0,16.6,yes
+6324028020,3720 BECK AVE,Residential,Two Units,7250,2,1928,212887,186579,2,Florence/Salt Lake,SE Gateway,1067,65,100,3.0,16.6,yes
+6324028021,3716 BECK AVE,Residential,Single,7250,1,1923,23218,26722,2,Florence/Salt Lake,SE Gateway,1034,65,100,3.0,16.6,yes
+6324028022,3710 BECK AVE,Residential,Two Units,7250,2,1962,105406,192126,2,Florence/Salt Lake,SE Gateway,1003,65,100,3.0,16.6,yes
+6324028027,3638 BECK AVE,Residential,Two Units,7250,2,1955,131359,142962,2,Florence/Salt Lake,SE Gateway,878,65,100,3.0,16.6,yes
+6324028028,3634 BECK AVE,Residential,Two Units,7250,2,1930,273741,225146,2,Florence/Salt Lake,SE Gateway,857,65,100,3.0,16.6,yes
+6324027012,3735 BECK AVE,Residential,Three Units (Any Combination),7125,3,1947,329150,230402,2,Florence/Salt Lake,SE Gateway,1272,65,100,3.0,16.4,yes
+6324019005,7005 CALIFORNIA AVE,Residential,Single,7080,1,1941,211562,69383,2,Florence/Salt Lake,SE Gateway,909,65,100,3.0,16.3,yes
+6324019012,7105 CALIFORNIA AVE,Residential,Single,7119,1,1942,342229,172819,2,Florence/Salt Lake,SE Gateway,561,65,100,3.0,16.3,yes
+6324019004,7001 CALIFORNIA AVE,Residential,Single,7060,1,1941,184272,71301,2,Florence/Salt Lake,SE Gateway,959,65,100,3.0,16.2,yes
+6324019006,7009 CALIFORNIA AVE,Residential,Single,7076,1,1941,153013,98893,2,Florence/Salt Lake,SE Gateway,859,65,100,3.0,16.2,yes
+6324019007,7015 CALIFORNIA AVE,Residential,Single,7053,1,1941,124741,94934,2,Florence/Salt Lake,SE Gateway,809,65,100,3.0,16.2,yes
+6325042009,3801 FLORENCE AVE,Institutional,Churches,7052,0,1947,210157,1853,2,Florence/Salt Lake,SE Gateway,1079,65,100,3.0,16.2,no (public or institutional use)
+6324019008,7019 CALIFORNIA AVE,Residential,Single,7005,1,1941,174447,103018,2,Florence/Salt Lake,SE Gateway,759,65,100,3.0,16.1,yes
+6324019009,7023 CALIFORNIA AVE,Residential,Single,6933,1,1942,476961,119240,2,Florence/Salt Lake,SE Gateway,709,65,100,3.0,15.9,yes
+6324019011,7101 CALIFORNIA AVE,Residential,Single,6915,1,1942,26692,62358,2,Florence/Salt Lake,SE Gateway,611,65,100,3.0,15.9,yes
+6324031008,3628 WEIK AVE,Residential,Two Units,6914,2,1950,84227,123817,2,Florence/Salt Lake,SE Gateway,447,65,100,3.0,15.9,yes
+6324024010,6937 ORCHARD AVE,Residential,Four Units (Any Combination),6887,4,1952,59990,207227,2,Florence/Salt Lake,SE Gateway,1074,65,100,3.0,15.8,yes
+6325042015,7102 BEAR AVE,Residential,Single,6785,1,1910,620831,226432,2,Florence/Salt Lake,SE Gateway,1177,65,100,3.0,15.6,yes
+6325042016,7106 BEAR AVE,Residential,Single,6785,1,1974,221717,158863,2,Florence/Salt Lake,SE Gateway,1156,65,100,3.0,15.6,yes
+6325041001,7014 BEAR AVE,Residential,Single,6750,1,1922,198139,73069,2,Florence/Salt Lake,SE Gateway,1296,65,100,3.0,15.5,yes
+6324019010,7029 CALIFORNIA AVE,Residential,Single,6680,1,1942,174739,79247,2,Florence/Salt Lake,SE Gateway,661,65,100,3.0,15.3,yes
+6324019013,7109 CALIFORNIA AVE,Residential,Single,6629,1,1942,231402,42729,2,Florence/Salt Lake,SE Gateway,519,65,100,3.0,15.2,yes
+6324027011,6917 BEAR AVE,Residential,Two Units,6600,2,1954,494190,312120,2,Florence/Salt Lake,SE Gateway,1309,65,100,3.0,15.2,yes
+6324028001,3743 WEIK AVE,Residential,Single,6635,1,1930,184579,92049,2,Florence/Salt Lake,SE Gateway,1126,65,100,3.0,15.2,yes
+6324028002,3739 WEIK AVE,Residential,Single,6636,1,1937,201749,113331,2,Florence/Salt Lake,SE Gateway,1089,65,100,3.0,15.2,yes
+6324028003,3731 WEIK AVE,Residential,Single,6636,1,1948,316537,162302,2,Florence/Salt Lake,SE Gateway,1053,65,100,3.0,15.2,yes
+6324028004,3729 WEIK AVE,Residential,Single,6635,1,1936,149499,106323,2,Florence/Salt Lake,SE Gateway,1018,65,100,3.0,15.2,yes
+6324028005,3721 WEIK AVE,Residential,Single,6636,1,1936,407162,114895,2,Florence/Salt Lake,SE Gateway,983,65,100,3.0,15.2,yes
+6324028006,3719 WEIK AVE,Residential,Single,6636,1,1936,127605,82378,2,Florence/Salt Lake,SE Gateway,949,65,100,3.0,15.2,yes
+6324028007,3715 WEIK AVE   UNIT C,Residential,Four Units (Any Combination),6636,4,1965,113333,333446,2,Florence/Salt Lake,SE Gateway,917,65,100,3.0,15.2,yes
+6324028008,3711 WEIK AVE,Residential,Single,6636,1,1938,148918,70534,2,Florence/Salt Lake,SE Gateway,885,65,100,3.0,15.2,yes
+6324028009,3707 WEIK AVE,Residential,Two Units,6636,2,1936,189978,136731,2,Florence/Salt Lake,SE Gateway,854,65,100,3.0,15.2,yes
+6324028010,3649 WEIK AVE,Residential,Two Units,6636,2,1938,141849,319440,2,Florence/Salt Lake,SE Gateway,825,65,100,3.0,15.2,yes
+6324028011,3645 WEIK AVE,Residential,Two Units,6636,2,1936,44092,125538,2,Florence/Salt Lake,SE Gateway,797,65,100,3.0,15.2,yes
+6324028012,3641 WEIK AVE,Residential,Two Units,6636,2,1948,165740,128068,2,Florence/Salt Lake,SE Gateway,771,65,100,3.0,15.2,yes
+6324028013,3637 WEIK AVE,Residential,Two Units,6636,2,1946,186836,152178,2,Florence/Salt Lake,SE Gateway,747,65,100,3.0,15.2,yes
+6324028014,3633 WEIK AVE,Residential,Two Units,6636,2,1936,142855,264458,2,Florence/Salt Lake,SE Gateway,725,65,100,3.0,15.2,yes
+6324032001,3634 WEIK AVE,Residential,Single,6638,1,1936,178699,103057,2,Florence/Salt Lake,SE Gateway,559,65,100,3.0,15.2,yes
+6324032002,3636 WEIK AVE,Residential,Single,6638,1,1936,327285,124772,2,Florence/Salt Lake,SE Gateway,587,65,100,3.0,15.2,yes
+6324032003,3640 WEIK AVE,Residential,Two Units,6638,2,1947,681932,216485,2,Florence/Salt Lake,SE Gateway,618,65,100,3.0,15.2,yes
+6324032004,3644 WEIK AVE,Residential,Four Units (Any Combination),6638,4,1939,39086,90464,2,Florence/Salt Lake,SE Gateway,650,65,100,3.0,15.2,yes
+6324032005,3700 WEIK AVE,Residential,Single,6638,1,1936,22217,247254,2,Florence/Salt Lake,SE Gateway,684,65,100,3.0,15.2,yes
+6324032006,3704 WEIK AVE,Residential,Two Units,6638,2,1938,87689,34819,2,Florence/Salt Lake,SE Gateway,719,65,100,3.0,15.2,yes
+6324032007,3710 WEIK AVE,Residential,Single,6638,1,1936,210045,199569,2,Florence/Salt Lake,SE Gateway,755,65,100,3.0,15.2,yes
+6324032008,3716 WEIK AVE,Residential,Single,6638,1,1938,207695,182787,2,Florence/Salt Lake,SE Gateway,792,65,100,3.0,15.2,yes
+6324032009,3720 WEIK AVE,Residential,Two Units,6638,2,1936,301865,225792,2,Florence/Salt Lake,SE Gateway,830,65,100,3.0,15.2,yes
+6324032010,3724 WEIK AVE,Residential,Single,6638,1,1940,195432,135599,2,Florence/Salt Lake,SE Gateway,868,65,100,3.0,15.2,yes
+6324032011,3728 WEIK AVE,Residential,Single,6637,1,1940,145104,86956,2,Florence/Salt Lake,SE Gateway,907,65,100,3.0,15.2,yes
+6324032012,3732 WEIK AVE,Residential,Single,6637,1,1938,141080,56422,2,Florence/Salt Lake,SE Gateway,947,65,100,3.0,15.2,yes
+6324032013,3738 WEIK AVE,Residential,Two Units,6638,2,1937,22217,39216,2,Florence/Salt Lake,SE Gateway,987,65,100,3.0,15.2,yes
+6324032014,7107 BEAR AVE,Residential,Three Units (Any Combination),6638,3,1938,373522,161783,2,Florence/Salt Lake,SE Gateway,1027,65,100,3.0,15.2,yes
+6324025011,6915 ORCHARD AVE,Residential,Single,6525,1,1924,161639,353518,2,Florence/Salt Lake,SE Gateway,1297,65,100,3.0,15.0,yes
+6324025012,6919 ORCHARD AVE,Residential,Single,6525,1,1923,341507,118208,2,Florence/Salt Lake,SE Gateway,1253,65,100,3.0,15.0,yes
+6324025013,6925 ORCHARD AVE,Residential,Single,6525,1,1924,335391,105342,2,Florence/Salt Lake,SE Gateway,1210,65,100,3.0,15.0,yes
+6324025014,6929 ORCHARD AVE,Residential,Two Units,6525,2,1923,294029,85090,2,Florence/Salt Lake,SE Gateway,1167,65,100,3.0,15.0,yes
+6324027001,6928 ORCHARD AVE,Residential,Two Units,6523,2,1924,239159,191323,2,Florence/Salt Lake,SE Gateway,1234,65,100,3.0,15.0,yes
+6324027002,6924 ORCHARD AVE,Residential,Three Units (Any Combination),6525,3,1928,189602,238871,2,Florence/Salt Lake,SE Gateway,1275,65,100,3.0,15.0,yes
+6324027003,6918 ORCHARD AVE,Residential,Three Units (Any Combination),6525,3,1940,164443,153686,2,Florence/Salt Lake,SE Gateway,1316,65,100,3.0,15.0,yes
+6324028023,3706 BECK AVE,Residential,Single,6525,1,1922,222202,51927,2,Florence/Salt Lake,SE Gateway,975,65,100,3.0,15.0,yes
+6324028024,3702 BECK AVE,Residential,Single,6525,1,1923,28807,54904,2,Florence/Salt Lake,SE Gateway,949,65,100,3.0,15.0,yes
+6324028025,3648 BECK AVE,Residential,Two Units,6525,2,1922,281851,147328,2,Florence/Salt Lake,SE Gateway,925,65,100,3.0,15.0,yes
+6324028026,3642 BECK AVE,Residential,Two Units,6525,2,1922,78571,124718,2,Florence/Salt Lake,SE Gateway,902,65,100,3.0,15.0,yes
+6324030001,7108 CALIFORNIA AVE,Residential,Single,6538,1,1942,136795,65130,2,Florence/Salt Lake,SE Gateway,533,65,100,3.0,15.0,yes
+6325042008,3813 FLORENCE AVE,Commercial,Stores,6450,0,1946,182127,193621,2,Florence/Salt Lake,SE Gateway,1142,65,100,3.0,14.8,yes
+6325042003,7114 BEAR AVE,Residential,Single,6298,1,1946,234498,173704,2,Florence/Salt Lake,SE Gateway,1121,65,100,3.0,14.5,yes
+6325041015,7018 BEAR AVE,Residential,Single,5991,1,1928,266325,175047,2,Florence/Salt Lake,SE Gateway,1270,65,100,3.0,13.8,yes
+6325042002,7110 BEAR AVE,Residential,Single,5997,1,1952,28083,69342,2,Florence/Salt Lake,SE Gateway,1138,65,100,3.0,13.8,yes
+6324029015,3615 ANITA DR,Residential,Single,5975,1,1942,174313,128495,2,Florence/Salt Lake,SE Gateway,809,65,100,3.0,13.7,yes
+6324024005,3637 BECK AVE,Residential,Single,5936,1,1927,600000,185000,2,Florence/Salt Lake,SE Gateway,988,65,100,3.0,13.6,yes
+6324030006,3614 ANITA DR,Residential,Single,5914,1,1948,175231,84674,2,Florence/Salt Lake,SE Gateway,668,65,100,3.0,13.6,yes
+6325041019,7022 BEAR AVE,Residential,Single,5925,1,1929,34370,52754,2,Florence/Salt Lake,SE Gateway,1245,65,100,3.0,13.6,yes
+6325041020,7026 BEAR AVE,Residential,Single,5925,1,1929,156761,79941,2,Florence/Salt Lake,SE Gateway,1222,65,100,3.0,13.6,yes
+6325041022,7031 SAN LUIS AVE,Residential,Single,5923,1,1926,141186,82655,2,Florence/Salt Lake,SE Gateway,1320,65,100,3.0,13.6,yes
+6325041023,7032 BEAR AVE,Residential,Single,5925,1,1925,23218,31227,2,Florence/Salt Lake,SE Gateway,1199,65,100,3.0,13.6,yes
+6324023010,3568 SMITH ST,Residential,Single,5885,1,1921,131144,68557,2,Florence/Salt Lake,SE Gateway,1118,65,100,3.0,13.5,yes
+6324023011,3562 SMITH ST,Residential,Two Units,5885,2,1949,52871,62583,2,Florence/Salt Lake,SE Gateway,1123,65,100,3.0,13.5,yes
+6324023012,3558 SMITH ST,Residential,Two Units,5885,2,1924,287489,130672,2,Florence/Salt Lake,SE Gateway,1130,65,100,3.0,13.5,yes
+6324030005,3627 WEIK AVE,Residential,Single,5836,1,1942,217293,184508,2,Florence/Salt Lake,SE Gateway,571,65,100,3.0,13.4,yes
+6324024002,3623 BECK AVE,Residential,Single,5791,1,1933,109078,72713,2,Florence/Salt Lake,SE Gateway,973,65,100,3.0,13.3,yes
+6324024004,3631 BECK AVE,Residential,Single,5791,1,1941,76631,108751,2,Florence/Salt Lake,SE Gateway,981,65,100,3.0,13.3,yes
+6324024008,3649 BECK AVE,Residential,Three Units (Any Combination),5800,3,1953,156013,208023,2,Florence/Salt Lake,SE Gateway,1017,65,100,3.0,13.3,yes
+6324030011,3604 ANITA DR,Residential,Single,5744,1,1942,200118,145014,2,Florence/Salt Lake,SE Gateway,659,65,100,3.0,13.2,yes
+6324024007,3645 BECK AVE,Residential,Single,5655,1,1915,290143,158996,2,Florence/Salt Lake,SE Gateway,1006,65,100,3.0,13.0,yes
+6324023013,3552 SMITH ST,Residential,Two Units,5617,2,1948,341218,268706,2,Florence/Salt Lake,SE Gateway,1140,65,100,3.0,12.9,yes
+6324030002,3621 WEIK AVE,Residential,Single,5550,1,1942,550000,200000,2,Florence/Salt Lake,SE Gateway,533,65,100,3.0,12.7,yes
+6324032016,3729 FLORENCE AVE,Commercial,Office Buildings,5512,0,1950,73940,54920,2,Florence/Salt Lake,SE Gateway,855,65,100,3.0,12.7,yes
+6324032017,3725 FLORENCE AVE,Residential,Single,5512,0,,73940,0,2,Florence/Salt Lake,SE Gateway,813,65,100,3.0,12.7,yes
+6324032018,3721 FLORENCE AVE,Commercial,Store Combination,5512,2,1940,206407,37511,2,Florence/Salt Lake,SE Gateway,772,65,100,3.0,12.7,yes
+6324032020,3707 FLORENCE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",5512,0,1987,21716,170516,2,Florence/Salt Lake,SE Gateway,651,65,100,3.0,12.7,yes
+6324032023,,Commercial,Commercial,5512,0,,306000,51000,2,Florence/Salt Lake,SE Gateway,502,65,100,3.0,12.7,yes
+6324032024,3653 FLORENCE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",5512,0,1951,318362,233465,2,Florence/Salt Lake,SE Gateway,468,65,100,3.0,12.7,yes
+6324029018,3625 ANITA DR,Residential,Single,5504,1,1941,21214,36472,2,Florence/Salt Lake,SE Gateway,732,65,100,3.0,12.6,yes
+6325042010,7115 SAN LUIS AVE,Residential,Three Units (Any Combination),5433,3,1948,443921,254512,2,Florence/Salt Lake,SE Gateway,1260,65,100,3.0,12.5,yes
+6325042011,7111 SAN LUIS AVE,Residential,Single,5433,1,1925,237391,126125,2,Florence/Salt Lake,SE Gateway,1276,65,100,3.0,12.5,yes
+6325042012,7107 SAN LUIS AVE,Residential,Single,5401,1,1924,252820,88521,2,Florence/Salt Lake,SE Gateway,1293,65,100,3.0,12.4,yes
+6325042013,7103 SAN LUIS AVE,Residential,Single,5401,1,1924,311788,174017,2,Florence/Salt Lake,SE Gateway,1311,65,100,3.0,12.4,yes
+6225002010,7216 BEAR AVE,Commercial,Commercial,5348,0,,191494,0,2,Florence/Salt Lake,SE Gateway,866,65,100,3.0,12.3,yes
+6225002028,3826 FLORENCE AVE,Residential,Single,5364,1,1924,191239,47799,2,Florence/Salt Lake,SE Gateway,1286,65,100,3.0,12.3,yes
+6324029008,3601 ANITA DR,Residential,Single,5379,1,1942,328738,203964,2,Florence/Salt Lake,SE Gateway,801,65,100,3.0,12.3,yes
+6324029004,3620 BECK AVE,Residential,Two Units,5309,2,1925,202090,173034,2,Florence/Salt Lake,SE Gateway,893,65,100,3.0,12.2,yes
+6324030003,3623 WEIK AVE,Residential,Single,5220,1,1942,349448,103173,2,Florence/Salt Lake,SE Gateway,551,65,100,3.0,12.0,yes
+6324030007,3612 ANITA DR,Residential,Single,5200,1,1941,508359,127084,2,Florence/Salt Lake,SE Gateway,659,65,100,3.0,11.9,yes
+6324030008,3610 ANITA DR,Residential,Single,5200,1,1941,20970,37871,2,Florence/Salt Lake,SE Gateway,655,65,100,3.0,11.9,yes
+6324030009,3608 ANITA DR,Residential,Single,5200,1,1941,150458,84676,2,Florence/Salt Lake,SE Gateway,654,65,100,3.0,11.9,yes
+6324030010,3606 ANITA DR,Residential,Single,5200,1,1942,29772,41785,2,Florence/Salt Lake,SE Gateway,655,65,100,3.0,11.9,yes
+6324029019,3629 ANITA DR,Residential,Single,5127,1,1942,201718,112284,2,Florence/Salt Lake,SE Gateway,689,65,100,3.0,11.8,yes
+6324030004,3625 WEIK AVE,Residential,Single,5135,1,1942,425621,109854,2,Florence/Salt Lake,SE Gateway,561,65,100,3.0,11.8,yes
+6324024003,3629 BECK AVE,Residential,Single,5099,1,1928,243934,56611,2,Florence/Salt Lake,SE Gateway,977,65,100,3.0,11.7,yes
+6324029009,3603 ANITA DR,Residential,Single,5101,1,1941,134379,117268,2,Florence/Salt Lake,SE Gateway,799,65,100,3.0,11.7,yes
+6324029010,3605 ANITA DR,Residential,Single,5009,1,1941,478434,133138,2,Florence/Salt Lake,SE Gateway,794,65,100,3.0,11.5,yes
+6324029011,3607 ANITA DR,Residential,Single,5005,1,1941,76079,52961,2,Florence/Salt Lake,SE Gateway,793,65,100,3.0,11.5,yes
+6324029012,3609 ANITA DR,Residential,Single,5001,1,1941,188760,161856,2,Florence/Salt Lake,SE Gateway,793,65,100,3.0,11.5,yes
+6324029013,3611 ANITA DR,Residential,Single,4997,1,1942,235243,160127,2,Florence/Salt Lake,SE Gateway,796,65,100,3.0,11.5,yes
+6324029014,3613 ANITA DR,Residential,Single,4993,1,1942,20718,72967,2,Florence/Salt Lake,SE Gateway,801,65,100,3.0,11.5,yes
+6324031009,3626 WEIK AVE,Residential,Single,5000,1,1942,115260,122946,2,Florence/Salt Lake,SE Gateway,431,65,100,3.0,11.5,yes
+6324031010,3624 WEIK AVE,Residential,Two Units,5000,2,1954,140125,210192,2,Florence/Salt Lake,SE Gateway,419,65,100,3.0,11.5,yes
+6324031011,3622 WEIK AVE,Residential,Single,4923,1,1942,21220,45116,2,Florence/Salt Lake,SE Gateway,415,65,100,3.0,11.3,yes
+6324028015,7003 BEAR AVE,Residential,Single,4833,1,1932,178031,129378,2,Florence/Salt Lake,SE Gateway,1241,65,100,3.0,11.1,yes
+6324021020,3577 SMITH ST,Residential,Two Units,4691,2,1950,200964,221060,2,Florence/Salt Lake,SE Gateway,1273,65,100,3.0,10.8,yes
+6324023001,6940 CALIFORNIA AVE,Residential,Three Units (Any Combination),4723,3,1948,192169,269041,2,Florence/Salt Lake,SE Gateway,993,65,100,3.0,10.8,yes
+6324024012,6943 ORCHARD AVE,Residential,Single,4512,1,1923,415132,103781,2,Florence/Salt Lake,SE Gateway,1047,65,100,3.0,10.4,yes
+6324023005,3571 BECK AVE,Residential,Two Units,4470,2,1948,136660,120729,2,Florence/Salt Lake,SE Gateway,972,65,100,3.0,10.3,yes
+6324023008,3576 SMITH ST,Residential,Single,4494,1,1947,165172,41285,2,Florence/Salt Lake,SE Gateway,1116,65,100,3.0,10.3,yes
+6324024014,3600 SMITH ST,Residential,Two Units,4415,2,1948,406202,110252,2,Florence/Salt Lake,SE Gateway,1116,65,100,3.0,10.1,yes
+6324027004,3716 BROMPTON CT,Residential,Two Units,4404,2,1953,368118,301187,2,Florence/Salt Lake,SE Gateway,1303,65,100,3.0,10.1,yes
+6324022015,6927 PARK DR,Residential,Two Units,4362,2,1927,153626,186128,2,Florence/Salt Lake,SE Gateway,1125,65,100,3.0,10.0,yes
+6324025029,6926 PARK DR,Residential,Two Units,4344,2,1927,189968,232027,2,Florence/Salt Lake,SE Gateway,1146,65,100,3.0,10.0,yes
+6324023009,3572 SMITH ST,Residential,Single,4333,1,1941,142025,79727,2,Florence/Salt Lake,SE Gateway,1116,65,100,3.0,9.9,yes
+6324021021,3573 SMITH ST,Residential,Two Units,4169,2,1961,92181,156706,2,Florence/Salt Lake,SE Gateway,1273,65,100,3.0,9.6,yes
+6324031002,3631 FLORENCE AVE,Residential,Four Units (Any Combination),4086,4,1946,497618,160654,2,Florence/Salt Lake,SE Gateway,345,65,100,3.0,9.4,yes
+6324031003,3637 FLORENCE AVE,Residential,Four Units (Any Combination),4086,4,1946,342264,419550,2,Florence/Salt Lake,SE Gateway,364,65,100,3.0,9.4,yes
+6324031004,3641 FLORENCE AVE,Residential,Four Units (Any Combination),4090,4,1946,131654,236984,2,Florence/Salt Lake,SE Gateway,387,65,100,3.0,9.4,yes
+6324023002,3559 BECK AVE,Residential,Single,3840,1,1948,280967,140727,2,Florence/Salt Lake,SE Gateway,985,65,100,3.0,8.8,yes
+6324029001,3628 BECK AVE,Residential,Single,3769,1,1924,180809,45191,2,Florence/Salt Lake,SE Gateway,926,65,100,3.0,8.7,yes
+6324023003,3561 BECK AVE,Residential,Single,3572,1,1937,454989,119129,2,Florence/Salt Lake,SE Gateway,979,65,100,3.0,8.2,yes
+6324023004,3567 BECK AVE,Residential,Single,3572,1,1937,180982,49390,2,Florence/Salt Lake,SE Gateway,975,65,100,3.0,8.2,yes
+6324021015,6912 CALIFORNIA AVE,Residential,Single,3412,1,1923,82846,82080,2,Florence/Salt Lake,SE Gateway,1287,65,100,3.0,7.8,yes
+6324024015,3641 BECK AVE,Residential,Single,3396,1,1927,374570,137447,2,Florence/Salt Lake,SE Gateway,996,65,100,3.0,7.8,yes
+6324027019,6940 ORCHARD AVE,Residential,Single,3285,1,1955,106903,155092,2,Florence/Salt Lake,SE Gateway,1105,65,100,3.0,7.5,yes
+6324021011,3571 SMITH ST,Residential,Single,3210,1,1931,270208,105491,2,Florence/Salt Lake,SE Gateway,1275,65,100,3.0,7.4,yes
+6324021012,3567 SMITH ST,Residential,Single,3210,1,1924,441631,110406,2,Florence/Salt Lake,SE Gateway,1277,65,100,3.0,7.4,yes
+6324021013,3563 SMITH ST,Residential,Single,3214,1,1924,76067,42440,2,Florence/Salt Lake,SE Gateway,1280,65,100,3.0,7.4,yes
+6324021014,3561 SMITH ST,Residential,Single,3206,1,1924,101541,67010,2,Florence/Salt Lake,SE Gateway,1283,65,100,3.0,7.4,yes
+6324027018,6932 ORCHARD AVE,Residential,Single,3241,1,1922,73587,57121,2,Florence/Salt Lake,SE Gateway,1169,65,100,3.0,7.4,yes
+6324022011,6913 PARK DR,Residential,Single,3160,1,1927,171671,122860,2,Florence/Salt Lake,SE Gateway,1299,65,100,3.0,7.3,yes
+6324022012,6915 PARK DR,Residential,Single,3160,1,1925,19571,55292,2,Florence/Salt Lake,SE Gateway,1259,65,100,3.0,7.3,yes
+6324022013,6919 PARK DR,Residential,Single,3160,1,1948,124149,54540,2,Florence/Salt Lake,SE Gateway,1219,65,100,3.0,7.3,yes
+6324022014,6923 PARK DR,Residential,Single,3160,1,1948,213401,45971,2,Florence/Salt Lake,SE Gateway,1180,65,100,3.0,7.3,yes
+6324025025,6912 PARK DR,Residential,Single,3160,1,1924,109122,88547,2,Florence/Salt Lake,SE Gateway,1317,65,100,3.0,7.3,yes
+6324025026,6914 PARK DR,Residential,Single,3160,1,1927,193448,115426,2,Florence/Salt Lake,SE Gateway,1278,65,100,3.0,7.3,yes
+6324025027,6916 PARK DR,Residential,Single,3160,1,1929,156809,39198,2,Florence/Salt Lake,SE Gateway,1239,65,100,3.0,7.3,yes
+6324025028,6920 PARK DR,Residential,Single,3160,1,1935,156460,84478,2,Florence/Salt Lake,SE Gateway,1200,65,100,3.0,7.3,yes
+6324029007,3564 BECK AVE,Residential,Single,3087,1,1937,227478,156387,2,Florence/Salt Lake,SE Gateway,903,65,100,3.0,7.1,yes
+6324029005,3570 BECK AVE,Residential,Single,2615,1,1938,459000,163200,2,Florence/Salt Lake,SE Gateway,893,65,100,3.0,6.0,yes
+6324029006,3568 BECK AVE,Residential,Single,2600,1,1937,157989,56453,2,Florence/Salt Lake,SE Gateway,896,65,100,3.0,6.0,yes
+6324024011,3651 BECK AVE,Residential,Single,2375,1,1949,72490,62133,2,Florence/Salt Lake,SE Gateway,1029,65,100,3.0,5.5,yes
+6324024016,6930 PARK DR,Residential,Single,2400,1,1964,255695,170462,2,Florence/Salt Lake,SE Gateway,1079,65,100,3.0,5.5,yes
+6324028016,3736 BECK AVE,Residential,Single,2417,1,1977,45272,144933,2,Florence/Salt Lake,SE Gateway,1206,65,100,3.0,5.5,yes
+6324029002,3618 BECK AVE,Residential,Single,1882,1,1936,76823,26858,2,Florence/Salt Lake,SE Gateway,914,65,100,3.0,0.0,yes
+6324029003,3614 BECK AVE,Residential,Single,1880,1,1949,76631,41413,2,Florence/Salt Lake,SE Gateway,905,65,100,3.0,0.0,yes

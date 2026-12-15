@@ -1,0 +1,79 @@
+{
+ "slug": "lynwood",
+ "name": "Lynwood",
+ "county": "Los Angeles",
+ "population": 67265,
+ "half_mile": true,
+ "totals": {
+  "lots": 1882,
+  "acres": 376.7,
+  "sb79_homes": 32360,
+  "existing": 3049
+ },
+ "excluded": {
+  "lots": 41,
+  "acres": 85.0,
+  "sb79_homes": 6956,
+  "existing": 11
+ },
+ "by_station": [
+  {
+   "station": "Lynwood Station",
+   "lots": 1876,
+   "acres": 360.8,
+   "sb79_homes": 31096,
+   "existing": 3043,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Willowbrook",
+   "lots": 6,
+   "acres": 15.9,
+   "sb79_homes": 1264,
+   "existing": 6,
+   "tier": 2,
+   "line": "C"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1698,
+   "acres": 270.0,
+   "sb79_homes": 22835,
+   "existing": 2781
+  },
+  {
+   "use": "Commercial",
+   "lots": 155,
+   "acres": 64.9,
+   "sb79_homes": 5616,
+   "existing": 260
+  },
+  {
+   "use": "Industrial",
+   "lots": 9,
+   "acres": 22.5,
+   "sb79_homes": 1865,
+   "existing": 7
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 12,
+   "acres": 15.3,
+   "sb79_homes": 1660,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 8,
+   "acres": 4.0,
+   "sb79_homes": 385,
+   "existing": 1
+  }
+ ],
+ "tiers": {
+  "T2": 1882
+ }
+}

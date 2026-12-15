@@ -1,0 +1,1039 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8378020905,1101 W MCKINLEY AVE,Government,Government Parcel,9980205,0,2017,0,0,2,La Verne / Fairplex Station,A,685,65,100,3.0,22911.4,no (public or institutional use)
+8378019900,2250 FAIR AVE,Government,Government Parcel,2906710,0,,0,0,2,Pomona North Station,A,2514,55,80,2.5,5338.3,no (public or institutional use)
+8366001033,255 E BONITA AVE,Institutional,Hospitals,849637,0,2004,7614037,76352679,2,Pomona North Station,A,1287,65,100,3.0,1950.5,no (public or institutional use)
+8365012900,490 E ARROW HWY,Government,Government Parcel,953561,0,,0,0,2,Pomona North Station,A,2346,55,80,2.5,1751.3,no (public or institutional use)
+8366017900,451 E ARROW HWY,Government,Government Parcel,841364,0,,0,0,2,Pomona North Station,A,2314,55,80,2.5,1545.2,no (public or institutional use)
+8371011023,2743 THOMPSON CREEK RD,Industrial,"Warehousing, Distribution, Storage",455583,0,1983,13776691,7512280,2,Pomona North Station,A,82,85,140,4.0,1464.2,yes
+8378019001,,Industrial,Industrial,779967,0,,1112872,0,2,Pomona North Station,A,2098,55,80,2.5,1432.4,yes
+8371011020,280 W BONITA AVE   BLDG B,Industrial,"Warehousing, Distribution, Storage",259209,0,1983,8311277,3741134,2,Pomona North Station,A,141,85,140,4.0,833.1,yes
+8371012007,2550 FULTON RD,Industrial,"Warehousing, Distribution, Storage",350832,1,1981,3013697,5726041,2,Pomona North Station,A,305,65,100,3.0,805.4,yes
+8371012809,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,237789,0,,0,0,2,Pomona North Station,A,0,85,140,4.0,764.2,yes
+8371012901,,Government,Government Parcel,233746,0,,0,0,2,Pomona North Station,A,1,85,140,4.0,751.2,no (public or institutional use)
+8371012023,260 W SANTA FE ST,Industrial,"Warehousing, Distribution, Storage",223571,0,1999,6882595,5075007,2,Pomona North Station,A,133,85,140,4.0,718.5,yes
+8371012033,2655 PINE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,209047,0,1972,4874457,7543806,2,Pomona North Station,A,187,85,140,4.0,671.9,yes
+8359001901,,Government,Government Parcel,335682,0,,0,0,2,Pomona North Station,A,2448,55,80,2.5,616.5,no (public or institutional use)
+8366015029,305 E ARROW HWY,Institutional,Churches,263098,4,1964,4606617,7506384,2,Pomona North Station,A,1711,55,80,2.5,483.2,no (public or institutional use)
+8378016020,2200 N WHITE AVE,Residential,Mobile Home Parks,252781,185,,359584,844369,2,La Verne / Fairplex Station,A,2512,55,80,2.5,464.2,yes
+8370024129,,Residential,Single,190805,0,,9,0,2,Pomona North Station,A,1005,65,100,3.0,438.0,yes
+8366010812,,Unknown,,182064,0,,0,0,2,Pomona North Station,A,909,65,100,3.0,418.0,yes
+8371011053,,Commercial,Store Combination,181482,312,2022,14616600,98430000,2,Pomona North Station,A,547,65,100,3.0,416.6,yes
+8366009029,150 E BONITA AVE,Residential,Five or more apartments,172856,174,2002,1229583,15931300,2,Pomona North Station,A,1137,65,100,3.0,396.8,yes
+8371011019,286 W BONITA AVE   BLDG A,Industrial,"Warehousing, Distribution, Storage",143299,0,1983,2927221,4112054,2,Pomona North Station,A,544,65,100,3.0,329.0,yes
+8366009908,2704 N GAREY AVE,Commercial,Office Buildings,142546,0,2011,0,0,2,Pomona North Station,A,915,65,100,3.0,327.2,yes
+8371011008,2707 N GAREY AVE,Industrial,Heavy Manufacturing,91063,0,1948,1448298,394985,2,Pomona North Station,A,186,85,140,4.0,292.7,yes
+8366013030,,Industrial,Industrial,126792,0,,3349471,0,2,Pomona North Station,A,1147,65,100,3.0,291.1,yes
+8366011020,2680 N GAREY AVE,Industrial,"Warehousing, Distribution, Storage",102181,0,1974,6702256,6456722,2,Pomona North Station,A,928,65,100,3.0,234.6,yes
+8371012902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,72078,0,,0,0,2,Pomona North Station,A,8,85,140,4.0,231.7,yes
+8366015030,,Residential,Single,122759,0,,710889,0,2,Pomona North Station,A,1632,55,80,2.5,225.5,yes
+8365016037,2190 N GAREY AVE,Industrial,"Warehousing, Distribution, Storage",121134,0,1958,1958901,1323010,2,Pomona North Station,A,2233,55,80,2.5,222.5,yes
+8366008902,2703 MELBOURNE AVE,Industrial,"Warehousing, Distribution, Storage",120525,1,1989,0,0,2,Pomona North Station,A,1790,55,80,2.5,221.3,yes
+8371016041,,Industrial,Industrial,89709,0,,9,0,2,Pomona North Station,A,731,65,100,3.0,205.9,yes
+8366008037,2700 KIMBALL AVE,Industrial,"Warehousing, Distribution, Storage",109567,0,1987,1576368,3756044,2,Pomona North Station,A,2233,55,80,2.5,201.2,yes
+8366009017,270 E BONITA AVE,Industrial,"Warehousing, Distribution, Storage",109483,0,1984,1595246,2791689,2,Pomona North Station,A,1613,55,80,2.5,201.1,yes
+8371015042,2233 N GAREY AVE,Commercial,Shopping Centers (Regional),108083,0,1973,2433813,5765396,2,Pomona North Station,A,1688,55,80,2.5,198.5,yes
+8365016038,2130 N GAREY AVE,Commercial,Store Combination,102861,0,1958,2555416,2505618,2,Pomona North Station,A,2598,55,80,2.5,188.9,yes
+8371015041,2277 N GAREY AVE,Commercial,Shopping Centers (Regional),99029,0,1972,2252017,4340889,2,Pomona North Station,A,1476,55,80,2.5,181.9,yes
+8378020800,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,93833,0,,0,0,2,La Verne / Fairplex Station,A,2469,55,80,2.5,172.3,yes
+8371011016,2734 THOMPSON CREEK RD,Industrial,"Warehousing, Distribution, Storage",74402,0,1981,599650,919519,2,Pomona North Station,A,741,65,100,3.0,170.8,yes
+8371012025,212 W SANTA FE ST,Industrial,"Warehousing, Distribution, Storage",51482,0,2000,1821277,1067644,2,Pomona North Station,A,183,85,140,4.0,165.5,yes
+8371011015,2750 THOMPSON CREEK RD,Industrial,"Warehousing, Distribution, Storage",71487,0,1981,2085049,1871518,2,Pomona North Station,A,544,65,100,3.0,164.1,yes
+8371016038,183 W ARROW HWY,Industrial,"Warehousing, Distribution, Storage",71408,1,1990,1268945,725107,2,Pomona North Station,A,1144,65,100,3.0,163.9,yes
+8371011038,210 W BONITA AVE   1,Commercial,Professional Buildings,68050,0,2008,127531,793934,2,Pomona North Station,A,619,65,100,3.0,156.2,yes
+8370014022,2895 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,84060,0,1971,152273,520704,2,Pomona North Station,A,1405,55,80,2.5,154.4,yes
+8371011014,2755 THOMPSON CREEK RD,Industrial,"Warehousing, Distribution, Storage",66001,0,1981,3551391,2781921,2,Pomona North Station,A,754,65,100,3.0,151.5,yes
+8366010904,,Unknown,,65219,0,,0,0,2,Pomona North Station,A,909,65,100,3.0,149.7,yes
+8366010902,,Government,Government Parcel,81392,0,,0,0,2,Pomona North Station,A,1942,55,80,2.5,149.5,no (public or institutional use)
+8371016049,2455 N GAREY AVE,Commercial,Service Stations,64606,0,1995,2000604,1175353,2,Pomona North Station,A,1000,65,100,3.0,148.3,yes
+8371011027,250 W BONITA AVE   100,Commercial,Professional Buildings,64181,0,2008,373483,562300,2,Pomona North Station,A,601,65,100,3.0,147.3,yes
+8370014031,2850 FULTON RD,Residential,Single,75330,24,1980,123319,195400,2,Pomona North Station,A,1846,55,80,2.5,138.3,yes
+8371011007,2707 N GAREY AVE,Industrial,"Warehousing, Distribution, Storage",40136,0,1995,605646,263318,2,Pomona North Station,A,136,85,140,4.0,129.0,yes
+8366009015,250 E BONITA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,69664,0,1976,2587471,2260898,2,Pomona North Station,A,1452,55,80,2.5,127.9,yes
+8366010900,205 W SANTA FE ST,Government,Government Parcel,55639,0,,0,0,2,Pomona North Station,A,913,65,100,3.0,127.7,no (public or institutional use)
+8370015038,2806 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,54567,0,1967,208813,725379,2,Pomona North Station,A,1138,65,100,3.0,125.3,yes
+8371011018,290 W BONITA AVE   BLDG 9,Industrial,"Warehousing, Distribution, Storage",51240,0,1981,3437803,2570776,2,Pomona North Station,A,840,65,100,3.0,117.6,yes
+8378018013,440 W LA VERNE,Institutional,Churches,60535,3,1966,1104080,264977,2,Pomona North Station,A,2114,55,80,2.5,111.2,no (public or institutional use)
+8371011902,,Government,Government Parcel,48337,0,,0,0,2,Pomona North Station,A,1024,65,100,3.0,111.0,no (public or institutional use)
+8371012904,2558 SUPPLY ST,Commercial,Office Buildings,33979,0,2000,0,0,2,Pomona North Station,A,188,85,140,4.0,109.2,yes
+8370011905,,Government,Government Parcel,59167,0,,0,0,2,Pomona North Station,A,2015,55,80,2.5,108.7,no (public or institutional use)
+8370014902,,Industrial,Industrial,58931,0,,0,0,2,Pomona North Station,A,1687,55,80,2.5,108.2,yes
+8371012010,,Industrial,Industrial,32820,0,,526650,0,2,Pomona North Station,A,119,85,140,4.0,105.5,yes
+8370015028,2853 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,52397,1,1966,398271,597427,2,Pomona North Station,A,1737,55,80,2.5,96.2,yes
+8370015030,2820 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,52331,1,1964,1825469,571947,2,Pomona North Station,A,1693,55,80,2.5,96.1,yes
+8365015054,,Commercial,Commercial,52279,0,,1413903,0,2,Pomona North Station,A,1810,55,80,2.5,96.0,yes
+8371011013,2741 THOMPSON CREEK RD,Industrial,"Warehousing, Distribution, Storage",41665,0,1981,1570064,1117885,2,Pomona North Station,A,955,65,100,3.0,95.6,yes
+8371018023,181 W LA VERNE AVE   NO 1,Residential,Single,51175,17,1989,46094,99890,2,Pomona North Station,A,2493,55,80,2.5,94.0,yes
+8370015029,2811 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,50133,1,1966,388315,597427,2,Pomona North Station,A,1733,55,80,2.5,92.1,yes
+8370014019,2865 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,48424,0,1971,378358,477932,2,Pomona North Station,A,1748,55,80,2.5,88.9,yes
+8366009018,2790 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",38094,0,2003,768283,877016,2,Pomona North Station,A,1129,65,100,3.0,87.5,yes
+8370015024,2807 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,37086,1,1962,323322,775129,2,Pomona North Station,A,1197,65,100,3.0,85.1,yes
+8370015012,283 W BONITA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,36473,1,1959,223781,146006,2,Pomona North Station,A,1068,65,100,3.0,83.7,yes
+8359002901,398 W LA VERNE AVE,Government,Government Parcel,44259,0,,0,0,2,Pomona North Station,A,2150,55,80,2.5,81.3,no (public or institutional use)
+8366010814,2700 N GAREY AVE,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,35390,0,,0,0,2,Pomona North Station,A,909,65,100,3.0,81.2,yes
+8371011012,2727 THOMPSON CREEK RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,35298,0,1981,1331414,1243490,2,Pomona North Station,A,1101,65,100,3.0,81.0,yes
+8371016012,2475 N GAREY AVE,Commercial,Professional Buildings,35246,0,1958,1001287,762342,2,Pomona North Station,A,899,65,100,3.0,80.9,yes
+8370015037,2894 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,34635,0,1964,1011835,927658,2,Pomona North Station,A,1263,65,100,3.0,79.5,yes
+8371011010,298 W BONITA AVE,Industrial,"Warehousing, Distribution, Storage",43012,0,1981,992276,841552,2,Pomona North Station,A,1324,55,80,2.5,79.0,yes
+8371011055,,Residential,Single,33979,0,,2736660,0,2,Pomona North Station,A,497,65,100,3.0,78.0,yes
+8370014021,2869 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,41551,0,,326574,537681,2,Pomona North Station,A,1556,55,80,2.5,76.3,yes
+8371011017,294 W BONITA AVE   BLDG 8,Industrial,"Warehousing, Distribution, Storage",33256,0,1981,360737,626790,2,Pomona North Station,A,1108,65,100,3.0,76.3,yes
+8371009900,,Government,Government Parcel,32749,0,,0,0,2,Pomona North Station,A,1132,65,100,3.0,75.2,no (public or institutional use)
+8371021029,,Commercial,Commercial,32500,0,,9,0,2,Pomona North Station,A,308,65,100,3.0,74.6,yes
+8366008040,2755 MELBOURNE AVE,Industrial,"Warehousing, Distribution, Storage",40558,1,1989,387590,973041,2,Pomona North Station,A,1859,55,80,2.5,74.5,yes
+8366009011,2776 N GAREY AVE,Commercial,Professional Buildings,31964,0,1984,1700000,660000,2,Pomona North Station,A,1045,65,100,3.0,73.4,yes
+8371016039,169 W ARROW HWY,Industrial,"Warehousing, Distribution, Storage",31606,1,2000,496599,1028738,2,Pomona North Station,A,1191,65,100,3.0,72.6,yes
+8371012900,,Government,Government Parcel,31576,0,,0,0,2,Pomona North Station,A,875,65,100,3.0,72.5,no (public or institutional use)
+8371014933,2625 N GAREY AVE,Government,Government Parcel,30350,0,,0,0,2,Pomona North Station,A,589,65,100,3.0,69.7,no (public or institutional use)
+8371011011,2715 THOMPSON CREEK RD,Industrial,"Warehousing, Distribution, Storage",30192,0,1981,1265670,1173670,2,Pomona North Station,A,1221,65,100,3.0,69.3,yes
+8365015053,130 E ARROW HWY,Commercial,Professional Buildings,37425,0,1962,2003560,1084553,2,Pomona North Station,A,1694,55,80,2.5,68.7,yes
+8370015025,2811 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,37138,0,1962,145234,560244,2,Pomona North Station,A,1369,55,80,2.5,68.2,yes
+8371018043,2111 N GAREY AVE,Commercial,Professional Buildings,37103,0,2010,5406000,1803000,2,Pomona North Station,A,2616,55,80,2.5,68.1,yes
+8370011904,,Government,Government Parcel,36981,0,,0,0,2,Pomona North Station,A,2016,55,80,2.5,67.9,no (public or institutional use)
+8371012022,2538 SUPPLY ST,Industrial,"Warehousing, Distribution, Storage",29389,0,1999,208809,868980,2,Pomona North Station,A,350,65,100,3.0,67.5,yes
+8366008035,440 E BONITA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,36062,0,1987,297623,833476,2,Pomona North Station,A,2539,55,80,2.5,66.2,yes
+8366008039,2735 MELBOURNE AVE,Industrial,"Warehousing, Distribution, Storage",35005,1,1989,334957,1180894,2,Pomona North Station,A,1826,55,80,2.5,64.3,yes
+8371016040,139 W ARROW HWY,Industrial,"Warehousing, Distribution, Storage",27137,1,2000,872220,768701,2,Pomona North Station,A,1217,65,100,3.0,62.3,yes
+8370024130,,Residential,Single,26999,0,,9,0,2,Pomona North Station,A,1006,65,100,3.0,62.0,yes
+8370014020,2877 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,33569,1,1971,270817,693826,2,Pomona North Station,A,1577,55,80,2.5,61.7,yes
+8366014036,2380 N GAREY AVE,Commercial,Commercial,32741,0,,700900,0,2,Pomona North Station,A,1344,55,80,2.5,60.1,yes
+8365015048,2200 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",31379,0,1963,3353417,891414,2,Pomona North Station,A,2048,55,80,2.5,57.6,yes
+8370012907,,Government,Government Parcel,31018,0,,0,0,2,Pomona North Station,A,2307,55,80,2.5,57.0,no (public or institutional use)
+8366001030,110 E HARRISON AVE,Commercial,Stores,30394,0,1989,1450730,968290,2,Pomona North Station,A,1977,55,80,2.5,55.8,yes
+8366009028,2740 N GAREY AVE,Commercial,Professional Buildings,24196,0,1987,893648,986495,2,Pomona North Station,A,1066,65,100,3.0,55.5,yes
+8366009027,2720 N GAREY AVE,Commercial,Professional Buildings,23968,0,1985,1180000,870000,2,Pomona North Station,A,1002,65,100,3.0,55.0,yes
+8371012011,,Industrial,Industrial,16786,0,,668947,0,2,Pomona North Station,A,85,85,140,4.0,53.9,yes
+8366008045,360 E BONITA AVE,Industrial,"Warehousing, Distribution, Storage",28943,0,1987,1516903,1604296,2,Pomona North Station,A,2290,55,80,2.5,53.2,yes
+8366008044,320 E BONITA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,28917,0,1987,1516903,1604296,2,Pomona North Station,A,2143,55,80,2.5,53.1,yes
+8370015033,2814 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,28730,1,1964,309444,433075,2,Pomona North Station,A,1427,55,80,2.5,52.8,yes
+8371012020,,Industrial,Industrial,22396,0,,9,0,2,Pomona North Station,A,201,65,100,3.0,51.4,yes
+8366014039,146 ACACIA ST,Residential,Single,27190,1,1946,241150,14728,2,Pomona North Station,A,1538,55,80,2.5,49.9,yes
+8370015031,2818 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,26616,1,1964,1331007,473769,2,Pomona North Station,A,1557,55,80,2.5,48.9,yes
+8366008034,440 E BONITA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,26533,0,1987,618473,803307,2,Pomona North Station,A,2475,55,80,2.5,48.7,yes
+8365015052,2250 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",26128,0,1969,915552,208080,2,Pomona North Station,A,1820,55,80,2.5,48.0,yes
+8366014032,2408 N GAREY AVE,Commercial,"Srvc Shps:Radio, TV, Refrig, Pnt Shp",26083,1,1948,559809,25029,2,Pomona North Station,A,1348,55,80,2.5,47.9,yes
+8365015044,2282 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",25221,0,1965,1810296,478584,2,Pomona North Station,A,1708,55,80,2.5,46.3,yes
+8370015019,2880 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,25047,0,1962,57982,150513,2,Pomona North Station,A,1543,55,80,2.5,46.0,yes
+8366008036,2720 KIMBALL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,24856,0,1987,1163997,952930,2,Pomona North Station,A,2461,55,80,2.5,45.6,yes
+8370015036,2886 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,24732,0,1964,628023,311493,2,Pomona North Station,A,1419,55,80,2.5,45.4,yes
+8370024134,,Residential,Single,19635,0,,9,0,2,Pomona North Station,A,1070,65,100,3.0,45.1,yes
+8371011901,,Government,Government Parcel,19306,0,,0,0,2,Pomona North Station,A,847,65,100,3.0,44.3,no (public or institutional use)
+8366001035,,Residential,Single,24141,0,,36263,0,2,Pomona North Station,A,2002,55,80,2.5,44.3,yes
+8371011054,,Residential,Single,18834,0,,1516740,0,2,Pomona North Station,A,469,65,100,3.0,43.2,yes
+8371012026,2530 SUPPLY ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,18115,0,2004,1209075,847543,2,Pomona North Station,A,493,65,100,3.0,41.6,yes
+8370015018,2819 METROPOLITAN PL,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,21100,1,1962,457780,626508,2,Pomona North Station,A,1567,55,80,2.5,38.8,yes
+8371015040,2295 N GAREY AVE,Commercial,Service Stations,20937,0,1967,2175260,501981,2,Pomona North Station,A,1522,55,80,2.5,38.5,yes
+8366008049,2746 MELBOURNE AVE,Industrial,"Warehousing, Distribution, Storage",20659,0,1987,1159740,1568760,2,Pomona North Station,A,2145,55,80,2.5,37.9,yes
+8366008900,,Government,Government Parcel,20625,0,,0,0,2,Pomona North Station,A,1900,55,80,2.5,37.9,no (public or institutional use)
+8371010902,,Government,Government Parcel,20311,0,,0,0,2,Pomona North Station,A,1721,55,80,2.5,37.3,no (public or institutional use)
+8371010039,315 W LA VERNE AVE,Residential,Single,19637,1,1955,197388,188925,2,Pomona North Station,A,2031,55,80,2.5,36.1,yes
+8371016029,166 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",15459,1,1990,550161,615808,2,Pomona North Station,A,888,65,100,3.0,35.5,yes
+8366014031,,Commercial,Commercial,15403,0,,326554,0,2,Pomona North Station,A,1270,65,100,3.0,35.4,yes
+8371012029,2502 SUPPLY ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15312,0,2004,521408,653394,2,Pomona North Station,A,620,65,100,3.0,35.2,yes
+8371014934,,Government,Government Parcel,15307,0,,0,0,2,Pomona North Station,A,512,65,100,3.0,35.1,no (public or institutional use)
+8366008048,2726 MELBOURNE AVE,Industrial,"Warehousing, Distribution, Storage",19102,0,1987,143539,560441,2,Pomona North Station,A,2140,55,80,2.5,35.1,yes
+8371016027,182 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",15256,1,1990,512020,967152,2,Pomona North Station,A,883,65,100,3.0,35.0,yes
+8371016036,157 STARE ST,Industrial,"Warehousing, Distribution, Storage",15209,1,1990,986095,1311906,2,Pomona North Station,A,1022,65,100,3.0,34.9,yes
+8371016047,189 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",15192,1,1990,162858,449508,2,Pomona North Station,A,721,65,100,3.0,34.9,yes
+8371016034,173 STARE ST,Industrial,"Warehousing, Distribution, Storage",14975,1,1990,378966,568452,2,Pomona North Station,A,1001,65,100,3.0,34.4,yes
+8365015043,2294 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",18601,0,1991,412836,360737,2,Pomona North Station,A,1633,55,80,2.5,34.2,yes
+8366012021,2580 N GAREY AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",14820,0,1964,313355,208903,2,Pomona North Station,A,1035,65,100,3.0,34.0,yes
+8371016026,190 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",14770,1,1990,655438,355438,2,Pomona North Station,A,888,65,100,3.0,33.9,yes
+8371016032,189 STARE ST,Industrial,"Warehousing, Distribution, Storage",14719,1,1990,512020,967152,2,Pomona North Station,A,1016,65,100,3.0,33.8,yes
+8378018008,436 WARREN PL,Residential,Single,18305,1,1948,215548,207057,2,Pomona North Station,A,2638,55,80,2.5,33.6,yes
+8359002006,316 W LA VERNE AVE,Residential,Single,18066,1,1948,92522,192694,2,Pomona North Station,A,2262,55,80,2.5,33.2,yes
+8370022027,2967 N GAREY AVE,Residential,Five or more apartments,17857,14,1965,667095,1094914,2,Pomona North Station,A,2525,55,80,2.5,32.8,yes
+8378018003,435 WARREN PL,Residential,Single,17744,1,1948,270333,71202,2,Pomona North Station,A,2376,55,80,2.5,32.6,yes
+8371016023,165 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",14095,1,1990,189258,508339,2,Pomona North Station,A,722,65,100,3.0,32.4,yes
+8371016024,157 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",14095,1,1990,211378,633282,2,Pomona North Station,A,745,65,100,3.0,32.4,yes
+8371016031,2435 PINE ST,Industrial,"Warehousing, Distribution, Storage",14131,1,1990,295449,457952,2,Pomona North Station,A,938,65,100,3.0,32.4,yes
+8371016046,181 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",14112,1,1990,314009,502419,2,Pomona North Station,A,715,65,100,3.0,32.4,yes
+8371021030,2721 EREBUS CT,Residential,Single,14126,9,2024,218484,468180,2,Pomona North Station,A,407,65,100,3.0,32.4,yes
+8371016037,2401 PINE ST,Industrial,"Warehousing, Distribution, Storage",14051,1,1990,345913,358722,2,Pomona North Station,A,1060,65,100,3.0,32.3,yes
+8371016025,2481 PINE ST,Industrial,"Warehousing, Distribution, Storage",13842,1,1990,344483,685415,2,Pomona North Station,A,784,65,100,3.0,31.8,yes
+8371016043,173 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",13852,1,1990,357159,249177,2,Pomona North Station,A,715,65,100,3.0,31.8,yes
+8365015047,2204 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",17153,1,1998,1825277,647336,2,Pomona North Station,A,1955,55,80,2.5,31.5,yes
+8366026056,,Commercial,Commercial,16966,0,,9,0,2,Pomona North Station,A,2627,55,80,2.5,31.2,yes
+8371013026,277 CARY LN,Residential,Single,16957,1,1952,14721,40720,2,Pomona North Station,A,1976,55,80,2.5,31.1,yes
+8365015015,178 E ARROW HWY,Residential,Single,16898,1,1930,532961,129815,2,Pomona North Station,A,1850,55,80,2.5,31.0,yes
+8378018002,453 WARREN PL,Residential,Two Units,16833,2,1948,241082,150674,2,Pomona North Station,A,2365,55,80,2.5,30.9,yes
+8378018007,452 WARREN PL,Residential,Single,16785,1,1947,534848,133711,2,Pomona North Station,A,2627,55,80,2.5,30.8,yes
+8359002019,2177 YORBA DR,Residential,Single,16695,1,1963,291399,286376,2,Pomona North Station,A,2324,55,80,2.5,30.7,yes
+8371016033,181 STARE ST,Industrial,"Warehousing, Distribution, Storage",13285,1,1990,478090,558384,2,Pomona North Station,A,1021,65,100,3.0,30.5,yes
+8366014028,2302 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",16463,0,1977,2705040,530604,2,Pomona North Station,A,1444,55,80,2.5,30.2,yes
+8378018004,421 WARREN PL,Residential,Single,16436,1,1949,81093,171323,2,Pomona North Station,A,2391,55,80,2.5,30.2,yes
+8371016035,165 STARE ST,Industrial,"Warehousing, Distribution, Storage",13036,1,1990,220159,269094,2,Pomona North Station,A,1026,65,100,3.0,29.9,yes
+8371016028,174 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",12796,1,1990,453573,622132,2,Pomona North Station,A,883,65,100,3.0,29.4,yes
+8371016030,158 GENTRY ST,Industrial,"Warehousing, Distribution, Storage",12772,1,1990,994753,1044654,2,Pomona North Station,A,907,65,100,3.0,29.3,yes
+8366003013,301 MULBERRY DR,Residential,Single,15755,1,1952,482437,136834,2,Pomona North Station,A,2479,55,80,2.5,28.9,yes
+8366008047,2721 KIMBALL AVE,Industrial,"Warehousing, Distribution, Storage",15524,0,1987,153110,463206,2,Pomona North Station,A,2276,55,80,2.5,28.5,yes
+8378017021,786 W ARROW HWY,Residential,Single,15485,1,1893,19085,23992,2,La Verne / Fairplex Station,A,2309,55,80,2.5,28.4,yes
+8370024141,125 CRABAPPLE DR,Residential,Single,15190,0,,9,0,2,Pomona North Station,A,1407,55,80,2.5,27.9,yes
+8371012030,2510 SUPPLY ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12123,0,2004,1040400,1352520,2,Pomona North Station,A,589,65,100,3.0,27.8,yes
+8366008046,2741 KIMBALL AVE,Industrial,"Warehousing, Distribution, Storage",15150,0,1987,280675,251128,2,Pomona North Station,A,2300,55,80,2.5,27.8,yes
+8366015005,2637 KIMBALL AVE,Residential,Single,14962,1,1951,207247,139820,2,Pomona North Station,A,1945,55,80,2.5,27.5,yes
+8366010901,,Government,Government Parcel,14707,0,,0,0,2,Pomona North Station,A,2002,55,80,2.5,27.0,no (public or institutional use)
+8371014931,2501 N GAREY AVE,Government,Government Parcel,11735,0,1975,0,0,2,Pomona North Station,A,898,65,100,3.0,26.9,no (public or institutional use)
+8371021077,2718 CROZIER CT,Residential,Single,11710,1,2025,420000,263700,2,Pomona North Station,A,420,65,100,3.0,26.9,yes
+8371016019,2301 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",14414,0,1974,390463,269411,2,Pomona North Station,A,1356,55,80,2.5,26.5,yes
+8371015039,200 W ARROW HWY,Residential,Two Units,14195,2,1931,364345,276020,2,Pomona North Station,A,1477,55,80,2.5,26.1,yes
+8371017046,263 W LA VERNE AVE,Residential,Single,13893,1,1951,306329,177052,2,Pomona North Station,A,2236,55,80,2.5,25.5,yes
+8371016016,2445 N GAREY AVE,Commercial,Office Buildings,10840,1,1960,444305,196013,2,Pomona North Station,A,1243,65,100,3.0,24.9,yes
+8366009024,,Industrial,Industrial,10863,0,,382990,0,2,Pomona North Station,A,1234,65,100,3.0,24.9,yes
+8371017032,177 SHARON DR,Residential,Single,13339,1,1953,79958,168222,2,Pomona North Station,A,2249,55,80,2.5,24.5,yes
+8371018041,,Residential,Single,13097,0,,720324,0,2,Pomona North Station,A,2492,55,80,2.5,24.1,yes
+8371013027,269 CARY LN,Residential,Single,13062,1,1952,179358,115297,2,Pomona North Station,A,1954,55,80,2.5,24.0,yes
+8371016017,2377 N GAREY AVE,Commercial,"Restaurants, Cocktail Lounges",10424,0,1966,99890,253591,2,Pomona North Station,A,1297,65,100,3.0,23.9,yes
+8371012027,2522 SUPPLY ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,10347,0,2004,719858,431693,2,Pomona North Station,A,486,65,100,3.0,23.8,yes
+8371013025,285 CARY LN,Residential,Single,12856,1,1950,127912,133084,2,Pomona North Station,A,2047,55,80,2.5,23.6,yes
+8370018006,201 HICKORY AVE,Residential,Single,12777,1,1958,182887,150691,2,Pomona North Station,A,2521,55,80,2.5,23.5,yes
+8371017045,243 W LA VERNE AVE,Residential,Single,12669,1,1950,278771,174230,2,Pomona North Station,A,2362,55,80,2.5,23.3,yes
+8371012028,2516 SUPPLY ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,10040,0,2004,336246,568707,2,Pomona North Station,A,483,65,100,3.0,23.0,yes
+8366016009,2474 KIMBALL AVE,Residential,Single,12515,1,1949,466816,116696,2,Pomona North Station,A,2305,55,80,2.5,23.0,yes
+8371012031,,Industrial,Industrial,9940,0,,1300,0,2,Pomona North Station,A,589,65,100,3.0,22.8,yes
+8366014035,111 E ARROW HWY,Commercial,Stores,12350,0,1966,163091,89694,2,Pomona North Station,A,1538,55,80,2.5,22.7,yes
+8366002013,2873 MELBOURNE AVE,Residential,Single,12125,1,1952,126389,169837,2,Pomona North Station,A,2389,55,80,2.5,22.3,yes
+8370018001,257 HICKORY AVE,Residential,Single,11990,1,1958,12722,55483,2,Pomona North Station,A,2558,55,80,2.5,22.0,yes
+8371013024,293 CARY LN,Residential,Single,11861,1,1951,92843,186873,2,Pomona North Station,A,2135,55,80,2.5,21.8,yes
+8371021071,,Residential,Single,9464,0,,462366,308244,2,Pomona North Station,A,292,65,100,3.0,21.7,yes
+8371013028,261 CARY LN,Residential,Single,11737,1,1950,312343,89237,2,Pomona North Station,A,1934,55,80,2.5,21.6,yes
+8366015006,2623 KIMBALL AVE,Residential,Single,11693,1,1948,86666,90136,2,Pomona North Station,A,1953,55,80,2.5,21.5,yes
+8371010029,378 GOLDEN CARRIAGE LN,Residential,Single,11670,1,1963,153986,104863,2,Pomona North Station,A,1906,55,80,2.5,21.4,yes
+8371010027,2206 GLENCOE WAY,Residential,Single,11597,1,1963,65243,97785,2,Pomona North Station,A,2046,55,80,2.5,21.3,yes
+8370012048,2948 FULTON RD,Residential,Single,11625,1,1978,78037,162657,2,Pomona North Station,A,2188,55,80,2.5,21.3,yes
+8371010012,475 W LA VERNE AVE,Residential,Single,11515,1,1954,11217,40804,2,Pomona North Station,A,1908,55,80,2.5,21.1,yes
+8371018013,215 W LA VERNE AVE,Residential,Single,11310,1,1930,221183,216435,2,Pomona North Station,A,2552,55,80,2.5,20.8,yes
+8359002021,2156 YORBA DR,Residential,Single,11148,1,1960,16467,62730,2,Pomona North Station,A,2428,55,80,2.5,20.5,yes
+8366012022,,Unknown,,11125,0,,0,0,2,Pomona North Station,A,1422,55,80,2.5,20.4,yes
+8366015025,2533 KIMBALL AVE,Residential,Single,10996,1,1949,89451,298651,2,Pomona North Station,A,2043,55,80,2.5,20.2,yes
+8371021039,2704 EREBUS CT,Residential,Single,8669,7,2024,394740,214200,2,Pomona North Station,A,341,65,100,3.0,19.9,yes
+8365015049,115 FREDA AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",10751,0,1969,198803,18749,2,Pomona North Station,A,2178,55,80,2.5,19.7,yes
+8371021046,218 FARLEY LN,Residential,Single,8558,7,2024,255000,422280,2,Pomona North Station,A,297,65,100,3.0,19.6,yes
+8365015040,160 E ARROW HWY,Residential,Single,10587,1,1955,148442,55786,2,Pomona North Station,A,1782,55,80,2.5,19.4,yes
+8366016018,2496 KIMBALL AVE,Residential,Single,10558,1,1964,464100,198900,2,Pomona North Station,A,2282,55,80,2.5,19.4,yes
+8366016019,2514 KIMBALL AVE,Residential,Single,10558,1,1950,12215,32560,2,Pomona North Station,A,2261,55,80,2.5,19.4,yes
+8359002018,2163 YORBA DR,Residential,Single,10519,1,1958,420102,299402,2,Pomona North Station,A,2396,55,80,2.5,19.3,yes
+8366011009,109 E MAGNOLIA ST,Commercial,"Srvc Shps:Radio, TV, Refrig, Pnt Shp",8356,0,1946,278771,6824,2,Pomona North Station,A,958,65,100,3.0,19.2,yes
+8370012037,403 PINEWOOD CT,Residential,Single,10480,1,1977,256230,151796,2,Pomona North Station,A,2536,55,80,2.5,19.2,yes
+8371011903,2705 N GAREY AVE,Industrial,Industrial,8333,0,,0,0,2,Pomona North Station,A,752,65,100,3.0,19.1,yes
+8371017013,264 CARY LN,Residential,Single,10359,1,1951,302216,216941,2,Pomona North Station,A,2115,55,80,2.5,19.0,yes
+8359002023,344 W LA VERNE AVE,Residential,Single,10265,1,1963,121384,293340,2,Pomona North Station,A,2234,55,80,2.5,18.9,yes
+8366015007,2609 KIMBALL AVE,Residential,Single,10232,1,1948,161038,219036,2,Pomona North Station,A,1969,55,80,2.5,18.8,yes
+8370018005,213 HICKORY AVE,Residential,Single,10164,1,1958,542568,222125,2,Pomona North Station,A,2554,55,80,2.5,18.7,yes
+8371017033,169 SHARON DR,Residential,Single,10002,1,1953,560807,175244,2,Pomona North Station,A,2230,55,80,2.5,18.4,yes
+8366003014,303 MULBERRY DR,Residential,Single,10004,1,1952,132587,138619,2,Pomona North Station,A,2550,55,80,2.5,18.4,yes
+8371021053,203 FARLEY LN,Residential,Single,7965,6,2024,357000,255000,2,Pomona North Station,A,447,65,100,3.0,18.3,yes
+8370012036,404 PINEWOOD CT,Residential,Single,9924,1,1977,385749,157744,2,Pomona North Station,A,2402,55,80,2.5,18.2,yes
+8371014928,147 W GREVILLA ST,Residential,Single,7946,0,,0,0,2,Pomona North Station,A,813,65,100,3.0,18.2,yes
+8359002024,366 W LA VERNE AVE,Residential,Single,9832,1,1961,254821,130672,2,Pomona North Station,A,2210,55,80,2.5,18.1,yes
+8371010030,366 GOLDEN CARRIAGE LN,Residential,Single,9829,1,1963,351789,386427,2,Pomona North Station,A,1887,55,80,2.5,18.1,yes
+8370024023,2802 CHERRY WAY,Residential,Single,7876,1,2004,499800,440640,2,Pomona North Station,A,1188,65,100,3.0,18.1,yes
+8370019016,2925 GRAYBURN ST,Residential,Single,9826,1,1956,12468,51983,2,Pomona North Station,A,2117,55,80,2.5,18.0,yes
+8371014920,120 E MAGNOLIA ST,Government,Government Parcel,7862,0,1961,0,0,2,Pomona North Station,A,839,65,100,3.0,18.0,no (public or institutional use)
+8359002020,2168 YORBA DR,Residential,Single,9686,1,1960,524361,350614,2,Pomona North Station,A,2375,55,80,2.5,17.8,yes
+8371016002,223 W ARROW HWY,Residential,Single,7761,1,1956,20986,91001,2,Pomona North Station,A,1255,65,100,3.0,17.8,yes
+8370018002,249 HICKORY AVE,Residential,Single,9669,1,1958,268286,130495,2,Pomona North Station,A,2564,55,80,2.5,17.8,yes
+8370023030,2905 N GAREY AVE,Residential,Five or more apartments,9586,6,1972,520200,780300,2,Pomona North Station,A,2083,55,80,2.5,17.6,yes
+8378017044,778 LASENA CT,Residential,Single,9598,1,1959,293164,147571,2,La Verne / Fairplex Station,A,2612,55,80,2.5,17.6,yes
+8371013029,253 CARY LN,Residential,Single,9550,1,1951,442765,110685,2,Pomona North Station,A,1925,55,80,2.5,17.5,yes
+8370016001,2903 GAYRIDGE ST,Residential,Single,9531,1,1956,9965,85493,2,Pomona North Station,A,1983,55,80,2.5,17.5,yes
+8371014902,141 W MAGNOLIA ST,Commercial,Commercial,7623,0,,0,0,2,Pomona North Station,A,619,65,100,3.0,17.5,yes
+8371021086,,Residential,Single,7622,0,,355200,236800,2,Pomona North Station,A,527,65,100,3.0,17.5,yes
+8359002017,2139 YORBA DR,Residential,Single,9492,1,1958,218628,335334,2,Pomona North Station,A,2518,55,80,2.5,17.4,yes
+8371015031,2295 HUMMINGBIRD PL,Residential,Single,9489,1,1962,162491,168261,2,Pomona North Station,A,1482,55,80,2.5,17.4,yes
+8371018014,178 SHARON DR,Residential,Single,9475,1,1953,109029,104176,2,Pomona North Station,A,2424,55,80,2.5,17.4,yes
+8370012025,2946 DEERBROOK ST,Residential,Single,9496,1,1978,336549,222195,2,Pomona North Station,A,2085,55,80,2.5,17.4,yes
+8366015004,2651 KIMBALL AVE,Residential,Single,9483,1,1948,221583,116707,2,Pomona North Station,A,2017,55,80,2.5,17.4,yes
+8371009014,251 W ARROW HWY,Residential,Single,7553,1,1956,10213,43223,2,Pomona North Station,A,1254,65,100,3.0,17.3,yes
+8370019017,2933 GRAYBURN ST,Residential,Single,9393,1,1956,191959,105466,2,Pomona North Station,A,2180,55,80,2.5,17.3,yes
+8370024113,146 CRABAPPLE DR,Residential,Single,7548,1,2004,400830,371412,2,Pomona North Station,A,1282,65,100,3.0,17.3,yes
+8370024133,,Residential,Single,7526,0,,9,0,2,Pomona North Station,A,1161,65,100,3.0,17.3,yes
+8371016004,2376 MARIPOSA ST,Residential,Single,7552,1,1956,120630,82137,2,Pomona North Station,A,1168,65,100,3.0,17.3,yes
+8371021093,,Residential,Single,7547,0,,400000,262000,2,Pomona North Station,A,554,65,100,3.0,17.3,yes
+8366015008,2595 KIMBALL AVE,Residential,Single,9441,1,1950,292001,105176,2,Pomona North Station,A,1982,55,80,2.5,17.3,yes
+8366015012,2509 KIMBALL AVE,Residential,Single,9421,1,1949,26079,57728,2,Pomona North Station,A,2067,55,80,2.5,17.3,yes
+8366015013,2483 KIMBALL AVE,Residential,Single,9417,1,1948,12215,42381,2,Pomona North Station,A,2089,55,80,2.5,17.3,yes
+8366015014,2465 KIMBALL AVE,Residential,Single,9413,1,1949,261032,65247,2,Pomona North Station,A,2112,55,80,2.5,17.3,yes
+8366015015,2447 KIMBALL AVE,Residential,Single,9409,1,1948,168654,147323,2,Pomona North Station,A,2136,55,80,2.5,17.3,yes
+8366015016,2429 KIMBALL AVE,Residential,Single,9405,1,1948,174032,121490,2,Pomona North Station,A,2162,55,80,2.5,17.3,yes
+8366015017,2411 KIMBALL AVE,Residential,Single,9401,1,1948,560000,115000,2,Pomona North Station,A,2190,55,80,2.5,17.3,yes
+8366015018,2383 KIMBALL AVE,Residential,Single,9397,1,1948,501368,102063,2,Pomona North Station,A,2218,55,80,2.5,17.3,yes
+8366015019,2365 KIMBALL AVE,Residential,Single,9393,1,1948,467356,117803,2,Pomona North Station,A,2248,55,80,2.5,17.3,yes
+8366015026,2567 KIMBALL AVE,Residential,Single,9437,1,1949,351938,121573,2,Pomona North Station,A,1996,55,80,2.5,17.3,yes
+8366015027,2565 KIMBALL AVE,Residential,Single,9433,1,1958,132627,64846,2,Pomona North Station,A,2011,55,80,2.5,17.3,yes
+8371014911,155 W MAGNOLIA ST,Residential,Single,7501,0,,0,0,2,Pomona North Station,A,557,65,100,3.0,17.2,yes
+8366015020,2345 KIMBALL AVE,Residential,Single,9389,1,1948,88940,93808,2,Pomona North Station,A,2279,55,80,2.5,17.2,yes
+8366015021,2329 KIMBALL AVE,Residential,Single,9385,1,1948,147841,128879,2,Pomona North Station,A,2311,55,80,2.5,17.2,yes
+8366016002,2332 KIMBALL AVE,Residential,Single,9391,1,1948,123198,100080,2,Pomona North Station,A,2495,55,80,2.5,17.2,yes
+8366016003,2350 KIMBALL AVE,Residential,Single,9390,1,1948,109570,109881,2,Pomona North Station,A,2466,55,80,2.5,17.2,yes
+8366016004,2366 KIMBALL AVE,Residential,Single,9390,1,1948,469674,159647,2,Pomona North Station,A,2437,55,80,2.5,17.2,yes
+8366016005,2384 KIMBALL AVE,Residential,Single,9389,1,1949,140533,66788,2,Pomona North Station,A,2410,55,80,2.5,17.2,yes
+8366016006,2412 KIMBALL AVE,Residential,Single,9389,1,1950,67874,146696,2,Pomona North Station,A,2383,55,80,2.5,17.2,yes
+8366016007,2430 KIMBALL AVE,Residential,Single,9388,1,1949,403592,193205,2,Pomona North Station,A,2358,55,80,2.5,17.2,yes
+8366016008,2448 KIMBALL AVE,Residential,Single,9387,1,1948,386717,156859,2,Pomona North Station,A,2335,55,80,2.5,17.2,yes
+8366016012,2532 KIMBALL AVE,Residential,Single,9384,1,1948,123198,118471,2,Pomona North Station,A,2243,55,80,2.5,17.2,yes
+8366016013,2550 KIMBALL AVE,Residential,Single,9384,1,1953,50486,85368,2,Pomona North Station,A,2227,55,80,2.5,17.2,yes
+8366016014,2568 KIMBALL AVE,Residential,Single,9383,1,1948,199516,141980,2,Pomona North Station,A,2213,55,80,2.5,17.2,yes
+8366016015,2586 KIMBALL AVE,Residential,Single,9382,1,1948,409616,102402,2,Pomona North Station,A,2200,55,80,2.5,17.2,yes
+8366016016,2608 KIMBALL AVE,Residential,Single,9382,1,1948,100631,79626,2,Pomona North Station,A,2189,55,80,2.5,17.2,yes
+8370023024,2953 N GAREY AVE,Residential,Five or more apartments,9316,7,1961,42032,367910,2,Pomona North Station,A,2460,55,80,2.5,17.1,yes
+8370023027,2929 N GAREY AVE,Residential,Five or more apartments,9297,7,1963,93235,231626,2,Pomona North Station,A,2270,55,80,2.5,17.1,yes
+8370023029,2913 N GAREY AVE,Residential,Five or more apartments,9332,6,1963,93570,424160,2,Pomona North Station,A,2146,55,80,2.5,17.1,yes
+8371009022,392 CANFIELD AVE,Residential,Single,9320,1,1956,52518,92809,2,Pomona North Station,A,1363,55,80,2.5,17.1,yes
+8370023025,2945 N GAREY AVE,Residential,Five or more apartments,9230,5,1960,83930,199125,2,Pomona North Station,A,2397,55,80,2.5,17.0,yes
+8370019009,2932 GAYRIDGE ST,Residential,Single,9211,1,1956,188401,20016,2,Pomona North Station,A,2154,55,80,2.5,16.9,yes
+8371014912,190 W SANTA FE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7382,0,,0,0,2,Pomona North Station,A,531,65,100,3.0,16.9,yes
+8366016017,2622 KIMBALL AVE,Residential,Single,9181,1,1948,15284,37198,2,Pomona North Station,A,2184,55,80,2.5,16.9,yes
+8371017016,296 CARY LN,Residential,Single,9173,1,1952,76046,114091,2,Pomona North Station,A,2266,55,80,2.5,16.8,yes
+8365014025,2273 HEATHER WAY,Residential,Single,9134,1,1955,304539,145014,2,Pomona North Station,A,2101,55,80,2.5,16.8,yes
+8365014026,2266 LAS VEGAS AVE,Residential,Single,9151,1,1955,140671,135153,2,Pomona North Station,A,2045,55,80,2.5,16.8,yes
+8371021065,225 FARLEY LN,Residential,Single,7288,6,2024,400860,201960,2,Pomona North Station,A,394,65,100,3.0,16.7,yes
+8365013014,390 E ARROW HWY,Residential,Single,9059,1,1952,176341,131378,2,Pomona North Station,A,2510,55,80,2.5,16.6,yes
+8365013034,2282 HEATHER WAY,Residential,Single,9049,1,1955,278771,132412,2,Pomona North Station,A,2213,55,80,2.5,16.6,yes
+8370019019,2949 GRAYBURN ST,Residential,Single,9026,1,1956,492525,251360,2,Pomona North Station,A,2311,55,80,2.5,16.6,yes
+8370023026,2937 N GAREY AVE   APT 0001,Residential,Five or more apartments,9037,7,1962,86192,399410,2,Pomona North Station,A,2334,55,80,2.5,16.6,yes
+8371014923,152 E MAGNOLIA ST,Government,Government Parcel,7214,0,,0,0,2,Pomona North Station,A,732,65,100,3.0,16.6,no (public or institutional use)
+8359002016,2097 YORBA DR,Residential,Single,8959,1,1959,288567,238551,2,Pomona North Station,A,2607,55,80,2.5,16.5,yes
+8359002022,2142 YORBA DR,Residential,Single,8938,1,1958,148525,229871,2,Pomona North Station,A,2544,55,80,2.5,16.4,yes
+8371009008,327 W ARROW HWY,Residential,Single,7140,1,1956,79633,119465,2,Pomona North Station,A,1314,65,100,3.0,16.4,yes
+8371009010,311 W ARROW HWY,Residential,Single,7148,1,1956,334654,83661,2,Pomona North Station,A,1283,65,100,3.0,16.4,yes
+8371009012,279 W ARROW HWY,Residential,Single,7156,1,1956,409966,183797,2,Pomona North Station,A,1263,65,100,3.0,16.4,yes
+8371016003,209 W ARROW HWY,Residential,Single,7133,1,1956,205852,24079,2,Pomona North Station,A,1258,65,100,3.0,16.4,yes
+8370019018,2941 GRAYBURN ST,Residential,Single,8952,1,1956,393308,150923,2,Pomona North Station,A,2244,55,80,2.5,16.4,yes
+8370020003,244 HICKORY AVE,Residential,Single,8956,1,1958,116328,131341,2,Pomona North Station,A,2381,55,80,2.5,16.4,yes
+8370023028,2921 N GAREY AVE   APT 0001,Residential,Five or more apartments,8932,7,1963,91412,227268,2,Pomona North Station,A,2209,55,80,2.5,16.4,yes
+8371009013,265 W ARROW HWY,Residential,Single,7095,1,1956,177722,117434,2,Pomona North Station,A,1257,65,100,3.0,16.3,yes
+8371016005,2390 MARIPOSA ST,Residential,Single,7093,1,1955,87699,203722,2,Pomona North Station,A,1104,65,100,3.0,16.3,yes
+8371009009,319 W ARROW HWY,Residential,Single,7051,1,1956,532555,140716,2,Pomona North Station,A,1297,65,100,3.0,16.2,yes
+8371009011,293 W ARROW HWY,Residential,Single,7065,1,1956,209594,76096,2,Pomona North Station,A,1272,65,100,3.0,16.2,yes
+8378018006,407 WARREN PL,Residential,Single,8814,1,1950,50156,97011,2,Pomona North Station,A,2507,55,80,2.5,16.2,yes
+8371017041,113 SHARON DR,Residential,Single,8741,1,1953,72800,141915,2,Pomona North Station,A,2199,55,80,2.5,16.1,yes
+8370012040,469 PINEWOOD CT,Residential,Single,8787,1,1977,83418,187378,2,Pomona North Station,A,2626,55,80,2.5,16.1,yes
+8370023016,2906 GLADSTONE ST,Residential,Single,8743,1,1962,159164,117338,2,Pomona North Station,A,2049,55,80,2.5,16.1,yes
+8370024022,102 FERNPINE LN,Residential,Single,7032,1,2004,426529,290824,2,Pomona North Station,A,1126,65,100,3.0,16.1,yes
+8371017034,163 SHARON DR,Residential,Single,8736,1,1953,72607,142119,2,Pomona North Station,A,2206,55,80,2.5,16.0,yes
+8370018003,237 HICKORY AVE,Residential,Single,8720,1,1958,214550,114336,2,Pomona North Station,A,2559,55,80,2.5,16.0,yes
+8370019010,2926 GAYRIDGE ST,Residential,Single,8734,1,1956,79027,83021,2,Pomona North Station,A,2120,55,80,2.5,16.0,yes
+8378017054,779 LASENA CT,Residential,Single,8710,1,1959,271650,165979,2,La Verne / Fairplex Station,A,2526,55,80,2.5,16.0,yes
+8371017020,112 CARY LN,Residential,Single,8659,1,1953,535802,140184,2,Pomona North Station,A,2093,55,80,2.5,15.9,yes
+8371017042,105 SHARON DR,Residential,Single,8650,1,1953,288966,52532,2,Pomona North Station,A,2207,55,80,2.5,15.9,yes
+8370012026,478 SHADYOAK CT,Residential,Single,8642,1,1978,463713,204253,2,Pomona North Station,A,2190,55,80,2.5,15.9,yes
+8370024041,2874 CHERRY WAY,Residential,Single,8683,1,2004,64966,551643,2,Pomona North Station,A,1905,55,80,2.5,15.9,yes
+8371016011,2492 MARIPOSA ST,Residential,Single,6907,1,1956,525402,137598,2,Pomona North Station,A,716,65,100,3.0,15.9,yes
+8371018042,2145 N GAREY AVE,Residential,Single,8617,0,,491946,0,2,Pomona North Station,A,2572,55,80,2.5,15.8,yes
+8371021059,2720 NASH CT,Residential,Single,6895,6,2024,204000,427380,2,Pomona North Station,A,410,65,100,3.0,15.8,yes
+8371016007,2422 MARIPOSA ST,Residential,Single,6856,1,1956,418165,104532,2,Pomona North Station,A,974,65,100,3.0,15.7,yes
+8370012039,447 PINEWOOD CT,Residential,Single,8474,1,1977,251207,141925,2,Pomona North Station,A,2611,55,80,2.5,15.6,yes
+8370023007,2908 GLENCREST ST,Residential,Single,8482,1,1956,641580,203796,2,Pomona North Station,A,1995,55,80,2.5,15.6,yes
+8371019012,369 CAMERON AVE,Residential,Single,6792,1,1956,83346,80610,2,Pomona North Station,A,967,65,100,3.0,15.6,yes
+8378017020,798 W ARROW HWY,Residential,Single,8502,1,1959,10969,78457,2,La Verne / Fairplex Station,A,2231,55,80,2.5,15.6,yes
+8365015039,161 ALBERT AVE,Residential,Single,8420,1,1955,420899,178630,2,Pomona North Station,A,1852,55,80,2.5,15.5,yes
+8371015024,101 CARY LN,Residential,Single,8431,1,1953,256678,105854,2,Pomona North Station,A,1971,55,80,2.5,15.5,yes
+8371017035,155 SHARON DR,Residential,Single,8446,1,1953,453694,134663,2,Pomona North Station,A,2206,55,80,2.5,15.5,yes
+8370012042,2987 DEERBROOK ST,Residential,Single,8423,1,1977,273125,270227,2,Pomona North Station,A,2636,55,80,2.5,15.5,yes
+8370019001,2973 GRAYBURN ST,Residential,Single,8419,1,1958,204856,197071,2,Pomona North Station,A,2436,55,80,2.5,15.5,yes
+8371019001,249 CAMERON AVE,Residential,Single,6753,1,1956,346779,140660,2,Pomona North Station,A,714,65,100,3.0,15.5,yes
+8378017035,775 LAREDO AVE,Residential,Single,8418,1,1959,224199,64051,2,La Verne / Fairplex Station,A,2438,55,80,2.5,15.5,yes
+8370012029,411 SHADYOAK CT,Residential,Single,8393,1,1977,212303,156852,2,Pomona North Station,A,2261,55,80,2.5,15.4,yes
+8370012033,470 PINEWOOD CT,Residential,Single,8371,1,1977,207431,236442,2,Pomona North Station,A,2471,55,80,2.5,15.4,yes
+8371016009,2458 MARIPOSA ST,Residential,Single,6704,1,1956,12468,79064,2,Pomona North Station,A,845,65,100,3.0,15.4,yes
+8359001002,2158 ARMOUR ST,Residential,Single,8355,1,1963,90912,183409,2,Pomona North Station,A,2468,55,80,2.5,15.3,yes
+8371015022,113 CARY LN,Residential,Single,8356,1,1953,109728,168314,2,Pomona North Station,A,1928,55,80,2.5,15.3,yes
+8371015032,2273 HUMMINGBIRD PL,Residential,Single,8328,1,1962,468291,208092,2,Pomona North Station,A,1483,55,80,2.5,15.3,yes
+8370018004,225 HICKORY AVE,Residential,Single,8336,1,1958,77643,119465,2,Pomona North Station,A,2559,55,80,2.5,15.3,yes
+8370019002,2981 GRAYBURN ST,Residential,Single,8313,1,1958,547995,234855,2,Pomona North Station,A,2512,55,80,2.5,15.3,yes
+8370020004,2952 GRAYBURN ST,Residential,Single,8341,1,1956,356760,210759,2,Pomona North Station,A,2316,55,80,2.5,15.3,yes
+8371009020,2417 NEPTUNE ST,Residential,Single,6671,1,1956,256446,64102,2,Pomona North Station,A,1281,65,100,3.0,15.3,yes
+8371016008,2440 MARIPOSA ST,Residential,Single,6676,1,1956,502246,185095,2,Pomona North Station,A,910,65,100,3.0,15.3,yes
+8371017015,288 CARY LN,Residential,Single,8279,1,1950,156545,159066,2,Pomona North Station,A,2219,55,80,2.5,15.2,yes
+8370012043,2979 DEERBROOK ST,Residential,Single,8263,1,1977,225169,133215,2,Pomona North Station,A,2567,55,80,2.5,15.2,yes
+8371021028,,Commercial,Commercial,6618,0,,9,0,2,Pomona North Station,A,585,65,100,3.0,15.2,yes
+8378017036,787 LAREDO AVE,Residential,Single,8250,1,1959,129391,114017,2,La Verne / Fairplex Station,A,2366,55,80,2.5,15.2,yes
+8366015001,2693 KIMBALL AVE,Residential,Single,8267,1,1948,128110,83269,2,Pomona North Station,A,2255,55,80,2.5,15.2,yes
+8370012044,2971 DEERBROOK ST,Residential,Single,8232,1,1977,362238,168437,2,Pomona North Station,A,2498,55,80,2.5,15.1,yes
+8370012055,2930 DEERBROOK ST,Residential,Single,8230,1,1978,46807,143862,2,Pomona North Station,A,2004,55,80,2.5,15.1,yes
+8371016006,2404 MARIPOSA ST,Residential,Single,6571,1,1956,447158,111781,2,Pomona North Station,A,1040,65,100,3.0,15.1,yes
+8371016010,2476 MARIPOSA ST,Residential,Single,6592,1,1956,131342,131342,2,Pomona North Station,A,782,65,100,3.0,15.1,yes
+8371019013,368 CAMERON AVE,Residential,Single,6575,1,1956,12468,67539,2,Pomona North Station,A,1098,65,100,3.0,15.1,yes
+8378017030,715 LAREDO AVE,Residential,Single,8205,1,1959,130493,100568,2,Pomona North Station,A,2576,55,80,2.5,15.1,yes
+8359001003,2146 ARMOUR ST,Residential,Single,8192,1,1962,75067,195266,2,Pomona North Station,A,2539,55,80,2.5,15.0,yes
+8371015021,127 CARY LN,Residential,Single,8143,1,1953,463713,115927,2,Pomona North Station,A,1922,55,80,2.5,15.0,yes
+8371015030,203 GOLDEN CARRIAGE LN,Residential,Single,8158,1,1962,334937,80378,2,Pomona North Station,A,1653,55,80,2.5,15.0,yes
+8371017040,121 SHARON DR,Residential,Single,8173,1,1953,83137,136704,2,Pomona North Station,A,2199,55,80,2.5,15.0,yes
+8370012035,426 PINEWOOD CT,Residential,Single,8169,1,1977,44819,123197,2,Pomona North Station,A,2431,55,80,2.5,15.0,yes
+8370012050,551 ELMBROOK LN,Residential,Single,8143,1,1977,277427,121421,2,Pomona North Station,A,2533,55,80,2.5,15.0,yes
+8370023009,2951 GLADSTONE ST,Residential,Single,8171,1,1961,12468,49978,2,Pomona North Station,A,2446,55,80,2.5,15.0,yes
+8370023011,2935 GLADSTONE ST,Residential,Single,8151,1,1961,122998,68856,2,Pomona North Station,A,2299,55,80,2.5,15.0,yes
+8378017028,702 W ARROW HWY,Residential,Single,8158,1,1958,41413,112872,2,Pomona North Station,A,2443,55,80,2.5,15.0,yes
+8378017031,727 LAREDO AVE,Residential,Single,8173,1,1959,22521,74371,2,Pomona North Station,A,2611,55,80,2.5,15.0,yes
+8378017033,751 LAREDO AVE,Residential,Single,8151,1,1959,158045,90579,2,La Verne / Fairplex Station,A,2578,55,80,2.5,15.0,yes
+8378017037,799 LAREDO AVE,Residential,Single,8173,1,1959,336431,189167,2,La Verne / Fairplex Station,A,2292,55,80,2.5,15.0,yes
+8370021012,2909 GLENCREST ST,Residential,Single,8106,1,1956,240941,257947,2,Pomona North Station,A,1981,55,80,2.5,14.9,yes
+8370022012,2969 GLADSTONE ST,Residential,Single,8103,1,1963,171768,105466,2,Pomona North Station,A,2594,55,80,2.5,14.9,yes
+8370024112,142 CRABAPPLE DR,Residential,Single,6504,1,2004,348338,401926,2,Pomona North Station,A,1269,65,100,3.0,14.9,yes
+8371009015,2491 NEPTUNE ST,Residential,Single,6476,1,1956,203930,100309,2,Pomona North Station,A,1054,65,100,3.0,14.9,yes
+8371014932,141 W GREVILLA ST,Government,Government Parcel,6499,0,,0,0,2,Pomona North Station,A,859,65,100,3.0,14.9,no (public or institutional use)
+8371019003,273 CAMERON AVE,Residential,Single,6504,1,1956,343687,124824,2,Pomona North Station,A,725,65,100,3.0,14.9,yes
+8371019007,311 CAMERON AVE,Residential,Single,6482,1,1956,468344,117076,2,Pomona North Station,A,802,65,100,3.0,14.9,yes
+8366015003,2665 KIMBALL AVE,Residential,Single,8104,1,1948,336785,172240,2,Pomona North Station,A,2119,55,80,2.5,14.9,yes
+8370012032,479 SHADYOAK CT,Residential,Single,8049,1,1977,182940,118036,2,Pomona North Station,A,2360,55,80,2.5,14.8,yes
+8370012038,425 PINEWOOD CT,Residential,Single,8046,1,1977,217526,158552,2,Pomona North Station,A,2606,55,80,2.5,14.8,yes
+8370022013,2957 GLADSTONE ST,Residential,Single,8036,1,1961,262693,15753,2,Pomona North Station,A,2521,55,80,2.5,14.8,yes
+8371009018,2445 NEPTUNE ST,Residential,Single,6427,1,1956,455532,167178,2,Pomona North Station,A,1186,65,100,3.0,14.8,yes
+8371019004,281 CAMERON AVE,Residential,Single,6454,1,1956,46674,150919,2,Pomona North Station,A,738,65,100,3.0,14.8,yes
+8371019024,248 CAMERON AVE,Residential,Single,6458,1,1956,288725,190707,2,Pomona North Station,A,881,65,100,3.0,14.8,yes
+8378017038,2291 MUNSTER ST,Residential,Single,8076,1,1959,75067,95912,2,La Verne / Fairplex Station,A,2325,55,80,2.5,14.8,yes
+8359001001,2170 ARMOUR ST,Residential,Single,7996,1,1962,14181,81762,2,Pomona North Station,A,2399,55,80,2.5,14.7,yes
+8371015012,223 CARY LN,Residential,Single,8021,1,1952,51707,96760,2,Pomona North Station,A,1915,55,80,2.5,14.7,yes
+8365013036,2268 HEATHER WAY,Residential,Single,8010,1,1955,179679,127406,2,Pomona North Station,A,2270,55,80,2.5,14.7,yes
+8370012049,2956 FULTON RD,Residential,Single,8020,1,1978,132887,141195,2,Pomona North Station,A,2284,55,80,2.5,14.7,yes
+8370019008,2938 GAYRIDGE ST,Residential,Single,8000,1,1956,261354,26129,2,Pomona North Station,A,2221,55,80,2.5,14.7,yes
+8370020001,220 HICKORY AVE,Residential,Single,8023,1,1960,207617,257107,2,Pomona North Station,A,2379,55,80,2.5,14.7,yes
+8371009019,2431 NEPTUNE ST,Residential,Single,6387,1,1956,22375,93080,2,Pomona North Station,A,1233,65,100,3.0,14.7,yes
+8371019002,261 CAMERON AVE,Residential,Single,6392,1,1956,338886,131143,2,Pomona North Station,A,717,65,100,3.0,14.7,yes
+8371019006,297 CAMERON AVE,Residential,Single,6398,1,1956,142300,49555,2,Pomona North Station,A,777,65,100,3.0,14.7,yes
+8371019010,345 CAMERON AVE,Residential,Single,6420,1,1956,111347,60757,2,Pomona North Station,A,893,65,100,3.0,14.7,yes
+8378017034,763 LAREDO AVE,Residential,Single,7981,1,1959,282784,145014,2,La Verne / Fairplex Station,A,2510,55,80,2.5,14.7,yes
+8359002004,2157 ARMOUR ST,Residential,Single,7968,1,1963,322936,227522,2,Pomona North Station,A,2391,55,80,2.5,14.6,yes
+8371009002,389 W ARROW HWY,Residential,Single,7972,1,1956,482745,120686,2,Pomona North Station,A,1500,55,80,2.5,14.6,yes
+8366013029,,Commercial,Parking Lots (Commercial Use Properties),6353,0,1989,102484,1494,2,Pomona North Station,A,1123,65,100,3.0,14.6,yes
+8370016004,2923 GAYRIDGE ST,Residential,Single,7926,1,1956,500923,136782,2,Pomona North Station,A,2155,55,80,2.5,14.6,yes
+8370020002,232 HICKORY AVE,Residential,Single,7926,1,1958,543703,159874,2,Pomona North Station,A,2379,55,80,2.5,14.6,yes
+8370020010,2911 GRAMERCY ST,Residential,Single,7929,1,1956,330981,122584,2,Pomona North Station,A,1982,55,80,2.5,14.6,yes
+8370021001,2968 GRAMERCY ST,Residential,Single,7928,1,1958,139532,76398,2,Pomona North Station,A,2461,55,80,2.5,14.6,yes
+8371009016,2475 NEPTUNE ST,Residential,Single,6344,1,1956,104870,88409,2,Pomona North Station,A,1097,65,100,3.0,14.6,yes
+8371019025,251 CANFIELD AVE,Residential,Single,6373,1,1956,12468,44975,2,Pomona North Station,A,981,65,100,3.0,14.6,yes
+8366002005,2821 MELBOURNE AVE,Residential,Single,7963,1,1952,12215,225110,2,Pomona North Station,A,2091,55,80,2.5,14.6,yes
+8366014018,189 E ARROW HWY,Residential,Single,7880,1,1948,386576,88945,2,Pomona North Station,A,1735,55,80,2.5,14.5,yes
+8370023013,2919 GLADSTONE ST,Residential,Single,7905,1,1961,245945,129157,2,Pomona North Station,A,2155,55,80,2.5,14.5,yes
+8371019005,289 CAMERON AVE,Residential,Single,6311,1,1956,172833,147716,2,Pomona North Station,A,756,65,100,3.0,14.5,yes
+8371019009,333 CAMERON AVE,Residential,Single,6337,1,1956,237693,136189,2,Pomona North Station,A,859,65,100,3.0,14.5,yes
+8366004034,2830 MELBOURNE AVE,Residential,Single,7880,1,1952,129246,82830,2,Pomona North Station,A,2296,55,80,2.5,14.5,yes
+8371009007,339 W ARROW HWY,Residential,Single,7838,1,1956,545035,125116,2,Pomona North Station,A,1333,55,80,2.5,14.4,yes
+8371017014,280 CARY LN,Residential,Single,7856,1,1950,143353,163055,2,Pomona North Station,A,2166,55,80,2.5,14.4,yes
+8370012028,412 SHADYOAK CT,Residential,Single,7842,1,1978,221644,155042,2,Pomona North Station,A,2133,55,80,2.5,14.4,yes
+8370020008,2920 GRAYBURN ST,Residential,Single,7834,1,1956,362548,90630,2,Pomona North Station,A,2056,55,80,2.5,14.4,yes
+8370020011,2919 GRAMERCY ST,Residential,Single,7834,1,1956,437904,109468,2,Pomona North Station,A,2052,55,80,2.5,14.4,yes
+8371009017,2459 NEPTUNE ST,Residential,Single,6265,1,1956,208247,99346,2,Pomona North Station,A,1141,65,100,3.0,14.4,yes
+8378017053,767 LASENA CT,Residential,Single,7854,1,1959,54596,99679,2,La Verne / Fairplex Station,A,2605,55,80,2.5,14.4,yes
+8366015024,2563 KIMBALL AVE,Residential,Single,7858,1,1963,393050,98260,2,Pomona North Station,A,2028,55,80,2.5,14.4,yes
+8359002001,2121 ARMOUR ST,Residential,Single,7760,1,1961,274647,194263,2,Pomona North Station,A,2586,55,80,2.5,14.3,yes
+8378018005,2153 FULTON RD,Residential,Single,7781,1,1951,72295,128000,2,Pomona North Station,A,2408,55,80,2.5,14.3,yes
+8366014017,175 E ARROW HWY,Residential,Single,7800,1,1940,344471,86117,2,Pomona North Station,A,1694,55,80,2.5,14.3,yes
+8370012047,2939 DEERBROOK ST,Residential,Single,7796,1,1978,34619,206848,2,Pomona North Station,A,2113,55,80,2.5,14.3,yes
+8370016005,2929 GAYRIDGE ST,Residential,Single,7774,1,1956,153696,81208,2,Pomona North Station,A,2216,55,80,2.5,14.3,yes
+8370016007,2941 GAYRIDGE ST,Residential,Single,7791,1,1956,261354,30049,2,Pomona North Station,A,2333,55,80,2.5,14.3,yes
+8370016008,2953 GAYRIDGE ST,Residential,Single,7788,1,1956,17875,75140,2,Pomona North Station,A,2393,55,80,2.5,14.3,yes
+8370016011,2977 GAYRIDGE ST,Residential,Single,7765,1,1960,297129,223731,2,Pomona North Station,A,2573,55,80,2.5,14.3,yes
+8370020006,2936 GRAYBURN ST,Residential,Single,7804,1,1956,617893,235234,2,Pomona North Station,A,2185,55,80,2.5,14.3,yes
+8370020013,2935 GRAMERCY ST,Residential,Single,7805,1,1956,552040,286844,2,Pomona North Station,A,2181,55,80,2.5,14.3,yes
+8370021005,2958 GRAMERCY ST,Residential,Single,7759,1,1956,261354,19596,2,Pomona North Station,A,2389,55,80,2.5,14.3,yes
+8370023003,2940 GLENCREST ST,Residential,Single,7805,1,1956,181118,233369,2,Pomona North Station,A,2265,55,80,2.5,14.3,yes
+8371019008,319 CAMERON AVE,Residential,Single,6220,1,1956,220307,84903,2,Pomona North Station,A,829,65,100,3.0,14.3,yes
+8378017055,776 LAREDO AVE,Residential,Single,7780,1,1959,107741,80754,2,La Verne / Fairplex Station,A,2490,55,80,2.5,14.3,yes
+8359002002,2133 ARMOUR ST,Residential,Single,7747,1,1962,129871,234370,2,Pomona North Station,A,2522,55,80,2.5,14.2,yes
+8371009004,373 W ARROW HWY,Residential,Single,7754,2,1956,373888,200191,2,Pomona North Station,A,1436,55,80,2.5,14.2,yes
+8371018004,100 SHARON DR,Residential,Single,7720,1,1953,359779,140859,2,Pomona North Station,A,2381,55,80,2.5,14.2,yes
+8365013035,2274 HEATHER WAY,Residential,Single,7756,1,1955,12468,29478,2,Pomona North Station,A,2239,55,80,2.5,14.2,yes
+8365013038,2254 HEATHER WAY,Residential,Single,7719,1,1955,132608,88395,2,Pomona North Station,A,2338,55,80,2.5,14.2,yes
+8366015022,2317 KIMBALL AVE,Residential,Single,7707,1,1978,267946,66982,2,Pomona North Station,A,2345,55,80,2.5,14.2,yes
+8370012034,448 PINEWOOD CT,Residential,Single,7716,1,1977,34619,105087,2,Pomona North Station,A,2457,55,80,2.5,14.2,yes
+8370016002,2911 GAYRIDGE ST,Residential,Single,7738,1,1956,264287,107032,2,Pomona North Station,A,2038,55,80,2.5,14.2,yes
+8370016003,2917 GAYRIDGE ST,Residential,Single,7705,1,1956,523896,130973,2,Pomona North Station,A,2097,55,80,2.5,14.2,yes
+8370016009,2961 GAYRIDGE ST,Residential,Single,7713,1,1956,71478,107227,2,Pomona North Station,A,2454,55,80,2.5,14.2,yes
+8370016012,2983 GAYRIDGE ST,Residential,Single,7711,1,1960,266868,203860,2,Pomona North Station,A,2634,55,80,2.5,14.2,yes
+8370019011,267 W HARRISON AVE,Residential,Single,7742,1,1956,153686,90666,2,Pomona North Station,A,2017,55,80,2.5,14.2,yes
+8370019013,239 W HARRISON AVE,Residential,Single,7710,1,1956,11462,54478,2,Pomona North Station,A,2007,55,80,2.5,14.2,yes
+8370021011,2910 GRAMERCY ST,Residential,Single,7721,1,1956,263318,98739,2,Pomona North Station,A,1979,55,80,2.5,14.2,yes
+8370021016,2941 GLENCREST ST,Residential,Single,7712,1,1956,71478,138265,2,Pomona North Station,A,2257,55,80,2.5,14.2,yes
+8370022006,2982 GLENCREST ST,Residential,Single,7706,1,1958,459000,177480,2,Pomona North Station,A,2603,55,80,2.5,14.2,yes
+8370023014,2915 GLADSTONE ST,Residential,Single,7713,1,1961,330749,136843,2,Pomona North Station,A,2082,55,80,2.5,14.2,yes
+8371019011,357 CAMERON AVE,Residential,Single,6189,1,1956,262693,32826,2,Pomona North Station,A,929,65,100,3.0,14.2,yes
+8371019036,373 CANFIELD AVE,Residential,Single,6177,1,1956,42237,109938,2,Pomona North Station,A,1181,65,100,3.0,14.2,yes
+8378017023,762 W ARROW HWY,Residential,Single,7738,1,1959,217526,126159,2,La Verne / Fairplex Station,A,2504,55,80,2.5,14.2,yes
+8378017025,738 W ARROW HWY,Residential,Single,7757,1,1959,264074,183010,2,Pomona North Station,A,2537,55,80,2.5,14.2,yes
+8366003010,326 E HARRISON AVE,Residential,Single,7730,1,1953,463279,115818,2,Pomona North Station,A,2596,55,80,2.5,14.2,yes
+8359002007,390 W LA VERNE AVE,Residential,Single,7691,1,1910,471939,117984,2,Pomona North Station,A,2193,55,80,2.5,14.1,yes
+8371010028,2220 GLENCOE WAY,Residential,Single,7677,1,1963,91699,150862,2,Pomona North Station,A,1928,55,80,2.5,14.1,yes
+8371013049,2289 FLEETWOOD PL,Residential,Single,7691,1,1963,65605,156973,2,Pomona North Station,A,1494,55,80,2.5,14.1,yes
+8371013050,2267 FLEETWOOD PL,Residential,Single,7651,1,1963,483079,309521,2,Pomona North Station,A,1521,55,80,2.5,14.1,yes
+8371013055,2272 ORANGEWOOD PL,Residential,Single,7680,1,1963,295235,172357,2,Pomona North Station,A,1521,55,80,2.5,14.1,yes
+8371017044,255 W LA VERNE AVE,Residential,Single,7692,1,1951,100148,143312,2,Pomona North Station,A,2327,55,80,2.5,14.1,yes
+8366016020,2316 KIMBALL AVE,Residential,Single,7673,1,1978,112444,98361,2,Pomona North Station,A,2526,55,80,2.5,14.1,yes
+8370023002,2948 GLENCREST ST,Residential,Single,7663,1,1956,131494,93886,2,Pomona North Station,A,2335,55,80,2.5,14.1,yes
+8370023010,2943 GLADSTONE ST,Residential,Single,7690,1,1961,267114,174192,2,Pomona North Station,A,2375,55,80,2.5,14.1,yes
+8370023019,2930 GLADSTONE ST,Residential,Single,7651,1,1961,19995,78920,2,Pomona North Station,A,2271,55,80,2.5,14.1,yes
+8370023022,2954 GLADSTONE ST,Residential,Single,7668,1,1961,563346,241434,2,Pomona North Station,A,2488,55,80,2.5,14.1,yes
+8371019022,272 CAMERON AVE,Residential,Single,6141,1,1956,159836,54548,2,Pomona North Station,A,889,65,100,3.0,14.1,yes
+8378017022,774 W ARROW HWY,Residential,Single,7674,1,1959,13695,41401,2,La Verne / Fairplex Station,A,2440,55,80,2.5,14.1,yes
+8378017026,726 W ARROW HWY,Residential,Single,7690,1,1959,150107,127645,2,Pomona North Station,A,2502,55,80,2.5,14.1,yes
+8371013033,354 GOLDEN CARRIAGE LN,Residential,Single,7599,1,1963,102576,136647,2,Pomona North Station,A,1868,55,80,2.5,14.0,yes
+8371013035,330 GOLDEN CARRIAGE LN,Residential,Single,7619,1,1963,42237,171078,2,Pomona North Station,A,1839,55,80,2.5,14.0,yes
+8371013047,2268 FLEETWOOD PL,Residential,Single,7603,1,1963,295708,124532,2,Pomona North Station,A,1479,55,80,2.5,14.0,yes
+8371013048,2290 FLEETWOOD PL,Residential,Single,7606,1,1963,110496,181506,2,Pomona North Station,A,1479,55,80,2.5,14.0,yes
+8371017021,130 CARY LN,Residential,Single,7625,1,1953,488556,162763,2,Pomona North Station,A,2085,55,80,2.5,14.0,yes
+8371018007,128 SHARON DR,Residential,Single,7610,1,1953,365887,214177,2,Pomona North Station,A,2377,55,80,2.5,14.0,yes
+8371018008,136 SHARON DR,Residential,Single,7618,1,1953,495795,173825,2,Pomona North Station,A,2380,55,80,2.5,14.0,yes
+8371018009,144 SHARON DR,Residential,Single,7597,1,1953,165925,151431,2,Pomona North Station,A,2384,55,80,2.5,14.0,yes
+8371018010,150 SHARON DR,Residential,Single,7614,1,1953,196013,78402,2,Pomona North Station,A,2382,55,80,2.5,14.0,yes
+8365013017,354 E ARROW HWY,Residential,Single,7635,1,1955,356964,128282,2,Pomona North Station,A,2305,55,80,2.5,14.0,yes
+8365013037,2260 HEATHER WAY,Residential,Single,7613,1,1955,25608,101593,2,Pomona North Station,A,2304,55,80,2.5,14.0,yes
+8370012031,455 SHADYOAK CT,Residential,Single,7612,1,1977,114767,147326,2,Pomona North Station,A,2345,55,80,2.5,14.0,yes
+8370012046,2947 DEERBROOK ST,Residential,Single,7638,1,1978,80185,172416,2,Pomona North Station,A,2184,55,80,2.5,14.0,yes
+8370019007,2942 GAYRIDGE ST,Residential,Single,7648,1,1956,214809,216560,2,Pomona North Station,A,2284,55,80,2.5,14.0,yes
+8370020015,2951 GRAMERCY ST,Residential,Single,7628,1,1956,333085,157836,2,Pomona North Station,A,2312,55,80,2.5,14.0,yes
+8370021004,2983 GLENCREST ST,Residential,Single,7621,1,1958,23531,80366,2,Pomona North Station,A,2599,55,80,2.5,14.0,yes
+8370021007,2942 GRAMERCY ST,Residential,Single,7641,1,1956,604264,176035,2,Pomona North Station,A,2251,55,80,2.5,14.0,yes
+8371019016,332 CAMERON AVE,Residential,Single,6080,1,1956,319275,141470,2,Pomona North Station,A,1004,65,100,3.0,14.0,yes
+8371019019,296 CAMERON AVE,Residential,Single,6098,1,1956,23299,92151,2,Pomona North Station,A,932,65,100,3.0,14.0,yes
+8371019021,280 CAMERON AVE,Residential,Single,6097,1,1956,270469,67613,2,Pomona North Station,A,900,65,100,3.0,14.0,yes
+8366011010,,Commercial,Commercial,6100,0,,152615,0,2,Pomona North Station,A,1024,65,100,3.0,14.0,yes
+8366011011,141 E MAGNOLIA ST,Residential,Single,6100,1,1947,142112,48326,2,Pomona North Station,A,1072,65,100,3.0,14.0,yes
+8366011012,145 E MAGNOLIA ST,Residential,Single,6100,1,1949,264220,122874,2,Pomona North Station,A,1120,65,100,3.0,14.0,yes
+8366011013,157 E MAGNOLIA ST,Residential,Single,6100,1,1949,75456,63627,2,Pomona North Station,A,1168,65,100,3.0,14.0,yes
+8366011014,171 E MAGNOLIA ST,Residential,Single,6100,1,1944,83986,62685,2,Pomona North Station,A,1216,65,100,3.0,14.0,yes
+8366011015,185 E MAGNOLIA ST,Residential,Single,6100,1,1946,40975,62453,2,Pomona North Station,A,1265,65,100,3.0,14.0,yes
+8366012004,130 E MAGNOLIA ST,Residential,Single,6100,1,1951,168877,45985,2,Pomona North Station,A,1135,65,100,3.0,14.0,yes
+8366012005,144 E MAGNOLIA ST,Residential,Single,6100,1,1946,96371,65692,2,Pomona North Station,A,1181,65,100,3.0,14.0,yes
+8366012006,156 E MAGNOLIA ST,Residential,Single,6100,1,1946,235505,69742,2,Pomona North Station,A,1227,65,100,3.0,14.0,yes
+8366012007,170 E MAGNOLIA ST,Residential,Single,6100,1,1953,265526,81056,2,Pomona North Station,A,1273,65,100,3.0,14.0,yes
+8366012008,184 E MAGNOLIA ST,Residential,Single,6100,1,1954,97949,70005,2,Pomona North Station,A,1319,65,100,3.0,14.0,yes
+8371010026,2219 GLENCOE WAY,Residential,Single,7549,1,1963,259773,144819,2,Pomona North Station,A,2001,55,80,2.5,13.9,yes
+8371013056,2294 ORANGEWOOD PL,Residential,Single,7579,1,1963,140125,188344,2,Pomona North Station,A,1521,55,80,2.5,13.9,yes
+8365013040,2242 HEATHER WAY,Residential,Single,7579,1,1956,12468,58446,2,Pomona North Station,A,2410,55,80,2.5,13.9,yes
+8365013045,2206 HEATHER WAY,Residential,Single,7569,1,1955,380389,111550,2,Pomona North Station,A,2608,55,80,2.5,13.9,yes
+8370016010,2973 GAYRIDGE ST,Residential,Single,7552,1,1960,262693,139937,2,Pomona North Station,A,2514,55,80,2.5,13.9,yes
+8370023012,2927 GLADSTONE ST,Residential,Single,7556,1,1961,370795,153492,2,Pomona North Station,A,2229,55,80,2.5,13.9,yes
+8370023015,2903 GLADSTONE ST,Residential,Single,7563,1,1961,51788,92239,2,Pomona North Station,A,2012,55,80,2.5,13.9,yes
+8370024024,2806 CHERRY WAY,Residential,Single,6039,1,2004,421756,356616,2,Pomona North Station,A,1249,65,100,3.0,13.9,yes
+8371009021,2403 NEPTUNE ST,Residential,Single,7548,1,1956,573342,135558,2,Pomona North Station,A,1341,55,80,2.5,13.9,yes
+8378017027,714 W ARROW HWY,Residential,Single,7546,1,1958,541216,135304,2,Pomona North Station,A,2468,55,80,2.5,13.9,yes
+8378017057,752 LAREDO AVE,Residential,Single,7548,1,1959,11710,35226,2,La Verne / Fairplex Station,A,2626,55,80,2.5,13.9,yes
+8366003015,319 MULBERRY DR,Residential,Single,7562,1,1952,113969,138501,2,Pomona North Station,A,2591,55,80,2.5,13.9,yes
+8366004023,2827 KIMBALL AVE,Residential,Single,7582,1,1952,130239,91323,2,Pomona North Station,A,2387,55,80,2.5,13.9,yes
+8359001004,2134 ARMOUR ST,Residential,Single,7487,1,1963,326843,300562,2,Pomona North Station,A,2611,55,80,2.5,13.8,yes
+8359002005,2169 ARMOUR ST,Residential,Single,7501,1,1963,303405,223378,2,Pomona North Station,A,2317,55,80,2.5,13.8,yes
+8371009005,365 W ARROW HWY,Residential,Single,7525,1,1956,64161,96258,2,Pomona North Station,A,1408,55,80,2.5,13.8,yes
+8371013034,342 GOLDEN CARRIAGE LN,Residential,Single,7498,1,1963,326121,207742,2,Pomona North Station,A,1852,55,80,2.5,13.8,yes
+8371013039,272 GOLDEN CARRIAGE LN,Residential,Single,7534,1,1962,169184,305592,2,Pomona North Station,A,1812,55,80,2.5,13.8,yes
+8371013040,260 GOLDEN CARRIAGE LN,Residential,Single,7487,1,1962,147270,184545,2,Pomona North Station,A,1812,55,80,2.5,13.8,yes
+8371015013,217 CARY LN,Residential,Single,7495,1,1953,357632,222431,2,Pomona North Station,A,1916,55,80,2.5,13.8,yes
+8371015015,201 CARY LN,Residential,Single,7507,1,1953,503648,159605,2,Pomona North Station,A,1923,55,80,2.5,13.8,yes
+8371015016,189 CARY LN,Residential,Single,7499,1,1953,326005,231068,2,Pomona North Station,A,1919,55,80,2.5,13.8,yes
+8371015027,224 GOLDEN CARRIAGE LN,Residential,Single,7537,1,1962,151439,190058,2,Pomona North Station,A,1821,55,80,2.5,13.8,yes
+8371017027,202 CARY LN,Residential,Single,7498,1,1953,489196,150649,2,Pomona North Station,A,2094,55,80,2.5,13.8,yes
+8370012024,2938 DEERBROOK ST,Residential,Single,7535,1,1978,198891,150674,2,Pomona North Station,A,2030,55,80,2.5,13.8,yes
+8370012027,446 SHADYOAK CT,Residential,Single,7541,1,1978,176205,115961,2,Pomona North Station,A,2164,55,80,2.5,13.8,yes
+8370012030,435 SHADYOAK CT,Residential,Single,7535,1,1977,292198,168695,2,Pomona North Station,A,2330,55,80,2.5,13.8,yes
+8370012045,2955 DEERBROOK ST,Residential,Single,7540,1,1978,67693,129214,2,Pomona North Station,A,2246,55,80,2.5,13.8,yes
+8370021003,2971 GLENCREST ST,Residential,Single,7530,1,1958,167731,112859,2,Pomona North Station,A,2530,55,80,2.5,13.8,yes
+8370022015,2972 GLADSTONE ST,Residential,Single,7533,1,1961,195938,262509,2,Pomona North Station,A,2635,55,80,2.5,13.8,yes
+8370023005,2924 GLENCREST ST,Residential,Single,7504,1,1956,12468,47478,2,Pomona North Station,A,2132,55,80,2.5,13.8,yes
+8370023017,2918 GLADSTONE ST,Residential,Single,7503,1,1961,76447,114683,2,Pomona North Station,A,2128,55,80,2.5,13.8,yes
+8370023018,2922 GLADSTONE ST,Residential,Single,7492,1,1961,407063,221559,2,Pomona North Station,A,2199,55,80,2.5,13.8,yes
+8371009025,352 CANFIELD AVE,Residential,Single,6006,1,1956,262356,85335,2,Pomona North Station,A,1281,65,100,3.0,13.8,yes
+8371019015,344 CAMERON AVE,Residential,Single,6030,1,1956,360068,189300,2,Pomona North Station,A,1033,65,100,3.0,13.8,yes
+8371019018,310 CAMERON AVE,Residential,Single,5998,1,1956,12468,47979,2,Pomona North Station,A,954,65,100,3.0,13.8,yes
+8378017024,750 W ARROW HWY,Residential,Single,7493,1,1959,223760,80765,2,La Verne / Fairplex Station,A,2569,55,80,2.5,13.8,yes
+8378017029,703 LAREDO AVE,Residential,Single,7487,1,1958,112342,108957,2,Pomona North Station,A,2548,55,80,2.5,13.8,yes
+8378017056,764 LAREDO AVE,Residential,Single,7488,1,1959,467609,171023,2,La Verne / Fairplex Station,A,2561,55,80,2.5,13.8,yes
+8371009006,357 W ARROW HWY,Residential,Single,7471,1,1956,398571,106542,2,Pomona North Station,A,1381,55,80,2.5,13.7,yes
+8371010031,2295 ORANGEWOOD PL,Residential,Single,7468,1,1963,53262,108778,2,Pomona North Station,A,1558,55,80,2.5,13.7,yes
+8371010032,2273 ORANGEWOOD PL,Residential,Single,7474,1,1963,53867,137270,2,Pomona North Station,A,1604,55,80,2.5,13.7,yes
+8371015019,153 CARY LN,Residential,Single,7449,1,1953,503648,263603,2,Pomona North Station,A,1913,55,80,2.5,13.7,yes
+8371015029,204 GOLDEN CARRIAGE LN,Residential,Single,7465,1,1962,87358,143358,2,Pomona North Station,A,1814,55,80,2.5,13.7,yes
+8371017030,224 CARY LN,Residential,Single,7456,1,1952,450463,112614,2,Pomona North Station,A,2096,55,80,2.5,13.7,yes
+8365013015,382 E ARROW HWY,Residential,Single,7471,1,1955,15588,41818,2,Pomona North Station,A,2429,55,80,2.5,13.7,yes
+8365015021,192 E ARROW HWY,Residential,Single,7445,1,1955,356005,88996,2,Pomona North Station,A,1906,55,80,2.5,13.7,yes
+8365015022,205 ALBERT AVE,Residential,Single,7443,1,1955,536803,107191,2,Pomona North Station,A,1965,55,80,2.5,13.7,yes
+8370019006,2956 GAYRIDGE ST,Residential,Single,7453,1,1956,334937,80378,2,Pomona North Station,A,2350,55,80,2.5,13.7,yes
+8370020005,2944 GRAYBURN ST,Residential,Single,7487,1,1956,112952,69758,2,Pomona North Station,A,2252,55,80,2.5,13.7,yes
+8370020014,2943 GRAMERCY ST,Residential,Single,7486,1,1956,184649,110785,2,Pomona North Station,A,2248,55,80,2.5,13.7,yes
+8370021013,2917 GLENCREST ST,Residential,Single,7463,1,1956,528523,167504,2,Pomona North Station,A,2054,55,80,2.5,13.7,yes
+8370021018,2957 GLENCREST ST,Residential,Single,7436,1,1956,12941,100213,2,Pomona North Station,A,2394,55,80,2.5,13.7,yes
+8370022007,2970 GLENCREST ST,Residential,Single,7470,1,1958,12468,50226,2,Pomona North Station,A,2535,55,80,2.5,13.7,yes
+8370022014,2960 GLADSTONE ST,Residential,Single,7437,1,1961,401926,107173,2,Pomona North Station,A,2562,55,80,2.5,13.7,yes
+8370023004,2932 GLENCREST ST,Residential,Single,7485,1,1956,244315,75967,2,Pomona North Station,A,2198,55,80,2.5,13.7,yes
+8370023020,2938 GLADSTONE ST,Residential,Single,7456,1,1961,214642,152024,2,Pomona North Station,A,2344,55,80,2.5,13.7,yes
+8370023021,2946 GLADSTONE ST,Residential,Single,7437,1,1961,551296,154405,2,Pomona North Station,A,2416,55,80,2.5,13.7,yes
+8371009026,326 CANFIELD AVE,Residential,Single,5986,1,1956,80363,189198,2,Pomona North Station,A,1226,65,100,3.0,13.7,yes
+8371019027,275 CANFIELD AVE,Residential,Single,5972,1,1956,355136,139921,2,Pomona North Station,A,989,65,100,3.0,13.7,yes
+8366003016,337 MULBERRY DR,Residential,Single,7473,1,1952,328790,141937,2,Pomona North Station,A,2639,55,80,2.5,13.7,yes
+8371013038,284 GOLDEN CARRIAGE LN,Residential,Single,7426,1,1963,166044,271699,2,Pomona North Station,A,1815,55,80,2.5,13.6,yes
+8366013028,,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",5906,0,1932,97962,36147,2,Pomona North Station,A,1100,65,100,3.0,13.6,yes
+8370016006,2935 GAYRIDGE ST,Residential,Single,7428,1,1956,154176,104494,2,Pomona North Station,A,2275,55,80,2.5,13.6,yes
+8370019004,2974 GAYRIDGE ST,Residential,Single,7424,1,1960,127058,106948,2,Pomona North Station,A,2494,55,80,2.5,13.6,yes
+8370019005,2964 GAYRIDGE ST,Residential,Single,7410,1,1956,104626,95449,2,Pomona North Station,A,2423,55,80,2.5,13.6,yes
+8370019020,2957 GRAYBURN ST,Residential,Single,7403,1,1956,263318,46074,2,Pomona North Station,A,2383,55,80,2.5,13.6,yes
+8370021002,2963 GLENCREST ST,Residential,Single,7399,1,1958,314766,194257,2,Pomona North Station,A,2462,55,80,2.5,13.6,yes
+8370021010,2918 GRAMERCY ST,Residential,Single,7432,1,1956,541324,234778,2,Pomona North Station,A,2049,55,80,2.5,13.6,yes
+8370023001,2956 GLENCREST ST,Residential,Single,7409,1,1956,12468,46978,2,Pomona North Station,A,2403,55,80,2.5,13.6,yes
+8371019014,356 CAMERON AVE,Residential,Single,5930,1,1956,107065,110855,2,Pomona North Station,A,1064,65,100,3.0,13.6,yes
+8371019017,318 CAMERON AVE,Residential,Single,5922,1,1956,18585,69251,2,Pomona North Station,A,978,65,100,3.0,13.6,yes
+8371019020,288 CAMERON AVE,Residential,Single,5923,1,1956,106605,87533,2,Pomona North Station,A,915,65,100,3.0,13.6,yes
+8371019028,283 CANFIELD AVE,Residential,Single,5916,1,1956,508742,167776,2,Pomona North Station,A,999,65,100,3.0,13.6,yes
+8371019030,299 CANFIELD AVE,Residential,Single,5908,1,1956,81025,92181,2,Pomona North Station,A,1028,65,100,3.0,13.6,yes
+8371010038,2290 GLENCOE WAY,Residential,Single,7375,1,1963,359975,208933,2,Pomona North Station,A,1604,55,80,2.5,13.5,yes
+8371013036,318 GOLDEN CARRIAGE LN,Residential,Single,7326,1,1963,59430,162038,2,Pomona North Station,A,1829,55,80,2.5,13.5,yes
+8371013037,306 GOLDEN CARRIAGE LN,Residential,Single,7334,1,1963,77271,142181,2,Pomona North Station,A,1820,55,80,2.5,13.5,yes
+8371015014,211 CARY LN,Residential,Single,7358,1,1953,177263,169878,2,Pomona North Station,A,1918,55,80,2.5,13.5,yes
+8371017036,149 SHARON DR,Residential,Single,7339,1,1953,13468,39734,2,Pomona North Station,A,2209,55,80,2.5,13.5,yes
+8365013041,2236 HEATHER WAY,Residential,Single,7370,1,1957,362541,105972,2,Pomona North Station,A,2448,55,80,2.5,13.5,yes
+8370019012,253 W HARRISON AVE,Residential,Single,7375,1,1956,126029,119187,2,Pomona North Station,A,2011,55,80,2.5,13.5,yes
+8370020009,2912 GRAYBURN ST,Residential,Single,7369,1,1956,153734,192169,2,Pomona North Station,A,1990,55,80,2.5,13.5,yes
+8371019033,335 CANFIELD AVE,Residential,Single,5893,1,1956,188717,90620,2,Pomona North Station,A,1094,65,100,3.0,13.5,yes
+8378017039,2287 MUNSTER ST,Residential,Single,7333,1,1959,87270,172683,2,La Verne / Fairplex Station,A,2357,55,80,2.5,13.5,yes
+8371013041,2291 MARIPOSA ST,Residential,Single,7276,1,1962,13218,43975,2,Pomona North Station,A,1475,55,80,2.5,13.4,yes
+8371013043,2247 MARIPOSA ST,Residential,Single,7287,1,1962,126707,164791,2,Pomona North Station,A,1613,55,80,2.5,13.4,yes
+8371015017,177 CARY LN,Residential,Single,7311,1,1953,148904,61742,2,Pomona North Station,A,1915,55,80,2.5,13.4,yes
+8371015018,165 CARY LN,Residential,Single,7298,1,1953,518000,222000,2,Pomona North Station,A,1913,55,80,2.5,13.4,yes
+8371015026,236 GOLDEN CARRIAGE LN,Residential,Single,7296,1,1962,76806,144214,2,Pomona North Station,A,1815,55,80,2.5,13.4,yes
+8371017012,246 CARY LN,Residential,Single,7293,1,1949,80276,141558,2,Pomona North Station,A,2109,55,80,2.5,13.4,yes
+8371017029,220 CARY LN,Residential,Single,7322,1,1953,499404,179767,2,Pomona North Station,A,2090,55,80,2.5,13.4,yes
+8371017038,135 SHARON DR,Residential,Single,7322,1,1953,56374,82354,2,Pomona North Station,A,2203,55,80,2.5,13.4,yes
+8365013019,318 E ARROW HWY,Residential,Single,7311,1,1955,445707,254689,2,Pomona North Station,A,2200,55,80,2.5,13.4,yes
+8365013042,2230 HEATHER WAY,Residential,Single,7272,1,1955,231878,145014,2,Pomona North Station,A,2487,55,80,2.5,13.4,yes
+8370019015,211 W HARRISON AVE,Residential,Single,7306,1,1956,11462,61734,2,Pomona North Station,A,2006,55,80,2.5,13.4,yes
+8370021008,2934 GRAMERCY ST,Residential,Single,7281,1,1956,293291,165538,2,Pomona North Station,A,2184,55,80,2.5,13.4,yes
+8370021009,2926 GRAMERCY ST,Residential,Single,7270,1,1956,365887,136090,2,Pomona North Station,A,2117,55,80,2.5,13.4,yes
+8370021015,2933 GLENCREST ST,Residential,Single,7313,1,1956,174581,77492,2,Pomona North Station,A,2189,55,80,2.5,13.4,yes
+8370021017,2949 GLENCREST ST,Residential,Single,7287,1,1956,122946,107574,2,Pomona North Station,A,2327,55,80,2.5,13.4,yes
+8370023006,2916 GLENCREST ST,Residential,Single,7270,1,1956,220807,61790,2,Pomona North Station,A,2067,55,80,2.5,13.4,yes
+8371009033,254 CANFIELD AVE,Residential,Single,5819,1,1956,100635,77252,2,Pomona North Station,A,1139,65,100,3.0,13.4,yes
+8366004029,2866 MELBOURNE AVE,Residential,Single,7271,1,1952,113877,93590,2,Pomona North Station,A,2471,55,80,2.5,13.4,yes
+8366004030,2858 MELBOURNE AVE,Residential,Single,7315,1,1952,359708,148166,2,Pomona North Station,A,2432,55,80,2.5,13.4,yes
+8366004031,2852 MELBOURNE AVE,Residential,Single,7315,1,1952,12215,34980,2,Pomona North Station,A,2394,55,80,2.5,13.4,yes
+8366004032,2844 MELBOURNE AVE,Residential,Single,7314,1,1952,123884,170773,2,Pomona North Station,A,2357,55,80,2.5,13.4,yes
+8366004033,2838 MELBOURNE AVE,Residential,Single,7311,1,1952,435363,136959,2,Pomona North Station,A,2322,55,80,2.5,13.4,yes
+8371010022,2275 GLENCOE WAY,Residential,Single,7234,1,1963,13468,58980,2,Pomona North Station,A,1739,55,80,2.5,13.3,yes
+8371010035,387 GOLDEN CARRIAGE LN,Residential,Single,7229,1,1963,123836,158394,2,Pomona North Station,A,1795,55,80,2.5,13.3,yes
+8371015025,248 GOLDEN CARRIAGE LN,Residential,Single,7241,1,1962,541216,163446,2,Pomona North Station,A,1812,55,80,2.5,13.3,yes
+8371015028,216 GOLDEN CARRIAGE LN,Residential,Single,7231,1,1962,144277,100991,2,Pomona North Station,A,1818,55,80,2.5,13.3,yes
+8371017010,230 CARY LN,Residential,Single,7235,1,1949,104193,121715,2,Pomona North Station,A,2104,55,80,2.5,13.3,yes
+8371017039,127 SHARON DR,Residential,Single,7239,1,1954,391063,221698,2,Pomona North Station,A,2200,55,80,2.5,13.3,yes
+8371018011,166 SHARON DR,Residential,Single,7228,1,1953,129093,151378,2,Pomona North Station,A,2382,55,80,2.5,13.3,yes
+8365013039,2248 HEATHER WAY,Residential,Single,7234,1,1955,119269,185637,2,Pomona North Station,A,2374,55,80,2.5,13.3,yes
+8365013043,2222 HEATHER WAY,Residential,Single,7237,1,1955,98352,86056,2,Pomona North Station,A,2527,55,80,2.5,13.3,yes
+8370019003,2982 GAYRIDGE ST,Residential,Single,7216,1,1958,65382,98088,2,Pomona North Station,A,2566,55,80,2.5,13.3,yes
+8370019014,225 W HARRISON AVE,Residential,Single,7241,1,1956,209812,103100,2,Pomona North Station,A,2006,55,80,2.5,13.3,yes
+8370021006,2950 GRAMERCY ST,Residential,Single,7236,1,1956,69480,97758,2,Pomona North Station,A,2322,55,80,2.5,13.3,yes
+8370021014,2925 GLENCREST ST,Residential,Single,7256,1,1956,248071,139534,2,Pomona North Station,A,2123,55,80,2.5,13.3,yes
+8370022008,2962 GLENCREST ST,Residential,Single,7233,1,1958,42101,116399,2,Pomona North Station,A,2470,55,80,2.5,13.3,yes
+8371009027,320 CANFIELD AVE,Residential,Single,5774,1,1956,265166,190469,2,Pomona North Station,A,1204,65,100,3.0,13.3,yes
+8371019031,313 CANFIELD AVE,Residential,Single,5810,1,1956,352105,90193,2,Pomona North Station,A,1048,65,100,3.0,13.3,yes
+8371019034,347 CANFIELD AVE,Residential,Single,5796,1,1956,12468,44727,2,Pomona North Station,A,1121,65,100,3.0,13.3,yes
+8366002012,2865 MELBOURNE AVE,Residential,Single,7251,1,1952,267946,93775,2,Pomona North Station,A,2337,55,80,2.5,13.3,yes
+8371009003,381 W ARROW HWY,Residential,Single,7206,1,1956,197488,26325,2,Pomona North Station,A,1469,55,80,2.5,13.2,yes
+8371010025,2233 GLENCOE WAY,Residential,Single,7209,1,1963,250695,135034,2,Pomona North Station,A,1934,55,80,2.5,13.2,yes
+8371015035,247 GOLDEN CARRIAGE LN,Residential,Single,7184,1,1962,85314,107946,2,Pomona North Station,A,1683,55,80,2.5,13.2,yes
+8371015036,2248 MARIPOSA ST,Residential,Single,7198,1,1962,377200,252800,2,Pomona North Station,A,1613,55,80,2.5,13.2,yes
+8371015038,2292 MARIPOSA ST,Residential,Single,7188,1,1962,152871,121774,2,Pomona North Station,A,1477,55,80,2.5,13.2,yes
+8371017024,170 CARY LN,Residential,Single,7173,1,1953,46854,114471,2,Pomona North Station,A,2085,55,80,2.5,13.2,yes
+8365013016,372 E ARROW HWY,Residential,Single,7211,1,1955,319390,86808,2,Pomona North Station,A,2368,55,80,2.5,13.2,yes
+8370020007,2928 GRAYBURN ST,Residential,Single,7209,1,1956,388524,108309,2,Pomona North Station,A,2123,55,80,2.5,13.2,yes
+8370020012,2927 GRAMERCY ST,Residential,Single,7208,1,1956,326999,129371,2,Pomona North Station,A,2119,55,80,2.5,13.2,yes
+8371019023,260 CAMERON AVE,Residential,Single,5764,1,1956,262693,19693,2,Pomona North Station,A,883,65,100,3.0,13.2,yes
+8371019029,291 CANFIELD AVE,Residential,Single,5738,1,1956,111348,94212,2,Pomona North Station,A,1012,65,100,3.0,13.2,yes
+8371019032,321 CANFIELD AVE,Residential,Single,5730,1,1956,363793,171683,2,Pomona North Station,A,1070,65,100,3.0,13.2,yes
+8378017041,2263 MUNSTER ST,Residential,Single,7190,1,1959,131186,150661,2,La Verne / Fairplex Station,A,2417,55,80,2.5,13.2,yes
+8366002006,2827 MELBOURNE AVE,Residential,Single,7184,1,1952,255085,129203,2,Pomona North Station,A,2123,55,80,2.5,13.2,yes
+8366003011,314 E HARRISON AVE,Residential,Single,7178,1,1953,451478,133947,2,Pomona North Station,A,2553,55,80,2.5,13.2,yes
+8366005012,304 BARRY DR,Residential,Single,7184,1,1952,100954,84688,2,Pomona North Station,A,2258,55,80,2.5,13.2,yes
+8371010034,367 GOLDEN CARRIAGE LN,Residential,Single,7136,1,1963,107920,118202,2,Pomona North Station,A,1761,55,80,2.5,13.1,yes
+8371013045,285 GOLDEN CARRIAGE LN,Residential,Single,7141,1,1963,246320,191301,2,Pomona North Station,A,1682,55,80,2.5,13.1,yes
+8371013052,317 GOLDEN CARRIAGE LN,Residential,Single,7133,1,1963,17751,124480,2,Pomona North Station,A,1701,55,80,2.5,13.1,yes
+8371013053,339 GOLDEN CARRIAGE LN,Residential,Single,7150,1,1963,194314,80100,2,Pomona North Station,A,1720,55,80,2.5,13.1,yes
+8371015034,227 GOLDEN CARRIAGE LN,Residential,Single,7150,1,1962,93731,127285,2,Pomona North Station,A,1689,55,80,2.5,13.1,yes
+8371017037,141 SHARON DR,Residential,Single,7157,1,1953,436205,109044,2,Pomona North Station,A,2208,55,80,2.5,13.1,yes
+8371018005,112 SHARON DR,Residential,Single,7148,1,1953,230402,72405,2,Pomona North Station,A,2376,55,80,2.5,13.1,yes
+8365013022,345 ALBERT AVE,Residential,Single,7120,1,1955,50567,106146,2,Pomona North Station,A,2381,55,80,2.5,13.1,yes
+8371009030,286 CANFIELD AVE,Residential,Single,5719,1,1956,246275,170514,2,Pomona North Station,A,1158,65,100,3.0,13.1,yes
+8371009032,270 CANFIELD AVE,Residential,Single,5697,1,1956,12468,47229,2,Pomona North Station,A,1142,65,100,3.0,13.1,yes
+8371019035,359 CANFIELD AVE,Residential,Single,5724,1,1956,403780,100934,2,Pomona North Station,A,1150,65,100,3.0,13.1,yes
+8359002003,2145 ARMOUR ST,Residential,Single,7104,1,1961,293342,277242,2,Pomona North Station,A,2462,55,80,2.5,13.0,yes
+8371010021,2289 GLENCOE WAY,Residential,Single,7074,1,1963,356933,160773,2,Pomona North Station,A,1681,55,80,2.5,13.0,yes
+8371010036,2262 GLENCOE WAY,Residential,Single,7094,1,1963,13468,49480,2,Pomona North Station,A,1732,55,80,2.5,13.0,yes
+8371013032,229 CARY LN,Residential,Single,7068,1,1952,74947,149529,2,Pomona North Station,A,1915,55,80,2.5,13.0,yes
+8371013042,2269 MARIPOSA ST,Residential,Single,7073,1,1962,163378,209055,2,Pomona North Station,A,1545,55,80,2.5,13.0,yes
+8371013051,2245 FLEETWOOD PL,Residential,Single,7063,1,1963,409966,68317,2,Pomona North Station,A,1634,55,80,2.5,13.0,yes
+8371013054,2250 ORANGEWOOD PL,Residential,Single,7068,1,1963,173138,176181,2,Pomona North Station,A,1643,55,80,2.5,13.0,yes
+8371015033,2251 HUMMINGBIRD PL,Residential,Single,7073,1,1962,160719,191106,2,Pomona North Station,A,1609,55,80,2.5,13.0,yes
+8365013044,2214 HEATHER WAY,Residential,Single,7063,1,1955,55038,89237,2,Pomona North Station,A,2568,55,80,2.5,13.0,yes
+8370024021,106 FERNPINE LN,Residential,Single,5684,1,2005,465139,295361,2,Pomona North Station,A,1086,65,100,3.0,13.0,yes
+8370024092,143 FERNPINE LN,Residential,Single,5669,1,2005,471992,402608,2,Pomona North Station,A,1177,65,100,3.0,13.0,yes
+8371009029,298 CANFIELD AVE,Residential,Single,5658,1,1956,12468,44230,2,Pomona North Station,A,1171,65,100,3.0,13.0,yes
+8371009031,278 CANFIELD AVE,Residential,Single,5643,1,1956,210065,57396,2,Pomona North Station,A,1148,65,100,3.0,13.0,yes
+8366004028,2867 KIMBALL AVE,Residential,Single,7087,1,1952,43784,105521,2,Pomona North Station,A,2563,55,80,2.5,13.0,yes
+8371010033,2251 ORANGEWOOD PL,Residential,Single,7015,1,1963,334937,69658,2,Pomona North Station,A,1698,55,80,2.5,12.9,yes
+8371013031,237 CARY LN,Residential,Single,7000,1,1950,279726,104999,2,Pomona North Station,A,1917,55,80,2.5,12.9,yes
+8371013044,263 GOLDEN CARRIAGE LN,Residential,Single,7043,1,1962,358748,210161,2,Pomona North Station,A,1683,55,80,2.5,12.9,yes
+8370018017,2986 GAYRIDGE ST,Residential,Single,7015,1,1960,491203,204364,2,Pomona North Station,A,2637,55,80,2.5,12.9,yes
+8371009024,368 CANFIELD AVE,Residential,Single,5617,1,1956,301517,160389,2,Pomona North Station,A,1306,65,100,3.0,12.9,yes
+8371019026,263 CANFIELD AVE,Residential,Single,5606,1,1956,184322,21716,2,Pomona North Station,A,983,65,100,3.0,12.9,yes
+8366003012,302 E HARRISON AVE,Residential,Single,7018,1,1953,414079,177908,2,Pomona North Station,A,2513,55,80,2.5,12.9,yes
+8366004022,2828 KIMBALL AVE,Residential,Single,7034,1,1952,141195,220008,2,Pomona North Station,A,2546,55,80,2.5,12.9,yes
+8366004024,2835 KIMBALL AVE,Residential,Single,7030,1,1952,145310,161774,2,Pomona North Station,A,2425,55,80,2.5,12.9,yes
+8366004025,2843 KIMBALL AVE,Residential,Single,7029,1,1952,457776,114444,2,Pomona North Station,A,2457,55,80,2.5,12.9,yes
+8366004026,2851 KIMBALL AVE,Residential,Single,7029,1,1952,78839,130422,2,Pomona North Station,A,2491,55,80,2.5,12.9,yes
+8366004027,2859 KIMBALL AVE,Residential,Single,7028,1,1952,62686,87119,2,Pomona North Station,A,2526,55,80,2.5,12.9,yes
+8371010037,2276 GLENCOE WAY,Residential,Single,6980,1,1963,183963,93808,2,Pomona North Station,A,1670,55,80,2.5,12.8,yes
+8371013030,245 CARY LN,Residential,Single,6984,1,1953,79139,131745,2,Pomona North Station,A,1920,55,80,2.5,12.8,yes
+8371017022,146 CARY LN,Residential,Single,6980,1,1953,155692,159241,2,Pomona North Station,A,2085,55,80,2.5,12.8,yes
+8365014016,2211 HEATHER WAY,Residential,Single,6948,1,1955,263709,116639,2,Pomona North Station,A,2445,55,80,2.5,12.8,yes
+8371014903,138 W SANTA FE ST,Residential,Single,5577,0,,0,0,2,Pomona North Station,A,667,65,100,3.0,12.8,yes
+8365014035,2204 LAS VEGAS AVE,Residential,Single,6901,1,1955,112763,97374,2,Pomona North Station,A,2413,55,80,2.5,12.7,yes
+8371010024,2247 GLENCOE WAY,Residential,Single,6934,1,1963,362317,217746,2,Pomona North Station,A,1869,55,80,2.5,12.7,yes
+8371013046,2246 FLEETWOOD PL,Residential,Single,6928,1,1963,375481,339620,2,Pomona North Station,A,1604,55,80,2.5,12.7,yes
+8371017026,190 CARY LN,Residential,Single,6900,1,1953,141212,84215,2,Pomona North Station,A,2092,55,80,2.5,12.7,yes
+8371017028,212 CARY LN,Residential,Single,6914,1,1953,280128,160590,2,Pomona North Station,A,2090,55,80,2.5,12.7,yes
+8365013018,336 E ARROW HWY,Residential,Single,6928,1,1956,68481,102737,2,Pomona North Station,A,2249,55,80,2.5,12.7,yes
+8365013024,373 ALBERT AVE,Residential,Single,6905,1,1957,41413,124289,2,Pomona North Station,A,2501,55,80,2.5,12.7,yes
+8365015019,262 E ARROW HWY,Residential,Single,6900,1,1958,12722,39525,2,Pomona North Station,A,2015,55,80,2.5,12.7,yes
+8365015020,220 E ARROW HWY,Residential,Single,6937,1,1955,167173,127985,2,Pomona North Station,A,1948,55,80,2.5,12.7,yes
+8370024040,2870 CHERRY WAY,Residential,Single,6922,1,2004,463496,353738,2,Pomona North Station,A,1879,55,80,2.5,12.7,yes
+8378017042,2251 MUNSTER ST,Residential,Single,6940,1,1959,401926,66982,2,La Verne / Fairplex Station,A,2450,55,80,2.5,12.7,yes
+8371010014,461 W LA VERNE AVE,Residential,Single,6871,1,1953,64269,112036,2,Pomona North Station,A,1928,55,80,2.5,12.6,yes
+8371010023,2261 GLENCOE WAY,Residential,Single,6885,1,1963,180774,222560,2,Pomona North Station,A,1805,55,80,2.5,12.6,yes
+8371015037,2270 MARIPOSA ST,Residential,Single,6882,1,1963,17128,68126,2,Pomona North Station,A,1546,55,80,2.5,12.6,yes
+8371017011,238 CARY LN,Residential,Single,6882,1,1950,137043,94361,2,Pomona North Station,A,2106,55,80,2.5,12.6,yes
+8365013033,280 ALBERT AVE,Residential,Single,6880,1,1955,144655,155894,2,Pomona North Station,A,2269,55,80,2.5,12.6,yes
+8378017040,2275 MUNSTER ST,Residential,Single,6873,1,1959,56016,103444,2,La Verne / Fairplex Station,A,2386,55,80,2.5,12.6,yes
+8366004019,2850 KIMBALL AVE,Residential,Single,6864,1,1952,439339,131058,2,Pomona North Station,A,2632,55,80,2.5,12.6,yes
+8366004020,2842 KIMBALL AVE,Residential,Single,6864,1,1952,12215,33977,2,Pomona North Station,A,2601,55,80,2.5,12.6,yes
+8366004021,2836 KIMBALL AVE,Residential,Single,6863,1,1952,140273,103807,2,Pomona North Station,A,2571,55,80,2.5,12.6,yes
+8367017012,172 BROWNING AVE,Residential,Single,6881,1,1955,432972,108242,2,Pomona North Station,A,2378,55,80,2.5,12.6,yes
+8365015038,2271 LAS VEGAS AVE,Residential,Single,6781,1,1955,324844,81354,2,Pomona North Station,A,1872,55,80,2.5,12.5,yes
+8371017025,184 CARY LN,Residential,Single,6786,1,1953,153381,109930,2,Pomona North Station,A,2088,55,80,2.5,12.5,yes
+8371018006,122 SHARON DR,Residential,Single,6797,1,1953,266243,180512,2,Pomona North Station,A,2376,55,80,2.5,12.5,yes
+8365013029,338 ALBERT AVE,Residential,Single,6817,1,1955,12468,39735,2,Pomona North Station,A,2459,55,80,2.5,12.5,yes
+8365013031,302 ALBERT AVE,Residential,Single,6798,1,1955,112993,175259,2,Pomona North Station,A,2361,55,80,2.5,12.5,yes
+8365014020,2241 HEATHER WAY,Residential,Single,6789,1,1955,75880,126139,2,Pomona North Station,A,2283,55,80,2.5,12.5,yes
+8365014022,2253 HEATHER WAY,Residential,Single,6811,2,1955,276151,300126,2,Pomona North Station,A,2207,55,80,2.5,12.5,yes
+8366002007,2833 MELBOURNE AVE,Residential,Single,6796,1,1952,345139,145684,2,Pomona North Station,A,2155,55,80,2.5,12.5,yes
+8371017023,158 CARY LN,Residential,Single,6772,1,1953,457970,182393,2,Pomona North Station,A,2085,55,80,2.5,12.4,yes
+8365013020,313 ALBERT AVE,Residential,Single,6758,1,1955,485866,121726,2,Pomona North Station,A,2270,55,80,2.5,12.4,yes
+8365014023,2259 HEATHER WAY,Residential,Single,6754,1,1955,242567,71264,2,Pomona North Station,A,2170,55,80,2.5,12.4,yes
+8371009028,304 CANFIELD AVE,Residential,Single,5419,1,1956,45726,102046,2,Pomona North Station,A,1186,65,100,3.0,12.4,yes
+8378017043,2239 MUNSTER ST,Residential,Single,6734,1,1959,118942,80146,2,La Verne / Fairplex Station,A,2483,55,80,2.5,12.4,yes
+8366002008,2839 MELBOURNE AVE,Residential,Single,6753,1,1952,37699,87915,2,Pomona North Station,A,2190,55,80,2.5,12.4,yes
+8366002009,2845 MELBOURNE AVE,Residential,Single,6754,1,1952,12215,34729,2,Pomona North Station,A,2225,55,80,2.5,12.4,yes
+8366002010,2851 MELBOURNE AVE,Residential,Single,6756,1,1952,469220,116316,2,Pomona North Station,A,2261,55,80,2.5,12.4,yes
+8366002011,2857 MELBOURNE AVE,Residential,Single,6757,1,1952,66886,83029,2,Pomona North Station,A,2299,55,80,2.5,12.4,yes
+8365013023,359 ALBERT AVE,Residential,Single,6674,1,1955,475747,142535,2,Pomona North Station,A,2442,55,80,2.5,12.3,yes
+8365013026,378 ALBERT AVE,Residential,Single,6675,1,1955,303877,150692,2,Pomona North Station,A,2615,55,80,2.5,12.3,yes
+8365014019,2235 HEATHER WAY,Residential,Single,6695,1,1955,276264,69064,2,Pomona North Station,A,2324,55,80,2.5,12.3,yes
+8365014015,2205 HEATHER WAY,Residential,Single,6655,1,1955,126863,99515,2,Pomona North Station,A,2490,55,80,2.5,12.2,yes
+8371010019,416 W ARROW HWY,Residential,Single,6663,1,1947,437213,109302,2,Pomona North Station,A,1790,55,80,2.5,12.2,yes
+8371015020,139 CARY LN,Residential,Single,6666,1,1962,274453,196452,2,Pomona North Station,A,1913,55,80,2.5,12.2,yes
+8371015023,2221 N GAREY AVE,Residential,Single,6625,1,1995,225074,294160,2,Pomona North Station,A,1915,55,80,2.5,12.2,yes
+8365013021,331 ALBERT AVE,Residential,Single,6636,1,1956,226313,167546,2,Pomona North Station,A,2325,55,80,2.5,12.2,yes
+8365013027,366 ALBERT AVE,Residential,Single,6652,1,1955,12468,122928,2,Pomona North Station,A,2561,55,80,2.5,12.2,yes
+8365014021,2247 HEATHER WAY,Residential,Single,6638,1,1955,72395,102216,2,Pomona North Station,A,2245,55,80,2.5,12.2,yes
+8366015002,2679 KIMBALL AVE,Residential,Single,6668,1,1948,506360,219949,2,Pomona North Station,A,2204,55,80,2.5,12.2,yes
+8365013030,324 ALBERT AVE,Residential,Single,6602,1,1955,423700,131300,2,Pomona North Station,A,2410,55,80,2.5,12.1,yes
+8365014017,2221 HEATHER WAY,Residential,Single,6569,1,1955,366105,113023,2,Pomona North Station,A,2404,55,80,2.5,12.1,yes
+8365014018,2229 HEATHER WAY,Residential,Single,6516,1,1955,290292,182904,2,Pomona North Station,A,2364,55,80,2.5,12.0,yes
+8366001034,,Residential,Single,6549,0,,20578,0,2,Pomona North Station,A,2056,55,80,2.5,12.0,yes
+8367017008,220 BROWNING AVE,Residential,Single,6523,1,1955,202378,79842,2,Pomona North Station,A,2507,55,80,2.5,12.0,yes
+8365014031,2234 LAS VEGAS AVE,Residential,Single,6483,1,1955,583500,126500,2,Pomona North Station,A,2238,55,80,2.5,11.9,yes
+8365014032,2228 LAS VEGAS AVE,Residential,Single,6493,1,1955,119258,207790,2,Pomona North Station,A,2280,55,80,2.5,11.9,yes
+8365014033,2220 LAS VEGAS AVE,Residential,Single,6493,1,1955,159684,179924,2,Pomona North Station,A,2324,55,80,2.5,11.9,yes
+8365014034,2212 LAS VEGAS AVE,Residential,Single,6495,1,1955,498873,148462,2,Pomona North Station,A,2368,55,80,2.5,11.9,yes
+8365015028,2203 LAS VEGAS AVE,Residential,Single,6490,1,1955,211535,52872,2,Pomona North Station,A,2306,55,80,2.5,11.9,yes
+8365013032,298 ALBERT AVE,Residential,Single,6490,1,1955,104793,138619,2,Pomona North Station,A,2316,55,80,2.5,11.9,yes
+8365014027,2258 LAS VEGAS AVE,Residential,Single,6486,1,1955,163967,81238,2,Pomona North Station,A,2079,55,80,2.5,11.9,yes
+8365014028,2252 LAS VEGAS AVE,Residential,Single,6477,1,1955,100508,91589,2,Pomona North Station,A,2117,55,80,2.5,11.9,yes
+8365014029,2246 LAS VEGAS AVE,Residential,Single,6506,1,1955,177722,176468,2,Pomona North Station,A,2156,55,80,2.5,11.9,yes
+8365014030,2240 LAS VEGAS AVE,Residential,Single,6506,1,1955,147588,109140,2,Pomona North Station,A,2197,55,80,2.5,11.9,yes
+8366014014,135 E ARROW HWY,Residential,Single,6500,1,1939,424587,80006,2,Pomona North Station,A,1596,55,80,2.5,11.9,yes
+8366014015,143 E ARROW HWY,Residential,Single,6500,1,1940,305926,96789,2,Pomona North Station,A,1627,55,80,2.5,11.9,yes
+8366014016,161 E ARROW HWY,Residential,Single,6500,1,1939,147716,66468,2,Pomona North Station,A,1660,55,80,2.5,11.9,yes
+8366011003,207 E MAGNOLIA ST,Residential,Single,5200,1,1947,13903,49244,2,Pomona North Station,A,1313,65,100,3.0,11.9,yes
+8366011005,245 E MAGNOLIA ST,Residential,Single,6500,2,1939,376549,196363,2,Pomona North Station,A,1400,55,80,2.5,11.9,yes
+8366011006,269 E MAGNOLIA ST,Residential,Single,6500,1,1953,220807,94449,2,Pomona North Station,A,1449,55,80,2.5,11.9,yes
+8366011007,275 E MAGNOLIA ST,Residential,Single,6500,1,1946,284107,88781,2,Pomona North Station,A,1498,55,80,2.5,11.9,yes
+8366012010,274 E MAGNOLIA ST,Residential,Single,6500,2,1924,334654,141536,2,Pomona North Station,A,1544,55,80,2.5,11.9,yes
+8366012011,268 E MAGNOLIA ST,Residential,Single,6500,1,1945,537574,123079,2,Pomona North Station,A,1497,55,80,2.5,11.9,yes
+8366012012,242 E MAGNOLIA ST,Residential,Single,6500,1,1947,100475,63959,2,Pomona North Station,A,1449,55,80,2.5,11.9,yes
+8366012018,265 E GREVILLA ST,Residential,Single,6500,1,1947,77048,88404,2,Pomona North Station,A,1547,55,80,2.5,11.9,yes
+8366012019,267 E GREVILLA ST,Residential,Single,6500,1,1947,526602,208367,2,Pomona North Station,A,1593,55,80,2.5,11.9,yes
+8366013002,280 E GREVILLA ST,Residential,Single,6500,1,1947,63948,87349,2,Pomona North Station,A,1670,55,80,2.5,11.9,yes
+8366013003,266 E GREVILLA ST,Residential,Single,6500,1,1910,261032,116007,2,Pomona North Station,A,1627,55,80,2.5,11.9,yes
+8366013004,244 E GREVILLA ST,Residential,Single,6500,1,1941,80100,79779,2,Pomona North Station,A,1583,55,80,2.5,11.9,yes
+8366013009,243 ACACIA ST,Residential,Single,6500,1,1911,41589,119485,2,Pomona North Station,A,1658,55,80,2.5,11.9,yes
+8366013010,267 ACACIA ST,Residential,Single,6500,1,1978,329603,160158,2,Pomona North Station,A,1699,55,80,2.5,11.9,yes
+8366013011,279 ACACIA ST,Residential,Single,6500,1,1940,76237,88851,2,Pomona North Station,A,1741,55,80,2.5,11.9,yes
+8366014002,280 ACACIA ST,Residential,Single,6500,1,1939,546834,129425,2,Pomona North Station,A,1844,55,80,2.5,11.9,yes
+8366014003,270 ACACIA ST,Residential,Single,6500,1,1910,499828,136895,2,Pomona North Station,A,1804,55,80,2.5,11.9,yes
+8366014004,244 ACACIA ST,Residential,Single,6500,1,1950,110742,70681,2,Pomona North Station,A,1765,55,80,2.5,11.9,yes
+8365015029,2211 LAS VEGAS AVE,Residential,Single,6442,1,1955,461007,155977,2,Pomona North Station,A,2260,55,80,2.5,11.8,yes
+8365015030,2219 LAS VEGAS AVE,Residential,Single,6442,1,1955,12969,37982,2,Pomona North Station,A,2216,55,80,2.5,11.8,yes
+8365015031,2227 LAS VEGAS AVE,Residential,Single,6446,2,1955,221874,202376,2,Pomona North Station,A,2172,55,80,2.5,11.8,yes
+8365015032,2233 LAS VEGAS AVE,Residential,Single,6412,1,1955,507257,151752,2,Pomona North Station,A,2128,55,80,2.5,11.8,yes
+8365015033,2239 LAS VEGAS AVE,Residential,Single,6407,1,1955,270848,143471,2,Pomona North Station,A,2086,55,80,2.5,11.8,yes
+8365015034,2245 LAS VEGAS AVE,Residential,Single,6404,1,1955,42237,111976,2,Pomona North Station,A,2045,55,80,2.5,11.8,yes
+8365017036,2189 HEATHER WAY,Residential,Single,6398,1,1954,324874,180325,2,Pomona North Station,A,2620,55,80,2.5,11.8,yes
+8365014024,2267 HEATHER WAY,Residential,Single,6403,1,1955,225210,151828,2,Pomona North Station,A,2136,55,80,2.5,11.8,yes
+8370024091,2814 TRISTANIA WAY,Residential,Single,5135,1,2005,440175,365390,2,Pomona North Station,A,1189,65,100,3.0,11.8,yes
+8366005014,348 BARRY DR,Residential,Single,6403,1,1952,377707,209046,2,Pomona North Station,A,2378,55,80,2.5,11.8,yes
+8366005015,370 BARRY DR,Residential,Single,6404,1,1952,247379,193931,2,Pomona North Station,A,2433,55,80,2.5,11.8,yes
+8366005016,384 BARRY DR,Residential,Single,6400,1,1952,349711,173123,2,Pomona North Station,A,2487,55,80,2.5,11.8,yes
+8366012009,294 E MAGNOLIA ST,Residential,Single,6451,2,1951,143740,238388,2,Pomona North Station,A,1592,55,80,2.5,11.8,yes
+8366012020,295 E GREVILLA ST,Residential,Single,6451,1,1951,295153,73070,2,Pomona North Station,A,1639,55,80,2.5,11.8,yes
+8366013001,2455 MAPLE AVE,Residential,Single,6451,1,1929,354290,119423,2,Pomona North Station,A,1715,55,80,2.5,11.8,yes
+8366014001,294 ACACIA ST,Residential,Single,6451,1,1939,145296,47214,2,Pomona North Station,A,1884,55,80,2.5,11.8,yes
+8367017011,184 BROWNING AVE,Residential,Single,6413,1,1955,381127,143306,2,Pomona North Station,A,2410,55,80,2.5,11.8,yes
+8367018009,2943 ETON PL,Residential,Single,6416,1,1955,492396,135412,2,Pomona North Station,A,2564,55,80,2.5,11.8,yes
+8365015035,2251 LAS VEGAS AVE,Residential,Single,6369,1,1955,48371,102936,2,Pomona North Station,A,2004,55,80,2.5,11.7,yes
+8365015036,2257 LAS VEGAS AVE,Residential,Single,6373,1,1955,219553,115426,2,Pomona North Station,A,1965,55,80,2.5,11.7,yes
+8365016033,2183 LAS VEGAS AVE,Residential,Single,6344,1,1954,68911,109666,2,Pomona North Station,A,2542,55,80,2.5,11.7,yes
+8365016034,2187 LAS VEGAS AVE,Residential,Single,6362,1,1954,330456,99594,2,Pomona North Station,A,2493,55,80,2.5,11.7,yes
+8365016035,2191 LAS VEGAS AVE,Residential,Single,6391,1,1954,318615,107904,2,Pomona North Station,A,2445,55,80,2.5,11.7,yes
+8366005017,402 BARRY DR,Residential,Single,6395,1,1952,129871,90863,2,Pomona North Station,A,2542,55,80,2.5,11.7,yes
+8366005018,420 BARRY DR,Residential,Single,6391,1,1952,64990,100915,2,Pomona North Station,A,2597,55,80,2.5,11.7,yes
+8366011004,223 E MAGNOLIA ST,Residential,Single,6370,1,1953,14869,36021,2,Pomona North Station,A,1352,55,80,2.5,11.7,yes
+8366012013,220 E MAGNOLIA ST,Residential,Single,6370,1,1955,191919,78120,2,Pomona North Station,A,1403,55,80,2.5,11.7,yes
+8366013005,222 E GREVILLIA ST,Residential,Single,6370,1,1953,10969,56321,2,Pomona North Station,A,1541,55,80,2.5,11.7,yes
+8366014005,222 ACACIA ST,Residential,Single,6370,1,1953,149751,77616,2,Pomona North Station,A,1727,55,80,2.5,11.7,yes
+8367017017,219 E HARRISON AVE,Residential,Single,6360,1,1955,99660,69758,2,Pomona North Station,A,2426,55,80,2.5,11.7,yes
+8365016032,2175 LAS VEGAS AVE,Residential,Single,6343,1,1954,145612,111115,2,Pomona North Station,A,2591,55,80,2.5,11.6,yes
+8365016036,2199 LAS VEGAS AVE,Residential,Single,6310,1,1954,143293,166634,2,Pomona North Station,A,2398,55,80,2.5,11.6,yes
+8371018012,186 SHARON DR,Residential,Single,6341,1,1954,351655,171763,2,Pomona North Station,A,2468,55,80,2.5,11.6,yes
+8365013025,385 ALBERT AVE,Residential,Single,6322,1,1955,358037,222249,2,Pomona North Station,A,2563,55,80,2.5,11.6,yes
+8367016006,2946 N GAREY AVE,Residential,Single,6321,1,1955,145347,150881,2,Pomona North Station,A,2441,55,80,2.5,11.6,yes
+8367016011,2906 N GAREY AVE,Residential,Single,6302,1,1955,272269,178039,2,Pomona North Station,A,2172,55,80,2.5,11.6,yes
+8366005011,305 E BONITA AVE,Residential,Single,6334,1,1952,142042,107509,2,Pomona North Station,A,2226,55,80,2.5,11.6,yes
+8365015037,2263 LAS VEGAS AVE,Residential,Single,6253,1,1955,498134,194620,2,Pomona North Station,A,1926,55,80,2.5,11.5,yes
+8371010016,443 W LA VERNE AVE,Residential,Single,6284,1,1953,63113,94678,2,Pomona North Station,A,1945,55,80,2.5,11.5,yes
+8365013028,352 ALBERT AVE,Residential,Single,6267,1,1955,12468,43735,2,Pomona North Station,A,2511,55,80,2.5,11.5,yes
+8365015027,291 ALBERT AVE,Residential,Single,6239,1,1955,254214,135495,2,Pomona North Station,A,2177,55,80,2.5,11.5,yes
+8367016008,2930 N GAREY AVE,Residential,Single,6268,1,1955,252694,148662,2,Pomona North Station,A,2330,55,80,2.5,11.5,yes
+8365017015,2190 LAS VEGAS AVE,Residential,Single,6231,1,1954,255102,134107,2,Pomona North Station,A,2551,55,80,2.5,11.4,yes
+8365017016,2186 LAS VEGAS AVE,Residential,Single,6201,1,1954,246765,254329,2,Pomona North Station,A,2597,55,80,2.5,11.4,yes
+8365017037,2197 HEATHER WAY,Residential,Single,6195,1,1954,18472,39978,2,Pomona North Station,A,2577,55,80,2.5,11.4,yes
+8371011003,,Industrial,Industrial,3540,0,,52659,0,2,Pomona North Station,A,171,85,140,4.0,11.4,yes
+8366005013,322 BARRY DR,Residential,Single,6211,1,1952,106657,123097,2,Pomona North Station,A,2324,55,80,2.5,11.4,yes
+8366013012,295 ACACIA ST,Residential,Single,6201,1,1935,444132,102484,2,Pomona North Station,A,1786,55,80,2.5,11.4,yes
+8367017002,244 BROWNING AVE,Residential,Single,6203,1,1955,137539,78533,2,Pomona North Station,A,2578,55,80,2.5,11.4,yes
+8367017005,243 E HARRISON AVE,Residential,Single,6221,1,1955,605778,154122,2,Pomona North Station,A,2499,55,80,2.5,11.4,yes
+8367017009,208 BROWNING AVE,Residential,Single,6211,1,1955,88562,93266,2,Pomona North Station,A,2474,55,80,2.5,11.4,yes
+8367017010,196 BROWNING AVE,Residential,Single,6200,1,1955,12468,63900,2,Pomona North Station,A,2442,55,80,2.5,11.4,yes
+8367016010,2914 N GAREY AVE,Residential,Single,6161,1,1955,171193,130245,2,Pomona North Station,A,2222,55,80,2.5,11.3,yes
+8366005004,447 E BONITA AVE,Residential,Single,6162,1,1952,100693,168342,2,Pomona North Station,A,2607,55,80,2.5,11.3,yes
+8366005005,421 E BONITA AVE,Residential,Single,6156,1,1952,243819,150038,2,Pomona North Station,A,2551,55,80,2.5,11.3,yes
+8366005006,403 E BONITA AVE,Residential,Single,6150,1,1952,257428,171215,2,Pomona North Station,A,2495,55,80,2.5,11.3,yes
+8366005007,385 E BONITA AVE,Residential,Single,6145,1,1952,480302,182951,2,Pomona North Station,A,2439,55,80,2.5,11.3,yes
+8366005008,369 E BONITA AVE,Residential,Single,6139,1,1952,171356,116692,2,Pomona North Station,A,2384,55,80,2.5,11.3,yes
+8366005009,351 E BONITA AVE,Residential,Single,6133,1,1952,43433,65159,2,Pomona North Station,A,2328,55,80,2.5,11.3,yes
+8366005010,323 E BONITA AVE,Residential,Single,6128,1,1952,329740,182276,2,Pomona North Station,A,2273,55,80,2.5,11.3,yes
+8367016012,2907 ABBOTT ST,Residential,Single,6162,1,1955,332756,146800,2,Pomona North Station,A,2217,55,80,2.5,11.3,yes
+8367017013,2908 ABBOTT ST,Residential,Single,6133,1,1955,557030,128593,2,Pomona North Station,A,2300,55,80,2.5,11.3,yes
+8367017014,183 E HARRISON AVE,Residential,Single,6152,1,1955,137698,107088,2,Pomona North Station,A,2326,55,80,2.5,11.3,yes
+8365017014,2198 LAS VEGAS AVE,Residential,Single,6075,1,1954,156162,114610,2,Pomona North Station,A,2512,55,80,2.5,11.2,yes
+8371010017,429 W LA VERNE AVE,Residential,Single,6117,1,1955,71153,111822,2,Pomona North Station,A,1954,55,80,2.5,11.2,yes
+8370024042,103 PISTACIA LN,Residential,Single,6091,1,2004,67922,132099,2,Pomona North Station,A,1916,55,80,2.5,11.2,yes
+8370024102,103 FERNPINE LN,Residential,Single,4898,1,2005,448833,303865,2,Pomona North Station,A,1206,65,100,3.0,11.2,yes
+8370024104,110 CRABAPPLE DR,Residential,Single,4898,1,2004,213259,402847,2,Pomona North Station,A,1281,65,100,3.0,11.2,yes
+8366013020,225 ACACIA ST,Residential,Single,6125,1,1985,130055,118280,2,Pomona North Station,A,1620,55,80,2.5,11.2,yes
+8367016013,2915 ABBOTT ST,Residential,Single,6105,1,1955,18585,76276,2,Pomona North Station,A,2271,55,80,2.5,11.2,yes
+8367016016,2939 ABBOTT ST,Residential,Single,6090,1,1955,336660,148584,2,Pomona North Station,A,2432,55,80,2.5,11.2,yes
+8367016017,2947 ABBOTT ST,Residential,Single,6090,1,1955,144277,115418,2,Pomona North Station,A,2487,55,80,2.5,11.2,yes
+8367016018,2955 ABBOTT ST,Residential,Single,6105,1,1955,319275,127543,2,Pomona North Station,A,2542,55,80,2.5,11.2,yes
+8367017001,256 BROWNING AVE,Residential,Single,6082,1,1956,42237,111976,2,Pomona North Station,A,2616,55,80,2.5,11.2,yes
+8367017003,232 BROWNING AVE,Residential,Single,6105,1,1955,118335,79912,2,Pomona North Station,A,2544,55,80,2.5,11.2,yes
+8367018008,175 BROWNING AVE,Residential,Single,6101,1,1955,161686,166678,2,Pomona North Station,A,2523,55,80,2.5,11.2,yes
+8365015018,278 E ARROW HWY,Residential,Single,6027,1,1955,96729,117221,2,Pomona North Station,A,2052,55,80,2.5,11.1,yes
+8367016003,2968 N GAREY AVE,Residential,Single,6019,1,1955,12215,34569,2,Pomona North Station,A,2608,55,80,2.5,11.1,yes
+8367016004,2960 N GAREY AVE,Residential,Single,6070,1,1955,87443,120026,2,Pomona North Station,A,2553,55,80,2.5,11.1,yes
+8370024099,115 FERNPINE LN,Residential,Single,4848,1,2005,192938,251616,2,Pomona North Station,A,1168,65,100,3.0,11.1,yes
+8370024100,111 FERNPINE LN,Residential,Single,4825,1,2005,443116,388055,2,Pomona North Station,A,1177,65,100,3.0,11.1,yes
+8370024105,114 CRABAPPLE DR,Residential,Single,4835,1,2004,642600,275400,2,Pomona North Station,A,1271,65,100,3.0,11.1,yes
+8367016015,2931 ABBOTT ST,Residential,Single,6030,1,1955,65130,130276,2,Pomona North Station,A,2378,55,80,2.5,11.1,yes
+8367018006,2960 ABBOTT ST,Residential,Single,6050,1,1955,87681,203149,2,Pomona North Station,A,2624,55,80,2.5,11.1,yes
+8365015017,296 E ARROW HWY,Residential,Single,6004,1,1955,100209,96148,2,Pomona North Station,A,2099,55,80,2.5,11.0,yes
+8367016005,2954 N GAREY AVE,Residential,Single,5992,1,1955,105000,190159,2,Pomona North Station,A,2498,55,80,2.5,11.0,yes
+8370024101,107 FERNPINE LN,Residential,Single,4797,1,2005,345502,281204,2,Pomona North Station,A,1189,65,100,3.0,11.0,yes
+8370024125,103 CRABAPPLE DR,Residential,Single,5978,1,2004,213259,482978,2,Pomona North Station,A,1426,55,80,2.5,11.0,yes
+8371014929,149 W GREVILLA ST,Residential,Single,4791,0,,0,0,2,Pomona North Station,A,786,65,100,3.0,11.0,yes
+8367017006,255 E HARRISON AVE,Residential,Single,5992,1,1955,96357,123409,2,Pomona North Station,A,2538,55,80,2.5,11.0,yes
+8367017016,207 E HARRISON AVE,Residential,Single,5980,1,1955,558070,128593,2,Pomona North Station,A,2392,55,80,2.5,11.0,yes
+8367016007,2938 N GAREY AVE,Residential,Single,5950,1,1955,60918,108423,2,Pomona North Station,A,2387,55,80,2.5,10.9,yes
+8366011008,295 E MAGNOLIA ST,Residential,Single,5951,2,1925,159350,221632,2,Pomona North Station,A,1548,55,80,2.5,10.9,yes
+8367016019,2961 ABBOTT ST,Residential,Single,5940,1,1955,342015,211500,2,Pomona North Station,A,2597,55,80,2.5,10.9,yes
+8367017015,195 E HARRISON AVE,Residential,Single,5915,1,1955,251512,165055,2,Pomona North Station,A,2359,55,80,2.5,10.9,yes
+8365015024,245 ALBERT AVE,Residential,Single,5890,1,1955,296576,101504,2,Pomona North Station,A,2047,55,80,2.5,10.8,yes
+8367016009,2922 N GAREY AVE,Residential,Single,5873,1,1955,12215,31477,2,Pomona North Station,A,2278,55,80,2.5,10.8,yes
+8370024014,134 FERNPINE LN,Residential,Single,4690,1,2005,183207,267623,2,Pomona North Station,A,1022,65,100,3.0,10.8,yes
+8370024017,122 FERNPINE LN,Residential,Single,4685,1,2004,463191,296477,2,Pomona North Station,A,1034,65,100,3.0,10.8,yes
+8370024131,,Residential,Single,4693,0,,9,0,2,Pomona North Station,A,1007,65,100,3.0,10.8,yes
+8371009023,376 CANFIELD AVE,Residential,Single,5873,1,1956,138972,110838,2,Pomona North Station,A,1340,55,80,2.5,10.8,yes
+8367016014,2923 ABBOTT ST,Residential,Single,5879,1,1955,19438,48753,2,Pomona North Station,A,2325,55,80,2.5,10.8,yes
+8367017004,231 E HARRISON AVE,Residential,Single,5888,1,1955,97705,118877,2,Pomona North Station,A,2464,55,80,2.5,10.8,yes
+8367018007,2952 ABBOTT ST,Residential,Single,5895,1,1955,190692,197208,2,Pomona North Station,A,2571,55,80,2.5,10.8,yes
+8367018010,2951 ETON PL,Residential,Single,5895,1,1955,108251,173592,2,Pomona North Station,A,2619,55,80,2.5,10.8,yes
+8365015023,223 ALBERT AVE,Residential,Single,5814,1,1955,464100,198900,2,Pomona North Station,A,2005,55,80,2.5,10.7,yes
+8370024020,110 FERNPINE LN,Residential,Single,4667,1,2004,598740,257040,2,Pomona North Station,A,1064,65,100,3.0,10.7,yes
+8370024106,118 CRABAPPLE DR,Residential,Single,4643,1,2004,404287,407534,2,Pomona North Station,A,1265,65,100,3.0,10.7,yes
+8366014006,206 ACACIA ST,Residential,Single,5800,1,1947,284403,219669,2,Pomona North Station,A,1693,55,80,2.5,10.7,yes
+8371010015,447 W LA VERNE AVE,Residential,Single,5751,1,1953,70640,76403,2,Pomona North Station,A,1919,55,80,2.5,10.6,yes
+8365015026,279 ALBERT AVE,Residential,Single,5766,1,1955,118845,126426,2,Pomona North Station,A,2132,55,80,2.5,10.6,yes
+8365015056,267 ALBERT AVE,Residential,Single,5749,1,1955,119911,117092,2,Pomona North Station,A,2089,55,80,2.5,10.6,yes
+8370024018,118 FERNPINE LN,Residential,Single,4626,1,2004,402879,376469,2,Pomona North Station,A,1041,65,100,3.0,10.6,yes
+8370024019,114 FERNPINE LN,Residential,Single,4636,1,2004,454966,409245,2,Pomona North Station,A,1050,65,100,3.0,10.6,yes
+8370024025,2810 CHERRY WAY,Residential,Single,4634,1,2004,341636,358037,2,Pomona North Station,A,1278,65,100,3.0,10.6,yes
+8370024103,106 CRABAPPLE DR,Residential,Single,4554,1,2004,200625,273269,2,Pomona North Station,A,1295,65,100,3.0,10.5,yes
+8370024108,126 CRABAPPLE DR,Residential,Single,4587,1,2004,213259,432216,2,Pomona North Station,A,1261,65,100,3.0,10.5,yes
+8370024109,130 CRABAPPLE DR,Residential,Single,4587,1,2004,478688,369237,2,Pomona North Station,A,1261,65,100,3.0,10.5,yes
+8367020011,279 E HARRISON AVE,Residential,Single,5712,1,1955,54005,81019,2,Pomona North Station,A,2612,55,80,2.5,10.5,yes
+8370024009,154 FERNPINE LN,Residential,Single,4511,1,2005,455000,413000,2,Pomona North Station,A,1057,65,100,3.0,10.4,yes
+8370024013,138 FERNPINE LN,Residential,Single,4513,1,2005,428464,282487,2,Pomona North Station,A,1026,65,100,3.0,10.4,yes
+8370024015,130 FERNPINE LN,Residential,Single,4509,1,2005,354323,241049,2,Pomona North Station,A,1025,65,100,3.0,10.4,yes
+8370024098,119 FERNPINE LN,Residential,Single,4514,1,2005,394774,307264,2,Pomona North Station,A,1164,65,100,3.0,10.4,yes
+8367017007,267 E HARRISON AVE,Residential,Single,5664,1,1955,150275,156809,2,Pomona North Station,A,2576,55,80,2.5,10.4,yes
+8371010018,2251 FULTON RD,Residential,Single,5604,1,1953,142956,53047,2,Pomona North Station,A,1878,55,80,2.5,10.3,yes
+8370024010,150 FERNPINE LN,Residential,Single,4500,1,2005,432501,217241,2,Pomona North Station,A,1045,65,100,3.0,10.3,yes
+8370024011,146 FERNPINE LN,Residential,Single,4501,1,2005,368234,450698,2,Pomona North Station,A,1035,65,100,3.0,10.3,yes
+8370024012,142 FERNPINE LN,Residential,Single,4500,1,2005,432501,325724,2,Pomona North Station,A,1027,65,100,3.0,10.3,yes
+8370024016,126 FERNPINE LN,Residential,Single,4500,1,2005,455381,289635,2,Pomona North Station,A,1028,65,100,3.0,10.3,yes
+8370024026,2814 CHERRY WAY,Residential,Single,4501,1,2004,213259,412608,2,Pomona North Station,A,1316,65,100,3.0,10.3,yes
+8370024089,2822 TRISTANIA WAY,Residential,Single,4500,1,2005,424679,319271,2,Pomona North Station,A,1294,65,100,3.0,10.3,yes
+8370024090,2818 TRISTANIA WAY,Residential,Single,4500,1,2005,424679,301756,2,Pomona North Station,A,1249,65,100,3.0,10.3,yes
+8370024093,139 FERNPINE LN,Residential,Single,4501,1,2005,497000,267400,2,Pomona North Station,A,1170,65,100,3.0,10.3,yes
+8370024094,135 FERNPINE LN,Residential,Single,4499,1,2005,349660,312784,2,Pomona North Station,A,1165,65,100,3.0,10.3,yes
+8370024095,131 FERNPINE LN,Residential,Single,4500,1,2005,440193,355712,2,Pomona North Station,A,1162,65,100,3.0,10.3,yes
+8370024096,127 FERNPINE LN,Residential,Single,4500,1,2005,460899,388808,2,Pomona North Station,A,1161,65,100,3.0,10.3,yes
+8370024097,123 FERNPINE LN,Residential,Single,4500,1,2005,455942,360874,2,Pomona North Station,A,1161,65,100,3.0,10.3,yes
+8370024107,122 CRABAPPLE DR,Residential,Single,4500,1,2004,384587,427234,2,Pomona North Station,A,1262,65,100,3.0,10.3,yes
+8370024110,134 CRABAPPLE DR,Residential,Single,4499,1,2004,402359,277948,2,Pomona North Station,A,1262,65,100,3.0,10.3,yes
+8370024111,138 CRABAPPLE DR,Residential,Single,4501,1,2004,228814,228814,2,Pomona North Station,A,1264,65,100,3.0,10.3,yes
+8370024057,158 PISTACIA LN,Residential,Single,5535,1,2004,421267,295804,2,Pomona North Station,A,1673,55,80,2.5,10.2,yes
+8370024071,103 CARROTWOOD LN,Residential,Single,5531,1,2004,371193,209866,2,Pomona North Station,A,1671,55,80,2.5,10.2,yes
+8370024114,150 CRABAPPLE DR,Residential,Single,5534,1,2004,415151,252642,2,Pomona North Station,A,1361,55,80,2.5,10.2,yes
+8366014009,245 E ARROW HWY,Residential,Single,5500,1,1939,286946,127372,2,Pomona North Station,A,1857,55,80,2.5,10.1,yes
+8366014010,267 E ARROW HWY,Residential,Single,5500,1,1947,325170,117683,2,Pomona North Station,A,1894,55,80,2.5,10.1,yes
+8366014011,281 E ARROW HWY,Residential,Single,5500,1,1931,494454,177733,2,Pomona North Station,A,1932,55,80,2.5,10.1,yes
+8371010013,460 W ARROW HWY,Residential,Single,5449,1,1952,296398,134281,2,Pomona North Station,A,1863,55,80,2.5,10.0,yes
+8366014012,295 E ARROW HWY,Residential,Single,5421,1,1911,91757,60278,2,Pomona North Station,A,1970,55,80,2.5,10.0,yes
+8366014008,223 E ARROW HWY,Residential,Single,5390,1,1948,9965,44682,2,Pomona North Station,A,1821,55,80,2.5,9.9,yes
+8366014033,,Commercial,Commercial,4273,0,,88748,0,2,Pomona North Station,A,1307,65,100,3.0,9.8,yes
+8370024124,106 CARROTWOOD LN,Residential,Single,5290,1,2004,213259,498788,2,Pomona North Station,A,1531,55,80,2.5,9.7,yes
+8371014918,173 W GREVILLA ST,Residential,Single,4235,0,,0,0,2,Pomona North Station,A,789,65,100,3.0,9.7,yes
+8366012014,208 E MAGNOLIA ST,Residential,Single,5200,1,1912,90098,65405,2,Pomona North Station,A,1366,55,80,2.5,9.6,yes
+8370024070,106 PISTACIA LN,Residential,Single,5157,1,2004,446827,434271,2,Pomona North Station,A,1765,55,80,2.5,9.5,yes
+8370024084,155 CARROTWOOD LN,Residential,Single,5152,1,2004,310268,207042,2,Pomona North Station,A,1573,55,80,2.5,9.5,yes
+8370024126,107 CRABAPPLE DR,Residential,Single,5182,1,2004,340622,293291,2,Pomona North Station,A,1415,55,80,2.5,9.5,yes
+8370024128,115 CRABAPPLE DR,Residential,Single,5147,1,2004,213259,385263,2,Pomona North Station,A,1408,55,80,2.5,9.5,yes
+8371010020,444 W ARROW HWY,Residential,Single,4954,1,1955,97920,146894,2,Pomona North Station,A,1820,55,80,2.5,9.1,yes
+8371021100,,Residential,Single,3963,0,,510000,200000,2,Pomona North Station,A,620,65,100,3.0,9.1,yes
+8366013019,204 E GREVILLA ST,Residential,Single,4950,1,,48393,96388,2,Pomona North Station,A,1507,55,80,2.5,9.1,yes
+8366013021,207 ACACIA ST,Residential,Single,4950,1,1985,102780,141513,2,Pomona North Station,A,1594,55,80,2.5,9.1,yes
+8366026018,2707 VINE ST,Residential,Single,4931,1,2011,128110,368970,2,Pomona North Station,A,2639,55,80,2.5,9.1,yes
+8370012054,577 ELMBROOK LN,Residential,Single,4906,1,1993,107469,208023,2,Pomona North Station,A,2563,55,80,2.5,9.0,yes
+8370024056,159 PISTACIA LN,Residential,Single,4875,1,2004,411881,248945,2,Pomona North Station,A,1803,55,80,2.5,9.0,yes
+8370024117,134 CARROTWOOD LN,Residential,Single,4863,1,2004,412450,237285,2,Pomona North Station,A,1456,55,80,2.5,8.9,yes
+8370024127,111 CRABAPPLE DR,Residential,Single,4849,1,2004,232114,412469,2,Pomona North Station,A,1410,55,80,2.5,8.9,yes
+8371014904,125 W MAGNOLIA ST,Industrial,"Warehousing, Distribution, Storage",3872,0,1999,0,0,2,Pomona North Station,A,725,65,100,3.0,8.9,yes
+8366026019,2701 VINE ST,Residential,Single,4825,1,2011,302909,271573,2,Pomona North Station,A,2635,55,80,2.5,8.9,yes
+8370024121,118 CARROTWOOD LN,Residential,Single,4771,1,2004,407476,243260,2,Pomona North Station,A,1502,55,80,2.5,8.8,yes
+8370024122,114 CARROTWOOD LN,Residential,Single,4770,1,2004,393900,276912,2,Pomona North Station,A,1511,55,80,2.5,8.8,yes
+8370024123,110 CARROTWOOD LN,Residential,Single,4809,1,2004,393434,264031,2,Pomona North Station,A,1520,55,80,2.5,8.8,yes
+8371014910,2695 N GAREY AVE,Government,Government Parcel,3809,0,,0,0,2,Pomona North Station,A,750,65,100,3.0,8.7,no (public or institutional use)
+8370024116,158 CRABAPPLE DR,Residential,Single,4656,1,2004,403351,259752,2,Pomona North Station,A,1476,55,80,2.5,8.6,yes
+8371014924,140 E MAGNOLIA ST,Government,Government Parcel,3737,0,,0,0,2,Pomona North Station,A,774,65,100,3.0,8.6,no (public or institutional use)
+8370024030,2830 CHERRY WAY,Residential,Single,4635,1,2004,311561,357745,2,Pomona North Station,A,1473,55,80,2.5,8.5,yes
+8370024031,2834 CHERRY WAY,Residential,Single,4635,1,2004,213259,377480,2,Pomona North Station,A,1512,55,80,2.5,8.5,yes
+8370024032,2838 CHERRY WAY,Residential,Single,4635,1,2004,213259,417282,2,Pomona North Station,A,1553,55,80,2.5,8.5,yes
+8370024033,2842 CHERRY WAY,Residential,Single,4635,1,2004,191273,231375,2,Pomona North Station,A,1593,55,80,2.5,8.5,yes
+8370024038,2862 CHERRY WAY,Residential,Single,4635,1,2004,288917,326844,2,Pomona North Station,A,1797,55,80,2.5,8.5,yes
+8370024039,2866 CHERRY WAY,Residential,Single,4635,1,2004,225556,263558,2,Pomona North Station,A,1838,55,80,2.5,8.5,yes
+8370024085,2838 TRISTANIA WAY,Residential,Single,4645,1,2004,426954,331812,2,Pomona North Station,A,1474,55,80,2.5,8.5,yes
+8370024120,122 CARROTWOOD LN,Residential,Single,4591,1,2004,391814,416160,2,Pomona North Station,A,1488,55,80,2.5,8.4,yes
+8370024027,2818 CHERRY WAY,Residential,Single,4500,1,2004,296419,281266,2,Pomona North Station,A,1355,55,80,2.5,8.3,yes
+8370024028,2822 CHERRY WAY,Residential,Single,4500,1,2004,296168,284890,2,Pomona North Station,A,1394,55,80,2.5,8.3,yes
+8370024029,2826 CHERRY WAY,Residential,Single,4500,1,2004,213259,391984,2,Pomona North Station,A,1433,55,80,2.5,8.3,yes
+8370024034,2846 CHERRY WAY,Residential,Single,4500,1,2004,213259,400789,2,Pomona North Station,A,1634,55,80,2.5,8.3,yes
+8370024035,2850 CHERRY WAY,Residential,Single,4500,1,2004,243292,309334,2,Pomona North Station,A,1674,55,80,2.5,8.3,yes
+8370024036,2854 CHERRY WAY,Residential,Single,4500,1,2004,429700,400300,2,Pomona North Station,A,1715,55,80,2.5,8.3,yes
+8370024037,2858 CHERRY WAY,Residential,Single,4500,1,2004,323498,360309,2,Pomona North Station,A,1756,55,80,2.5,8.3,yes
+8370024043,107 PISTACIA LN,Residential,Single,4512,1,2004,399800,244773,2,Pomona North Station,A,1897,55,80,2.5,8.3,yes
+8370024044,111 PISTACIA LN,Residential,Single,4513,1,2004,399800,282643,2,Pomona North Station,A,1884,55,80,2.5,8.3,yes
+8370024045,115 PISTACIA LN,Residential,Single,4512,1,2004,153891,473516,2,Pomona North Station,A,1872,55,80,2.5,8.3,yes
+8370024046,119 PISTACIA LN,Residential,Single,4512,1,2004,399800,259893,2,Pomona North Station,A,1862,55,80,2.5,8.3,yes
+8370024047,123 PISTACIA LN,Residential,Single,4513,1,2004,399800,220226,2,Pomona North Station,A,1852,55,80,2.5,8.3,yes
+8370024048,127 PISTACIA LN,Residential,Single,4513,1,2004,430919,318852,2,Pomona North Station,A,1844,55,80,2.5,8.3,yes
+8370024049,131 PISTACIA LN,Residential,Single,4512,1,2004,489638,245565,2,Pomona North Station,A,1837,55,80,2.5,8.3,yes
+8370024050,135 PISTACIA LN,Residential,Single,4512,1,2004,298549,338325,2,Pomona North Station,A,1831,55,80,2.5,8.3,yes
+8370024051,139 PISTACIA LN,Residential,Single,4512,1,2004,407616,239277,2,Pomona North Station,A,1826,55,80,2.5,8.3,yes
+8370024052,143 PISTACIA LN,Residential,Single,4513,1,2004,407616,319890,2,Pomona North Station,A,1822,55,80,2.5,8.3,yes
+8370024053,147 PISTACIA LN,Residential,Single,4513,1,2004,407616,270271,2,Pomona North Station,A,1820,55,80,2.5,8.3,yes
+8370024054,151 PISTACIA LN,Residential,Single,4512,1,2004,486047,419977,2,Pomona North Station,A,1819,55,80,2.5,8.3,yes
+8370024055,155 PISTACIA LN,Residential,Single,4517,1,2004,407616,243447,2,Pomona North Station,A,1818,55,80,2.5,8.3,yes
+8370024058,154 PISTACIA LN,Residential,Single,4500,1,2004,159756,261610,2,Pomona North Station,A,1673,55,80,2.5,8.3,yes
+8370024059,150 PISTACIA LN,Residential,Single,4500,1,2004,409184,364265,2,Pomona North Station,A,1674,55,80,2.5,8.3,yes
+8370024060,146 PISTACIA LN,Residential,Single,4500,1,2004,409184,223495,2,Pomona North Station,A,1677,55,80,2.5,8.3,yes
+8370024061,142 PISTACIA LN,Residential,Single,4500,1,2004,409184,366527,2,Pomona North Station,A,1680,55,80,2.5,8.3,yes
+8370024062,138 PISTACIA LN,Residential,Single,4499,1,2004,409184,257619,2,Pomona North Station,A,1685,55,80,2.5,8.3,yes
+8370024063,134 PISTACIA LN,Residential,Single,4500,1,2004,409184,321598,2,Pomona North Station,A,1691,55,80,2.5,8.3,yes
+8370024064,130 PISTACIA LN,Residential,Single,4500,1,2004,409184,290889,2,Pomona North Station,A,1698,55,80,2.5,8.3,yes
+8370024065,126 PISTACIA LN,Residential,Single,4500,1,2005,401359,287334,2,Pomona North Station,A,1707,55,80,2.5,8.3,yes
+8370024066,122 PISTACIA LN,Residential,Single,4500,1,2004,401359,309512,2,Pomona North Station,A,1716,55,80,2.5,8.3,yes
+8370024067,118 PISTACIA LN,Residential,Single,4499,1,2004,401359,238281,2,Pomona North Station,A,1727,55,80,2.5,8.3,yes
+8370024068,114 PISTACIA LN,Residential,Single,4500,1,2004,401359,311211,2,Pomona North Station,A,1739,55,80,2.5,8.3,yes
+8370024069,110 PISTACIA LN,Residential,Single,4500,1,2004,197105,230976,2,Pomona North Station,A,1751,55,80,2.5,8.3,yes
+8370024072,107 CARROTWOOD LN,Residential,Single,4500,1,2004,510275,306241,2,Pomona North Station,A,1656,55,80,2.5,8.3,yes
+8370024073,111 CARROTWOOD LN,Residential,Single,4500,1,2004,402359,302168,2,Pomona North Station,A,1643,55,80,2.5,8.3,yes
+8370024074,115 CARROTWOOD LN,Residential,Single,4499,1,2004,355953,389297,2,Pomona North Station,A,1630,55,80,2.5,8.3,yes
+8370024075,119 CARROTWOOD LN,Residential,Single,4500,1,2004,460899,422364,2,Pomona North Station,A,1619,55,80,2.5,8.3,yes
+8370024076,123 CARROTWOOD LN,Residential,Single,4500,1,2004,402359,278804,2,Pomona North Station,A,1609,55,80,2.5,8.3,yes
+8370024077,127 CARROTWOOD LN,Residential,Single,4500,1,2004,394602,283542,2,Pomona North Station,A,1600,55,80,2.5,8.3,yes
+8370024078,131 CARROTWOOD LN,Residential,Single,4500,1,2004,409751,268426,2,Pomona North Station,A,1592,55,80,2.5,8.3,yes
+8370024079,135 CARROTWOOD LN,Residential,Single,4500,1,2004,229728,266841,2,Pomona North Station,A,1586,55,80,2.5,8.3,yes
+8370024080,139 CARROTWOOD LN,Residential,Single,4500,1,2004,402359,263206,2,Pomona North Station,A,1581,55,80,2.5,8.3,yes
+8370024081,143 CARROTWOOD LN,Residential,Single,4500,1,2004,402359,317760,2,Pomona North Station,A,1577,55,80,2.5,8.3,yes
+8370024082,147 CARROTWOOD LN,Residential,Single,4500,1,2004,409751,300129,2,Pomona North Station,A,1574,55,80,2.5,8.3,yes
+8370024083,151 CARROTWOOD LN,Residential,Single,4500,1,2004,253883,96995,2,Pomona North Station,A,1573,55,80,2.5,8.3,yes
+8370024086,2834 TRISTANIA WAY,Residential,Single,4500,1,2005,263558,263558,2,Pomona North Station,A,1429,55,80,2.5,8.3,yes
+8370024087,2830 TRISTANIA WAY,Residential,Single,4500,1,2005,298120,335794,2,Pomona North Station,A,1384,55,80,2.5,8.3,yes
+8370024088,2826 TRISTANIA WAY,Residential,Single,4500,1,2005,424679,266572,2,Pomona North Station,A,1339,55,80,2.5,8.3,yes
+8370024115,154 CRABAPPLE DR,Residential,Single,4500,1,2004,193661,283309,2,Pomona North Station,A,1431,55,80,2.5,8.3,yes
+8370024118,130 CARROTWOOD LN,Residential,Single,4500,1,2004,344029,318416,2,Pomona North Station,A,1465,55,80,2.5,8.3,yes
+8370024119,126 CARROTWOOD LN,Residential,Single,4500,1,2004,398662,265854,2,Pomona North Station,A,1476,55,80,2.5,8.3,yes
+8371014926,,Government,Government Parcel,3579,0,,0,0,2,Pomona North Station,A,817,65,100,3.0,8.2,no (public or institutional use)
+8366014034,105 E ARROW HWY,Commercial,Stores,4437,0,1961,90397,150674,2,Pomona North Station,A,1526,55,80,2.5,8.1,yes
+8366014007,207 E ARROW HWY,Residential,Single,4400,1,1948,98743,53479,2,Pomona North Station,A,1792,55,80,2.5,8.1,yes
+8371014925,,Government,Government Parcel,3413,0,,0,0,2,Pomona North Station,A,797,65,100,3.0,7.8,no (public or institutional use)
+8370012053,415 PINEWOOD CT,Residential,Single,4120,1,1987,55341,181602,2,Pomona North Station,A,2606,55,80,2.5,7.6,yes
+8371014921,,Residential,Single,3186,0,,0,0,2,Pomona North Station,A,716,65,100,3.0,7.3,yes
+8378020001,,Commercial,Commercial,2995,0,,1958,0,2,La Verne / Fairplex Station,A,722,65,100,3.0,6.9,yes
+8378020002,,Commercial,Commercial,2985,0,,1958,0,2,La Verne / Fairplex Station,A,861,65,100,3.0,6.9,yes
+8371014914,,Government,Government Parcel,3014,0,,0,0,2,Pomona North Station,A,651,65,100,3.0,6.9,no (public or institutional use)
+8366012016,245 E GREVILLA ST,Residential,Single,3250,1,1913,10339,18118,2,Pomona North Station,A,1529,55,80,2.5,6.0,yes
+8366012017,245 1/2 E GREVILLA ST,Residential,Single,3250,1,1948,6331,14577,2,Pomona North Station,A,1501,55,80,2.5,6.0,yes
+8378020003,,Commercial,Parking Lots (Commercial Use Properties),3176,0,1941,1958,960,2,La Verne / Fairplex Station,A,1572,55,80,2.5,5.8,yes
+8371014908,2695 N GAREY AVE   REAR,Government,Government Parcel,2525,0,,0,0,2,Pomona North Station,A,702,65,100,3.0,5.8,no (public or institutional use)
+8371014927,2555 N GAREY AVE,Government,Government Parcel,2408,0,1961,0,0,2,Pomona North Station,A,897,65,100,3.0,5.5,no (public or institutional use)
+8366009906,,Industrial,Industrial,2902,0,,0,0,2,Pomona North Station,A,1611,55,80,2.5,5.3,yes
+8365015055,,Commercial,Commercial,1429,0,,88771,0,2,Pomona North Station,A,2163,55,80,2.5,0.0,yes
+8365015016,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,958,0,,1814,0,2,Pomona North Station,A,1994,55,80,2.5,0.0,yes
+8378020270,,Residential,Single,444,0,,820,0,2,La Verne / Fairplex Station,A,2009,55,80,2.5,0.0,yes
+8366009800,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1234,0,,0,0,2,Pomona North Station,A,976,65,100,3.0,0.0,yes
+8366009907,,Commercial,Commercial,87,0,,0,0,2,Pomona North Station,A,913,65,100,3.0,0.0,yes
+8370011901,,Government,Government Parcel,1092,0,,0,0,2,Pomona North Station,A,2010,55,80,2.5,0.0,no (public or institutional use)
+8370023901,,Government,Government Parcel,662,0,,0,0,2,Pomona North Station,A,1922,55,80,2.5,0.0,no (public or institutional use)
+8370024132,,Residential,Single,1425,0,,9,0,2,Pomona North Station,A,1911,55,80,2.5,0.0,yes
+8370024135,,Residential,Single,1216,0,,9,0,2,Pomona North Station,A,1597,55,80,2.5,0.0,yes
+8370024136,,Residential,Single,1217,0,,9,0,2,Pomona North Station,A,1713,55,80,2.5,0.0,yes
+8370024137,,Residential,Single,760,0,,9,0,2,Pomona North Station,A,1522,55,80,2.5,0.0,yes
+8370024138,,Residential,Single,882,0,,9,0,2,Pomona North Station,A,1469,55,80,2.5,0.0,yes
+8370024139,,Residential,Single,427,0,,9,0,2,Pomona North Station,A,1184,65,100,3.0,0.0,yes
+8370024140,,Residential,Single,1248,0,,9,0,2,Pomona North Station,A,1252,65,100,3.0,0.0,yes
+8371014905,2655 N GAREY AVE,Commercial,Parking Lots (Commercial Use Properties),1819,0,1965,0,0,2,Pomona North Station,A,764,65,100,3.0,0.0,yes
+8371014907,,Government,Government Parcel,594,0,,0,0,2,Pomona North Station,A,717,65,100,3.0,0.0,no (public or institutional use)
+8371014909,,Government,Government Parcel,631,0,,0,0,2,Pomona North Station,A,740,65,100,3.0,0.0,no (public or institutional use)
+8371014913,,Government,Government Parcel,2114,0,,0,0,2,Pomona North Station,A,699,65,100,3.0,0.0,no (public or institutional use)
+8371014915,,Government,Government Parcel,1994,0,,0,0,2,Pomona North Station,A,673,65,100,3.0,0.0,no (public or institutional use)
+8371014916,,Government,Government Parcel,2020,0,,0,0,2,Pomona North Station,A,693,65,100,3.0,0.0,no (public or institutional use)
+8371014917,,Government,Government Parcel,1923,0,,0,0,2,Pomona North Station,A,713,65,100,3.0,0.0,no (public or institutional use)
+8371014919,,Residential,Single,1550,0,,0,0,2,Pomona North Station,A,769,65,100,3.0,0.0,yes
+8371014922,154 E MAGNOLIA ST,Residential,Single,1433,0,,0,0,2,Pomona North Station,A,763,65,100,3.0,0.0,yes
+8371014930,,Government,Government Parcel,2169,0,,0,0,2,Pomona North Station,A,743,65,100,3.0,0.0,no (public or institutional use)
+8378017906,,Government,Government Parcel,238,0,,0,0,2,La Verne / Fairplex Station,A,2262,55,80,2.5,0.0,no (public or institutional use)

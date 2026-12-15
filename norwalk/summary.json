@@ -1,0 +1,56 @@
+{
+ "slug": "norwalk",
+ "name": "Norwalk",
+ "county": "Los Angeles",
+ "population": 102773,
+ "half_mile": true,
+ "totals": {
+  "lots": 1446,
+  "acres": 257.6,
+  "sb79_homes": 22038,
+  "existing": 2121
+ },
+ "excluded": {
+  "lots": 25,
+  "acres": 39.8,
+  "sb79_homes": 3225,
+  "existing": 5
+ },
+ "by_station": [
+  {
+   "station": "Norwalk Station",
+   "lots": 1446,
+   "acres": 257.6,
+   "sb79_homes": 22038,
+   "existing": 2121,
+   "tier": 2,
+   "line": "C"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1425,
+   "acres": 220.1,
+   "sb79_homes": 18753,
+   "existing": 2099
+  },
+  {
+   "use": "Commercial",
+   "lots": 20,
+   "acres": 37.4,
+   "sb79_homes": 3279,
+   "existing": 21
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 1,
+   "acres": 0.1,
+   "sb79_homes": 6,
+   "existing": 1
+  }
+ ],
+ "tiers": {
+  "T2": 1446
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "torrance",
+ "name": "Torrance",
+ "county": "Los Angeles",
+ "population": 147067,
+ "half_mile": true,
+ "totals": {
+  "lots": 1773,
+  "acres": 691.1,
+  "sb79_homes": 60616,
+  "existing": 2456
+ },
+ "excluded": {
+  "lots": 10,
+  "acres": 13.8,
+  "sb79_homes": 1132,
+  "existing": 2
+ },
+ "by_station": [
+  {
+   "station": "Torrance Transit Center",
+   "lots": 851,
+   "acres": 531.1,
+   "sb79_homes": 46594,
+   "existing": 1018,
+   "tier": 2,
+   "line": "K to Torrance"
+  },
+  {
+   "station": "South Bay Galleria",
+   "lots": 922,
+   "acres": 160.0,
+   "sb79_homes": 14022,
+   "existing": 1438,
+   "tier": 2,
+   "line": "K to Torrance"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 110,
+   "acres": 381.6,
+   "sb79_homes": 33588,
+   "existing": 19
+  },
+  {
+   "use": "Residential",
+   "lots": 1565,
+   "acres": 226.4,
+   "sb79_homes": 18890,
+   "existing": 2415
+  },
+  {
+   "use": "Commercial",
+   "lots": 61,
+   "acres": 48.5,
+   "sb79_homes": 4822,
+   "existing": 22
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 37,
+   "acres": 34.6,
+   "sb79_homes": 3316,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1773
+ }
+}

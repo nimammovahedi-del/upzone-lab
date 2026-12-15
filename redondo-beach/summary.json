@@ -1,0 +1,79 @@
+{
+ "slug": "redondo-beach",
+ "name": "Redondo Beach",
+ "county": "Los Angeles",
+ "population": 71576,
+ "half_mile": true,
+ "totals": {
+  "lots": 230,
+  "acres": 375.0,
+  "sb79_homes": 35142,
+  "existing": 1051
+ },
+ "excluded": {
+  "lots": 4,
+  "acres": 18.8,
+  "sb79_homes": 1539,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Redondo Beach Station",
+   "lots": 78,
+   "acres": 251.7,
+   "sb79_homes": 23385,
+   "existing": 538,
+   "tier": 2,
+   "line": "K"
+  },
+  {
+   "station": "South Bay Galleria",
+   "lots": 152,
+   "acres": 123.2,
+   "sb79_homes": 11757,
+   "existing": 513,
+   "tier": 2,
+   "line": "K to Torrance"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 27,
+   "acres": 198.6,
+   "sb79_homes": 18384,
+   "existing": 3
+  },
+  {
+   "use": "Commercial",
+   "lots": 45,
+   "acres": 84.5,
+   "sb79_homes": 7476,
+   "existing": 572
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 24,
+   "acres": 48.5,
+   "sb79_homes": 4506,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 1,
+   "acres": 21.9,
+   "sb79_homes": 3064,
+   "existing": 0
+  },
+  {
+   "use": "Residential",
+   "lots": 133,
+   "acres": 21.4,
+   "sb79_homes": 1712,
+   "existing": 476
+  }
+ ],
+ "tiers": {
+  "T2": 230
+ }
+}
