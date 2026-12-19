@@ -326,5 +326,3 @@ svg [fill="#3259E8"],svg [fill="#213FC0"]{fill:var(--blue)}svg [fill="#8FA6F5"]{
 .embed{margin-top:14px}.embed summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}.embed textarea{width:100%;font:12.5px var(--mono);border:1px solid var(--line);border-radius:6px;padding:8px;margin:6px 0;resize:vertical;background:#fff;color:inherit}
 .plist{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px;font-size:14.5px}.plist li{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:7px}.plist small{width:100%;color:#585B6E;font-size:12.5px}
 @media (max-width:980px),(pointer:coarse){.stat-h h3 a{display:inline-flex;align-items:center;min-height:44px}}
-
-.h4uses{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px;color:#3D3858}.h4uses li{padding-left:26px;position:relative;line-height:1.45}.h4uses li:before{content:"";position:absolute;left:4px;top:.5em;width:10px;height:10px;border-radius:2px;background:#5B3DF5}.h4uses b{color:#14112A}
