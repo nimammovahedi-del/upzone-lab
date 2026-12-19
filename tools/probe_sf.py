@@ -23,6 +23,19 @@ def sample(u, env, n=3, where="1=1"):
     try: say("SAMPLE", u, json.dumps([f["attributes"] for f in json.loads(t)["features"]])[:3000])
     except Exception: say("SAMPLE", u, t[:300])
 OAK = "-122.28,37.79,-122.25,37.82"; SJ = "-121.90,37.32,-121.87,37.35"; SAC = "-121.50,38.57,-121.47,38.59"; SM = "-122.33,37.55,-122.30,37.58"; LAE = "-118.38,34.05,-118.35,34.08"
+SACD = "-121.50,38.57,-121.47,38.59"
+for u in ("https://services1.arcgis.com/5NARefyPVtAeuJPU/arcgis/rest/services/Parcels/FeatureServer",
+          "https://services7.arcgis.com/iwxhJVOFEKDxO7gk/arcgis/rest/services/Sacramento_2026_Roll_Year/FeatureServer",
+          "https://services5.arcgis.com/XEP9VsTqaoaBCLbL/arcgis/rest/services/SacRT201910/FeatureServer",
+          "https://services.sacog.org/hosting/rest/services/Boundary/Regional_Parcel_Boundary/MapServer"):
+    fields(u)
+    try:
+        lay = json.loads(get(u + "?f=json")).get("layers", [])
+    except Exception: lay = []
+    for l in lay[:8]:
+        fields(f"{u}/{l['id']}"); count(f"{u}/{l['id']}", SACD); sample(f"{u}/{l['id']}", SACD, 2)
+say("AGOLZ", get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": "owner:SCGISAdmin", "num": 100, "f": "json"}), 9000))
+os.makedirs("probe", exist_ok=True); open("probe/sf.txt", "w").write("\n".join(OUT)); raise SystemExit
 def agol(q, n=25):
     t = get("https://www.arcgis.com/sharing/rest/search?" + urllib.parse.urlencode({"q": q, "num": n, "f": "json"}))
     try: say("AGOL", q, [(r.get("title"), r.get("owner"), r.get("type"), r.get("url")) for r in json.loads(t)["results"]])
