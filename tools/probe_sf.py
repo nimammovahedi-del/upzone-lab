@@ -23,6 +23,25 @@ def sample(u, env, n=3, where="1=1"):
     try: say("SAMPLE", u, json.dumps([f["attributes"] for f in json.loads(t)["features"]])[:3000])
     except Exception: say("SAMPLE", u, t[:300])
 OAK = "-122.28,37.79,-122.25,37.82"; SJ = "-121.90,37.32,-121.87,37.35"; SAC = "-121.50,38.57,-121.47,38.59"; SM = "-122.33,37.55,-122.30,37.58"; LAE = "-118.38,34.05,-118.35,34.08"
+AC = "https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/arcgis/rest/services/Parcels/FeatureServer"
+fields(AC); fields(AC + "/0"); count(AC + "/0", OAK); sample(AC + "/0", OAK, 4)
+SCC = "https://maps.santaclaracounty.gov/server/rest/services/opendata/SCCGISHUB/MapServer/116"
+sample(SCC, SJ, 4, "APN IS NOT NULL")
+SJO = "https://geo.sanjoseca.gov/server/rest/services/OPN/OPN_OpenDataService/MapServer"
+fields(SJO + "/270"); sample(SJO + "/270", SJ, 3)
+# Sacramento: hub search for parcels with land use
+for q in ("Sacramento County parcels", "Sacramento parcels land use", "Sacramento assessor parcels"):
+    t = get("https://hub.arcgis.com/api/v3/datasets?" + urllib.parse.urlencode({"q": q, "page[size]": 12}))
+    try: say("HUB", q, [(d["attributes"].get("name"), d["attributes"].get("url")) for d in json.loads(t)["data"]])
+    except Exception: say("HUB", q, t[:300])
+fields("https://mapservices.gis.saccounty.gov/arcgis/rest/services/CITY_of_SACRAMENTO/MapServer")
+# San Mateo GeoJSON: first feature properties
+import io, zipfile
+try:
+    z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen("https://gis-data-downloads.s3-us-west-1.amazonaws.com/SAN_MATEO_COUNTY_ACTIVE_PARCELS_GEOJSON.zip", timeout=300).read()))
+    t = z.open(z.namelist()[0]).read(6000).decode("utf-8", "replace"); say("SMHEAD", t[:6000])
+except Exception as e: say("SMERR", e)
+os.makedirs("probe", exist_ok=True); open("probe/sf.txt", "w").write("\n".join(OUT)); raise SystemExit
 G = "https://mapservices.gis.saccounty.gov/arcgis/rest/services"
 say("SACDIR", get(G + "?f=json", 4000))
 for svc in ("PARCELS", "ASSESSOR"):
