@@ -1,0 +1,31 @@
+name: SB 79 Bay Area run (Alameda, Santa Clara, San Mateo)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["pipeline/bay.py", ".github/workflows/bay.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "7 11 * * 1"
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: bay, cancel-in-progress: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install shapely pyproj
+      - run: python pipeline/bay.py
+      - name: Publish outputs to the runs-bay branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          du -sh out/bay; cp -r out/bay /tmp/bay
+          git checkout --orphan bay-tmp && git rm -rfq . && git clean -fdxq && cp -r /tmp/bay/* . && git add -A
+          git commit -qm "Bay Area run ${GITHUB_SHA::7}" && git push -f origin bay-tmp:runs-bay
+      - name: Rebuild and deploy the site with the new numbers
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run beverly-hills.yml --ref "${GITHUB_REF_NAME}"

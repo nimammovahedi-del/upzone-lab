@@ -199,11 +199,13 @@ NOTES = {
 stop_pts = {}
 # cities whose only "lots" are assessor tax-area mislabels far from the city (Agoura Hills: one Boyle Heights parcel)
 STRAY = {"agoura-hills"}
+ROOM_ONLY_OK = False
 for RDIR in RDIRS:
     if not os.path.exists(f"{RDIR}/index.json"): continue
     for c in json.load(open(f"{RDIR}/index.json"))["cities"]:
         if c["slug"] in STRAY: continue
         d = f"{RDIR}/{c['slug']}"
+        if json.load(open(f"{d}/summary.json")).get("today") is False and not ROOM_ONLY_OK: continue   # room-only regions: shown once the pages support them
         L = json.load(open(f"{d}/lots.json")); A = json.load(open(f"{d}/addr.json")); C = L["cols"]
         geoms = {}
         with gzip.open(f"{d}/lots.ndjson.gz", "rt") as fh:
