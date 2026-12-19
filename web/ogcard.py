@@ -34,7 +34,7 @@ def _short(n):
     return f"{n:,.0f}"
 
 
-def card(path, kicker, title, room, today, line, foot="densable.pages.dev"):
+def card(path, kicker, title, room, today, line, foot="densable.pages.dev", known=True):
     """kicker: small label; title: place name; room/today: homes; line: one sentence under the number."""
     if Image is None: return False
     W, H, P = 1200, 630, 72
@@ -52,6 +52,10 @@ def card(path, kicker, title, room, today, line, foot="densable.pages.dev"):
     d.text((P, 430), line, font=_fit(d, line, 30, W - 2 * P, 500), fill=MUTE)
     # bar: room vs today
     y, bh, maxw = 492, 26, W - 2 * P
+    if not known:
+        d.text((P, y), "Homes there today are not in the county's public records.", font=_font(22, 500), fill=MUTE)
+        d.text((P, H - 46), foot, font=_font(20, 500), fill=VIOLET)
+        os.makedirs(os.path.dirname(path), exist_ok=True); im.save(path, "PNG"); return True
     d.rounded_rectangle([P, y, P + maxw, y + bh], 6, fill=LAV)
     tw = max(6, int(maxw * min(1, today / room))) if room else 6
     d.rounded_rectangle([P, y, P + tw, y + bh], 6, fill=GREY)

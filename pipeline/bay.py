@@ -169,8 +169,7 @@ def fetch(args):
 # Alameda use codes (first digit, with exceptions): see propinfo.acgov.org/UseCodeList
 def ac_use(code):
     c = str(code or "").strip().zfill(4)
-    if c[:2] == "03" or c[:3] == "030": return "Government"
-    if c[0] == "0": return "Miscellaneous"
+    if c[0] == "0": return "Residential" if c[:2] in ("06", "07", "08", "09") else "Government"   # 0300 public agency, 0400-0500 utilities
     if c[0] in "127": return "Residential"
     if c[0] in "389": return "Commercial" if c not in ("9900", "9910") else "Recreational"
     if c[0] == "4": return "Industrial"
@@ -206,7 +205,7 @@ def strip_z(c):
     return [strip_z(x) for x in c] if isinstance(c[0], list) else c[:2]
 
 
-NOT_ELIGIBLE_USE = {"Government", "Recreational", "Institutional"}
+NOT_ELIGIBLE_USE = {"Government", "Recreational", "Institutional", "Unknown, very large"}
 by_city = collections.defaultdict(dict)
 for cty, geom, pr in raw:
     try:
@@ -230,17 +229,19 @@ for cty, geom, pr in raw:
     if use is None: use = "Unknown" if ad else "Government"      # no street address: usually public land, streets or common areas
     city = city_of(g, cty, situs) or f"Unincorporated {cty} County"
     key = (round(g.centroid.x), round(g.centroid.y), round(g.area))
-    lots = by_city[(cty, city)]
+    lots = by_city[city]
     if key in lots:                                               # stacked condo parcels share one footprint
         m = lots[key]; m["lv"] += lv; m["iv"] += iv
         if not m["ad"] and ad: m["ad"] = ad
         if m["use"] == "Government" and use != "Government": m["use"] = use
         continue
-    lots[key] = dict(id=str(pr["APN"]), ad=ad, use=use, ud=ud, g=g, lv=lv, iv=iv)
+    if cty != "Alameda" and g.area >= 20 * 43560: use = "Unknown, very large"   # campuses, airfields, rail yards: use not published
+    lots[key] = dict(id=str(pr["APN"]), ad=ad, use=use, ud=ud, g=g, lv=lv, iv=iv, cty=cty)
 print("cities", len(by_city), flush=True)
 
 index = []
-for (cty, name), lots in sorted(by_city.items(), key=lambda kv: -len(kv[1])):
+for name, lots in sorted(by_city.items(), key=lambda kv: -len(kv[1])):
+    cty = collections.Counter(L["cty"] for L in lots.values()).most_common(1)[0][0]
     pop = POP.get(name) or (COUNTIES[cty][1] if name.startswith("Unincorporated") else 0)
     if not pop:
         print("no population for", name, "- assuming under 35,000", flush=True); pop = 20000

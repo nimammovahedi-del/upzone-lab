@@ -251,7 +251,7 @@ function explain(p) {
     `SB 79's minimum here: ${h} ft tall, ${dn} homes per acre, and floor space ${fr} times the lot.`,
   ];
   if (p.el) li.push(S.far ? `At ${fmt(S.hs)} sq ft per home, the floor-space limit fits ${fmt(byF)} homes on this ${fmt(p.a)} sq ft lot.` : `On this ${fmt(p.a)} sq ft lot, that's ${fmt(byD)} homes by the per-acre rule and ${fmt(byF)} by floor space at ${fmt(S.hs)} sq ft each. The smaller counts.`);
-  li.push(`Today: ${use.toLowerCase()}${p.yb ? `, built ${p.yb}` : ''}, ${p.ex === 1 ? '1 home' : fmt(p.ex) + ' homes'}.${p.lk ? ' The building is worth less than the land, a common sign a lot may be rebuilt.' : ''}`);
+  li.push(`Today: ${use.toLowerCase()}${p.yb ? `, built ${p.yb}` : ''}, ${META.cities[p.c ?? cfg.ci]?.[5] === 0 ? 'homes today not in public records' : p.ex === 1 ? '1 home' : fmt(p.ex) + ' homes'}.${p.lk ? ' The building is worth less than the land, a common sign a lot may be rebuilt.' : ''}`);
   if (isRC(p)) li.push('<b>Likely rent-controlled.</b> A building of 2 or more homes old enough to fall under local rent control. SB 79 projects can\'t demolish rent-controlled homes occupied by tenants in the past 7 years.');
   if (p.ld !== undefined && p.ld >= 0) li.push(p.ld >= dn / 2 ? `City zoning allows ${p.ld} homes per acre, at least half of SB 79's ${dn}, so the city may delay SB 79 here.` : `City zoning allows only ${p.ld} homes per acre, under half of SB 79's ${dn}, so the city can't delay SB 79 here on that ground.`);
   if (n >= 11) li.push('Projects of 11 or more homes must include some affordable homes. Rent-controlled homes occupied in the past 7 years can\'t be torn down.');
