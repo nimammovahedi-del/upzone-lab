@@ -403,10 +403,12 @@ def _rcard(nm, n, sb, st, cs):
     return f'<a class="rcard" href="{href}"><span><b>{E(nm)}</b><small>{cnt}room for {sb / 1e6:.2f}M homes</small><em>{E(st)}</em></span><span aria-hidden="true">→</span></a>'
 rcards = "".join(_rcard(*r) for r in REGS)
 x_times = TOT["sb"] / TOT["ex"]
+N_COUNTIES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][len(COUNTIES)] if len(COUNTIES) < 10 else len(COUNTIES)
 home = f"""<div class="hero4"><div class="wrap"><div class="h4grid"><div>
-<span class="kick">California SB 79 · in force since July 1, 2026</span>
-<h1 class="h-hero">California now requires taller homes near transit.</h1>
-<p class="lead">SB 79 sets a minimum height and density for lots near busy stations. Densable works out what that means for every one of them, and how it compares with what stands there today.</p>
+<span class="kick">A lot-by-lot map of California's SB 79</span>
+<h1 class="h-hero">See what you can build on any lot near transit.</h1>
+<p class="lead">Since July 2026, SB 79 lets taller, denser housing go up near busy train and bus stops. Densable checks every lot near a qualifying stop in {N_COUNTIES} counties and tells you:</p>
+<ul class="h4uses"><li><b>What one lot allows.</b> Its height, its number of homes, and what stands there now.</li><li><b>Where the room is.</b> Totals for each city and station, and the biggest sites.</li><li><b>Whether it applies yet.</b> Which cities have delayed it, and who is building nearby.</li><li><b>Numbers you can use.</b> Citations to copy, downloads, share images and embeds.</li></ul>
 {SEARCH_BOX("q-home", "Address, station or city")}
 </div><div class="h4vis"><div class="ba" id="ba"><img src="img/street-3d.webp" alt="3D view of lots around Wilshire / La Cienega in Los Angeles, with SB 79's minimum heights in violet" width="1018" height="530"><div class="ba-old" aria-hidden="true"><img src="img/street-3d.webp" alt="" width="1018" height="530"></div>
 <div class="ba-line" aria-hidden="true"><span>⇆</span></div><span class="chip l">Today</span><span class="chip r">Under SB 79</span>
@@ -454,7 +456,7 @@ home = f"""<div class="hero4"><div class="wrap"><div class="h4grid"><div>
 
 
 
-<section class="chapter white" id="use"><div class="wrap"><span class="chap-k">Find your place</span><h2 class="h2">Search an address, or start with a region.</h2>
+<section class="chapter white" id="use"><div class="wrap"><span class="chap-k">Start here</span><h2 class="h2">Search an address, or open a region's map.</h2>
 <div class="rcards">{rcards}</div>
 <div class="find2"><div><span class="chap-k">How Densable counts</span><ol class="how4"><li><b>Find the stations</b>The state's official stop maps mark every qualifying stop and its tier.</li><li><b>Apply the law to each lot</b>Each lot's distance to the nearest entrance sets what SB 79 requires.</li><li><b>Compare with today</b>Homes that fit at 800 sq ft each, minus the homes already there.</li><li><b>Track the pushback</b>Delays, exemptions and lawsuits, city by city.</li></ol>
 <p class="fine">Checked against Beverly Hills, the one city that published its own count: within {abs(round((BH['totals']['sb79_homes'] / REF - 1) * 100))}%. <a href="method/">Method and limits</a> · <a href="method/#reuse">Download every lot</a></p></div>
@@ -472,7 +474,7 @@ EMBED_CSS = "body{margin:0;font:15px/1.45 Manrope,system-ui,sans-serif;color:#14
 ogcard.card(f"{DST}/img/og/home.png", "California SB 79", f"{len(CITIES)} cities near transit", TOT["sb"], TOT["ex"],
             f"Near {TOT['st']} stations in {AREA}, {times(TOT['sb'], TOT['ex'])}.")
 open(f"{DST}/index.html", "w").write(page("Densable · What SB 79 allows near transit, lot by lot",
-     f"See what California's SB 79 allows on every lot near a station in {AREA_ALL}, compared with today and with city zoning.", home, light=True,
+     f"Look up what California's SB 79 transit housing law allows on any lot near a station in {AREA_ALL}: height, homes, what stands there now, and whether the city has delayed it.", home, light=True,
      head=OG("img/og/home.png") if os.path.exists(f"{DST}/img/og/home.png") else ""))
 
 # ---------- cities index ----------
