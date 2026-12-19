@@ -26,13 +26,13 @@ const homes = (p, hs = S.hs, far = S.far) => {
 
 // ---------- state, read from and written to the URL ----------
 const Q = new URLSearchParams(location.search);
-const S = { hs: 800, far: false, mode: 'gap', rings: true, d3: 'off', lot: 0, ex: -1, yb: 0, ring: 2640, lk: false, uses: null, sel: null };
+const S = { hs: 800, far: false, mode: 'gap', rings: true, d3: 'off', lot: 0, ex: -1, yb: 0, ring: 2640, lk: false, rc: false, uses: null, sel: null };
 const allUses = $$('#f-use input').map(i => +i.value);
 const MODES_OK = ['gap', 'sb', 'd', 'city'];
 (() => {
   const f = Q.get('f'); if (f) for (const t of f.split('_')) {
     const m = t.match(/^([a-z]+)(.*)$/); if (!m) continue; const [, k, v] = m;
-    if (k === 'lot') S.lot = +v; else if (k === 'ex') S.ex = +v; else if (k === 'yb') S.yb = +v; else if (k === 'r') S.ring = +v; else if (k === 'lk') S.lk = true;
+    if (k === 'lot') S.lot = +v; else if (k === 'ex') S.ex = +v; else if (k === 'yb') S.yb = +v; else if (k === 'r') S.ring = +v; else if (k === 'lk') S.lk = true; else if (k === 'rc') S.rc = true;
     else if (k === 'u') S.uses = new Set(v.split('.').map(Number));
   }
   const v = Q.get('v'); if (v) for (const t of v.split('_')) {
@@ -44,7 +44,7 @@ if (!MODES_OK.includes(S.mode)) S.mode = 'gap'; if (!['off', 'sb', 'today', 'bot
 const usesOn = () => S.uses && S.uses.size < allUses.length ? S.uses : null;
 function stateQuery() {
   const f = [], v = [];
-  if (S.lot) f.push('lot' + S.lot); if (S.ex >= 0) f.push('ex' + S.ex); if (S.yb) f.push('yb' + S.yb); if (S.ring < 2640) f.push('r' + S.ring); if (S.lk) f.push('lk');
+  if (S.lot) f.push('lot' + S.lot); if (S.ex >= 0) f.push('ex' + S.ex); if (S.yb) f.push('yb' + S.yb); if (S.ring < 2640) f.push('r' + S.ring); if (S.lk) f.push('lk'); if (S.rc) f.push('rc');
   const u = usesOn(); if (u) f.push('u' + [...u].join('.'));
   if (S.hs !== 800) v.push('h' + S.hs); if (S.far) v.push('far'); if (!S.rings) v.push('norings'); if (S.mode !== 'gap') v.push('m' + S.mode); if (S.d3 !== 'off') v.push('3' + S.d3);
   const q = new URLSearchParams();
@@ -53,7 +53,10 @@ function stateQuery() {
   return q.toString().replace(/%2C/g, ',');
 }
 const writeURL = () => history.replaceState(null, '', location.pathname + (stateQuery() ? '?' + stateQuery() : '') + location.hash);
-const pass = p => p.a >= S.lot && (S.ex < 0 || p.ex <= S.ex) && (!S.yb || (p.yb > 0 && p.yb < S.yb)) && p.di <= S.ring && (!S.lk || p.lk === 1) && (!usesOn() || S.uses.has(p.u));
+const RCY = META.rc || [];
+const isRC = p => { const y = RCY[p.c ?? cfg.ci] || 0; return y > 0 && p.ex >= 2 && p.yb > 0 && p.yb < y; };
+const RCX = () => ['all', ['>=', G('ex'), 2], ['>', G('yb'), 0], ['<', G('yb'), ['at', G('c'), ['literal', RCY.length ? RCY : [0]]]]];
+const pass = p => p.a >= S.lot && (S.ex < 0 || p.ex <= S.ex) && (!S.yb || (p.yb > 0 && p.yb < S.yb)) && p.di <= S.ring && (!S.lk || p.lk === 1) && (!S.rc || !isRC(p)) && (!usesOn() || S.uses.has(p.u));
 
 // ---------- map expressions ----------
 const G = k => ['get', k];
@@ -70,6 +73,7 @@ function FX() {
   if (S.ex >= 0) c.push(['<=', G('ex'), S.ex]);
   if (S.yb) c.push(['>', G('yb'), 0], ['<', G('yb'), S.yb]);
   if (S.lk) c.push(['==', G('lk'), 1]);
+  if (S.rc) c.push(['!', RCX()]);
   const u = usesOn(); if (u) c.push(['in', G('u'), ['literal', [...u]]]);
   return c;
 }
@@ -159,7 +163,7 @@ function styleMap() {
   legend(); $('#fcount').textContent = nFilters() ? `(${nFilters()})` : ''; writeURL(); schedule();
   if (S.selP) explain(S.selP);
 }
-const nFilters = () => (S.lot ? 1 : 0) + (S.ex >= 0 ? 1 : 0) + (S.yb ? 1 : 0) + (S.ring < 2640 ? 1 : 0) + (S.lk ? 1 : 0) + (usesOn() ? 1 : 0);
+const nFilters = () => (S.lot ? 1 : 0) + (S.ex >= 0 ? 1 : 0) + (S.yb ? 1 : 0) + (S.ring < 2640 ? 1 : 0) + (S.lk ? 1 : 0) + (S.rc ? 1 : 0) + (usesOn() ? 1 : 0);
 
 // ---------- 3D heights ----------
 // Each counted lot rises to SB 79's minimum height, drawn storey by storey (10.5 ft each, with a thin gap
@@ -248,6 +252,7 @@ function explain(p) {
   ];
   if (p.el) li.push(S.far ? `At ${fmt(S.hs)} sq ft per home, the floor-space limit fits ${fmt(byF)} homes on this ${fmt(p.a)} sq ft lot.` : `On this ${fmt(p.a)} sq ft lot, that's ${fmt(byD)} homes by the per-acre rule and ${fmt(byF)} by floor space at ${fmt(S.hs)} sq ft each. The smaller counts.`);
   li.push(`Today: ${use.toLowerCase()}${p.yb ? `, built ${p.yb}` : ''}, ${p.ex === 1 ? '1 home' : fmt(p.ex) + ' homes'}.${p.lk ? ' The building is worth less than the land, a common sign a lot may be rebuilt.' : ''}`);
+  if (isRC(p)) li.push('<b>Likely rent-controlled.</b> A building of 2 or more homes old enough to fall under local rent control. SB 79 projects can\'t demolish rent-controlled homes occupied by tenants in the past 7 years.');
   if (p.ld !== undefined && p.ld >= 0) li.push(p.ld >= dn / 2 ? `City zoning allows ${p.ld} homes per acre, at least half of SB 79's ${dn}, so the city may delay SB 79 here.` : `City zoning allows only ${p.ld} homes per acre, under half of SB 79's ${dn}, so the city can't delay SB 79 here on that ground.`);
   if (n >= 11) li.push('Projects of 11 or more homes must include some affordable homes. Rent-controlled homes occupied in the past 7 years can\'t be torn down.');
   if (p.a >= 435600) li.push('<b>Very large lot.</b> Sites this big, like malls or rail yards, may not build out fully. Check before quoting.');
@@ -310,8 +315,8 @@ $('#lst-q').addEventListener('input', () => { page = 0; drawList(); });
 const csvCell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v;
 $('#dl-view').onclick = () => {
   const r = rowsNow(); if (!r.length) { toast('Zoom in to street level first'); return; }
-  const head = ['assessor_id', 'address', 'city', 'land_use', 'lot_sq_ft', 'homes_today', 'year_built', 'station', 'tier', 'feet_to_station', 'sb79_height_ft', 'sb79_homes_per_acre', 'sb79_far', `room_for_homes_${S.hs}sf`, 'extra_homes', 'likely_rebuild', 'land_value', 'building_value', 'longitude', 'latitude'];
-  const lines = [head.join(',')].concat(r.map(({ p, at, s, g }) => { const [h, dn, fr] = std(p.t, p.di); return [p.id, p.ad || '', cityName(p.c), META.uses[p.u], p.a, p.ex, p.yb || '', META.stations[p.st]?.[0], p.t, p.di, h, dn, fr, s.toFixed(1), g.toFixed(1), p.lk ? 'yes' : 'no', p.lv * 1000, p.iv * 1000, at[0].toFixed(6), at[1].toFixed(6)].map(csvCell).join(','); }));
+  const head = ['assessor_id', 'address', 'city', 'land_use', 'lot_sq_ft', 'homes_today', 'year_built', 'station', 'tier', 'feet_to_station', 'sb79_height_ft', 'sb79_homes_per_acre', 'sb79_far', `room_for_homes_${S.hs}sf`, 'extra_homes', 'likely_rebuild', 'likely_rent_controlled', 'land_value', 'building_value', 'longitude', 'latitude'];
+  const lines = [head.join(',')].concat(r.map(({ p, at, s, g }) => { const [h, dn, fr] = std(p.t, p.di); return [p.id, p.ad || '', cityName(p.c), META.uses[p.u], p.a, p.ex, p.yb || '', META.stations[p.st]?.[0], p.t, p.di, h, dn, fr, s.toFixed(1), g.toFixed(1), p.lk ? 'yes' : 'no', isRC(p) ? 'yes' : 'no', p.lv * 1000, p.iv * 1000, at[0].toFixed(6), at[1].toFixed(6)].map(csvCell).join(','); }));
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' })); a.download = `densable-lots-in-view-${r.length}.csv`; a.click();
 };
 
@@ -342,6 +347,7 @@ TABS.forEach((t, i) => {
 const F = { lot: '#f-lot', ex: '#f-ex', yb: '#f-yb', ring: '#f-ring' };
 for (const [k, sel] of Object.entries(F)) { $(sel).value = S[k]; $(sel).addEventListener('change', e => { S[k] = +e.target.value; styleMap(); }); }
 $('#f-lk').checked = S.lk; $('#f-lk').addEventListener('change', e => { S.lk = e.target.checked; styleMap(); });
+if ($('#f-rc')) { $('#f-rc').checked = S.rc; $('#f-rc').addEventListener('change', e => { S.rc = e.target.checked; styleMap(); }); if (cfg.ci >= 0 && !(META.rc || [])[cfg.ci]) $('#f-rc-w').hidden = true; }
 const syncUses = () => $$('#f-use input').forEach(i => i.checked = !S.uses || S.uses.has(+i.value));
 syncUses();
 $('#f-use').addEventListener('change', () => { S.uses = new Set($$('#f-use input').filter(i => i.checked).map(i => +i.value)); styleMap(); });
@@ -349,7 +355,7 @@ const indus = $$('#f-use input').filter(i => /industrial/i.test(i.parentElement.
 if ($('#f-ind')) { $('#f-ind').checked = indus.length && indus.every(i => S.uses && !S.uses.has(+i.value)); $('#f-ind').addEventListener('change', e => { const set = new Set(S.uses || allUses); indus.forEach(i => e.target.checked ? set.delete(+i.value) : set.add(+i.value)); S.uses = set; syncUses(); styleMap(); }); }
 $('#f-all').onclick = () => { S.uses = null; syncUses(); styleMap(); };
 $('#f-none').onclick = () => { S.uses = new Set(); syncUses(); styleMap(); };
-$('#f-reset').onclick = () => { Object.assign(S, { lot: 0, ex: -1, yb: 0, ring: 2640, lk: false, uses: null }); for (const [k, sel] of Object.entries(F)) $(sel).value = S[k]; $('#f-lk').checked = false; syncUses(); styleMap(); };
+$('#f-reset').onclick = () => { Object.assign(S, { lot: 0, ex: -1, yb: 0, ring: 2640, lk: false, rc: false, uses: null }); for (const [k, sel] of Object.entries(F)) $(sel).value = S[k]; $('#f-lk').checked = false; if ($('#f-rc')) $('#f-rc').checked = false; syncUses(); styleMap(); };
 if (cfg.ci >= 0 && !cfg.local) $('#v-mode [data-m=city]')?.remove();
 $$('#v-mode button').forEach(b => { b.setAttribute('aria-pressed', b.dataset.m === S.mode); b.addEventListener('click', () => { S.mode = b.dataset.m; $$('#v-mode button').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#v-note').textContent = MODES[S.mode].note; styleMap(); }); });
 $('#v-note').textContent = MODES[S.mode].note;
@@ -366,7 +372,7 @@ const loadCols = async () => COLS ||= (await (await fetch(`${BASE}data/${cfg.slu
 if ($('#f-whole')) $('#f-whole').onclick = async () => {
   $('#whole-o').textContent = 'Counting…'; const C = await loadCols(); let k = 0, s = 0, ex = 0, g = 0;
   for (let i = 0; i < C.id.length; i++) {
-    const p = { a: C.a[i], ex: C.ex[i], yb: C.yb[i], t: C.t[i], di: C.di[i], u: C.u[i], el: C.el[i], lk: (C.yb[i] || 0) < 2000 && C.iv[i] < C.lv[i] && C.ex[i] <= 2 ? 1 : 0 };
+    const p = { a: C.a[i], ex: C.ex[i], yb: C.yb[i], t: C.t[i], di: C.di[i], u: C.u[i], el: C.el[i], c: cfg.ci, lk: (C.yb[i] || 0) < 2000 && C.iv[i] < C.lv[i] && C.ex[i] <= 2 ? 1 : 0 };
     if (!p.el || !pass(p)) continue; const h = homes(p); k++; s += h; ex += p.ex; g += Math.max(0, h - p.ex);
   }
   $('#whole-o').innerHTML = `Across all of ${esc(cfg.name)}${nFilters() ? ', with these filters' : ''}: <b>${fmt(k)}</b> lots, room for <b>${fmt(s)}</b> homes, <b>${fmt(ex)}</b> today, <b>+${fmt(g)}</b> extra.`;
