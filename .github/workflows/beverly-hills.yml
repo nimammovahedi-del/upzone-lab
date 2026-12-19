@@ -14,7 +14,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install shapely pyproj pytest && python -m pytest -q tests
+      - run: pip install shapely pyproj pytest pillow && python -m pytest -q tests
+      - name: Font for share images
+        run: curl -sfL -o /tmp/Manrope.ttf "https://github.com/google/fonts/raw/main/ofl/manrope/Manrope%5Bwght%5D.ttf" && echo "DENSABLE_FONT=/tmp/Manrope.ttf" >> "$GITHUB_ENV" || echo "font download failed, using DejaVu"
       - run: sudo apt-get update -q && sudo apt-get install -y -q tippecanoe
       - run: python pipeline/beverly_hills.py
       - name: Pull the latest region run (every LA County city)

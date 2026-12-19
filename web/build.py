@@ -10,7 +10,7 @@ Writes pages, per-city summaries and downloads, a county-wide address index for 
 and (when tippecanoe is installed) two vector tilesets: every lot (z13-15, complete, carrying
 everything the lot explainer needs) and a clustered overview (z7-13).
 """
-import collections, csv, gzip, html, json, math, os, re, shutil, subprocess, sys
+import collections, csv, datetime, gzip, html, json, math, os, re, shutil, subprocess, sys
 SRC = sys.argv[1] if len(sys.argv) > 1 else "out"
 DST = sys.argv[2] if len(sys.argv) > 2 else "site"
 RDIRS = [d for d in sys.argv[3:] if os.path.exists(f"{d}/index.json")] or [os.path.join(SRC, "region")]
@@ -452,8 +452,18 @@ home = f"""<div class="hero4"><div class="wrap"><div class="h4grid"><div>
 </div></section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script id="homedata" type="application/json">{home_data}</script><script type="module" src="home.js"></script>"""
+SITE_URL = "https://densable.pages.dev/"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ogcard
+OG = lambda rel: f'<meta property="og:image" content="{SITE_URL}{rel}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
+COUNTY_NAME = {"Los Angeles": "Los Angeles County", "San Diego": "San Diego County", "San Francisco": "San Francisco"}
+EMBED_CSS = "body{margin:0;font:15px/1.45 Manrope,system-ui,sans-serif;color:#14112A;background:#F3F1FB}a{color:#5B3DF5}.e{padding:16px 18px;max-width:640px}.k{font:500 12px 'Roboto Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:#585B6E}h1{font-size:22px;margin:4px 0 2px}.n{font-size:40px;font-weight:700;color:#D9481E;line-height:1.1}.n small{font-size:16px;color:#14112A;font-weight:600}.bar{height:16px;background:#DCD3FF;border-radius:4px;margin:12px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:#9A94B8}.row{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#585B6E;flex-wrap:wrap}.src{font-size:12px;color:#585B6E;margin-top:10px}"
+
+ogcard.card(f"{DST}/img/og/home.png", "California SB 79", f"{len(CITIES)} cities near transit", TOT["sb"], TOT["ex"],
+            f"Near {TOT['st']} stations in {AREA}, {times(TOT['sb'], TOT['ex'])}.")
 open(f"{DST}/index.html", "w").write(page("Densable · What SB 79 allows near transit, lot by lot",
-     f"See what California's SB 79 allows on every lot near a station in {AREA}, compared with today and with city zoning.", home, light=True))
+     f"See what California's SB 79 allows on every lot near a station in {AREA}, compared with today and with city zoning.", home, light=True,
+     head=OG("img/og/home.png") if os.path.exists(f"{DST}/img/og/home.png") else ""))
 
 # ---------- cities index ----------
 mx = max(c["extra"] for c in CITIES)
@@ -521,6 +531,53 @@ def copy_cite(id_, text):
 
 ZSRC = {"Los Angeles": "the base zone in SCAG's 2024 regional zoning data (the City of Los Angeles by its own zone codes, other cities by SCAG's standard zone classes)",
         "San Francisco": "San Francisco's zoning map (DataSF)", "San Diego": "the City of San Diego's official zoning map"}
+# ---------- new-housing permits near stations ----------
+PERMITS, PERMIT_SINCE = collections.defaultdict(list), None
+for d in sys.argv[3:]:
+    if not os.path.exists(f"{d}/permits.json"): continue
+    pj = json.load(open(f"{d}/permits.json")); PERMIT_SINCE = pj["since"]
+    # San Francisco files several permits per project (site permit, addenda): keep one per address and home count
+    _dd = {}
+    for pm in pj["permits"]:
+        k = (pm["src"], pm["id"]) if pm["src"] != "sf" else ("sf", pm["ad"], pm["units"])
+        if k not in _dd or (pm["status"] == "issued", pm["date"]) > (_dd[k]["status"] == "issued", _dd[k]["date"]): _dd[k] = pm
+    pj["permits"] = list(_dd.values())
+    from shapely.strtree import STRtree as _T
+    from shapely.geometry import Point as _P
+    _sp = [(_P(lon * 92.4, lat * 111.0), nm, ci) for nm, ci, lon, lat in STATIONS]   # km, good enough at 34-38N
+    _tr = _T([q for q, _, _ in _sp])
+    for pm in pj["permits"]:
+        pt = _P(pm["lon"] * 92.4, pm["lat"] * 111.0); best = None
+        for i in _tr.query(pt, predicate="dwithin", distance=0.805):
+            dist = pt.distance(_sp[i][0])
+            if best is None or dist < best[0]: best = (dist, i)
+        if best is None: continue
+        pm["ft"] = round(best[0] * 3281); pm["station"] = _sp[best[1]][1]
+        _own = {"la": "los-angeles", "sf": "san-francisco"}.get(pm["src"])     # each dataset covers one city
+        _slugs = [x[0] for x in META["cities"]]
+        PERMITS[_slugs.index(_own) if _own in _slugs else _sp[best[1]][2]].append(pm)
+    print("permits near stations", sum(len(v) for v in PERMITS.values()), flush=True)
+if PERMITS:
+    with open(f"{DST}/data/permits-near-stations.csv", "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["city", "station", "feet_to_station", "status", "date", "address", "net_new_homes", "permit", "mentions_sb79", "description"])
+        for ci, ps in PERMITS.items():
+            for pm in ps: w.writerow([META["cities"][ci][1], pm["station"], pm["ft"], pm["status"], pm["date"], pm["ad"], pm["units"] or "", pm["id"], "yes" if pm.get("sb79") else "", pm["desc"]])
+PSRC = {"la": ("LADBS building permits", "https://data.lacity.org/"), "sf": ("DBI building permits", "https://data.sfgov.org/")}
+
+
+def permits_html(ci, depth=2):
+    ps = PERMITS.get(ci)
+    if not ps: return ""
+    n_home = sum(p["units"] or 0 for p in ps); iss = [p for p in ps if p["status"] == "issued"]
+    unk = sum(1 for p in ps if not p["units"])
+    since = datetime.date.fromisoformat(PERMIT_SINCE).strftime("%B %-d, %Y")
+    top = sorted(ps, key=lambda p: -(p["units"] or 0))[:6]
+    li = "".join(f'<li><b>{E(p["ad"].title())}</b> <span class="mono">{fmt(p["units"]) + " homes" if p["units"] else "homes not stated"}</span><small>{"Issued" if p["status"] == "issued" else "Filed"} {E(p["date"])} · {fmt(p["ft"])} ft from {E(p["station"])}{" · cites SB 79" if p.get("sb79") else ""}</small></li>' for p in top)
+    s79 = sum(1 for p in ps if p.get("sb79"))
+    src = PSRC.get(ps[0]["src"], ("city permits", ""))
+    return f"""<div class="ob"><h2>New housing near stations since SB 79</h2><p class="src">Since {since}, <b>{fmt(len(ps))}</b> building permits for new housing were filed or issued within half a mile of a station here ({fmt(len(iss))} issued), adding about <b>{fmt(n_home)}</b> homes{f"; {unk} don't state a count" if unk else ""}. {"None" if not s79 else fmt(s79)} of them cite SB 79 in the permit text, so most use other programs such as density bonuses or the city's own incentives.</p><ul class="plist">{li}</ul><p class="src">From <a href="{src[1]}">{src[0]}</a>, updated weekly.{" Home counts are read from the permit description." if ps[0]["src"] == "la" else " Several permits for one project are counted once."} <a href="{'../' * depth}data/permits-near-stations.csv" download>All permits near stations (CSV)</a></p></div>"""
+
+
 # ---------- city pages ----------
 for ci, c in enumerate(CITIES):
     slug = c["slug"]; sm = SUMS[slug]; ct = sm["totals"]; nm = sm["name"]; local = sm["has_local"]
@@ -551,6 +608,14 @@ for ci, c in enumerate(CITIES):
         if lc["sb79_same"]:
             zone_html = f"""<div class="ob"><h2>City zoning versus SB 79</h2><p class="src">On the {fmt(lc['lots'])} lots where the base zone sets a unit limit, today's zoning allows about <b>{fmt(lc['local_homes'])}</b> homes, {lc['local_homes'] / lc['sb79_same'] * 100:.0f}% of SB 79's {fmt(lc['sb79_same'])}. <b>{fmt(lc['half_pass'])}</b> of them already allow half of SB 79's density, the test a city must meet to keep its own rules on a lot.{unread}</p>{dumbbells(zones, "zone", "zones", fly=False, limit=6, lo_lab="city", hi_lab="SB 79", v_lab="Gap")}<p class="src">Estimated from {src}. Overlays, specific plans, height limits and density bonuses are not applied.</p></div>"""
     big = f'<p class="src">{ct["big"]} very large lots (10 acres or more) are counted. Big sites such as malls or rail yards may not build out fully; check them before quoting.</p>' if ct["big"] else ""
+    og_ok = ogcard.card(f"{DST}/img/og/{slug}.png", COUNTY_NAME.get(c["county"], c["county"]), nm, ct["sb79_homes"], ct["existing"],
+                        f"Near {len(sm['by_station'])} transit stations, {times(ct['sb79_homes'], ct['existing'])}.")
+    ex_w = min(100, ct["existing"] / ct["sb79_homes"] * 100) if ct["sb79_homes"] else 0
+    os.makedirs(f"{DST}/embed/{slug}", exist_ok=True)
+    open(f"{DST}/embed/{slug}/index.html", "w").write(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{E(nm)} · SB 79 · Densable</title><style>{EMBED_CSS}</style></head><body><div class="e">
+<div class="k">SB 79 · {E(COUNTY_NAME.get(c["county"], c["county"]))}</div><h1>{E(nm)}</h1><div class="n">{fmt(ct['sb79_homes'])} <small>homes of room near {len(sm['by_station'])} stations</small></div>
+<div class="bar" role="img" aria-label="Homes today, {fmt(ct['existing'])}, against room for {fmt(ct['sb79_homes'])}"><i style="width:{ex_w:.1f}%"></i></div><div class="row"><span>Today: {fmt(ct['existing'])} homes</span><span>{times(ct['sb79_homes'], ct['existing'])}</span></div>
+<p class="src">Room under SB 79's minimum standards, at 800 sq ft a home. <a href="{SITE_URL}cities/{slug}/" target="_blank" rel="noopener">See every lot on Densable</a></p></div></body></html>""")
     cite = f"Densable analysis of SB 79, Dec. 2026: lots near {nm}'s qualifying transit stations have room for about {fmt(ct['sb79_homes'])} homes at 800 sq ft each under SB 79's minimum standards, versus {fmt(ct['existing'])} there today."
     overview = f"""{kpis(ct, len(sm['by_station']))}{status}
 <div class="ob"><h2>How sure is that number?</h2><p class="src">It depends on home size. From about <b>{fmt(lo_)}</b> homes if they average 1,750 sq ft to <b>{fmt(hi_)}</b> at 500 sq ft.</p>{spark(rng, sm['far_only_800'])}</div>
@@ -558,8 +623,9 @@ for ci, c in enumerate(CITIES):
 <div class="ob"><h2>By station</h2><p class="src">Choose a station to fly there. Each lot counts toward its strongest station.</p>{st_html}</div>
 {top_html(sm.get("top", []))}
 <div class="ob"><h2>By land use today</h2><p class="src">What stands on these lots now, in the county assessor's categories.</p>{use_html}</div>
-{rent_html}{zone_html}{big}
-<div class="ob"><h2>Use these numbers</h2>{copy_cite("cite", E(cite))} <a class="btn-s" href="../../data/{slug}/lots.csv" download>All lots (CSV)</a> <a class="btn-s" href="../../method/">Method</a></div>"""
+{permits_html(gci)}{rent_html}{zone_html}{big}
+<div class="ob"><h2>Use these numbers</h2>{copy_cite("cite", E(cite))} <a class="btn-s" href="../../data/{slug}/lots.csv" download>All lots (CSV)</a> {'<a class="btn-s" href="../../img/og/' + slug + '.png" download>Share image</a> ' if og_ok else ''}<a class="btn-s" href="../../method/">Method</a>
+<details class="embed"><summary>Embed this chart</summary><p class="src">Paste this into a web page or article to show {E(nm)}'s numbers, updated weekly.</p><label class="sr" for="emb">Embed code</label><textarea id="emb" readonly rows="3">&lt;iframe src="{SITE_URL}embed/{slug}/" title="SB 79 room for homes in {E(nm)}, by Densable" width="100%" height="220" style="border:0;max-width:640px" loading="lazy"&gt;&lt;/iframe&gt;</textarea><button class="copy" type="button" data-copy-raw="#emb">Copy embed code</button></details></div>"""
     head_html = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Densable</a> / <a href="../">Cities</a> / <span aria-current="page">{E(nm)}</span></nav>
 <h1 class="ch1">{E(nm)}</h1><p class="csub">Room for about <b>{fmt(ct['sb79_homes'])}</b> homes near {len(sm['by_station'])} stations, {times(ct['sb79_homes'], ct['existing'])}. <span class="tag">{tiers} · {ring}</span></p>"""
     us = [(USES.index(u["use"]), u["use"]) for u in sm["by_use"]]
@@ -567,7 +633,7 @@ for ci, c in enumerate(CITIES):
     body = app_shell(head_html, overview, cfg, 2, slug, us)
     os.makedirs(f"{DST}/cities/{slug}", exist_ok=True)
     open(f"{DST}/cities/{slug}/index.html", "w").write(page(f"{nm} · Densable", f"What SB 79 allows near {nm}'s transit stations, lot by lot.", body, "cities", light=True, depth=2,
-         head='<link rel="stylesheet" href="../../vendor/maplibre-gl.css">', footer=False))
+         head='<link rel="stylesheet" href="../../vendor/maplibre-gl.css">' + (OG(f"img/og/{slug}.png") if og_ok else ""), footer=False))
 
 # ---------- county map ----------
 def cbounds(cs): return [min(c["bounds"][0] for c in cs), min(c["bounds"][1] for c in cs), max(c["bounds"][2] for c in cs), max(c["bounds"][3] for c in cs)]
@@ -677,13 +743,18 @@ _kinds = "".join(f'<li><span class="pill {cls}">{E(lab)}</span> {E(m)}</li>' for
 _rest = sorted((c for c in CITIES if c["slug"] not in _known), key=lambda c: -c["sb79_homes"])
 _rest_room = sum(c["sb79_homes"] for c in _rest)
 _rest_html = "".join(f'<li data-name="{E(c["name"].lower())}"><a href="../cities/{c["slug"]}/">{E(c["name"])}</a> <span class="src">{fmt(c["sb79_homes"])}</span></li>' for c in _rest)
+_perm = ""
+if PERMITS:
+    _pr = "".join(f'<li><a href="../cities/{META["cities"][ci][0]}/">{E(META["cities"][ci][1])}</a> <span class="src">{fmt(len(ps))} permits, about {fmt(sum(p["units"] or 0 for p in ps))} homes{", " + str(sum(1 for p in ps if p.get("sb79"))) + " cite SB 79" if any(p.get("sb79") for p in ps) else ""}</span></li>' for ci, ps in sorted(PERMITS.items(), key=lambda kv: -sum(p["units"] or 0 for p in kv[1])))
+    _perm = f"""<div class="card pad top"><h2 class="h3">Is anyone building?</h2><p class="src">New-housing building permits filed or issued within half a mile of a station since {datetime.date.fromisoformat(PERMIT_SINCE).strftime("%B %-d, %Y")}, from city open data (Los Angeles and San Francisco so far). Few cite SB 79 by name: most projects use density bonuses or local incentives, and SB 79 is delayed in both cities.</p><ul class="dlgrid">{_pr}</ul><p class="src"><a href="../data/permits-near-stations.csv" download>All permits near stations (CSV)</a></p></div>"""
 status = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Status</span><h1 class="h2">Where each city stands</h1><p class="lead">SB 79 took effect on July 1, 2026, but cities can delay it on some sites, swap in their own plan, or be challenged in court. This page tracks the cities that have, as of {STATUS_AS_OF}.</p></div>
 <div class="card check"><span class="label">What cities can do</span><ul class="dash"><li><b>Exclude sites for a while</b>, until about a year after their next housing plan (about 2030), where zoning already allows half of SB 79, or for historic, fire or sea-level-rise areas</li><li><b>Adopt an alternative plan</b> that moves density around, as long as every lot keeps 50% to 200% of SB 79</li><li>The state housing department reviews both</li></ul></div></div>
 <ul class="stat-kinds">{_kinds}</ul>
 <ol class="stat-list">{''.join(_rows)}</ol>
-<div class="card pad top"><h2 class="h3">No local action on record here</h2><p class="src">For the other {len(_rest)} areas Densable covers, with room for {fmt(_rest_room)} homes, we have found no SB 79 delay, alternative plan, state finding or lawsuit. SB 79's standards apply as written there. If that's wrong, write to <a href="mailto:contactunvault@gmail.com">contactunvault@gmail.com</a>.</p>
+{_perm}<div class="card pad top"><h2 class="h3">No local action on record here</h2><p class="src">For the other {len(_rest)} areas Densable covers, with room for {fmt(_rest_room)} homes, we have found no SB 79 delay, alternative plan, state finding or lawsuit. SB 79's standards apply as written there. If that's wrong, write to <a href="mailto:contactunvault@gmail.com">contactunvault@gmail.com</a>.</p>
 <ul class="dlgrid">{_rest_html}</ul></div></div>"""
 os.makedirs(f"{DST}/status", exist_ok=True)
-open(f"{DST}/status/index.html", "w").write(page("Where each city stands · Densable", "Which California cities have delayed, replaced or been challenged on SB 79, with sources.", status, "status", light=True, depth=1))
+open(f"{DST}/status/index.html", "w").write(page("Where each city stands · Densable", "Which California cities have delayed, replaced or been challenged on SB 79, with sources.", status, "status", light=True, depth=1,
+     head=OG("img/og/home.png") if os.path.exists(f"{DST}/img/og/home.png") else ""))
 open(f"{DST}/404.html", "w").write(page("Not found · Densable", "Page not found.", f'<div class="dark"><div class="wrap"><div class="hero2"><h1 class="h-hero">Page not found</h1><p class="lead">Try searching for an address or a city instead.</p>{SEARCH_BOX("q-404", "Search an address, station or city")}</div></div></div><script type="module">import {{initSearch}} from "/search.js";document.querySelectorAll("[data-search]").forEach(el=>initSearch(el,{{base:"/"}}));</script>'))
 print("built", DST, len(CITIES), "cities", TOT)

@@ -32,7 +32,7 @@ def soda(host, ds, where, select=None, page=50000):
         off += page
 
 
-UNITS = re.compile(r"(\d{1,4})\s*[- ]?\s*(?:NEW\s+)?(?:RESIDENTIAL\s+|DWELLING\s+|APARTMENT\s+|APT\.?\s+|AFFORDABLE\s+|RENTAL\s+)?(?:UNITS?|DU'?S?|D\.U\.|DWELLINGS?|APARTMENTS)\b", re.I)
+UNITS = re.compile(r"(?<![A-Za-z\d])(\d{1,4})\s*[- ]?\s*(?:NEW\s+)?(?:RESIDENTIAL\s+|DWELLING\s+|APARTMENT\s+|APT\.?\s+|AFFORDABLE\s+|RENTAL\s+)?(?:UNITS?|DU'?S?|D\.U\.|DWELLINGS?|APARTMENTS)\b", re.I)
 
 
 def la_units(desc):
@@ -54,9 +54,12 @@ for ds, status, dfield in (("pi9x-tg5x", "issued", "issue_date"), ("gwh9-jnip", 
         try: lat, lon = float(r["lat"]), float(r["lon"])
         except (KeyError, TypeError, ValueError): continue
         n = la_units(r.get("work_desc"))
+        m = re.search(r"\b1\s*-\s*(\d{1,4})$", (r.get("primary_address") or "").strip())
+        if not n and m and int(m.group(1)) >= 2: n = int(m.group(1))   # address carries the unit range, "1-98"
         if r.get("use_desc") == "Duplex": n = n or 2
         out.append(dict(src="la", id=r.get("permit_nbr"), status=status, date=(r.get(dfield) or "")[:10], ad=(r.get("primary_address") or "").strip(),
-                        units=n, lat=round(lat, 6), lon=round(lon, 6), desc=(r.get("work_desc") or "")[:240], zone=r.get("zone") or ""))
+                        units=n, lat=round(lat, 6), lon=round(lon, 6), desc=(r.get("work_desc") or "")[:240], zone=r.get("zone") or "",
+                        sb79=1 if re.search(r"SB[ -]?79\b|65912\.1[5-6]", r.get("work_desc") or "", re.I) else 0))
 
 try:
     rows = soda("data.sfgov.org", "i98e-djp9", f"permit_creation_date >= '{SINCE}' AND proposed_units IS NOT NULL")
@@ -76,7 +79,8 @@ for r in rows:
     status = "issued" if st in ("issued", "complete", "completed") or r.get("issued_date") else "filed"
     ad = " ".join(x for x in (r.get("street_number"), r.get("street_name"), r.get("street_suffix")) if x).upper()
     out.append(dict(src="sf", id=r.get("permit_number"), status=status, date=(r.get("issued_date") if status == "issued" else r.get("permit_creation_date") or "")[:10],
-                    ad=ad, units=pu - eu, lat=round(float(c[1]), 6), lon=round(float(c[0]), 6), desc=(r.get("description") or "")[:240], zone=""))
+                    ad=ad, units=pu - eu, lat=round(float(c[1]), 6), lon=round(float(c[0]), 6), desc=(r.get("description") or "")[:240], zone="",
+                    sb79=1 if re.search(r"SB[ -]?79\b|65912\.1[5-6]", r.get("description") or "", re.I) else 0))
 
 # one record per permit number: keep the issued one
 seen = {}

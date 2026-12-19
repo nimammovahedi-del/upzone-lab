@@ -388,6 +388,7 @@ document.addEventListener('click', e => {
   if (more) { const on = more.getAttribute('aria-expanded') !== 'true'; more.setAttribute('aria-expanded', on); more.textContent = on ? 'Show fewer' : more.textContent.replace('fewer', 'all'); more.closest('.dbl').classList.toggle('all', on); if (!on) more.textContent = 'Show all ' + more.closest('.dbl').querySelectorAll('li').length; }
   if (e.target.closest('[data-share]')) copy(location.href, 'Link copied');
   const cp = e.target.closest('[data-copy]'); if (cp) copy($(cp.dataset.copy).textContent.trim() + ' ' + location.origin + location.pathname, 'Citation copied');
+  const cr = e.target.closest('[data-copy-raw]'); if (cr) copy($(cr.dataset.copyRaw).value, 'Embed code copied');
 });
 $$('[data-filter]').forEach(inp => inp.addEventListener('input', () => {
   const q = inp.value.trim().toLowerCase(), box = inp.closest('.dbl'); box.classList.toggle('all', !!q);
