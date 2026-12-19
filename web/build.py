@@ -234,6 +234,8 @@ json.dump(rnd({"type": "FeatureCollection", "features": ring_fs}), open(f"{DST}/
 # which areas are covered, in words ("Los Angeles County and San Francisco")
 COUNTIES = list(dict.fromkeys(c["county"] for c in CITIES))
 AREA = (lambda ns: ", ".join(ns[:-1]) + " and " + ns[-1] if len(ns) > 1 else ns[0])([{"Los Angeles": "Los Angeles County", "San Diego": "San Diego County", "Alameda": "Alameda County", "Santa Clara": "Santa Clara County", "San Mateo": "San Mateo County"}.get(k, k) for k in COUNTIES])
+AREA_ALL = AREA
+AREA = (lambda ns: ", ".join(ns[:-1]) + " and " + ns[-1] if len(ns) > 1 else ns[0])([{"Los Angeles": "Los Angeles County", "San Diego": "San Diego County"}.get(k, k) for k in dict.fromkeys(c["county"] for c in CITIES if c["today"])])   # where homes today are counted
 # stations with their totals, for the overview and labels
 by_name = {(s["station"], ci): s for ci, c in enumerate(CITIES) for s in SUMS[c["slug"]]["by_station"]}
 json.dump({"type": "FeatureCollection", "features": [
@@ -469,7 +471,7 @@ EMBED_CSS = "body{margin:0;font:15px/1.45 Manrope,system-ui,sans-serif;color:#14
 ogcard.card(f"{DST}/img/og/home.png", "California SB 79", f"{len(CITIES)} cities near transit", TOT["sb"], TOT["ex"],
             f"Near {TOT['st']} stations in {AREA}, {times(TOT['sb'], TOT['ex'])}.")
 open(f"{DST}/index.html", "w").write(page("Densable · What SB 79 allows near transit, lot by lot",
-     f"See what California's SB 79 allows on every lot near a station in {AREA}, compared with today and with city zoning.", home, light=True,
+     f"See what California's SB 79 allows on every lot near a station in {AREA_ALL}, compared with today and with city zoning.", home, light=True,
      head=OG("img/og/home.png") if os.path.exists(f"{DST}/img/og/home.png") else ""))
 
 # ---------- cities index ----------
@@ -477,8 +479,8 @@ mx = max(c["extra"] for c in KNOWN)
 crow = "".join(f'''<tr data-name="{E(c['name'].lower())}"><td><a href="{c['slug']}/">{E(c['name'])}</a>{' <span class="stat on">zoning compared</span>' if c['local'] else ''}<span class="bar" style="width:{(c['extra'] if c['today'] else 0) / mx * 100:.1f}%" aria-hidden="true"></span></td>
 <td data-v="{c['extra'] if c['today'] else -1}">{'+' + fmt(c['extra']) if c['today'] else '<span class="src">room only</span>'}</td><td data-v="{c['sb79_homes']}">{fmt(c['sb79_homes'])}</td><td data-v="{c['existing'] if c['today'] else -1}">{fmt(c['existing']) if c['today'] else '—'}</td><td data-v="{c['sb79_homes'] / c['existing'] if c['today'] and c['existing'] >= 100 else -1:.2f}" class="hide-s">{f"{c['sb79_homes'] / c['existing']:.1f}×" if c['existing'] >= 100 else "—"}</td>
 <td data-v="{c['lots']}" class="hide-s">{fmt(c['lots'])}</td><td data-v="{c['stations']}" class="hide-s">{c['stations']}</td><td data-v="{c['population']}" class="hide-s">{fmt(c['population'])}</td></tr>''' for c in CITIES)
-cities_idx = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Cities · {E(AREA)}</span><h1 class="h2">Room for {fmt(TOT['sb'])} homes near transit, across {TOT['n']} cities</h1>
-<p class="lead">At 800 sq ft per home, under SB 79's minimum standards. About {fmt(TOT['ex'])} homes stand on those lots today, so building out every lot would add about {fmt(TOT['g'])}.</p></div>
+cities_idx = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Cities · {E(AREA_ALL)}</span><h1 class="h2">Room for {fmt(TOT['sb'])} homes near transit, across {TOT['n']} cities</h1>
+<p class="lead">At 800 sq ft per home, under SB 79's minimum standards. About {fmt(TOT['ex'])} homes stand on those lots today, so building out every lot would add about {fmt(TOT['g'])}.{E(RO_TXT)}</p></div>
 <div class="phead-r">{SEARCH_BOX("q-cities", "Search an address, station or city")}<a class="btn-s" href="../map/" style="margin-top:10px">Open the map</a></div></div>
 <div class="filter"><label for="cf" class="sr">Filter cities</label><input id="cf" type="search" placeholder="Filter cities"><span class="src" id="cf-n" aria-live="polite">{TOT['n']} cities</span></div>
 <div class="card" style="overflow-x:auto;padding:4px 18px"><table class="ctable" id="ctable"><caption class="sr">Cities ranked by extra homes. Select a column header to sort.</caption><thead><tr>
@@ -490,7 +492,7 @@ ths.forEach((th,i)=>th.querySelector('button').addEventListener('click',()=>{{sd
 [...tb.rows].sort((a,b)=>{{const x=a.cells[i],y=b.cells[i];return i===0?sd*x.textContent.localeCompare(y.textContent):sd*(+x.dataset.v-+y.dataset.v)}}).forEach(r=>tb.appendChild(r))}}));
 const cf=document.getElementById('cf');cf.addEventListener('input',()=>{{const q=cf.value.trim().toLowerCase();let n=0;[...tb.rows].forEach(r=>{{const s=!q||r.dataset.name.includes(q);r.hidden=!s;n+=s}});document.getElementById('cf-n').textContent=n+' cities'}});</script>"""
 os.makedirs(f"{DST}/cities", exist_ok=True)
-open(f"{DST}/cities/index.html", "w").write(page("Cities · Densable", f"SB 79 housing capacity near transit across cities in {AREA}.", cities_idx, "cities", light=True, depth=1))
+open(f"{DST}/cities/index.html", "w").write(page("Cities · Densable", f"SB 79 housing capacity near transit across cities in {AREA_ALL}.", cities_idx, "cities", light=True, depth=1))
 
 # ---------- the map app (shared by city pages and the county map) ----------
 TABS = [("ov", "Overview"), ("lot", "Lot"), ("flt", "Filter"), ("lst", "List"), ("view", "View")]
@@ -657,8 +659,8 @@ ov_map = f"""{kpis(ctot, TOT['st'])}<p class="src">Across {TOT['n']} cities in {
 <div class="ob"><h2>Cities</h2><p class="src">Choose a city to fly there, or open its page.</p>{dumbbells(city_rows, "city", "cities", sid="ct-f")}</div>
 <div class="ob"><h2>Use these numbers</h2>{copy_cite("cite", E(f"Densable analysis of SB 79, Dec. 2026: lots near qualifying stations in {TOT['n']} cities in {AREA} have room for about {fmt(TOT['sb'])} homes at 800 sq ft each, versus {fmt(TOT['ex'])} there today."))} <a class="btn-s" href="../method/#reuse">Downloads</a></div>"""
 os.makedirs(f"{DST}/map", exist_ok=True)
-open(f"{DST}/map/index.html", "w").write(page("Map · Densable", f"Every lot near transit in {AREA}, with what SB 79 allows.",
-     app_shell(f'<h1 class="ch1">Map</h1><p class="csub">Every lot near a qualifying station in {E(AREA)}. Pan anywhere: cities load as you go.</p>{JUMP}',
+open(f"{DST}/map/index.html", "w").write(page("Map · Densable", f"Every lot near transit in {AREA_ALL}, with what SB 79 allows.",
+     app_shell(f'<h1 class="ch1">Map</h1><p class="csub">Every lot near a qualifying station in {E(AREA_ALL)}. Pan anywhere: cities load as you go.</p>{JUMP}',
                ov_map, dict(slug=None, name=AREA, ci=-1, bounds=allb, local=False, base="../"), 1, None, list(enumerate(USES))),
      "map", light=True, depth=1, head='<link rel="stylesheet" href="../vendor/maplibre-gl.css">', footer=False))
 

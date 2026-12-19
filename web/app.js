@@ -54,6 +54,7 @@ function stateQuery() {
 }
 const writeURL = () => history.replaceState(null, '', location.pathname + (stateQuery() ? '?' + stateQuery() : '') + location.hash);
 const RCY = META.rc || [];
+const ROONLY = cfg.ci >= 0 && META.cities[cfg.ci]?.[5] === 0;   // county publishes no homes-today counts
 const isRC = p => { const y = RCY[p.c ?? cfg.ci] || 0; return y > 0 && p.ex >= 2 && p.yb > 0 && p.yb < y; };
 const RCX = () => ['all', ['>=', G('ex'), 2], ['>', G('yb'), 0], ['<', G('yb'), ['at', G('c'), ['literal', RCY.length ? RCY : [0]]]]];
 const pass = p => p.a >= S.lot && (S.ex < 0 || p.ex <= S.ex) && (!S.yb || (p.yb > 0 && p.yb < S.yb)) && p.di <= S.ring && (!S.lk || p.lk === 1) && (!S.rc || !isRC(p)) && (!usesOn() || S.uses.has(p.u));
@@ -217,7 +218,7 @@ function updateView() {
     let s = 0, ex = 0, g = 0, k = 0; const seen = new Set();
     for (const f of map.queryRenderedFeatures({ layers: ['sum-c'] })) { const key = f.geometry.coordinates.join(); if (seen.has(key)) continue; seen.add(key); s += f.properties.s; ex += f.properties.ex; g += f.properties.g; k += f.properties.n || f.properties.point_count || 1; }
     VIEW = [];
-    iv.innerHTML = k ? `<span class="k">In view, about</span> <b>${fmt(s)}</b> homes of room · <b>${fmt(ex)}</b> today · <b class="pos">+${fmt(g)}</b> extra · ${fmt(k)} lots <span class="hint">Zoom in to see each lot${nFilters() ? ' and apply filters' : ''}</span>`
+    iv.innerHTML = k ? `<span class="k">In view, about</span> <b>${fmt(s)}</b> homes of room${ROONLY ? '' : ` · <b>${fmt(ex)}</b> today · <b class="pos">+${fmt(g)}</b> extra`} · ${fmt(k)} lots <span class="hint">Zoom in to see each lot${nFilters() ? ' and apply filters' : ''}</span>`
       : '<span class="k">No lots near qualifying stations in view.</span> <span class="hint">Search a city or zoom out.</span>';
     legend(); drawList(); return;
   }
@@ -228,7 +229,7 @@ function updateView() {
   for (const { p } of VIEW) { const h = homes(p); s += h; ex += p.ex; g += Math.max(0, h - p.ex); cc[p.c] = (cc[p.c] || 0) + 1; }
   const top = Object.entries(cc).sort((a, b) => b[1] - a[1])[0];
   const other = top && +top[0] !== cfg.ci ? ` · mostly <a href="${BASE}cities/${META.cities[top[0]][0]}/${'?' + stateQuery()}">${esc(cityName(+top[0]))}</a>` : '';
-  iv.innerHTML = VIEW.length ? `<span class="k">In view${nFilters() ? ', filtered' : ''}</span> <b>${fmt(VIEW.length)}</b> lots · room for <b>${fmt(s)}</b> · <b>${fmt(ex)}</b> today · <b class="pos">+${fmt(g)}</b> extra${other}`
+  iv.innerHTML = VIEW.length ? `<span class="k">In view${nFilters() ? ', filtered' : ''}</span> <b>${fmt(VIEW.length)}</b> lots · room for <b>${fmt(s)}</b>${ROONLY ? '' : ` · <b>${fmt(ex)}</b> today · <b class="pos">+${fmt(g)}</b> extra`}${other}`
     : `<span class="k">No matching lots in view.</span>${all.length ? ' <span class="hint">' + fmt(all.length) + ' lots are hidden by filters.</span>' : ''}`;
   $('#lst-n').textContent = `${fmt(VIEW.length)} lots in the map view${nFilters() ? ' that match the filters' : ''}.`;
   legend(); drawList();
