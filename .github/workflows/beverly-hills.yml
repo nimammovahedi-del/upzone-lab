@@ -25,8 +25,9 @@ jobs:
           git fetch origin runs-sf && mkdir -p /tmp/sf && git archive FETCH_HEAD | tar -x -C /tmp/sf || echo "no San Francisco run yet"
           git fetch origin runs-sd && mkdir -p /tmp/sd && git archive FETCH_HEAD | tar -x -C /tmp/sd || echo "no San Diego run yet"
           git fetch origin runs-bay && mkdir -p /tmp/bay && git archive FETCH_HEAD | tar -x -C /tmp/bay || echo "no Bay Area run yet"
+          git fetch origin runs-sac && mkdir -p /tmp/sac && git archive FETCH_HEAD | tar -x -C /tmp/sac || echo "no Sacramento run yet"
           git fetch origin runs-permits && mkdir -p /tmp/permits && git archive FETCH_HEAD | tar -x -C /tmp/permits || echo "no permits run yet"
-      - run: python web/build.py out site /tmp/region /tmp/sf /tmp/sd /tmp/bay /tmp/permits
+      - run: python web/build.py out site /tmp/region /tmp/sf /tmp/sd /tmp/bay /tmp/sac /tmp/permits
       - name: Check the site fits Cloudflare Pages limits
         run: |
           echo "files: $(find site -type f | wc -l)"; find site -type f -size +24M -print -exec false {} + ; du -sh site

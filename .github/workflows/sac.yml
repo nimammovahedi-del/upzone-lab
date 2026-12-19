@@ -1,0 +1,31 @@
+name: SB 79 Sacramento County run
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["pipeline/sac.py", ".github/workflows/sac.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "27 11 * * 1"
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: sac, cancel-in-progress: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install shapely pyproj
+      - run: python pipeline/sac.py
+      - name: Publish outputs to the runs-sac branch
+        run: |
+          git config user.name "upzone-lab bot"; git config user.email "actions@users.noreply.github.com"
+          du -sh out/sac; cp -r out/sac /tmp/sac
+          git checkout --orphan sac-tmp && git rm -rfq . && git clean -fdxq && cp -r /tmp/sac/* . && git add -A
+          git commit -qm "Sacramento run ${GITHUB_SHA::7}" && git push -f origin sac-tmp:runs-sac
+      - name: Rebuild and deploy the site with the new numbers
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run beverly-hills.yml --ref "${GITHUB_REF_NAME}"
