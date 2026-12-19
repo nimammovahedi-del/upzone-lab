@@ -176,6 +176,9 @@ COUNTY_NOTES = {
 NOTES = {
     "san-diego": "San Diego adopted rules in 2026 that exempt some areas near transit from SB 79. Housing groups sued the city in August 2026, arguing it misreads the law. Stations come from SANDAG's draft stop map, which is also being challenged in court. These numbers show the law's minimum as written.",
     "san-francisco": "San Francisco adopted an Alternative Plan in May 2026 that the state housing department certified. It holds off SB 79's default standards on every parcel until January 2032, permanently excludes three industrial areas (Bayshore, Bayview and SoMa), and in the meantime allows at least half of SB 79's density and 40 feet on many lots near stations. YIMBY Law and two other groups sued in July 2026; a hearing is expected in June 2027. These numbers show the law's minimum as written, for when the delay ends or if the court strikes the plan.",
+    "santa-monica": "Santa Monica delays SB 79 until about 2030 in all seven of its station areas, under an exclusion ordinance and an upzoning of 89 single-family lots that the state approved in November and December 2026. These numbers show the law's minimum as written.",
+    "pasadena": "The state housing department found Pasadena's SB 79 rules not compliant in September 2026, over the city's exclusion of some non-residential zones. These numbers show the law's minimum as written.",
+    "oceanside": "The state housing department questioned Oceanside's SB 79 rules in October 2026, including its exclusion of the Oceanside Transit Center, and housing groups have sued over the station's walking area. These numbers show the law's minimum as written.",
     "los-angeles": "Los Angeles adopted a phased implementation ordinance in June 2026 that pauses SB 79 on most eligible sites until about 2030. The state housing department's review is pending, so these numbers show the law's minimum as written.",
 }
 stop_pts = {}
@@ -196,6 +199,8 @@ for RDIR in RDIRS:
             if aid not in geoms: continue
             rows.append(dict(id=aid, ad=A[i], use=L["uses"][C["u"][i]], a=C["a"][i], ex=C["ex"][i], yb=C["yb"][i], lv=C["lv"][i], iv=C["iv"][i],
                              t=C["t"][i], di=C["di"][i], stop=L["stops"][C["st"][i]], el=C["el"][i], lon=C["lon"][i], lat=C["lat"][i], geom=geoms[aid]))
+            if "ld" in C:
+                rows[-1]["ld"] = None if C["ld"][i] < 0 else C["ld"][i]; rows[-1]["z"] = L["zones"][C["z"][i]]
         sm = json.load(open(f"{d}/summary.json"))
         write_city(c["slug"], sm["name"], sm["population"], sm["half_mile"], rows, stop_pts, extra=dict(note=NOTES.get(c["slug"]) or COUNTY_NOTES.get(sm.get("county"), "")),
                    county=sm.get("county") or "Los Angeles")
@@ -268,7 +273,7 @@ def page(title, desc, body, nav_on="", light=False, depth=0, head="", footer=Tru
     foot = f"""<footer><div class="wrap"><div class="fcols"><div><a class="brand" href="{up or './'}"><span class="mark" aria-hidden="true"></span>Densable</a><p class="fnote" style="margin-top:14px">What California's transit housing law really allows, lot by lot.</p></div>
 <div><h2 class="fh">Explore</h2><a href="{up}map/">Map</a><a href="{up}cities/">All {len(CITIES)} cities</a><a href="{up}stations/">All stations</a>{top}</div>
 <div><h2 class="fh">Method</h2><a href="{up}method/">How it works</a><a href="{up}method/#sources">Data sources</a><a href="{up}method/#limits">Limits</a><a href="{up}method/#reuse">Use the data</a><a href="mailto:contactunvault@gmail.com">Corrections: contactunvault@gmail.com</a></div>
-<div><h2 class="fh">Law</h2><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB79">SB 79 text</a><a href="https://scag.ca.gov/sb79">SCAG stop map</a><a href="https://mtc.ca.gov/planning/land-use/senate-bill-79-regional-map">MTC stop map</a><a href="https://www.sandag.org/draftsb79todmap">SANDAG draft map</a><a href="https://www.hcd.ca.gov/planning-and-research/sb79-tod">State guidance</a></div></div>
+<div><h2 class="fh">Law</h2><a href="{up}status/">Where each city stands</a><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB79">SB 79 text</a><a href="https://scag.ca.gov/sb79">SCAG stop map</a><a href="https://mtc.ca.gov/planning/land-use/senate-bill-79-regional-map">MTC stop map</a><a href="https://www.sandag.org/draftsb79todmap">SANDAG draft map</a><a href="https://www.hcd.ca.gov/planning-and-research/sb79-tod">State guidance</a></div></div>
 <p class="fnote">Sources: SCAG, MTC and SANDAG (draft) SB 79 transit-oriented development maps, Los Angeles County Assessor parcels, San Francisco parcels and assessor roll (DataSF), SanGIS parcels with San Diego County Assessor data, 2020 Census, City of Beverly Hills zoning and Housing Element, and letters from the California Department of Housing and Community Development. Map data © OpenStreetMap contributors, tiles by OpenFreeMap. Not legal advice.</p></div></footer>""" if footer else ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="noindex">
@@ -419,7 +424,7 @@ home = f"""<div class="hero4"><div class="wrap"><div class="h4grid"><div>
 
 <section class="chapter white" id="status"><div class="wrap"><div class="step-k"><span>4 / 4</span>But not all of it is open yet</div>
 <h2 class="h2">Only {open_share:.0f}% of that room is in force today.</h2><p class="lead sub">Cities can delay SB 79 with local plans, and several have. Here is the room for homes by where each place stands, as of December 2026.</p>
-<div class="stack" role="img" aria-label="Room for homes by status: {', '.join(f'{n} {v / 1e6:.2f} million' for n, w, k, v in SPLIT)}">{stack}</div><p class="stack-sum">{E(stack_sum)}.</p><ul class="slegend">{legend}</ul>
+<div class="stack" role="img" aria-label="Room for homes by status: {', '.join(f'{n} {v / 1e6:.2f} million' for n, w, k, v in SPLIT)}">{stack}</div><p class="stack-sum">{E(stack_sum)}.</p><ul class="slegend">{legend}</ul><p class="src"><a href="status/">Where each city stands, with sources →</a></p>
 <p class="fine"><a href="cities/los-angeles/">Los Angeles</a> · <a href="cities/san-francisco/">San Francisco</a> · <a href="cities/beverly-hills/">Beverly Hills</a> · each city page explains its status, with sources.</p></div></section>
 
 
@@ -498,6 +503,8 @@ def app_shell(head_html, overview, cfg, depth, slug=None, uses=None):
 def copy_cite(id_, text):
     return f'<p class="cite" id="{id_}">{text}</p><button class="copy" type="button" data-copy="#{id_}">Copy citation</button>'
 
+ZSRC = {"Los Angeles": "the base zone in SCAG's 2024 regional zoning data (the City of Los Angeles by its own zone codes, other cities by SCAG's standard zone classes)",
+        "San Francisco": "San Francisco's zoning map (DataSF)", "San Diego": "the City of San Diego's official zoning map"}
 # ---------- city pages ----------
 for ci, c in enumerate(CITIES):
     slug = c["slug"]; sm = SUMS[slug]; ct = sm["totals"]; nm = sm["name"]; local = sm["has_local"]
@@ -508,15 +515,21 @@ for ci, c in enumerate(CITIES):
     rng = sm["range"]; lo_, hi_ = rng[-1][1], rng[0][1]
     st_html = dumbbells(sm["by_station"], "station", "stations", sid="st-f")
     use_html = dumbbells(sm["by_use"], "use", "uses", fly=False, limit=6)
+    note = sm.get("note") or ""
+    if slug == "beverly-hills":
+        status = f"""<div class="callout"><b>Status, Dec. 2026:</b> the state rejected Beverly Hills' alternative plan (May 8 and Sep. 3, 2026) and the council began repealing it on Oct. 20, so SB 79 applies as written. Densable's total is within {abs(round((ct['sb79_homes'] / sm['reference']['sb79'] - 1) * 100))}% of the city's own count of {fmt(sm['reference']['sb79'])}. <a href="https://beverlyhills.org/DocumentCenter/View/15917/HCD---SB-79-Comment-Letter">State letter</a> · <a href="https://beverlyhills.org/DocumentCenter/View/16113/Amended-TODAP-Sites-Inventory_6-3-2026">City inventory</a></div>"""
+    elif note:
+        status = f'<div class="callout"><b>Status, Dec. 2026:</b> {E(note)} <a href="../../status/">All cities\' status</a></div>'
+    else:
+        status = ""
+    zone_html = ""
     if local:
         lc = sm["local"]
-        status = f"""<div class="callout"><b>Status, Dec. 2026:</b> the state rejected Beverly Hills' alternative plan (May 8 and Sep. 3, 2026) and the council began repealing it on Oct. 20, so SB 79 applies as written. Densable's total is within {abs(round((ct['sb79_homes'] / sm['reference']['sb79'] - 1) * 100))}% of the city's own count of {fmt(sm['reference']['sb79'])}. <a href="https://beverlyhills.org/DocumentCenter/View/15917/HCD---SB-79-Comment-Letter">State letter</a> · <a href="https://beverlyhills.org/DocumentCenter/View/16113/Amended-TODAP-Sites-Inventory_6-3-2026">City inventory</a></div>"""
-        zones = [dict(z, existing=z["local_homes"], extra=z["sb79_homes"] - z["local_homes"]) for z in sm["by_zone"]]
-        zone_html = f"""<div class="ob"><h2>City zoning versus SB 79</h2><p class="src">On the {lc['lots']} lots with a city zone on record, zoning allows {fmt(lc['local_homes'])} homes, {lc['local_homes'] / lc['sb79_same'] * 100:.0f}% of SB 79's {fmt(lc['sb79_same'])}. Only <b>{lc['half_pass']}</b> already allow half of SB 79's density, the test a city must pass to delay the law on a lot. </p>{dumbbells(zones, "zone", "zones", fly=False, limit=6, lo_lab="city", hi_lab="SB 79", v_lab="Gap")}</div>"""
-    else:
-        note = sm.get("note") or ""
-        status = f'<div class="callout"><b>Status, Dec. 2026:</b> {E(note)}</div>' if note else f'<p class="src">{E(nm)}\'s own zoning is not yet compared on Densable, so this page shows SB 79\'s minimum and the homes there today.</p>'
-        zone_html = ""
+        zones = [dict(z, existing=z["local_homes"], extra=z["sb79_homes"] - z["local_homes"]) for z in sm["by_zone"] if z["zone"] != "No zone"]
+        src = "the city's zoning layer" if slug == "beverly-hills" else ZSRC.get(c["county"], "")
+        unread = f" {fmt(lc['no_zone'])} lots are in zones with no unit limit (height and bulk rules instead) or no zone on record, and are left out of this comparison." if lc["no_zone"] else ""
+        if lc["sb79_same"]:
+            zone_html = f"""<div class="ob"><h2>City zoning versus SB 79</h2><p class="src">On the {fmt(lc['lots'])} lots where the base zone sets a unit limit, today's zoning allows about <b>{fmt(lc['local_homes'])}</b> homes, {lc['local_homes'] / lc['sb79_same'] * 100:.0f}% of SB 79's {fmt(lc['sb79_same'])}. <b>{fmt(lc['half_pass'])}</b> of them already allow half of SB 79's density, the test a city must meet to keep its own rules on a lot.{unread}</p>{dumbbells(zones, "zone", "zones", fly=False, limit=6, lo_lab="city", hi_lab="SB 79", v_lab="Gap")}<p class="src">Estimated from {src}. Overlays, specific plans, height limits and density bonuses are not applied.</p></div>"""
     big = f'<p class="src">{ct["big"]} very large lots (10 acres or more) are counted. Big sites such as malls or rail yards may not build out fully; check them before quoting.</p>' if ct["big"] else ""
     cite = f"Densable analysis of SB 79, Dec. 2026: lots near {nm}'s qualifying transit stations have room for about {fmt(ct['sb79_homes'])} homes at 800 sq ft each under SB 79's minimum standards, versus {fmt(ct['existing'])} there today."
     overview = f"""{kpis(ct, len(sm['by_station']))}{status}
@@ -593,11 +606,60 @@ method = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Meth
 <p class="src">Within 200 feet of an entrance, add 20 feet, 40 homes per acre and 1.0 FAR. The outer ring applies only in cities of 35,000 people or more. Projects need at least 5 homes; projects of 11 or more must include some affordable homes, and rent-controlled homes occupied in the past 7 years can't be torn down.</p></div>
 <div class="card pad"><h2 class="h3">Homes per lot: the smaller of two limits</h2><p class="formula">homes = min( acres × homes per acre , lot sq ft × FAR × 0.85 ÷ home size )</p><p class="src">FAR, the floor-area ratio, is the total floor space allowed divided by the lot's size, so FAR 3.5 on a 10,000 sq ft lot allows 35,000 sq ft of building; 85% of it is counted as homes. The default home size is 800 sq ft, and every map lets you change it. Lots that would hold fewer than 5 homes count as zero. <b>Extra homes</b> are room minus homes today, lot by lot, never below zero.</p></div>
 <div class="card pad" id="sources"><h2 class="h3">Sources</h2><ul class="dash"><li>SCAG SB 79 stops and tiers (2026), Los Angeles County</li><li>MTC SB 79 stops, entrances and tiers (2026), Bay Area</li><li>SANDAG draft SB 79 stops and tiers (2026), San Diego County</li><li>Los Angeles County Assessor parcels (2026 roll)</li><li>San Francisco parcels and Assessor-Recorder secured roll (2025), via DataSF</li><li>SanGIS parcels with San Diego County Assessor fields (homes, values, use), via the City of San Diego</li><li>2020 Census populations</li><li>City of Beverly Hills zoning layer and Housing Element</li><li>State housing department (HCD) letters</li><li>Street map and buildings © OpenStreetMap contributors, via OpenFreeMap</li></ul></div>
-<div class="card pad" id="limits"><h2 class="h3">Limits</h2><ul class="dash"><li>City zoning is encoded for Beverly Hills only</li><li>Public and institutional lots are left out by land use</li><li>Unincorporated county areas are shown as one area, with the county's 2020 population of about 1 million</li><li>The state density bonus is not added</li><li>Rent-controlled homes are not yet marked lot by lot</li><li>San Francisco lots with no secured-roll record, or in a public (P) zone, are treated as public land</li><li>Industrial lots are counted; state guidance applies SB 79 to residential, mixed-use and commercial zones, so untick Industrial in a map's Filter tab to leave them out</li><li>Condo buildings are merged into one lot</li><li>3D heights show SB 79's minimum, not a design</li><li>Not legal advice</li></ul></div></div>
+<div class="card pad" id="limits"><h2 class="h3">Limits</h2><ul class="dash"><li>City zoning is a base-zone estimate: overlays, specific plans and height limits are not applied, and zones with no unit limit are left out</li><li>Public and institutional lots are left out by land use</li><li>Unincorporated county areas are shown as one area, with the county's 2020 population of about 1 million</li><li>The state density bonus is not added</li><li>San Francisco lots with no secured-roll record, or in a public (P) zone, are treated as public land</li><li>Industrial lots are counted; state guidance applies SB 79 to residential, mixed-use and commercial zones, so untick Industrial in a map's Filter tab to leave them out</li><li>Condo buildings are merged into one lot</li><li>3D heights show SB 79's minimum, not a design</li><li>Not legal advice</li></ul></div></div>
 <div class="card pad" id="reuse" style="margin:24px 0 64px"><div class="rowx" style="justify-content:space-between"><div><h2 class="h3">Download every lot</h2><p class="src">Assessor ID, address, land use, lot size, homes today, station and distance, the SB 79 standard, room for homes at 800 sq ft and extra homes. Free to reuse with credit to Densable. On any map, the List tab also downloads just the lots in view.</p></div>
 <div><label for="dlf" class="sr">Filter cities</label><input class="mini" id="dlf" type="search" placeholder="Filter cities"></div></div><ul class="dlgrid" id="dlg">{dl}</ul></div></div>
 <script>const f=document.getElementById('dlf');f.addEventListener('input',()=>{{const q=f.value.trim().toLowerCase();document.querySelectorAll('#dlg li').forEach(li=>li.hidden=q&&!li.dataset.name.includes(q))}});</script>"""
 os.makedirs(f"{DST}/method", exist_ok=True)
 open(f"{DST}/method/index.html", "w").write(page("Method · Densable", "How Densable turns SB 79 into homes per lot.", method, "method", light=True, depth=1))
+
+# ---------- where each city stands ----------
+# Hand-kept from city pages, state (HCD) letters and court filings. Update when news changes; AS_OF is shown on the page.
+STATUS_AS_OF = "December 19, 2026"
+STATUS_KIND = {  # key: (label, css class on the status bar scale, short meaning)
+    "delay-ok": ("Delayed, state approved", "s3", "The city's local rules hold off SB 79 on some or all sites, and the state housing department has said they comply."),
+    "phased": ("Phased, state review pending", "s1", "The city adopted rules that hold off SB 79 on many sites; the state has not yet ruled on them."),
+    "not-compliant": ("State found not compliant", "s4", "The state housing department wrote that the city's SB 79 rules break the law. The city must fix them or face enforcement."),
+    "in-court": ("In court", "s2", "Housing groups have sued over how the city or its region applies SB 79."),
+}
+STATUS = [  # (slug or None, place, kind, what happened, [(source label, url)])
+    ("san-francisco", "San Francisco", "delay-ok", "Alternative Plan adopted May 2026 and certified by the state. Default SB 79 standards wait until January 2032; Bayshore, Bayview and SoMa industrial areas are excluded for good. YIMBY Law and two other groups sued in July 2026; a hearing is expected in June 2027.",
+     [("CP&DR, Nov 2026", "https://www.cp-dr.com/post/cities-tussle-with-hcd-over-sb-79-implementation")]),
+    ("santa-monica", "Santa Monica", "delay-ok", "An exclusion ordinance (July 2026) and an upzoning of 89 single-family lots near Expo/Bundy (September 2026) delay SB 79 until about 2030 in all seven station areas. The state confirmed both, on November 4 and December 16, 2026.",
+     [("City of Santa Monica", "https://www.santamonica.gov/sb79-transit-oriented-development")]),
+    ("los-angeles", "Los Angeles", "phased", "A phased implementation ordinance (June 2026) pauses SB 79 on most eligible sites until about 2030, paired with a low-rise ordinance. The state's review is pending.",
+     [("LA City Planning fact sheet", "https://planning.lacity.gov/odocument/70d6b5d9-3b32-4f47-a6c3-7d119e643922/SB_79_Fact_Sheet.pdf")]),
+    ("beverly-hills", "Beverly Hills", "not-compliant", "The city's alternative plan was found not compliant in state letters of May 8 and September 3, 2026, over its capacity count and a ban on density bonuses. The council began repealing it on October 20, 2026.",
+     [("CP&DR, Nov 2026", "https://www.cp-dr.com/post/cities-tussle-with-hcd-over-sb-79-implementation"), ("HCD letters", "https://www.hcd.ca.gov/hau/enforcement-letters")]),
+    ("pasadena", "Pasadena", "not-compliant", "The state's September 25, 2026 letter rejected the city's exclusion of some non-residential zones, including an open-space zone by Sierra Madre Villa station that allows some commercial uses.",
+     [("CP&DR, Nov 2026", "https://www.cp-dr.com/post/cities-tussle-with-hcd-over-sb-79-implementation"), ("HCD letters", "https://www.hcd.ca.gov/hau/enforcement-letters")]),
+    ("oceanside", "Oceanside", "not-compliant", "The state's October 15, 2026 letter questioned the city's exclusion of the Oceanside Transit Center as a low-resource area, along with its counts of existing homes and its park and institutional zones. Housing groups have also sued over how the station's walking area was drawn.",
+     [("CP&DR, Nov 2026", "https://www.cp-dr.com/post/cities-tussle-with-hcd-over-sb-79-implementation"), ("HCD letters", "https://www.hcd.ca.gov/hau/enforcement-letters")]),
+    ("san-diego", "San Diego", "in-court", "Rules adopted in 2026 exempt some areas near transit. Housing groups sued in August 2026, arguing the city misreads the law.",
+     [("CP&DR: the SB 79 litigation wars", "https://www.cp-dr.com/post/the-sb-79-litigation-wars-have-begun")]),
+    (None, "SANDAG stop map (San Diego County)", "in-court", "Housing groups sued SANDAG in September 2026 over how it counted trains at the Oceanside and Solana Beach stations. Densable uses SANDAG's draft map, so San Diego County stations may change.",
+     [("CP&DR: the SB 79 litigation wars", "https://www.cp-dr.com/post/the-sb-79-litigation-wars-have-begun")]),
+]
+_cby = {c["slug"]: c for c in CITIES}
+_known = {sl for sl, *_ in STATUS if sl}
+_rows = []
+for sl, nm, k, what, srcs in STATUS:
+    lab, cls, _ = STATUS_KIND[k]; c = _cby.get(sl)
+    name = f'<a href="../cities/{sl}/">{E(nm)}</a>' if c else E(nm)
+    room = f'<span class="mono">{fmt(c["sb79_homes"])}</span> homes of room' if c else ""
+    src = " · ".join(f'<a href="{E(u)}">{E(t)}</a>' for t, u in srcs)
+    _rows.append(f'<li class="stat-row"><div class="stat-h"><span class="pill {cls}">{E(lab)}</span><h3>{name}</h3>{room}</div><p>{E(what)}</p><p class="src">Sources: {src}</p></li>')
+_kinds = "".join(f'<li><span class="pill {cls}">{E(lab)}</span> {E(m)}</li>' for lab, cls, m in STATUS_KIND.values())
+_rest = sorted((c for c in CITIES if c["slug"] not in _known), key=lambda c: -c["sb79_homes"])
+_rest_room = sum(c["sb79_homes"] for c in _rest)
+_rest_html = "".join(f'<li data-name="{E(c["name"].lower())}"><a href="../cities/{c["slug"]}/">{E(c["name"])}</a> <span class="src">{fmt(c["sb79_homes"])}</span></li>' for c in _rest)
+status = f"""<div class="wrap"><div class="phead"><div><span class="chap-k">Status</span><h1 class="h2">Where each city stands</h1><p class="lead">SB 79 took effect on July 1, 2026, but cities can delay it on some sites, swap in their own plan, or be challenged in court. This page tracks the cities that have, as of {STATUS_AS_OF}.</p></div>
+<div class="card check"><span class="label">What cities can do</span><ul class="dash"><li><b>Exclude sites for a while</b>, until about a year after their next housing plan (about 2030), where zoning already allows half of SB 79, or for historic, fire or sea-level-rise areas</li><li><b>Adopt an alternative plan</b> that moves density around, as long as every lot keeps 50% to 200% of SB 79</li><li>The state housing department reviews both</li></ul></div></div>
+<ul class="stat-kinds">{_kinds}</ul>
+<ol class="stat-list">{''.join(_rows)}</ol>
+<div class="card pad top"><h2 class="h3">No local action on record here</h2><p class="src">For the other {len(_rest)} areas Densable covers, with room for {fmt(_rest_room)} homes, we have found no SB 79 delay, alternative plan, state finding or lawsuit. SB 79's standards apply as written there. If that's wrong, write to <a href="mailto:contactunvault@gmail.com">contactunvault@gmail.com</a>.</p>
+<ul class="dlgrid">{_rest_html}</ul></div></div>"""
+os.makedirs(f"{DST}/status", exist_ok=True)
+open(f"{DST}/status/index.html", "w").write(page("Where each city stands · Densable", "Which California cities have delayed, replaced or been challenged on SB 79, with sources.", status, "status", light=True, depth=1))
 open(f"{DST}/404.html", "w").write(page("Not found · Densable", "Page not found.", f'<div class="dark"><div class="wrap"><div class="hero2"><h1 class="h-hero">Page not found</h1><p class="lead">Try searching for an address or a city instead.</p>{SEARCH_BOX("q-404", "Search an address, station or city")}</div></div></div><script type="module">import {{initSearch}} from "/search.js";document.querySelectorAll("[data-search]").forEach(el=>initSearch(el,{{base:"/"}}));</script>'))
 print("built", DST, len(CITIES), "cities", TOT)

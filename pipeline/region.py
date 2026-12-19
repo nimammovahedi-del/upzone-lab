@@ -21,9 +21,11 @@ from shapely.strtree import STRtree
 from pyproj import Transformer
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.arcgis import features, get
+from pipeline import zoning
 from upzone.sb79 import standard, homes_allowed, Assumptions, HALF_MI_FT, QUARTER_MI_FT, MIN_CITY_POP_FOR_HALF
 
 SCAG_STOPS = "https://rdp.scag.ca.gov/mapping/rest/services/SB79/SB79/MapServer/0"
+ZONING = "https://maps.scag.ca.gov/scaggis/rest/services/LDX/Zoning_poly_LA/MapServer/0"   # SCAG 2024 zoning, one row per parcel
 PARCELS = "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0"
 CENSUS = "https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=place:*&in=state:06"
 SKIP = {"BEVERLY HILLS"}            # has its own pipeline with city zoning encoded
@@ -130,6 +132,47 @@ with ThreadPoolExecutor(6) as ex:
             print(f"cell {i}/{len(cells)} parcels {len(raw)}", flush=True)
 print("parcels fetched", len(raw), flush=True)
 
+
+def fetch_zones(env):
+    """SCAG zoning rows (no shapes) in one map cell: APN -> (city zone, SCAG code, full zone string)."""
+    out, off = {}, 0
+    for attempt in range(3):
+        try:
+            while True:
+                j = get(ZONING + "/query", where="1=1", outFields="APN24,CITY,ZN24_CITY,ZN24_SCAG,NOTES", returnGeometry="false", f="json",
+                        geometry=",".join(map(str, env)), geometryType="esriGeometryEnvelope", inSR=4326, spatialRel="esriSpatialRelIntersects",
+                        resultOffset=off, resultRecordCount=2000)
+                fs = j.get("features", [])
+                for f in fs:
+                    a = f["attributes"]
+                    if a.get("APN24"): out[a["APN24"]] = (a.get("CITY") or "", a.get("ZN24_CITY") or "", a.get("ZN24_SCAG") or "", a.get("NOTES") or "")
+                if len(fs) < 2000 and not j.get("exceededTransferLimit"): return out
+                off += len(fs)
+        except Exception as e:
+            print("zone cell retry", env, e, flush=True); off = 0
+    return out
+
+
+ZONES = {}
+try:
+    with ThreadPoolExecutor(6) as ex:
+        for i, z in enumerate(ex.map(fetch_zones, cells)):
+            ZONES.update(z)
+            if i % 50 == 0: print(f"zone cell {i}/{len(cells)} rows {len(ZONES)}", flush=True)
+except Exception as e:
+    print("zoning fetch failed, continuing without", e, flush=True)
+print("zoning rows", len(ZONES), flush=True)
+
+
+def city_zone(ain, lot_sf):
+    """(zone label, homes per acre or None) from SCAG's parcel zoning; the City of Los Angeles uses its own zone string."""
+    z = ZONES.get(ain)
+    if not z: return "", None
+    city, zc, code, notes = z
+    r = zoning.la_city(notes or zc) if city == "Los Angeles" else zoning.scag(code, zc)
+    if r is None: return (zc or notes or "").strip(), None
+    return r[0], zoning.per_acre(r, lot_sf)
+
 pops = populations()
 # unincorporated areas are governed by the county: about 1 million people (2020), so the half-mile ring applies
 pops.setdefault("UNINCORPORATED", (1_000_000, "Unincorporated LA County"))
@@ -173,6 +216,7 @@ for city, parcels in sorted(by_city.items()):
     rows = sorted(merged.values(), key=lambda r: -r["s"])
     for r in rows:
         r["el"] = 0 if r["use"] in NOT_ELIGIBLE_USE else 1
+        r["z"], r["ld"] = city_zone(r["id"], r["a"])
     zone = [r for r in rows if r["el"]]
     if not zone:
         continue
@@ -195,7 +239,10 @@ for city, parcels in sorted(by_city.items()):
                 lv=[r["lv"] for r in rows], iv=[r["iv"] for r in rows], t=[r["t"] for r in rows],
                 di=[r["di"] for r in rows], h=[r["h"] for r in rows], dn=[r["dn"] for r in rows], fr=[r["fr"] for r in rows],
                 st=[stop_names.index(r["stop"]) for r in rows], u=[uses.index(r["use"]) for r in rows], el=[r["el"] for r in rows])
-    json.dump(dict(stops=stop_names, uses=uses, cols=cols), open(f"{od}/lots.json", "w"), separators=(",", ":"))
+    zones = list(dict.fromkeys(r["z"] for r in rows))
+    if any(r["ld"] is not None for r in rows):
+        cols["ld"] = [-1 if r["ld"] is None else r["ld"] for r in rows]; cols["z"] = [zones.index(r["z"]) for r in rows]
+    json.dump(dict(stops=stop_names, uses=uses, zones=zones, cols=cols), open(f"{od}/lots.json", "w"), separators=(",", ":"))
     json.dump([r["ad"] for r in rows], open(f"{od}/addr.json", "w"), separators=(",", ":"))
     with open(f"{od}/lots.csv", "w", newline="") as fh:
         w = csv.writer(fh)

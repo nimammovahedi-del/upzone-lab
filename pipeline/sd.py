@@ -14,9 +14,11 @@ from shapely.strtree import STRtree
 from pyproj import Transformer
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.arcgis import features, get
+from pipeline import zoning
 from upzone.sb79 import standard, homes_allowed, Assumptions, HALF_MI_FT, QUARTER_MI_FT, MIN_CITY_POP_FOR_HALF
 
 STOPS = "https://services1.arcgis.com/HG80xaIVT1z1OdO5/arcgis/rest/services/SB79_DRAFT/FeatureServer/0"
+ZONING = "https://webmaps.sandiego.gov/arcgis/rest/services/DSD/Zoning_Base/MapServer/0"   # City of San Diego base zones
 PARCELS = "https://webmaps.sandiego.gov/arcgis/rest/services/GeocoderMerged/MapServer/1"
 FIELDS = ("APN,SITUS_JURIS,SITUS_COMMUNITY,SITUS_ADDRESS,SITUS_PRE_DIR,SITUS_STREET,SITUS_SUFFIX,ASR_LAND,ASR_IMPR,ASR_LANDUSE,"
           "NUCLEUS_USE_CD,UNITQTY,YEAR_EFFECTIVE,TAXSTAT")
@@ -131,6 +133,43 @@ def use_of(pr):
     return u
 
 
+# City of San Diego base zones, fetched over the city's map cells and matched to lot centroids
+def fetch_zones(env):
+    for _ in range(3):
+        try: return features(ZONING, envelope=env, out_fields="ZONE_NAME")
+        except Exception as e: print("zone cell retry", env, e, flush=True)
+    return []
+
+
+def _pt(geom):
+    c = geom["coordinates"]
+    while isinstance(c[0], list): c = c[0]
+    return c
+sd_pts = [_pt(p["geometry"]) for p in raw.values() if (p["properties"].get("SITUS_JURIS") or "").strip().upper() == "SD"]
+sd_cells = [c for c in cells if any(c[0] <= x <= c[2] and c[1] <= y <= c[3] for x, y in sd_pts[::25])]
+print("San Diego zoning cells", len(sd_cells), "of", len(cells), flush=True)
+zpolys = {}
+with ThreadPoolExecutor(6) as ex:
+    for batch in ex.map(fetch_zones, sd_cells):
+        for f in batch:
+            if not f.get("geometry"): continue
+            try: g = transform(to_ft, shape(f["geometry"]))
+            except Exception: continue
+            k = (round(g.centroid.x), round(g.centroid.y), round(g.area))
+            zpolys[k] = (g, (f["properties"].get("ZONE_NAME") or "").strip())
+ZG = list(zpolys.values()); ztree = STRtree([g for g, _ in ZG])
+print("zone polygons", len(ZG), collections.Counter(z for _, z in ZG).most_common(15), flush=True)
+
+
+def sd_zone(g):
+    """(zone label, homes per acre or None) for a lot in the City of San Diego, by its centroid."""
+    pt = g.representative_point()
+    for i in ztree.query(pt, predicate="intersects"):
+        z = ZG[i][1]; r = zoning.sd(z)
+        return z, (zoning.per_acre(r, g.area) if r else None)
+    return "", None
+
+
 NOT_ELIGIBLE_USE = {"Government", "Recreational", "Institutional"}
 by_city = collections.defaultdict(list)
 for p in raw.values():
@@ -166,6 +205,7 @@ for code, parcels in sorted(by_city.items(), key=lambda kv: -len(kv[1])):
                            t=s["tier"], stop=s["name"], line=s["mode"], di=round(d), h=h, dn=dens, fr=far,
                            s=round(homes_allowed(g.area, dens, far, A), 1), lon=round(c.x, 6), lat=round(c.y, 6),
                            geom=transform(to_ll, g).simplify(0.000008))
+        if code == "SD": merged[key]["z"], merged[key]["ld"] = sd_zone(g)
     rows = sorted(merged.values(), key=lambda r: -r["s"])
     for r in rows: r["el"] = 0 if r["use"] in NOT_ELIGIBLE_USE else 1
     zone = [r for r in rows if r["el"]]
@@ -187,7 +227,10 @@ for code, parcels in sorted(by_city.items(), key=lambda kv: -len(kv[1])):
                 lv=[r["lv"] for r in rows], iv=[r["iv"] for r in rows], t=[r["t"] for r in rows],
                 di=[r["di"] for r in rows], h=[r["h"] for r in rows], dn=[r["dn"] for r in rows], fr=[r["fr"] for r in rows],
                 st=[stop_names.index(r["stop"]) for r in rows], u=[uses.index(r["use"]) for r in rows], el=[r["el"] for r in rows])
-    json.dump(dict(stops=stop_names, uses=uses, cols=cols), open(f"{od}/lots.json", "w"), separators=(",", ":"))
+    zones = list(dict.fromkeys(r.get("z", "") for r in rows))
+    if any(r.get("ld") is not None for r in rows):
+        cols["ld"] = [-1 if r.get("ld") is None else r["ld"] for r in rows]; cols["z"] = [zones.index(r.get("z", "")) for r in rows]
+    json.dump(dict(stops=stop_names, uses=uses, zones=zones, cols=cols), open(f"{od}/lots.json", "w"), separators=(",", ":"))
     json.dump([r["ad"] for r in rows], open(f"{od}/addr.json", "w"), separators=(",", ":"))
     with open(f"{od}/lots.csv", "w", newline="") as fh:
         w = csv.writer(fh)

@@ -78,7 +78,7 @@ const MODES = {
   gap: { title: 'Extra homes on each lot', cuts: [1, 10, 50, 200], ends: ['1', '200+'], note: 'Room for under SB 79, minus homes there today.' },
   sb: { title: 'Room for, in homes', cuts: [5, 10, 50, 200], ends: ['5', '200+'], note: 'Homes that fit under SB 79\'s minimum, at your home size.' },
   d: { title: 'Distance to a station entrance', note: 'The bands where SB 79\'s standards change.' },
-  city: { title: 'City zoning versus SB 79', note: 'Encoded for Beverly Hills only. Elsewhere lots show grey.' },
+  city: { title: 'City zoning versus SB 79', note: 'Base zones only, from each city\'s zoning map. Grey lots have no unit limit or no zone on record.' },
 };
 function colourX() {
   const s = SX(), m = S.mode;

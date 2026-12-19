@@ -14,6 +14,7 @@ from shapely.strtree import STRtree
 from pyproj import Transformer
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.arcgis import features, get
+from pipeline import zoning
 from upzone.sb79 import standard, homes_allowed, Assumptions, HALF_MI_FT, QUARTER_MI_FT, MIN_CITY_POP_FOR_HALF
 
 MTC = "https://services3.arcgis.com/i2dkYWmb4wHvYPda/arcgis/rest/services/"
@@ -206,7 +207,8 @@ for L in lots.values():
     if zone.upper().startswith("P") and not zone.upper().startswith("PDR"):
         use = "Government"                  # P = public use district
     c = transform(to_ll, g.centroid)
-    rows.append(dict(id=L["id"], ad=L["ad"], use=use, ud=(main or {}).get("use_definition") or "", z=zone, a=round(g.area), ex=units,
+    zr = zoning.sf(zone)
+    rows.append(dict(id=L["id"], ad=L["ad"], use=use, ud=(main or {}).get("use_definition") or "", z=zone, ld=zoning.per_acre(zr, g.area), a=round(g.area), ex=units,
                      yb=min(yrs) if yrs else None, lv=lv, iv=iv, t=s["tier"], stop=s["name"], line=s["line"], di=round(d), h=h, dn=dens, fr=far,
                      s=round(homes_allowed(g.area, dens, far, A), 1), lon=round(c.x, 6), lat=round(c.y, 6),
                      geom=transform(to_ll, g).simplify(0.000008)))
@@ -234,8 +236,10 @@ cols = dict(id=[r["id"] for r in rows], lon=[r["lon"] for r in rows], lat=[r["la
             lv=[r["lv"] for r in rows], iv=[r["iv"] for r in rows], t=[r["t"] for r in rows],
             di=[r["di"] for r in rows], h=[r["h"] for r in rows], dn=[r["dn"] for r in rows], fr=[r["fr"] for r in rows],
             st=[stop_names.index(r["stop"]) for r in rows], u=[uses.index(r["use"]) for r in rows], el=[r["el"] for r in rows],
-            z=[r["z"] for r in rows])
-json.dump(dict(stops=stop_names, uses=uses, cols=cols), open(f"{od}/lots.json", "w"), separators=(",", ":"))
+            )
+zones = list(dict.fromkeys(r["z"] for r in rows))
+cols["ld"] = [-1 if r["ld"] is None else r["ld"] for r in rows]; cols["z"] = [zones.index(r["z"]) for r in rows]
+json.dump(dict(stops=stop_names, uses=uses, zones=zones, cols=cols), open(f"{od}/lots.json", "w"), separators=(",", ":"))
 json.dump([r["ad"] for r in rows], open(f"{od}/addr.json", "w"), separators=(",", ":"))
 with open(f"{od}/lots.csv", "w", newline="") as fh:
     w = csv.writer(fh)
