@@ -404,9 +404,9 @@ def _rcard(nm, n, sb, st, cs):
 rcards = "".join(_rcard(*r) for r in REGS)
 x_times = TOT["sb"] / TOT["ex"]
 home = f"""<div class="hero4"><div class="wrap"><div class="h4grid"><div>
-<span class="kick">California SB 79 · in force since July 1, 2026</span>
-<h1 class="h-hero">California now requires taller homes near transit.</h1>
-<p class="lead">SB 79 sets a minimum height and density for lots near busy stations. Densable works out what that means for every one of them, and how it compares with what stands there today.</p>
+<span class="kick">California SB 79 · lot by lot</span>
+<h1 class="h-hero">Type an address. See what SB 79 allows there.</h1>
+<p class="lead">Height and homes allowed on every lot near a qualifying station, next to what stands today, with city totals, delays and downloads.</p>
 {SEARCH_BOX("q-home", "Address, station or city")}
 </div><div class="h4vis"><div class="ba" id="ba"><img src="img/street-3d.webp" alt="3D view of lots around Wilshire / La Cienega in Los Angeles, with SB 79's minimum heights in violet" width="1018" height="530"><div class="ba-old" aria-hidden="true"><img src="img/street-3d.webp" alt="" width="1018" height="530"></div>
 <div class="ba-line" aria-hidden="true"><span>⇆</span></div><span class="chip l">Today</span><span class="chip r">Under SB 79</span>
@@ -505,7 +505,7 @@ def app_shell(head_html, overview, cfg, depth, slug=None, uses=None):
     return f"""<div class="shell" id="app"><div class="mapwrap"><div id="map" role="region" aria-label="Map of lots near transit stations. The List tab has a keyboard-friendly version."></div>
 <div class="inview" id="inview" aria-live="polite">Loading the map…</div><div class="legend2" id="legend"></div>
 <div class="mtools"><button type="button" class="mt" id="m-3d" aria-pressed="false" title="Show building heights in 3D">3D</button></div></div>
-<aside class="side3" aria-label="Details"><div class="shead">{head_html}<div class="ssearch">{SEARCH_BOX("q-app", "Address, station, city or place")}</div></div>
+<aside class="side3" aria-label="Details"><button type="button" class="grab" id="grab" aria-label="Show more details" aria-expanded="false"><i></i></button><div class="shead">{head_html}<div class="ssearch">{SEARCH_BOX("q-app", "Address, station, city or place")}</div></div>
 <div class="tabs" role="tablist" aria-label="Panel">{tabs}</div>
 <div class="panels">
 <div class="pn" role="tabpanel" id="p-ov" aria-labelledby="t-ov" tabindex="-1">{overview}</div>

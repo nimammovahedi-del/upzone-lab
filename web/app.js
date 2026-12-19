@@ -269,7 +269,7 @@ function explain(p) {
 function select(p, at, { fly = true, show = true } = {}) {
   S.selP = p; S.sel = { id: p.id, at };
   map.setFilter('sel', ['==', G('id'), p.id]); explain(p); writeURL();
-  if (show) { tab('lot'); if (innerWidth < 1100) $('.side3').scrollIntoView({ behavior: 'smooth' }); }
+  if (show) { tab('lot'); if (PHONE.matches) sheetTo(1); else if (innerWidth < 1100) $('.side3').scrollIntoView({ behavior: 'smooth' }); }
   if (fly) map.flyTo({ center: at, zoom: Math.max(map.getZoom(), 17) });
 }
 function selectAt(id, at) {
@@ -338,7 +338,66 @@ const TABS = $$('[role=tab]');
 function tab(k) {
   TABS.forEach(t => { const on = t.id === 't-' + k; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; $('#' + t.getAttribute('aria-controls')).hidden = !on; });
   if (k === 'lst') drawList();
+  const ti = TABS.findIndex(t => t.id === 't-' + k), tl = $('.side3 .tabs');
+  if (tl && ti >= 0) { tl.style.setProperty('--tw', 100 / TABS.length + '%'); tl.style.setProperty('--tx', ti * 100 + '%'); }
 }
+tab((TABS.find(t => t.getAttribute('aria-selected') === 'true') || TABS[0]).id.slice(2));
+
+// ---------- phone sheet: drag the details over the map, with momentum and a critically damped spring ----------
+const SH = $('.side3'), SHELL = $('#app'), PHONE = matchMedia('(max-width: 700px)'), CALM = matchMedia('(prefers-reduced-motion: reduce)');
+const sheet = { y: 0, v: 0, raf: 0 };
+function snaps() { const H = SHELL.clientHeight; return [0, Math.round(H * 0.5), H - 150]; }   // full, half, peek (offset from top)
+function setY(y) {
+  sheet.y = y; SH.style.setProperty('--sy', y + 'px');
+  const vis = Math.max(0, SHELL.clientHeight - y); SHELL.style.setProperty('--sv', vis + 'px');
+  $('#grab').setAttribute('aria-expanded', y < snaps()[1] - 2);
+}
+function settle(target, v0 = 0) {
+  cancelAnimationFrame(sheet.raf);
+  if (CALM.matches) { setY(target); padMap(); return; }
+  const w = 2 * Math.PI / 0.36; let x = sheet.y - target, v = v0, t0 = performance.now();   // response 0.36 s, damping 1
+  const step = now => { const dt = Math.min(0.032, (now - t0) / 1000); t0 = now;
+    const a = -w * w * x - 2 * w * v; v += a * dt; x += v * dt; setY(target + x);
+    if (Math.abs(x) < 0.5 && Math.abs(v) < 5) { setY(target); padMap(); return; }
+    sheet.raf = requestAnimationFrame(step); };
+  sheet.raf = requestAnimationFrame(step);
+}
+function padMap() { if (PHONE.matches) map.setPadding({ top: 0, left: 0, right: 0, bottom: Math.max(0, SHELL.clientHeight - sheet.y) }); }
+function sheetTo(i) { if (PHONE.matches) settle(snaps()[i]); }
+function initSheet() {
+  if (!PHONE.matches) { SH.style.removeProperty('--sy'); SHELL.style.removeProperty('--sv'); map.setPadding({ top: 0, left: 0, right: 0, bottom: 0 }); return; }
+  setY(snaps()[1]); padMap();
+}
+let drag = null;
+const project = v => (v / 1000) * 0.998 / (1 - 0.998);
+function onDown(e) {
+  if (!PHONE.matches || e.button > 0 || e.target.closest('input, .ssearch, a')) return;
+  cancelAnimationFrame(sheet.raf);   // grab it mid-flight, from where it is now
+  drag = { id: e.pointerId, off: e.clientY - sheet.y, hist: [[e.timeStamp, e.clientY]], moved: false, el: e.currentTarget };
+  e.currentTarget.setPointerCapture(e.pointerId);
+}
+function onMove(e) {
+  if (!drag || e.pointerId !== drag.id) return;
+  if (!drag.moved && Math.abs(e.clientY - drag.hist[0][1]) < 6) return;
+  drag.moved = true;
+  const [lo, , hi] = snaps(); let y = e.clientY - drag.off;
+  if (y < lo) y = lo - rubber(lo - y); else if (y > hi) y = hi + rubber(y - hi);   // soft edges
+  setY(y); drag.hist.push([e.timeStamp, e.clientY]); if (drag.hist.length > 6) drag.hist.shift();
+}
+const rubber = (d, D = 300, c = 0.55) => (d * D * c) / (D + c * d);
+function onUp(e) {
+  if (!drag || e.pointerId !== drag.id) return;
+  const h = drag.hist, a = h[0], b = h[h.length - 1], dt = (b[0] - a[0]) / 1000, v = dt > 0 ? (b[1] - a[1]) / dt : 0, moved = drag.moved;
+  drag = null; if (!moved) return;
+  const end = sheet.y + project(v), S = snaps();
+  const target = S.reduce((m, s) => Math.abs(s - end) < Math.abs(m - end) ? s : m, S[0]);
+  settle(target, v);
+}
+[$('#grab'), $('.side3 .shead')].forEach(el => { el.addEventListener('pointerdown', onDown); el.addEventListener('pointermove', onMove); el.addEventListener('pointerup', onUp); el.addEventListener('pointercancel', onUp); });
+$('#grab').addEventListener('click', () => { if (drag) return; const S = snaps(); sheetTo(sheet.y > S[1] + 2 ? 1 : sheet.y > S[0] + 2 ? 0 : 1); });
+TABS.forEach(t => t.addEventListener('click', () => { if (PHONE.matches && sheet.y > snaps()[1] + 2) sheetTo(1); }));
+PHONE.addEventListener('change', initSheet); addEventListener('resize', () => { if (PHONE.matches) { setY(Math.min(sheet.y, snaps()[2])); padMap(); } });
+map.once('load', initSheet); if (map.loaded()) initSheet();
 TABS.forEach((t, i) => {
   t.addEventListener('click', () => tab(t.id.slice(2)));
   t.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; const nx = TABS[(i + d + TABS.length) % TABS.length]; nx.focus(); tab(nx.id.slice(2)); });
