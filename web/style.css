@@ -355,3 +355,7 @@ button:active,.btn-s:active,.rcard:active,.go:active,.copy:active,.seg button:ac
 }
 @media (prefers-reduced-transparency:reduce){.nav,.nav.scrolled,.inview,.legend2{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media (prefers-contrast:more){.inview,.legend2{background:#fff;border-color:#14112A}}
+/* quality pass (2026-12-20): numbers line up, prose wraps evenly, anchors clear the sticky bar */
+table,.kpis,.n,.cmp,.inview,.dr,.readout,.bar b,.rcard small,.stack-sum,.plist,.mtable{font-variant-numeric:tabular-nums}
+p,li,dd{text-wrap:pretty}
+[id]{scroll-margin-top:80px}

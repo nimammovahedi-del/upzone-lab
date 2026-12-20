@@ -46,7 +46,7 @@ function drawRings() {
   bld.innerHTML = `<line x1="0" y1="${base}" x2="200" y2="${base}" stroke="#12131A" />
     ${[25, 50, 75, 100].map(v => `<line x1="0" y1="${base - v * px}" x2="200" y2="${base - v * px}" stroke="#E2E5EB" /><text x="0" y="${base - v * px - 3}" font-size="12" fill="#585B6E" font-family="Roboto Mono, monospace">${v} ft</text>`).join('')}
     <rect x="22" y="${base - 25 * px}" width="50" height="${25 * px}" fill="#C3C9D0" /><polygon points="18,${base - 25 * px} 47,${base - 34 * px} 76,${base - 25 * px}" fill="#A2ABB8" />
-    ${s ? `<rect x="88" y="${base - H * px}" width="84" height="${H * px}" fill="#3259E8" style="transition:all .3s" />${win}` : `<text x="130" y="${base - 20}" text-anchor="middle" font-size="12" fill="#585B6E">no SB 79</text>`}
+    ${s ? `<rect x="88" y="${base - H * px}" width="84" height="${H * px}" fill="#3259E8" style="transition:y .3s,height .3s" />${win}` : `<text x="130" y="${base - 20}" text-anchor="middle" font-size="12" fill="#585B6E">no SB 79</text>`}
     <text x="47" y="${base + 0}" dy="-4" text-anchor="middle" font-size="12" fill="#12131A">house</text>`;
   $('#o-dist').textContent = fmt(R.dist) + ' ft';
   $('#o-h').textContent = s ? s[0] + ' ft' : '—'; $('#o-d').textContent = s ? s[1] : '—'; $('#o-f').textContent = s ? s[2] : '—';
