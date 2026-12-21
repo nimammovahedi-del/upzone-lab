@@ -1,0 +1,16 @@
+{
+ "cities": [
+  {
+   "slug": "san-francisco",
+   "name": "San Francisco",
+   "county": "San Francisco",
+   "population": 873965,
+   "lots": 120319,
+   "acres": 12477.0,
+   "sb79_homes": 1139962,
+   "existing": 338156,
+   "stations": 263
+  }
+ ],
+ "missing_population": []
+}
