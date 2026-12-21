@@ -1,0 +1,1063 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8513002055,200 E DUARTE RD,Institutional,"Cemeteries, Mausoleums, Mortuaries",2171911,0,1951,730685,1802382,2,Monrovia Station,A,1042,65,100,3.0,4986.0,no (public or institutional use)
+8509027901,148 W DUARTE RD,Government,Government Parcel,370657,0,,0,0,2,Monrovia Station,A,339,65,100,3.0,850.9,no (public or institutional use)
+8507006049,1625 S MAGNOLIA AVE,Residential,Five or more apartments,295564,436,2024,42370687,196806805,2,Monrovia Station,A,809,65,100,3.0,678.5,yes
+8507003095,,Unknown,,164391,0,1955,27593529,0,2,Monrovia Station,A,122,85,140,4.0,528.3,yes
+8507003060,146 W POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,129685,26,1982,71108,129307,2,Monrovia Station,A,106,85,140,4.0,416.8,yes
+8513011045,1713 S CALIFORNIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,216785,0,1946,7004530,1909123,2,Monrovia Station,A,1591,55,80,2.5,398.1,yes
+8513002016,235 KRUSE AVE,Industrial,Food Processing Plants,170696,3,1978,612698,5523662,2,Monrovia Station,A,1677,55,80,2.5,313.5,yes
+8509026028,250 W DUARTE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,123337,0,1985,6030493,3982401,2,Monrovia Station,A,756,65,100,3.0,283.1,yes
+8508001009,312 W HUNTINGTON DR,Commercial,"Shopping Centers (Neighborhood, community)",153759,0,1957,4856385,9256981,2,Monrovia Station,A,2360,55,80,2.5,282.4,yes
+8507003093,145 W DUARTE RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",84164,0,1965,589976,892327,2,Monrovia Station,A,46,85,140,4.0,270.5,yes
+8506006041,716 S 5TH AVE,Residential,Five or more apartments,143436,95,1995,3758639,5206580,2,Arcadia Station,A,2476,55,80,2.5,263.4,yes
+8509010022,340 W DUARTE RD,Residential,Five or more apartments,111754,76,1986,6969590,5575671,2,Monrovia Station,A,1187,65,100,3.0,256.6,yes
+8513012911,1616 S CALIFORNIA AVE,Government,Government Parcel,138917,0,,0,0,2,Monrovia Station,A,2342,55,80,2.5,255.1,no (public or institutional use)
+8515016800,1440 S CALIFORNIA AVE,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,137095,2,,0,0,2,Monrovia Station,A,2587,55,80,2.5,251.8,yes
+8513012924,475 E DUARTE RD,Government,Government Parcel,126516,0,,0,0,2,Monrovia Station,A,2606,55,80,2.5,232.4,no (public or institutional use)
+8508021001,1323 S MAGNOLIA AVE,Institutional,Churches,116700,5,1961,240063,1256051,2,Monrovia Station,A,1761,55,80,2.5,214.3,no (public or institutional use)
+8513001067,140 E DUARTE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,90937,0,1959,2813561,2072489,2,Monrovia Station,A,780,65,100,3.0,208.8,yes
+8513011036,200 RAILROAD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,89642,0,1957,7446000,4452300,2,Monrovia Station,A,1257,65,100,3.0,205.8,yes
+8509026025,320 W DUARTE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,85003,0,1974,353333,1794192,2,Monrovia Station,A,889,65,100,3.0,195.1,yes
+8508009066,110 E HUNTINGTON DR,Commercial,Office Buildings,105796,0,1983,4478655,1819889,2,Monrovia Station,A,2490,55,80,2.5,194.3,yes
+8513001068,1820 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,84421,0,1968,2675396,1846395,2,Monrovia Station,A,834,65,100,3.0,193.8,yes
+8508003025,1324 S ALTA VISTA AVE,Residential,Five or more apartments,99835,46,1972,7244838,5433627,2,Monrovia Station,A,1754,55,80,2.5,183.4,yes
+8507003933,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,56323,0,,0,0,2,Monrovia Station,A,22,85,140,4.0,181.0,yes
+8507003943,228 W POMONA AVE,Residential,Five or more apartments,76927,131,2019,0,0,2,Monrovia Station,A,416,65,100,3.0,176.6,yes
+8513012936,1714 S CALIFORNIA AVE,Government,Government Parcel,95300,0,,0,0,2,Monrovia Station,A,2337,55,80,2.5,175.0,no (public or institutional use)
+8509032045,2105 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,90394,0,1974,1423896,1099282,2,Monrovia Station,A,2102,55,80,2.5,166.0,yes
+8507003940,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,51252,0,,0,0,2,Monrovia Station,A,0,85,140,4.0,164.7,yes
+8513011034,1624 RAYMOND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,70351,0,1946,960776,55903,2,Monrovia Station,A,1014,65,100,3.0,161.5,yes
+8513002022,100 KRUSE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,87573,0,1978,1710142,1262239,2,Monrovia Station,A,1984,55,80,2.5,160.8,yes
+8509030023,1948 PECK RD,Institutional,Churches,68831,1,1986,782865,1463955,2,Monrovia Station,A,1284,65,100,3.0,158.0,no (public or institutional use)
+8507005902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,66607,0,,0,0,2,Monrovia Station,A,793,65,100,3.0,152.9,yes
+8513011928,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,64752,0,,0,0,2,Monrovia Station,A,897,65,100,3.0,148.7,yes
+8513012931,1616 S CALIFORNIA AVE,Government,Government Parcel,72174,0,,0,0,2,Monrovia Station,A,2371,55,80,2.5,132.6,no (public or institutional use)
+8513001066,1911 WALKER AVE,Industrial,"Warehousing, Distribution, Storage",55856,0,1961,3005907,2108136,2,Monrovia Station,A,1062,65,100,3.0,128.2,yes
+8508004014,1219 S ALTA VISTA AVE,Residential,Five or more apartments,67470,53,1971,7848575,6882595,2,Monrovia Station,A,2433,55,80,2.5,123.9,yes
+8513001060,1900 WALKER AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,52917,0,1959,1435050,956691,2,Monrovia Station,A,1213,65,100,3.0,121.5,yes
+8508010084,140 W HUNTINGTON DR,Commercial,Commercial,66106,0,,5574525,0,2,Monrovia Station,A,2497,55,80,2.5,121.4,yes
+8513001064,1941 WALKER AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,48739,0,1973,1469580,1733352,2,Monrovia Station,A,1305,65,100,3.0,111.9,yes
+8513011035,201 RAILROAD AVE,Commercial,Parking Lots (Commercial Use Properties),48561,0,1947,1020000,51000,2,Monrovia Station,A,1316,65,100,3.0,111.5,yes
+8508004081,1208 S MAYFLOWER AVE   UNIT A,Residential,Single,60572,32,1983,280029,176773,2,Monrovia Station,A,2632,55,80,2.5,111.2,yes
+8507002042,127 W POMONA AVE,Commercial,Store Combination,48350,0,,9222321,20523811,2,Monrovia Station,A,508,65,100,3.0,111.0,yes
+8507003944,228 W POMONA AVE,Residential,Five or more apartments,47880,130,2019,0,0,2,Monrovia Station,A,217,65,100,3.0,109.9,yes
+8513001058,1960 WALKER AVE,Industrial,"Warehousing, Distribution, Storage",58680,0,1962,292572,562671,2,Monrovia Station,A,1527,55,80,2.5,107.8,yes
+8507005107,321 GENOA ST   NO     A,Residential,Single,46565,27,1991,35567,142322,2,Monrovia Station,A,1085,65,100,3.0,106.9,yes
+8507001048,930 S 5TH AVE,Commercial,Hotel & Motels,58123,122,1998,5610000,4284000,2,Arcadia Station,A,2443,55,80,2.5,106.7,yes
+8507003927,1675 S PRIMROSE AVE,Government,Government Parcel,33174,0,,0,0,2,Monrovia Station,A,41,85,140,4.0,106.6,no (public or institutional use)
+8508015109,,Commercial,Parking Lots (Commercial Use Properties),57681,0,,9,0,2,Monrovia Station,A,2527,55,80,2.5,105.9,yes
+8513012937,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,57312,0,,0,0,2,Monrovia Station,A,2345,55,80,2.5,105.3,yes
+8507012074,527 W DUARTE RD,Residential,Five or more apartments,55375,32,1986,4919709,1913214,2,Monrovia Station,A,2372,55,80,2.5,101.7,yes
+8507012046,550 FANO ST,Residential,Five or more apartments,54832,37,1975,3006484,5603002,2,Monrovia Station,A,2513,55,80,2.5,100.7,yes
+8513011041,1617 S CALIFORNIA AVE,Industrial,Heavy Manufacturing,53658,0,1952,195383,353339,2,Monrovia Station,A,1931,55,80,2.5,98.5,yes
+8513012932,1532 S CALIFORNIA AVE,Government,Government Parcel,53627,0,,0,0,2,Monrovia Station,A,2394,55,80,2.5,98.5,no (public or institutional use)
+8508001001,300 W HUNTINGTON DR,Commercial,Shopping Centers (Regional),51106,1,1981,2000438,416191,2,Monrovia Station,A,2602,55,80,2.5,93.9,yes
+8507005065,1608 S MAYFLOWER AVE   UNIT H,Residential,Single,50826,24,1986,399209,129066,2,Monrovia Station,A,1789,55,80,2.5,93.3,yes
+8509032046,2105 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,49853,0,1974,792591,497850,2,Monrovia Station,A,2217,55,80,2.5,91.6,yes
+8509001023,550 W DUARTE RD,Residential,Five or more apartments,49728,48,1965,127004,980325,2,Monrovia Station,A,2561,55,80,2.5,91.3,yes
+8509030025,150 SPANNER ST,Industrial,"Warehousing, Distribution, Storage",39564,2,1989,217166,142122,2,Monrovia Station,A,1283,65,100,3.0,90.8,yes
+8507004041,330 GENOA ST   UNIT   A,Residential,Single,39205,18,1978,13331,141766,2,Monrovia Station,A,1019,65,100,3.0,90.0,yes
+8508015110,,Commercial,Parking Lots (Commercial Use Properties),47226,0,,9,0,2,Monrovia Station,A,2549,55,80,2.5,86.7,yes
+8507002030,1515 S MYRTLE AVE,Commercial,Service Stations,37715,0,1998,3861539,1005219,2,Monrovia Station,A,609,65,100,3.0,86.6,yes
+8513011032,130 RAILROAD AVE,Industrial,"Warehousing, Distribution, Storage",37147,0,1955,149772,134329,2,Monrovia Station,A,911,65,100,3.0,85.3,yes
+8509026006,240 W DUARTE RD,Commercial,Store Combination,36958,0,1931,710573,14759,2,Monrovia Station,A,611,65,100,3.0,84.8,yes
+8508011058,1419 S MYRTLE AVE,Industrial,"Warehousing, Distribution, Storage",35689,0,2009,1876207,2830772,2,Monrovia Station,A,1144,65,100,3.0,81.9,yes
+8507005030,1702 S MAYFLOWER AVE,Residential,Five or more apartments,44365,20,1963,1667758,1661028,2,Monrovia Station,A,1481,55,80,2.5,81.5,yes
+8509026019,1833 PECK RD,Residential,Five or more apartments,35400,23,1963,1990505,1898090,2,Monrovia Station,A,755,65,100,3.0,81.3,yes
+8508003007,1401 S MAGNOLIA AVE,Residential,Five or more apartments,44243,42,1963,1157825,2657557,2,Monrovia Station,A,1462,55,80,2.5,81.3,yes
+8507002022,1610 S MAGNOLIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,35061,0,1957,135013,325079,2,Monrovia Station,A,609,65,100,3.0,80.5,yes
+8513008065,1620 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,34970,0,1966,614050,606127,2,Monrovia Station,A,603,65,100,3.0,80.3,yes
+8513012917,1630 S CALIFORNIA AVE,Government,Government Parcel,42025,0,,0,0,2,Monrovia Station,A,2338,55,80,2.5,77.2,no (public or institutional use)
+8507002023,1551 S PRIMROSE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,32805,0,1957,1403379,1410667,2,Monrovia Station,A,490,65,100,3.0,75.3,yes
+8507005046,1626 S MAYFLOWER AVE   UNIT A,Residential,Single,39706,16,1982,471600,98400,2,Monrovia Station,A,1533,55,80,2.5,72.9,yes
+8507011056,519 FANO ST   UNIT   A,Residential,Single,39570,6,1978,60958,91454,2,Monrovia Station,A,2322,55,80,2.5,72.7,yes
+8508013033,1420 S MYRTLE AVE,Industrial,Food Processing Plants,31476,0,1960,546591,731256,2,Monrovia Station,A,1248,65,100,3.0,72.3,yes
+8513011033,146 RAILROAD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31488,0,1947,2300000,450000,2,Monrovia Station,A,1107,65,100,3.0,72.3,yes
+8509026029,1825 PECK RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,29997,1,1985,1592958,1166273,2,Monrovia Station,A,670,65,100,3.0,68.9,yes
+8507008052,924 W HUNTINGTON DR,Government,Government Parcel,37522,0,,1305392,6995,2,Arcadia Station,A,2622,55,80,2.5,68.9,no (public or institutional use)
+8507004092,305 W DUARTE RD   A,Residential,Single,29894,14,2006,251207,163280,2,Monrovia Station,A,763,65,100,3.0,68.6,yes
+8508002069,225 W CENTRAL AVE   NO A,Residential,Single,29719,14,1989,227563,261698,2,Monrovia Station,A,1117,65,100,3.0,68.2,yes
+8513002023,244 KRUSE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,36706,0,1978,332675,742668,2,Monrovia Station,A,2075,55,80,2.5,67.4,yes
+8507004070,319 DUARTE RD   NO     A,Residential,Single,28795,16,1996,306582,245244,2,Monrovia Station,A,919,65,100,3.0,66.1,yes
+8508003045,341 W CENTRAL AVE   NO A,Residential,Single,35784,23,1989,371000,211000,2,Monrovia Station,A,1595,55,80,2.5,65.7,yes
+8507004028,341 W DUARTE RD,Commercial,Stores,28566,0,1951,1456560,924915,2,Monrovia Station,A,1225,65,100,3.0,65.6,yes
+8508009065,110 E HUNTINGTON DR,Commercial,Office Buildings,35059,0,1983,1492876,981028,2,Monrovia Station,A,2596,55,80,2.5,64.4,yes
+8513002024,160 KRUSE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,34735,0,1978,128658,518207,2,Monrovia Station,A,2130,55,80,2.5,63.8,yes
+8508003027,1218 S ALTA VISTA AVE   APT 000A,Residential,Single,34735,17,1981,327713,167050,2,Monrovia Station,A,2212,55,80,2.5,63.8,yes
+8508009067,100 E HUNTINGTON DR,Commercial,Office Buildings,33570,0,1984,1421790,824633,2,Monrovia Station,A,2471,55,80,2.5,61.7,yes
+8508011056,1307 S MYRTLE AVE,Institutional,Churches,32882,0,1955,1707571,2366360,2,Monrovia Station,A,1631,55,80,2.5,60.4,no (public or institutional use)
+8507006045,450 W EVERGREEN AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,32778,0,1953,535579,235666,2,Monrovia Station,A,1835,55,80,2.5,60.2,yes
+8513011044,1726 S MYRTLE AVE,Industrial,Heavy Manufacturing,26101,0,1981,685383,542456,2,Monrovia Station,A,587,65,100,3.0,59.9,yes
+8515013903,222 E CYPRESS AVE,Residential,Single,32514,1,1892,0,0,2,Monrovia Station,A,2606,55,80,2.5,59.7,yes
+8509009037,436 W DUARTE RD   C,Residential,Single,32324,14,2016,388519,317018,2,Monrovia Station,A,1794,55,80,2.5,59.4,yes
+8507004060,405 W DUARTE RD   UNIT D,Residential,Single,32356,9,1980,64109,180522,2,Monrovia Station,A,1470,55,80,2.5,59.4,yes
+8513001017,100 W DUARTE RD,Commercial,Store Combination,25555,2,1990,1369097,1205807,2,Monrovia Station,A,481,65,100,3.0,58.7,yes
+8513011929,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,25206,0,,0,0,2,Monrovia Station,A,602,65,100,3.0,57.9,yes
+8509036001,532 W DUARTE RD,Residential,Five or more apartments,31457,16,1961,775252,543980,2,Monrovia Station,A,2462,55,80,2.5,57.8,yes
+8508004064,1314 S MAYFLOWER AVE   UNIT   A,Residential,Single,31325,16,1980,192555,155247,2,Monrovia Station,A,2323,55,80,2.5,57.5,yes
+8513008055,1602 S MYRTLE AVE,Commercial,Service Stations,24501,1,1967,870131,858867,2,Monrovia Station,A,654,65,100,3.0,56.2,yes
+8507006034,302 W EVERGREEN AVE,Industrial,"Warehousing, Distribution, Storage",24097,0,1987,74732,622455,2,Monrovia Station,A,995,65,100,3.0,55.3,yes
+8513010059,150 E POMONA AVE,Industrial,Open Storage,23982,0,1948,870436,522260,2,Monrovia Station,A,1225,65,100,3.0,55.1,yes
+8508021023,,Residential,Single,29739,0,,9,0,2,Monrovia Station,A,1589,55,80,2.5,54.6,yes
+8513011039,1711 S CALIFORNIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,29582,0,1953,1435304,1026794,2,Monrovia Station,A,1688,55,80,2.5,54.3,yes
+8507012075,521 W DUARTE RD   NO     A,Residential,Single,29385,10,1987,444115,232934,2,Monrovia Station,A,2301,55,80,2.5,54.0,yes
+8513001019,110 E DUARTE RD,Industrial,"Warehousing, Distribution, Storage",23390,0,1979,640315,709878,2,Monrovia Station,A,711,65,100,3.0,53.7,yes
+8513011030,116 RAILROAD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,23168,0,1963,582084,632867,2,Monrovia Station,A,756,65,100,3.0,53.2,yes
+8509030024,1960 PECK RD,Residential,Five or more apartments,28827,21,1988,4059120,3247296,2,Monrovia Station,A,1514,55,80,2.5,52.9,yes
+8509030020,1963 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,28767,0,1977,99345,23715,2,Monrovia Station,A,1448,55,80,2.5,52.8,yes
+8507005134,313 GENOA ST   NO 11,Residential,Single,22967,14,1992,147054,114359,2,Monrovia Station,A,979,65,100,3.0,52.7,yes
+8513001059,1930 WALKER AVE,Commercial,Professional Buildings,28461,0,1967,1026347,1819359,2,Monrovia Station,A,1412,55,80,2.5,52.3,yes
+8508012092,1230 S MYRTLE AVE,Commercial,Office Buildings,28273,0,1989,904100,1235609,2,Monrovia Station,A,1846,55,80,2.5,51.9,yes
+8507005089,1616 S MAYFLOWER AVE   NO A,Residential,Single,27819,16,1989,45018,170753,2,Monrovia Station,A,1574,55,80,2.5,51.1,yes
+8509009021,1836 S MAYFLOWER AVE   NO A,Residential,Single,27730,9,1977,197019,183882,2,Monrovia Station,A,1924,55,80,2.5,50.9,yes
+8508004049,1230 S MAYFLOWER AVE   UNIT   A,Residential,Single,27496,14,1978,421904,152695,2,Monrovia Station,A,2561,55,80,2.5,50.5,yes
+8507002043,127 W POMONA AVE,Commercial,Store Combination,21591,0,,4053707,7829483,2,Monrovia Station,A,486,65,100,3.0,49.6,yes
+8507005042,435 GENOA ST,Residential,Five or more apartments,25896,8,1977,1421790,963553,2,Monrovia Station,A,1789,55,80,2.5,47.6,yes
+8508004132,1229 S ALTA VISTA AVE,Residential,Five or more apartments,25624,16,1991,162601,2124989,2,Monrovia Station,A,2238,55,80,2.5,47.1,yes
+8508001074,248 W HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",25329,1,2012,2032294,1354025,2,Monrovia Station,A,2551,55,80,2.5,46.5,yes
+8508001071,236 W HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",25161,0,,2164864,541216,2,Monrovia Station,A,2521,55,80,2.5,46.2,yes
+8507024023,,Residential,Single,20073,0,,9,0,2,Monrovia Station,A,1315,65,100,3.0,46.1,yes
+8509032040,2040 PECK RD,Residential,Four Units (Any Combination),24788,4,1951,78740,56231,2,Monrovia Station,A,2020,55,80,2.5,45.5,yes
+8508011019,131 MONTANA ST,Residential,Five or more apartments,24745,14,1984,1306797,1764177,2,Monrovia Station,A,1434,55,80,2.5,45.4,yes
+8507001055,,Commercial,Parking Lots (Commercial Use Properties),24685,0,,1187643,154436,2,Arcadia Station,A,2489,55,80,2.5,45.3,yes
+8509032041,2034 PECK RD,Residential,Four Units (Any Combination),24367,4,1950,1560600,561000,2,Monrovia Station,A,1938,55,80,2.5,44.8,yes
+8508004115,1300 S MAYFLOWER AVE   UNIT A,Residential,Single,24273,16,1986,278726,136311,2,Monrovia Station,A,2444,55,80,2.5,44.6,yes
+8507005034,429 GENOA ST,Residential,Five or more apartments,24182,5,1963,167918,318792,2,Monrovia Station,A,1689,55,80,2.5,44.4,yes
+8508004026,1325 S ALTA VISTA AVE,Residential,Five or more apartments,23931,11,1964,1829517,803676,2,Monrovia Station,A,2114,55,80,2.5,44.0,yes
+8507001049,930 S 5TH AVE,Commercial,Hotel & Motels,23913,37,1998,2346000,2193000,2,Arcadia Station,A,2636,55,80,2.5,43.9,yes
+8507004106,1721 S MAGNOLIA AVE,Residential,Five or more apartments,19001,10,1987,351398,1405723,2,Monrovia Station,A,762,65,100,3.0,43.6,yes
+8507009016,516 DIAMOND ST,Residential,Five or more apartments,23739,8,1948,343039,202660,2,Monrovia Station,A,2424,55,80,2.5,43.6,yes
+8509009016,1851 S ALTA VISTA AVE,Residential,Five or more apartments,23601,9,1987,1468426,2208161,2,Monrovia Station,A,1814,55,80,2.5,43.3,yes
+8508004133,1330 S MAYFLOWER AVE   A,Residential,Single,23431,18,1985,353394,187626,2,Monrovia Station,A,2325,55,80,2.5,43.0,yes
+8508013062,1332 S MYRTLE AVE,Commercial,Parking Lots (Commercial Use Properties),23374,0,1989,676032,4568,2,Monrovia Station,A,1457,55,80,2.5,42.9,yes
+8507003049,245 W DUARTE RD,Commercial,Professional Buildings,18625,0,1954,74235,191283,2,Monrovia Station,A,530,65,100,3.0,42.8,yes
+8507012063,543 W DUARTE RD   UNIT   A,Residential,Single,23281,10,1981,227563,278763,2,Monrovia Station,A,2599,55,80,2.5,42.8,yes
+8509026900,,Government,Government Parcel,18538,0,,0,0,2,Monrovia Station,A,1188,65,100,3.0,42.6,no (public or institutional use)
+8507011029,1607 S MAYFLOWER AVE,Residential,Five or more apartments,23011,7,1963,1147377,1141965,2,Monrovia Station,A,2183,55,80,2.5,42.3,yes
+8507012031,501 W DUARTE RD,Commercial,Stores,22929,0,1964,875362,1190786,2,Monrovia Station,A,2102,55,80,2.5,42.1,yes
+8513008059,1617 RAYMOND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,18257,0,1960,1560600,780300,2,Monrovia Station,A,788,65,100,3.0,41.9,yes
+8508004022,1232 S MAYFLOWER AVE,Residential,Five or more apartments,22594,5,1961,1872720,1008780,2,Monrovia Station,A,2504,55,80,2.5,41.5,yes
+8509026018,1877 PECK RD,Residential,Five or more apartments,18002,5,1957,1152763,1040400,2,Monrovia Station,A,966,65,100,3.0,41.3,yes
+8507012099,530 FANO ST   A,Residential,Single,22423,12,2018,125718,624240,2,Monrovia Station,A,2422,55,80,2.5,41.2,yes
+8507003916,1601 S MYRTLE AVE,Government,Government Parcel,17798,0,,0,0,2,Monrovia Station,A,454,65,100,3.0,40.9,no (public or institutional use)
+8509026016,1845 PECK RD,Residential,Five or more apartments,17700,6,1958,28408,54882,2,Monrovia Station,A,859,65,100,3.0,40.6,yes
+8509026017,1849 PECK RD,Residential,Five or more apartments,17698,6,1958,1192298,1248480,2,Monrovia Station,A,912,65,100,3.0,40.6,yes
+8513004044,234 E EL SUR ST,Residential,Single,22067,1,1948,162858,42331,2,Monrovia Station,A,2465,55,80,2.5,40.5,yes
+8507009901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,21432,0,,0,0,2,Monrovia Station,A,2211,55,80,2.5,39.4,yes
+8513004049,241 E EL SUR ST,Residential,Four Units (Any Combination),21336,4,1954,37198,221965,2,Monrovia Station,A,2311,55,80,2.5,39.2,yes
+8508003017,1212 S ALTA VISTA AVE,Residential,Five or more apartments,21212,8,1960,105647,661789,2,Monrovia Station,A,2311,55,80,2.5,39.0,yes
+8508003022,1221 S MAGNOLIA AVE,Residential,Four Units (Any Combination),21262,4,1953,941715,936302,2,Monrovia Station,A,2097,55,80,2.5,39.0,yes
+8508004009,1135 S ALTA VISTA AVE,Residential,Single,21245,1,1946,39225,32722,2,Monrovia Station,A,2616,55,80,2.5,39.0,yes
+8507005160,1703 S MAGNOLIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,16958,0,1954,1266445,32472,2,Monrovia Station,A,778,65,100,3.0,38.9,yes
+8513004063,221 E EL SUR ST,Industrial,"Warehousing, Distribution, Storage",21145,1,1984,303582,487111,2,Monrovia Station,A,2248,55,80,2.5,38.8,yes
+8506026027,700 S 5TH AVE   UNIT   A,Residential,Single,20802,4,1979,541320,228471,2,Arcadia Station,A,2498,55,80,2.5,38.2,yes
+8508011047,1420 S PRIMROSE AVE   B,Residential,Single,16602,9,1989,140922,76864,2,Monrovia Station,A,1089,65,100,3.0,38.1,yes
+8507003929,204 W POMONA AVE,Government,Government Parcel,11774,0,,0,0,2,Monrovia Station,A,193,85,140,4.0,37.8,no (public or institutional use)
+8513013112,,Residential,Single,20436,0,,9,0,2,Monrovia Station,A,2363,55,80,2.5,37.5,yes
+8507006048,1522 S MAYFLOWER AVE,Residential,Single,20242,1,1952,333767,92895,2,Monrovia Station,A,1843,55,80,2.5,37.2,yes
+8507005148,419 GENOA ST   A,Residential,Single,20182,12,1986,374287,176987,2,Monrovia Station,A,1599,55,80,2.5,37.1,yes
+8508001059,202 W CYPRESS AVE   UNIT   A,Residential,Single,20183,12,1982,193578,190761,2,Monrovia Station,A,2032,55,80,2.5,37.1,yes
+8513008057,118 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15999,0,1954,1200000,300000,2,Monrovia Station,A,844,65,100,3.0,36.7,yes
+8509002028,1837 S MAYFLOWER AVE,Residential,Five or more apartments,19937,6,1961,1435304,993671,2,Monrovia Station,A,2215,55,80,2.5,36.6,yes
+8508018015,,Residential,Single,19956,0,,9,0,2,Monrovia Station,A,2304,55,80,2.5,36.6,yes
+8507006040,1602 S MAYFLOWER AVE,Residential,Single,19886,1,1949,557560,109640,2,Monrovia Station,A,1697,55,80,2.5,36.5,yes
+8508015098,1333 S MAYFLOWER AVE,Commercial,Office Buildings,19817,0,1982,3072135,7964803,2,Monrovia Station,A,2585,55,80,2.5,36.4,yes
+8509002029,521 W EL NORTE AVE,Residential,Single,19493,1,1946,972672,149328,2,Monrovia Station,A,2386,55,80,2.5,35.8,yes
+8515015074,260 E FIG AVE,Residential,Single,19484,1,1963,22971,58730,2,Monrovia Station,A,2282,55,80,2.5,35.8,yes
+8509032029,2125 S MYRTLE AVE,Residential,Four Units (Any Combination),19411,4,1957,213381,117041,2,Monrovia Station,A,2508,55,80,2.5,35.6,yes
+8509002015,525 W EL NORTE AVE,Residential,Three Units (Any Combination),19038,3,1948,91406,160474,2,Monrovia Station,A,2445,55,80,2.5,35.0,yes
+8513002017,,Government,Government Parcel,19079,0,,65241,0,2,Monrovia Station,A,1888,55,80,2.5,35.0,no (public or institutional use)
+8509032022,2041 S MYRTLE AVE,Residential,Three Units (Any Combination),18899,3,1961,675200,450131,2,Monrovia Station,A,2005,55,80,2.5,34.7,yes
+8509032021,2035 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,18818,0,1986,197134,718149,2,Monrovia Station,A,1938,55,80,2.5,34.6,yes
+8507009037,1517 S MAYFLOWER AVE   UNIT   D,Residential,Single,18794,8,1982,305769,203253,2,Monrovia Station,A,2284,55,80,2.5,34.5,yes
+8508011028,118 MONTANA ST,Residential,Three Units (Any Combination),14733,3,1959,64429,219761,2,Monrovia Station,A,1264,65,100,3.0,33.8,yes
+8508011034,128 MONTANA ST,Residential,Five or more apartments,14552,5,1981,703233,822372,2,Monrovia Station,A,1248,65,100,3.0,33.4,yes
+8513001065,1924 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,14519,0,1973,1107772,757946,2,Monrovia Station,A,1218,65,100,3.0,33.3,yes
+8508003023,1219 S MAGNOLIA AVE,Residential,Single,18051,1,1935,1486344,145656,2,Monrovia Station,A,2111,55,80,2.5,33.2,yes
+8508004048,1315 S ALTA VISTA AVE,Residential,Four Units (Any Combination),17881,4,1961,994500,535500,2,Monrovia Station,A,2176,55,80,2.5,32.8,yes
+8509031032,2031 S MYRTLE AVE,Industrial,"Warehousing, Distribution, Storage",17735,1,1989,580085,942642,2,Monrovia Station,A,1856,55,80,2.5,32.6,yes
+8508003016,1206 S ALTA VISTA AVE,Residential,Five or more apartments,17673,18,1964,560989,1613829,2,Monrovia Station,A,2374,55,80,2.5,32.5,yes
+8507003925,1622 S MAGNOLIA AVE,Government,Government Parcel,14104,0,2015,0,0,2,Monrovia Station,A,339,65,100,3.0,32.4,no (public or institutional use)
+8513002011,2004 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,17500,0,1967,855807,460814,2,Monrovia Station,A,1646,55,80,2.5,32.1,yes
+8513001052,1900 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13930,0,1962,745222,486392,2,Monrovia Station,A,1054,65,100,3.0,32.0,yes
+8513011038,229 RAILROAD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,17392,0,1955,871195,506059,2,Monrovia Station,A,1596,55,80,2.5,31.9,yes
+8507001060,941 W HUNTINGTON DR,Commercial,Parking Lots (Commercial Use Properties),17280,0,1998,568780,19742,2,Arcadia Station,A,2521,55,80,2.5,31.7,yes
+8509030021,1963 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,17186,0,1948,156784,74224,2,Monrovia Station,A,1529,55,80,2.5,31.6,yes
+8507011071,1604 RADFORD PL,Residential,Single,17032,1,1979,29030,193924,2,Monrovia Station,A,2335,55,80,2.5,31.3,yes
+8509002033,1821 S MAYFLOWER AVE,Residential,Single,16978,4,1989,540612,210989,2,Monrovia Station,A,2175,55,80,2.5,31.2,yes
+8507004031,321 W DUARTE RD,Residential,Five or more apartments,13577,6,1926,930890,1396337,2,Monrovia Station,A,1023,65,100,3.0,31.2,yes
+8508001016,208 W HUNTINGTON DR,Commercial,Office Buildings,16871,0,1950,1388818,22308,2,Monrovia Station,A,2498,55,80,2.5,31.0,yes
+8507012055,509 W DUARTE RD   UNIT   A,Residential,Single,16850,8,1982,223839,208883,2,Monrovia Station,A,2231,55,80,2.5,30.9,yes
+8508010065,1239 S MYRTLE AVE,Commercial,Stores,16762,0,1953,113228,59990,2,Monrovia Station,A,1892,55,80,2.5,30.8,yes
+8509035016,322 BELLA VISTA ST,Residential,Single,13259,1,1959,225924,221825,2,Monrovia Station,A,1304,65,100,3.0,30.4,yes
+8508010063,115 W CHERRY AVE,Commercial,Parking Lots (Commercial Use Properties),16546,0,1961,106426,3362,2,Monrovia Station,A,1879,55,80,2.5,30.4,yes
+8508019013,,Residential,Single,16537,0,,9,0,2,Monrovia Station,A,2188,55,80,2.5,30.4,yes
+8507024009,,Residential,Single,13162,0,,9,0,2,Monrovia Station,A,1246,65,100,3.0,30.2,yes
+8508010072,140 W HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",16415,0,1996,1302919,448454,2,Monrovia Station,A,2495,55,80,2.5,30.1,yes
+8509001014,541 W EL NORTE AVE,Residential,Single,16329,1,1947,398237,312901,2,Monrovia Station,A,2617,55,80,2.5,30.0,yes
+8509032901,2053 S MYRTLE AVE,Commercial,Parking Lots (Commercial Use Properties),16202,0,1982,0,0,2,Monrovia Station,A,2137,55,80,2.5,29.8,yes
+8509032028,2119 S MYRTLE AVE,Industrial,"Warehousing, Distribution, Storage",16199,0,1990,467818,433677,2,Monrovia Station,A,2433,55,80,2.5,29.7,yes
+8508011018,118 W CHERRY AVE,Commercial,Parking Lots (Commercial Use Properties),16038,0,1959,1106925,12288,2,Monrovia Station,A,1629,55,80,2.5,29.5,yes
+8513012913,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,15949,0,,0,0,2,Monrovia Station,A,2575,55,80,2.5,29.3,yes
+8509036002,518 W DUARTE RD,Commercial,Office Buildings,15886,0,1946,562666,837749,2,Monrovia Station,A,2263,55,80,2.5,29.2,yes
+8513001038,1803 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12597,0,1961,1339782,520499,2,Monrovia Station,A,599,65,100,3.0,28.9,yes
+8507004029,340 GENOA ST,Residential,Single,12600,1,1951,210820,138705,2,Monrovia Station,A,1218,65,100,3.0,28.9,yes
+8507001053,941 W HUNTINGTON DR,Commercial,"Restaurants, Cocktail Lounges",15658,0,1998,513480,2073701,2,Arcadia Station,A,2543,55,80,2.5,28.8,yes
+8513011040,1703 S CALIFORNIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,15641,0,1948,772855,497718,2,Monrovia Station,A,1843,55,80,2.5,28.7,yes
+8508013061,1314 S MYRTLE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",15565,0,1987,1100000,344500,2,Monrovia Station,A,1624,55,80,2.5,28.6,yes
+8507004107,425 W DUARTE RD,Residential,Five or more apartments,15503,6,2023,1033593,1860200,2,Monrovia Station,A,1639,55,80,2.5,28.5,yes
+8509031025,2003 S MYRTLE AVE,Commercial,Office Buildings,15068,1,1956,106936,544282,2,Monrovia Station,A,1609,55,80,2.5,27.7,yes
+8509009015,1857 S ALTA VISTA AVE,Residential,Four Units (Any Combination),14883,4,1963,435470,241082,2,Monrovia Station,A,1783,55,80,2.5,27.3,yes
+8509010007,1850 S ALTA VISTA AVE   NO B,Residential,Two Units,14820,2,1927,162858,325728,2,Monrovia Station,A,1520,55,80,2.5,27.2,yes
+8509009012,1835 S ALTA VISTA AVE,Residential,Five or more apartments,14634,5,1986,394369,698953,2,Monrovia Station,A,1709,55,80,2.5,26.9,yes
+8513001057,260 TAYLOR ST,Commercial,Office Buildings,14630,0,1961,74235,202534,2,Monrovia Station,A,1623,55,80,2.5,26.9,yes
+8509009008,420 W DUARTE RD,Institutional,Schools (Private),14618,0,1962,135132,234478,2,Monrovia Station,A,1690,55,80,2.5,26.8,no (public or institutional use)
+8509009014,1841 S ALTA VISTA AVE,Residential,Three Units (Any Combination),14089,3,1990,510594,706422,2,Monrovia Station,A,1759,55,80,2.5,25.9,yes
+8508001034,244 W CYPRESS AVE,Residential,Five or more apartments,14116,8,1986,980095,1251909,2,Monrovia Station,A,2176,55,80,2.5,25.9,yes
+8508010058,147 W CHERRY AVE,Residential,Five or more apartments,14082,5,1957,295937,244844,2,Monrovia Station,A,1850,55,80,2.5,25.9,yes
+8509026023,228 W DUARTE RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",11159,0,1929,658687,248707,2,Monrovia Station,A,502,65,100,3.0,25.6,yes
+8513001039,1811 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,11051,0,1961,319804,25569,2,Monrovia Station,A,667,65,100,3.0,25.4,yes
+8509009001,450 W DUARTE RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",13831,0,1955,115494,138761,2,Monrovia Station,A,1928,55,80,2.5,25.4,yes
+8507004108,441 W DUARTE RD,Commercial,Store Combination,13775,1,1947,685765,224766,2,Monrovia Station,A,1831,55,80,2.5,25.3,yes
+8507003911,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,10982,0,,0,0,2,Monrovia Station,A,518,65,100,3.0,25.2,yes
+8507012025,518 FANO ST,Residential,Three Units (Any Combination),13713,3,1953,552982,263318,2,Monrovia Station,A,2262,55,80,2.5,25.2,yes
+8508013063,128 LOS ANGELES AVE,Residential,Single,13617,1,1946,409809,102444,2,Monrovia Station,A,1770,55,80,2.5,25.0,yes
+8507006031,1518 S MAYFLOWER AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,13447,0,1968,1124074,450160,2,Monrovia Station,A,1949,55,80,2.5,24.7,yes
+8509036015,528 W DUARTE RD,Residential,Single,13221,0,,9,0,2,Monrovia Station,A,2366,55,80,2.5,24.3,yes
+8509010005,1826 S ALTA VISTA AVE,Residential,Single,13024,1,1927,73940,204754,2,Monrovia Station,A,1517,55,80,2.5,23.9,yes
+8509009017,1852 S MAYFLOWER AVE,Residential,Three Units (Any Combination),12929,2,1948,103537,379630,2,Monrovia Station,A,2025,55,80,2.5,23.7,yes
+8507009057,1527 S MAYFLOWER AVE,Residential,Single,12875,1,1949,530604,74284,2,Monrovia Station,A,2219,55,80,2.5,23.6,yes
+8508002065,205 W CENTRAL AVE,Residential,Four Units (Any Combination),10216,4,1949,168600,505857,2,Monrovia Station,A,1094,65,100,3.0,23.5,yes
+8507005026,345 GENOA ST,Residential,Single,12762,1,1947,918000,591600,2,Monrovia Station,A,1373,55,80,2.5,23.4,yes
+8508011039,140 MONTANA ST,Residential,Four Units (Any Combination),10212,4,1965,796478,654249,2,Monrovia Station,A,1239,65,100,3.0,23.4,yes
+8509009002,1814 S MAYFLOWER AVE,Residential,Four Units (Any Combination),12697,4,1955,448787,133703,2,Monrovia Station,A,1951,55,80,2.5,23.3,yes
+8509031024,2011 S MYRTLE AVE,Industrial,Parking Lots (Industrial Use Properties),12665,0,2001,384133,78791,2,Monrovia Station,A,1678,55,80,2.5,23.3,yes
+8507005028,409 GENOA ST,Residential,Four Units (Any Combination),12695,4,1988,645420,828171,2,Monrovia Station,A,1539,55,80,2.5,23.3,yes
+8515012030,253 LOS ANGELES AVE,Residential,Single,12688,1,1941,675436,168858,2,Monrovia Station,A,2532,55,80,2.5,23.3,yes
+8509026024,1819 PECK RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",10111,0,1946,601291,6824,2,Monrovia Station,A,610,65,100,3.0,23.2,yes
+8507009035,519 DIAMOND ST,Residential,Single,12648,1,1978,712572,305388,2,Monrovia Station,A,2415,55,80,2.5,23.2,yes
+8508002051,224 MONTANA ST,Residential,Two Units,10116,4,1948,525889,570287,2,Monrovia Station,A,1295,65,100,3.0,23.2,yes
+8513001033,2000 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12591,0,1960,512650,706460,2,Monrovia Station,A,1548,55,80,2.5,23.1,yes
+8508001015,224 W HUNTINGTON DR,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12566,1,1958,445707,259995,2,Monrovia Station,A,2510,55,80,2.5,23.1,yes
+8508002049,214 MONTANA ST,Residential,Single,10075,1,1948,43092,88352,2,Monrovia Station,A,1263,65,100,3.0,23.1,yes
+8509009019,1840 S MAYFLOWER AVE,Residential,Three Units (Any Combination),12550,3,2006,836341,660829,2,Monrovia Station,A,1975,55,80,2.5,23.0,yes
+8513014053,420 MONROVISTA AVE,Institutional,Churches,12534,1,1961,324645,148259,2,Monrovia Station,A,2619,55,80,2.5,23.0,no (public or institutional use)
+8508002047,206 MONTANA ST,Residential,Single,10035,1,1963,432075,108013,2,Monrovia Station,A,1244,65,100,3.0,23.0,yes
+8508002048,208 MONTANA ST,Residential,Single,10017,1,1948,510148,127531,2,Monrovia Station,A,1252,65,100,3.0,23.0,yes
+8508010062,1225 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12513,0,1962,169853,142669,2,Monrovia Station,A,2065,55,80,2.5,23.0,yes
+8508016084,,Residential,Single,12505,0,,9,0,2,Monrovia Station,A,1531,55,80,2.5,23.0,yes
+8509009018,1846 S MAYFLOWER AVE,Residential,Three Units (Any Combination),12480,3,1951,95037,381924,2,Monrovia Station,A,1999,55,80,2.5,22.9,yes
+8513001056,220 TAYLOR ST,Industrial,"Warehousing, Distribution, Storage",12449,0,1960,62982,127004,2,Monrovia Station,A,1582,55,80,2.5,22.9,yes
+8508002064,209 W CENTRAL AVE,Residential,Four Units (Any Combination),9964,4,1978,486489,509158,2,Monrovia Station,A,1104,65,100,3.0,22.9,yes
+8513013028,426 W DUARTE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12482,0,1947,845856,257431,2,Monrovia Station,A,2564,55,80,2.5,22.9,yes
+8509035011,1854 ESTRELLA AVE,Residential,Single,9944,1,1959,93414,140137,2,Monrovia Station,A,1241,65,100,3.0,22.8,yes
+8513004040,2120 S MYRTLE AVE,Residential,Single,12335,1,1951,258809,101363,2,Monrovia Station,A,2400,55,80,2.5,22.7,yes
+8508002052,232 MONTANA ST,Residential,Single,9871,1,1948,184686,54708,2,Monrovia Station,A,1316,65,100,3.0,22.7,yes
+8509034013,2135 S MYRTLE AVE,Residential,Three Units (Any Combination),12284,3,1947,86042,95099,2,Monrovia Station,A,2598,55,80,2.5,22.6,yes
+8508002050,218 MONTANA ST,Residential,Single,9798,1,1951,392032,91468,2,Monrovia Station,A,1277,65,100,3.0,22.5,yes
+8508010053,117 W CHERRY AVE,Residential,Three Units (Any Combination),12274,3,1948,21214,34980,2,Monrovia Station,A,1868,55,80,2.5,22.5,yes
+8513004039,2124 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12155,0,1974,428648,594073,2,Monrovia Station,A,2489,55,80,2.5,22.3,yes
+8513004046,256 E EL SUR ST,Residential,Two Units,12128,2,1953,119886,81249,2,Monrovia Station,A,2522,55,80,2.5,22.3,yes
+8507012026,514 FANO ST,Residential,Single,12117,1,1953,27906,31179,2,Monrovia Station,A,2215,55,80,2.5,22.3,yes
+8513010063,222 E POMONA AVE,Industrial,Food Processing Plants,12103,0,1955,354538,147716,2,Monrovia Station,A,1563,55,80,2.5,22.2,yes
+8508013054,116 LOS ANGELES AVE,Residential,Single,12030,1,1948,61989,93005,2,Monrovia Station,A,1711,55,80,2.5,22.1,yes
+8513010067,244 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,12057,0,1961,585161,485794,2,Monrovia Station,A,1810,55,80,2.5,22.1,yes
+8509036004,502 W DUARTE RD,Commercial,Service Stations,11962,0,1956,840826,266973,2,Monrovia Station,A,2127,55,80,2.5,22.0,yes
+8508002060,231 W CENTRAL AVE,Residential,Four Units (Any Combination),9505,4,1978,669888,562703,2,Monrovia Station,A,1182,65,100,3.0,21.8,yes
+8515013053,1206 S IVY AVE,Residential,Single,11855,1,1984,82846,132272,2,Monrovia Station,A,2519,55,80,2.5,21.8,yes
+8509009013,1839 S ALTA VISTA AVE,Residential,Single,11826,0,,61126,1008,2,Monrovia Station,A,1734,55,80,2.5,21.7,yes
+8508002041,219 MONTANA ST,Residential,Single,11825,1,1949,781800,118200,2,Monrovia Station,A,1469,55,80,2.5,21.7,yes
+8507004027,346 GENOA ST,Residential,Single,9350,1,1953,289538,134114,2,Monrovia Station,A,1299,65,100,3.0,21.5,yes
+8508002040,223 MONTANA ST,Residential,Three Units (Any Combination),11693,3,1952,81626,306938,2,Monrovia Station,A,1485,55,80,2.5,21.5,yes
+8508002042,215 MONTANA ST,Residential,Two Units,11709,2,1949,625186,172546,2,Monrovia Station,A,1457,55,80,2.5,21.5,yes
+8507005162,,Unknown,,11665,0,,0,0,2,Monrovia Station,A,1481,55,80,2.5,21.4,yes
+8508002059,237 W CENTRAL AVE,Residential,Two Units,9310,2,1952,559000,239000,2,Monrovia Station,A,1209,65,100,3.0,21.4,yes
+8509035002,336 W EL NORTE AVE,Residential,Single,11625,1,1959,391771,245315,2,Monrovia Station,A,1728,55,80,2.5,21.3,yes
+8508002038,237 MONTANA ST,Residential,Single,11615,1,1952,321253,80305,2,Monrovia Station,A,1526,55,80,2.5,21.3,yes
+8508011024,117 MONTANA ST,Residential,Two Units,11604,2,1952,219473,191082,2,Monrovia Station,A,1463,55,80,2.5,21.3,yes
+8508013040,136 E FIG AVE,Residential,Single,11620,1,1953,757701,189425,2,Monrovia Station,A,1471,55,80,2.5,21.3,yes
+8508013053,120 LOS ANGELES AVE,Residential,Two Units,11598,2,1942,14721,75904,2,Monrovia Station,A,1751,55,80,2.5,21.3,yes
+8509031023,2015 S MYRTLE AVE,Industrial,"Warehousing, Distribution, Storage",11568,0,2001,277375,537857,2,Monrovia Station,A,1736,55,80,2.5,21.2,yes
+8508011023,123 MONTANA ST,Residential,Five or more apartments,11565,6,1962,628023,496135,2,Monrovia Station,A,1450,55,80,2.5,21.2,yes
+8508011027,1401 S MYRTLE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",11522,0,1971,255360,166526,2,Monrovia Station,A,1360,55,80,2.5,21.2,yes
+8509032036,2051 S MYRTLE AVE,Residential,Two Units,11514,2,1961,450131,300084,2,Monrovia Station,A,2072,55,80,2.5,21.1,yes
+8507002044,127 W POMONA AVE,Commercial,Store Combination,9184,0,,1791424,4273296,2,Monrovia Station,A,596,65,100,3.0,21.1,yes
+8507012029,1715 S MAYFLOWER AVE,Residential,Two Units,11476,2,1950,130276,73268,2,Monrovia Station,A,2102,55,80,2.5,21.1,yes
+8508002039,233 MONTANA ST,Residential,Two Units,11515,2,1950,323516,221583,2,Monrovia Station,A,1504,55,80,2.5,21.1,yes
+8508020019,,Residential,Single,11438,0,,10,0,2,Monrovia Station,A,2349,55,80,2.5,21.0,yes
+8513004048,253 E EL SUR ST,Residential,Two Units,11380,2,1951,763114,254370,2,Monrovia Station,A,2352,55,80,2.5,20.9,yes
+8507003937,,Industrial,Industrial,6479,0,,0,0,2,Monrovia Station,A,190,85,140,4.0,20.8,yes
+8507005019,309 GENOA ST,Industrial,"Warehousing, Distribution, Storage",9046,0,1966,958873,639247,2,Monrovia Station,A,927,65,100,3.0,20.8,yes
+8513008063,117 RAILROAD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9000,0,1947,690050,138010,2,Monrovia Station,A,773,65,100,3.0,20.7,yes
+8513008064,125 RAILROAD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9025,0,1959,190175,126775,2,Monrovia Station,A,863,65,100,3.0,20.7,yes
+8507005041,1720 S MAYFLOWER AVE,Residential,Five or more apartments,11241,5,2017,263877,979492,2,Monrovia Station,A,1889,55,80,2.5,20.6,yes
+8508002066,201 W CENTRAL AVE,Residential,Single,8976,1,1949,169435,50816,2,Monrovia Station,A,1088,65,100,3.0,20.6,yes
+8515015058,223 E CENTRAL AVE,Residential,Two Units,11201,3,1946,295449,313390,2,Monrovia Station,A,1819,55,80,2.5,20.6,yes
+8509026022,232 W DUARTE RD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",8918,0,1927,571223,546624,2,Monrovia Station,A,561,65,100,3.0,20.5,yes
+8513001040,1819 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8918,0,1961,292617,92732,2,Monrovia Station,A,738,65,100,3.0,20.5,yes
+8513004045,248 E EL SUR ST,Residential,Single,11077,1,1949,414325,59186,2,Monrovia Station,A,2502,55,80,2.5,20.3,yes
+8507011037,1601 RADFORD PL,Residential,Single,10984,1,1973,109868,177315,2,Monrovia Station,A,2579,55,80,2.5,20.2,yes
+8508002046,1401 S PRIMROSE AVE,Residential,Single,8795,1,1963,739500,244800,2,Monrovia Station,A,1235,65,100,3.0,20.2,yes
+8508013068,143 E CENTRAL AVE,Residential,Single,10983,1,1957,677050,159181,2,Monrovia Station,A,1526,55,80,2.5,20.2,yes
+8509031013,135 BOB ST,Residential,Single,10927,1,1950,377568,94387,2,Monrovia Station,A,1608,55,80,2.5,20.1,yes
+8513004047,257 E EL SUR ST,Residential,Two Units,10971,2,1955,23055,78200,2,Monrovia Station,A,2380,55,80,2.5,20.1,yes
+8508013067,142 E FIG AVE,Residential,Single,10932,1,1999,157611,332663,2,Monrovia Station,A,1625,55,80,2.5,20.1,yes
+8509031017,2021 S MYRTLE AVE,Industrial,"Warehousing, Distribution, Storage",10909,0,1989,194240,532277,2,Monrovia Station,A,1789,55,80,2.5,20.0,yes
+8508013047,140 LOS ANGELES AVE,Residential,Single,10899,1,1946,172924,171544,2,Monrovia Station,A,1885,55,80,2.5,20.0,yes
+8515012027,229 LOS ANGELES AVE,Residential,Single,10871,1,1904,401115,100274,2,Monrovia Station,A,2364,55,80,2.5,20.0,yes
+8509031010,117 BOB ST,Residential,Two Units,10830,2,1953,30221,40720,2,Monrovia Station,A,1615,55,80,2.5,19.9,yes
+8513004042,224 E EL SUR ST,Residential,Two Units,10822,2,1952,289300,125057,2,Monrovia Station,A,2436,55,80,2.5,19.9,yes
+8508013035,115 E CENTRAL AVE,Commercial,Parking Lots (Commercial Use Properties),10813,0,1971,192037,7371,2,Monrovia Station,A,1321,55,80,2.5,19.9,yes
+8515012028,237 LOS ANGELES AVE,Residential,Single,10844,1,1942,822300,157700,2,Monrovia Station,A,2419,55,80,2.5,19.9,yes
+8515012029,245 LOS ANGELES AVE,Residential,Single,10834,1,1944,415063,103759,2,Monrovia Station,A,2475,55,80,2.5,19.9,yes
+8509002013,513 W EL NORTE AVE,Residential,Two Units,10767,2,1953,568219,378813,2,Monrovia Station,A,2372,55,80,2.5,19.8,yes
+8508013048,141 E FIG AVE,Residential,Single,10768,1,1962,584529,146132,2,Monrovia Station,A,1777,55,80,2.5,19.8,yes
+8508003011,1417 S MAGNOLIA AVE,Residential,Five or more apartments,10706,5,1979,92387,444397,2,Monrovia Station,A,1399,55,80,2.5,19.7,yes
+8508013045,147 E FIG AVE,Residential,Single,10731,1,1962,624291,291970,2,Monrovia Station,A,1827,55,80,2.5,19.7,yes
+8508013050,132 LOS ANGELES AVE,Residential,Two Units,10728,2,1944,263689,135601,2,Monrovia Station,A,1841,55,80,2.5,19.7,yes
+8513004050,231 E EL SUR ST,Residential,Single,10664,1,1953,483825,220649,2,Monrovia Station,A,2293,55,80,2.5,19.6,yes
+8513004051,225 E EL SUR ST,Residential,Two Units,10661,2,1953,526650,197488,2,Monrovia Station,A,2277,55,80,2.5,19.6,yes
+8507004017,443 W DUARTE RD,Residential,Five or more apartments,10689,5,1984,789978,667528,2,Monrovia Station,A,1932,55,80,2.5,19.6,yes
+8508001054,1222 S MAGNOLIA AVE,Residential,Three Units (Any Combination),10679,3,1949,796399,569272,2,Monrovia Station,A,2038,55,80,2.5,19.6,yes
+8508012068,145 LOS ANGELES AVE,Residential,Single,10628,2,1960,646998,446205,2,Monrovia Station,A,2096,55,80,2.5,19.5,yes
+8508013034,116 E FIG AVE,Residential,Single,10621,1,1966,15717,65980,2,Monrovia Station,A,1434,55,80,2.5,19.5,yes
+8508013043,148 E FIG AVE,Residential,Single,10642,1,1964,15717,77493,2,Monrovia Station,A,1680,55,80,2.5,19.5,yes
+8508013044,147 E CENTRAL AVE,Residential,Single,10636,1,1952,816000,173400,2,Monrovia Station,A,1584,55,80,2.5,19.5,yes
+8508013049,135 E FIG AVE,Residential,Single,10588,1,1965,661945,309107,2,Monrovia Station,A,1730,55,80,2.5,19.4,yes
+8509009005,1830 S MAYFLOWER AVE,Residential,Single,10485,1,1990,1000000,320000,2,Monrovia Station,A,1908,55,80,2.5,19.3,yes
+8509037007,,Residential,Single,10494,0,,9,0,2,Monrovia Station,A,1614,55,80,2.5,19.3,yes
+8515015080,1401 S CALIFORNIA AVE,Residential,Single,10492,1,1947,265190,66288,2,Monrovia Station,A,2490,55,80,2.5,19.3,yes
+8509009004,1826 S MAYFLOWER AVE,Residential,Single,10479,1,1963,104858,68357,2,Monrovia Station,A,1894,55,80,2.5,19.2,yes
+8509031015,134 BOB ST,Residential,Single,10462,1,1950,207866,86333,2,Monrovia Station,A,1776,55,80,2.5,19.2,yes
+8508012067,146 E CHERRY AVE,Residential,Single,10473,2,1924,454575,695495,2,Monrovia Station,A,2215,55,80,2.5,19.2,yes
+8508013046,148 LOS ANGELES AVE,Residential,Single,10481,1,1950,231792,152725,2,Monrovia Station,A,1934,55,80,2.5,19.2,yes
+8515015077,1421 S CALIFORNIA AVE,Residential,Single,10449,1,1939,97611,90599,2,Monrovia Station,A,2397,55,80,2.5,19.2,yes
+8515015078,1415 S CALIFORNIA AVE,Residential,Single,10437,1,1940,18955,91528,2,Monrovia Station,A,2427,55,80,2.5,19.2,yes
+8515015082,1327 S CALIFORNIA AVE,Residential,Two Units,10438,2,1952,290034,174017,2,Monrovia Station,A,2593,55,80,2.5,19.2,yes
+8515015079,1405 S CALIFORNIA AVE,Residential,Single,10425,1,1971,314009,150720,2,Monrovia Station,A,2458,55,80,2.5,19.1,yes
+8509035015,318 BELLA VISTA ST,Residential,Single,8207,1,1959,303697,75916,2,Monrovia Station,A,1265,65,100,3.0,18.8,yes
+8515015081,1329 S CALIFORNIA AVE,Residential,Single,10221,1,1953,104860,76315,2,Monrovia Station,A,2564,55,80,2.5,18.8,yes
+8509031020,114 BOB ST,Residential,Two Units,10160,2,1953,496832,369864,2,Monrovia Station,A,1782,55,80,2.5,18.7,yes
+8513001055,1942 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,10209,0,1960,880182,376342,2,Monrovia Station,A,1411,55,80,2.5,18.7,yes
+8507009056,,Residential,Single,10187,0,,9,0,2,Monrovia Station,A,2544,55,80,2.5,18.7,yes
+8513004043,230 E EL SUR ST,Residential,Single,10056,1,1951,12468,16716,2,Monrovia Station,A,2451,55,80,2.5,18.5,yes
+8513008056,114 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8040,0,1948,35297,85542,2,Monrovia Station,A,797,65,100,3.0,18.5,yes
+8509035019,1872 ESTRELLA AVE,Residential,Single,10037,1,1959,602364,150584,2,Monrovia Station,A,1417,55,80,2.5,18.4,yes
+8508001036,240 W CYPRESS AVE,Residential,Two Units,10041,2,1947,278179,185963,2,Monrovia Station,A,2105,55,80,2.5,18.4,yes
+8513008058,1601 RAYMOND AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7999,0,1960,969000,459000,2,Monrovia Station,A,940,65,100,3.0,18.4,yes
+8507003908,1617 S MYRTLE AVE,Industrial,Industrial,7979,0,,0,0,2,Monrovia Station,A,400,65,100,3.0,18.3,yes
+8508003075,1224 S ALTA VISTA AVE   A,Residential,Single,9990,4,2020,582953,250624,2,Monrovia Station,A,2169,55,80,2.5,18.3,yes
+8508011013,138 W CHERRY AVE,Residential,Four Units (Any Combination),9985,4,1918,176214,173640,2,Monrovia Station,A,1607,55,80,2.5,18.3,yes
+8508013052,123 E FIG AVE,Residential,Single,9954,1,1962,55415,70898,2,Monrovia Station,A,1642,55,80,2.5,18.3,yes
+8513001022,1938 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9915,0,1968,949507,634844,2,Monrovia Station,A,1335,55,80,2.5,18.2,yes
+8513014025,1830 S CALIFORNIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9936,0,1963,571550,352596,2,Monrovia Station,A,2440,55,80,2.5,18.2,yes
+8508001038,232 W CYPRESS AVE,Residential,Single,9901,1,1946,16972,24714,2,Monrovia Station,A,2081,55,80,2.5,18.2,yes
+8508001041,218 W CYPRESS AVE,Residential,Two Units,9923,2,1977,883263,579641,2,Monrovia Station,A,2053,55,80,2.5,18.2,yes
+8508001042,214 W CYPRESS AVE,Residential,Two Units,9932,2,1977,89664,381342,2,Monrovia Station,A,2046,55,80,2.5,18.2,yes
+8508001043,212 W CYPRESS AVE,Residential,Two Units,9932,2,1953,201331,78374,2,Monrovia Station,A,2040,55,80,2.5,18.2,yes
+8513004041,220 E EL SUR ST,Residential,Single,9838,1,1950,662447,165611,2,Monrovia Station,A,2424,55,80,2.5,18.1,yes
+8508001039,228 W CYPRESS AVE,Residential,Single,9860,1,1947,386805,228678,2,Monrovia Station,A,2070,55,80,2.5,18.1,yes
+8508001040,224 W CYPRESS AVE,Residential,Two Units,9867,2,1946,60918,142162,2,Monrovia Station,A,2061,55,80,2.5,18.1,yes
+8515013047,227 E CHERRY AVE,Residential,Single,9866,1,1963,206703,67354,2,Monrovia Station,A,2599,55,80,2.5,18.1,yes
+8509002022,1853 S MAYFLOWER AVE,Residential,Two Units,9817,2,1929,44975,63205,2,Monrovia Station,A,2281,55,80,2.5,18.0,yes
+8509009031,1825 S ALTA VISTA AVE   A,Residential,Single,9825,5,1997,382635,177648,2,Monrovia Station,A,1691,55,80,2.5,18.0,yes
+8507003914,1629 S MYRTLE AVE,Residential,Single,7828,0,,0,0,2,Monrovia Station,A,368,65,100,3.0,18.0,yes
+8509002043,,Residential,Single,9745,0,,9,0,2,Monrovia Station,A,2501,55,80,2.5,17.9,yes
+8509009010,1815 S ALTA VISTA AVE,Residential,Three Units (Any Combination),9752,3,1947,199361,25985,2,Monrovia Station,A,1672,55,80,2.5,17.9,yes
+8508001037,236 W CYPRESS AVE,Residential,Two Units,9749,2,1950,482986,408625,2,Monrovia Station,A,2092,55,80,2.5,17.9,yes
+8508002034,1301 S PRIMROSE AVE,Residential,Single,9759,1,1900,162858,113992,2,Monrovia Station,A,1728,55,80,2.5,17.9,yes
+8508002053,236 MONTANA ST,Residential,Two Units,9747,2,1949,183963,416217,2,Monrovia Station,A,1340,55,80,2.5,17.9,yes
+8508010037,1206 S PRIMROSE AVE,Residential,Four Units (Any Combination),9746,4,1963,101010,198724,2,Monrovia Station,A,2133,55,80,2.5,17.9,yes
+8508010060,120 W CYPRESS AVE,Residential,Three Units (Any Combination),9733,3,1951,62699,146336,2,Monrovia Station,A,2057,55,80,2.5,17.9,yes
+8515015038,234 LOS ANGELES AVE,Residential,Two Units,9770,2,1959,236356,289538,2,Monrovia Station,A,2241,55,80,2.5,17.9,yes
+8507011027,1615 S MAYFLOWER AVE,Residential,Single,9709,1,1924,428406,107097,2,Monrovia Station,A,2158,55,80,2.5,17.8,yes
+8507011028,1605 S MAYFLOWER AVE,Residential,Two Units,9690,2,1964,17220,40720,2,Monrovia Station,A,2170,55,80,2.5,17.8,yes
+8508013041,137 E CENTRAL AVE,Residential,Single,9613,1,1949,12722,32221,2,Monrovia Station,A,1478,55,80,2.5,17.7,yes
+8506025018,630 S 5TH AVE,Residential,Single,9585,1,1947,781897,195473,2,Arcadia Station,A,2544,55,80,2.5,17.6,yes
+8507003913,1625 S MYRTLE AVE,Residential,Single,7669,0,,0,0,2,Monrovia Station,A,371,65,100,3.0,17.6,yes
+8508001020,201 W CYPRESS AVE,Residential,Single,9568,1,1908,446205,245412,2,Monrovia Station,A,2292,55,80,2.5,17.6,yes
+8508016076,,Residential,Single,9591,0,,9,0,2,Monrovia Station,A,2097,55,80,2.5,17.6,yes
+8507003909,1621 S MYRTLE AVE,Industrial,Industrial,7607,0,,0,0,2,Monrovia Station,A,382,65,100,3.0,17.5,yes
+8508001021,207 W CYPRESS AVE,Residential,Single,9531,1,1949,446205,161748,2,Monrovia Station,A,2294,55,80,2.5,17.5,yes
+8508001023,215 W CYPRESS AVE,Residential,Five or more apartments,9544,6,1963,244293,321654,2,Monrovia Station,A,2303,55,80,2.5,17.5,yes
+8508010040,136 W CYPRESS AVE,Residential,Five or more apartments,9510,7,1955,781979,319890,2,Monrovia Station,A,2042,55,80,2.5,17.5,yes
+8508010043,128 W CYPRESS AVE,Residential,Single,9546,1,1927,171314,42813,2,Monrovia Station,A,2050,55,80,2.5,17.5,yes
+8507003907,1613 S MYRTLE AVE,Industrial,Industrial,7588,0,,0,0,2,Monrovia Station,A,425,65,100,3.0,17.4,yes
+8508002032,1313 S PRIMROSE AVE,Residential,Two Units,9453,2,1951,524437,441631,2,Monrovia Station,A,1609,55,80,2.5,17.4,yes
+8508010029,127 W CYPRESS AVE,Residential,Five or more apartments,9481,6,1964,640583,614958,2,Monrovia Station,A,2303,55,80,2.5,17.4,yes
+8508010030,131 W CYPRESS AVE,Residential,Four Units (Any Combination),9483,4,1957,522714,196013,2,Monrovia Station,A,2298,55,80,2.5,17.4,yes
+8508010038,1212 S PRIMROSE AVE,Residential,Four Units (Any Combination),9468,4,1954,724479,332052,2,Monrovia Station,A,2039,55,80,2.5,17.4,yes
+8508011016,126 W CHERRY AVE,Residential,Five or more apartments,9493,5,1960,234029,208023,2,Monrovia Station,A,1619,55,80,2.5,17.4,yes
+8508011017,124 W CHERRY AVE,Residential,Three Units (Any Combination),9478,3,1951,565220,307728,2,Monrovia Station,A,1620,55,80,2.5,17.4,yes
+8509031021,122 BOB ST,Residential,Single,9436,1,1950,26972,21220,2,Monrovia Station,A,1778,55,80,2.5,17.3,yes
+8509035001,332 W EL NORTE AVE,Residential,Single,9417,1,1959,276299,113475,2,Monrovia Station,A,1693,55,80,2.5,17.3,yes
+8508001027,231 W CYPRESS AVE,Residential,Single,9427,1,1905,136647,60503,2,Monrovia Station,A,2334,55,80,2.5,17.3,yes
+8508002058,1426 S MAGNOLIA AVE,Residential,Single,7521,1,1948,281851,85830,2,Monrovia Station,A,1240,65,100,3.0,17.3,yes
+8508010039,138 W CYPRESS AVE,Residential,Five or more apartments,9445,6,1946,183963,358746,2,Monrovia Station,A,2040,55,80,2.5,17.3,yes
+8508010044,126 W CYPRESS AVE,Residential,Two Units,9395,2,1926,368651,65823,2,Monrovia Station,A,2056,55,80,2.5,17.3,yes
+8508010025,111 W CYPRESS AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,9379,0,1972,2225000,360000,2,Monrovia Station,A,2329,55,80,2.5,17.2,yes
+8508011031,123 W CENTRAL AVE,Residential,Single,7510,1,1948,552040,329014,2,Monrovia Station,A,1118,65,100,3.0,17.2,yes
+8508011032,125 W CENTRAL AVE,Residential,Single,7497,1,1949,265547,145612,2,Monrovia Station,A,1108,65,100,3.0,17.2,yes
+8508011033,127 W CENTRAL AVE,Residential,Three Units (Any Combination),7489,3,1987,191355,388758,2,Monrovia Station,A,1100,65,100,3.0,17.2,yes
+8508011036,131 W CENTRAL AVE,Residential,Three Units (Any Combination),7479,3,1988,158327,242985,2,Monrovia Station,A,1094,65,100,3.0,17.2,yes
+8508001024,217 W CYPRESS AVE,Residential,Five or more apartments,9314,6,1963,244293,321654,2,Monrovia Station,A,2309,55,80,2.5,17.1,yes
+8508001025,223 W CYPRESS AVE,Residential,Single,9321,1,1921,26409,19189,2,Monrovia Station,A,2316,55,80,2.5,17.1,yes
+8508001026,227 W CYPRESS AVE,Residential,Single,9326,1,1924,60516,90788,2,Monrovia Station,A,2324,55,80,2.5,17.1,yes
+8508010027,119 W CYPRESS AVE,Residential,Three Units (Any Combination),9289,3,1922,311696,168399,2,Monrovia Station,A,2314,55,80,2.5,17.1,yes
+8508010028,123 W CYPRESS AVE,Residential,Five or more apartments,9338,6,1964,719561,1079341,2,Monrovia Station,A,2308,55,80,2.5,17.1,yes
+8508011022,1328 S PRIMROSE AVE,Residential,Four Units (Any Combination),9334,4,1964,283273,414369,2,Monrovia Station,A,1430,55,80,2.5,17.1,yes
+8508001022,211 W CYPRESS AVE,Residential,Two Units,9257,2,1948,465832,148327,2,Monrovia Station,A,2298,55,80,2.5,17.0,yes
+8508002025,1312 S MAGNOLIA AVE,Residential,Four Units (Any Combination),9241,4,1950,187642,572349,2,Monrovia Station,A,1703,55,80,2.5,17.0,yes
+8515013051,202 W CYPRESS AVE,Residential,Single,9248,1,1984,81225,123884,2,Monrovia Station,A,2581,55,80,2.5,17.0,yes
+8509031011,123 BOB ST,Residential,Single,9207,1,1992,146570,109106,2,Monrovia Station,A,1611,55,80,2.5,16.9,yes
+8509031012,129 BOB ST,Residential,Single,9227,1,1953,345536,98151,2,Monrovia Station,A,1608,55,80,2.5,16.9,yes
+8508002057,1420 S MAGNOLIA AVE,Residential,Single,7366,1,1950,187077,37444,2,Monrovia Station,A,1294,65,100,3.0,16.9,yes
+8508010031,135 W CYPRESS AVE,Residential,Single,9177,1,1903,459724,49905,2,Monrovia Station,A,2296,55,80,2.5,16.9,yes
+8508011015,132 W CHERRY AVE,Residential,Two Units,9180,2,1954,60060,142939,2,Monrovia Station,A,1614,55,80,2.5,16.9,yes
+8509035023,323 BELLA VISTA ST,Residential,Single,7331,1,1959,769392,440765,2,Monrovia Station,A,1250,65,100,3.0,16.8,yes
+8509036003,510 W DUARTE RD,Residential,Single,9134,1,1947,614151,155311,2,Monrovia Station,A,2204,55,80,2.5,16.8,yes
+8509036020,1807 S MAYFLOWER AVE,Residential,Single,9140,0,,9,0,2,Monrovia Station,A,2153,55,80,2.5,16.8,yes
+8508003002,1414 S ALTA VISTA AVE,Residential,Three Units (Any Combination),9156,3,2017,570032,720546,2,Monrovia Station,A,1753,55,80,2.5,16.8,yes
+8508010026,115 W CYPRESS AVE,Residential,Single,9149,1,1946,541462,226171,2,Monrovia Station,A,2321,55,80,2.5,16.8,yes
+8508011021,1326 S PRIMROSE AVE,Residential,Single,9164,1,1955,558384,164877,2,Monrovia Station,A,1499,55,80,2.5,16.8,yes
+8508011029,117 W CENTRAL AVE,Residential,Four Units (Any Combination),7296,4,1957,526650,197488,2,Monrovia Station,A,1130,65,100,3.0,16.8,yes
+8515015045,250 LOS ANGELES AVE,Residential,Single,9171,1,1952,11217,34469,2,Monrovia Station,A,2386,55,80,2.5,16.8,yes
+8515015052,201 E CENTRAL AVE,Residential,Two Units,9130,2,1960,230535,105466,2,Monrovia Station,A,1693,55,80,2.5,16.8,yes
+8508001048,215 W CHERRY AVE,Residential,Single,9088,1,1950,15717,29225,2,Monrovia Station,A,1864,55,80,2.5,16.7,yes
+8508002024,1306 S MAGNOLIA AVE,Residential,Single,9079,1,1949,359646,89902,2,Monrovia Station,A,1760,55,80,2.5,16.7,yes
+8513010058,142 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7253,0,1946,31973,21220,2,Monrovia Station,A,1166,65,100,3.0,16.7,yes
+8515015053,206 E FIG AVE,Residential,Single,9118,1,1962,592857,198765,2,Monrovia Station,A,1778,55,80,2.5,16.7,yes
+8509002026,1829 S MAYFLOWER AVE,Residential,Single,9027,1,1927,728692,182172,2,Monrovia Station,A,2194,55,80,2.5,16.6,yes
+8509010004,1820 S ALTA VISTA AVE,Residential,Single,9033,1,2023,687381,454767,2,Monrovia Station,A,1497,55,80,2.5,16.6,yes
+8508001046,1229 S PRIMROSE AVE,Residential,Two Units,9034,2,1949,418970,627874,2,Monrovia Station,A,1910,55,80,2.5,16.6,yes
+8508001047,1233 S PRIMROSE AVE,Residential,Single,9041,1,1946,557560,83625,2,Monrovia Station,A,1850,55,80,2.5,16.6,yes
+8508002026,234 W CHERRY AVE,Residential,Single,9045,1,1949,60918,91385,2,Monrovia Station,A,1683,55,80,2.5,16.6,yes
+8508002031,216 W CHERRY AVE,Residential,Single,9019,1,1950,193462,241215,2,Monrovia Station,A,1631,55,80,2.5,16.6,yes
+8508010054,127 W CHERRY AVE,Residential,Three Units (Any Combination),9026,4,1947,902040,638950,2,Monrovia Station,A,1862,55,80,2.5,16.6,yes
+8508010055,131 W CHERRY AVE,Residential,Four Units (Any Combination),9034,3,1947,612938,294208,2,Monrovia Station,A,1857,55,80,2.5,16.6,yes
+8508010056,135 W CHERRY AVE,Residential,Four Units (Any Combination),9036,4,1948,249868,223202,2,Monrovia Station,A,1853,55,80,2.5,16.6,yes
+8508011035,132 MONTANA ST,Residential,Two Units,7225,2,1959,59724,187175,2,Monrovia Station,A,1243,65,100,3.0,16.6,yes
+8513010056,134 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,7221,0,1947,429931,143740,2,Monrovia Station,A,1057,65,100,3.0,16.6,yes
+8515015073,256 E FIG AVE,Residential,Single,9047,1,1953,519991,222853,2,Monrovia Station,A,2301,55,80,2.5,16.6,yes
+8508001049,219 W CHERRY AVE,Residential,Single,8967,1,1950,313180,88522,2,Monrovia Station,A,1872,55,80,2.5,16.5,yes
+8508001052,231 W CHERRY AVE,Residential,Single,9007,1,1950,200203,74686,2,Monrovia Station,A,1902,55,80,2.5,16.5,yes
+8508002027,230 W CHERRY AVE,Residential,Single,9005,1,1951,530984,132742,2,Monrovia Station,A,1673,55,80,2.5,16.5,yes
+8508002030,218 W CHERRY AVE,Residential,Single,8983,1,1950,321253,80305,2,Monrovia Station,A,1639,55,80,2.5,16.5,yes
+8508011038,136 MONTANA ST,Residential,Two Units,7192,3,1946,568707,219559,2,Monrovia Station,A,1239,65,100,3.0,16.5,yes
+8515015066,241 E CENTRAL AVE,Residential,Three Units (Any Combination),8993,3,1959,187642,206407,2,Monrovia Station,A,2024,55,80,2.5,16.5,yes
+8509031014,130 BOB ST,Residential,Single,8912,1,1951,182021,29450,2,Monrovia Station,A,1777,55,80,2.5,16.4,yes
+8506025003,612 S 5TH AVE,Residential,Two Units,8917,2,1950,345663,518499,2,Arcadia Station,A,2601,55,80,2.5,16.4,yes
+8508001050,223 W CHERRY AVE,Residential,Single,8934,1,1950,45250,85685,2,Monrovia Station,A,1881,55,80,2.5,16.4,yes
+8508001051,227 W CHERRY AVE,Residential,Two Units,8903,2,1951,342243,350944,2,Monrovia Station,A,1891,55,80,2.5,16.4,yes
+8508001055,241 W CHERRY AVE,Residential,Two Units,8924,2,1952,120535,233550,2,Monrovia Station,A,1928,55,80,2.5,16.4,yes
+8508002028,226 W CHERRY AVE,Residential,Single,8955,1,1950,353470,139769,2,Monrovia Station,A,1661,55,80,2.5,16.4,yes
+8513010038,1549 S CALIFORNIA AVE,Institutional,Churches,8935,0,1949,437627,202555,2,Monrovia Station,A,2206,55,80,2.5,16.4,no (public or institutional use)
+8509028001,105 E EL NORTE ST,Residential,Single,7090,1,1950,660570,184048,2,Monrovia Station,A,982,65,100,3.0,16.3,yes
+8508001019,202 W HUNTINGTON DR,Commercial,Parking Lots (Commercial Use Properties),8903,0,1963,212241,10612,2,Monrovia Station,A,2490,55,80,2.5,16.3,yes
+8507009014,1505 S MAYFLOWER AVE,Residential,Single,8802,1,1949,403899,100999,2,Monrovia Station,A,2326,55,80,2.5,16.2,yes
+8508002023,1302 S MAGNOLIA AVE,Residential,Two Units,8824,2,1952,447652,131654,2,Monrovia Station,A,1817,55,80,2.5,16.2,yes
+8515015042,246 LOS ANGELES AVE,Residential,Single,8810,1,1956,185643,123355,2,Monrovia Station,A,2344,55,80,2.5,16.2,yes
+8515015070,252 E FIG AVE,Residential,Single,8843,1,1941,94659,89756,2,Monrovia Station,A,2248,55,80,2.5,16.2,yes
+8513004032,2130 S MYRTLE AVE,Residential,Two Units,8790,2,1948,22971,24219,2,Monrovia Station,A,2577,55,80,2.5,16.1,yes
+8507012028,1711 S MAYFLOWER AVE,Residential,Two Units,8745,2,1948,154709,48841,2,Monrovia Station,A,2106,55,80,2.5,16.1,yes
+8508002029,222 W CHERRY AVE,Residential,Two Units,8767,2,1950,61190,231069,2,Monrovia Station,A,1649,55,80,2.5,16.1,yes
+8508003071,1402 S ALTA VISTA AVE,Residential,Single,8744,4,2019,212241,607010,2,Monrovia Station,A,1822,55,80,2.5,16.1,yes
+8513010076,1601 S CALIFORNIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8790,0,1954,129969,113716,2,Monrovia Station,A,2179,55,80,2.5,16.1,yes
+8509002021,1851 S MAYFLOWER AVE,Residential,Single,8715,1,1947,166942,59791,2,Monrovia Station,A,2257,55,80,2.5,16.0,yes
+8508001053,235 W CHERRY AVE,Residential,Two Units,8699,2,1950,526030,555816,2,Monrovia Station,A,1914,55,80,2.5,16.0,yes
+8515013037,231 E CHERRY AVE,Residential,Single,8702,1,1963,166113,121256,2,Monrovia Station,A,2639,55,80,2.5,16.0,yes
+8506025001,946 W COLORADO BLVD,Residential,Single,8680,1,1912,83334,85890,2,Arcadia Station,A,2623,55,80,2.5,15.9,yes
+8508001045,1227 S PRIMROSE AVE,Residential,Single,8670,1,1947,631354,157836,2,Monrovia Station,A,1970,55,80,2.5,15.9,yes
+8508002033,1311 S PRIMROSE AVE,Residential,Single,8681,1,1948,15717,35997,2,Monrovia Station,A,1671,55,80,2.5,15.9,yes
+8508010012,1111 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8664,0,1987,1000000,10000,2,Monrovia Station,A,2339,55,80,2.5,15.9,yes
+8508011014,134 W CHERRY AVE,Residential,Three Units (Any Combination),8639,3,1954,77165,197009,2,Monrovia Station,A,1610,55,80,2.5,15.9,yes
+8509032033,2118 PECK RD,Residential,Single,8585,1,1964,338992,84736,2,Monrovia Station,A,2384,55,80,2.5,15.8,yes
+8507003936,,Commercial,Commercial,6866,0,,0,0,2,Monrovia Station,A,458,65,100,3.0,15.8,yes
+8508001056,245 W CHERRY AVE,Residential,Two Units,8626,2,1952,564060,376380,2,Monrovia Station,A,1951,55,80,2.5,15.8,yes
+8513013109,,Residential,Single,8565,0,,9,0,2,Monrovia Station,A,2530,55,80,2.5,15.7,yes
+8508012036,150 E CYPRESS AVE,Residential,Single,8555,1,1948,580291,188011,2,Monrovia Station,A,2527,55,80,2.5,15.7,yes
+8515015085,206 LOS ANGELES AVE,Residential,Single,8550,1,1946,636724,159181,2,Monrovia Station,A,2005,55,80,2.5,15.7,yes
+8508001018,202 W HUNTINGTON DR,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",8437,0,1963,413871,259995,2,Monrovia Station,A,2492,55,80,2.5,15.5,yes
+8515015033,222 LOS ANGELES AVE,Residential,Single,8390,1,1952,68963,52868,2,Monrovia Station,A,2130,55,80,2.5,15.4,yes
+8506025017,624 S 5TH AVE,Residential,Single,8312,1,1938,215706,89972,2,Arcadia Station,A,2564,55,80,2.5,15.3,yes
+8515015071,251 E CENTRAL AVE,Residential,Single,8331,2,1938,386427,698015,2,Monrovia Station,A,2178,55,80,2.5,15.3,yes
+8506025016,616 S 5TH AVE,Residential,Three Units (Any Combination),8294,3,1948,175205,276644,2,Arcadia Station,A,2582,55,80,2.5,15.2,yes
+8507011023,509 FANO ST,Residential,Single,8253,1,1934,646170,276930,2,Monrovia Station,A,2267,55,80,2.5,15.2,yes
+8515015092,250 E FIG AVE,Residential,Single,8265,1,1988,609963,204359,2,Monrovia Station,A,2198,55,80,2.5,15.2,yes
+8509029017,153 SPANNER ST,Residential,Single,6567,1,1950,631522,117565,2,Monrovia Station,A,1188,65,100,3.0,15.1,yes
+8515015034,226 LOS ANGELES AVE,Residential,Single,8201,1,1962,662447,165611,2,Monrovia Station,A,2175,55,80,2.5,15.1,yes
+8515015037,230 LOS ANGELES AVE,Residential,Single,8228,1,1963,340192,205640,2,Monrovia Station,A,2218,55,80,2.5,15.1,yes
+8515015090,248 E FIG AVE,Residential,Single,8249,1,1988,157305,154777,2,Monrovia Station,A,2149,55,80,2.5,15.1,yes
+8513001061,1827 S MYRTLE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6528,0,1960,215863,38362,2,Monrovia Station,A,810,65,100,3.0,15.0,yes
+8515015060,226 E FIG AVE,Residential,Single,8180,1,1963,655402,163849,2,Monrovia Station,A,1957,55,80,2.5,15.0,yes
+8515015061,230 E FIG AVE,Residential,Single,8147,1,1963,256002,80001,2,Monrovia Station,A,2004,55,80,2.5,15.0,yes
+8508013058,126 E FIG AVE,Residential,Single,8130,1,1984,195432,68388,2,Monrovia Station,A,1507,55,80,2.5,14.9,yes
+8508013059,127 E CENTRAL AVE,Residential,Single,8095,1,1950,390243,149561,2,Monrovia Station,A,1399,55,80,2.5,14.9,yes
+8515015046,254 LOS ANGELES AVE,Residential,Single,8106,1,1942,10714,33340,2,Monrovia Station,A,2443,55,80,2.5,14.9,yes
+8515015059,225 E CENTRAL AVE,Residential,Single,8098,1,1943,479499,119868,2,Monrovia Station,A,1875,55,80,2.5,14.9,yes
+8515015089,245 E CENTRAL AVE,Residential,Single,8091,1,1945,261354,78402,2,Monrovia Station,A,2075,55,80,2.5,14.9,yes
+8509028004,127 E EL NORTE ST,Residential,Single,6468,1,1950,262707,18745,2,Monrovia Station,A,954,65,100,3.0,14.8,yes
+8515012040,257 LOS ANGELES AVE,Residential,Single,8080,1,1953,16222,79831,2,Monrovia Station,A,2601,55,80,2.5,14.8,yes
+8515015029,216 LOS ANGELES AVE,Residential,Single,8057,1,1947,417808,104450,2,Monrovia Station,A,2093,55,80,2.5,14.8,yes
+8515015041,242 LOS ANGELES AVE,Residential,Single,8036,1,1951,204983,123695,2,Monrovia Station,A,2305,55,80,2.5,14.8,yes
+8515015049,258 LOS ANGELES AVE,Residential,Single,8083,1,1939,216692,83244,2,Monrovia Station,A,2490,55,80,2.5,14.8,yes
+8515015062,229 E CENTRAL AVE,Residential,Single,8079,1,1947,329150,131654,2,Monrovia Station,A,1924,55,80,2.5,14.8,yes
+8515015091,249 E CENTRAL AVE,Residential,Two Units,8085,2,1952,458836,91765,2,Monrovia Station,A,2126,55,80,2.5,14.8,yes
+8509029010,105 SPANNER ST,Residential,Single,6391,1,1950,618473,156387,2,Monrovia Station,A,1200,65,100,3.0,14.7,yes
+8508013060,129 E FIG AVE,Residential,Single,8018,1,1953,8306,14671,2,Monrovia Station,A,1685,55,80,2.5,14.7,yes
+8509010017,1856 S ALTA VISTA AVE,Residential,Two Units,7971,2,1940,795600,428400,2,Monrovia Station,A,1556,55,80,2.5,14.6,yes
+8509028002,111 E EL NORTE ST,Residential,Single,6375,1,1950,430124,107527,2,Monrovia Station,A,967,65,100,3.0,14.6,yes
+8509028003,121 E EL NORTE ST,Residential,Single,6375,1,1950,164482,59890,2,Monrovia Station,A,957,65,100,3.0,14.6,yes
+8506026002,712 S 5TH AVE,Residential,Three Units (Any Combination),7971,3,2007,239758,738204,2,Arcadia Station,A,2488,55,80,2.5,14.6,yes
+8515015035,227 E FIG AVE,Residential,Single,7958,1,1962,352831,114990,2,Monrovia Station,A,2084,55,80,2.5,14.6,yes
+8509032013,2128 PECK RD,Residential,Single,7900,1,1946,608567,152141,2,Monrovia Station,A,2499,55,80,2.5,14.5,yes
+8515013052,206 E CYPRESS AVE,Residential,Single,7874,1,1984,226677,71163,2,Monrovia Station,A,2627,55,80,2.5,14.5,yes
+8515015028,210 LOS ANGELES AVE,Residential,Single,7915,1,1947,481902,120473,2,Monrovia Station,A,2054,55,80,2.5,14.5,yes
+8515015036,231 E FIG AVE,Residential,Single,7879,1,1961,117122,130787,2,Monrovia Station,A,2129,55,80,2.5,14.5,yes
+8509029014,133 SPANNER ST,Residential,Single,6271,1,1950,525601,131397,2,Monrovia Station,A,1174,65,100,3.0,14.4,yes
+8509035003,1883 ESTRELLA AVE,Residential,Single,7816,1,1959,458261,157765,2,Monrovia Station,A,1714,55,80,2.5,14.4,yes
+8508003009,319 W CENTRAL AVE,Residential,Single,7849,1,1947,628932,102000,2,Monrovia Station,A,1460,55,80,2.5,14.4,yes
+8508003010,317 W CENTRAL AVE,Residential,Single,7847,1,1947,629136,102000,2,Monrovia Station,A,1426,55,80,2.5,14.4,yes
+8513010057,138 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6290,0,1946,867000,122400,2,Monrovia Station,A,1115,65,100,3.0,14.4,yes
+8515015030,217 E FIG AVE,Residential,Single,7815,2,1962,11710,252027,2,Monrovia Station,A,1998,55,80,2.5,14.4,yes
+8515015076,273 E CENTRAL AVE,Residential,Single,7827,1,1950,70187,70187,2,Monrovia Station,A,2354,55,80,2.5,14.4,yes
+8515015040,241 E FIG AVE,Residential,Single,7804,1,1966,11463,99086,2,Monrovia Station,A,2219,55,80,2.5,14.3,yes
+8515015057,222 E FIG AVE,Residential,Single,7765,1,1962,174518,116906,2,Monrovia Station,A,1919,55,80,2.5,14.3,yes
+8515015072,253 E CENTRAL AVE,Residential,Single,7771,1,1938,350688,127186,2,Monrovia Station,A,2231,55,80,2.5,14.3,yes
+8509029016,147 SPANNER ST,Residential,Single,6196,1,1950,580543,166464,2,Monrovia Station,A,1179,65,100,3.0,14.2,yes
+8506030015,924 W WALNUT AVE,Residential,Single,7713,1,1912,450305,203100,2,Arcadia Station,A,2584,55,80,2.5,14.2,yes
+8507004021,429 W DUARTE RD,Residential,Three Units (Any Combination),7755,3,1990,588054,522714,2,Monrovia Station,A,1731,55,80,2.5,14.2,yes
+8515015047,253 E FIG AVE,Residential,Single,7721,1,1938,64978,154029,2,Monrovia Station,A,2361,55,80,2.5,14.2,yes
+8515015083,276 LOS ANGELES AVE,Residential,Two Units,7733,3,1953,541216,710123,2,Monrovia Station,A,2629,55,80,2.5,14.2,yes
+8509028009,159 E EL NORTE ST,Residential,Single,6131,0,,313702,0,2,Monrovia Station,A,974,65,100,3.0,14.1,yes
+8509029012,117 SPANNER ST,Residential,Single,6150,1,1950,694400,115600,2,Monrovia Station,A,1178,65,100,3.0,14.1,yes
+8507002019,210 W EVERGREEN AVE,Residential,Single,6140,0,,883263,0,2,Monrovia Station,A,618,65,100,3.0,14.1,yes
+8507012030,1723 S MAYFLOWER AVE,Residential,Single,7666,0,1952,321546,203473,2,Monrovia Station,A,2102,55,80,2.5,14.1,yes
+8508004028,401 MONTANA ST,Residential,Single,7659,1,1950,649458,162364,2,Monrovia Station,A,2027,55,80,2.5,14.1,yes
+8515015027,213 E FIG AVE,Residential,Single,7678,1,1963,206145,85427,2,Monrovia Station,A,1957,55,80,2.5,14.1,yes
+8509035020,1876 ESTRELLA AVE,Residential,Single,7609,1,1959,626435,296035,2,Monrovia Station,A,1486,55,80,2.5,14.0,yes
+8507002015,224 W EVERGREEN AVE,Residential,Single,6118,1,1950,828060,441631,2,Monrovia Station,A,720,65,100,3.0,14.0,yes
+8507002018,212 W EVERGREEN AVE,Residential,Single,6082,0,,828060,0,2,Monrovia Station,A,637,65,100,3.0,14.0,yes
+8515015075,1425 S CALIFORNIA AVE,Residential,Single,7632,1,1950,11216,31725,2,Monrovia Station,A,2432,55,80,2.5,14.0,yes
+8509029011,111 SPANNER ST,Residential,Single,6062,1,1950,43456,111634,2,Monrovia Station,A,1187,65,100,3.0,13.9,yes
+8513004003,217 E ATARA ST,Residential,Single,7590,0,1950,278271,119271,2,Monrovia Station,A,2598,55,80,2.5,13.9,yes
+8513004004,225 E ATARA ST,Residential,Single,7585,1,1949,424643,106156,2,Monrovia Station,A,2611,55,80,2.5,13.9,yes
+8513004006,231 E ATARA ST,Residential,Single,7584,1,1952,74197,90692,2,Monrovia Station,A,2625,55,80,2.5,13.9,yes
+8507002013,230 W EVERGREEN AVE,Residential,Single,6060,1,1950,562864,140716,2,Monrovia Station,A,794,65,100,3.0,13.9,yes
+8507002020,206 W EVERGREEN AVE,Residential,Single,6055,0,,828060,0,2,Monrovia Station,A,605,65,100,3.0,13.9,yes
+8507002036,220 W EVERGREEN AVE,Residential,Single,6049,0,,452627,0,2,Monrovia Station,A,688,65,100,3.0,13.9,yes
+8507006030,1516 S MAYFLOWER AVE,Residential,Single,7547,1,1954,820563,53372,2,Monrovia Station,A,2041,55,80,2.5,13.9,yes
+8508010085,1109 S MYRTLE AVE,Commercial,Commercial,7557,0,,811824,0,2,Monrovia Station,A,2528,55,80,2.5,13.9,yes
+8509029013,125 SPANNER ST,Residential,Single,6026,1,1950,493170,137296,2,Monrovia Station,A,1174,65,100,3.0,13.8,yes
+8509029015,139 SPANNER ST,Residential,Single,6020,1,1950,732000,157000,2,Monrovia Station,A,1175,65,100,3.0,13.8,yes
+8507002012,234 W EVERGREEN AVE,Residential,Single,5994,0,,634844,0,2,Monrovia Station,A,835,65,100,3.0,13.8,yes
+8507004020,433 W DUARTE RD,Residential,Single,7507,1,1947,462613,180995,2,Monrovia Station,A,1780,55,80,2.5,13.8,yes
+8507012027,1709 S MAYFLOWER AVE,Residential,Single,7506,1,1916,437627,143786,2,Monrovia Station,A,2112,55,80,2.5,13.8,yes
+8508013027,1310 S MYRTLE AVE,Commercial,Office Buildings,7508,0,1948,634844,220814,2,Monrovia Station,A,1736,55,80,2.5,13.8,yes
+8515015063,235 E CENTRAL AVE,Residential,Two Units,7498,2,1933,165563,240163,2,Monrovia Station,A,1974,55,80,2.5,13.8,yes
+8509028006,143 E EL NORTE ST,Residential,Single,5950,1,1953,504670,126159,2,Monrovia Station,A,955,65,100,3.0,13.7,yes
+8507002017,216 W EVERGREEN AVE,Residential,Single,5957,0,,690050,0,2,Monrovia Station,A,661,65,100,3.0,13.7,yes
+8509035021,1880 ESTRELLA AVE,Residential,Single,7411,1,1959,488620,122147,2,Monrovia Station,A,1550,55,80,2.5,13.6,yes
+8509035024,1879 ESTRELLA AVE,Residential,Single,7410,1,1959,852210,167790,2,Monrovia Station,A,1670,55,80,2.5,13.6,yes
+8507002014,228 W EVERGREEN AVE,Residential,Single,5942,0,,634844,0,2,Monrovia Station,A,756,65,100,3.0,13.6,yes
+8508002055,1408 S MAGNOLIA AVE,Residential,Single,7383,3,1948,441631,300086,2,Monrovia Station,A,1398,55,80,2.5,13.6,yes
+8513011031,116 RAILROAD AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,5905,0,1963,132587,210949,2,Monrovia Station,A,880,65,100,3.0,13.6,yes
+8515015043,245 E FIG AVE,Residential,Single,7394,1,1951,708000,92000,2,Monrovia Station,A,2265,55,80,2.5,13.6,yes
+8509028007,151 E EL NORTE ST,Residential,Single,5865,1,1953,223317,82340,2,Monrovia Station,A,962,65,100,3.0,13.5,yes
+8508004046,439 MONTANA ST,Residential,Single,7355,1,1950,301445,75357,2,Monrovia Station,A,2393,55,80,2.5,13.5,yes
+8515015067,242 E FIG AVE,Residential,Single,7331,1,1968,282606,125600,2,Monrovia Station,A,2109,55,80,2.5,13.5,yes
+8507002011,238 W EVERGREEN AVE,Residential,Single,5849,1,1950,459310,114825,2,Monrovia Station,A,878,65,100,3.0,13.4,yes
+8508003008,321 W CENTRAL AVE,Residential,Single,7274,1,1946,628932,102000,2,Monrovia Station,A,1496,55,80,2.5,13.4,yes
+8508004030,411 MONTANA ST,Residential,Single,7317,1,1950,15223,85422,2,Monrovia Station,A,2101,55,80,2.5,13.4,yes
+8508004034,427 MONTANA ST,Residential,Single,7283,1,1950,15223,28228,2,Monrovia Station,A,2266,55,80,2.5,13.4,yes
+8515015064,236 E FIG AVE,Residential,Single,7312,1,1963,416126,130245,2,Monrovia Station,A,2061,55,80,2.5,13.4,yes
+8509028005,135 E EL NORTE ST,Residential,Single,5780,1,1953,402087,100517,2,Monrovia Station,A,953,65,100,3.0,13.3,yes
+8508012089,,Industrial,Industrial,7247,0,,301360,0,2,Monrovia Station,A,1884,55,80,2.5,13.3,yes
+8508017006,,Residential,Single,7238,0,,9,0,2,Monrovia Station,A,1606,55,80,2.5,13.3,yes
+8508002036,1320 S MAGNOLIA AVE,Residential,Single,7189,1,1948,537052,134260,2,Monrovia Station,A,1602,55,80,2.5,13.2,yes
+8508002045,1327 S PRIMROSE AVE,Residential,Single,7202,1,1952,230605,82883,2,Monrovia Station,A,1444,55,80,2.5,13.2,yes
+8508004032,419 MONTANA ST,Residential,Single,7201,1,1950,15223,28228,2,Monrovia Station,A,2183,55,80,2.5,13.2,yes
+8508004035,431 MONTANA ST,Residential,Single,7173,1,1950,243573,115155,2,Monrovia Station,A,2308,55,80,2.5,13.2,yes
+8513008031,114 E EVERGREEN AVE,Residential,Single,5735,1,1946,551828,137957,2,Monrovia Station,A,969,65,100,3.0,13.2,yes
+8513008032,118 E EVERGREEN AVE,Residential,Single,5742,1,1948,73587,45817,2,Monrovia Station,A,1006,65,100,3.0,13.2,yes
+8513008033,120 E EVERGREEN AVE,Residential,Single,5747,1,1950,513695,173066,2,Monrovia Station,A,1045,65,100,3.0,13.2,yes
+8513008034,122 E EVERGREEN AVE,Residential,Single,5741,1,1928,124022,91744,2,Monrovia Station,A,1085,65,100,3.0,13.2,yes
+8513008036,134 E EVERGREEN AVE,Residential,Single,5736,1,1948,8217,20718,2,Monrovia Station,A,1165,65,100,3.0,13.2,yes
+8513008037,138 E EVERGREEN AVE,Residential,Single,5742,1,1946,215407,53842,2,Monrovia Station,A,1206,65,100,3.0,13.2,yes
+8513008038,142 E EVERGREEN AVE,Residential,Single,5748,1,1946,220267,202666,2,Monrovia Station,A,1248,65,100,3.0,13.2,yes
+8513008039,144 E EVERGREEN AVE,Residential,Single,5748,1,1947,529269,156738,2,Monrovia Station,A,1290,65,100,3.0,13.2,yes
+8513008042,147 E POMONA AVE,Residential,Single,5748,1,1947,278079,69514,2,Monrovia Station,A,1238,65,100,3.0,13.2,yes
+8513008043,145 E POMONA AVE,Residential,Single,5748,1,1947,487442,121858,2,Monrovia Station,A,1194,65,100,3.0,13.2,yes
+8513008044,137 E POMONA AVE,Residential,Single,5754,1,1946,353390,150313,2,Monrovia Station,A,1150,65,100,3.0,13.2,yes
+8513008045,133 E POMONA AVE,Residential,Single,5760,1,1951,8217,31725,2,Monrovia Station,A,1107,65,100,3.0,13.2,yes
+8513008047,125 E POMONA AVE,Residential,Two Units,5754,2,1959,115260,122946,2,Monrovia Station,A,1022,65,100,3.0,13.2,yes
+8513008048,121 E POMONA AVE,Residential,Single,5748,1,1954,557654,139413,2,Monrovia Station,A,980,65,100,3.0,13.2,yes
+8513008049,117 E POMONA AVE,Residential,Single,5754,1,1955,572220,143575,2,Monrovia Station,A,939,65,100,3.0,13.2,yes
+8513008050,113 E POMONA AVE,Residential,Single,5759,1,1948,144530,73356,2,Monrovia Station,A,898,65,100,3.0,13.2,yes
+8509030026,132 SPANNER ST,Residential,Single,5712,1,1954,42979,60732,2,Monrovia Station,A,1308,65,100,3.0,13.1,yes
+8508002044,1323 S PRIMROSE AVE,Residential,Single,7158,1,1950,102479,126886,2,Monrovia Station,A,1500,55,80,2.5,13.1,yes
+8508002056,1414 S MAGNOLIA AVE,Residential,Single,7134,1,1948,85590,59990,2,Monrovia Station,A,1346,55,80,2.5,13.1,yes
+8508004027,401 W CENTRAL AVE,Residential,Single,7115,1,1977,505052,126252,2,Monrovia Station,A,1860,55,80,2.5,13.1,yes
+8508012069,141 LOS ANGELES AVE,Residential,Single,7146,1,1956,499055,124788,2,Monrovia Station,A,2068,55,80,2.5,13.1,yes
+8508012073,125 LOS ANGELES AVE,Residential,Single,7134,1,1924,319622,50900,2,Monrovia Station,A,1968,55,80,2.5,13.1,yes
+8508012074,121 LOS ANGELES AVE,Residential,Two Units,7119,2,1948,185661,83096,2,Monrovia Station,A,1946,55,80,2.5,13.1,yes
+8513008030,110 E EVERGREEN AVE,Residential,Single,5707,1,1947,350099,87520,2,Monrovia Station,A,932,65,100,3.0,13.1,yes
+8513008046,129 E POMONA AVE,Residential,Single,5700,1,1934,42147,108386,2,Monrovia Station,A,1065,65,100,3.0,13.1,yes
+8515015044,249 E FIG AVE,Residential,Single,7113,1,1962,151991,94678,2,Monrovia Station,A,2313,55,80,2.5,13.1,yes
+8515015050,262 LOS ANGELES AVE,Residential,Single,7116,1,1971,206407,69411,2,Monrovia Station,A,2547,55,80,2.5,13.1,yes
+8509029001,104 E EL NORTE ST,Residential,Single,5667,1,1950,24969,26972,2,Monrovia Station,A,1117,65,100,3.0,13.0,yes
+8509029002,110 E EL NORTE ST,Residential,Single,5685,1,1950,294426,103205,2,Monrovia Station,A,1104,65,100,3.0,13.0,yes
+8509029005,130 E EL NORTE ST,Residential,Single,5681,1,1950,479499,119868,2,Monrovia Station,A,1089,65,100,3.0,13.0,yes
+8509035022,327 BELLA VISTA ST,Residential,Single,5646,1,1959,489782,122441,2,Monrovia Station,A,1282,65,100,3.0,13.0,yes
+8508002037,1328 S MAGNOLIA AVE,Residential,Single,7088,1,1949,211127,45250,2,Monrovia Station,A,1550,55,80,2.5,13.0,yes
+8508004033,423 MONTANA ST,Residential,Single,7093,1,1950,108306,173855,2,Monrovia Station,A,2224,55,80,2.5,13.0,yes
+8508004036,435 MONTANA ST,Residential,Single,7066,1,1950,524758,131181,2,Monrovia Station,A,2351,55,80,2.5,13.0,yes
+8508012070,137 LOS ANGELES AVE,Residential,Single,7077,1,1957,649458,162364,2,Monrovia Station,A,2042,55,80,2.5,13.0,yes
+8513008035,130 E EVERGREEN AVE,Residential,Single,5676,1,1954,70076,105127,2,Monrovia Station,A,1125,65,100,3.0,13.0,yes
+8513008041,149 E POMONA AVE,Residential,Single,5662,1,1947,468292,117126,2,Monrovia Station,A,1282,65,100,3.0,13.0,yes
+8513008051,109 E POMONA AVE,Residential,Single,5671,2,1956,342969,222888,2,Monrovia Station,A,859,65,100,3.0,13.0,yes
+8509002017,1841 S MAYFLOWER AVE,Residential,Two Units,7013,2,1928,446205,411623,2,Monrovia Station,A,2240,55,80,2.5,12.9,yes
+8509029004,122 E EL NORTE ST,Residential,Single,5614,1,1950,431507,107874,2,Monrovia Station,A,1090,65,100,3.0,12.9,yes
+8508010035,1124 S PRIMROSE AVE,Residential,Three Units (Any Combination),7022,3,1958,585645,669309,2,Monrovia Station,A,2389,55,80,2.5,12.9,yes
+8508012041,141 E CHERRY AVE,Residential,Single,7029,1,1924,243941,45374,2,Monrovia Station,A,2335,55,80,2.5,12.9,yes
+8508012065,136 E CHERRY AVE,Residential,Two Units,7035,2,1925,490351,327436,2,Monrovia Station,A,2164,55,80,2.5,12.9,yes
+8508012071,135 LOS ANGELES AVE,Residential,Two Units,7026,2,1924,50758,132015,2,Monrovia Station,A,2017,55,80,2.5,12.9,yes
+8508012088,1240 S MYRTLE AVE,Commercial,Office Buildings,7036,1,1989,301360,75331,2,Monrovia Station,A,2016,55,80,2.5,12.9,yes
+8508012094,142 E CYPRESS AVE,Residential,Single,7033,1,2005,69684,348470,2,Monrovia Station,A,2460,55,80,2.5,12.9,yes
+8509032017,127 E ATARA ST,Residential,Single,6959,1,1956,573264,145125,2,Monrovia Station,A,2487,55,80,2.5,12.8,yes
+8507011024,1627 S MAYFLOWER AVE,Residential,Two Units,6954,2,1925,603733,120744,2,Monrovia Station,A,2130,55,80,2.5,12.8,yes
+8507011025,1623 S MAYFLOWER AVE,Residential,Single,6950,1,1948,365944,104823,2,Monrovia Station,A,2138,55,80,2.5,12.8,yes
+8507011026,1621 S MAYFLOWER AVE,Residential,Single,6954,1,1953,200656,50149,2,Monrovia Station,A,2147,55,80,2.5,12.8,yes
+8508003013,1421 S MAGNOLIA AVE,Residential,Single,6964,1,1948,228681,32663,2,Monrovia Station,A,1338,55,80,2.5,12.8,yes
+8508004031,415 MONTANA ST,Residential,Single,6947,1,1950,183963,73570,2,Monrovia Station,A,2143,55,80,2.5,12.8,yes
+8508012061,122 E CHERRY AVE,Residential,Single,6991,1,1937,502246,125560,2,Monrovia Station,A,2073,55,80,2.5,12.8,yes
+8508012066,142 E CHERRY AVE,Residential,Single,6967,1,1999,540990,169280,2,Monrovia Station,A,2189,55,80,2.5,12.8,yes
+8508012072,129 LOS ANGELES AVE,Residential,Single,6992,1,1946,111922,63948,2,Monrovia Station,A,1992,55,80,2.5,12.8,yes
+8508012075,115 LOS ANGELES AVE,Residential,Two Units,6980,2,1965,500316,157989,2,Monrovia Station,A,1924,55,80,2.5,12.8,yes
+8508013039,131 E CENTRAL AVE,Residential,Single,6992,1,1948,120781,167020,2,Monrovia Station,A,1438,55,80,2.5,12.8,yes
+8515013002,1214 S IVY AVE,Residential,Single,6958,1,1939,170902,94348,2,Monrovia Station,A,2424,55,80,2.5,12.8,yes
+8509029003,116 E EL NORTE ST,Residential,Single,5549,1,1950,538509,134624,2,Monrovia Station,A,1095,65,100,3.0,12.7,yes
+8509029006,136 E EL NORTE ST,Residential,Single,5546,1,1950,38846,51337,2,Monrovia Station,A,1089,65,100,3.0,12.7,yes
+8509029008,150 E EL NORTE ST,Residential,Single,5544,1,1950,253664,108894,2,Monrovia Station,A,1097,65,100,3.0,12.7,yes
+8508004029,407 MONTANA ST,Residential,Single,6902,1,1950,23757,44671,2,Monrovia Station,A,2063,55,80,2.5,12.7,yes
+8508012059,114 E CHERRY AVE,Residential,Single,6918,1,1924,700000,107000,2,Monrovia Station,A,2034,55,80,2.5,12.7,yes
+8508012062,126 E CHERRY AVE,Residential,Single,6905,1,1947,163032,204445,2,Monrovia Station,A,2095,55,80,2.5,12.7,yes
+8508012063,130 E CHERRY AVE,Residential,Single,6909,2,1946,325092,222389,2,Monrovia Station,A,2117,55,80,2.5,12.7,yes
+8508012076,113 LOS ANGELES AVE,Residential,Single,6911,1,1924,179332,44824,2,Monrovia Station,A,1904,55,80,2.5,12.7,yes
+8515012032,226 E CHERRY AVE,Residential,Single,6938,1,1963,619167,154791,2,Monrovia Station,A,2466,55,80,2.5,12.7,yes
+8515012034,236 E CHERRY AVE,Residential,Single,6889,1,1963,181935,71591,2,Monrovia Station,A,2545,55,80,2.5,12.7,yes
+8509029007,144 E EL NORTE ST,Residential,Single,5488,1,1950,529957,132487,2,Monrovia Station,A,1091,65,100,3.0,12.6,yes
+8509035008,1863 ESTRELLA AVE,Residential,Single,6845,1,1959,545845,235453,2,Monrovia Station,A,1529,55,80,2.5,12.6,yes
+8508002043,1315 S PRIMROSE AVE,Residential,Single,6860,1,1949,19438,106551,2,Monrovia Station,A,1556,55,80,2.5,12.6,yes
+8508004044,402 MONTANA ST,Residential,Single,6874,1,1950,725865,181466,2,Monrovia Station,A,1897,55,80,2.5,12.6,yes
+8508010036,1118 S PRIMROSE AVE,Residential,Two Units,6850,2,1944,238071,108481,2,Monrovia Station,A,2435,55,80,2.5,12.6,yes
+8508012033,134 E CYPRESS AVE,Residential,Single,6841,1,1946,903200,146800,2,Monrovia Station,A,2420,55,80,2.5,12.6,yes
+8508012046,121 E CHERRY AVE,Residential,Single,6876,1,1923,425026,106253,2,Monrovia Station,A,2233,55,80,2.5,12.6,yes
+8508012048,113 E CHERRY AVE,Residential,Two Units,6867,2,1926,391551,271181,2,Monrovia Station,A,2198,55,80,2.5,12.6,yes
+8508012060,118 E CHERRY AVE,Residential,Single,6851,1,1930,368118,234256,2,Monrovia Station,A,2053,55,80,2.5,12.6,yes
+8508012064,134 E CHERRY AVE,Residential,Two Units,6877,2,1978,33237,135363,2,Monrovia Station,A,2140,55,80,2.5,12.6,yes
+8509009009,426 W DUARTE RD,Industrial,"Warehousing, Distribution, Storage",6848,0,1978,65809,190345,2,Monrovia Station,A,1643,55,80,2.5,12.6,yes
+8515012033,230 E CHERRY AVE,Residential,Single,6877,1,1963,552040,138010,2,Monrovia Station,A,2505,55,80,2.5,12.6,yes
+8515012035,242 E CHERRY AVE,Residential,Single,6867,1,1963,657700,289598,2,Monrovia Station,A,2586,55,80,2.5,12.6,yes
+8515012036,248 E CHERRY AVE,Residential,Single,6835,1,1963,362238,90556,2,Monrovia Station,A,2627,55,80,2.5,12.6,yes
+8508002054,248 MONTANA ST,Residential,Single,6810,1,1950,198925,29158,2,Monrovia Station,A,1451,55,80,2.5,12.5,yes
+8508010051,,Industrial,Industrial,6789,0,1975,36207,2229,2,Monrovia Station,A,2013,55,80,2.5,12.5,yes
+8508012043,133 E CHERRY AVE,Residential,Single,6793,1,1946,225002,56239,2,Monrovia Station,A,2293,55,80,2.5,12.5,yes
+8508012047,119 E CHERRY AVE,Residential,Single,6791,1,1924,612000,147900,2,Monrovia Station,A,2216,55,80,2.5,12.5,yes
+8508013069,120 E FIG AVE,Residential,Single,6824,1,1962,9229,38513,2,Monrovia Station,A,1478,55,80,2.5,12.5,yes
+8515015087,218 E FIG AVE,Residential,Single,6781,1,1985,467067,231593,2,Monrovia Station,A,1865,55,80,2.5,12.5,yes
+8509034002,126 E ATARA ST,Residential,Single,6752,1,1956,169435,69342,2,Monrovia Station,A,2606,55,80,2.5,12.4,yes
+8513001062,1835 S MYRTLE AVE,Commercial,"Restaurants, Cocktail Lounges",5382,0,1965,308920,365307,2,Monrovia Station,A,884,65,100,3.0,12.4,yes
+8507003915,1601 S MYRTLE AVE,Government,Government Parcel,5403,0,,0,0,2,Monrovia Station,A,488,65,100,3.0,12.4,no (public or institutional use)
+8507011034,1613 RADFORD PL,Residential,Single,6746,1,1973,99554,149338,2,Monrovia Station,A,2610,55,80,2.5,12.4,yes
+8508011025,1323 S MYRTLE AVE,Industrial,"Warehousing, Distribution, Storage",6727,0,1952,362995,170818,2,Monrovia Station,A,1557,55,80,2.5,12.4,yes
+8508012029,118 E CYPRESS AVE,Residential,Two Units,6759,2,1926,348043,87003,2,Monrovia Station,A,2347,55,80,2.5,12.4,yes
+8508012030,122 E CYPRESS AVE,Residential,Single,6750,1,1950,243415,6400,2,Monrovia Station,A,2364,55,80,2.5,12.4,yes
+8508012044,129 E CHERRY AVE,Residential,Single,6762,1,1946,183919,88488,2,Monrovia Station,A,2272,55,80,2.5,12.4,yes
+8508013070,123 E CENTRAL AVE,Residential,Single,6767,1,1931,478297,136647,2,Monrovia Station,A,1368,55,80,2.5,12.4,yes
+8515015054,214 E FIG AVE,Residential,Single,6771,1,1962,404190,154741,2,Monrovia Station,A,1828,55,80,2.5,12.4,yes
+8515015055,215 1/2 E CENTRAL AVE,Residential,Two Units,6747,2,1949,89791,206712,2,Monrovia Station,A,1740,55,80,2.5,12.4,yes
+8515015088,217 E CENTRAL AVE,Residential,Single,6750,1,1956,192863,186299,2,Monrovia Station,A,1779,55,80,2.5,12.4,yes
+8509032902,2053 S MYRTLE AVE,Commercial,Office Buildings,6696,1,1982,0,0,2,Monrovia Station,A,2077,55,80,2.5,12.3,yes
+8509034006,2140 PECK RD,Residential,Single,6681,1,1952,206355,61578,2,Monrovia Station,A,2636,55,80,2.5,12.3,yes
+8507011040,1612 RADFORD PL,Residential,Single,6671,1,1973,19223,85409,2,Monrovia Station,A,2464,55,80,2.5,12.3,yes
+8507011041,1616 RADFORD PL,Residential,Single,6701,1,1973,221927,189959,2,Monrovia Station,A,2449,55,80,2.5,12.3,yes
+8508010061,116 W CYPRESS AVE,Commercial,Parking Lots (Commercial Use Properties),6695,0,1975,37117,10605,2,Monrovia Station,A,2130,55,80,2.5,12.3,yes
+8508011020,1324 S PRIMROSE AVE,Residential,Single,6705,1,1933,629499,157371,2,Monrovia Station,A,1561,55,80,2.5,12.3,yes
+8508012028,116 E CYPRESS AVE,Residential,Single,6682,1,1923,606968,159242,2,Monrovia Station,A,2331,55,80,2.5,12.3,yes
+8508012045,125 E CHERRY AVE,Residential,Single,6678,1,1963,281851,121704,2,Monrovia Station,A,2253,55,80,2.5,12.3,yes
+8506029052,,Residential,Single,6634,0,,9,0,2,Arcadia Station,A,2524,55,80,2.5,12.2,yes
+8507005037,1712 S MAYFLOWER AVE,Residential,Two Units,6621,2,1961,30973,42271,2,Monrovia Station,A,1899,55,80,2.5,12.2,yes
+8507011035,1609 RADFORD PL,Residential,Single,6626,1,1973,630042,157502,2,Monrovia Station,A,2626,55,80,2.5,12.2,yes
+8508002035,1318 S MAGNOLIA AVE,Residential,Single,6640,1,1948,570139,142561,2,Monrovia Station,A,1656,55,80,2.5,12.2,yes
+8508004042,412 MONTANA ST,Residential,Single,6625,1,1950,155097,102965,2,Monrovia Station,A,1983,55,80,2.5,12.2,yes
+8515012012,220 E CHERRY AVE,Residential,Single,6632,1,1951,537052,134260,2,Monrovia Station,A,2393,55,80,2.5,12.2,yes
+8509032032,2112 PECK RD,Residential,Single,6572,1,1962,497214,124299,2,Monrovia Station,A,2379,55,80,2.5,12.1,yes
+8509035009,1857 ESTRELLA AVE,Residential,Single,6571,1,1959,70945,146703,2,Monrovia Station,A,1456,55,80,2.5,12.1,yes
+8507005038,1710 S MAYFLOWER AVE,Residential,Single,6611,1,1947,186883,88862,2,Monrovia Station,A,1894,55,80,2.5,12.1,yes
+8507011033,1617 RADFORD PL,Residential,Single,6575,1,1973,24485,112684,2,Monrovia Station,A,2597,55,80,2.5,12.1,yes
+8508012027,110 E CYPRESS AVE,Residential,Single,6588,1,1924,680870,170217,2,Monrovia Station,A,2316,55,80,2.5,12.1,yes
+8508012031,126 E CYPRESS AVE,Residential,Two Units,6600,2,1923,558000,287000,2,Monrovia Station,A,2382,55,80,2.5,12.1,yes
+8508012032,130 E CYPRESS AVE,Residential,Single,6592,1,1924,441631,206461,2,Monrovia Station,A,2400,55,80,2.5,12.1,yes
+8508012049,,Residential,Single,6607,0,,291939,0,2,Monrovia Station,A,2183,55,80,2.5,12.1,yes
+8515012015,208 E CHERRY AVE,Residential,Single,6609,1,1951,8964,37219,2,Monrovia Station,A,2301,55,80,2.5,12.1,yes
+8515012018,207 LOS ANGELES AVE,Residential,Single,6590,1,1951,500000,238000,2,Monrovia Station,A,2199,55,80,2.5,12.1,yes
+8515012021,219 LOS ANGELES AVE,Residential,Single,6612,1,1951,524038,134023,2,Monrovia Station,A,2295,55,80,2.5,12.1,yes
+8513004002,213 E ATARA ST,Residential,Single,6531,1,1949,10968,24714,2,Monrovia Station,A,2588,55,80,2.5,12.0,yes
+8507011032,1621 RADFORD PL,Residential,Single,6559,2,1973,83775,227377,2,Monrovia Station,A,2585,55,80,2.5,12.0,yes
+8508013038,130 E FIG AVE,Residential,Single,6556,1,1948,181122,122846,2,Monrovia Station,A,1546,55,80,2.5,12.0,yes
+8515015048,257 E FIG AVE,Residential,Single,6557,1,1942,390429,335911,2,Monrovia Station,A,2414,55,80,2.5,12.0,yes
+8509002037,529 W EL NORTE AVE,Residential,Single,6461,1,1996,582856,209156,2,Monrovia Station,A,2603,55,80,2.5,11.9,yes
+8509010003,1814 S ALTA VISTA AVE,Residential,Two Units,6460,2,1950,557560,142867,2,Monrovia Station,A,1545,55,80,2.5,11.9,yes
+8509035007,1867 ESTRELLA AVE,Residential,Single,6488,1,1959,477917,119469,2,Monrovia Station,A,1556,55,80,2.5,11.9,yes
+8507011042,1620 RADFORD PL,Residential,Single,6507,1,1973,288359,154807,2,Monrovia Station,A,2437,55,80,2.5,11.9,yes
+8508010047,112 W CYPRESS AVE,Commercial,Parking Lots (Commercial Use Properties),6468,0,1975,44138,5174,2,Monrovia Station,A,2140,55,80,2.5,11.9,yes
+8508011041,1327 S MYRTLE AVE,Commercial,Commercial,6470,0,1956,308983,545121,2,Monrovia Station,A,1479,55,80,2.5,11.9,yes
+8515012014,212 E CHERRY AVE,Residential,Single,6469,1,1951,8964,55401,2,Monrovia Station,A,2332,55,80,2.5,11.9,yes
+8515012016,204 E CHERRY AVE,Residential,Single,6506,1,1951,441631,226334,2,Monrovia Station,A,2271,55,80,2.5,11.9,yes
+8515012017,203 LOS ANGELES AVE,Residential,Single,6464,2,1951,421428,289801,2,Monrovia Station,A,2173,55,80,2.5,11.9,yes
+8515012019,211 LOS ANGELES AVE,Residential,Single,6492,1,1951,65703,59700,2,Monrovia Station,A,2231,55,80,2.5,11.9,yes
+8515012022,223 LOS ANGELES AVE,Residential,Single,6498,1,1951,182283,114623,2,Monrovia Station,A,2330,55,80,2.5,11.9,yes
+8515015086,203 E FIG AVE,Residential,Single,6461,1,1979,360524,248656,2,Monrovia Station,A,1923,55,80,2.5,11.9,yes
+8509032034,2116 PECK RD,Residential,Single,6449,1,1962,210099,52511,2,Monrovia Station,A,2381,55,80,2.5,11.8,yes
+8509032035,2114 PECK RD,Residential,Single,6448,1,1962,420870,105276,2,Monrovia Station,A,2379,55,80,2.5,11.8,yes
+8509035010,1853 ESTRELLA AVE,Residential,Single,6420,1,1959,184425,116799,2,Monrovia Station,A,1428,55,80,2.5,11.8,yes
+8507004026,402 GENOA ST,Residential,Single,6444,1,1954,408952,120016,2,Monrovia Station,A,1401,55,80,2.5,11.8,yes
+8507011031,1625 RADFORD PL,Residential,Single,6420,1,1973,617842,230089,2,Monrovia Station,A,2577,55,80,2.5,11.8,yes
+8508012042,137 E CHERRY AVE,Residential,Single,6436,1,1925,47951,116336,2,Monrovia Station,A,2314,55,80,2.5,11.8,yes
+8515012011,224 E CHERRY AVE,Residential,Single,6440,1,1951,371784,92941,2,Monrovia Station,A,2426,55,80,2.5,11.8,yes
+8509035005,1875 ESTRELLA AVE,Residential,Single,6345,1,1959,339243,116067,2,Monrovia Station,A,1628,55,80,2.5,11.7,yes
+8507011043,1624 RADFORD PL   NO 1624,Residential,Single,6384,1,1973,867000,204000,2,Monrovia Station,A,2427,55,80,2.5,11.7,yes
+8508012093,138 E CYPRESS AVE,Residential,Single,6362,1,2005,69684,348470,2,Monrovia Station,A,2440,55,80,2.5,11.7,yes
+8515012013,216 E CHERRY AVE,Residential,Single,6392,1,1951,607939,255912,2,Monrovia Station,A,2362,55,80,2.5,11.7,yes
+8509029009,156 E EL NORTE ST,Residential,Single,5061,1,1950,36021,64684,2,Monrovia Station,A,1107,65,100,3.0,11.6,yes
+8509034003,122 E ATARA ST,Residential,Single,6295,1,1956,20218,35469,2,Monrovia Station,A,2623,55,80,2.5,11.6,yes
+8509035012,331 BELLA VISTA ST,Residential,Single,6298,1,1959,526521,131628,2,Monrovia Station,A,1348,55,80,2.5,11.6,yes
+8507005040,1718 S MAYFLOWER AVE,Residential,Two Units,6313,2,1961,30536,69198,2,Monrovia Station,A,1890,55,80,2.5,11.6,yes
+8508001033,1128 S MAGNOLIA AVE,Residential,Single,6336,1,1941,130120,121653,2,Monrovia Station,A,2368,55,80,2.5,11.6,yes
+8508011026,,Commercial,Parking Lots (Commercial Use Properties),6321,0,1956,307728,0,2,Monrovia Station,A,1518,55,80,2.5,11.6,yes
+8513010068,,Industrial,Parking Lots (Industrial Use Properties),6332,0,1965,309141,0,2,Monrovia Station,A,1909,55,80,2.5,11.6,yes
+8515012020,215 LOS ANGELES AVE,Residential,Single,6332,1,1951,299278,74815,2,Monrovia Station,A,2263,55,80,2.5,11.6,yes
+8509031008,2030 PECK RD,Residential,Single,6235,1,2007,352316,153734,2,Monrovia Station,A,1904,55,80,2.5,11.5,yes
+8509035006,1871 ESTRELLA AVE,Residential,Single,6236,1,1959,29225,45227,2,Monrovia Station,A,1590,55,80,2.5,11.5,yes
+8509035018,330 BELLA VISTA ST,Residential,Single,6248,1,1959,595337,324729,2,Monrovia Station,A,1436,55,80,2.5,11.5,yes
+8507002037,202 W EVERGREEN AVE,Residential,Single,5024,0,,452627,0,2,Monrovia Station,A,599,65,100,3.0,11.5,yes
+8515013005,219 E CHERRY AVE,Residential,Single,6274,1,1951,329150,92155,2,Monrovia Station,A,2533,55,80,2.5,11.5,yes
+8509032039,2120 PECK RD,Residential,Single,6208,1,1949,419123,104776,2,Monrovia Station,A,2406,55,80,2.5,11.4,yes
+8509032900,2053 S MYRTLE AVE,Commercial,Parking Lots (Commercial Use Properties),6199,0,1982,0,0,2,Monrovia Station,A,2139,55,80,2.5,11.4,yes
+8513014004,418 MONROVISTA AVE,Residential,Single,6228,1,1980,69375,103928,2,Monrovia Station,A,2571,55,80,2.5,11.4,yes
+8513014021,417 HURSTVIEW AVE,Residential,Single,6197,1,1951,137063,59500,2,Monrovia Station,A,2607,55,80,2.5,11.4,yes
+8507009010,1523 S MAYFLOWER AVE,Residential,Single,6186,1,1953,394985,68454,2,Monrovia Station,A,2225,55,80,2.5,11.4,yes
+8508004038,443 MONTANA ST,Residential,Single,6203,1,1950,278780,69687,2,Monrovia Station,A,2437,55,80,2.5,11.4,yes
+8508004041,416 MONTANA ST,Residential,Single,6184,1,1950,721621,180405,2,Monrovia Station,A,2025,55,80,2.5,11.4,yes
+8508004043,408 MONTANA ST,Residential,Single,6233,2,1950,531028,363277,2,Monrovia Station,A,1942,55,80,2.5,11.4,yes
+8513013027,418 E DUARTE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6197,0,1949,314009,188401,2,Monrovia Station,A,2525,55,80,2.5,11.4,yes
+8508001035,1218 S MAGNOLIA AVE,Residential,Single,6148,1,1947,123043,111402,2,Monrovia Station,A,2119,55,80,2.5,11.3,yes
+8513010065,,Industrial,Parking Lots (Industrial Use Properties),6133,0,1970,298101,0,2,Monrovia Station,A,1710,55,80,2.5,11.3,yes
+8513010066,,Industrial,Parking Lots (Industrial Use Properties),6139,0,1970,298101,0,2,Monrovia Station,A,1760,55,80,2.5,11.3,yes
+8509034001,133 E ATARA ST,Residential,Single,6076,1,1956,20218,52213,2,Monrovia Station,A,2544,55,80,2.5,11.2,yes
+8507011039,1608 RADFORD PL,Residential,Single,6107,1,1973,24245,170044,2,Monrovia Station,A,2480,55,80,2.5,11.2,yes
+8508010041,132 W CYPRESS AVE,Residential,Single,6081,1,1924,110370,58848,2,Monrovia Station,A,2115,55,80,2.5,11.2,yes
+8513010030,254 E EVERGREEN AVE,Residential,Single,6072,1,1952,103079,54868,2,Monrovia Station,A,2028,55,80,2.5,11.2,yes
+8513010031,258 E EVERGREEN AVE,Residential,Single,6075,1,1948,58125,149501,2,Monrovia Station,A,2075,55,80,2.5,11.2,yes
+8515013003,211 E CHERRY AVE,Residential,Single,6092,1,1951,59149,88729,2,Monrovia Station,A,2475,55,80,2.5,11.2,yes
+8513010032,262 E EVERGREEN AVE,Residential,Single,6075,1,1948,491035,194376,2,Monrovia Station,A,2123,55,80,2.5,11.2,yes
+8513010033,266 E EVERGREEN AVE,Residential,Single,6075,2,1952,19523,170998,2,Monrovia Station,A,2171,55,80,2.5,11.2,yes
+8513010072,266 E POMONA AVE,Residential,Single,6074,1,1940,209600,52393,2,Monrovia Station,A,2107,55,80,2.5,11.2,yes
+8513010017,202 E EVERGREEN AVE,Residential,Single,6065,1,1947,199424,140328,2,Monrovia Station,A,1420,55,80,2.5,11.1,yes
+8513010018,206 E EVERGREEN AVE,Residential,Single,6038,1,1947,8473,25833,2,Monrovia Station,A,1466,55,80,2.5,11.1,yes
+8513010019,210 E EVERGREEN AVE,Residential,Single,6038,1,1948,636724,84896,2,Monrovia Station,A,1512,55,80,2.5,11.1,yes
+8513010020,214 E EVERGREEN AVE,Residential,Single,6037,1,1947,543206,135800,2,Monrovia Station,A,1558,55,80,2.5,11.1,yes
+8513010021,218 E EVERGREEN AVE,Residential,Single,6044,1,1929,192169,121704,2,Monrovia Station,A,1604,55,80,2.5,11.1,yes
+8513010022,222 E EVERGREEN AVE,Residential,Single,6049,1,1947,542936,174504,2,Monrovia Station,A,1650,55,80,2.5,11.1,yes
+8513010023,226 E EVERGREEN AVE,Residential,Single,6049,1,1945,98096,82979,2,Monrovia Station,A,1697,55,80,2.5,11.1,yes
+8513010024,230 E EVERGREEN AVE,Residential,Single,6051,1,1946,120648,147829,2,Monrovia Station,A,1744,55,80,2.5,11.1,yes
+8513010025,234 E EVERGREEN AVE,Residential,Single,6049,1,1947,465159,223014,2,Monrovia Station,A,1791,55,80,2.5,11.1,yes
+8513010026,238 E EVERGREEN AVE,Residential,Single,6056,1,1947,330208,86156,2,Monrovia Station,A,1838,55,80,2.5,11.1,yes
+8513010027,242 E EVERGREEN AVE,Residential,Single,6062,1,1947,459588,114894,2,Monrovia Station,A,1885,55,80,2.5,11.1,yes
+8513010028,246 E EVERGREEN AVE,Residential,Single,6062,1,1981,103843,71823,2,Monrovia Station,A,1932,55,80,2.5,11.1,yes
+8513010029,250 E EVERGREEN AVE,Residential,Single,6063,1,1947,92442,137702,2,Monrovia Station,A,1980,55,80,2.5,11.1,yes
+8513010070,258 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,6038,0,1948,326014,217342,2,Monrovia Station,A,2008,55,80,2.5,11.1,yes
+8515015031,223 E FIG AVE,Residential,Single,6060,1,1965,10213,84497,2,Monrovia Station,A,2040,55,80,2.5,11.1,yes
+8513010071,260 E POMONA AVE,Residential,Two Units,6067,2,1948,199910,56251,2,Monrovia Station,A,2057,55,80,2.5,11.1,yes
+8509035017,326 BELLA VISTA ST,Residential,Single,6004,1,1959,717376,179343,2,Monrovia Station,A,1400,55,80,2.5,11.0,yes
+8507009011,1519 S MAYFLOWER AVE,Residential,Single,5997,1,1952,168155,79343,2,Monrovia Station,A,2257,55,80,2.5,11.0,yes
+8507009015,510 DIAMOND ST,Residential,Single,6002,1,1946,546487,157244,2,Monrovia Station,A,2427,55,80,2.5,11.0,yes
+8508004039,424 MONTANA ST,Residential,Single,5980,1,1950,505134,318362,2,Monrovia Station,A,2137,55,80,2.5,11.0,yes
+8508012023,1136 S MYRTLE AVE,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",6001,0,1954,742845,424483,2,Monrovia Station,A,2313,55,80,2.5,11.0,yes
+8513010048,229 E POMONA AVE,Residential,Single,5963,1,1947,183672,95070,2,Monrovia Station,A,1706,55,80,2.5,11.0,yes
+8513010049,225 E POMONA AVE,Residential,Two Units,5963,2,1947,165563,147162,2,Monrovia Station,A,1658,55,80,2.5,11.0,yes
+8513010050,221 E POMONA AVE,Residential,Two Units,5963,2,1947,159714,103959,2,Monrovia Station,A,1610,55,80,2.5,11.0,yes
+8513010051,217 E POMONA AVE,Residential,Single,5962,1,2005,653613,163402,2,Monrovia Station,A,1563,55,80,2.5,11.0,yes
+8513010052,213 E POMONA AVE,Residential,Single,5969,1,1947,227115,115252,2,Monrovia Station,A,1515,55,80,2.5,11.0,yes
+8513010053,209 E POMONA AVE,Residential,Two Units,5968,2,1951,8473,33725,2,Monrovia Station,A,1468,55,80,2.5,11.0,yes
+8513010054,205 E POMONA AVE,Residential,Single,5969,1,1947,286551,83256,2,Monrovia Station,A,1421,55,80,2.5,11.0,yes
+8513010055,201 E POMONA AVE,Residential,Single,6006,1,1947,177315,327175,2,Monrovia Station,A,1377,55,80,2.5,11.0,yes
+8515013004,215 E CHERRY AVE,Residential,Single,5973,1,1951,254646,192146,2,Monrovia Station,A,2504,55,80,2.5,11.0,yes
+8515013006,223 E CHERRY AVE,Residential,Single,6015,1,1951,351689,87916,2,Monrovia Station,A,2565,55,80,2.5,11.0,yes
+8515015039,235 E FIG AVE,Residential,Single,5968,1,1946,230073,77299,2,Monrovia Station,A,2174,55,80,2.5,11.0,yes
+8507005039,1716 S MAYFLOWER AVE,Residential,Two Units,5932,2,1953,28903,40248,2,Monrovia Station,A,1892,55,80,2.5,10.9,yes
+8508012024,1206 S MYRTLE AVE,Commercial,Stores,5941,0,1925,240764,211467,2,Monrovia Station,A,2255,55,80,2.5,10.9,yes
+8513010041,257 E POMONA AVE,Residential,Single,5949,1,1949,241082,60259,2,Monrovia Station,A,2044,55,80,2.5,10.9,yes
+8513010042,253 E POMONA AVE,Residential,Single,5950,1,1947,159836,39949,2,Monrovia Station,A,1995,55,80,2.5,10.9,yes
+8513010043,249 E POMONA AVE,Residential,Single,5956,1,1947,17640,44507,2,Monrovia Station,A,1947,55,80,2.5,10.9,yes
+8513010044,245 E POMONA AVE,Residential,Single,5956,1,1954,494413,131436,2,Monrovia Station,A,1898,55,80,2.5,10.9,yes
+8513010045,243 E POMONA AVE,Residential,Single,5950,1,1956,355136,78126,2,Monrovia Station,A,1850,55,80,2.5,10.9,yes
+8513010046,241 E POMONA AVE,Residential,Single,5956,1,1940,398699,99672,2,Monrovia Station,A,1802,55,80,2.5,10.9,yes
+8513010047,233 E POMONA AVE,Residential,Single,5962,1,1947,482800,120697,2,Monrovia Station,A,1754,55,80,2.5,10.9,yes
+8513010060,210 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,5928,0,1954,196013,184775,2,Monrovia Station,A,1419,55,80,2.5,10.9,yes
+8513010039,265 E POMONA AVE,Residential,Two Units,5950,2,1947,259165,162727,2,Monrovia Station,A,2141,55,80,2.5,10.9,yes
+8513010040,261 E POMONA AVE,Residential,Single,5950,1,1947,498784,124694,2,Monrovia Station,A,2092,55,80,2.5,10.9,yes
+8513004054,2106 S MYRTLE AVE,Residential,Single,5876,1,1952,647961,114652,2,Monrovia Station,A,2337,55,80,2.5,10.8,yes
+8513008054,1550 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,4726,0,1939,56452,63666,2,Monrovia Station,A,773,65,100,3.0,10.8,yes
+8509032038,2122 PECK RD,Residential,Single,5845,1,1965,303632,75440,2,Monrovia Station,A,2413,55,80,2.5,10.7,yes
+8507009034,1426 LOMA AVE,Residential,Single,5828,1,1978,99180,142358,2,Monrovia Station,A,2594,55,80,2.5,10.7,yes
+8509010001,412 W DUARTE RD,Commercial,Stores,5829,0,1956,636724,212241,2,Monrovia Station,A,1527,55,80,2.5,10.7,yes
+8513010061,212 E POMONA AVE,Industrial,Industrial,5814,0,2000,585645,390429,2,Monrovia Station,A,1468,55,80,2.5,10.7,yes
+8513010062,218 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,5850,0,1954,177263,7371,2,Monrovia Station,A,1515,55,80,2.5,10.7,yes
+8513010064,230 E POMONA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,5826,0,1952,645048,239292,2,Monrovia Station,A,1662,55,80,2.5,10.7,yes
+8513008040,150 E EVERGREEN AVE,Residential,Single,5754,1,1948,104696,116237,2,Monrovia Station,A,1332,55,80,2.5,10.6,yes
+8515015051,261 E FIG AVE,Residential,Single,5778,1,1964,600000,215000,2,Monrovia Station,A,2483,55,80,2.5,10.6,yes
+8508010049,1225 S MYRTLE AVE,Industrial,Industrial,5734,0,1975,40286,5400,2,Monrovia Station,A,2150,55,80,2.5,10.5,yes
+8508010064,,Industrial,Industrial,5718,0,,113727,0,2,Monrovia Station,A,2214,55,80,2.5,10.5,yes
+8508012025,1210 S MYRTLE AVE,Commercial,Parking Lots (Commercial Use Properties),5742,0,1971,232016,19906,2,Monrovia Station,A,2199,55,80,2.5,10.5,yes
+8513010069,,Commercial,Parking Lots (Commercial Use Properties),5727,0,1968,26444,6095,2,Monrovia Station,A,1961,55,80,2.5,10.5,yes
+8509002042,539 W EL NORTE AVE,Residential,Single,5577,1,1996,771120,330480,2,Monrovia Station,A,2530,55,80,2.5,10.2,yes
+8509034004,116 E ATARA ST,Residential,Single,5567,1,1956,188914,160945,2,Monrovia Station,A,2620,55,80,2.5,10.2,yes
+8507006029,1512 S MAYFLOWER AVE,Residential,Single,5520,1,1953,343692,134861,2,Monrovia Station,A,2096,55,80,2.5,10.1,yes
+8513011042,,Industrial,Industrial,5493,0,,4196,0,2,Monrovia Station,A,1929,55,80,2.5,10.1,yes
+8508010071,,Commercial,Parking Lots (Commercial Use Properties),5424,0,1996,440053,9166,2,Monrovia Station,A,2496,55,80,2.5,10.0,yes
+8509031007,110 BOB ST,Residential,Single,5400,1,1951,233993,58488,2,Monrovia Station,A,1775,55,80,2.5,9.9,yes
+8509031031,103 BOB ST,Residential,Single,5392,1,1951,369030,92252,2,Monrovia Station,A,1683,55,80,2.5,9.9,yes
+8509032014,111 E ATARA ST,Residential,Single,5376,1,1956,87838,237157,2,Monrovia Station,A,2494,55,80,2.5,9.9,yes
+8509034005,110 E ATARA ST,Residential,Single,5398,1,1956,519939,129981,2,Monrovia Station,A,2627,55,80,2.5,9.9,yes
+8508003014,1420 S ALTA VISTA AVE,Residential,Three Units (Any Combination),5407,3,1978,18816,156689,2,Monrovia Station,A,1705,55,80,2.5,9.9,yes
+8509031030,2002 PECK RD,Residential,Single,5357,1,1951,192110,153686,2,Monrovia Station,A,1622,55,80,2.5,9.8,yes
+8515013001,1210 S IVY AVE,Residential,Single,5317,1,1951,368651,92155,2,Monrovia Station,A,2476,55,80,2.5,9.8,yes
+8507012097,,Residential,Single,5295,0,,9,0,2,Monrovia Station,A,2380,55,80,2.5,9.7,yes
+8509031005,104 BOB ST,Residential,Single,5227,1,1951,123726,125678,2,Monrovia Station,A,1799,55,80,2.5,9.6,yes
+8509032015,117 E ATARA ST,Residential,Single,5245,1,1956,201720,112572,2,Monrovia Station,A,2490,55,80,2.5,9.6,yes
+8509032016,121 E ATARA ST,Residential,Single,5197,1,1956,511837,135774,2,Monrovia Station,A,2487,55,80,2.5,9.5,yes
+8513014024,1850 S CALIFORNIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,5184,0,1953,169435,38193,2,Monrovia Station,A,2505,55,80,2.5,9.5,yes
+8508011042,,Commercial,Parking Lots (Commercial Use Properties),5168,0,1955,355303,1354,2,Monrovia Station,A,1599,55,80,2.5,9.5,yes
+8508010034,1126 S PRIMROSE AVE,Residential,Two Units,5076,2,1948,351689,50235,2,Monrovia Station,A,2293,55,80,2.5,9.3,yes
+8508010077,,Residential,Single,5055,0,,9,0,2,Monrovia Station,A,1850,55,80,2.5,9.3,yes
+8509031004,111 BOB ST,Residential,Single,5006,1,1951,53747,81626,2,Monrovia Station,A,1651,55,80,2.5,9.2,yes
+8509031028,107 BOB ST,Residential,Single,5034,1,1951,219989,54987,2,Monrovia Station,A,1681,55,80,2.5,9.2,yes
+8509031029,106 BOB ST,Residential,Single,5034,1,1951,119916,27169,2,Monrovia Station,A,1792,55,80,2.5,9.2,yes
+8513004055,2102 S MYRTLE AVE,Residential,Single,5008,1,1952,163344,52264,2,Monrovia Station,A,2284,55,80,2.5,9.2,yes
+8508012022,1128 S MYRTLE AVE,Commercial,Professional Buildings,4985,0,1950,181269,426004,2,Monrovia Station,A,2370,55,80,2.5,9.2,yes
+8508012038,149 E CHERRY AVE,Residential,Single,5035,1,1930,7212,23719,2,Monrovia Station,A,2382,55,80,2.5,9.2,yes
+8508004040,420 MONTANA ST,Residential,Single,4944,1,1950,578897,144722,2,Monrovia Station,A,2078,55,80,2.5,9.1,yes
+8508012040,147 E CHERRY AVE,Residential,Single,4970,1,1924,218051,34431,2,Monrovia Station,A,2359,55,80,2.5,9.1,yes
+8513004056,2062 S MYRTLE AVE,Residential,Single,4915,1,1953,207403,51840,2,Monrovia Station,A,2231,55,80,2.5,9.0,yes
+8508012026,1222 S MYRTLE AVE,Commercial,Stores,4922,0,,225434,240265,2,Monrovia Station,A,2151,55,80,2.5,9.0,yes
+8508013056,114 LOS ANGELES AVE,Residential,Two Units,4928,2,1948,10567,46149,2,Monrovia Station,A,1644,55,80,2.5,9.0,yes
+8513014003,1838 S CALIFORNIA AVE,Commercial,"Srvc Shps:Radio, TV, Refrig, Pnt Shp",4872,1,1953,382635,136647,2,Monrovia Station,A,2463,55,80,2.5,8.9,yes
+8508010032,139 W CYPRESS AVE,Residential,Single,4794,1,1939,262693,26259,2,Monrovia Station,A,2294,55,80,2.5,8.8,yes
+8508010033,143 W CYPRESS AVE,Residential,Two Units,4798,2,1955,497918,324729,2,Monrovia Station,A,2293,55,80,2.5,8.8,yes
+8508012037,1205 S IVY AVE,Residential,Single,4766,1,1925,6715,12722,2,Monrovia Station,A,2483,55,80,2.5,8.8,yes
+8513008028,1532 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,3815,0,1955,367000,240000,2,Monrovia Station,A,882,65,100,3.0,8.8,yes
+8513008029,1536 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,3828,0,1955,367000,240000,2,Monrovia Station,A,853,65,100,3.0,8.8,yes
+8509036016,1815 S MAYFLOWER AVE,Residential,Single,4698,1,2002,75487,100257,2,Monrovia Station,A,2343,55,80,2.5,8.6,yes
+8508001028,,Residential,Single,4669,0,,43905,0,2,Monrovia Station,A,2344,55,80,2.5,8.6,yes
+8513014023,1846 S CALIFORNIA AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,4573,0,1949,217342,205266,2,Monrovia Station,A,2491,55,80,2.5,8.4,yes
+8513008052,1540 S MYRTLE AVE,Commercial,Store Combination,3624,1,1951,73732,126360,2,Monrovia Station,A,827,65,100,3.0,8.3,yes
+8513014022,1838 S CALIFORNIA AVE,Industrial,Industrial,4491,0,,382635,0,2,Monrovia Station,A,2477,55,80,2.5,8.2,yes
+8513010035,1535 S CALIFORNIA AVE,Residential,Single,4489,1,1948,350307,95581,2,Monrovia Station,A,2246,55,80,2.5,8.2,yes
+8513010036,1537 S CALIFORNIA AVE,Residential,Single,4390,1,1948,307966,77018,2,Monrovia Station,A,2235,55,80,2.5,8.1,yes
+8513010075,1609 S CALIFORNIA AVE,Commercial,Office Buildings,4408,0,1946,520000,70000,2,Monrovia Station,A,2173,55,80,2.5,8.1,yes
+8509002038,531 W EL NORTE AVE,Residential,Single,4355,1,1996,731065,255856,2,Monrovia Station,A,2587,55,80,2.5,8.0,yes
+8513008027,1530 S MYRTLE AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,3480,0,1947,366000,60000,2,Monrovia Station,A,914,65,100,3.0,8.0,yes
+8509002039,533 W EL NORTE AVE,Residential,Single,4311,1,1996,207700,104085,2,Monrovia Station,A,2573,55,80,2.5,7.9,yes
+8509002040,535 W EL NORTE AVE,Residential,Single,4308,1,1996,150865,65716,2,Monrovia Station,A,2559,55,80,2.5,7.9,yes
+8509002041,537 W EL NORTE AVE,Residential,Single,4311,1,1996,392763,330336,2,Monrovia Station,A,2545,55,80,2.5,7.9,yes
+8507008089,1110 S 5TH AVE,Commercial,Commercial,4293,0,,669309,0,2,Arcadia Station,A,2625,55,80,2.5,7.9,yes
+8513010037,1541 S CALIFORNIA AVE,Residential,Single,4280,1,1948,134012,58087,2,Monrovia Station,A,2225,55,80,2.5,7.9,yes
+8508001017,,Commercial,Parking Lots (Commercial Use Properties),4260,0,1963,106120,10612,2,Monrovia Station,A,2496,55,80,2.5,7.8,yes
+8513010034,1531 S CALIFORNIA AVE,Residential,Single,4238,1,1950,231629,57896,2,Monrovia Station,A,2258,55,80,2.5,7.8,yes
+8507003939,200 W POMONA AVE,Industrial,Industrial,2401,0,,0,0,2,Monrovia Station,A,144,85,140,4.0,7.7,yes
+8507003941,,Industrial,Industrial,2342,0,,0,0,2,Monrovia Station,A,40,85,140,4.0,7.5,yes
+8506029022,728 S 5TH AVE,Residential,Single,3968,1,1984,618946,275356,2,Arcadia Station,A,2461,55,80,2.5,7.3,yes
+8509031033,,Industrial,"Warehousing, Distribution, Storage",3821,0,,58279,0,2,Monrovia Station,A,1839,55,80,2.5,7.0,yes
+8508003012,315 W CENTRAL AVE,Residential,Single,3691,1,1948,54944,115026,2,Monrovia Station,A,1394,55,80,2.5,6.8,yes
+8506029048,724 S 5TH AVE,Residential,Single,3605,1,1997,140862,194911,2,Arcadia Station,A,2468,55,80,2.5,6.6,yes
+8509027800,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,2816,0,,0,0,2,Monrovia Station,A,942,65,100,3.0,6.5,yes
+8508010042,134 W CYPRESS AVE,Residential,Single,3516,1,1943,91969,51494,2,Monrovia Station,A,2046,55,80,2.5,6.5,yes
+8508013057,109 E FIG AVE,Residential,Single,3531,1,1947,325126,81274,2,Monrovia Station,A,1611,55,80,2.5,6.5,yes
+8507024008,333 GENOA ST   H,Residential,Single,3406,1,2007,428375,314965,2,Monrovia Station,A,1395,55,80,2.5,6.3,yes
+8508012039,1213 S IVY AVE,Residential,Single,3426,1,2005,264824,161896,2,Monrovia Station,A,2451,55,80,2.5,6.3,yes
+8513008053,,Commercial,Parking Lots (Commercial Use Properties),2737,0,1955,55497,4115,2,Monrovia Station,A,807,65,100,3.0,6.3,yes
+8506029050,736 S 5TH AVE,Residential,Single,3386,1,1997,130276,164482,2,Arcadia Station,A,2452,55,80,2.5,6.2,yes
+8507003934,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1822,0,,0,0,2,Monrovia Station,A,4,85,140,4.0,5.9,yes
+8506029049,732 S 5TH AVE,Residential,Single,3150,1,1997,175881,216020,2,Arcadia Station,A,2456,55,80,2.5,5.8,yes
+8509036019,1807 S MAYFLOWER AVE,Residential,Single,3121,1,2002,676762,169183,2,Monrovia Station,A,2182,55,80,2.5,5.7,yes
+8508010013,,Commercial,Parking Lots (Commercial Use Properties),3037,0,1964,125000,10000,2,Monrovia Station,A,2434,55,80,2.5,5.6,yes
+8508018007,1225 S ALTA VISTA AVE   E,Residential,Single,2995,1,2004,346294,228681,2,Monrovia Station,A,2468,55,80,2.5,5.5,yes
+8506029043,925 W WALNUT AVE,Residential,Single,2943,1,1997,378442,205610,2,Arcadia Station,A,2607,55,80,2.5,5.4,yes
+8508018009,1221 S ALTA VISTA AVE   E,Residential,Single,2943,1,2004,346593,255231,2,Monrovia Station,A,2545,55,80,2.5,5.4,yes
+8508019010,334 W CYPRESS AVE,Residential,Single,2917,1,2004,573052,420529,2,Monrovia Station,A,2279,55,80,2.5,5.4,yes
+8506029040,931 W WALNUT AVE,Residential,Single,2902,1,1997,514865,230407,2,Arcadia Station,A,2622,55,80,2.5,5.3,yes
+8506029047,939 W WALNUT AVE,Residential,Single,2884,1,1997,284958,180366,2,Arcadia Station,A,2568,55,80,2.5,5.3,yes
+8506029044,933 W WALNUT AVE,Residential,Single,2826,1,1997,131907,161063,2,Arcadia Station,A,2554,55,80,2.5,5.2,yes
+8508021020,1329 S MAGNOLIA AVE,Residential,Single,2858,1,2015,418626,329997,2,Monrovia Station,A,1943,55,80,2.5,5.2,yes
+8509036018,1809 S MAYFLOWER AVE,Residential,Single,2752,1,2002,192037,310223,2,Monrovia Station,A,2240,55,80,2.5,5.1,yes
+8507012096,526 FANO ST   D,Residential,Single,2753,1,2007,628320,269280,2,Monrovia Station,A,2367,55,80,2.5,5.1,yes
+8507024007,333 GENOA ST   G,Residential,Single,2791,1,2007,416929,299261,2,Monrovia Station,A,1331,55,80,2.5,5.1,yes
+8509010900,,Government,Government Parcel,175,0,,0,0,2,Monrovia Station,A,1230,65,100,3.0,0.0,no (public or institutional use)
+8509011020,,Residential,Single,1201,0,,14699,0,2,Monrovia Station,A,1715,55,80,2.5,0.0,yes
+8509035900,,Government,Government Parcel,66,0,,0,0,2,Monrovia Station,A,1374,55,80,2.5,0.0,no (public or institutional use)
+8509036007,530 W DUARTE RD   C,Residential,Single,1659,1,2002,301445,268791,2,Monrovia Station,A,2450,55,80,2.5,0.0,yes
+8509036008,530 W DUARTE RD   D,Residential,Single,1659,1,2002,398237,349311,2,Monrovia Station,A,2460,55,80,2.5,0.0,yes
+8509036009,530 E DUARTE RD   E,Residential,Single,1872,1,2002,470438,263509,2,Monrovia Station,A,2472,55,80,2.5,0.0,yes
+8509036010,528 W DUARTE RD   E,Residential,Single,1915,1,2002,364251,91685,2,Monrovia Station,A,2410,55,80,2.5,0.0,yes
+8509036011,528 W DUARTE RD   D,Residential,Single,1624,1,2002,184504,295449,2,Monrovia Station,A,2398,55,80,2.5,0.0,yes
+8509036012,528 W DUARTE RD   C,Residential,Single,1635,1,2002,177263,295449,2,Monrovia Station,A,2387,55,80,2.5,0.0,yes
+8509036017,1811 S MAYFLOWER AVE,Residential,Single,2713,1,2002,487442,365581,2,Monrovia Station,A,2291,55,80,2.5,0.0,yes
+8509037001,1860 S ALTA VISTA AVE,Residential,Single,2042,1,2003,556326,270437,2,Monrovia Station,A,1702,55,80,2.5,0.0,yes
+8509037002,1862 S ALTA VISTA AVE,Residential,Single,2081,1,2003,476406,274554,2,Monrovia Station,A,1663,55,80,2.5,0.0,yes
+8509037003,1864 S ALTA VISTA AVE,Residential,Single,2125,1,2003,353700,274190,2,Monrovia Station,A,1619,55,80,2.5,0.0,yes
+8509037004,1870 S ALTA VISTA AVE,Residential,Single,2261,1,2003,498480,291168,2,Monrovia Station,A,1672,55,80,2.5,0.0,yes
+8509037005,1868 S ALTA VISTA AVE,Residential,Single,2230,1,2003,334155,212421,2,Monrovia Station,A,1707,55,80,2.5,0.0,yes
+8509037006,1866 S ALTA VISTA AVE,Residential,Single,2343,1,2003,440253,284954,2,Monrovia Station,A,1742,55,80,2.5,0.0,yes
+8513002902,,Industrial,Industrial,979,0,,0,0,2,Monrovia Station,A,2150,55,80,2.5,0.0,yes
+8513013089,401 MONROVISTA AVE   C,Residential,Single,1691,1,2008,76648,146105,2,Monrovia Station,A,2398,55,80,2.5,0.0,yes
+8513013090,401 MONROVISTA AVE   B,Residential,Single,1624,1,2008,374030,297507,2,Monrovia Station,A,2408,55,80,2.5,0.0,yes
+8513013091,401 MONROVISTA AVE   A,Residential,Single,1442,1,2008,171152,371285,2,Monrovia Station,A,2418,55,80,2.5,0.0,yes
+8513013098,405 MONROVISTA AVE   D,Residential,Single,1632,1,2008,303586,247818,2,Monrovia Station,A,2477,55,80,2.5,0.0,yes
+8513013101,405 MONROVISTA AVE   F,Residential,Single,1555,1,2008,389536,335545,2,Monrovia Station,A,2572,55,80,2.5,0.0,yes
+8513013102,405 MONROVISTA AVE   A,Residential,Single,1658,1,2008,215000,364307,2,Monrovia Station,A,2491,55,80,2.5,0.0,yes
+8513013105,405 MONROVISTA AVE   C,Residential,Single,1643,1,2008,479346,380230,2,Monrovia Station,A,2579,55,80,2.5,0.0,yes
+8513013106,417 MONROVISTA AVE   B,Residential,Single,2118,1,2008,251208,301765,2,Monrovia Station,A,2634,55,80,2.5,0.0,yes
+8513013110,405 MONROVISTA AVE   UNIT E,Residential,Single,1880,1,2008,461946,287722,2,Monrovia Station,A,2524,55,80,2.5,0.0,yes
+8513013111,405 MONROVISTA AVE   UNIT B,Residential,Single,2121,1,2008,489300,358625,2,Monrovia Station,A,2529,55,80,2.5,0.0,yes
+8506029041,929 W WALNUT AVE,Residential,Single,2214,1,1997,127511,150966,2,Arcadia Station,A,2616,55,80,2.5,0.0,yes
+8506029042,927 W WALNUT AVE,Residential,Single,2214,1,1997,405396,238184,2,Arcadia Station,A,2612,55,80,2.5,0.0,yes
+8506029045,935 W WALNUT AVE,Residential,Single,2214,1,1997,206555,177665,2,Arcadia Station,A,2558,55,80,2.5,0.0,yes
+8506029046,937 W WALNUT AVE,Residential,Single,2214,1,1997,653788,163446,2,Arcadia Station,A,2563,55,80,2.5,0.0,yes
+8507003935,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,1969,0,,0,0,2,Monrovia Station,A,319,65,100,3.0,0.0,yes
+8507003942,,Industrial,Industrial,272,0,,0,0,2,Monrovia Station,A,458,65,100,3.0,0.0,yes
+8507005901,,Government,Government Parcel,213,0,,0,0,2,Monrovia Station,A,790,65,100,3.0,0.0,no (public or institutional use)
+8507009049,530 DIAMOND ST   NO C,Residential,Single,2091,1,1998,349101,263573,2,Monrovia Station,A,2628,55,80,2.5,0.0,yes
+8507009050,530 DIAMOND ST   C,Residential,Single,2075,1,1998,236984,243572,2,Monrovia Station,A,2617,55,80,2.5,0.0,yes
+8507009051,518 DIAMOND ST   E,Residential,Single,2223,1,1998,473921,209077,2,Monrovia Station,A,2520,55,80,2.5,0.0,yes
+8507009052,518 DIAMOND ST   D,Residential,Single,1962,1,1998,387917,226782,2,Monrovia Station,A,2542,55,80,2.5,0.0,yes
+8507009053,518 DIAMOND ST   C,Residential,Single,1958,1,1998,401926,174163,2,Monrovia Station,A,2555,55,80,2.5,0.0,yes
+8507009054,518 DIAMOND ST   B,Residential,Single,1955,1,1998,79941,199873,2,Monrovia Station,A,2568,55,80,2.5,0.0,yes
+8507009055,518 DIAMOND ST   A,Residential,Single,2294,1,1998,355258,290162,2,Monrovia Station,A,2582,55,80,2.5,0.0,yes
+8507011900,,Residential,Single,420,0,,0,0,2,Monrovia Station,A,2286,55,80,2.5,0.0,yes
+8507012093,526 FANO ST   A,Residential,Single,1941,1,2007,564833,319506,2,Monrovia Station,A,2375,55,80,2.5,0.0,yes
+8507012094,526 FANO ST   B,Residential,Single,1881,1,2007,388863,161292,2,Monrovia Station,A,2371,55,80,2.5,0.0,yes
+8507012095,526 FANO ST   C,Residential,Single,1827,1,2007,401926,334937,2,Monrovia Station,A,2368,55,80,2.5,0.0,yes
+8507024001,333 GENOA ST   A,Residential,Single,1717,1,2007,654446,293211,2,Monrovia Station,A,1253,65,100,3.0,0.0,yes
+8507024002,333 GENOA ST   B,Residential,Single,1777,1,2007,368434,388531,2,Monrovia Station,A,1263,65,100,3.0,0.0,yes
+8507024003,333 GENOA ST   C,Residential,Single,1809,1,2007,493033,267946,2,Monrovia Station,A,1275,65,100,3.0,0.0,yes
+8507024004,333 GENOA ST   D,Residential,Single,1938,1,2007,357194,335339,2,Monrovia Station,A,1287,65,100,3.0,0.0,yes
+8507024005,333 GENOA ST   NO E,Residential,Single,1938,1,2007,352691,402182,2,Monrovia Station,A,1301,65,100,3.0,0.0,yes
+8507024006,333 GENOA ST   F,Residential,Single,1742,1,2007,385745,262079,2,Monrovia Station,A,1316,65,100,3.0,0.0,yes
+8507024010,335 GENOA ST   A,Residential,Single,1728,1,2008,339798,337959,2,Monrovia Station,A,1326,55,80,2.5,0.0,yes
+8507024011,335 GENOA ST   B,Residential,Single,1801,1,2008,386857,455129,2,Monrovia Station,A,1344,55,80,2.5,0.0,yes
+8507024012,335 GENOA ST   C,Residential,Single,1734,1,2008,337304,345054,2,Monrovia Station,A,1360,55,80,2.5,0.0,yes
+8507024013,335 GENOA ST   D,Residential,Single,1720,1,2008,356641,333330,2,Monrovia Station,A,1376,55,80,2.5,0.0,yes
+8507024014,335 GENOA ST   E,Residential,Single,1725,1,2008,288387,311190,2,Monrovia Station,A,1393,55,80,2.5,0.0,yes
+8507024015,335 GENOA ST   F,Residential,Single,1730,1,2008,685440,293760,2,Monrovia Station,A,1411,55,80,2.5,0.0,yes
+8507024016,335 GENOA ST   G,Residential,Single,1687,1,2008,308668,374345,2,Monrovia Station,A,1429,55,80,2.5,0.0,yes
+8507024017,335 GENOA ST   H,Residential,Single,2335,1,2008,407578,310981,2,Monrovia Station,A,1449,55,80,2.5,0.0,yes
+8507024018,335 GENOA ST   NO M,Residential,Single,1949,1,2008,305515,377496,2,Monrovia Station,A,1464,55,80,2.5,0.0,yes
+8507024019,335 GENOA ST   NO L,Residential,Single,1844,1,2008,244112,518710,2,Monrovia Station,A,1490,55,80,2.5,0.0,yes
+8507024020,335 GENOA ST   K,Residential,Single,2112,1,2008,377692,383006,2,Monrovia Station,A,1522,55,80,2.5,0.0,yes
+8507024021,335 GENOA ST   UNIT I,Residential,Single,2526,1,2008,513933,196132,2,Monrovia Station,A,1565,55,80,2.5,0.0,yes
+8507024022,335 GENOA ST   NO J,Residential,Single,2225,1,2008,520499,189572,2,Monrovia Station,A,1511,55,80,2.5,0.0,yes
+8508010014,,Commercial,Parking Lots (Commercial Use Properties),2664,0,1964,125000,10000,2,Monrovia Station,A,2463,55,80,2.5,0.0,yes
+8508010015,,Commercial,Parking Lots (Commercial Use Properties),2658,0,1964,125000,10000,2,Monrovia Station,A,2493,55,80,2.5,0.0,yes
+8508010073,139 CHERRY AVE,Residential,Single,1901,1,2007,564183,273810,2,Monrovia Station,A,1872,55,80,2.5,0.0,yes
+8508010074,141 CHERRY AVE,Residential,Single,1688,1,2007,401926,401926,2,Monrovia Station,A,1909,55,80,2.5,0.0,yes
+8508010075,145 CHERRY AVE,Residential,Single,2516,1,2007,312163,388531,2,Monrovia Station,A,1959,55,80,2.5,0.0,yes
+8508010076,143 CHERRY AVE,Residential,Single,2377,1,2007,263765,251207,2,Monrovia Station,A,1967,55,80,2.5,0.0,yes
+8508012090,,Commercial,Commercial,1057,0,,22589,0,2,Monrovia Station,A,1882,55,80,2.5,0.0,yes
+8508012091,,Industrial,Industrial,1037,0,,22589,0,2,Monrovia Station,A,2013,55,80,2.5,0.0,yes
+8508013055,114 1/2 LOS ANGELES AVE,Residential,Single,1053,1,1947,362137,90533,2,Monrovia Station,A,1691,55,80,2.5,0.0,yes
+8508016070,1226 S ALTA VISTA AVE,Residential,Single,1631,1,2002,627376,368459,2,Monrovia Station,A,2215,55,80,2.5,0.0,yes
+8508016071,1228 S ALTA VISTA AVE,Residential,Single,1868,1,2002,188501,82452,2,Monrovia Station,A,2183,55,80,2.5,0.0,yes
+8508016072,1230 S ALTA VISTA AVE,Residential,Single,2082,1,2002,254084,218628,2,Monrovia Station,A,2147,55,80,2.5,0.0,yes
+8508016073,1232 S ALTA VISTA AVE,Residential,Single,1633,1,2002,487950,207286,2,Monrovia Station,A,2158,55,80,2.5,0.0,yes
+8508016074,1234 S ALTA VISTA AVE,Residential,Single,1871,1,2002,560343,255075,2,Monrovia Station,A,2123,55,80,2.5,0.0,yes
+8508016075,1236 S ALTA VISTA AVE,Residential,Single,2089,1,2002,659308,349300,2,Monrovia Station,A,2083,55,80,2.5,0.0,yes
+8508016077,323 W CENTRAL AVE,Residential,Single,1905,1,2003,355958,320216,2,Monrovia Station,A,1580,55,80,2.5,0.0,yes
+8508016078,327 W CENTRAL AVE,Residential,Single,1633,1,2003,253183,297156,2,Monrovia Station,A,1600,55,80,2.5,0.0,yes
+8508016079,329 W CENTRAL AVE,Residential,Single,1590,1,2003,281331,295333,2,Monrovia Station,A,1646,55,80,2.5,0.0,yes
+8508016080,335 W CENTRAL AVE,Residential,Single,1510,1,2003,326014,301390,2,Monrovia Station,A,1694,55,80,2.5,0.0,yes
+8508016081,333 W CENTRAL AVE,Residential,Single,2090,1,2003,412511,272105,2,Monrovia Station,A,1733,55,80,2.5,0.0,yes
+8508016082,331 W CENTRAL AVE,Residential,Single,1619,1,2003,345808,272183,2,Monrovia Station,A,1687,55,80,2.5,0.0,yes
+8508016083,325 W CENTRAL AVE,Residential,Single,1513,1,2003,295165,125600,2,Monrovia Station,A,1640,55,80,2.5,0.0,yes
+8508017001,148 CHERRY AVE,Residential,Single,2010,1,2003,190558,295449,2,Monrovia Station,A,1711,55,80,2.5,0.0,yes
+8508017002,1304 S PRIMROSE AVE,Residential,Single,2003,1,2003,430822,154794,2,Monrovia Station,A,1666,55,80,2.5,0.0,yes
+8508017003,1308 S PRIMROSE AVE,Residential,Single,1809,1,2003,305089,134517,2,Monrovia Station,A,1606,55,80,2.5,0.0,yes
+8508017004,1306 S PRIMROSE AVE,Residential,Single,2142,1,2003,516147,247977,2,Monrovia Station,A,1626,55,80,2.5,0.0,yes
+8508017005,1302 S PRIMROSE AVE,Residential,Single,1821,1,2003,477202,214592,2,Monrovia Station,A,1710,55,80,2.5,0.0,yes
+8508018001,1225 S ALTA VISTA AVE   NO A,Residential,Single,1991,1,2004,571497,316409,2,Monrovia Station,A,2323,55,80,2.5,0.0,yes
+8508018002,1225 S ALTA VISTA AVE   B,Residential,Single,1927,1,2004,213282,520200,2,Monrovia Station,A,2349,55,80,2.5,0.0,yes
+8508018003,1225 S ALTA VISTA AVE   C,Residential,Single,1676,1,2004,266319,283830,2,Monrovia Station,A,2399,55,80,2.5,0.0,yes
+8508018004,1223 S ALTA VISTA AVE   B,Residential,Single,2146,1,2004,378539,327824,2,Monrovia Station,A,2426,55,80,2.5,0.0,yes
+8508018005,1223 S ALTA VISTA AVE   C,Residential,Single,1970,1,2004,346062,309776,2,Monrovia Station,A,2453,55,80,2.5,0.0,yes
+8508018006,1225 S ALTA VISTA AVE   D,Residential,Single,1706,1,2004,481000,321500,2,Monrovia Station,A,2421,55,80,2.5,0.0,yes
+8508018008,1223 S ALTA VISTA AVE   D,Residential,Single,2371,1,2004,335841,180329,2,Monrovia Station,A,2511,55,80,2.5,0.0,yes
+8508018010,1221 S ALTA VISTA AVE   D,Residential,Single,1838,1,2004,435485,275250,2,Monrovia Station,A,2511,55,80,2.5,0.0,yes
+8508018011,1221 S ALTA VISTA AVE   C,Residential,Single,2160,1,2004,314009,150720,2,Monrovia Station,A,2481,55,80,2.5,0.0,yes
+8508018012,1221 S ALTA VISTA AVE   B,Residential,Single,1772,1,2004,432105,320183,2,Monrovia Station,A,2456,55,80,2.5,0.0,yes
+8508018013,1221 S ALTA VISTA AVE   A,Residential,Single,1996,1,2004,376464,334540,2,Monrovia Station,A,2412,55,80,2.5,0.0,yes
+8508018014,1223 S ALTA VISTA AVE   A,Residential,Single,1689,1,2004,276486,296235,2,Monrovia Station,A,2378,55,80,2.5,0.0,yes
+8508019001,1201 S MAGNOLIA AVE,Residential,Single,1701,1,2004,448947,289722,2,Monrovia Station,A,2269,55,80,2.5,0.0,yes
+8508019002,1203 S MAGNOLIA AVE,Residential,Single,1496,1,2004,482537,308166,2,Monrovia Station,A,2234,55,80,2.5,0.0,yes
+8508019003,1205 S MAGNOLIA AVE,Residential,Single,1912,1,2004,426529,324160,2,Monrovia Station,A,2200,55,80,2.5,0.0,yes
+8508019004,314 W CYPRESS AVE,Residential,Single,2428,1,2004,522489,342255,2,Monrovia Station,A,2219,55,80,2.5,0.0,yes
+8508019005,312 W CYPRESS AVE,Residential,Single,1428,1,2004,358722,202803,2,Monrovia Station,A,2264,55,80,2.5,0.0,yes
+8508019006,310 W CYPRESS AVE,Residential,Single,1551,1,2004,302099,262693,2,Monrovia Station,A,2302,55,80,2.5,0.0,yes
+8508019007,320 W CYPRESS AVE,Residential,Single,1521,1,2004,440747,284346,2,Monrovia Station,A,2323,55,80,2.5,0.0,yes
+8508019008,322 W CYPRESS AVE,Residential,Single,1428,1,2004,630624,300265,2,Monrovia Station,A,2290,55,80,2.5,0.0,yes
+8508019009,324 W CYPRESS AVE,Residential,Single,2446,1,2004,394985,315986,2,Monrovia Station,A,2248,55,80,2.5,0.0,yes
+8508019011,332 W CYPRESS AVE,Residential,Single,1591,1,2004,429087,284346,2,Monrovia Station,A,2331,55,80,2.5,0.0,yes
+8508019012,330 W CYPRESS AVE,Residential,Single,1798,1,2004,426529,284346,2,Monrovia Station,A,2361,55,80,2.5,0.0,yes
+8508020010,1122 S MAGNOLIA AVE,Residential,Single,2532,1,2011,345848,243415,2,Monrovia Station,A,2510,55,80,2.5,0.0,yes
+8508020013,243 W CYPRESS AVE,Residential,Single,2701,1,2011,473516,254512,2,Monrovia Station,A,2486,55,80,2.5,0.0,yes
+8508020014,241 W CYPRESS AVE,Residential,Single,1777,1,2011,333029,256224,2,Monrovia Station,A,2418,55,80,2.5,0.0,yes
+8508020015,239 W CYPRESS AVE,Residential,Single,2025,1,2011,446205,334654,2,Monrovia Station,A,2369,55,80,2.5,0.0,yes
+8508020018,1128 S MAGNOLIA AVE,Residential,Single,2472,1,2011,472636,250069,2,Monrovia Station,A,2438,55,80,2.5,0.0,yes
+8508020020,247 W CYPRESS AVE,Residential,Single,2260,1,2011,483462,264710,2,Monrovia Station,A,2497,55,80,2.5,0.0,yes
+8508020021,245 W CYPRESS AVE,Residential,Single,2033,1,2011,243543,338096,2,Monrovia Station,A,2428,55,80,2.5,0.0,yes
+8508021002,1355 S MAGNOLIA AVE,Residential,Single,2141,1,2015,226035,468253,2,Monrovia Station,A,1603,55,80,2.5,0.0,yes
+8508021003,1357 S MAGNOLIA AVE,Residential,Single,2114,1,2015,518268,229124,2,Monrovia Station,A,1623,55,80,2.5,0.0,yes
+8508021004,1359 S MAGNOLIA AVE,Residential,Single,2156,1,2015,430703,293653,2,Monrovia Station,A,1646,55,80,2.5,0.0,yes
+8508021005,1361 S MAGNOLIA AVE,Residential,Single,2137,1,2015,435050,331688,2,Monrovia Station,A,1670,55,80,2.5,0.0,yes
+8508021006,1363 S MAGNOLIA AVE,Residential,Single,2156,1,2015,432755,291600,2,Monrovia Station,A,1695,55,80,2.5,0.0,yes
+8508021007,1365 S MAGNOLIA AVE,Residential,Single,2714,1,2015,453886,294618,2,Monrovia Station,A,1720,55,80,2.5,0.0,yes
+8508021008,1345 S MAGNOLIA AVE,Residential,Single,1936,1,2015,543359,289789,2,Monrovia Station,A,1667,55,80,2.5,0.0,yes
+8508021009,1347 S MAGNOLIA AVE,Residential,Single,1916,1,2015,367671,377088,2,Monrovia Station,A,1693,55,80,2.5,0.0,yes
+8508021010,1349 S MAGNOLIA AVE,Residential,Single,1878,1,2015,331223,408507,2,Monrovia Station,A,1714,55,80,2.5,0.0,yes
+8508021011,1351 S MAGNOLIA AVE,Residential,Single,1685,1,2015,418988,353664,2,Monrovia Station,A,1738,55,80,2.5,0.0,yes
+8508021012,1335 S MAGNOLIA AVE,Residential,Single,1944,1,2015,627918,405801,2,Monrovia Station,A,1710,55,80,2.5,0.0,yes
+8508021013,1337 S MAGNOLIA AVE,Residential,Single,1888,1,2015,424905,322269,2,Monrovia Station,A,1729,55,80,2.5,0.0,yes
+8508021014,1339 S MAGNOLIA AVE,Residential,Single,1916,1,2015,231225,463061,2,Monrovia Station,A,1749,55,80,2.5,0.0,yes
+8508021015,1341 S MAGNOLIA AVE,Residential,Single,1656,1,2015,420438,322148,2,Monrovia Station,A,1773,55,80,2.5,0.0,yes
+8508021016,1353 S MAGNOLIA AVE,Residential,Single,2478,1,2015,440965,253322,2,Monrovia Station,A,1794,55,80,2.5,0.0,yes
+8508021017,1343 S MAGNOLIA AVE,Residential,Single,2379,1,2015,438429,310073,2,Monrovia Station,A,1831,55,80,2.5,0.0,yes
+8508021018,1333 S MAGNOLIA AVE,Residential,Single,2399,1,2015,439637,324443,2,Monrovia Station,A,1869,55,80,2.5,0.0,yes
+8508021019,1331 S MAGNOLIA AVE,Residential,Single,2379,1,2015,438429,310073,2,Monrovia Station,A,1905,55,80,2.5,0.0,yes
+8508021021,1325 S MAGNOLIA AVE,Residential,Single,2576,1,2015,445674,302950,2,Monrovia Station,A,1832,55,80,2.5,0.0,yes
+8508021022,1327 S MAGNOLIA AVE,Residential,Single,1921,1,2015,429975,306573,2,Monrovia Station,A,1857,55,80,2.5,0.0,yes
+8509036005,530 W DUARTE RD   A,Residential,Single,1590,1,2002,171205,295449,2,Monrovia Station,A,2432,55,80,2.5,0.0,yes
+8509036006,530 W DUARTE RD   B,Residential,Single,1659,1,2002,341111,253894,2,Monrovia Station,A,2440,55,80,2.5,0.0,yes
+8509036013,528 W DUARTE RD   B,Residential,Single,1645,1,2002,470642,0,2,Monrovia Station,A,2377,55,80,2.5,0.0,yes
+8509036014,528 W DUARTE RD   A,Residential,Single,1586,1,2002,370441,255224,2,Monrovia Station,A,2370,55,80,2.5,0.0,yes
+8515015032,,Residential,Single,1500,0,,1300,0,2,Monrovia Station,A,2112,55,80,2.5,0.0,yes
+8515015065,,Residential,Single,1500,0,,18745,0,2,Monrovia Station,A,2016,55,80,2.5,0.0,yes
+8513012805,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,2650,0,,0,0,2,Monrovia Station,A,2414,55,80,2.5,0.0,yes
+8513013086,401 MONROVISTA AVE   F,Residential,Single,1636,1,2008,176541,233423,2,Monrovia Station,A,2376,55,80,2.5,0.0,yes
+8513013087,401 MONROVISTA AVE   E,Residential,Single,1618,1,2008,185375,346529,2,Monrovia Station,A,2382,55,80,2.5,0.0,yes
+8513013088,401 MONROVISTA AVE   D,Residential,Single,1721,1,2008,354323,283992,2,Monrovia Station,A,2390,55,80,2.5,0.0,yes
+8513013092,413 MONROVISTA AVE   A,Residential,Single,1454,1,2008,396672,170749,2,Monrovia Station,A,2445,55,80,2.5,0.0,yes
+8513013093,413 MONROVISTA AVE   B,Residential,Single,1673,1,2008,187086,346138,2,Monrovia Station,A,2483,55,80,2.5,0.0,yes
+8513013094,409 MONROVISTA AVE   C,Residential,Single,1261,1,2008,282223,422778,2,Monrovia Station,A,2453,55,80,2.5,0.0,yes
+8513013095,409 MONROVISTA AVE   D,Residential,Single,1582,1,2008,257439,110327,2,Monrovia Station,A,2495,55,80,2.5,0.0,yes
+8513013096,409 MONROVISTA AVE   A,Residential,Single,1261,1,2008,257439,110327,2,Monrovia Station,A,2461,55,80,2.5,0.0,yes
+8513013097,409 MONROVISTA AVE   B,Residential,Single,1581,1,2008,257745,110456,2,Monrovia Station,A,2498,55,80,2.5,0.0,yes

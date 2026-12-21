@@ -1,0 +1,1062 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8314001006,333 N COLLEGE WAY,Institutional,"Colleges, Universities (Private)",3924573,79,1908,5058904,103829289,2,Claremont,A to Claremont,435,65,100,3.0,9009.6,no (public or institutional use)
+8313007065,517 WATSON DRIVE,Commercial,Office Buildings,517466,0,1981,2882128,5095465,2,Claremont,A to Claremont,1783,55,80,2.5,950.4,yes
+8308014012,345 E 6TH ST,Institutional,"Colleges, Universities (Private)",452194,226,1929,675209,36588530,2,Claremont,A to Claremont,2477,55,80,2.5,830.5,no (public or institutional use)
+8314018904,,Government,Government Parcel,338331,0,,0,0,2,Claremont,A to Claremont,544,65,100,3.0,776.7,no (public or institutional use)
+8313006012,630 W BONITA AVE,Residential,Five or more apartments,337289,119,1961,1962506,3734845,2,Claremont,A to Claremont,2428,55,80,2.5,619.4,yes
+8315022900,,Government,Government Parcel,334933,0,,0,0,2,Claremont,A to Claremont,1971,55,80,2.5,615.1,no (public or institutional use)
+8314017900,,Government,Government Parcel,266917,0,,0,0,2,Claremont,A to Claremont,318,65,100,3.0,612.8,no (public or institutional use)
+8313026900,,Government,Government Parcel,255820,0,,0,0,2,Claremont,A to Claremont,685,65,100,3.0,587.3,no (public or institutional use)
+8313007062,555 WATSON DRIVE,Commercial,Office Buildings,317386,0,1988,1881270,9014117,2,Claremont,A to Claremont,1904,55,80,2.5,582.9,yes
+8313022026,111 S COLLEGE AVE,Residential,Five or more apartments,132529,76,2011,4443121,6213710,2,Claremont,A to Claremont,81,85,140,4.0,425.9,yes
+8310021026,435 BERKELEY AVE,Institutional,Churches,228448,5,1949,503761,3075447,2,Claremont,A to Claremont,2460,55,80,2.5,419.6,no (public or institutional use)
+8308008010,750 N COLLEGE AVE,Institutional,"Colleges, Universities (Private)",224355,703,1930,417614,2395842,2,Claremont,A to Claremont,2243,55,80,2.5,412.0,no (public or institutional use)
+8314018031,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,168752,0,,14071,125188,2,Claremont,A to Claremont,322,65,100,3.0,387.4,yes
+8313008028,121 S INDIAN HILL BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,159735,0,1928,3799915,1150717,2,Claremont,A to Claremont,1098,65,100,3.0,366.7,yes
+8313007029,651 WHARTON DR   BLDG 1,Industrial,"Warehousing, Distribution, Storage",195610,0,1981,2562352,4356000,2,Claremont,A to Claremont,2587,55,80,2.5,359.2,yes
+8315001009,410 S INDIAN HILL BLVD,Residential,Five or more apartments,190176,64,1973,8232847,5880604,2,Claremont,A to Claremont,1379,55,80,2.5,349.3,yes
+8315008038,510 S INDIAN HILL BLVD,Residential,Five or more apartments,189159,75,1971,15600000,10400000,2,Claremont,A to Claremont,2630,55,80,2.5,347.4,yes
+8315001014,390 W ARROW HIGHWAY,Commercial,"Shopping Centers (Neighborhood, community)",187726,21,1960,4687810,4732320,2,Claremont,A to Claremont,1436,55,80,2.5,344.8,yes
+8314016011,101 S MILLS AVE,Institutional,"Colleges, Universities (Private)",166025,0,2000,1459458,4134092,2,Claremont,A to Claremont,1867,55,80,2.5,304.9,no (public or institutional use)
+8314017901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,127729,0,,0,0,2,Claremont,A to Claremont,316,65,100,3.0,293.2,yes
+8313024022,100 S INDIAN HILL BLVD,Residential,Five or more apartments,126800,154,1993,6399608,14972670,2,Claremont,A to Claremont,694,65,100,3.0,291.1,yes
+8313021007,250 W 1ST ST,Commercial,Office Buildings,122229,0,1981,3190198,448874,2,Claremont,A to Claremont,329,65,100,3.0,280.6,yes
+8313021905,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,82857,0,,0,0,2,Claremont,A to Claremont,0,85,140,4.0,266.3,yes
+8313009902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,107325,0,,0,0,2,Claremont,A to Claremont,1093,65,100,3.0,246.4,yes
+8313008004,191 S INDIAN HILL BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",106857,0,1959,11149050,108242,2,Claremont,A to Claremont,1194,65,100,3.0,245.3,yes
+8308007029,610 N COLLEGE AVE,Institutional,"Colleges, Universities (Private)",133533,0,2000,407307,33125600,2,Claremont,A to Claremont,2116,55,80,2.5,245.2,no (public or institutional use)
+8309031001,551 N COLLEGE AVE,Institutional,"Colleges, Universities (Private)",132610,0,1922,437622,4380750,2,Claremont,A to Claremont,1731,55,80,2.5,243.5,no (public or institutional use)
+8309024020,175 W 6TH ST,Institutional,"Colleges, Universities (Private)",123999,0,1958,365094,35582690,2,Claremont,A to Claremont,2090,55,80,2.5,227.7,no (public or institutional use)
+8315008051,509 S COLLEGE AVE,Institutional,Churches,116230,0,1959,63686,551818,2,Claremont,A to Claremont,2608,55,80,2.5,213.5,no (public or institutional use)
+8313007066,101 BUCKNELL AVE,Commercial,Store Combination,113853,292,2019,678883,70554347,2,Claremont,A to Claremont,1716,55,80,2.5,209.1,yes
+8313017006,325 N COLLEGE AVE,Institutional,"Colleges, Universities (Private)",111123,0,1908,284896,7241466,2,Claremont,A to Claremont,1352,55,80,2.5,204.1,no (public or institutional use)
+8313023025,109 SPRING ST,Commercial,Office Buildings,84070,0,1906,3898440,1521840,2,Claremont,A to Claremont,215,65,100,3.0,193.0,yes
+8314016903,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,101472,0,,0,0,2,Claremont,A to Claremont,1645,55,80,2.5,186.4,yes
+8308009011,757 N COLLEGE WAY,Institutional,"Colleges, Universities (Private)",99884,0,2005,405135,5725977,2,Claremont,A to Claremont,2514,55,80,2.5,183.4,no (public or institutional use)
+8309030013,261 HARRISON AVE,Institutional,Churches,99215,4,1906,468161,2174942,2,Claremont,A to Claremont,1754,55,80,2.5,182.2,no (public or institutional use)
+8313007009,525 W ARROW HWY   BLDG 1,Industrial,"Warehousing, Distribution, Storage",96821,0,1978,2113938,1409289,2,Claremont,A to Claremont,1918,55,80,2.5,177.8,yes
+8313009920,470 W 001 ST,Government,Government Parcel,58452,0,2006,0,0,2,Claremont,A to Claremont,1172,65,100,3.0,134.2,no (public or institutional use)
+8313011016,127 OBERLIN AVE,Commercial,Commercial,72336,0,,2286895,0,2,Claremont,A to Claremont,1519,55,80,2.5,132.8,yes
+8313018024,120 W BONITA AVE,Institutional,"Colleges, Universities (Private)",54667,0,2019,135660,13204801,2,Claremont,A to Claremont,631,65,100,3.0,125.5,no (public or institutional use)
+8314016901,,Government,Government Parcel,67265,0,,0,0,2,Claremont,A to Claremont,1733,55,80,2.5,123.5,no (public or institutional use)
+8313008032,451 W ARROW HWY,Residential,Single,61535,0,,3634637,0,2,Claremont,A to Claremont,1537,55,80,2.5,113.0,yes
+8313009005,532 W 1ST ST,Commercial,"Shopping Centers (Neighborhood, community)",56712,0,2007,1800932,6705830,2,Claremont,A to Claremont,1520,55,80,2.5,104.2,yes
+8315008040,517 S COLLEGE AVE,Residential,Single,54619,1,1953,918000,72318,2,Claremont,A to Claremont,2622,55,80,2.5,100.3,yes
+8308006027,747 N DARTMOUTH AVE,Institutional,"Colleges, Universities (Private)",52250,0,1959,2367593,11922023,2,Claremont,A to Claremont,2639,55,80,2.5,96.0,no (public or institutional use)
+8313021011,100 W 1ST ST,Commercial,Parking Lots (Commercial Use Properties),29478,0,1981,880228,36167,2,Claremont,A to Claremont,14,85,140,4.0,94.7,yes
+8313008025,205 S INDIAN HILL BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",51099,0,1964,5577772,10824,2,Claremont,A to Claremont,1339,55,80,2.5,93.8,yes
+8315001010,480 S INDIAN HILL BLVD,Institutional,Schools (Private),50697,1,1971,89238,862783,2,Claremont,A to Claremont,2257,55,80,2.5,93.1,no (public or institutional use)
+8313010907,,Unknown,,49817,0,,0,0,2,Claremont,A to Claremont,2044,55,80,2.5,91.5,yes
+8313010016,101 CORNELL AVE,Residential,Single,49352,32,2006,435061,171115,2,Claremont,A to Claremont,1929,55,80,2.5,90.6,yes
+8313021908,,Commercial,Office Buildings,28171,0,,0,0,2,Claremont,A to Claremont,172,85,140,4.0,90.5,yes
+8313021010,150 W 1ST ST,Commercial,Office Buildings,27378,0,1981,4346901,2897932,2,Claremont,A to Claremont,3,85,140,4.0,88.0,yes
+8315008049,110 W OAK PARK DR,Residential,Single,46555,1,1950,2203621,2088315,2,Claremont,A to Claremont,2499,55,80,2.5,85.5,yes
+8313021904,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,36997,0,,0,0,2,Claremont,A to Claremont,205,65,100,3.0,84.9,yes
+8313017003,301 N COLLEGE AVE,Commercial,Commercial,36436,0,,91742,0,2,Claremont,A to Claremont,994,65,100,3.0,83.6,yes
+8313018018,119 N COLLEGE AVE,Residential,Two Units,36421,2,,90998,87826,2,Claremont,A to Claremont,370,65,100,3.0,83.6,yes
+8313006916,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,43572,0,,0,0,2,Claremont,A to Claremont,2405,55,80,2.5,80.0,yes
+8313017005,,Residential,Five or more apartments,34199,6,1905,84001,106748,2,Claremont,A to Claremont,1092,65,100,3.0,78.5,yes
+8313013027,350 BERKELEY AVE,Institutional,Homes For Aged & Others,41630,0,1951,115326,828216,2,Claremont,A to Claremont,2258,55,80,2.5,76.5,no (public or institutional use)
+8309029902,,Government,Government Parcel,41358,0,,0,0,2,Claremont,A to Claremont,2043,55,80,2.5,76.0,no (public or institutional use)
+8314016012,,Government,Government Parcel,37295,0,,206249,0,2,Claremont,A to Claremont,1615,55,80,2.5,68.5,no (public or institutional use)
+8313019906,227 HARVARD AVE,Government,Government Parcel,29580,0,,0,0,2,Claremont,A to Claremont,663,65,100,3.0,67.9,no (public or institutional use)
+8313010053,113 CORNELL AVE,Residential,Single,36472,18,2006,208396,490351,2,Claremont,A to Claremont,1964,55,80,2.5,67.0,yes
+8313008026,204 BUCKNELL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,35705,0,1959,3896754,108242,2,Claremont,A to Claremont,1582,55,80,2.5,65.6,yes
+8313016031,314 YALE AVE,Commercial,"Restaurants, Cocktail Lounges",27527,1,1922,232772,890490,2,Claremont,A to Claremont,1071,65,100,3.0,63.2,yes
+8313026030,250 OLIVE ST,Residential,Five or more apartments,27469,6,1947,1735138,382746,2,Claremont,A to Claremont,1090,65,100,3.0,63.1,yes
+8313023021,150 OLIVE ST,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",25810,0,1967,332240,515836,2,Claremont,A to Claremont,501,65,100,3.0,59.3,yes
+8313027093,741 W 1ST ST,Residential,Single,32010,14,2004,511819,297880,2,Claremont,A to Claremont,2640,55,80,2.5,58.8,yes
+8313008023,180 BUCKNELL AVE,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31783,0,1956,1183795,848778,2,Claremont,A to Claremont,1386,55,80,2.5,58.4,yes
+8313012029,101 N INDIAN HILL BLVD,Commercial,"Shopping Centers (Neighborhood, community)",25413,0,2007,967371,6137577,2,Claremont,A to Claremont,1129,65,100,3.0,58.3,yes
+8313018900,208 HARVARD AVE,Government,Government Parcel,25362,0,,0,0,2,Claremont,A to Claremont,627,65,100,3.0,58.2,no (public or institutional use)
+8309022019,709 HARVARD AVE,Residential,Single,30000,1,1929,77493,167994,2,Claremont,A to Claremont,2467,55,80,2.5,55.1,yes
+8313008003,177 S INDIAN HILL BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,24005,0,1956,610836,355136,2,Claremont,A to Claremont,1157,65,100,3.0,55.1,yes
+8313020026,116 N INDIAN HILL BLVD,Commercial,Store Combination,22114,0,1962,1557263,1281172,2,Claremont,A to Claremont,917,65,100,3.0,50.8,yes
+8309026041,,Residential,Single,27464,0,,9,0,2,Claremont,A to Claremont,2385,55,80,2.5,50.4,yes
+8313027061,676 W 1ST ST,Residential,Single,27054,14,2004,501981,278876,2,Claremont,A to Claremont,2192,55,80,2.5,49.7,yes
+8313019033,102 YALE AVE,Commercial,Banks Savings & Loan,21600,0,1971,1432630,928557,2,Claremont,A to Claremont,492,65,100,3.0,49.6,yes
+8313027047,630 W 1ST ST,Residential,Single,26787,14,2004,540591,255314,2,Claremont,A to Claremont,2044,55,80,2.5,49.2,yes
+8313015009,400 N INDIAN HILL BLVD,Commercial,Parking Lots (Commercial Use Properties),26718,0,1963,727574,31966,2,Claremont,A to Claremont,1591,55,80,2.5,49.1,yes
+8313027031,3 CORNELL AVE,Residential,Single,26089,14,2004,386427,372073,2,Claremont,A to Claremont,1907,55,80,2.5,47.9,yes
+8313018902,208 HARVARD AVE,Government,Government Parcel,20221,0,,0,0,2,Claremont,A to Claremont,777,65,100,3.0,46.4,no (public or institutional use)
+8313008024,203 S INDIAN HILL BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",19971,0,1971,1623648,10824,2,Claremont,A to Claremont,1285,65,100,3.0,45.8,yes
+8314021013,211 E ARROW HWY,Residential,Single,24836,1,1949,978307,248759,2,Claremont,A to Claremont,1490,55,80,2.5,45.6,yes
+8314023006,250 E ARROW HWY,Residential,Single,24721,1,1928,110994,166508,2,Claremont,A to Claremont,1884,55,80,2.5,45.4,yes
+8316001010,395 S INDIAN HILL BLVD,Commercial,Office Buildings,24665,1,1990,1055080,879233,2,Claremont,A to Claremont,2077,55,80,2.5,45.3,yes
+8313014044,428 HARRISON AVE,Commercial,Office Buildings,24070,0,1891,391760,212661,2,Claremont,A to Claremont,1848,55,80,2.5,44.2,yes
+8313015032,339 YALE AVE,Commercial,Banks Savings & Loan,23293,0,1974,1220880,2713076,2,Claremont,A to Claremont,1322,55,80,2.5,42.8,yes
+8313007060,,Industrial,Industrial,22871,0,,256230,0,2,Claremont,A to Claremont,2086,55,80,2.5,42.0,yes
+8313027075,724 W 1ST ST,Residential,Single,22695,12,2004,382635,409966,2,Claremont,A to Claremont,2343,55,80,2.5,41.7,yes
+8313012932,,Government,Government Parcel,17916,0,,0,0,2,Claremont,A to Claremont,1192,65,100,3.0,41.1,no (public or institutional use)
+8313017004,345 N COLLEGE AVE,Residential,Single,17887,1,1902,50388,70824,2,Claremont,A to Claremont,1195,65,100,3.0,41.1,yes
+8313015039,300 N INDIAN HILL BLVD,Commercial,Stores,17852,5,1997,3754834,2177803,2,Claremont,A to Claremont,1299,65,100,3.0,41.0,yes
+8313016900,,Commercial,Parking Lots (Commercial Use Properties),17879,0,,0,0,2,Claremont,A to Claremont,1214,65,100,3.0,41.0,yes
+8313020031,140 N INDIAN HILL BLVD,Commercial,Stores,17339,0,,459376,344524,2,Claremont,A to Claremont,962,65,100,3.0,39.8,yes
+8313023019,108 OLIVE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,17286,0,1960,1103000,447000,2,Claremont,A to Claremont,465,65,100,3.0,39.7,yes
+8315021037,414 CONVERSE AVE,Residential,Single,21397,1,1907,41413,196811,2,Claremont,A to Claremont,2401,55,80,2.5,39.3,yes
+8313017900,,Government,Government Parcel,17135,0,,0,0,2,Claremont,A to Claremont,992,65,100,3.0,39.3,no (public or institutional use)
+8313019001,241 HARVARD AVE,Commercial,Stores,17111,2,1940,1385202,1528952,2,Claremont,A to Claremont,856,65,100,3.0,39.3,yes
+8313020007,214 N INDIAN HILL BLVD,Commercial,Parking Lots (Commercial Use Properties),16948,0,,279828,7981,2,Claremont,A to Claremont,1050,65,100,3.0,38.9,yes
+8313006908,606 W BONITA AVE,Government,Government Parcel,20429,0,,0,0,2,Claremont,A to Claremont,2384,55,80,2.5,37.5,no (public or institutional use)
+8314023008,328 OAKDALE DR,Residential,Single,20413,1,1948,159294,218117,2,Claremont,A to Claremont,1983,55,80,2.5,37.5,yes
+8314015014,401 ELDER DR,Residential,Single,20327,1,1948,239846,60746,2,Claremont,A to Claremont,1753,55,80,2.5,37.3,yes
+8315022007,115 E OAK PARK DR,Residential,Single,20207,1,1951,319850,162734,2,Claremont,A to Claremont,2475,55,80,2.5,37.1,yes
+8313010065,614 ASBURY DR,Residential,Single,20194,12,2007,109868,145793,2,Claremont,A to Claremont,2202,55,80,2.5,37.1,yes
+8313020038,232 N INDIAN HILL BLVD,Commercial,Stores,16171,0,1920,373759,283376,2,Claremont,A to Claremont,1146,65,100,3.0,37.1,yes
+8313025023,220 S INDIAN HILL BLVD,Commercial,Office Buildings,16070,0,1979,467030,212446,2,Claremont,A to Claremont,1166,65,100,3.0,36.9,yes
+8313015038,301 YALE AVE,Commercial,Stores,15888,2,1995,2900347,2035821,2,Claremont,A to Claremont,1193,65,100,3.0,36.5,yes
+8313018901,,Government,Government Parcel,15778,0,,0,0,2,Claremont,A to Claremont,475,65,100,3.0,36.2,no (public or institutional use)
+8313027010,760 W 1ST ST,Residential,Single,19700,10,2004,142165,472065,2,Claremont,A to Claremont,2559,55,80,2.5,36.2,yes
+8313020032,233 YALE AVE,Commercial,Store Combination,15687,0,1938,160767,712938,2,Claremont,A to Claremont,1063,65,100,3.0,36.0,yes
+8313014043,325 N INDIAN HILL BLVD,Institutional,"Cemeteries, Mausoleums, Mortuaries",19458,1,1954,1500000,735000,2,Claremont,A to Claremont,1556,55,80,2.5,35.7,no (public or institutional use)
+8313013800,,Government,Government Parcel,19369,0,,0,0,2,Claremont,A to Claremont,1627,55,80,2.5,35.6,no (public or institutional use)
+8313014024,320 STANFORD DR,Residential,Five or more apartments,19359,11,1956,1082432,2164864,2,Claremont,A to Claremont,1774,55,80,2.5,35.6,yes
+8314021014,205 E ARROW HWY,Residential,Single,19325,1,1948,12722,42224,2,Claremont,A to Claremont,1480,55,80,2.5,35.5,yes
+8313012023,440 W BONITA AVE,Residential,Five or more apartments,19014,8,1924,40049,47979,2,Claremont,A to Claremont,1447,55,80,2.5,34.9,yes
+8313018017,105 N COLLEGE AVE,Residential,Single,15161,1,1887,39225,110678,2,Claremont,A to Claremont,289,65,100,3.0,34.8,yes
+8313016030,410 YALE AVE,Commercial,Office Buildings,18800,0,1962,138263,376344,2,Claremont,A to Claremont,1447,55,80,2.5,34.5,yes
+8313022004,145 S COLLEGE AVE,Residential,Four Units (Any Combination),14714,4,1947,93414,272170,2,Claremont,A to Claremont,331,65,100,3.0,33.8,yes
+8313008011,469 W ARROW HWY,Commercial,Commercial,18272,0,,32722,0,2,Claremont,A to Claremont,1800,55,80,2.5,33.6,yes
+8313012033,450 W 2ND ST,Recreational,Theaters,18068,0,2007,2700000,1300000,2,Claremont,A to Claremont,1346,55,80,2.5,33.2,no (public or institutional use)
+8313022015,151 W GREEN ST,Residential,Four Units (Any Combination),14309,4,1962,591897,828655,2,Claremont,A to Claremont,433,65,100,3.0,32.8,yes
+8314021015,250 E GREEN ST,Residential,Single,17717,2,1951,294663,64051,2,Claremont,A to Claremont,1332,55,80,2.5,32.5,yes
+8313011025,149 1/2 OBERLIN AVE,Residential,Five or more apartments,17347,8,1992,982548,2367593,2,Claremont,A to Claremont,1580,55,80,2.5,31.9,yes
+8313010071,126 HOPE ST,Residential,Single,17149,8,2007,318841,375109,2,Claremont,A to Claremont,2367,55,80,2.5,31.5,yes
+8314022025,333 E ARROW HWY,Commercial,Supermarkets,17022,0,1949,406245,480111,2,Claremont,A to Claremont,1880,55,80,2.5,31.3,yes
+8315001015,380 W ARROW HWY,Commercial,Stores,16799,0,2016,440496,1590355,2,Claremont,A to Claremont,1528,55,80,2.5,30.9,yes
+8313014042,333 N INDIAN HILL BLVD,Commercial,Office Buildings,16800,0,2004,2016295,1167328,2,Claremont,A to Claremont,1648,55,80,2.5,30.9,yes
+8313012028,175 N INDIAN HILL BLVD,Commercial,Store Combination,13161,0,2007,501799,3711392,2,Claremont,A to Claremont,1200,65,100,3.0,30.2,yes
+8313025012,258 S INDIAN HILL BLVD,Residential,Single,16072,0,,256198,0,2,Claremont,A to Claremont,1388,55,80,2.5,29.5,yes
+8314021016,256 E GREEN ST,Residential,Single,16064,1,1950,384347,64051,2,Claremont,A to Claremont,1394,55,80,2.5,29.5,yes
+8313019901,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,12821,0,,0,0,2,Claremont,A to Claremont,746,65,100,3.0,29.4,yes
+8313014001,432 HARRISON AVE,Institutional,Churches,15821,1,1957,42474,169670,2,Claremont,A to Claremont,1980,55,80,2.5,29.1,no (public or institutional use)
+8315025032,316 S VILLANOVA DR,Residential,Single,15720,1,1908,256230,128110,2,Claremont,A to Claremont,1712,55,80,2.5,28.9,yes
+8314015013,405 ELDER DR,Residential,Single,15617,1,1948,583664,169793,2,Claremont,A to Claremont,1811,55,80,2.5,28.7,yes
+8313015034,400 N INDIAN HILL BLVD,Commercial,Banks Savings & Loan,15579,0,1963,439733,1055379,2,Claremont,A to Claremont,1512,55,80,2.5,28.6,yes
+8313022023,175 W GREEN ST,Residential,Single,12436,1,1928,16600,5459,2,Claremont,A to Claremont,454,65,100,3.0,28.5,yes
+8313016029,319 HARVARD AVE,Commercial,Office Buildings,12271,0,1970,74235,186025,2,Claremont,A to Claremont,1077,65,100,3.0,28.2,yes
+8309030002,252 W 6TH ST,Residential,Five or more apartments,15000,9,,748630,603733,2,Claremont,A to Claremont,1958,55,80,2.5,27.5,yes
+8313014800,,Industrial,Industrial,14947,0,,0,0,2,Claremont,A to Claremont,1482,55,80,2.5,27.5,yes
+8313012035,425 W 1ST ST,Commercial,Hotel & Motels,14924,0,2007,519921,4783051,2,Claremont,A to Claremont,1343,55,80,2.5,27.4,yes
+8313022902,,Residential,Single,8524,0,,0,0,2,Claremont,A to Claremont,62,85,140,4.0,27.4,yes
+8313009006,1 N INDIAN HILL BLVD,Commercial,Store Combination,11911,0,2007,448833,5591621,2,Claremont,A to Claremont,1101,65,100,3.0,27.3,yes
+8313027107,126 PRINCIPIA CT,Residential,Single,14801,8,2004,649458,221897,2,Claremont,A to Claremont,2495,55,80,2.5,27.2,yes
+8309023022,137 W 7TH ST,Residential,Single,14700,1,1901,825168,1019026,2,Claremont,A to Claremont,2451,55,80,2.5,27.0,yes
+8313010921,,Residential,Single,14721,0,,0,0,2,Claremont,A to Claremont,2017,55,80,2.5,27.0,yes
+8313014041,405 GRINNELL DR,Residential,Five or more apartments,14566,7,1953,591897,1183795,2,Claremont,A to Claremont,1701,55,80,2.5,26.8,yes
+8314015015,451 ELDER DR,Residential,Single,14556,1,1947,239577,159141,2,Claremont,A to Claremont,2588,55,80,2.5,26.7,yes
+8314021017,264 E GREEN ST,Residential,Single,14524,1,1949,13967,79764,2,Claremont,A to Claremont,1456,55,80,2.5,26.7,yes
+8313008020,267 S INDIAN HILL BLVD,Commercial,Service Stations,14410,0,1974,768625,517319,2,Claremont,A to Claremont,1560,55,80,2.5,26.5,yes
+8313027045,,Residential,Single,14071,0,,9,0,2,Claremont,A to Claremont,2361,55,80,2.5,25.8,yes
+8315003010,236 CREIGHTON CIR,Residential,Single,14020,1,1952,109205,156013,2,Claremont,A to Claremont,2217,55,80,2.5,25.7,yes
+8315021008,431 CEDAR CREST AVE,Residential,Single,13975,1,1957,12969,56979,2,Claremont,A to Claremont,2164,55,80,2.5,25.7,yes
+8316001027,418 VIRGINIA RD,Residential,Single,13881,1,1959,555507,405809,2,Claremont,A to Claremont,2269,55,80,2.5,25.5,yes
+8313026007,241 SPRING ST,Residential,Single,11114,1,1904,499043,268290,2,Claremont,A to Claremont,982,65,100,3.0,25.5,yes
+8313026008,249 SPRING ST,Residential,Three Units (Any Combination),11089,3,1964,14721,171251,2,Claremont,A to Claremont,1044,65,100,3.0,25.5,yes
+8316001007,339 S INDIAN HILL BLVD,Residential,Two Units,13751,2,1939,873936,312120,2,Claremont,A to Claremont,1900,55,80,2.5,25.3,yes
+8313011026,214 CORNELL AVE,Residential,Three Units (Any Combination),13771,3,1930,609651,236756,2,Claremont,A to Claremont,1795,55,80,2.5,25.3,yes
+8313012004,219 N INDIAN HILL BLVD,Commercial,Office Buildings,10849,0,1966,44727,146342,2,Claremont,A to Claremont,1306,65,100,3.0,24.9,yes
+8313014032,405 N INDIAN HILL BLVD,Commercial,Office Buildings,13553,0,1910,295449,568748,2,Claremont,A to Claremont,1728,55,80,2.5,24.9,yes
+8309023006,709 N COLLEGE AVE,Residential,Five or more apartments,13500,5,1912,429564,628023,2,Claremont,A to Claremont,2453,55,80,2.5,24.8,yes
+8309025020,,Residential,Single,13500,0,,46474,0,2,Claremont,A to Claremont,2148,55,80,2.5,24.8,yes
+8309029017,507 YALE AVE,Residential,Single,13500,1,1904,539339,242563,2,Claremont,A to Claremont,1913,55,80,2.5,24.8,yes
+8313016001,441 HARVARD AVE,Residential,Single,13408,1,1905,739581,113781,2,Claremont,A to Claremont,1589,55,80,2.5,24.6,yes
+8313020021,105 YALE AVE,Commercial,Stores,10724,0,1939,109313,128745,2,Claremont,A to Claremont,721,65,100,3.0,24.6,yes
+8314021002,236 S DARTMOUTH AVE,Residential,Single,13388,1,1956,18955,123175,2,Claremont,A to Claremont,1393,55,80,2.5,24.6,yes
+8313011024,205 OBERLIN AVE,Residential,Five or more apartments,13346,7,1964,1207469,513171,2,Claremont,A to Claremont,1637,55,80,2.5,24.5,yes
+8313022007,173 S COLLEGE AVE,Residential,Three Units (Any Combination),10603,3,1947,18223,40977,2,Claremont,A to Claremont,551,65,100,3.0,24.3,yes
+8313012037,201 N INDIAN HILL BLVD,Commercial,"Shopping Centers (Neighborhood, community)",10527,0,2007,541314,2688972,2,Claremont,A to Claremont,1262,65,100,3.0,24.2,yes
+8313022011,145 W GREEN ST,Residential,Single,10405,1,1946,35775,77372,2,Claremont,A to Claremont,425,65,100,3.0,23.9,yes
+8314021018,276 E GREEN ST,Residential,Single,12993,1,1951,13967,51443,2,Claremont,A to Claremont,1520,55,80,2.5,23.9,yes
+8313016027,201 W 4TH ST,Commercial,Office Buildings,12947,0,1966,173252,577588,2,Claremont,A to Claremont,1368,55,80,2.5,23.8,yes
+8313022009,131 W GREEN ST,Residential,Single,10346,1,1946,422611,84518,2,Claremont,A to Claremont,422,65,100,3.0,23.8,yes
+8313022010,137 W GREEN ST,Residential,Four Units (Any Combination),10381,4,1948,14963,50979,2,Claremont,A to Claremont,422,65,100,3.0,23.8,yes
+8313016003,425 HARVARD AVE,Residential,Single,12927,1,1900,62982,36977,2,Claremont,A to Claremont,1491,55,80,2.5,23.7,yes
+8313022008,123 W GREEN ST,Residential,Two Units,10306,2,1957,535905,131289,2,Claremont,A to Claremont,426,65,100,3.0,23.7,yes
+8315025036,226 CUCAMONGA AVE,Residential,Single,12743,1,1951,14914,64986,2,Claremont,A to Claremont,1690,55,80,2.5,23.4,yes
+8315026018,326 CUCAMONGA AVE,Residential,Single,12741,1,1908,482986,156968,2,Claremont,A to Claremont,2173,55,80,2.5,23.4,yes
+8309022008,269 W 7TH ST,Residential,Two Units,12750,2,1928,710616,591631,2,Claremont,A to Claremont,2540,55,80,2.5,23.4,yes
+8313024021,307 W GREEN ST,Residential,Single,10205,1,1950,16900,38224,2,Claremont,A to Claremont,847,65,100,3.0,23.4,yes
+8308007027,655 N DARTMOUTH AVE,Institutional,"Colleges, Universities (Private)",12746,0,,464065,969487,2,Claremont,A to Claremont,2356,55,80,2.5,23.4,no (public or institutional use)
+8314021021,296 E GREEN ST,Residential,Single,12724,2,1950,348173,247415,2,Claremont,A to Claremont,1717,55,80,2.5,23.4,yes
+8313027020,703 W 1ST ST,Residential,Single,12636,5,2004,432972,390756,2,Claremont,A to Claremont,2488,55,80,2.5,23.2,yes
+8313013026,469 GRINNELL DR,Residential,Two Units,12484,2,1960,35168,89618,2,Claremont,A to Claremont,2207,55,80,2.5,22.9,yes
+8316001023,423 TROY CT,Residential,Single,12405,1,1959,739069,188354,2,Claremont,A to Claremont,2331,55,80,2.5,22.8,yes
+8314018021,133 E GREEN ST,Residential,Single,9927,1,1950,368979,237440,2,Claremont,A to Claremont,637,65,100,3.0,22.8,yes
+8315022001,442 S COLLEGE AVE,Residential,Single,12284,1,1959,769896,174267,2,Claremont,A to Claremont,2298,55,80,2.5,22.6,yes
+8316001004,424 W ARROW HWY,Commercial,Store Combination,12234,3,1941,779479,247312,2,Claremont,A to Claremont,1749,55,80,2.5,22.5,yes
+8316001032,434 W ARROW HWY,Residential,Single,12229,1,1931,562086,234388,2,Claremont,A to Claremont,1824,55,80,2.5,22.5,yes
+8309028011,445 HARRISON AVE,Residential,Two Units,12175,2,1955,501799,683011,2,Claremont,A to Claremont,2327,55,80,2.5,22.4,yes
+8315021007,439 CEDAR CREST AVE,Residential,Single,12167,1,1957,75803,116724,2,Claremont,A to Claremont,2164,55,80,2.5,22.3,yes
+8308006014,115 E 7TH ST,Residential,Two Units,12139,2,,853067,299808,2,Claremont,A to Claremont,2482,55,80,2.5,22.3,yes
+8308006013,710 N COLLEGE AVE,Institutional,"Colleges, Universities (Private)",12058,1,1910,696349,1160583,2,Claremont,A to Claremont,2470,55,80,2.5,22.1,no (public or institutional use)
+8309022001,739 HARVARD AVE,Residential,Single,12000,1,1919,32478,374093,2,Claremont,A to Claremont,2616,55,80,2.5,22.0,yes
+8313019013,246 E 2ND ST,Commercial,Store Combination,9602,0,1958,157076,304952,2,Claremont,A to Claremont,514,65,100,3.0,22.0,yes
+8314023009,246 E ARROW HWY,Residential,Single,11965,1,1948,511837,127951,2,Claremont,A to Claremont,1815,55,80,2.5,22.0,yes
+8314020012,105 E ARROW HWY,Residential,Single,9517,1,1956,173170,94124,2,Claremont,A to Claremont,1162,65,100,3.0,21.8,yes
+8316001014,431 FORDHAM PL,Residential,Single,11833,1,1960,122204,168298,2,Claremont,A to Claremont,2138,55,80,2.5,21.7,yes
+8316001016,424 FORDHAM PL,Residential,Single,11626,1,1960,172866,384728,2,Claremont,A to Claremont,2218,55,80,2.5,21.4,yes
+8316001028,396 VIRGINIA RD,Residential,Single,11655,1,1960,639741,192578,2,Claremont,A to Claremont,2202,55,80,2.5,21.4,yes
+8313026031,207 W ARROW HWY,Residential,Single,9278,1,1948,452880,243882,2,Claremont,A to Claremont,1143,65,100,3.0,21.3,yes
+8314020001,201 E ARROW HWY,Residential,Single,11593,1,1956,529678,132412,2,Claremont,A to Claremont,1516,55,80,2.5,21.3,yes
+8314020007,155 E ARROW HWY,Residential,Single,9275,1,1956,382109,95525,2,Claremont,A to Claremont,1288,65,100,3.0,21.3,yes
+8314020009,129 E ARROW HWY,Residential,Single,9264,1,1956,86114,131303,2,Claremont,A to Claremont,1229,65,100,3.0,21.3,yes
+8315025035,304 S VILLANOVA DR,Residential,Single,11600,1,1951,465913,145438,2,Claremont,A to Claremont,1646,55,80,2.5,21.3,yes
+8314021022,265 E ARROW HWY,Residential,Single,11520,1,1949,261354,91468,2,Claremont,A to Claremont,1729,55,80,2.5,21.2,yes
+8313025001,316 W GREEN ST,Residential,Two Units,9196,2,1978,295947,591897,2,Claremont,A to Claremont,970,65,100,3.0,21.1,yes
+8314021001,198 KIRKWOOD AVE,Residential,Single,11507,1,1956,530604,184649,2,Claremont,A to Claremont,1391,55,80,2.5,21.1,yes
+8315030006,365 UTAH CT,Residential,Single,11443,1,1962,447652,111908,2,Claremont,A to Claremont,2435,55,80,2.5,21.0,yes
+8313019026,124 YALE AVE,Commercial,Store Combination,9136,0,1924,1109939,741817,2,Claremont,A to Claremont,581,65,100,3.0,21.0,yes
+8314021019,282 E GREEN ST,Residential,Single,11454,2,1950,763326,191760,2,Claremont,A to Claremont,1583,55,80,2.5,21.0,yes
+8313011007,550 W BONITA AVE,Residential,Two Units,11317,2,1934,198725,171314,2,Claremont,A to Claremont,1916,55,80,2.5,20.8,yes
+8313016012,232 HARRISON AVE,Commercial,Office Buildings,11343,2,1895,519211,676251,2,Claremont,A to Claremont,1568,55,80,2.5,20.8,yes
+8314020010,119 E ARROW HWY,Residential,Single,9062,1,1956,97602,210544,2,Claremont,A to Claremont,1204,65,100,3.0,20.8,yes
+8309021018,329 W 7TH ST,Residential,Single,11250,1,1908,944000,539100,2,Claremont,A to Claremont,2634,55,80,2.5,20.7,yes
+8309023009,157 W 7TH ST,Residential,Single,11250,1,1913,502419,345407,2,Claremont,A to Claremont,2453,55,80,2.5,20.7,yes
+8309025017,219 W 6TH ST,Residential,Single,11250,1,2006,208032,329815,2,Claremont,A to Claremont,2118,55,80,2.5,20.7,yes
+8309025022,231 W 6TH ST,Residential,Single,11250,1,1896,18234,110329,2,Claremont,A to Claremont,2132,55,80,2.5,20.7,yes
+8309026016,345 W 6TH ST,Residential,Single,11252,1,1910,470302,478016,2,Claremont,A to Claremont,2336,55,80,2.5,20.7,yes
+8309026020,625 YALE AVE,Residential,Two Units,11254,2,2005,718080,387600,2,Claremont,A to Claremont,2314,55,80,2.5,20.7,yes
+8309026022,325 W 6TH ST,Residential,Single,11252,1,1908,603157,202817,2,Claremont,A to Claremont,2303,55,80,2.5,20.7,yes
+8309028028,480 W 6TH ST,Residential,Single,11250,1,1939,176734,168886,2,Claremont,A to Claremont,2603,55,80,2.5,20.7,yes
+8313016015,341 HARVARD AVE,Residential,Two Units,9005,2,1928,796478,739586,2,Claremont,A to Claremont,1236,65,100,3.0,20.7,yes
+8308009012,,Institutional,"Colleges, Universities (Private)",11257,0,1955,323018,18749,2,Claremont,A to Claremont,2547,55,80,2.5,20.7,no (public or institutional use)
+8314020008,143 E ARROW HWY,Residential,Single,9034,1,1956,612120,232063,2,Claremont,A to Claremont,1258,65,100,3.0,20.7,yes
+8314020011,111 E ARROW HWY,Residential,Single,8996,1,1956,375109,154218,2,Claremont,A to Claremont,1182,65,100,3.0,20.7,yes
+8313019010,228 W BONITA AVE,Commercial,Store Combination,8981,0,1953,1186464,1174159,2,Claremont,A to Claremont,970,65,100,3.0,20.6,yes
+8308006029,135 E 7TH ST,Residential,Single,11201,1,1918,736900,43100,2,Claremont,A to Claremont,2496,55,80,2.5,20.6,yes
+8314014001,402 ELDER DR,Residential,Single,11201,1,1947,42237,122758,2,Claremont,A to Claremont,1823,55,80,2.5,20.6,yes
+8316022005,362 NOTRE DAME RD,Residential,Single,11183,1,1958,65255,133692,2,Claremont,A to Claremont,2452,55,80,2.5,20.5,yes
+8315021012,442 CEDAR CREST AVE,Residential,Single,11151,1,1957,560294,136647,2,Claremont,A to Claremont,2416,55,80,2.5,20.5,yes
+8314021012,225 E ARROW HWY,Residential,Single,11187,2,1949,816000,319158,2,Claremont,A to Claremont,1562,55,80,2.5,20.5,yes
+8308006026,157 E 7TH ST,Commercial,Commercial,11087,0,,496551,0,2,Claremont,A to Claremont,2528,55,80,2.5,20.4,yes
+8314014025,450 ELDER DR,Residential,Single,11089,1,1947,705599,111114,2,Claremont,A to Claremont,2569,55,80,2.5,20.4,yes
+8313020030,224 N INDIAN HILL BLVD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,8861,1,1947,41975,36685,2,Claremont,A to Claremont,1112,65,100,3.0,20.3,yes
+8313026005,229 SPRING ST,Residential,Single,8861,1,1954,11462,31227,2,Claremont,A to Claremont,887,65,100,3.0,20.3,yes
+8308006031,139 E 7TH ST,Commercial,Office Buildings,11074,2,1940,500316,269589,2,Claremont,A to Claremont,2511,55,80,2.5,20.3,yes
+8313025007,235 OLIVE ST,Residential,Two Units,8783,2,1945,781728,216852,2,Claremont,A to Claremont,1205,65,100,3.0,20.2,yes
+8313008016,233 S INDIAN HILL BLVD,Commercial,"Auto, Recreation EQPT, Construction EQPT, Sales & Service",10948,0,1922,1136553,54121,2,Claremont,A to Claremont,1396,55,80,2.5,20.1,yes
+8313026024,220 OLIVE ST,Residential,Two Units,8753,2,1947,13163,52752,2,Claremont,A to Claremont,955,65,100,3.0,20.1,yes
+8314021006,204 S DARTMOUTH AVE,Residential,Single,8757,1,1956,238372,130780,2,Claremont,A to Claremont,1233,65,100,3.0,20.1,yes
+8314024004,436 OAKDALE DR,Residential,Single,10921,1,1947,12969,139434,2,Claremont,A to Claremont,2637,55,80,2.5,20.1,yes
+8309023020,145 W 7TH ST,Residential,Four Units (Any Combination),10900,4,1939,1138000,612000,2,Claremont,A to Claremont,2451,55,80,2.5,20.0,yes
+8313019027,130 YALE AVE,Commercial,Stores,8705,0,,223091,142536,2,Claremont,A to Claremont,619,65,100,3.0,20.0,yes
+8314019001,192 E GREEN ST,Residential,Single,8727,1,1956,67900,101641,2,Claremont,A to Claremont,1120,65,100,3.0,20.0,yes
+8315002005,469 SAINT AUGUSTINE AVE,Residential,Single,10853,1,1952,622479,177976,2,Claremont,A to Claremont,2257,55,80,2.5,19.9,yes
+8313014011,496 HARRISON AVE,Residential,Single,10854,1,1951,806518,360810,2,Claremont,A to Claremont,2508,55,80,2.5,19.9,yes
+8314019011,105 KIRKWOOD AVE,Residential,Single,8658,1,1956,435347,186778,2,Claremont,A to Claremont,854,65,100,3.0,19.9,yes
+8309022016,255 W 7TH ST,Residential,Single,10800,1,1908,812407,146133,2,Claremont,A to Claremont,2522,55,80,2.5,19.8,yes
+8313025003,215 OLIVE ST,Residential,Two Units,8643,2,1977,124575,237881,2,Claremont,A to Claremont,1047,65,100,3.0,19.8,yes
+8314019010,106 E GREEN ST,Residential,Single,8613,1,1956,544370,243954,2,Claremont,A to Claremont,747,65,100,3.0,19.8,yes
+8313025004,223 OLIVE ST,Residential,Two Units,8569,2,1945,467517,401287,2,Claremont,A to Claremont,1085,65,100,3.0,19.7,yes
+8314019020,193 KIRKWOOD AVE,Residential,Single,8566,1,1956,494288,161434,2,Claremont,A to Claremont,1197,65,100,3.0,19.7,yes
+8314024014,336 OAKDALE DR,Residential,Single,10727,1,1949,225113,137917,2,Claremont,A to Claremont,2088,55,80,2.5,19.7,yes
+8313016028,346 YALE AVE,Commercial,Store Combination,8529,5,1927,1505948,1031852,2,Claremont,A to Claremont,1308,65,100,3.0,19.6,yes
+8313026022,228 OLIVE ST,Residential,Two Units,8523,2,1926,261354,215614,2,Claremont,A to Claremont,1044,65,100,3.0,19.6,yes
+8314020013,106 KIRKWOOD AVE,Residential,Single,8529,1,1956,568149,142028,2,Claremont,A to Claremont,1030,65,100,3.0,19.6,yes
+8314024005,430 OAKDALE DR,Residential,Single,10684,1,1947,41413,134655,2,Claremont,A to Claremont,2583,55,80,2.5,19.6,yes
+8313025002,211 OLIVE ST,Residential,Two Units,8501,2,1978,552040,441631,2,Claremont,A to Claremont,1009,65,100,3.0,19.5,yes
+8313025005,227 OLIVE ST,Residential,Two Units,8484,2,1947,18908,108095,2,Claremont,A to Claremont,1125,65,100,3.0,19.5,yes
+8313025008,243 OLIVE ST,Residential,Two Units,8486,2,1946,602898,200962,2,Claremont,A to Claremont,1248,65,100,3.0,19.5,yes
+8313025021,251 OLIVE ST,Residential,Two Units,8483,2,1933,912638,220731,2,Claremont,A to Claremont,1290,65,100,3.0,19.5,yes
+8313026004,221 SPRING ST,Residential,Single,8482,1,1949,302830,111658,2,Claremont,A to Claremont,840,65,100,3.0,19.5,yes
+8313026025,216 OLIVE ST,Residential,Single,8505,1,1927,520296,240401,2,Claremont,A to Claremont,912,65,100,3.0,19.5,yes
+8316001022,415 TROY CT,Residential,Single,10546,1,1959,10968,54478,2,Claremont,A to Claremont,2238,55,80,2.5,19.4,yes
+8309029018,338 W 6TH ST,Residential,Three Units (Any Combination),10550,3,1906,938467,331223,2,Claremont,A to Claremont,2138,55,80,2.5,19.4,yes
+8309029019,341 HARRISON AVE,Residential,Two Units,10549,2,1913,146231,188888,2,Claremont,A to Claremont,2007,55,80,2.5,19.4,yes
+8313016016,335 HARVARD AVE,Residential,Two Units,8431,2,1922,131341,390315,2,Claremont,A to Claremont,1187,65,100,3.0,19.4,yes
+8313026023,224 OLIVE ST,Residential,Two Units,8451,2,1925,11462,105314,2,Claremont,A to Claremont,1001,65,100,3.0,19.4,yes
+8309025007,256 W 7TH ST,Residential,Single,10500,1,1912,965976,362238,2,Claremont,A to Claremont,2323,55,80,2.5,19.3,yes
+8309025021,248 W 7TH ST,Residential,Single,10500,1,1911,565220,314009,2,Claremont,A to Claremont,2306,55,80,2.5,19.3,yes
+8309027024,619 N INDIAN HILL BLVD,Residential,Single,10500,1,1906,452044,581631,2,Claremont,A to Claremont,2566,55,80,2.5,19.3,yes
+8313025014,250 S INDIAN HILL BLVD,Residential,Two Units,8402,2,1953,326694,130672,2,Claremont,A to Claremont,1310,65,100,3.0,19.3,yes
+8313025006,231 OLIVE ST,Residential,Two Units,8355,2,1948,742845,212241,2,Claremont,A to Claremont,1165,65,100,3.0,19.2,yes
+8316022006,358 NOTRE DAME RD,Residential,Single,10393,1,1958,11216,54973,2,Claremont,A to Claremont,2387,55,80,2.5,19.1,yes
+8313008017,241 S INDIAN HILL BLVD,Residential,Single,10379,1,1949,1190674,54121,2,Claremont,A to Claremont,1436,55,80,2.5,19.1,yes
+8313013005,444 GRINNELL DR,Residential,Four Units (Any Combination),10377,4,1948,101541,239666,2,Claremont,A to Claremont,1913,55,80,2.5,19.1,yes
+8313026006,237 SPRING ST,Residential,Two Units,8321,2,1954,328689,206809,2,Claremont,A to Claremont,936,65,100,3.0,19.1,yes
+8314021004,222 S DARTMOUTH AVE,Residential,Single,8298,1,1956,384347,76864,2,Claremont,A to Claremont,1303,65,100,3.0,19.1,yes
+8314021011,235 E ARROW HWY,Residential,Single,10392,1,1949,444346,111083,2,Claremont,A to Claremont,1601,55,80,2.5,19.1,yes
+8309028009,407 HARRISON AVE,Residential,Single,10358,1,1921,437627,201676,2,Claremont,A to Claremont,2263,55,80,2.5,19.0,yes
+8309028016,487 HARRISON AVE,Residential,Single,10351,1,1927,1388413,260620,2,Claremont,A to Claremont,2522,55,80,2.5,19.0,yes
+8313008018,253 S INDIAN HILL BLVD,Residential,Single,10351,1,1925,415000,220000,2,Claremont,A to Claremont,1477,55,80,2.5,19.0,yes
+8313008019,259 S INDIAN HILL BLVD,Commercial,Store Combination,10329,1,1945,290034,181269,2,Claremont,A to Claremont,1518,55,80,2.5,19.0,yes
+8313012933,,Commercial,Parking Lots (Commercial Use Properties),10369,0,2007,0,0,2,Claremont,A to Claremont,1373,55,80,2.5,19.0,yes
+8313026032,201 W ARROW HWY,Residential,Single,8288,1,1925,534848,133711,2,Claremont,A to Claremont,1168,65,100,3.0,19.0,yes
+8314020002,197 E ARROW HWY,Residential,Single,10368,1,1956,348043,98205,2,Claremont,A to Claremont,1477,55,80,2.5,19.0,yes
+8314021005,210 S DARTMOUTH AVE,Residential,Single,8274,1,1956,415124,188603,2,Claremont,A to Claremont,1265,65,100,3.0,19.0,yes
+8314024006,420 OAKDALE DR,Residential,Single,10338,2,1947,82846,244022,2,Claremont,A to Claremont,2530,55,80,2.5,19.0,yes
+8315021011,407 CEDAR CREST AVE,Residential,Single,10308,1,1957,41413,180626,2,Claremont,A to Claremont,2335,55,80,2.5,18.9,yes
+8314015012,409 ELDER DR,Residential,Single,10286,1,1947,645214,161302,2,Claremont,A to Claremont,1929,55,80,2.5,18.9,yes
+8315002006,457 SAINT AUGUSTINE AVE,Residential,Single,10253,1,1952,92500,158095,2,Claremont,A to Claremont,2190,55,80,2.5,18.8,yes
+8313025020,212 S INDIAN HILL BLVD,Commercial,Office Buildings,8142,0,1975,236134,263765,2,Claremont,A to Claremont,1098,65,100,3.0,18.7,yes
+8314014035,417 E GREEN ST,Residential,Single,10206,1,1947,636724,159181,2,Claremont,A to Claremont,2049,55,80,2.5,18.7,yes
+8314019002,188 E GREEN ST,Residential,Single,8137,1,1956,654220,211723,2,Claremont,A to Claremont,1069,65,100,3.0,18.7,yes
+8314019006,142 E GREEN ST,Residential,Single,8158,1,1956,575852,143962,2,Claremont,A to Claremont,883,65,100,3.0,18.7,yes
+8316022004,374 NOTRE DAME RD,Residential,Single,10128,1,1958,14921,65422,2,Claremont,A to Claremont,2522,55,80,2.5,18.6,yes
+8314015011,411 ELDER DR,Residential,Single,10132,1,1947,169056,113722,2,Claremont,A to Claremont,1990,55,80,2.5,18.6,yes
+8314019003,182 E GREEN ST,Residential,Single,8082,1,1957,590314,162380,2,Claremont,A to Claremont,1020,65,100,3.0,18.6,yes
+8314019015,143 KIRKWOOD AVE,Residential,Single,8089,1,1956,101541,81225,2,Claremont,A to Claremont,980,65,100,3.0,18.6,yes
+8314020016,128 KIRKWOOD AVE,Residential,Single,8090,1,1956,69812,165389,2,Claremont,A to Claremont,1101,65,100,3.0,18.6,yes
+8314020018,156 KIRKWOOD AVE,Residential,Single,8089,1,1956,395684,197736,2,Claremont,A to Claremont,1166,65,100,3.0,18.6,yes
+8314015009,421 ELDER DR,Residential,Single,10054,1,1947,42237,173069,2,Claremont,A to Claremont,2109,55,80,2.5,18.5,yes
+8314015010,417 ELDER DR,Residential,Single,10093,1,1947,149501,157804,2,Claremont,A to Claremont,2049,55,80,2.5,18.5,yes
+8314019004,174 E GREEN ST,Residential,Single,8066,1,1956,346598,202302,2,Claremont,A to Claremont,972,65,100,3.0,18.5,yes
+8314020014,112 KIRKWOOD AVE,Residential,Single,8051,1,1956,382983,155291,2,Claremont,A to Claremont,1048,65,100,3.0,18.5,yes
+8314020020,182 KIRKWOOD AVE,Residential,Single,8074,1,1956,406499,181917,2,Claremont,A to Claremont,1242,65,100,3.0,18.5,yes
+8314020021,188 KIRKWOOD AVE,Residential,Single,8045,1,1956,415324,232208,2,Claremont,A to Claremont,1283,65,100,3.0,18.5,yes
+8309021017,307 W 7TH ST,Residential,Single,10000,1,1902,710889,383099,2,Claremont,A to Claremont,2582,55,80,2.5,18.4,yes
+8309028012,451 HARRISON AVE,Residential,Four Units (Any Combination),10023,4,1922,931826,278771,2,Claremont,A to Claremont,2371,55,80,2.5,18.4,yes
+8313014021,432 HARRISON AVE,Commercial,Parking Lots (Commercial Use Properties),10038,1,1962,18223,3714,2,Claremont,A to Claremont,2042,55,80,2.5,18.4,yes
+8313024008,194 S INDIAN HILL BLVD,Residential,Single,8020,1,1930,24219,32474,2,Claremont,A to Claremont,1064,65,100,3.0,18.4,yes
+8313025019,,Commercial,Commercial,8036,0,,203473,0,2,Claremont,A to Claremont,1132,65,100,3.0,18.4,yes
+8314015008,425 ELDER DR,Residential,Single,10015,1,1947,295449,48797,2,Claremont,A to Claremont,2169,55,80,2.5,18.4,yes
+8314019005,156 E GREEN ST,Residential,Single,8018,1,1956,202101,151226,2,Claremont,A to Claremont,926,65,100,3.0,18.4,yes
+8314019008,116 E GREEN ST,Residential,Single,8024,1,1956,269669,188778,2,Claremont,A to Claremont,806,65,100,3.0,18.4,yes
+8314019019,189 KIRKWOOD AVE,Residential,Single,8004,1,1956,17261,54767,2,Claremont,A to Claremont,1150,65,100,3.0,18.4,yes
+8314020019,174 KIRKWOOD AVE,Residential,Single,8023,1,1956,250381,92414,2,Claremont,A to Claremont,1203,65,100,3.0,18.4,yes
+8316001013,423 FORDHAM PL,Residential,Single,9969,1,1960,433720,182083,2,Claremont,A to Claremont,2049,55,80,2.5,18.3,yes
+8313020004,215 YALE AVE,Commercial,Store Combination,7993,0,1948,1734000,785400,2,Claremont,A to Claremont,986,65,100,3.0,18.3,yes
+8314015006,433 ELDER DR,Residential,Single,9938,1,1947,471658,117912,2,Claremont,A to Claremont,2289,55,80,2.5,18.3,yes
+8314015007,429 ELDER DR,Residential,Single,9976,1,1947,401926,113872,2,Claremont,A to Claremont,2229,55,80,2.5,18.3,yes
+8314019007,128 E GREEN ST,Residential,Single,7978,1,1956,408335,202143,2,Claremont,A to Claremont,843,65,100,3.0,18.3,yes
+8314019013,119 KIRKWOOD AVE,Residential,Single,7986,1,1956,12215,48476,2,Claremont,A to Claremont,911,65,100,3.0,18.3,yes
+8314019017,173 KIRKWOOD AVE,Residential,Single,7973,1,1956,42237,123603,2,Claremont,A to Claremont,1061,65,100,3.0,18.3,yes
+8314019018,181 KIRKWOOD AVE,Residential,Single,7972,1,1956,14670,51450,2,Claremont,A to Claremont,1104,65,100,3.0,18.3,yes
+8314020015,120 KIRKWOOD AVE,Residential,Single,7967,1,1956,12215,51111,2,Claremont,A to Claremont,1073,65,100,3.0,18.3,yes
+8314020017,142 KIRKWOOD AVE,Residential,Single,7968,1,1956,638422,194625,2,Claremont,A to Claremont,1132,65,100,3.0,18.3,yes
+8314021020,288 E GREEN ST,Residential,Single,9984,1,1952,726546,324054,2,Claremont,A to Claremont,1648,55,80,2.5,18.3,yes
+8316001029,374 VIRGINIA RD,Residential,Single,9888,1,1960,158474,270704,2,Claremont,A to Claremont,2124,55,80,2.5,18.2,yes
+8309028013,459 HARRISON AVE,Residential,Single,9911,1,1909,106866,168356,2,Claremont,A to Claremont,2408,55,80,2.5,18.2,yes
+8313012001,408 W BONITA AVE,Residential,Five or more apartments,9922,6,1908,56692,99718,2,Claremont,A to Claremont,1386,55,80,2.5,18.2,yes
+8313012002,231 N INDIAN HILL BLVD,Commercial,Professional Buildings,9906,0,1969,832320,457776,2,Claremont,A to Claremont,1344,55,80,2.5,18.2,yes
+8314015005,437 ELDER DR,Residential,Single,9899,1,1947,64850,89278,2,Claremont,A to Claremont,2348,55,80,2.5,18.2,yes
+8314019009,112 E GREEN ST,Residential,Single,7946,1,1956,491389,145767,2,Claremont,A to Claremont,773,65,100,3.0,18.2,yes
+8314019012,111 KIRKWOOD AVE,Residential,Single,7925,1,1956,12215,51730,2,Claremont,A to Claremont,882,65,100,3.0,18.2,yes
+8314019014,129 KIRKWOOD AVE,Residential,Single,7925,1,1956,12215,41974,2,Claremont,A to Claremont,944,65,100,3.0,18.2,yes
+8314019016,155 KIRKWOOD AVE,Residential,Single,7942,1,1956,416332,208526,2,Claremont,A to Claremont,1019,65,100,3.0,18.2,yes
+8316022001,537 CINDERELLA DR,Residential,Single,9848,1,1958,75904,221556,2,Claremont,A to Claremont,2516,55,80,2.5,18.1,yes
+8313015021,319 YALE AVE,Commercial,Office Buildings,7883,0,1957,111253,153079,2,Claremont,A to Claremont,1279,65,100,3.0,18.1,yes
+8313020006,300 W 2ND ST,Commercial,Banks Savings & Loan,7874,0,1962,255839,791534,2,Claremont,A to Claremont,914,65,100,3.0,18.1,yes
+8314015004,441 ELDER DR,Residential,Single,9860,1,1947,427734,226842,2,Claremont,A to Claremont,2408,55,80,2.5,18.1,yes
+8315030013,363 OMAHA CT,Residential,Single,9808,1,1962,301584,114787,2,Claremont,A to Claremont,2639,55,80,2.5,18.0,yes
+8309028014,465 HARRISON AVE,Residential,Single,9800,1,1920,29715,45227,2,Claremont,A to Claremont,2446,55,80,2.5,18.0,yes
+8313020003,225 YALE AVE,Commercial,Store Combination,7862,1,1948,1087665,362548,2,Claremont,A to Claremont,1024,65,100,3.0,18.0,yes
+8313020005,211 YALE AVE,Commercial,Banks Savings & Loan,7835,0,1978,255839,415748,2,Claremont,A to Claremont,950,65,100,3.0,18.0,yes
+8313020023,341 W 1ST ST,Commercial,Office Buildings,7832,0,1981,367945,965890,2,Claremont,A to Claremont,910,65,100,3.0,18.0,yes
+8313025010,267 OLIVE ST,Residential,Two Units,9827,2,1933,575000,310000,2,Claremont,A to Claremont,1376,55,80,2.5,18.0,yes
+8314015002,449 ELDER DR,Residential,Single,9783,1,1947,507057,148667,2,Claremont,A to Claremont,2528,55,80,2.5,18.0,yes
+8314015003,445 ELDER DR,Residential,Single,9821,1,1947,178236,109300,2,Claremont,A to Claremont,2468,55,80,2.5,18.0,yes
+8313014025,350 STANFORD DR,Residential,Three Units (Any Combination),9751,3,1952,426529,213259,2,Claremont,A to Claremont,1904,55,80,2.5,17.9,yes
+8313015040,,Unknown,,9720,0,,0,0,2,Claremont,A to Claremont,1764,55,80,2.5,17.9,yes
+8313016033,301 HARVARD AVE,Commercial,Stores,7817,1,1937,49872,34308,2,Claremont,A to Claremont,1014,65,100,3.0,17.9,yes
+8313025015,240 S INDIAN HILL BLVD,Residential,Single,7787,1,1948,326724,81678,2,Claremont,A to Claremont,1273,65,100,3.0,17.9,yes
+8314024007,416 OAKDALE DR,Residential,Single,9728,1,1947,509379,153875,2,Claremont,A to Claremont,2478,55,80,2.5,17.9,yes
+8316021011,415 LEWIS CT,Residential,Single,9675,1,1958,152325,221122,2,Claremont,A to Claremont,2237,55,80,2.5,17.8,yes
+8309028015,471 HARRISON AVE,Residential,Two Units,9688,2,1927,557756,474093,2,Claremont,A to Claremont,2484,55,80,2.5,17.8,yes
+8313013006,454 GRINNELL DR,Residential,Two Units,9689,2,1950,669888,120571,2,Claremont,A to Claremont,1995,55,80,2.5,17.8,yes
+8313025016,230 S INDIAN HILL BLVD,Residential,Two Units,7734,2,1952,29425,60061,2,Claremont,A to Claremont,1237,65,100,3.0,17.8,yes
+8314014034,419 E ARROW HWY,Residential,Single,9705,1,1947,302216,171985,2,Claremont,A to Claremont,2107,55,80,2.5,17.8,yes
+8314024030,373 CUCAMONGA AVE,Residential,Single,9675,1,1938,351583,147295,2,Claremont,A to Claremont,2333,55,80,2.5,17.8,yes
+8316001025,414 TROY CT,Residential,Single,9627,1,1959,10714,50979,2,Claremont,A to Claremont,2453,55,80,2.5,17.7,yes
+8316021009,431 LEWIS CT,Residential,Single,9651,1,1958,599600,240400,2,Claremont,A to Claremont,2348,55,80,2.5,17.7,yes
+8313008009,260 BUCKNELL AVE,Residential,Two Units,9629,2,1947,245174,190005,2,Claremont,A to Claremont,1867,55,80,2.5,17.7,yes
+8313013002,430 GRINNELL DR,Residential,Five or more apartments,9645,5,1952,829260,445740,2,Claremont,A to Claremont,1764,55,80,2.5,17.7,yes
+8315030008,376 UTAH CT,Residential,Single,9608,1,1962,662592,283968,2,Claremont,A to Claremont,2619,55,80,2.5,17.6,yes
+8313025011,313 W ARROW HWY,Residential,Single,9588,0,,158431,0,2,Claremont,A to Claremont,1469,55,80,2.5,17.6,yes
+8313026010,265 SPRING ST,Residential,Single,7647,1,1957,485520,208080,2,Claremont,A to Claremont,1106,65,100,3.0,17.6,yes
+8314014010,442 ELDER DR,Residential,Single,9560,1,1947,415871,115527,2,Claremont,A to Claremont,2474,55,80,2.5,17.6,yes
+8315007009,479 S COLLEGE AVE,Residential,Single,9513,1,1950,58732,120509,2,Claremont,A to Claremont,2443,55,80,2.5,17.5,yes
+8315022003,448 S COLLEGE AVE,Residential,Single,9452,1,1955,468496,117120,2,Claremont,A to Claremont,2419,55,80,2.5,17.4,yes
+8315022004,452 S COLLEGE AVE,Residential,Single,9465,1,1948,131743,69326,2,Claremont,A to Claremont,2479,55,80,2.5,17.4,yes
+8315022005,480 S COLLEGE AVE,Residential,Single,9481,1,1952,595337,169940,2,Claremont,A to Claremont,2538,55,80,2.5,17.4,yes
+8313023023,195 EL CAMINO WAY,Residential,Three Units (Any Combination),7579,3,1954,555433,241491,2,Claremont,A to Claremont,748,65,100,3.0,17.4,yes
+8314023012,231 CUCAMONGA AVE,Residential,Single,9497,1,1963,166845,88066,2,Claremont,A to Claremont,1742,55,80,2.5,17.4,yes
+8314024022,417 CUCAMONGA AVE,Residential,Single,9454,1,1948,676780,171666,2,Claremont,A to Claremont,2511,55,80,2.5,17.4,yes
+8314024023,421 CUCAMONGA AVE,Residential,Single,9454,1,1948,16145,63995,2,Claremont,A to Claremont,2572,55,80,2.5,17.4,yes
+8315003011,219 CREIGHTON CIR,Residential,Single,9420,1,1952,126540,155841,2,Claremont,A to Claremont,2103,55,80,2.5,17.3,yes
+8315022002,444 S COLLEGE AVE,Residential,Single,9420,1,1948,457195,114293,2,Claremont,A to Claremont,2360,55,80,2.5,17.3,yes
+8315030001,362 SYCAMORE AVE,Residential,Single,9429,1,1962,460849,166556,2,Claremont,A to Claremont,2355,55,80,2.5,17.3,yes
+8309023023,125 W 7TH ST,Residential,Two Units,9400,2,1890,527734,332554,2,Claremont,A to Claremont,2452,55,80,2.5,17.3,yes
+8314024024,429 CUCAMONGA AVE,Residential,Single,9445,2,1948,815673,380786,2,Claremont,A to Claremont,2634,55,80,2.5,17.3,yes
+8313013001,440 GRINNELL DR,Residential,Five or more apartments,9378,6,1956,853067,611362,2,Claremont,A to Claremont,1838,55,80,2.5,17.2,yes
+8314014007,430 ELDER DR,Residential,Single,9345,1,1947,272876,102306,2,Claremont,A to Claremont,2236,55,80,2.5,17.2,yes
+8314018008,257 E GREEN ST,Residential,Single,7507,1,1949,367596,91892,2,Claremont,A to Claremont,1304,65,100,3.0,17.2,yes
+8314018009,253 E GREEN ST,Residential,Single,7508,1,1949,505927,126426,2,Claremont,A to Claremont,1248,65,100,3.0,17.2,yes
+8314018010,245 E GREEN ST,Residential,Single,7509,1,1949,11964,31973,2,Claremont,A to Claremont,1193,65,100,3.0,17.2,yes
+8314018011,241 E GREEN ST,Residential,Single,7509,1,1949,244505,121395,2,Claremont,A to Claremont,1139,65,100,3.0,17.2,yes
+8314018012,221 E GREEN ST,Residential,Single,7502,1,1949,649458,162364,2,Claremont,A to Claremont,1085,65,100,3.0,17.2,yes
+8314018013,209 E GREEN ST,Residential,Single,7502,1,1949,147870,73602,2,Claremont,A to Claremont,1031,65,100,3.0,17.2,yes
+8314018014,193 E GREEN ST,Residential,Single,7508,1,1949,65297,164066,2,Claremont,A to Claremont,979,65,100,3.0,17.2,yes
+8314018015,189 E GREEN ST,Residential,Single,7509,1,1950,185448,96712,2,Claremont,A to Claremont,927,65,100,3.0,17.2,yes
+8314018016,181 E GREEN ST,Residential,Single,7494,1,1950,71096,72675,2,Claremont,A to Claremont,877,65,100,3.0,17.2,yes
+8314018017,175 E GREEN ST,Residential,Single,7492,1,1950,442775,285813,2,Claremont,A to Claremont,828,65,100,3.0,17.2,yes
+8314018018,163 E GREEN ST,Residential,Single,7507,1,1950,481029,120248,2,Claremont,A to Claremont,780,65,100,3.0,17.2,yes
+8314018019,151 E GREEN ST,Residential,Single,7507,1,1950,338763,188093,2,Claremont,A to Claremont,734,65,100,3.0,17.2,yes
+8314018020,145 E GREEN ST,Residential,Single,7500,1,1950,535181,133795,2,Claremont,A to Claremont,691,65,100,3.0,17.2,yes
+8314024018,363 CUCAMONGA AVE,Residential,Single,9341,1,1951,573484,143364,2,Claremont,A to Claremont,2274,55,80,2.5,17.2,yes
+8315003014,415 SPRINGFIELD ST,Residential,Single,9328,1,1952,678300,290700,2,Claremont,A to Claremont,2011,55,80,2.5,17.1,yes
+8315026001,312 SYCAMORE AVE,Residential,Single,9286,1,1952,304310,81864,2,Claremont,A to Claremont,2118,55,80,2.5,17.1,yes
+8315030003,386 SYCAMORE AVE,Residential,Single,9306,1,1962,166416,115792,2,Claremont,A to Claremont,2477,55,80,2.5,17.1,yes
+8314021010,243 E ARROW HWY,Residential,Single,9306,1,1949,464232,116056,2,Claremont,A to Claremont,1643,55,80,2.5,17.1,yes
+8315003009,220 CREIGHTON CIR,Residential,Single,9262,1,1952,128979,107153,2,Claremont,A to Claremont,2285,55,80,2.5,17.0,yes
+8309028008,501 N INDIAN HILL BLVD,Residential,Single,9249,1,1920,682695,341347,2,Claremont,A to Claremont,2159,55,80,2.5,17.0,yes
+8313008031,433 W ARROW HWY,Commercial,Professional Buildings,9268,0,1931,1144440,561816,2,Claremont,A to Claremont,1686,55,80,2.5,17.0,yes
+8313011020,148 CORNELL AVE,Residential,Single,9245,1,1907,81225,20289,2,Claremont,A to Claremont,1759,55,80,2.5,17.0,yes
+8313022003,141 S COLLEGE AVE,Residential,Single,7388,1,1947,444799,135270,2,Claremont,A to Claremont,278,65,100,3.0,17.0,yes
+8313023010,194 EL CAMINO WAY,Residential,Three Units (Any Combination),7405,3,1954,131749,146464,2,Claremont,A to Claremont,638,65,100,3.0,17.0,yes
+8314020003,193 E ARROW HWY,Residential,Single,9250,1,1956,194682,75357,2,Claremont,A to Claremont,1432,55,80,2.5,17.0,yes
+8314024021,413 CUCAMONGA AVE,Residential,Single,9280,1,1948,289538,72375,2,Claremont,A to Claremont,2451,55,80,2.5,17.0,yes
+8315030007,364 UTAH CT,Residential,Single,9184,1,1962,714000,234192,2,Claremont,A to Claremont,2524,55,80,2.5,16.9,yes
+8314020006,173 E ARROW HWY,Residential,Single,9200,1,1956,344159,153089,2,Claremont,A to Claremont,1321,55,80,2.5,16.9,yes
+8314024008,410 OAKDALE DR,Residential,Single,9209,1,1947,243264,43812,2,Claremont,A to Claremont,2426,55,80,2.5,16.9,yes
+8316021015,403 CINDERELLA DR,Residential,Single,9129,1,1957,373030,131342,2,Claremont,A to Claremont,2472,55,80,2.5,16.8,yes
+8313015014,460 N INDIAN HILL BLVD,Commercial,Professional Buildings,9128,0,1966,256982,513979,2,Claremont,A to Claremont,1720,55,80,2.5,16.8,yes
+8313022005,161 S COLLEGE AVE,Residential,Single,7333,1,1946,42237,112037,2,Claremont,A to Claremont,440,65,100,3.0,16.8,yes
+8313022006,167 S COLLEGE AVE,Residential,Single,7303,1,1946,11462,30718,2,Claremont,A to Claremont,495,65,100,3.0,16.8,yes
+8314020005,181 E ARROW HWY,Residential,Single,9131,1,1956,251207,94197,2,Claremont,A to Claremont,1356,55,80,2.5,16.8,yes
+8314023005,321 CUCAMONGA AVE,Residential,Single,9142,2,1948,481683,243024,2,Claremont,A to Claremont,2036,55,80,2.5,16.8,yes
+8314024015,329 CUCAMONGA AVE,Residential,Single,9132,1,1948,12468,47929,2,Claremont,A to Claremont,2109,55,80,2.5,16.8,yes
+8314024016,337 CUCAMONGA AVE,Residential,Single,9150,1,1948,29311,67661,2,Claremont,A to Claremont,2160,55,80,2.5,16.8,yes
+8314024017,343 CUCAMONGA AVE,Residential,Single,9141,1,1948,346739,120791,2,Claremont,A to Claremont,2217,55,80,2.5,16.8,yes
+8316022016,371 NOTRE DAME RD,Residential,Single,9096,1,1959,84409,126630,2,Claremont,A to Claremont,2582,55,80,2.5,16.7,yes
+8315030002,374 SYCAMORE AVE,Residential,Single,9109,1,1962,194416,103734,2,Claremont,A to Claremont,2416,55,80,2.5,16.7,yes
+8314022006,436 E ARROW HWY,Residential,Single,9077,1,1947,11964,38479,2,Claremont,A to Claremont,2533,55,80,2.5,16.7,yes
+8315026017,324 SYCAMORE AVE,Residential,Single,9038,1,1953,558533,139632,2,Claremont,A to Claremont,2171,55,80,2.5,16.6,yes
+8313011021,150 CORNELL AVE,Residential,Single,9045,0,,18973,0,2,Claremont,A to Claremont,1776,55,80,2.5,16.6,yes
+8313023015,165 EL CAMINO WAY,Residential,Three Units (Any Combination),7236,3,1956,649458,231856,2,Claremont,A to Claremont,608,65,100,3.0,16.6,yes
+8314020004,189 E ARROW HWY,Residential,Single,9041,1,1956,249523,62368,2,Claremont,A to Claremont,1393,55,80,2.5,16.6,yes
+8314023003,279 CUCAMONGA AVE,Residential,Single,9012,1,1949,435634,108905,2,Claremont,A to Claremont,1928,55,80,2.5,16.6,yes
+8314023004,317 CUCAMONGA AVE,Residential,Single,9061,1,1948,294221,81571,2,Claremont,A to Claremont,1982,55,80,2.5,16.6,yes
+8315003002,265 W OAK PARK DR,Residential,Single,8977,1,1952,291649,154234,2,Claremont,A to Claremont,2371,55,80,2.5,16.5,yes
+8315030012,375 OMAHA CT,Residential,Single,8998,1,1962,459590,114895,2,Claremont,A to Claremont,2639,55,80,2.5,16.5,yes
+8309022018,237 W 7TH ST,Residential,Single,9000,1,1941,541103,268196,2,Claremont,A to Claremont,2497,55,80,2.5,16.5,yes
+8309023010,169 W 7TH ST,Residential,Single,9000,1,1922,1802748,237252,2,Claremont,A to Claremont,2456,55,80,2.5,16.5,yes
+8309024010,188 W 7TH ST,Residential,Single,9000,1,1924,169435,303298,2,Claremont,A to Claremont,2304,55,80,2.5,16.5,yes
+8309025010,626 YALE AVE,Residential,Single,9000,1,1930,32221,40720,2,Claremont,A to Claremont,2203,55,80,2.5,16.5,yes
+8309025012,255 W 6TH ST,Residential,Single,9000,1,1905,394958,386243,2,Claremont,A to Claremont,2171,55,80,2.5,16.5,yes
+8309025018,207 W 6TH ST,Residential,Single,9000,1,1908,1034000,530000,2,Claremont,A to Claremont,2110,55,80,2.5,16.5,yes
+8309027007,431 W 6TH ST,Residential,Single,9000,1,1941,88729,214052,2,Claremont,A to Claremont,2582,55,80,2.5,16.5,yes
+8309029016,519 YALE AVE,Residential,Single,9000,1,1906,669309,312343,2,Claremont,A to Claremont,1995,55,80,2.5,16.5,yes
+8309030004,270 W 6TH ST,Residential,Four Units (Any Combination),9000,4,1955,120143,362314,2,Claremont,A to Claremont,2005,55,80,2.5,16.5,yes
+8314022007,430 E ARROW HWY,Residential,Single,8958,1,1947,60503,94667,2,Claremont,A to Claremont,2478,55,80,2.5,16.5,yes
+8314022009,416 E ARROW HWY,Residential,Single,8944,1,1947,183963,99330,2,Claremont,A to Claremont,2371,55,80,2.5,16.4,yes
+8314023002,253 CUCAMONGA AVE,Residential,Single,8906,1,1951,334401,113262,2,Claremont,A to Claremont,1875,55,80,2.5,16.4,yes
+8316023002,315 MARYGROVE RD,Residential,Single,8885,1,1959,503146,205806,2,Claremont,A to Claremont,2595,55,80,2.5,16.3,yes
+8313015003,435 YALE AVE,Commercial,Office Buildings,8872,0,1909,988380,156060,2,Claremont,A to Claremont,1682,55,80,2.5,16.3,yes
+8313015004,427 YALE AVE,Commercial,Office Buildings,8861,4,1915,140724,592895,2,Claremont,A to Claremont,1634,55,80,2.5,16.3,yes
+8313016010,237 W 4TH ST,Commercial,Office Buildings,8886,0,1924,482178,319941,2,Claremont,A to Claremont,1412,55,80,2.5,16.3,yes
+8314014002,406 ELDER DR,Residential,Single,8898,1,1947,412619,250069,2,Claremont,A to Claremont,1913,55,80,2.5,16.3,yes
+8314014008,434 ELDER DR,Residential,Single,8893,1,1947,421318,100198,2,Claremont,A to Claremont,2315,55,80,2.5,16.3,yes
+8314022008,420 E ARROW HWY,Residential,Single,8854,1,1947,197491,54548,2,Claremont,A to Claremont,2425,55,80,2.5,16.3,yes
+8314023001,241 CUCAMONGA AVE,Residential,Single,8865,1,1948,202560,118640,2,Claremont,A to Claremont,1824,55,80,2.5,16.3,yes
+8314024029,,Residential,Single,8875,0,,250069,400114,2,Claremont,A to Claremont,2394,55,80,2.5,16.3,yes
+8316001030,352 VIRGINIA RD,Residential,Single,8809,1,1960,46630,168489,2,Claremont,A to Claremont,2051,55,80,2.5,16.2,yes
+8316021004,434 VIRGINIA RD,Residential,Single,8803,1,1957,83015,152515,2,Claremont,A to Claremont,2357,55,80,2.5,16.2,yes
+8316021010,423 LEWIS CT,Residential,Single,8830,1,1958,657948,164487,2,Claremont,A to Claremont,2289,55,80,2.5,16.2,yes
+8315021006,447 CEDAR CREST AVE,Residential,Single,8825,1,1957,401534,123855,2,Claremont,A to Claremont,2271,55,80,2.5,16.2,yes
+8309025001,641 HARVARD AVE,Residential,Two Units,8800,2,1910,62351,122419,2,Claremont,A to Claremont,2328,55,80,2.5,16.2,yes
+8313008010,471 W ARROW HWY,Residential,Single,8823,1,1930,19717,38479,2,Claremont,A to Claremont,1935,55,80,2.5,16.2,yes
+8313011028,195 OBERLIN AVE,Residential,Single,8825,4,1906,41377,67265,2,Claremont,A to Claremont,1616,55,80,2.5,16.2,yes
+8313020012,246 N INDIAN HILL BLVD,Commercial,Office Buildings,7070,0,1929,737446,361981,2,Claremont,A to Claremont,1247,65,100,3.0,16.2,yes
+8313023006,164 EL CAMINO WAY,Residential,Three Units (Any Combination),7057,3,1956,166292,129511,2,Claremont,A to Claremont,467,65,100,3.0,16.2,yes
+8313023007,174 EL CAMINO WAY,Residential,Three Units (Any Combination),7041,3,1956,166292,129511,2,Claremont,A to Claremont,508,65,100,3.0,16.2,yes
+8313023014,175 EL CAMINO WAY,Residential,Three Units (Any Combination),7061,3,1956,295449,230446,2,Claremont,A to Claremont,641,65,100,3.0,16.2,yes
+8314014003,410 ELDER DR,Residential,Single,8828,1,1947,78342,123899,2,Claremont,A to Claremont,1975,55,80,2.5,16.2,yes
+8316022003,388 NOTRE DAME RD,Residential,Single,8759,1,1958,114258,116998,2,Claremont,A to Claremont,2615,55,80,2.5,16.1,yes
+8316022021,340 MARYGROVE RD,Residential,Single,8783,1,1959,184425,142773,2,Claremont,A to Claremont,2548,55,80,2.5,16.1,yes
+8313023009,188 EL CAMINO WAY,Residential,Three Units (Any Combination),6996,3,1954,116879,161333,2,Claremont,A to Claremont,594,65,100,3.0,16.1,yes
+8313023012,189 EL CAMINO WAY,Residential,Three Units (Any Combination),7014,3,1954,90136,264130,2,Claremont,A to Claremont,710,65,100,3.0,16.1,yes
+8314022015,335 OAKDALE DR,Residential,Single,8760,1,1948,468916,104931,2,Claremont,A to Claremont,2049,55,80,2.5,16.1,yes
+8314022024,435 OAKDALE DR,Residential,Single,8758,1,1947,90788,136192,2,Claremont,A to Claremont,2572,55,80,2.5,16.1,yes
+8316001021,395 VIRGINIA RD,Residential,Single,8714,1,1959,486047,252706,2,Claremont,A to Claremont,2253,55,80,2.5,16.0,yes
+8313014030,411 N INDIAN HILL BLVD,Residential,Single,8706,1,1924,193794,153976,2,Claremont,A to Claremont,1789,55,80,2.5,16.0,yes
+8313015027,332 N INDIAN HILL BLVD,Commercial,Banks Savings & Loan,8688,0,1974,406954,180864,2,Claremont,A to Claremont,1459,55,80,2.5,16.0,yes
+8316001017,416 FORDHAM PL,Residential,Single,8678,1,1960,610665,244993,2,Claremont,A to Claremont,2134,55,80,2.5,15.9,yes
+8316022015,359 NOTRE DAME RD,Residential,Single,8641,1,1959,200564,133703,2,Claremont,A to Claremont,2511,55,80,2.5,15.9,yes
+8315021005,451 CEDAR CREST AVE,Residential,Single,8674,1,1957,449955,181977,2,Claremont,A to Claremont,2363,55,80,2.5,15.9,yes
+8313023013,183 EL CAMINO WAY,Residential,Three Units (Any Combination),6938,3,1954,295449,199424,2,Claremont,A to Claremont,675,65,100,3.0,15.9,yes
+8313025022,259 OLIVE ST,Residential,Single,8675,1,1933,383446,113781,2,Claremont,A to Claremont,1332,55,80,2.5,15.9,yes
+8316001015,432 FORDHAM PL,Residential,Single,8588,1,1960,323546,122981,2,Claremont,A to Claremont,2212,55,80,2.5,15.8,yes
+8316022007,344 NOTRE DAME RD,Residential,Single,8582,1,1958,405565,159689,2,Claremont,A to Claremont,2326,55,80,2.5,15.8,yes
+8315027002,326 WESTPOINT DR,Residential,Single,8606,1,1953,126886,102315,2,Claremont,A to Claremont,2338,55,80,2.5,15.8,yes
+8315027004,338 WESTPOINT DR,Residential,Single,8607,1,1953,12468,78937,2,Claremont,A to Claremont,2457,55,80,2.5,15.8,yes
+8313015035,480 N INDIAN HILL BLVD,Commercial,Office Buildings,8577,0,1983,800237,1200358,2,Claremont,A to Claremont,1814,55,80,2.5,15.8,yes
+8313023008,182 EL CAMINO WAY,Residential,Three Units (Any Combination),6891,3,1954,169056,153686,2,Claremont,A to Claremont,551,65,100,3.0,15.8,yes
+8314014004,414 ELDER DR,Residential,Single,8627,1,1947,578206,205689,2,Claremont,A to Claremont,2038,55,80,2.5,15.8,yes
+8314024009,406 OAKDALE DR,Residential,Single,8589,1,1947,454947,113735,2,Claremont,A to Claremont,2375,55,80,2.5,15.8,yes
+8315026008,445 WESTPOINT DR,Residential,Single,8608,1,1952,795600,161772,2,Claremont,A to Claremont,2627,55,80,2.5,15.8,yes
+8316022002,575 CINDERELLA DR,Residential,Single,8541,1,1958,455129,136537,2,Claremont,A to Claremont,2564,55,80,2.5,15.7,yes
+8316022014,345 NOTRE DAME RD,Residential,Single,8540,1,1959,88218,166173,2,Claremont,A to Claremont,2449,55,80,2.5,15.7,yes
+8313011019,140 CORNELL AVE,Residential,Single,8551,1,1961,48841,146570,2,Claremont,A to Claremont,1744,55,80,2.5,15.7,yes
+8313018014,102 HARVARD AVE,Commercial,"Restaurants, Cocktail Lounges",6824,0,1912,139828,362889,2,Claremont,A to Claremont,285,65,100,3.0,15.7,yes
+8316021012,420 LEWIS CT,Residential,Single,8516,1,1958,595337,163446,2,Claremont,A to Claremont,2355,55,80,2.5,15.6,yes
+8315021015,472 CEDAR CREST AVE,Residential,Single,8481,1,1957,226803,69843,2,Claremont,A to Claremont,2588,55,80,2.5,15.6,yes
+8315027003,332 WESTPOINT DR,Residential,Single,8481,1,1953,142143,173354,2,Claremont,A to Claremont,2398,55,80,2.5,15.6,yes
+8309026014,353 W 6TH ST,Residential,Two Units,8475,2,1906,180000,305500,2,Claremont,A to Claremont,2371,55,80,2.5,15.6,yes
+8313016017,327 HARVARD AVE,Residential,Single,6776,1,1913,449657,112412,2,Claremont,A to Claremont,1148,65,100,3.0,15.6,yes
+8314014033,423 E ARROW HWY,Residential,Single,8513,1,1947,157858,71003,2,Claremont,A to Claremont,2165,55,80,2.5,15.6,yes
+8315002004,475 SAINT AUGUSTINE AVE,Residential,Single,8463,1,1952,143903,105523,2,Claremont,A to Claremont,2337,55,80,2.5,15.5,yes
+8316020011,404 CINDERELLA DR,Residential,Single,8440,1,1957,52152,171838,2,Claremont,A to Claremont,2626,55,80,2.5,15.5,yes
+8316022022,334 MARYGROVE RD,Residential,Single,8436,1,1958,444734,158766,2,Claremont,A to Claremont,2484,55,80,2.5,15.5,yes
+8315021014,464 CEDAR CREST AVE,Residential,Single,8434,1,1957,337150,124792,2,Claremont,A to Claremont,2516,55,80,2.5,15.5,yes
+8315021021,465 CONVERSE AVE,Residential,Single,8461,1,1957,657283,187783,2,Claremont,A to Claremont,2564,55,80,2.5,15.5,yes
+8315027001,340 SYCAMORE AVE,Residential,Single,8461,1,1953,153302,62953,2,Claremont,A to Claremont,2293,55,80,2.5,15.5,yes
+8315027005,356 WESTPOINT DR,Residential,Single,8439,1,1953,140746,119545,2,Claremont,A to Claremont,2520,55,80,2.5,15.5,yes
+8313008006,232 BUCKNELL AVE,Residential,Single,8425,0,,882181,0,2,Claremont,A to Claremont,1726,55,80,2.5,15.5,yes
+8314014009,438 ELDER DR,Residential,Single,8415,1,1947,394730,230809,2,Claremont,A to Claremont,2395,55,80,2.5,15.5,yes
+8316001011,305 VIRGINIA RD,Residential,Single,8362,1,1960,120937,282619,2,Claremont,A to Claremont,1944,55,80,2.5,15.4,yes
+8316001031,336 VIRGINIA RD,Residential,Single,8375,1,1960,510442,144394,2,Claremont,A to Claremont,1980,55,80,2.5,15.4,yes
+8316021007,455 LEWIS CT,Residential,Single,8412,1,1957,10968,42224,2,Claremont,A to Claremont,2532,55,80,2.5,15.4,yes
+8315021020,473 CONVERSE AVE,Residential,Single,8376,1,1957,160206,148603,2,Claremont,A to Claremont,2635,55,80,2.5,15.4,yes
+8313008021,,Commercial,Commercial,8362,0,,430281,0,2,Claremont,A to Claremont,1639,55,80,2.5,15.4,yes
+8313016004,409 HARVARD AVE,Commercial,Office Buildings,8410,5,1932,946764,473382,2,Claremont,A to Claremont,1443,55,80,2.5,15.4,yes
+8314014005,420 ELDER DR,Residential,Single,8386,1,1947,631630,157907,2,Claremont,A to Claremont,2104,55,80,2.5,15.4,yes
+8314023010,235 CUCAMONGA AVE,Residential,Single,8381,1,1949,354003,122961,2,Claremont,A to Claremont,1791,55,80,2.5,15.4,yes
+8316022013,337 NOTRE DAME RD,Residential,Single,8341,1,1958,517937,159065,2,Claremont,A to Claremont,2398,55,80,2.5,15.3,yes
+8316023003,337 MARYGROVE RD,Residential,Single,8356,1,1959,10968,53729,2,Claremont,A to Claremont,2638,55,80,2.5,15.3,yes
+8315021022,451 CONVERSE AVE,Residential,Single,8327,1,1957,495066,199004,2,Claremont,A to Claremont,2495,55,80,2.5,15.3,yes
+8309026021,311 W 6TH ST,Residential,Single,8326,1,1905,541103,279560,2,Claremont,A to Claremont,2244,55,80,2.5,15.3,yes
+8313008015,449 W ARROW HWY,Residential,Two Units,8321,2,1940,711009,318362,2,Claremont,A to Claremont,1786,55,80,2.5,15.3,yes
+8314022010,410 E ARROW HWY,Residential,Single,8325,1,1947,271928,157834,2,Claremont,A to Claremont,2319,55,80,2.5,15.3,yes
+8316021002,445 VIRGINIA RD,Residential,Single,8298,1,1957,150674,198433,2,Claremont,A to Claremont,2567,55,80,2.5,15.2,yes
+8315008004,134 W OAK PARK DR,Residential,Single,8242,1,1952,539714,134921,2,Claremont,A to Claremont,2486,55,80,2.5,15.1,yes
+8316001012,411 FORDHAM PL,Residential,Single,8215,1,1960,13933,93580,2,Claremont,A to Claremont,1994,55,80,2.5,15.1,yes
+8316022020,358 MARYGROVE RD,Residential,Single,8226,1,1958,445103,217814,2,Claremont,A to Claremont,2623,55,80,2.5,15.1,yes
+8315021009,425 CEDAR CREST AVE,Residential,Single,8200,1,1957,449143,229792,2,Claremont,A to Claremont,2232,55,80,2.5,15.1,yes
+8315021013,450 CEDAR CREST AVE,Residential,Single,8230,1,1957,152678,102043,2,Claremont,A to Claremont,2447,55,80,2.5,15.1,yes
+8315026007,420 CUCAMONGA AVE,Residential,Single,8195,1,1952,12215,90976,2,Claremont,A to Claremont,2561,55,80,2.5,15.1,yes
+8309028010,433 HARRISON AVE,Residential,Single,8206,1,1927,1014273,281452,2,Claremont,A to Claremont,2298,55,80,2.5,15.1,yes
+8313011001,245 OBERLIN AVE,Residential,Three Units (Any Combination),8229,3,1954,24476,81975,2,Claremont,A to Claremont,1694,55,80,2.5,15.1,yes
+8314014006,424 ELDER DR,Residential,Single,8199,1,1947,190726,108957,2,Claremont,A to Claremont,2170,55,80,2.5,15.1,yes
+8316022008,336 NOTRE DAME RD,Residential,Single,8182,1,1959,640969,245138,2,Claremont,A to Claremont,2272,55,80,2.5,15.0,yes
+8315025037,230 CUCAMONGA AVE,Residential,Single,8150,1,1952,665976,285416,2,Claremont,A to Claremont,1725,55,80,2.5,15.0,yes
+8315026002,334 CUCAMONGA AVE,Residential,Single,8193,1,1952,127839,101777,2,Claremont,A to Claremont,2247,55,80,2.5,15.0,yes
+8315026003,342 CUCAMONGA AVE,Residential,Single,8147,1,1952,486988,121745,2,Claremont,A to Claremont,2310,55,80,2.5,15.0,yes
+8315030004,339 VICTORIA PL,Residential,Single,8195,1,1962,157947,84447,2,Claremont,A to Claremont,2558,55,80,2.5,15.0,yes
+8309026010,644 N INDIAN HILL BLVD,Residential,Four Units (Any Combination),8150,4,1937,276644,461084,2,Claremont,A to Claremont,2504,55,80,2.5,15.0,yes
+8313018011,110 HARVARD AVE,Commercial,Store Combination,6545,0,1928,1276642,1160583,2,Claremont,A to Claremont,352,65,100,3.0,15.0,yes
+8314021003,228 S DARTMOUTH AVE,Residential,Single,8173,1,1956,179240,105128,2,Claremont,A to Claremont,1346,55,80,2.5,15.0,yes
+8314021023,251 E ARROW HWY,Residential,Single,8169,1,1948,644436,100164,2,Claremont,A to Claremont,1686,55,80,2.5,15.0,yes
+8316021001,525 CINDERELLA DR,Residential,Single,8128,1,1957,636724,159181,2,Claremont,A to Claremont,2541,55,80,2.5,14.9,yes
+8316021003,441 VIRGINIA RD,Residential,Single,8087,1,1957,604888,106120,2,Claremont,A to Claremont,2466,55,80,2.5,14.9,yes
+8315021002,481 CEDAR CREST AVE,Residential,Single,8138,1,1957,260984,85111,2,Claremont,A to Claremont,2597,55,80,2.5,14.9,yes
+8315021034,433 SYCAMORE AVE,Residential,Single,8110,1,1957,123768,160900,2,Claremont,A to Claremont,2569,55,80,2.5,14.9,yes
+8315027006,370 WESTPOINT DR,Residential,Single,8104,1,1953,552040,138010,2,Claremont,A to Claremont,2581,55,80,2.5,14.9,yes
+8313019009,232 YALE AVE,Commercial,"Restaurants, Cocktail Lounges",6476,0,1961,574595,597811,2,Claremont,A to Claremont,943,65,100,3.0,14.9,yes
+8314022023,427 OAKDALE DR,Residential,Single,8134,1,1947,29311,202386,2,Claremont,A to Claremont,2519,55,80,2.5,14.9,yes
+8315003013,205 CREIGHTON CIR,Residential,Single,8070,1,1952,569703,142424,2,Claremont,A to Claremont,2082,55,80,2.5,14.8,yes
+8315007008,109 W OAK PARK DR,Residential,Single,8034,1,1950,442385,110595,2,Claremont,A to Claremont,2391,55,80,2.5,14.8,yes
+8316001019,345 VIRGINIA RD,Residential,Single,8069,1,1959,10969,104456,2,Claremont,A to Claremont,2113,55,80,2.5,14.8,yes
+8315021024,450 CONVERSE AVE,Residential,Single,8078,1,1957,81225,125242,2,Claremont,A to Claremont,2578,55,80,2.5,14.8,yes
+8315026006,412 CUCAMONGA AVE,Residential,Single,8045,1,1952,67489,125683,2,Claremont,A to Claremont,2496,55,80,2.5,14.8,yes
+8315026010,423 WESTPOINT DR,Residential,Single,8032,1,1953,141915,71823,2,Claremont,A to Claremont,2617,55,80,2.5,14.8,yes
+8316021008,443 LEWIS CT,Residential,Single,8008,1,1958,366106,274703,2,Claremont,A to Claremont,2451,55,80,2.5,14.7,yes
+8316021014,456 LEWIS CT,Residential,Single,7980,1,1957,371361,190222,2,Claremont,A to Claremont,2533,55,80,2.5,14.7,yes
+8316022012,313 NOTRE DAME RD,Residential,Single,8005,1,1959,351689,165794,2,Claremont,A to Claremont,2351,55,80,2.5,14.7,yes
+8316022023,318 MARYGROVE RD,Residential,Single,8003,1,1958,502577,191494,2,Claremont,A to Claremont,2438,55,80,2.5,14.7,yes
+8315021004,465 CEDAR CREST AVE,Residential,Single,8009,1,1957,317808,160470,2,Claremont,A to Claremont,2450,55,80,2.5,14.7,yes
+8309023013,740 HARVARD AVE,Residential,Single,8000,1,1922,568707,361725,2,Claremont,A to Claremont,2604,55,80,2.5,14.7,yes
+8313024023,325 W GREEN ST,Residential,Single,6408,1,1950,406202,101560,2,Claremont,A to Claremont,996,65,100,3.0,14.7,yes
+8313025013,254 S INDIAN HILL BLVD,Residential,Two Units,8006,2,1953,326694,196013,2,Claremont,A to Claremont,1349,55,80,2.5,14.7,yes
+8315003015,402 SAINT AUGUSTINE AVE,Residential,Single,7947,1,1952,426529,106623,2,Claremont,A to Claremont,1899,55,80,2.5,14.6,yes
+8315008003,118 W OAK PARK DR,Residential,Single,7960,1,1950,278521,93005,2,Claremont,A to Claremont,2486,55,80,2.5,14.6,yes
+8316001020,373 VIRGINIA RD,Residential,Single,7977,1,1959,10968,42224,2,Claremont,A to Claremont,2178,55,80,2.5,14.6,yes
+8316001024,420 TROY CT,Residential,Single,7932,1,1959,10468,50979,2,Claremont,A to Claremont,2419,55,80,2.5,14.6,yes
+8316001026,427 VIRGINIA RD,Residential,Single,7925,1,1959,656494,285219,2,Claremont,A to Claremont,2399,55,80,2.5,14.6,yes
+8316001033,320 VIRGINIA RD,Residential,Single,7947,2,1955,648916,324588,2,Claremont,A to Claremont,1919,55,80,2.5,14.6,yes
+8315021010,419 CEDAR CREST AVE,Residential,Single,7945,1,1957,325999,113397,2,Claremont,A to Claremont,2282,55,80,2.5,14.6,yes
+8309022017,247 W 7TH ST,Residential,Single,7950,1,1906,24716,37214,2,Claremont,A to Claremont,2510,55,80,2.5,14.6,yes
+8313024005,311 W GREEN ST,Residential,Single,6369,1,1949,659940,354960,2,Claremont,A to Claremont,914,65,100,3.0,14.6,yes
+8314018001,297 E GREEN ST,Residential,Single,7976,1,1950,163571,55476,2,Claremont,A to Claremont,1701,55,80,2.5,14.6,yes
+8314020022,192 KIRKWOOD AVE,Residential,Single,7965,1,1956,152450,104672,2,Claremont,A to Claremont,1326,55,80,2.5,14.6,yes
+8314024010,402 OAKDALE DR,Residential,Single,7969,1,1947,180359,144786,2,Claremont,A to Claremont,2325,55,80,2.5,14.6,yes
+8316001018,406 FORDHAM PL,Residential,Single,7898,1,1960,303087,290034,2,Claremont,A to Claremont,2068,55,80,2.5,14.5,yes
+8315021003,473 CEDAR CREST AVE,Residential,Single,7875,1,1957,489217,228433,2,Claremont,A to Claremont,2524,55,80,2.5,14.5,yes
+8315026004,358 CUCAMONGA AVE,Residential,Single,7872,1,1952,572115,124952,2,Claremont,A to Claremont,2373,55,80,2.5,14.5,yes
+8315030005,377 UTAH CT,Residential,Single,7907,1,1962,57524,107417,2,Claremont,A to Claremont,2477,55,80,2.5,14.5,yes
+8315030035,408 SYCAMORE AVE,Residential,Single,7892,1,1962,230137,49402,2,Claremont,A to Claremont,2592,55,80,2.5,14.5,yes
+8314014021,415 E GREEN ST,Residential,Single,7913,1,1947,449957,177237,2,Claremont,A to Claremont,1991,55,80,2.5,14.5,yes
+8314022011,408 E ARROW HWY,Residential,Single,7877,1,1947,270480,96606,2,Claremont,A to Claremont,2270,55,80,2.5,14.5,yes
+8314024013,342 OAKDALE DR,Residential,Single,7879,1,1947,26218,78434,2,Claremont,A to Claremont,2157,55,80,2.5,14.5,yes
+8315003024,478 SAINT AUGUSTINE AVE,Residential,Single,7841,1,1952,220024,74310,2,Claremont,A to Claremont,2408,55,80,2.5,14.4,yes
+8316021006,446 VIRGINIA RD,Residential,Single,7826,1,1957,298954,74844,2,Claremont,A to Claremont,2545,55,80,2.5,14.4,yes
+8316022009,312 NOTRE DAME RD,Residential,Single,7819,1,1958,658118,216485,2,Claremont,A to Claremont,2223,55,80,2.5,14.4,yes
+8315026011,415 WESTPOINT DR,Residential,Single,7843,1,1953,210496,89340,2,Claremont,A to Claremont,2553,55,80,2.5,14.4,yes
+8315026014,343 WESTPOINT DR,Residential,Single,7847,1,1953,267246,81348,2,Claremont,A to Claremont,2373,55,80,2.5,14.4,yes
+8309030005,520 YALE AVE,Residential,Four Units (Any Combination),7852,4,1956,1732266,260100,2,Claremont,A to Claremont,1869,55,80,2.5,14.4,yes
+8314022021,415 OAKDALE DR,Residential,Single,7816,1,1947,529678,191380,2,Claremont,A to Claremont,2413,55,80,2.5,14.4,yes
+8315003001,492 SAINT AUGUSTINE AVE,Residential,Single,7798,1,1952,205482,158796,2,Claremont,A to Claremont,2462,55,80,2.5,14.3,yes
+8315021023,432 CONVERSE AVE,Residential,Single,7811,1,1957,654000,230000,2,Claremont,A to Claremont,2526,55,80,2.5,14.3,yes
+8315021033,451 SYCAMORE AVE,Residential,Single,7791,1,1957,658118,191589,2,Claremont,A to Claremont,2636,55,80,2.5,14.3,yes
+8315026015,331 W POINT DR,Residential,Single,7807,1,1953,401349,100272,2,Claremont,A to Claremont,2312,55,80,2.5,14.3,yes
+8313011004,524 W BONITA AVE,Residential,Single,7762,1,1992,883263,331223,2,Claremont,A to Claremont,1779,55,80,2.5,14.3,yes
+8313015900,,Commercial,Professional Buildings,7809,0,,0,0,2,Claremont,A to Claremont,1378,55,80,2.5,14.3,yes
+8314022014,400 E ARROW HWY,Residential,Single,7778,2,1951,500257,257042,2,Claremont,A to Claremont,2113,55,80,2.5,14.3,yes
+8314022022,419 OAKDALE DR,Residential,Single,7775,1,1947,420197,117076,2,Claremont,A to Claremont,2466,55,80,2.5,14.3,yes
+8316021005,440 VIRGINIA RD,Residential,Single,7720,1,1957,70589,240935,2,Claremont,A to Claremont,2469,55,80,2.5,14.2,yes
+8315021036,403 SYCAMORE AVE,Residential,Single,7725,1,1957,124839,116739,2,Claremont,A to Claremont,2446,55,80,2.5,14.2,yes
+8309028027,430 W 6TH ST,Residential,Two Units,7750,2,1946,658314,131654,2,Claremont,A to Claremont,2418,55,80,2.5,14.2,yes
+8313012003,432 W BONITA AVE,Commercial,Parking Lots (Commercial Use Properties),7747,0,1969,416160,10404,2,Claremont,A to Claremont,1450,55,80,2.5,14.2,yes
+8314014022,411 E GREEN ST,Residential,Single,7739,1,1947,534298,133565,2,Claremont,A to Claremont,1934,55,80,2.5,14.2,yes
+8314022012,406 E ARROW HWY,Residential,Single,7728,1,1947,172437,43097,2,Claremont,A to Claremont,2220,55,80,2.5,14.2,yes
+8309025019,631 HARVARD AVE,Residential,Three Units (Any Combination),7700,3,1964,695000,373000,2,Claremont,A to Claremont,2258,55,80,2.5,14.1,yes
+8313011005,528 W BONITA AVE,Residential,Three Units (Any Combination),7657,3,1959,483400,284346,2,Claremont,A to Claremont,1824,55,80,2.5,14.1,yes
+8313014008,470 HARRISON AVE,Residential,Single,7679,1,1948,88798,150632,2,Claremont,A to Claremont,2369,55,80,2.5,14.1,yes
+8308006033,736 N COLLEGE AVE,Residential,Single,7704,1,1915,1160583,243785,2,Claremont,A to Claremont,2619,55,80,2.5,14.1,yes
+8316023001,303 MARYGROVE RD,Residential,Single,7626,1,1959,296752,121128,2,Claremont,A to Claremont,2516,55,80,2.5,14.0,yes
+8315026013,357 WESTPOINT DR,Residential,Single,7550,1,1953,375109,93772,2,Claremont,A to Claremont,2434,55,80,2.5,13.9,yes
+8313011006,538 W BONITA AVE,Residential,Three Units (Any Combination),7567,3,1959,483400,284346,2,Claremont,A to Claremont,1870,55,80,2.5,13.9,yes
+8313014010,488 HARRISON AVE,Residential,Two Units,7582,2,1953,295449,271813,2,Claremont,A to Claremont,2460,55,80,2.5,13.9,yes
+8313016013,228 HARRISON AVE,Residential,Single,7557,1,1921,789978,265953,2,Claremont,A to Claremont,1554,55,80,2.5,13.9,yes
+8314014023,409 E GREEN ST,Residential,Single,7555,1,1947,658118,164528,2,Claremont,A to Claremont,1878,55,80,2.5,13.9,yes
+8314014024,401 E GREEN ST,Residential,Single,7586,1,1947,310631,111847,2,Claremont,A to Claremont,1823,55,80,2.5,13.9,yes
+8314014029,439 E ARROW HWY,Residential,Single,7560,1,1947,468515,117126,2,Claremont,A to Claremont,2427,55,80,2.5,13.9,yes
+8314014030,433 E ARROW HWY,Residential,Single,7543,1,1947,225110,96575,2,Claremont,A to Claremont,2350,55,80,2.5,13.9,yes
+8314014031,429 E ARROW HWY,Residential,Single,7580,1,1947,571200,244800,2,Claremont,A to Claremont,2281,55,80,2.5,13.9,yes
+8314022005,203 S MILLS AVE,Residential,Single,7549,1,1947,103231,52812,2,Claremont,A to Claremont,2591,55,80,2.5,13.9,yes
+8315003012,213 CREIGHTON CIR,Residential,Single,7518,1,1952,593028,187272,2,Claremont,A to Claremont,2091,55,80,2.5,13.8,yes
+8315008002,114 W OAK PARK DR,Residential,Single,7525,1,1950,509379,127344,2,Claremont,A to Claremont,2486,55,80,2.5,13.8,yes
+8315008013,310 W OAK PARK DR,Residential,Single,7513,1,1952,345273,119226,2,Claremont,A to Claremont,2609,55,80,2.5,13.8,yes
+8315021035,415 SYCAMORE AVE,Residential,Single,7524,1,1957,622887,251048,2,Claremont,A to Claremont,2508,55,80,2.5,13.8,yes
+8315024018,196 E ARROW HWY,Residential,Single,7510,1,1957,572220,136084,2,Claremont,A to Claremont,1581,55,80,2.5,13.8,yes
+8315026005,370 CUCAMONGA AVE,Residential,Single,7511,1,1952,515714,128954,2,Claremont,A to Claremont,2435,55,80,2.5,13.8,yes
+8309021015,317 W 7TH ST,Residential,Single,7500,1,1917,24716,168185,2,Claremont,A to Claremont,2616,55,80,2.5,13.8,yes
+8309022003,220 W 8TH ST,Residential,Single,7500,1,1929,271781,235487,2,Claremont,A to Claremont,2638,55,80,2.5,13.8,yes
+8309023014,150 W 8TH ST,Residential,Single,7500,1,1925,261275,494962,2,Claremont,A to Claremont,2602,55,80,2.5,13.8,yes
+8309025002,224 W 7TH ST,Residential,Single,7500,1,1924,307387,308679,2,Claremont,A to Claremont,2275,55,80,2.5,13.8,yes
+8309025003,230 W 7TH ST,Residential,Single,7500,1,1908,24716,40468,2,Claremont,A to Claremont,2284,55,80,2.5,13.8,yes
+8309025004,238 W 7TH ST,Residential,Single,7500,1,1906,193856,463833,2,Claremont,A to Claremont,2294,55,80,2.5,13.8,yes
+8309025011,259 W 6TH ST,Residential,Single,7500,1,1908,226509,77609,2,Claremont,A to Claremont,2188,55,80,2.5,13.8,yes
+8309026013,361 W 6TH ST,Residential,Two Units,7500,2,1962,24714,49480,2,Claremont,A to Claremont,2398,55,80,2.5,13.8,yes
+8309027002,627 N INDIAN HILL BLVD,Residential,Single,7500,1,1907,494270,159974,2,Claremont,A to Claremont,2630,55,80,2.5,13.8,yes
+8309027008,437 W 6TH ST,Residential,Two Units,7500,2,1926,248411,171314,2,Claremont,A to Claremont,2618,55,80,2.5,13.8,yes
+8309028003,545 N INDIAN HILL BLVD,Residential,Single,7500,1,1912,125432,47647,2,Claremont,A to Claremont,2370,55,80,2.5,13.8,yes
+8309028005,529 N INDIAN HILL BLVD,Residential,Single,7499,1,1910,24716,26972,2,Claremont,A to Claremont,2290,55,80,2.5,13.8,yes
+8309028006,523 N INDIAN HILL BLVD,Residential,Single,7499,1,1938,557560,349281,2,Claremont,A to Claremont,2250,55,80,2.5,13.8,yes
+8309028007,517 N INDIAN HILL BLVD,Residential,Single,7499,1,1912,594276,148569,2,Claremont,A to Claremont,2210,55,80,2.5,13.8,yes
+8309028023,460 W 6TH ST,Residential,Single,7500,1,1908,82846,215460,2,Claremont,A to Claremont,2552,55,80,2.5,13.8,yes
+8309028024,452 W 6TH ST,Residential,Single,7500,1,1910,117122,290923,2,Claremont,A to Claremont,2518,55,80,2.5,13.8,yes
+8309028025,446 W 6TH ST,Residential,Single,7500,1,1911,658314,141651,2,Claremont,A to Claremont,2485,55,80,2.5,13.8,yes
+8309028026,438 W 6TH ST,Residential,Single,7500,1,1910,525399,98505,2,Claremont,A to Claremont,2453,55,80,2.5,13.8,yes
+8309029002,535 YALE AVE,Residential,Two Units,7500,2,1939,557756,323498,2,Claremont,A to Claremont,2096,55,80,2.5,13.8,yes
+8309029006,330 W 6TH ST,Residential,Single,7500,1,1923,689000,371000,2,Claremont,A to Claremont,2114,55,80,2.5,13.8,yes
+8309029015,333 HARRISON AVE,Residential,Four Units (Any Combination),7500,4,,1044480,562020,2,Claremont,A to Claremont,1982,55,80,2.5,13.8,yes
+8309030003,262 W 6TH ST,Residential,Two Units,7500,2,,57460,97999,2,Claremont,A to Claremont,1988,55,80,2.5,13.8,yes
+8313026012,205 W ARROW HWY,Residential,Single,6005,1,1948,655700,119300,2,Claremont,A to Claremont,1186,65,100,3.0,13.8,yes
+8314018002,293 E GREEN ST,Residential,Single,7510,1,1950,683400,76194,2,Claremont,A to Claremont,1643,55,80,2.5,13.8,yes
+8314018003,285 E GREEN ST,Residential,Single,7510,1,1950,11964,42224,2,Claremont,A to Claremont,1586,55,80,2.5,13.8,yes
+8314018004,283 E GREEN ST,Residential,Single,7510,1,1949,41413,397994,2,Claremont,A to Claremont,1529,55,80,2.5,13.8,yes
+8314018005,277 E GREEN ST,Residential,Single,7511,1,1949,742845,76724,2,Claremont,A to Claremont,1472,55,80,2.5,13.8,yes
+8314018006,269 E GREEN ST,Residential,Single,7510,1,1950,402753,143638,2,Claremont,A to Claremont,1416,55,80,2.5,13.8,yes
+8314018007,263 E GREEN ST,Residential,Single,7510,1,1950,185500,109574,2,Claremont,A to Claremont,1359,55,80,2.5,13.8,yes
+8314024011,372 OAKDALE DR,Residential,Single,7532,2,1947,301211,228784,2,Claremont,A to Claremont,2273,55,80,2.5,13.8,yes
+8315008005,152 W OAK PARK DR,Residential,Single,7480,1,1952,496225,124048,2,Claremont,A to Claremont,2493,55,80,2.5,13.7,yes
+8313010914,,Government,Government Parcel,7458,0,,0,0,2,Claremont,A to Claremont,2253,55,80,2.5,13.7,no (public or institutional use)
+8313015033,419 YALE AVE,Commercial,Office Buildings,7467,0,1950,1071820,626112,2,Claremont,A to Claremont,1598,55,80,2.5,13.7,yes
+8314022020,407 OAKDALE DR,Residential,Single,7475,1,1947,95684,143539,2,Claremont,A to Claremont,2361,55,80,2.5,13.7,yes
+8315007007,472 SAINT BONAVENTURE AVE,Residential,Single,7393,1,1950,437653,127543,2,Claremont,A to Claremont,2335,55,80,2.5,13.6,yes
+8315025002,374 S ANNAPOLIS DR,Residential,Single,7425,1,1952,11712,126302,2,Claremont,A to Claremont,2300,55,80,2.5,13.6,yes
+8313016009,241 W 4TH ST,Residential,Two Units,7400,2,1922,49480,17715,2,Claremont,A to Claremont,1430,55,80,2.5,13.6,yes
+8313027025,748 W 1ST ST,Residential,Single,7412,6,2004,327594,328842,2,Claremont,A to Claremont,2495,55,80,2.5,13.6,yes
+8316023009,310 DE PAUL RD,Residential,Single,7358,1,1959,10468,44975,2,Claremont,A to Claremont,2631,55,80,2.5,13.5,yes
+8313024006,317 W GREEN ST,Residential,Single,5885,1,1950,234601,151093,2,Claremont,A to Claremont,956,65,100,3.0,13.5,yes
+8314014032,425 E ARROW HWY,Residential,Single,7347,1,1947,79633,119465,2,Claremont,A to Claremont,2224,55,80,2.5,13.5,yes
+8315023007,192 E ANNAPOLIS DR,Residential,Single,7303,1,1951,242916,186642,2,Claremont,A to Claremont,2032,55,80,2.5,13.4,yes
+8313014028,424 HARRISON AVE,Residential,Single,7309,1,1922,642600,275400,2,Claremont,A to Claremont,1885,55,80,2.5,13.4,yes
+8313018008,138 HARVARD AVE,Commercial,Professional Buildings,5818,0,1972,107967,253327,2,Claremont,A to Claremont,441,65,100,3.0,13.4,yes
+8313026003,206 W GREEN ST,Residential,Single,5818,1,1892,120700,164342,2,Claremont,A to Claremont,741,65,100,3.0,13.4,yes
+8314022002,229 S MILLS AVE,Residential,Single,7285,1,1947,169540,87319,2,Claremont,A to Claremont,2635,55,80,2.5,13.4,yes
+8314022003,223 S MILLS AVE,Residential,Single,7276,1,1947,534484,133592,2,Claremont,A to Claremont,2619,55,80,2.5,13.4,yes
+8314022004,215 S MILLS AVE,Residential,Single,7271,1,1947,584513,272328,2,Claremont,A to Claremont,2604,55,80,2.5,13.4,yes
+8314024012,360 OAKDALE DR,Residential,Single,7289,1,1947,14921,47529,2,Claremont,A to Claremont,2218,55,80,2.5,13.4,yes
+8315003003,257 W OAK PARK DR,Residential,Single,7252,1,1952,396568,236756,2,Claremont,A to Claremont,2382,55,80,2.5,13.3,yes
+8315004016,472 SPRINGFIELD ST,Residential,Single,7244,1,1952,433354,108331,2,Claremont,A to Claremont,2363,55,80,2.5,13.3,yes
+8315023001,118 E ANNAPOLIS DR,Residential,Single,7219,1,1952,305320,112035,2,Claremont,A to Claremont,1920,55,80,2.5,13.3,yes
+8309028004,535 N INDIAN HILL BLVD,Residential,Single,7250,1,1923,392032,52264,2,Claremont,A to Claremont,2330,55,80,2.5,13.3,yes
+8313026026,206 OLIVE ST,Residential,Two Units,5789,2,1949,191616,108802,2,Claremont,A to Claremont,891,65,100,3.0,13.3,yes
+8314014027,451 E ARROW HWY,Residential,Single,7265,1,1947,385310,102946,2,Claremont,A to Claremont,2602,55,80,2.5,13.3,yes
+8315008012,292 W OAK PARK DR,Residential,Single,7161,1,1952,695715,136604,2,Claremont,A to Claremont,2590,55,80,2.5,13.2,yes
+8316021013,444 LEWIS CT,Residential,Single,7172,1,1958,290034,253781,2,Claremont,A to Claremont,2437,55,80,2.5,13.2,yes
+8313014012,485 STANFORD DR,Residential,Two Units,7199,2,1951,159896,303811,2,Claremont,A to Claremont,2477,55,80,2.5,13.2,yes
+8314014028,443 E ARROW HWY,Residential,Single,7180,1,1947,95892,86910,2,Claremont,A to Claremont,2514,55,80,2.5,13.2,yes
+8315024025,119 E VILLANOVA DR,Residential,Single,7153,1,1952,381690,95413,2,Claremont,A to Claremont,1487,55,80,2.5,13.1,yes
+8315025001,240 E ANNAPOLIS DR,Residential,Single,7134,1,1952,516598,170137,2,Claremont,A to Claremont,2301,55,80,2.5,13.1,yes
+8315026012,373 WESTPOINT DR,Residential,Single,7159,1,1953,484579,121143,2,Claremont,A to Claremont,2495,55,80,2.5,13.1,yes
+8314022013,404 E ARROW HWY,Residential,Single,7148,1,1947,184272,88115,2,Claremont,A to Claremont,2172,55,80,2.5,13.1,yes
+8314022019,405 OAKDALE DR,Residential,Single,7126,1,1947,139238,97705,2,Claremont,A to Claremont,2311,55,80,2.5,13.1,yes
+8315003023,466 SAINT AUGUSTINE AVE,Residential,Single,7098,1,1952,664600,170400,2,Claremont,A to Claremont,2346,55,80,2.5,13.0,yes
+8315025008,318 S ANNAPOLIS DR,Residential,Single,7087,1,1952,242011,185950,2,Claremont,A to Claremont,1995,55,80,2.5,13.0,yes
+8315025038,234 CUCAMONGA AVE,Residential,Single,7090,1,1952,391336,174353,2,Claremont,A to Claremont,1808,55,80,2.5,13.0,yes
+8313014007,462 HARRISON AVE,Residential,Single,7099,1,1946,580291,301546,2,Claremont,A to Claremont,2322,55,80,2.5,13.0,yes
+8314018030,180 S COLLEGE AVE,Residential,Single,5684,1,1935,104044,236454,2,Claremont,A to Claremont,635,65,100,3.0,13.0,yes
+8315002003,481 SAINT AUGUSTINE AVE,Residential,Single,7039,1,1952,334937,180862,2,Claremont,A to Claremont,2399,55,80,2.5,12.9,yes
+8315030034,322 VICTORIA PL,Residential,Single,7024,1,1963,166113,67971,2,Claremont,A to Claremont,2633,55,80,2.5,12.9,yes
+8309025008,272 W 7TH ST,Residential,Single,7000,1,1903,591897,389773,2,Claremont,A to Claremont,2391,55,80,2.5,12.9,yes
+8313008027,,Commercial,Commercial,7015,0,,43520,0,2,Claremont,A to Claremont,1746,55,80,2.5,12.9,yes
+8313014005,450 HARRISON AVE,Residential,Single,7037,1,1946,974188,228392,2,Claremont,A to Claremont,2229,55,80,2.5,12.9,yes
+8315002007,451 SAINT AUGUSTINE AVE,Residential,Single,6982,1,1952,141982,91822,2,Claremont,A to Claremont,2138,55,80,2.5,12.8,yes
+8315008011,274 W OAK PARK DR,Residential,Single,6986,1,1952,265395,139685,2,Claremont,A to Claremont,2574,55,80,2.5,12.8,yes
+8309023002,727 N COLLEGE AVE,Residential,Single,6979,1,1937,1530000,418200,2,Claremont,A to Claremont,2603,55,80,2.5,12.8,yes
+8315003016,410 SAINT AUGUSTINE AVE,Residential,Single,6903,1,1952,544200,187803,2,Claremont,A to Claremont,1910,55,80,2.5,12.7,yes
+8316001006,331 S INDIAN HILL BLVD,Residential,Single,6864,1,1938,624240,14357,2,Claremont,A to Claremont,1857,55,80,2.5,12.6,yes
+8316001008,355 S INDIAN HILL BLVD,Residential,Single,6880,1,1939,67685,101544,2,Claremont,A to Claremont,1988,55,80,2.5,12.6,yes
+8316001009,363 S INDIAN HILL BLVD,Residential,Single,6880,1,1943,252705,102072,2,Claremont,A to Claremont,2032,55,80,2.5,12.6,yes
+8316022011,305 NOTRE DAME RD,Residential,Single,6877,1,1958,609408,202413,2,Claremont,A to Claremont,2321,55,80,2.5,12.6,yes
+8316022024,306 MARYGROVE RD,Residential,Single,6850,1,1959,435061,145014,2,Claremont,A to Claremont,2401,55,80,2.5,12.6,yes
+8315025013,319 SYCAMORE AVE,Residential,Single,6855,1,1952,261618,127325,2,Claremont,A to Claremont,2068,55,80,2.5,12.6,yes
+8313019004,200 YALE AVE,Commercial,"Restaurants, Cocktail Lounges",5498,0,1912,360737,360737,2,Claremont,A to Claremont,796,65,100,3.0,12.6,yes
+8314022016,351 OAKDALE DR,Residential,Single,6849,1,1949,403435,164779,2,Claremont,A to Claremont,2145,55,80,2.5,12.6,yes
+8314022018,401 OAKDALE DR,Residential,Single,6878,1,1947,143850,184856,2,Claremont,A to Claremont,2261,55,80,2.5,12.6,yes
+8315025010,238 CUCAMONGA AVE,Residential,Single,6845,1,1952,379859,201555,2,Claremont,A to Claremont,1916,55,80,2.5,12.6,yes
+8315003022,458 SAINT AUGUSTINE AVE,Residential,Single,6809,1,1952,11964,47229,2,Claremont,A to Claremont,2272,55,80,2.5,12.5,yes
+8316001005,323 S INDIAN HILL BLVD,Commercial,Office Buildings,6807,0,1981,595337,346377,2,Claremont,A to Claremont,1815,55,80,2.5,12.5,yes
+8309028017,530 BERKELEY AVE,Residential,Single,6807,1,1910,123504,146500,2,Claremont,A to Claremont,2602,55,80,2.5,12.5,yes
+8313020015,147 YALE AVE,Commercial,Stores,5424,0,,645440,353656,2,Claremont,A to Claremont,843,65,100,3.0,12.5,yes
+8314016900,,Government,Government Parcel,6815,0,,0,0,2,Claremont,A to Claremont,1654,55,80,2.5,12.5,no (public or institutional use)
+8315007002,414 SAINT BONAVENTURE AVE,Residential,Single,6735,1,1950,601615,269741,2,Claremont,A to Claremont,2010,55,80,2.5,12.4,yes
+8315007006,460 SAINT BONAVENTURE AVE,Residential,Single,6760,1,1950,11710,47965,2,Claremont,A to Claremont,2269,55,80,2.5,12.4,yes
+8315025027,235 E VILLANOVA DR,Residential,Single,6768,1,1951,273584,138558,2,Claremont,A to Claremont,1889,55,80,2.5,12.4,yes
+8309023003,721 N COLLEGE AVE,Residential,Two Units,6750,2,1910,22717,55485,2,Claremont,A to Claremont,2553,55,80,2.5,12.4,yes
+8313014006,456 HARRISON AVE,Residential,Single,6776,1,1946,15717,52728,2,Claremont,A to Claremont,2278,55,80,2.5,12.4,yes
+8313019008,230 YALE AVE,Commercial,"Restaurants, Cocktail Lounges",5407,0,1971,412052,62163,2,Claremont,A to Claremont,907,65,100,3.0,12.4,yes
+8315003005,211 W OAK PARK DR,Residential,Single,6722,1,1952,82846,84922,2,Claremont,A to Claremont,2375,55,80,2.5,12.3,yes
+8315005009,378 SPRINGFIELD ST,Residential,Single,6683,1,1952,335594,185800,2,Claremont,A to Claremont,1819,55,80,2.5,12.3,yes
+8315007004,440 SAINT BONAVENTURE AVE,Residential,Single,6712,1,1950,507376,126834,2,Claremont,A to Claremont,2140,55,80,2.5,12.3,yes
+8315008008,212 W OAK PARK DR,Residential,Single,6687,1,1952,480162,176761,2,Claremont,A to Claremont,2537,55,80,2.5,12.3,yes
+8316022010,304 NOTRE DAME RD,Residential,Single,6712,1,1958,388112,120622,2,Claremont,A to Claremont,2182,55,80,2.5,12.3,yes
+8315025011,246 CUCAMONGA AVE,Residential,Single,6714,1,1952,11710,58872,2,Claremont,A to Claremont,1979,55,80,2.5,12.3,yes
+8315003006,203 W OAK PARK DR,Residential,Single,6665,1,1952,309862,142305,2,Claremont,A to Claremont,2367,55,80,2.5,12.2,yes
+8315008006,176 W OAK PARK DR,Residential,Single,6634,1,1952,493033,123251,2,Claremont,A to Claremont,2514,55,80,2.5,12.2,yes
+8313013012,492 GRINNELL DR,Residential,Single,6617,1,1947,124360,70811,2,Claremont,A to Claremont,2339,55,80,2.5,12.2,yes
+8313014009,480 HARRISON AVE,Residential,Single,6626,1,1949,41413,124289,2,Claremont,A to Claremont,2418,55,80,2.5,12.2,yes
+8313014013,479 STANFORD DR,Residential,Single,6656,1,1950,645214,288647,2,Claremont,A to Claremont,2429,55,80,2.5,12.2,yes
+8315002015,401 SAINT AUGUSTINE AVE,Residential,Single,6569,1,1952,427465,199939,2,Claremont,A to Claremont,1736,55,80,2.5,12.1,yes
+8315003004,233 W OAK PARK DR,Residential,Single,6563,1,1952,552040,138010,2,Claremont,A to Claremont,2384,55,80,2.5,12.1,yes
+8315004012,440 SPRINGFIELD ST,Residential,Single,6606,1,1952,524758,131181,2,Claremont,A to Claremont,2122,55,80,2.5,12.1,yes
+8315004014,456 SPRINGFIELD ST,Residential,Single,6582,1,1952,584057,288163,2,Claremont,A to Claremont,2242,55,80,2.5,12.1,yes
+8315008007,204 W OAK PARK DR,Residential,Single,6603,1,1952,172282,104193,2,Claremont,A to Claremont,2528,55,80,2.5,12.1,yes
+8315023019,218 E VILLANOVA DR,Residential,Single,6599,1,1951,175086,114301,2,Claremont,A to Claremont,1869,55,80,2.5,12.1,yes
+8313013019,333 STANFORD DR,Residential,Single,6586,1,1952,346349,137536,2,Claremont,A to Claremont,1921,55,80,2.5,12.1,yes
+8313026002,212 W GREEN ST,Residential,Single,5282,1,1947,177193,173379,2,Claremont,A to Claremont,764,65,100,3.0,12.1,yes
+8313026027,250 W GREEN ST,Residential,Two Units,5270,2,1949,543088,293184,2,Claremont,A to Claremont,860,65,100,3.0,12.1,yes
+8315005001,302 SPRINGFIELD ST,Residential,Single,6565,1,1952,284591,86445,2,Claremont,A to Claremont,1340,55,80,2.5,12.1,yes
+8315002001,495 SAINT AUGUSTINE AVE,Residential,Single,6517,1,1952,76354,114540,2,Claremont,A to Claremont,2511,55,80,2.5,12.0,yes
+8315002012,413 SAINT AUGUSTINE AVE,Residential,Single,6517,1,1952,112435,81034,2,Claremont,A to Claremont,1829,55,80,2.5,12.0,yes
+8315005006,346 SPRINGFIELD ST,Residential,Single,6513,1,1952,204166,133037,2,Claremont,A to Claremont,1639,55,80,2.5,12.0,yes
+8315007003,426 SAINT BONAVENTURE AVE,Residential,Single,6535,1,1950,133026,74660,2,Claremont,A to Claremont,2076,55,80,2.5,12.0,yes
+8315007005,452 SAINT BONAVENTURE AVE,Residential,Single,6540,1,1950,434212,134001,2,Claremont,A to Claremont,2206,55,80,2.5,12.0,yes
+8315023018,222 E VILLANOVA DR,Residential,Single,6560,1,1951,479059,266192,2,Claremont,A to Claremont,1904,55,80,2.5,12.0,yes
+8315024020,179 E VILLANOVA DR,Residential,Single,6555,1,1952,310868,191540,2,Claremont,A to Claremont,1637,55,80,2.5,12.0,yes
+8315024029,351 S VILLANOVA DR,Residential,Single,6521,1,1951,30689,82452,2,Claremont,A to Claremont,1734,55,80,2.5,12.0,yes
+8315025029,225 E VILLANOVA DR,Residential,Single,6538,1,1952,17751,47792,2,Claremont,A to Claremont,1807,55,80,2.5,12.0,yes
+8313013014,463 GRINNELL DR,Residential,Single,6512,1,1948,15223,47866,2,Claremont,A to Claremont,2156,55,80,2.5,12.0,yes
+8313014014,471 STANFORD DR,Residential,Single,6511,1,1950,795906,212241,2,Claremont,A to Claremont,2381,55,80,2.5,12.0,yes
+8315006020,106 W ARROW HWY,Residential,Single,6539,1,1950,122836,43195,2,Claremont,A to Claremont,1342,55,80,2.5,12.0,yes
+8314022017,369 OAKDALE DR,Residential,Single,6530,1,1947,71670,107314,2,Claremont,A to Claremont,2210,55,80,2.5,12.0,yes
+8315002002,487 SAINT AUGUSTINE AVE,Residential,Single,6472,1,1952,576901,198196,2,Claremont,A to Claremont,2455,55,80,2.5,11.9,yes
+8315002013,409 SAINT AUGUSTINE AVE,Residential,Single,6475,1,1952,11964,40468,2,Claremont,A to Claremont,1780,55,80,2.5,11.9,yes
+8315003007,204 CREIGHTON CIR,Residential,Single,6457,1,1952,360670,90160,2,Claremont,A to Claremont,2270,55,80,2.5,11.9,yes
+8315007001,406 SAINT BONAVENTURE AVE,Residential,Single,6504,1,1950,239312,107830,2,Claremont,A to Claremont,1946,55,80,2.5,11.9,yes
+8315008009,236 W OAK PARK DR,Residential,Single,6483,1,1952,398653,161564,2,Claremont,A to Claremont,2548,55,80,2.5,11.9,yes
+8315008010,258 W OAK PARK DR,Residential,Single,6484,1,1952,473516,223597,2,Claremont,A to Claremont,2560,55,80,2.5,11.9,yes
+8315023020,212 E VILLANOVA DR,Residential,Single,6486,1,1951,152524,82607,2,Claremont,A to Claremont,1840,55,80,2.5,11.9,yes
+8315023026,332 S VILLANOVA DR,Residential,Single,6502,1,1952,230686,115862,2,Claremont,A to Claremont,1689,55,80,2.5,11.9,yes
+8315023035,221 E ANNAPOLIS DR,Residential,Single,6495,1,1952,124084,119193,2,Claremont,A to Claremont,1991,55,80,2.5,11.9,yes
+8315025005,348 S ANNAPOLIS DR,Residential,Single,6486,1,1952,523665,130907,2,Claremont,A to Claremont,2138,55,80,2.5,11.9,yes
+8315025009,310 S ANNAPOLIS DR,Residential,Single,6470,1,1952,163656,79310,2,Claremont,A to Claremont,1950,55,80,2.5,11.9,yes
+8309026007,690 N INDIAN HILL BLVD,Residential,Single,6500,1,1922,193024,89361,2,Claremont,A to Claremont,2616,55,80,2.5,11.9,yes
+8309026009,680 N INDIAN HILL BLVD,Residential,Two Units,6500,2,1957,591897,361055,2,Claremont,A to Claremont,2571,55,80,2.5,11.9,yes
+8313008007,244 BUCKNELL AVE,Residential,Two Units,6477,2,1958,15787,46839,2,Claremont,A to Claremont,1800,55,80,2.5,11.9,yes
+8313013018,439 GRINNELL DR,Residential,Single,6465,1,1952,105921,105838,2,Claremont,A to Claremont,1961,55,80,2.5,11.9,yes
+8313014004,444 HARRISON AVE,Residential,Single,6456,2,1947,591897,229684,2,Claremont,A to Claremont,2185,55,80,2.5,11.9,yes
+8313014017,453 STANFORD DR,Residential,Single,6460,1,1951,544543,177566,2,Claremont,A to Claremont,2242,55,80,2.5,11.9,yes
+8315006001,302 SAINT BONAVENTURE AVE,Residential,Single,6485,1,1950,225223,104281,2,Claremont,A to Claremont,1336,55,80,2.5,11.9,yes
+8315003017,418 SAINT AUGUSTINE AVE,Residential,Single,6449,1,1952,683334,133379,2,Claremont,A to Claremont,1962,55,80,2.5,11.8,yes
+8315003018,426 SAINT AUGUSTINE AVE,Residential,Single,6438,1,1952,180650,51125,2,Claremont,A to Claremont,2027,55,80,2.5,11.8,yes
+8315004011,426 SPRINGFIELD ST,Residential,Single,6415,1,1952,455129,164982,2,Claremont,A to Claremont,2062,55,80,2.5,11.8,yes
+8315005004,326 SPRINGFIELD ST,Residential,Single,6448,1,1952,574300,143575,2,Claremont,A to Claremont,1519,55,80,2.5,11.8,yes
+8315005005,334 SPRINGFIELD ST,Residential,Single,6419,1,1952,429359,162531,2,Claremont,A to Claremont,1579,55,80,2.5,11.8,yes
+8315005007,354 SPRINGFIELD ST,Residential,Single,6447,1,1952,133173,62339,2,Claremont,A to Claremont,1700,55,80,2.5,11.8,yes
+8315023015,335 S ANNAPOLIS DR,Residential,Single,6434,1,1951,204151,86678,2,Claremont,A to Claremont,2016,55,80,2.5,11.8,yes
+8315023016,230 E VILLANOVA DR,Residential,Single,6402,1,1951,277129,163083,2,Claremont,A to Claremont,1977,55,80,2.5,11.8,yes
+8315023033,209 E ANNAPOLIS DR,Residential,Single,6416,1,1951,173666,92049,2,Claremont,A to Claremont,1929,55,80,2.5,11.8,yes
+8315024011,110 E ARROW HWY,Residential,Single,6440,1,1952,373357,137295,2,Claremont,A to Claremont,1394,55,80,2.5,11.8,yes
+8315024016,190 E ARROW HWY,Residential,Single,6425,1,1908,10969,80726,2,Claremont,A to Claremont,1521,55,80,2.5,11.8,yes
+8315024021,167 E VILLANOVA DR,Residential,Single,6452,1,1952,639175,237592,2,Claremont,A to Claremont,1606,55,80,2.5,11.8,yes
+8315024028,345 S VILLANOVA DR,Residential,Single,6452,1,1951,521455,140990,2,Claremont,A to Claremont,1672,55,80,2.5,11.8,yes
+8315026016,325 WESTPOINT DR,Residential,Single,6447,1,1953,392280,98065,2,Claremont,A to Claremont,2260,55,80,2.5,11.8,yes
+8313013020,436 STANFORD DR,Residential,Single,6415,1,1950,580291,174084,2,Claremont,A to Claremont,1981,55,80,2.5,11.8,yes
+8313014015,465 STANFORD DR,Residential,Single,6398,1,1949,69500,123826,2,Claremont,A to Claremont,2334,55,80,2.5,11.8,yes
+8313014019,443 STANFORD DR,Residential,Single,6420,1,1950,232281,187367,2,Claremont,A to Claremont,2150,55,80,2.5,11.8,yes
+8315004010,414 SPRINGFIELD ST,Residential,Single,6389,1,1952,495287,123818,2,Claremont,A to Claremont,2002,55,80,2.5,11.7,yes
+8315005002,310 SPRINGFIELD ST,Residential,Single,6380,1,1952,412904,103222,2,Claremont,A to Claremont,1402,55,80,2.5,11.7,yes
+8315023003,134 E ANNAPOLIS DR,Residential,Single,6356,1,1951,11710,36221,2,Claremont,A to Claremont,1941,55,80,2.5,11.7,yes
+8315023017,226 E VILLANOVA DR,Residential,Single,6374,1,1952,397672,141708,2,Claremont,A to Claremont,1941,55,80,2.5,11.7,yes
+8315023038,351 S ANNAPOLIS DR,Residential,Single,6351,1,1951,81225,131359,2,Claremont,A to Claremont,2097,55,80,2.5,11.7,yes
+8315024012,118 E ARROW HWY,Residential,Single,6360,1,1952,271678,108588,2,Claremont,A to Claremont,1415,55,80,2.5,11.7,yes
+8315024022,151 E VILLANOVA DR,Residential,Single,6369,1,1951,331568,213975,2,Claremont,A to Claremont,1578,55,80,2.5,11.7,yes
+8315025004,352 S ANNAPOLIS DR,Residential,Single,6394,1,1952,11710,67757,2,Claremont,A to Claremont,2187,55,80,2.5,11.7,yes
+8315025007,326 S ANNAPOLIS DR,Residential,Single,6347,1,1952,124556,138803,2,Claremont,A to Claremont,2046,55,80,2.5,11.7,yes
+8315025012,311 SYCAMORE AVE,Residential,Single,6392,1,1952,481412,258170,2,Claremont,A to Claremont,2025,55,80,2.5,11.7,yes
+8313010079,108 HOPE ST,Residential,Single,6362,2,2007,60927,696349,2,Claremont,A to Claremont,2354,55,80,2.5,11.7,yes
+8313013008,468 GRINNELL DR,Residential,Single,6360,1,1948,105406,93696,2,Claremont,A to Claremont,2126,55,80,2.5,11.7,yes
+8313013009,474 GRINNELL DR,Residential,Single,6346,1,1947,65699,103314,2,Claremont,A to Claremont,2178,55,80,2.5,11.7,yes
+8313013010,480 GRINNELL DR,Residential,Single,6364,1,1947,251128,135901,2,Claremont,A to Claremont,2232,55,80,2.5,11.7,yes
+8313013017,445 GRINNELL DR,Residential,Single,6374,1,1952,106033,123988,2,Claremont,A to Claremont,2010,55,80,2.5,11.7,yes
+8313013025,464 STANFORD DR,Residential,Single,6398,1,1954,32963,139454,2,Claremont,A to Claremont,2217,55,80,2.5,11.7,yes
+8315002008,445 SAINT AUGUSTINE AVE,Residential,Single,6323,1,1952,149501,28228,2,Claremont,A to Claremont,2078,55,80,2.5,11.6,yes
+8315003019,434 SAINT AUGUSTINE AVE,Residential,Single,6313,1,1952,113232,126594,2,Claremont,A to Claremont,2087,55,80,2.5,11.6,yes
+8315003020,442 SAINT AUGUSTINE AVE,Residential,Single,6318,1,1952,684200,155800,2,Claremont,A to Claremont,2145,55,80,2.5,11.6,yes
+8315003021,450 SAINT AUGUSTINE AVE,Residential,Single,6331,1,1952,379658,169957,2,Claremont,A to Claremont,2205,55,80,2.5,11.6,yes
+8315004015,464 SPRINGFIELD ST,Residential,Single,6313,1,1952,501799,125441,2,Claremont,A to Claremont,2304,55,80,2.5,11.6,yes
+8315005008,366 SPRINGFIELD ST,Residential,Single,6327,1,1952,235624,164188,2,Claremont,A to Claremont,1760,55,80,2.5,11.6,yes
+8315023002,126 E ANNAPOLIS DR,Residential,Single,6313,1,1951,283389,151953,2,Claremont,A to Claremont,1937,55,80,2.5,11.6,yes
+8315023006,178 E ANNAPOLIS DR,Residential,Single,6322,1,1951,224210,123851,2,Claremont,A to Claremont,2007,55,80,2.5,11.6,yes
+8315023036,225 E ANNAPOLIS DR,Residential,Single,6299,1,1951,470716,154657,2,Claremont,A to Claremont,2026,55,80,2.5,11.6,yes
+8315023037,229 E ANNAPOLIS DR,Residential,Single,6325,1,1951,551145,197368,2,Claremont,A to Claremont,2061,55,80,2.5,11.6,yes
+8315024014,138 E ARROW HWY,Residential,Single,6305,1,1951,369791,85334,2,Claremont,A to Claremont,1463,55,80,2.5,11.6,yes
+8315024015,150 E ARROW HWY,Residential,Single,6330,1,1951,60095,90160,2,Claremont,A to Claremont,1491,55,80,2.5,11.6,yes
+8315024023,139 E VILLANOVA DR,Residential,Single,6296,1,1951,717162,149838,2,Claremont,A to Claremont,1551,55,80,2.5,11.6,yes
+8315025016,347 SYCAMORE AVE,Residential,Single,6333,1,1952,345817,106226,2,Claremont,A to Claremont,2206,55,80,2.5,11.6,yes
+8315025018,359 SYCAMORE AVE,Residential,Single,6301,1,1952,448784,117322,2,Claremont,A to Claremont,2300,55,80,2.5,11.6,yes
+8315025020,385 SYCAMORE AVE,Residential,Single,6310,1,1952,492386,162418,2,Claremont,A to Claremont,2397,55,80,2.5,11.6,yes
+8313011003,243 OBERLIN AVE,Commercial,Office Buildings,6316,0,2016,577099,406780,2,Claremont,A to Claremont,1670,55,80,2.5,11.6,yes
+8313013015,457 GRINNELL DR,Residential,Single,6332,1,1948,29190,188376,2,Claremont,A to Claremont,2107,55,80,2.5,11.6,yes
+8313013021,440 STANFORD DR,Residential,Single,6296,1,1951,116319,166224,2,Claremont,A to Claremont,2029,55,80,2.5,11.6,yes
+8313014029,420 HARRISON AVE,Residential,Single,6339,1,1910,796000,429000,2,Claremont,A to Claremont,1852,55,80,2.5,11.6,yes
+8313019902,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,5057,0,,0,0,2,Claremont,A to Claremont,440,65,100,3.0,11.6,yes
+8313024009,188 S INDIAN HILL BLVD,Residential,Single,5036,1,1917,496834,110406,2,Claremont,A to Claremont,1039,65,100,3.0,11.6,yes
+8315002011,419 SAINT AUGUSTINE AVE,Residential,Single,6263,2,1952,147102,315146,2,Claremont,A to Claremont,1891,55,80,2.5,11.5,yes
+8315003008,212 CREIGHTON CIR,Residential,Single,6237,1,1952,468426,178751,2,Claremont,A to Claremont,2276,55,80,2.5,11.5,yes
+8315004013,448 SPRINGFIELD ST,Residential,Single,6273,1,1952,151896,95929,2,Claremont,A to Claremont,2184,55,80,2.5,11.5,yes
+8315005010,117 COE ST,Residential,Single,6272,1,1950,123435,120395,2,Claremont,A to Claremont,1816,55,80,2.5,11.5,yes
+8315007010,471 S COLLEGE AVE,Residential,Single,6249,1,1950,47986,74264,2,Claremont,A to Claremont,2369,55,80,2.5,11.5,yes
+8315023009,214 E ANNAPOLIS DR,Residential,Single,6260,1,1951,60095,198800,2,Claremont,A to Claremont,2090,55,80,2.5,11.5,yes
+8315023021,196 E VILLANOVA DR,Residential,Single,6241,1,1951,201331,245697,2,Claremont,A to Claremont,1813,55,80,2.5,11.5,yes
+8315023027,350 S VILLANOVA DR,Residential,Single,6254,1,1951,214111,87233,2,Claremont,A to Claremont,1778,55,80,2.5,11.5,yes
+8315023034,217 E ANNAPOLIS DR,Residential,Single,6276,1,1951,417047,252970,2,Claremont,A to Claremont,1959,55,80,2.5,11.5,yes
+8315023039,164 E ANNAPOLIS DR,Residential,Single,6280,1,1951,350614,148376,2,Claremont,A to Claremont,1983,55,80,2.5,11.5,yes
+8315024001,390 S COLLEGE AVE,Residential,Single,6246,1,1951,394047,32826,2,Claremont,A to Claremont,1899,55,80,2.5,11.5,yes
+8315024031,379 S VILLANOVA DR,Residential,Single,6277,1,1951,116437,92203,2,Claremont,A to Claremont,1860,55,80,2.5,11.5,yes
+8315025006,334 S ANNAPOLIS DR,Residential,Single,6283,1,1952,326518,81625,2,Claremont,A to Claremont,2091,55,80,2.5,11.5,yes
+8315025014,325 SYCAMORE AVE,Residential,Single,6271,1,1952,383206,314313,2,Claremont,A to Claremont,2116,55,80,2.5,11.5,yes
+8315025017,351 SYCAMORE AVE,Residential,Single,6266,1,1952,141301,108938,2,Claremont,A to Claremont,2253,55,80,2.5,11.5,yes
+8313008014,445 W ARROW HWY,Residential,Single,6266,1,1932,350227,149913,2,Claremont,A to Claremont,1747,55,80,2.5,11.5,yes
+8313013016,451 GRINNELL DR,Residential,Single,6288,1,1948,36506,145714,2,Claremont,A to Claremont,2058,55,80,2.5,11.5,yes
+8313013024,458 STANFORD DR,Residential,Single,6240,1,1951,212454,208379,2,Claremont,A to Claremont,2169,55,80,2.5,11.5,yes
+8313019005,212 YALE AVE,Commercial,Office Buildings,5019,0,1925,842724,457776,2,Claremont,A to Claremont,820,65,100,3.0,11.5,yes
+8314018026,130 S COLLEGE AVE,Residential,Single,5013,1,1980,501981,200791,2,Claremont,A to Claremont,472,65,100,3.0,11.5,yes
+8314018027,140 S COLLEGE AVE,Residential,Single,5000,1,1940,370090,163158,2,Claremont,A to Claremont,510,65,100,3.0,11.5,yes
+8314018028,150 S COLLEGE AVE,Residential,Single,5000,1,1940,532705,355136,2,Claremont,A to Claremont,550,65,100,3.0,11.5,yes
+8314018029,160 S COLLEGE AVE,Residential,Single,5000,1,1940,502416,75687,2,Claremont,A to Claremont,592,65,100,3.0,11.5,yes
+8315002009,437 SAINT AUGUSTINE AVE,Residential,Single,6221,1,1952,149726,55834,2,Claremont,A to Claremont,2017,55,80,2.5,11.4,yes
+8315004001,473 SAINT BONAVENTURE ST,Residential,Single,6195,1,1950,619582,235536,2,Claremont,A to Claremont,2360,55,80,2.5,11.4,yes
+8315004005,433 SAINT BONAVENTURE ST,Residential,Single,6194,1,1950,191385,126757,2,Claremont,A to Claremont,2119,55,80,2.5,11.4,yes
+8315004009,406 SPRINGFIELD ST,Residential,Single,6228,1,1952,424861,243976,2,Claremont,A to Claremont,1943,55,80,2.5,11.4,yes
+8315006008,366 SAINT BONAVENTURE AVE,Residential,Single,6191,1,1950,586460,149591,2,Claremont,A to Claremont,1758,55,80,2.5,11.4,yes
+8315023004,150 E ANNAPOLIS DR,Residential,Single,6229,1,1951,11712,78604,2,Claremont,A to Claremont,1961,55,80,2.5,11.4,yes
+8315023010,218 E ANNAPOLIS DR,Residential,Single,6232,1,1951,82846,102644,2,Claremont,A to Claremont,2120,55,80,2.5,11.4,yes
+8315023011,222 E ANNAPOLIS DR,Residential,Single,6216,1,1952,84030,112497,2,Claremont,A to Claremont,2151,55,80,2.5,11.4,yes
+8315023013,230 E ANNAPOLIS DR,Residential,Single,6210,1,1951,110152,93701,2,Claremont,A to Claremont,2214,55,80,2.5,11.4,yes
+8315023014,236 E ANNAPOLIS DR,Residential,Single,6202,1,1951,24943,68070,2,Claremont,A to Claremont,2248,55,80,2.5,11.4,yes
+8315023023,170 E VILLANOVA DR,Residential,Single,6190,1,1952,447171,209714,2,Claremont,A to Claremont,1757,55,80,2.5,11.4,yes
+8315024026,321 S VILLANOVA DR,Residential,Single,6223,1,1951,138885,143274,2,Claremont,A to Claremont,1519,55,80,2.5,11.4,yes
+8315025019,373 SYCAMORE AVE,Residential,Single,6201,1,1952,374748,146244,2,Claremont,A to Claremont,2349,55,80,2.5,11.4,yes
+8315025028,231 E VILLANOVA DR,Residential,Single,6194,1,1951,142647,106591,2,Claremont,A to Claremont,1848,55,80,2.5,11.4,yes
+8313013007,462 GRINNELL DR,Residential,Five or more apartments,6183,5,1948,557756,334654,2,Claremont,A to Claremont,2075,55,80,2.5,11.4,yes
+8313013011,486 GRINNELL DR,Residential,Single,6198,1,1947,77914,124174,2,Claremont,A to Claremont,2286,55,80,2.5,11.4,yes
+8313013022,446 STANFORD DR,Residential,Single,6225,1,1951,356102,234439,2,Claremont,A to Claremont,2075,55,80,2.5,11.4,yes
+8313014016,459 STANFORD DR,Residential,Single,6205,1,1950,266078,82463,2,Claremont,A to Claremont,2289,55,80,2.5,11.4,yes
+8315005003,318 SPRINGFIELD ST,Residential,Single,6179,1,1952,300861,179678,2,Claremont,A to Claremont,1462,55,80,2.5,11.3,yes
+8315006009,378 SAINT BONAVENTURE AVE,Residential,Single,6166,1,1950,47179,70679,2,Claremont,A to Claremont,1819,55,80,2.5,11.3,yes
+8315023025,148 E VILLANOVA DR,Residential,Single,6140,1,1952,409184,173732,2,Claremont,A to Claremont,1707,55,80,2.5,11.3,yes
+8315024003,366 S COLLEGE AVE,Residential,Single,6174,1,1951,192909,44080,2,Claremont,A to Claremont,1780,55,80,2.5,11.3,yes
+8315024006,334 S COLLEGE AVE,Residential,Single,6140,1,1951,495845,128839,2,Claremont,A to Claremont,1603,55,80,2.5,11.3,yes
+8315024007,326 S COLLEGE AVE,Residential,Single,6128,1,1951,352977,165920,2,Claremont,A to Claremont,1543,55,80,2.5,11.3,yes
+8315025015,333 SYCAMORE AVE,Residential,Single,6131,1,1952,96021,160754,2,Claremont,A to Claremont,2161,55,80,2.5,11.3,yes
+8313013023,452 STANFORD DR,Residential,Single,6130,1,1951,145345,245990,2,Claremont,A to Claremont,2122,55,80,2.5,11.3,yes
+8315002010,425 SAINT AUGUSTINE AVE,Residential,Single,6096,1,1952,344556,135999,2,Claremont,A to Claremont,1958,55,80,2.5,11.2,yes
+8315004006,429 SAINT BONAVENTURE ST,Residential,Single,6078,1,1950,569358,142338,2,Claremont,A to Claremont,2058,55,80,2.5,11.2,yes
+8315006005,334 SAINT BONAVENTURE AVE,Residential,Single,6093,1,1950,206040,34931,2,Claremont,A to Claremont,1579,55,80,2.5,11.2,yes
+8315023008,206 E ANNAPOLIS DR,Residential,Single,6100,1,1951,528521,156004,2,Claremont,A to Claremont,2063,55,80,2.5,11.2,yes
+8315023012,226 E ANNAPOLIS DR,Residential,Single,6073,1,1951,277931,193604,2,Claremont,A to Claremont,2182,55,80,2.5,11.2,yes
+8315023022,184 E VILLANOVA DR,Residential,Single,6098,1,1952,226377,344361,2,Claremont,A to Claremont,1784,55,80,2.5,11.2,yes
+8315023024,162 E VILLANOVA DR,Residential,Single,6115,1,1952,149039,80507,2,Claremont,A to Claremont,1731,55,80,2.5,11.2,yes
+8315023030,175 E ANNAPOLIS DR,Residential,Single,6108,1,1951,225276,48887,2,Claremont,A to Claremont,1847,55,80,2.5,11.2,yes
+8315023032,195 E ANNAPOLIS DR,Residential,Single,6074,1,1951,101777,100148,2,Claremont,A to Claremont,1901,55,80,2.5,11.2,yes
+8315024002,378 S COLLEGE AVE,Residential,Single,6073,1,1951,290034,233241,2,Claremont,A to Claremont,1840,55,80,2.5,11.2,yes
+8315024004,354 S COLLEGE AVE,Residential,Single,6124,1,1951,445903,111501,2,Claremont,A to Claremont,1720,55,80,2.5,11.2,yes
+8313014002,434 HARRISON AVE,Residential,Single,6124,1,1948,457694,174799,2,Claremont,A to Claremont,2104,55,80,2.5,11.2,yes
+8313014018,449 STANFORD DR,Residential,Single,6125,1,1952,361606,292511,2,Claremont,A to Claremont,2197,55,80,2.5,11.2,yes
+8315005018,307 SAINT BONAVENTURE ST,Residential,Single,6103,1,1950,106086,118287,2,Claremont,A to Claremont,1334,55,80,2.5,11.2,yes
+8315004007,417 SAINT BONAVENTURE ST,Residential,Single,6021,1,1950,67685,101541,2,Claremont,A to Claremont,1999,55,80,2.5,11.1,yes
+8315006003,318 SAINT BONAVENTURE AVE,Residential,Single,6050,1,1950,509110,203677,2,Claremont,A to Claremont,1460,55,80,2.5,11.1,yes
+8315006007,354 SAINT BONAVENTURE AVE,Residential,Single,6050,1,1950,397616,175923,2,Claremont,A to Claremont,1699,55,80,2.5,11.1,yes
+8315006016,333 S COLLEGE AVE,Residential,Single,6027,1,1950,41413,102531,2,Claremont,A to Claremont,1586,55,80,2.5,11.1,yes
+8315007015,429 S COLLEGE AVE,Residential,Single,6029,1,1950,11712,44475,2,Claremont,A to Claremont,2071,55,80,2.5,11.1,yes
+8315023028,143 E ANNAPOLIS DR,Residential,Single,6065,1,1951,199947,130027,2,Claremont,A to Claremont,1800,55,80,2.5,11.1,yes
+8315024008,318 S COLLEGE AVE,Residential,Single,6044,1,1951,182887,93742,2,Claremont,A to Claremont,1485,55,80,2.5,11.1,yes
+8315024009,310 S COLLEGE AVE,Residential,Single,6054,1,1952,110994,166508,2,Claremont,A to Claremont,1426,55,80,2.5,11.1,yes
+8315024013,126 E ARROW HWY,Residential,Single,6053,1,1951,199982,31140,2,Claremont,A to Claremont,1438,55,80,2.5,11.1,yes
+8315024030,367 S VILLANOVA DR,Residential,Single,6036,1,1951,464232,185691,2,Claremont,A to Claremont,1796,55,80,2.5,11.1,yes
+8315004003,457 SAINT BONAVENTURE ST,Residential,Single,5995,1,1950,426278,316489,2,Claremont,A to Claremont,2240,55,80,2.5,11.0,yes
+8315005012,353 SAINT BONAVENTURE ST,Residential,Single,6002,2,1950,476269,261392,2,Claremont,A to Claremont,1696,55,80,2.5,11.0,yes
+8315005013,345 SAINT BONAVENTURE ST,Residential,Single,5965,1,1950,214401,174835,2,Claremont,A to Claremont,1636,55,80,2.5,11.0,yes
+8315005015,325 SAINT BONAVENTURE ST,Residential,Single,5991,1,1950,11710,34980,2,Claremont,A to Claremont,1515,55,80,2.5,11.0,yes
+8315005017,311 SAINT BONAVENTURE ST,Residential,Single,5990,1,1950,208837,74426,2,Claremont,A to Claremont,1397,55,80,2.5,11.0,yes
+8315006006,346 SAINT BONAVENTURE AVE,Residential,Single,5994,1,1950,389284,230141,2,Claremont,A to Claremont,1639,55,80,2.5,11.0,yes
+8315006012,379 S COLLEGE AVE,Residential,Single,5971,1,1950,265754,147867,2,Claremont,A to Claremont,1826,55,80,2.5,11.0,yes
+8315006013,365 S COLLEGE AVE,Residential,Single,5971,1,1950,134466,129353,2,Claremont,A to Claremont,1765,55,80,2.5,11.0,yes
+8315006018,319 S COLLEGE AVE,Residential,Single,6001,1,1950,512734,128177,2,Claremont,A to Claremont,1467,55,80,2.5,11.0,yes
+8315023029,161 E ANNAPOLIS DR,Residential,Single,6001,1,1951,249311,135028,2,Claremont,A to Claremont,1823,55,80,2.5,11.0,yes
+8315024024,127 E VILLANOVA DR,Residential,Single,5983,1,1951,11712,37219,2,Claremont,A to Claremont,1525,55,80,2.5,11.0,yes
+8309029010,354 W 6TH ST,Residential,Single,6000,1,1908,81889,122840,2,Claremont,A to Claremont,2230,55,80,2.5,11.0,yes
+8309029011,360 W 6TH ST,Residential,Single,6000,1,1922,140117,201291,2,Claremont,A to Claremont,2261,55,80,2.5,11.0,yes
+8309029012,590 N INDIAN HILL BLVD,Residential,Single,6000,1,1922,248617,191582,2,Claremont,A to Claremont,2293,55,80,2.5,11.0,yes
+8313026014,266 OLIVE ST,Residential,Single,4800,1,1952,534400,80600,2,Claremont,A to Claremont,1310,65,100,3.0,11.0,yes
+8315002014,405 SAINT AUGUSTINE AVE,Residential,Single,5951,1,1952,231593,180870,2,Claremont,A to Claremont,1750,55,80,2.5,10.9,yes
+8315005014,333 SAINT BONAVENTURE ST,Residential,Single,5953,1,1950,288886,154487,2,Claremont,A to Claremont,1576,55,80,2.5,10.9,yes
+8315006002,310 SAINT BONAVENTURE AVE,Residential,Single,5937,1,1950,179917,85931,2,Claremont,A to Claremont,1401,55,80,2.5,10.9,yes
+8315006014,353 S COLLEGE AVE,Residential,Single,5959,1,1950,418006,104491,2,Claremont,A to Claremont,1705,55,80,2.5,10.9,yes
+8315023031,183 E ANNAPOLIS DR,Residential,Single,5922,1,1951,11710,35226,2,Claremont,A to Claremont,1874,55,80,2.5,10.9,yes
+8315024005,346 S COLLEGE AVE,Residential,Single,5935,1,1951,431505,151409,2,Claremont,A to Claremont,1662,55,80,2.5,10.9,yes
+8315024027,333 S VILLANOVA DR,Residential,Single,5914,1,1951,11710,36976,2,Claremont,A to Claremont,1608,55,80,2.5,10.9,yes
+8313014020,439 STANFORD DR,Residential,Single,5951,1,1950,578340,247860,2,Claremont,A to Claremont,2106,55,80,2.5,10.9,yes
+8313026001,238 W GREEN ST,Residential,Single,4748,1,1928,9965,20468,2,Claremont,A to Claremont,787,65,100,3.0,10.9,yes
+8313026028,246 W GREEN ST,Residential,Single,4748,1,1948,122613,138516,2,Claremont,A to Claremont,834,65,100,3.0,10.9,yes
+8315024010,108 E ARROW HWY,Residential,Single,5928,1,1952,170563,78040,2,Claremont,A to Claremont,1371,55,80,2.5,10.9,yes
+8315004008,116 COE ST,Residential,Single,5898,1,1950,192419,55909,2,Claremont,A to Claremont,1940,55,80,2.5,10.8,yes
+8315006010,386 SAINT BONAVENTURE AVE,Residential,Single,5876,1,1950,219733,26065,2,Claremont,A to Claremont,1880,55,80,2.5,10.8,yes
+8315006019,311 S COLLEGE AVE,Residential,Single,5902,1,1950,145611,123640,2,Claremont,A to Claremont,1408,55,80,2.5,10.8,yes
+8315007012,457 S COLLEGE AVE,Residential,Single,5859,1,1950,637053,110406,2,Claremont,A to Claremont,2251,55,80,2.5,10.8,yes
+8315007013,445 S COLLEGE AVE,Residential,Single,5855,1,1950,149861,215088,2,Claremont,A to Claremont,2191,55,80,2.5,10.8,yes
+8315007016,417 S COLLEGE AVE,Residential,Single,5906,1,1950,237964,129109,2,Claremont,A to Claremont,2010,55,80,2.5,10.8,yes
+8315024019,185 E VILLANOVA DR,Residential,Single,5880,1,1952,446358,171647,2,Claremont,A to Claremont,1671,55,80,2.5,10.8,yes
+8315025003,360 S ANNAPOLIS DR,Residential,Single,5867,1,1952,472085,140329,2,Claremont,A to Claremont,2235,55,80,2.5,10.8,yes
+8315005011,365 SAINT BONAVENTURE ST,Residential,Single,5829,1,1950,507376,182374,2,Claremont,A to Claremont,1757,55,80,2.5,10.7,yes
+8315006004,326 SAINT BONAVENTURE AVE,Residential,Single,5852,1,1950,165825,98506,2,Claremont,A to Claremont,1520,55,80,2.5,10.7,yes
+8315006015,345 S COLLEGE AVE,Residential,Single,5839,1,1950,329150,79647,2,Claremont,A to Claremont,1646,55,80,2.5,10.7,yes
+8315007014,433 S COLLEGE AVE,Residential,Single,5817,1,1950,119857,94865,2,Claremont,A to Claremont,2132,55,80,2.5,10.7,yes
+8309026008,370 W 7TH ST,Residential,Two Units,5851,2,1939,598556,273306,2,Claremont,A to Claremont,2534,55,80,2.5,10.7,yes
+8313014036,,Residential,Single,5814,0,2004,224917,23673,2,Claremont,A to Claremont,1795,55,80,2.5,10.7,yes
+8315004002,465 SAINT BONAVENTURE ST,Residential,Single,5769,1,1950,42237,122545,2,Claremont,A to Claremont,2301,55,80,2.5,10.6,yes
+8315004004,445 SAINT BONAVENTURE ST,Residential,Single,5780,1,1950,131907,206359,2,Claremont,A to Claremont,2182,55,80,2.5,10.6,yes
+8313011002,516 W BONITA AVE,Residential,Single,5775,1,1932,60516,167019,2,Claremont,A to Claremont,1756,55,80,2.5,10.6,yes
+8313014003,438 HARRISON AVE,Residential,Single,5775,1,1948,161389,164596,2,Claremont,A to Claremont,2146,55,80,2.5,10.6,yes
+8313026029,242 W GREEN ST,Residential,Single,4603,1,1947,226963,168681,2,Claremont,A to Claremont,810,65,100,3.0,10.6,yes
+8315006017,325 S COLLEGE AVE,Residential,Single,5742,1,1950,41413,131750,2,Claremont,A to Claremont,1528,55,80,2.5,10.5,yes
+8315007017,409 S COLLEGE AVE,Residential,Single,5696,1,1950,18118,61146,2,Claremont,A to Claremont,1952,55,80,2.5,10.5,yes
+8315024017,,Residential,Single,5730,0,,9965,0,2,Claremont,A to Claremont,1554,55,80,2.5,10.5,yes
+8313019012,145 HARVARD AVE,Commercial,Stores,4581,1,1923,103935,175409,2,Claremont,A to Claremont,571,65,100,3.0,10.5,yes
+8315005016,319 SAINT BONAVENTURE ST,Residential,Single,5668,1,1950,106775,109898,2,Claremont,A to Claremont,1458,55,80,2.5,10.4,yes
+8315007011,465 S COLLEGE AVE,Residential,Single,5638,1,1950,290034,92656,2,Claremont,A to Claremont,2310,55,80,2.5,10.4,yes
+8313012034,,Commercial,Hotel & Motels,4521,0,,157502,105205,2,Claremont,A to Claremont,1311,65,100,3.0,10.4,yes
+8315006011,389 S COLLEGE AVE,Residential,Single,5614,1,1950,11710,38740,2,Claremont,A to Claremont,1886,55,80,2.5,10.3,yes
+8309027005,611 N INDIAN HILL BLVD,Residential,Single,5625,1,1941,16972,94500,2,Claremont,A to Claremont,2503,55,80,2.5,10.3,yes
+8314018032,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4470,0,,23,0,2,Claremont,A to Claremont,873,65,100,3.0,10.3,yes
+8309028002,555 N INDIAN HILL BLVD,Residential,Single,5500,1,1940,41413,145004,2,Claremont,A to Claremont,2411,55,80,2.5,10.1,yes
+8313019907,,Government,Government Parcel,4411,0,,0,0,2,Claremont,A to Claremont,717,65,100,3.0,10.1,no (public or institutional use)
+8308006034,,Institutional,"Colleges, Universities (Private)",5424,1,1907,266350,443921,2,Claremont,A to Claremont,2634,55,80,2.5,10.0,no (public or institutional use)
+8313019903,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4305,0,,0,0,2,Claremont,A to Claremont,514,65,100,3.0,9.9,yes
+8313026020,232 OLIVE ST,Residential,Single,4252,1,1926,135792,97337,2,Claremont,A to Claremont,1130,65,100,3.0,9.8,yes
+8313018009,130 HARVARD AVE,Commercial,Professional Buildings,4215,0,1952,107967,201933,2,Claremont,A to Claremont,416,65,100,3.0,9.7,yes
+8313015037,324 N INDIAN HILL BLVD,Commercial,Professional Buildings,5204,0,1958,1024065,546522,2,Claremont,A to Claremont,1460,55,80,2.5,9.6,yes
+8313026015,260 OLIVE ST,Residential,Single,4167,1,1928,411060,160140,2,Claremont,A to Claremont,1264,65,100,3.0,9.6,yes
+8313015028,370 N INDIAN HILL BLVD,Commercial,Store Combination,5151,0,1958,36976,70483,2,Claremont,A to Claremont,1541,55,80,2.5,9.5,yes
+8313026018,240 OLIVE ST,Residential,Single,4109,1,1946,397800,173400,2,Claremont,A to Claremont,1175,65,100,3.0,9.4,yes
+8313019006,220 YALE AVE,Commercial,Stores,4067,0,1910,257437,142300,2,Claremont,A to Claremont,851,65,100,3.0,9.3,yes
+8309024011,156 W 7TH ST,Commercial,Office Buildings,5000,1,1914,88395,273085,2,Claremont,A to Claremont,2291,55,80,2.5,9.2,yes
+8309029003,525 YALE AVE,Residential,Single,5000,1,1939,400000,215000,2,Claremont,A to Claremont,2050,55,80,2.5,9.2,yes
+8309027006,427 W 6TH ST,Residential,Single,4875,1,1941,550726,166711,2,Claremont,A to Claremont,2545,55,80,2.5,9.0,yes
+8313015002,443 YALE AVE,Residential,Single,4850,1,2011,1061208,235587,2,Claremont,A to Claremont,1728,55,80,2.5,8.9,yes
+8309029001,545 YALE AVE,Residential,Single,4750,1,1939,118202,176001,2,Claremont,A to Claremont,2142,55,80,2.5,8.7,yes
+8313016014,246 W 4TH ST,Residential,Single,3757,1,1912,376811,132878,2,Claremont,A to Claremont,1262,65,100,3.0,8.6,yes
+8313012006,490 W BONITA AVE,Residential,Single,4640,1,1925,10968,21214,2,Claremont,A to Claremont,1607,55,80,2.5,8.5,yes
+8313020022,319 W 1ST ST,Commercial,Stores,3606,0,1929,751615,1202589,2,Claremont,A to Claremont,824,65,100,3.0,8.3,yes
+8313010928,,Residential,Single,4452,0,,0,0,2,Claremont,A to Claremont,2381,55,80,2.5,8.2,yes
+8313011017,130 CORNELL AVE,Residential,Single,4440,1,1922,378213,85273,2,Claremont,A to Claremont,1730,55,80,2.5,8.2,yes
+8313011018,136 CORNELL AVE,Residential,Single,4486,1,1930,52743,26017,2,Claremont,A to Claremont,1737,55,80,2.5,8.2,yes
+8313015036,318 N INDIAN HILL BLVD,Commercial,Professional Buildings,4428,1,1985,1093038,344471,2,Claremont,A to Claremont,1434,55,80,2.5,8.1,yes
+8313020040,119 YALE AVE,Commercial,Stores,3419,0,1895,211727,445017,2,Claremont,A to Claremont,762,65,100,3.0,7.9,yes
+8313010906,,Government,Government Parcel,4260,0,,0,0,2,Claremont,A to Claremont,2182,55,80,2.5,7.8,no (public or institutional use)
+8313019007,224 YALE AVE,Commercial,Stores,3411,0,1925,746431,746431,2,Claremont,A to Claremont,877,65,100,3.0,7.8,yes
+8313019015,129 HARVARD AVE,Commercial,"Restaurants, Cocktail Lounges",3392,0,1929,1612620,832320,2,Claremont,A to Claremont,459,65,100,3.0,7.8,yes
+8313018023,250 HARVARD AVE,Commercial,Stores,3301,0,1935,892500,382500,2,Claremont,A to Claremont,871,65,100,3.0,7.6,yes
+8313012018,210 OBERLIN AVE,Residential,Single,4095,1,1930,235141,140740,2,Claremont,A to Claremont,1495,55,80,2.5,7.5,yes
+8313016002,,Commercial,Commercial,3962,0,,113781,0,2,Claremont,A to Claremont,1566,55,80,2.5,7.3,yes
+8313020041,,Commercial,Parking Lots (Commercial Use Properties),3128,0,,7963,0,2,Claremont,A to Claremont,836,65,100,3.0,7.2,yes
+8313012019,216 OBERLIN AVE,Residential,Single,3840,1,1910,394047,55159,2,Claremont,A to Claremont,1515,55,80,2.5,7.1,yes
+8313016032,223 W BONITA AVE,Residential,Single,3048,1,1895,19352,7620,2,Claremont,A to Claremont,1047,65,100,3.0,7.0,yes
+8313020033,125 YALE AVE,Commercial,Stores,3070,0,1939,120007,146210,2,Claremont,A to Claremont,783,65,100,3.0,7.0,yes
+8309023011,730 HARVARD AVE,Residential,Single,3750,1,1911,14464,31725,2,Claremont,A to Claremont,2576,55,80,2.5,6.9,yes
+8309028022,466 W 6TH ST,Residential,Single,3750,1,1925,38258,82282,2,Claremont,A to Claremont,2586,55,80,2.5,6.9,yes
+8313012007,244 OBERLIN AVE,Residential,Single,3712,1,1924,295449,44306,2,Claremont,A to Claremont,1571,55,80,2.5,6.8,yes
+8309026011,640 N INDIAN HILL BLVD,Residential,Single,3675,1,1921,44889,138991,2,Claremont,A to Claremont,2510,55,80,2.5,6.7,yes
+8309026012,624 N INDIAN HILL BLVD,Residential,Single,3675,1,1921,361647,256288,2,Claremont,A to Claremont,2466,55,80,2.5,6.7,yes
+8309026015,608 N INDIAN HILL BLVD,Residential,Single,3675,1,1921,526650,263318,2,Claremont,A to Claremont,2423,55,80,2.5,6.7,yes
+8313015001,328 HARRISON AVE,Residential,Single,3621,1,1913,640366,149050,2,Claremont,A to Claremont,1768,55,80,2.5,6.7,yes
+8313020013,350 W BONITA AVE,Commercial,Professional Buildings,2850,0,1940,252032,253870,2,Claremont,A to Claremont,1211,65,100,3.0,6.5,yes
+8313020900,,Commercial,Stores,2811,0,,0,0,2,Claremont,A to Claremont,855,65,100,3.0,6.5,yes
+8309025009,632 YALE AVE,Residential,Single,3500,1,1931,76170,79437,2,Claremont,A to Claremont,2343,55,80,2.5,6.4,yes
+8313019016,215 W 1ST ST,Commercial,Stores,2794,0,1905,665000,250000,2,Claremont,A to Claremont,403,65,100,3.0,6.4,yes
+8313019018,219 W 1ST ST,Commercial,Store Combination,2800,0,1909,670000,500000,2,Claremont,A to Claremont,421,65,100,3.0,6.4,yes
+8313019019,211 W 1ST ST,Commercial,Stores,2798,0,,665000,50000,2,Claremont,A to Claremont,385,65,100,3.0,6.4,yes
+8313019014,137 HARVARD AVE,Commercial,Stores,2731,0,1962,41552,92387,2,Claremont,A to Claremont,489,65,100,3.0,6.3,yes
+8313019017,111 HARVARD AVE,Commercial,Store Combination,2709,0,1929,375302,252061,2,Claremont,A to Claremont,400,65,100,3.0,6.2,yes
+8313019025,120 YALE AVE,Commercial,Stores,2701,0,1928,107198,54188,2,Claremont,A to Claremont,627,65,100,3.0,6.2,yes
+8313006909,,Government,Government Parcel,3267,0,,0,0,2,Claremont,A to Claremont,2385,55,80,2.5,6.0,no (public or institutional use)
+8313018903,208 HARVARD AVE,Government,Government Parcel,2593,0,,0,0,2,Claremont,A to Claremont,821,65,100,3.0,6.0,no (public or institutional use)
+8313019020,101 HARVARD AVE,Commercial,Office Buildings,2607,0,1937,35976,7464,2,Claremont,A to Claremont,355,65,100,3.0,6.0,yes
+8313019028,148 YALE AVE,Commercial,Stores,2506,0,1944,162475,252872,2,Claremont,A to Claremont,744,65,100,3.0,5.8,yes
+8313020014,324 W 2ND ST,Commercial,Professional Buildings,2506,0,1941,263689,150674,2,Claremont,A to Claremont,931,65,100,3.0,5.8,yes
+8313019035,284 W 2ND ST,Commercial,Stores,2487,1,1929,353656,309444,2,Claremont,A to Claremont,709,65,100,3.0,5.7,yes
+8309026019,319 W 6TH ST,Residential,Single,2925,1,1911,585480,315690,2,Claremont,A to Claremont,2287,55,80,2.5,5.4,yes
+8309029009,350 W 6TH ST,Residential,Single,2967,1,1931,9462,21973,2,Claremont,A to Claremont,2216,55,80,2.5,5.4,yes
+8313019003,269 W 2ND ST,Commercial,Stores,2336,0,1929,343298,319622,2,Claremont,A to Claremont,772,65,100,3.0,5.4,yes
+8309029005,320 W 6TH ST,Residential,Single,2750,1,1939,418003,150594,2,Claremont,A to Claremont,2180,55,80,2.5,5.1,yes
+8313020902,,Government,Government Parcel,2212,0,,0,0,2,Claremont,A to Claremont,871,65,100,3.0,5.1,no (public or institutional use)
+8313018016,135 W 1ST ST,Commercial,Stores,2197,0,1951,47959,215863,2,Claremont,A to Claremont,283,65,100,3.0,5.0,yes
+8309026023,330 W 7TH ST,Residential,Single,999,1,1977,64824,259343,2,Claremont,A to Claremont,2572,55,80,2.5,0.0,yes
+8309026024,332 W 7TH ST,Residential,Single,999,1,1977,101541,152323,2,Claremont,A to Claremont,2553,55,80,2.5,0.0,yes
+8309026025,324 W 7TH ST,Residential,Single,957,1,1977,372183,301302,2,Claremont,A to Claremont,2531,55,80,2.5,0.0,yes
+8309026026,322 W 7TH ST,Residential,Single,966,1,1977,55371,166387,2,Claremont,A to Claremont,2523,55,80,2.5,0.0,yes
+8309026027,316 W 7TH ST,Residential,Single,957,1,1977,504900,270300,2,Claremont,A to Claremont,2507,55,80,2.5,0.0,yes
+8309026028,314 W 7TH ST,Residential,Single,966,1,1977,424483,254476,2,Claremont,A to Claremont,2500,55,80,2.5,0.0,yes
+8309026029,308 W 7TH ST,Residential,Single,906,1,1977,348470,362409,2,Claremont,A to Claremont,2482,55,80,2.5,0.0,yes
+8309026030,306 W 7TH ST,Residential,Single,999,1,1977,281089,258289,2,Claremont,A to Claremont,2475,55,80,2.5,0.0,yes
+8309026031,310 W 7TH ST,Residential,Single,999,1,1977,479670,197444,2,Claremont,A to Claremont,2402,55,80,2.5,0.0,yes
+8309026032,312 W 7TH ST,Residential,Single,949,1,1977,118208,187642,2,Claremont,A to Claremont,2410,55,80,2.5,0.0,yes
+8309026033,318 W 7TH ST,Residential,Single,949,1,1977,81520,169189,2,Claremont,A to Claremont,2426,55,80,2.5,0.0,yes
+8309026034,320 W 7TH ST,Residential,Single,996,1,1977,306766,362541,2,Claremont,A to Claremont,2433,55,80,2.5,0.0,yes
+8309026035,326 W 7TH ST,Residential,Single,996,1,1977,510000,178500,2,Claremont,A to Claremont,2449,55,80,2.5,0.0,yes
+8309026036,328 W 7TH ST,Residential,Single,999,1,1977,281332,312120,2,Claremont,A to Claremont,2458,55,80,2.5,0.0,yes
+8309026037,334 W 7TH ST,Residential,Single,996,1,1977,251207,249320,2,Claremont,A to Claremont,2474,55,80,2.5,0.0,yes
+8309026038,336 W 7TH ST,Residential,Single,949,1,1977,376380,239143,2,Claremont,A to Claremont,2483,55,80,2.5,0.0,yes
+8309026039,338 W 7TH ST,Residential,Single,949,1,1977,487093,181847,2,Claremont,A to Claremont,2492,55,80,2.5,0.0,yes
+8309026040,340 W 7TH ST,Residential,Single,996,1,1977,261354,228681,2,Claremont,A to Claremont,2500,55,80,2.5,0.0,yes
+8309028001,420 W 6TH ST,Residential,Single,2000,1,1941,509110,46886,2,Claremont,A to Claremont,2476,55,80,2.5,0.0,yes
+8309029004,527 YALE AVE,Residential,Single,2500,1,1939,200000,115000,2,Claremont,A to Claremont,2092,55,80,2.5,0.0,yes
+8309029903,,Government,Government Parcel,1781,0,,0,0,2,Claremont,A to Claremont,1925,55,80,2.5,0.0,no (public or institutional use)
+8309030007,514 YALE AVE,Residential,Two Units,2434,2,1957,192474,104040,2,Claremont,A to Claremont,1942,55,80,2.5,0.0,yes
+8313006907,606 W BONITA AVE,Government,Government Parcel,12,0,,0,0,2,Claremont,A to Claremont,2382,55,80,2.5,0.0,no (public or institutional use)
+8313012030,,Commercial,Commercial,1908,0,,75259,0,2,Claremont,A to Claremont,1426,55,80,2.5,0.0,yes
+8313012038,,Government,Government Parcel,2049,0,,4824,0,2,Claremont,A to Claremont,1485,55,80,2.5,0.0,no (public or institutional use)
+8313015029,352 W 4TH ST,Commercial,Commercial,1740,0,,196323,5306,2,Claremont,A to Claremont,1520,55,80,2.5,0.0,yes
+8313015030,350 W 4TH ST,Commercial,Office Buildings,1641,0,1950,334280,143263,2,Claremont,A to Claremont,1500,55,80,2.5,0.0,yes
+8313018010,115 HARVARD PL,Recreational,"Clubs., Lodge Halls, Fraternal Organizations",1872,1,,266932,255327,2,Claremont,A to Claremont,389,65,100,3.0,0.0,no (public or institutional use)
+8313018012,,Commercial,Commercial,1383,0,,116056,0,2,Claremont,A to Claremont,369,65,100,3.0,0.0,yes
+8313018013,111 HARVARD PL,Commercial,Stores,2002,0,1957,27147,86042,2,Claremont,A to Claremont,341,65,100,3.0,0.0,yes
+8313018015,,Commercial,Commercial,1846,0,,47959,0,2,Claremont,A to Claremont,314,65,100,3.0,0.0,yes
+8313019011,240 W 2ND ST,Commercial,Office Buildings,1525,0,1938,477543,252567,2,Claremont,A to Claremont,613,65,100,3.0,0.0,yes
+8313019030,272 W 2ND ST,Commercial,Stores,1039,0,1950,267946,200962,2,Claremont,A to Claremont,679,65,100,3.0,0.0,yes
+8313019031,260 W 2ND ST,Commercial,Stores,1728,0,1950,580790,143483,2,Claremont,A to Claremont,657,65,100,3.0,0.0,yes
+8313019034,248 W 2ND ST,Commercial,Stores,1225,0,1930,113992,170997,2,Claremont,A to Claremont,630,65,100,3.0,0.0,yes
+8313019036,276 W 2ND ST,Commercial,Stores,1203,1,1929,468885,312590,2,Claremont,A to Claremont,692,65,100,3.0,0.0,yes
+8313020025,325 W 1ST ST,Commercial,Stores,2083,0,1920,11216,6468,2,Claremont,A to Claremont,886,65,100,3.0,0.0,yes
+8313020034,133 YALE AVE,Commercial,Store Combination,1772,0,1957,24674,41975,2,Claremont,A to Claremont,827,65,100,3.0,0.0,yes
+8313020035,131 YALE AVE,Commercial,"Restaurants, Cocktail Lounges",1762,0,1928,25182,24961,2,Claremont,A to Claremont,812,65,100,3.0,0.0,yes
+8313020901,,Government,Government Parcel,2156,0,,0,0,2,Claremont,A to Claremont,885,65,100,3.0,0.0,no (public or institutional use)
+8313020903,,Government,Government Parcel,1418,0,,0,0,2,Claremont,A to Claremont,863,65,100,3.0,0.0,no (public or institutional use)
+8313020905,127 YALE AVE,Commercial,Commercial,1128,0,,0,0,2,Claremont,A to Claremont,803,65,100,3.0,0.0,yes
+8314023007,,Residential,Single,2473,0,,5178,0,2,Claremont,A to Claremont,1976,55,80,2.5,0.0,yes

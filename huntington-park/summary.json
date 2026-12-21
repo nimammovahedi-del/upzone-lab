@@ -1,0 +1,106 @@
+{
+ "slug": "huntington-park",
+ "name": "Huntington Park",
+ "county": "Los Angeles",
+ "population": 54883,
+ "half_mile": true,
+ "totals": {
+  "lots": 2899,
+  "acres": 633.8,
+  "sb79_homes": 54155,
+  "existing": 8672
+ },
+ "excluded": {
+  "lots": 74,
+  "acres": 96.2,
+  "sb79_homes": 8251,
+  "existing": 298
+ },
+ "by_station": [
+  {
+   "station": "Pacific/Randolph",
+   "lots": 1593,
+   "acres": 322.5,
+   "sb79_homes": 27631,
+   "existing": 4859,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Florence/Salt Lake",
+   "lots": 1201,
+   "acres": 212.1,
+   "sb79_homes": 18524,
+   "existing": 1940,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Florence Station",
+   "lots": 44,
+   "acres": 38.8,
+   "sb79_homes": 3102,
+   "existing": 19,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Slauson Station",
+   "lots": 30,
+   "acres": 37.6,
+   "sb79_homes": 3008,
+   "existing": 1851,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Slauson (Blue)",
+   "lots": 31,
+   "acres": 22.8,
+   "sb79_homes": 1890,
+   "existing": 3,
+   "tier": 2,
+   "line": "SE Gateway"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 2271,
+   "acres": 339.5,
+   "sb79_homes": 28570,
+   "existing": 6304
+  },
+  {
+   "use": "Commercial",
+   "lots": 406,
+   "acres": 137.8,
+   "sb79_homes": 12248,
+   "existing": 495
+  },
+  {
+   "use": "Industrial",
+   "lots": 188,
+   "acres": 110.5,
+   "sb79_homes": 8924,
+   "existing": 1872
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 27,
+   "acres": 26.4,
+   "sb79_homes": 2690,
+   "existing": 1
+  },
+  {
+   "use": "Unknown",
+   "lots": 7,
+   "acres": 19.5,
+   "sb79_homes": 1723,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 2899
+ }
+}

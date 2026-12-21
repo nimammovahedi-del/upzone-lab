@@ -1,0 +1,72 @@
+{
+ "slug": "irwindale",
+ "name": "Irwindale",
+ "county": "Los Angeles",
+ "population": 1472,
+ "half_mile": false,
+ "totals": {
+  "lots": 46,
+  "acres": 190.4,
+  "sb79_homes": 19919,
+  "existing": 9
+ },
+ "excluded": {
+  "lots": 4,
+  "acres": 77.9,
+  "sb79_homes": 10640,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Irwindale Station",
+   "lots": 45,
+   "acres": 185.4,
+   "sb79_homes": 19225,
+   "existing": 9,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Duarte / City of Hope Station",
+   "lots": 1,
+   "acres": 5.0,
+   "sb79_homes": 694,
+   "existing": 0,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 30,
+   "acres": 90.7,
+   "sb79_homes": 9394,
+   "existing": 8
+  },
+  {
+   "use": "Unknown",
+   "lots": 3,
+   "acres": 81.1,
+   "sb79_homes": 8310,
+   "existing": 0
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 9,
+   "acres": 15.2,
+   "sb79_homes": 1880,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 4,
+   "acres": 3.3,
+   "sb79_homes": 334,
+   "existing": 1
+  }
+ ],
+ "tiers": {
+  "T2": 46
+ }
+}

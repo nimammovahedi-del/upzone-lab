@@ -1,0 +1,79 @@
+{
+ "slug": "monrovia",
+ "name": "Monrovia",
+ "county": "Los Angeles",
+ "population": 37931,
+ "half_mile": true,
+ "totals": {
+  "lots": 1037,
+  "acres": 299.6,
+  "sb79_homes": 25690,
+  "existing": 3007
+ },
+ "excluded": {
+  "lots": 25,
+  "acres": 80.0,
+  "sb79_homes": 7683,
+  "existing": 7
+ },
+ "by_station": [
+  {
+   "station": "Monrovia Station",
+   "lots": 1009,
+   "acres": 290.2,
+   "sb79_homes": 24955,
+   "existing": 2725,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Arcadia Station",
+   "lots": 28,
+   "acres": 9.4,
+   "sb79_homes": 734,
+   "existing": 282,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 827,
+   "acres": 179.7,
+   "sb79_homes": 14580,
+   "existing": 2800
+  },
+  {
+   "use": "Industrial",
+   "lots": 112,
+   "acres": 65.4,
+   "sb79_homes": 6040,
+   "existing": 35
+  },
+  {
+   "use": "Commercial",
+   "lots": 82,
+   "acres": 38.6,
+   "sb79_homes": 3352,
+   "existing": 170
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 14,
+   "acres": 11.8,
+   "sb79_homes": 1169,
+   "existing": 2
+  },
+  {
+   "use": "Unknown",
+   "lots": 2,
+   "acres": 4.0,
+   "sb79_homes": 550,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1037
+ }
+}

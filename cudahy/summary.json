@@ -1,0 +1,67 @@
+{
+ "slug": "cudahy",
+ "name": "Cudahy",
+ "county": "Los Angeles",
+ "population": 22811,
+ "half_mile": false,
+ "totals": {
+  "lots": 93,
+  "acres": 43.5,
+  "sb79_homes": 4348,
+  "existing": 186
+ },
+ "excluded": null,
+ "by_station": [
+  {
+   "station": "Firestone",
+   "lots": 19,
+   "acres": 29.2,
+   "sb79_homes": 2915,
+   "existing": 4,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Florence/Salt Lake",
+   "lots": 74,
+   "acres": 14.3,
+   "sb79_homes": 1433,
+   "existing": 182,
+   "tier": 2,
+   "line": "SE Gateway"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 17,
+   "acres": 26.8,
+   "sb79_homes": 2681,
+   "existing": 4
+  },
+  {
+   "use": "Residential",
+   "lots": 73,
+   "acres": 14.1,
+   "sb79_homes": 1414,
+   "existing": 179
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 1,
+   "acres": 1.6,
+   "sb79_homes": 160,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 2,
+   "acres": 0.9,
+   "sb79_homes": 92,
+   "existing": 3
+  }
+ ],
+ "tiers": {
+  "T2": 93
+ }
+}

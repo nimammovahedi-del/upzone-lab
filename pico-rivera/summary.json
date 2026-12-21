@@ -1,0 +1,70 @@
+{
+ "slug": "pico-rivera",
+ "name": "Pico Rivera",
+ "county": "Los Angeles",
+ "population": 62088,
+ "half_mile": true,
+ "totals": {
+  "lots": 1432,
+  "acres": 427.6,
+  "sb79_homes": 37971,
+  "existing": 1925
+ },
+ "excluded": {
+  "lots": 18,
+  "acres": 97.6,
+  "sb79_homes": 7893,
+  "existing": 169
+ },
+ "by_station": [
+  {
+   "station": "Rosemead/Washington",
+   "lots": 1432,
+   "acres": 427.6,
+   "sb79_homes": 37971,
+   "existing": 1925,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1361,
+   "acres": 214.1,
+   "sb79_homes": 18018,
+   "existing": 1804
+  },
+  {
+   "use": "Industrial",
+   "lots": 23,
+   "acres": 129.7,
+   "sb79_homes": 11028,
+   "existing": 1
+  },
+  {
+   "use": "Commercial",
+   "lots": 41,
+   "acres": 79.3,
+   "sb79_homes": 8497,
+   "existing": 120
+  },
+  {
+   "use": "Unknown",
+   "lots": 6,
+   "acres": 4.0,
+   "sb79_homes": 381,
+   "existing": 0
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 1,
+   "acres": 0.6,
+   "sb79_homes": 46,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1432
+ }
+}

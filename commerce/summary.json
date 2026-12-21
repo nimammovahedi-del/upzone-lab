@@ -1,0 +1,74 @@
+{
+ "slug": "commerce",
+ "name": "Commerce",
+ "county": "Los Angeles",
+ "population": 12378,
+ "half_mile": false,
+ "totals": {
+  "lots": 63,
+  "acres": 195.6,
+  "sb79_homes": 21268,
+  "existing": 241
+ },
+ "excluded": null,
+ "by_station": [
+  {
+   "station": "Commerce/Citadel",
+   "lots": 62,
+   "acres": 192.3,
+   "sb79_homes": 20944,
+   "existing": 240,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  },
+  {
+   "station": "Atlantic/Whittier",
+   "lots": 1,
+   "acres": 3.2,
+   "sb79_homes": 324,
+   "existing": 1,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 31,
+   "acres": 124.1,
+   "sb79_homes": 13565,
+   "existing": 5
+  },
+  {
+   "use": "Unknown",
+   "lots": 6,
+   "acres": 30.9,
+   "sb79_homes": 3084,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 6,
+   "acres": 22.6,
+   "sb79_homes": 2825,
+   "existing": 202
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 7,
+   "acres": 15.4,
+   "sb79_homes": 1540,
+   "existing": 0
+  },
+  {
+   "use": "Residential",
+   "lots": 13,
+   "acres": 2.5,
+   "sb79_homes": 255,
+   "existing": 34
+  }
+ ],
+ "tiers": {
+  "T2": 63
+ }
+}

@@ -1,0 +1,51 @@
+assessor_id,address,land_use,use_detail,lot_sq_ft,homes_today,year_built,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+8533004901,,Government,Government Parcel,2958524,0,,0,0,2,Duarte / City of Hope Station,A,103,85,140,4.0,9508.6,no (public or institutional use)
+8533009047,,Unknown,,3262172,0,,0,0,2,Irwindale Station,A,338,65,100,3.0,7488.9,yes
+8604019013,,Industrial,Mineral Processing,884055,0,,54853808,0,2,Irwindale Station,A,597,65,100,3.0,2029.5,yes
+8604019014,,Industrial,Mineral Processing,793867,0,,41225548,0,2,Irwindale Station,A,1000,65,100,3.0,1822.5,yes
+8533009909,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,269396,0,,0,0,2,Irwindale Station,A,43,85,140,4.0,865.8,yes
+8615001016,,Industrial,Industrial,233596,0,,2758241,0,2,Irwindale Station,A,94,85,140,4.0,750.8,yes
+8616022013,16100 E FOOTHILL BLVD,Industrial,"Warehousing, Distribution, Storage",325994,0,1980,8395200,1372666,2,Irwindale Station,A,1246,65,100,3.0,748.4,yes
+8533005043,,Unknown,,215812,0,,0,0,2,Duarte / City of Hope Station,A,171,85,140,4.0,693.6,yes
+8616022029,,Government,Government Parcel,265933,0,,2036301,0,2,Irwindale Station,A,1053,65,100,3.0,610.5,no (public or institutional use)
+8615022041,6230 N IRWINDALE AVE,Industrial,"Warehousing, Distribution, Storage",244169,0,2000,2605743,6517651,2,Irwindale Station,A,752,65,100,3.0,560.5,yes
+8615021018,16120 MONTOYA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,196651,0,1957,8068389,5280664,2,Irwindale Station,A,732,65,100,3.0,451.4,yes
+8533005905,,Government,Government Parcel,139244,0,,0,0,2,Duarte / City of Hope Station,A,116,85,140,4.0,447.5,no (public or institutional use)
+8615022030,16014 ADELANTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,183937,0,1987,10379119,9861583,2,Irwindale Station,A,834,65,100,3.0,422.3,yes
+8615001910,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,124187,0,,0,0,2,Irwindale Station,A,0,85,140,4.0,399.1,yes
+8615021017,16016 MONTOYA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,148479,0,1979,5895078,4227963,2,Irwindale Station,A,401,65,100,3.0,340.9,yes
+8533009906,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,131341,0,,0,0,2,Irwindale Station,A,244,65,100,3.0,301.5,yes
+8615022805,6080 N IRWINDALE AVE,Industrial,"Warehousing, Distribution, Storage",102443,1,1987,0,0,2,Irwindale Station,A,1295,65,100,3.0,235.2,yes
+8615021015,16021 ADELANTE ST,Industrial,Heavy Manufacturing,98030,0,1958,3689778,1882790,2,Irwindale Station,A,988,65,100,3.0,225.0,yes
+8533009913,,Industrial,Industrial,59372,0,,0,0,2,Irwindale Station,A,138,85,140,4.0,190.8,yes
+8615021011,16019 ADELANTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,80535,0,1979,4517693,3011177,2,Irwindale Station,A,675,65,100,3.0,184.9,yes
+8616022028,6550 N IRWINDALE AVE,Industrial,Industrial,73483,0,,1371081,0,2,Irwindale Station,A,891,65,100,3.0,168.7,yes
+8604019911,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,66711,0,,0,0,2,Irwindale Station,A,380,65,100,3.0,153.1,yes
+8616022004,16007 CAMINO DE LA CANTERA,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,56107,0,1981,799530,1794786,2,Irwindale Station,A,1100,65,100,3.0,128.8,yes
+8533009038,,Unknown,,55703,0,,0,0,2,Irwindale Station,A,858,65,100,3.0,127.9,yes
+8615021013,16015 ADELANTE ST,Industrial,"Warehousing, Distribution, Storage",53807,1,1981,929936,277766,2,Irwindale Station,A,537,65,100,3.0,123.5,yes
+8615022806,6070 N IRWINDALE AVE,Industrial,"Warehousing, Distribution, Storage",48341,1,1987,0,0,2,Irwindale Station,A,1282,65,100,3.0,111.0,yes
+8616022026,6650 N IRWINDALE AVE,Commercial,"Restaurants, Cocktail Lounges",46449,1,1994,1042983,1181420,2,Irwindale Station,A,1291,65,100,3.0,106.6,yes
+8616022020,6520 N IRWINDALE AVE,Commercial,Professional Buildings,46399,0,1990,2922566,2027968,2,Irwindale Station,A,891,65,100,3.0,106.5,yes
+8616022027,6600 N IRWINDALE AVE,Commercial,"Restaurants, Cocktail Lounges",45327,0,2000,879483,627081,2,Irwindale Station,A,1108,65,100,3.0,104.1,yes
+8615021005,6370 N IRWINDALE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31442,0,1979,3608107,902026,2,Irwindale Station,A,117,85,140,4.0,101.1,yes
+8604019912,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,40637,0,,0,0,2,Irwindale Station,A,602,65,100,3.0,93.3,yes
+8615001072,16009 AVENIDA PADILLA,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,28479,1,1979,572862,488602,2,Irwindale Station,A,117,85,140,4.0,91.5,yes
+8615022032,,Industrial,Industrial,36599,0,,1563964,0,2,Irwindale Station,A,836,65,100,3.0,84.0,yes
+8615001050,16147 MONTOYA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,35466,1,1979,1624817,1624817,2,Irwindale Station,A,994,65,100,3.0,81.4,yes
+8615021901,,Government,Government Parcel,31748,0,,0,0,2,Irwindale Station,A,281,65,100,3.0,72.9,no (public or institutional use)
+8615021007,6360 N IRWINDALE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,31264,0,1979,4043202,1368958,2,Irwindale Station,A,443,65,100,3.0,71.8,yes
+8615021006,6364 N IRWINDALE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,30325,0,1979,991834,1212211,2,Irwindale Station,A,313,65,100,3.0,69.6,yes
+8615021008,6356 N IRWINDALE RD,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,27820,0,1979,163055,543606,2,Irwindale Station,A,583,65,100,3.0,63.9,yes
+8615022022,16022 ADELANTE ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,26116,1,1984,941826,990124,2,Irwindale Station,A,1087,65,100,3.0,60.0,yes
+8615021012,16006 AVENIDA PADILLA,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,25884,0,1979,841502,743230,2,Irwindale Station,A,223,65,100,3.0,59.4,yes
+8615001047,16103 AVENIDA PADILLA,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,25705,0,1979,266456,1033714,2,Irwindale Station,A,436,65,100,3.0,59.0,yes
+8615001049,16135 AVENIDA PADILLA,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,24843,1,1979,1276642,1276642,2,Irwindale Station,A,846,65,100,3.0,57.0,yes
+8615001063,16117 MONTOYA ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,22741,0,1979,199043,633939,2,Irwindale Station,A,695,65,100,3.0,52.2,yes
+8615022023,6231 SANTOS DIAZ ST,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,21391,1,1984,402850,694321,2,Irwindale Station,A,1245,65,100,3.0,49.1,yes
+8615021802,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,13035,0,,0,0,2,Irwindale Station,A,381,65,100,3.0,29.9,yes
+8533009905,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,12152,0,,0,0,2,Irwindale Station,A,244,65,100,3.0,27.9,yes
+8616022018,,Commercial,Parking Lots (Commercial Use Properties),7415,0,1990,79941,7981,2,Irwindale Station,A,1301,65,100,3.0,17.0,yes
+8615001066,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,4087,0,,78282,0,2,Irwindale Station,A,410,65,100,3.0,9.4,yes
+8615001912,,Industrial,Lgt Manf.Sm. EQPT. Manuf Sm.Shps Instr.Manuf. Prnt Plnts,758,0,,0,0,2,Irwindale Station,A,53,85,140,4.0,0.0,yes
+8615021019,,Miscellaneous,Utility Commercial & Mutual: Pumping Plants State Assessed Pr,913,0,,7371,0,2,Irwindale Station,A,393,65,100,3.0,0.0,yes

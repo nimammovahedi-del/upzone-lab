@@ -1,0 +1,63 @@
+{
+ "slug": "manhattan-beach",
+ "name": "Manhattan Beach",
+ "county": "Los Angeles",
+ "population": 35506,
+ "half_mile": true,
+ "totals": {
+  "lots": 46,
+  "acres": 117.9,
+  "sb79_homes": 10108,
+  "existing": 404
+ },
+ "excluded": {
+  "lots": 3,
+  "acres": 28.6,
+  "sb79_homes": 2284,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Douglas Station",
+   "lots": 46,
+   "acres": 117.9,
+   "sb79_homes": 10108,
+   "existing": 404,
+   "tier": 2,
+   "line": "K"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 13,
+   "acres": 72.6,
+   "sb79_homes": 6254,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 11,
+   "acres": 29.9,
+   "sb79_homes": 2448,
+   "existing": 385
+  },
+  {
+   "use": "Unknown",
+   "lots": 3,
+   "acres": 14.3,
+   "sb79_homes": 1373,
+   "existing": 0
+  },
+  {
+   "use": "Residential",
+   "lots": 19,
+   "acres": 1.1,
+   "sb79_homes": 33,
+   "existing": 19
+  }
+ ],
+ "tiers": {
+  "T2": 46
+ }
+}

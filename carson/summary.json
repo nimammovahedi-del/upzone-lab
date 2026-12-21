@@ -1,0 +1,63 @@
+{
+ "slug": "carson",
+ "name": "Carson",
+ "county": "Los Angeles",
+ "population": 95558,
+ "half_mile": true,
+ "totals": {
+  "lots": 55,
+  "acres": 181.7,
+  "sb79_homes": 16079,
+  "existing": 23
+ },
+ "excluded": {
+  "lots": 4,
+  "acres": 4.5,
+  "sb79_homes": 430,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Del Amo Station",
+   "lots": 55,
+   "acres": 181.7,
+   "sb79_homes": 16079,
+   "existing": 23,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 46,
+   "acres": 175.5,
+   "sb79_homes": 15519,
+   "existing": 23
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 6,
+   "acres": 5.5,
+   "sb79_homes": 487,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 1,
+   "acres": 0.5,
+   "sb79_homes": 51,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 2,
+   "acres": 0.3,
+   "sb79_homes": 23,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 55
+ }
+}

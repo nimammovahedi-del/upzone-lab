@@ -1,0 +1,70 @@
+{
+ "slug": "san-dimas",
+ "name": "San Dimas",
+ "county": "Los Angeles",
+ "population": 34924,
+ "half_mile": false,
+ "totals": {
+  "lots": 314,
+  "acres": 112.3,
+  "sb79_homes": 11795,
+  "existing": 540
+ },
+ "excluded": {
+  "lots": 27,
+  "acres": 25.4,
+  "sb79_homes": 2572,
+  "existing": 2
+ },
+ "by_station": [
+  {
+   "station": "San Dimas Station",
+   "lots": 314,
+   "acres": 112.3,
+   "sb79_homes": 11795,
+   "existing": 540,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 195,
+   "acres": 40.3,
+   "sb79_homes": 4246,
+   "existing": 471
+  },
+  {
+   "use": "Commercial",
+   "lots": 89,
+   "acres": 29.4,
+   "sb79_homes": 3051,
+   "existing": 45
+  },
+  {
+   "use": "Industrial",
+   "lots": 20,
+   "acres": 30.2,
+   "sb79_homes": 3024,
+   "existing": 24
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 9,
+   "acres": 11.0,
+   "sb79_homes": 1278,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 1,
+   "acres": 1.4,
+   "sb79_homes": 196,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 314
+ }
+}

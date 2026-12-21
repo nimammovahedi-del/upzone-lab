@@ -1,0 +1,63 @@
+{
+ "slug": "artesia",
+ "name": "Artesia",
+ "county": "Los Angeles",
+ "population": 16395,
+ "half_mile": false,
+ "totals": {
+  "lots": 365,
+  "acres": 86.6,
+  "sb79_homes": 8809,
+  "existing": 661
+ },
+ "excluded": {
+  "lots": 16,
+  "acres": 26.1,
+  "sb79_homes": 2610,
+  "existing": 16
+ },
+ "by_station": [
+  {
+   "station": "Pioneer",
+   "lots": 365,
+   "acres": 86.6,
+   "sb79_homes": 8809,
+   "existing": 661,
+   "tier": 2,
+   "line": "SE Gateway"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 272,
+   "acres": 46.3,
+   "sb79_homes": 4632,
+   "existing": 573
+  },
+  {
+   "use": "Commercial",
+   "lots": 72,
+   "acres": 29.9,
+   "sb79_homes": 3047,
+   "existing": 84
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 6,
+   "acres": 7.1,
+   "sb79_homes": 753,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 15,
+   "acres": 3.4,
+   "sb79_homes": 377,
+   "existing": 4
+  }
+ ],
+ "tiers": {
+  "T2": 365
+ }
+}
