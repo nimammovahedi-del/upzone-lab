@@ -1,0 +1,539 @@
+{
+ "slug": "san-jose",
+ "name": "San Jose",
+ "county": "Santa Clara",
+ "population": 1013240,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 20433,
+  "acres": 5979.9,
+  "sb79_homes": 553553,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 971,
+  "acres": 3056.3,
+  "sb79_homes": 296713,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Berryessa / North San Jose",
+   "lots": 928,
+   "acres": 260.4,
+   "sb79_homes": 27838,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "28th Street",
+   "lots": 853,
+   "acres": 210.4,
+   "sb79_homes": 22643,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bonaventura Station",
+   "lots": 48,
+   "acres": 236.6,
+   "sb79_homes": 22573,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Orchard Station",
+   "lots": 45,
+   "acres": 222.2,
+   "sb79_homes": 21890,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Metro/Airport Station",
+   "lots": 77,
+   "acres": 220.3,
+   "sb79_homes": 20904,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Curtner Station",
+   "lots": 788,
+   "acres": 250.9,
+   "sb79_homes": 20720,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Karina Station",
+   "lots": 85,
+   "acres": 212.6,
+   "sb79_homes": 19429,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Component Station",
+   "lots": 46,
+   "acres": 196.8,
+   "sb79_homes": 18814,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Champion Station",
+   "lots": 167,
+   "acres": 188.9,
+   "sb79_homes": 18299,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ohlone-Chynoweth Station",
+   "lots": 592,
+   "acres": 197.1,
+   "sb79_homes": 17475,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Alum Rock Station",
+   "lots": 1003,
+   "acres": 190.9,
+   "sb79_homes": 16428,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Race Station",
+   "lots": 451,
+   "acres": 177.1,
+   "sb79_homes": 16164,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Gish Station",
+   "lots": 672,
+   "acres": 179.6,
+   "sb79_homes": 15968,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Fruitdale Station",
+   "lots": 701,
+   "acres": 186.5,
+   "sb79_homes": 15902,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Cisco Station",
+   "lots": 21,
+   "acres": 150.2,
+   "sb79_homes": 14711,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Eastridge Transit Center",
+   "lots": 748,
+   "acres": 161.3,
+   "sb79_homes": 14313,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Baypointe Station",
+   "lots": 31,
+   "acres": 153.3,
+   "sb79_homes": 14274,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "BART Diridon",
+   "lots": 175,
+   "acres": 127.4,
+   "sb79_homes": 13958,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Hostetter Station",
+   "lots": 931,
+   "acres": 148.5,
+   "sb79_homes": 12860,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Tasman Station",
+   "lots": 26,
+   "acres": 125.0,
+   "sb79_homes": 12782,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "River Oaks Station",
+   "lots": 25,
+   "acres": 122.0,
+   "sb79_homes": 12727,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Civic Center Station",
+   "lots": 386,
+   "acres": 130.6,
+   "sb79_homes": 12299,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Cottle Station",
+   "lots": 783,
+   "acres": 137.6,
+   "sb79_homes": 11490,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Diridon Station",
+   "lots": 590,
+   "acres": 111.2,
+   "sb79_homes": 11159,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bascom Station",
+   "lots": 655,
+   "acres": 121.1,
+   "sb79_homes": 10392,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Cropley Station",
+   "lots": 716,
+   "acres": 115.9,
+   "sb79_homes": 10383,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Tamien Caltrain Station",
+   "lots": 444,
+   "acres": 94.7,
+   "sb79_homes": 10284,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Santa Teresa Station",
+   "lots": 707,
+   "acres": 117.6,
+   "sb79_homes": 9910,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Snell Station",
+   "lots": 564,
+   "acres": 109.3,
+   "sb79_homes": 9616,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Story Road",
+   "lots": 567,
+   "acres": 105.0,
+   "sb79_homes": 9396,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Virginia Station",
+   "lots": 643,
+   "acres": 102.0,
+   "sb79_homes": 8854,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Alum Rock & Jackson",
+   "lots": 468,
+   "acres": 84.7,
+   "sb79_homes": 7131,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Penitencia Creek Station",
+   "lots": 870,
+   "acres": 89.4,
+   "sb79_homes": 7075,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Blossom Hill Station",
+   "lots": 1262,
+   "acres": 94.5,
+   "sb79_homes": 6630,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Capitol Station",
+   "lots": 299,
+   "acres": 77.6,
+   "sb79_homes": 6500,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Mckee Station",
+   "lots": 638,
+   "acres": 72.4,
+   "sb79_homes": 5850,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Future BART Santa Clara Station",
+   "lots": 12,
+   "acres": 52.7,
+   "sb79_homes": 5570,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Alum Rock & King",
+   "lots": 172,
+   "acres": 57.0,
+   "sb79_homes": 5349,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Berryessa Station",
+   "lots": 372,
+   "acres": 51.6,
+   "sb79_homes": 4551,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Japantown/Ayer Station",
+   "lots": 177,
+   "acres": 48.3,
+   "sb79_homes": 4124,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Great Mall/Milpitas BART",
+   "lots": 191,
+   "acres": 40.1,
+   "sb79_homes": 4111,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Branham Station",
+   "lots": 619,
+   "acres": 57.5,
+   "sb79_homes": 3955,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Downtown San Jose",
+   "lots": 133,
+   "acres": 33.4,
+   "sb79_homes": 3806,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Lick Mill Station",
+   "lots": 206,
+   "acres": 41.9,
+   "sb79_homes": 3542,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Santa Clara Caltrain",
+   "lots": 19,
+   "acres": 21.8,
+   "sb79_homes": 2328,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Convention Center Station",
+   "lots": 96,
+   "acres": 20.3,
+   "sb79_homes": 1780,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Tamien Station",
+   "lots": 55,
+   "acres": 19.8,
+   "sb79_homes": 1686,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Antonio Station EB",
+   "lots": 25,
+   "acres": 10.6,
+   "sb79_homes": 1253,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Saint James Station WB",
+   "lots": 83,
+   "acres": 11.0,
+   "sb79_homes": 909,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Santa Clara WB",
+   "lots": 38,
+   "acres": 8.0,
+   "sb79_homes": 806,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Antonio WB",
+   "lots": 110,
+   "acres": 7.8,
+   "sb79_homes": 619,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Saint James Station EB",
+   "lots": 95,
+   "acres": 6.2,
+   "sb79_homes": 496,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Hamilton Station",
+   "lots": 13,
+   "acres": 3.7,
+   "sb79_homes": 350,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Fernando Station",
+   "lots": 2,
+   "acres": 2.6,
+   "sb79_homes": 257,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Santa Clara Station EB",
+   "lots": 8,
+   "acres": 1.7,
+   "sb79_homes": 232,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Children's Discovery Museum Station",
+   "lots": 2,
+   "acres": 1.9,
+   "sb79_homes": 185,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 20433,
+   "acres": 5979.9,
+   "sb79_homes": 553553,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 3345,
+  "T2": 17088
+ }
+}

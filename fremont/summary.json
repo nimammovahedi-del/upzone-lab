@@ -1,0 +1,75 @@
+{
+ "slug": "fremont",
+ "name": "Fremont",
+ "county": "Alameda",
+ "population": 230504,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 3301,
+  "acres": 1361.8,
+  "sb79_homes": 146333,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 196,
+  "acres": 461.4,
+  "sb79_homes": 53460,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Warm Springs South Fremont BART",
+   "lots": 633,
+   "acres": 608.8,
+   "sb79_homes": 68003,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Fremont",
+   "lots": 991,
+   "acres": 395.6,
+   "sb79_homes": 41201,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Irvington",
+   "lots": 1677,
+   "acres": 357.5,
+   "sb79_homes": 37129,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 3082,
+   "acres": 762.1,
+   "sb79_homes": 79412,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 67,
+   "acres": 421.0,
+   "sb79_homes": 47514,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 152,
+   "acres": 178.7,
+   "sb79_homes": 19407,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 3301
+ }
+}

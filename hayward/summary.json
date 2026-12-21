@@ -1,0 +1,73 @@
+{
+ "slug": "hayward",
+ "name": "Hayward",
+ "county": "Alameda",
+ "population": 162954,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 3216,
+  "acres": 719.9,
+  "sb79_homes": 74833,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 245,
+  "acres": 267.2,
+  "sb79_homes": 28954,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "South Hayward",
+   "lots": 1389,
+   "acres": 380.3,
+   "sb79_homes": 40024,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Hayward",
+   "lots": 1827,
+   "acres": 339.6,
+   "sb79_homes": 34809,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 2809,
+   "acres": 528.4,
+   "sb79_homes": 54253,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 371,
+   "acres": 161.7,
+   "sb79_homes": 17508,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 34,
+   "acres": 24.2,
+   "sb79_homes": 2506,
+   "existing": 0
+  },
+  {
+   "use": "Rural",
+   "lots": 2,
+   "acres": 5.7,
+   "sb79_homes": 566,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 3216
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "belmont",
+ "name": "Belmont",
+ "county": "San Mateo",
+ "population": 28335,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 493,
+  "acres": 109.0,
+  "sb79_homes": 12973,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 34,
+  "acres": 32.9,
+  "sb79_homes": 4129,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Belmont",
+   "lots": 493,
+   "acres": 109.0,
+   "sb79_homes": 12973,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 493,
+   "acres": 109.0,
+   "sb79_homes": 12973,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 493
+ }
+}

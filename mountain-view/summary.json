@@ -1,0 +1,89 @@
+{
+ "slug": "mountain-view",
+ "name": "Mountain View",
+ "county": "Santa Clara",
+ "population": 82376,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 3371,
+  "acres": 876.5,
+  "sb79_homes": 83988,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 85,
+  "acres": 64.2,
+  "sb79_homes": 6710,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Mountain View Station",
+   "lots": 1211,
+   "acres": 230.7,
+   "sb79_homes": 23347,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Middlefield Station",
+   "lots": 120,
+   "acres": 193.9,
+   "sb79_homes": 19637,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Antonio",
+   "lots": 1074,
+   "acres": 199.5,
+   "sb79_homes": 19514,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Whisman Station",
+   "lots": 712,
+   "acres": 131.2,
+   "sb79_homes": 10939,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Bayshore Nasa Station",
+   "lots": 174,
+   "acres": 92.6,
+   "sb79_homes": 8329,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Downtown Mountain View Station",
+   "lots": 80,
+   "acres": 28.7,
+   "sb79_homes": 2224,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 3371,
+   "acres": 876.5,
+   "sb79_homes": 83988,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1086,
+  "T1": 2285
+ }
+}

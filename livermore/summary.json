@@ -1,0 +1,73 @@
+{
+ "slug": "livermore",
+ "name": "Livermore",
+ "county": "Alameda",
+ "population": 87955,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 1558,
+  "acres": 783.2,
+  "sb79_homes": 84017,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 113,
+  "acres": 376.8,
+  "sb79_homes": 41727,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Southfront Valley LInk Station",
+   "lots": 772,
+   "acres": 406.8,
+   "sb79_homes": 44491,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Isabel Valley Link Station",
+   "lots": 786,
+   "acres": 376.4,
+   "sb79_homes": 39526,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 116,
+   "acres": 330.5,
+   "sb79_homes": 36687,
+   "existing": 0
+  },
+  {
+   "use": "Residential",
+   "lots": 1400,
+   "acres": 264.5,
+   "sb79_homes": 26529,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 40,
+   "acres": 185.1,
+   "sb79_homes": 20429,
+   "existing": 0
+  },
+  {
+   "use": "Rural",
+   "lots": 2,
+   "acres": 3.1,
+   "sb79_homes": 373,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 1558
+ }
+}

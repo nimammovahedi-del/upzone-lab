@@ -1,0 +1,43 @@
+{
+ "slug": "millbrae",
+ "name": "Millbrae",
+ "county": "San Mateo",
+ "population": 23216,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 439,
+  "acres": 93.8,
+  "sb79_homes": 11431,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 40,
+  "acres": 121.1,
+  "sb79_homes": 15060,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Millbrae BART",
+   "lots": 439,
+   "acres": 93.8,
+   "sb79_homes": 11431,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 439,
+   "acres": 93.8,
+   "sb79_homes": 11431,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 439
+ }
+}

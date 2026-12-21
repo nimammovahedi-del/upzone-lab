@@ -1,0 +1,43 @@
+{
+ "slug": "san-carlos",
+ "name": "San Carlos",
+ "county": "San Mateo",
+ "population": 30722,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 750,
+  "acres": 115.3,
+  "sb79_homes": 13681,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 37,
+  "acres": 15.0,
+  "sb79_homes": 1808,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "San Carlos",
+   "lots": 750,
+   "acres": 115.3,
+   "sb79_homes": 13681,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 750,
+   "acres": 115.3,
+   "sb79_homes": 13681,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 750
+ }
+}

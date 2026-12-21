@@ -1,0 +1,43 @@
+{
+ "slug": "atherton",
+ "name": "Atherton",
+ "county": "San Mateo",
+ "population": 7188,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 6,
+  "acres": 5.5,
+  "sb79_homes": 658,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 0,
+  "acres": 0.0,
+  "sb79_homes": 0,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Menlo Park",
+   "lots": 6,
+   "acres": 5.5,
+   "sb79_homes": 658,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 6,
+   "acres": 5.5,
+   "sb79_homes": 658,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 6
+ }
+}

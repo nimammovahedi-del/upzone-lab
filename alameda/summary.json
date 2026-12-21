@@ -1,0 +1,66 @@
+{
+ "slug": "alameda",
+ "name": "Alameda",
+ "county": "Alameda",
+ "population": 78280,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 1575,
+  "acres": 405.3,
+  "sb79_homes": 34160,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 97,
+  "acres": 758.7,
+  "sb79_homes": 74942,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Webster St & Willie Stargell Ave",
+   "lots": 428,
+   "acres": 215.7,
+   "sb79_homes": 18183,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Webster St & Atlantic Ave",
+   "lots": 1147,
+   "acres": 189.6,
+   "sb79_homes": 15978,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1424,
+   "acres": 213.9,
+   "sb79_homes": 17347,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 134,
+   "acres": 164.3,
+   "sb79_homes": 14350,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 17,
+   "acres": 27.1,
+   "sb79_homes": 2464,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1575
+ }
+}

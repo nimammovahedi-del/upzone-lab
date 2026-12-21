@@ -1,0 +1,43 @@
+{
+ "slug": "redwood-city",
+ "name": "Redwood City",
+ "county": "San Mateo",
+ "population": 84292,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 1713,
+  "acres": 367.8,
+  "sb79_homes": 38430,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 103,
+  "acres": 87.9,
+  "sb79_homes": 10257,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Redwood City",
+   "lots": 1713,
+   "acres": 367.8,
+   "sb79_homes": 38430,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 1713,
+   "acres": 367.8,
+   "sb79_homes": 38430,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 1713
+ }
+}

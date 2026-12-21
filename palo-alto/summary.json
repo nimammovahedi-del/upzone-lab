@@ -1,0 +1,61 @@
+{
+ "slug": "palo-alto",
+ "name": "Palo Alto",
+ "county": "Santa Clara",
+ "population": 68572,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 1621,
+  "acres": 341.2,
+  "sb79_homes": 36953,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 73,
+  "acres": 103.0,
+  "sb79_homes": 13530,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Palo Alto Station",
+   "lots": 659,
+   "acres": 164.3,
+   "sb79_homes": 18140,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "California Avenue",
+   "lots": 846,
+   "acres": 150.1,
+   "sb79_homes": 16120,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "San Antonio",
+   "lots": 116,
+   "acres": 26.9,
+   "sb79_homes": 2693,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 1621,
+   "acres": 341.2,
+   "sb79_homes": 36953,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 1621
+ }
+}

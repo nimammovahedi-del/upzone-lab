@@ -1,0 +1,103 @@
+{
+ "slug": "san-leandro",
+ "name": "San Leandro",
+ "county": "Alameda",
+ "population": 91008,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 4535,
+  "acres": 908.9,
+  "sb79_homes": 90606,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 192,
+  "acres": 134.9,
+  "sb79_homes": 15608,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "San Leandro",
+   "lots": 1311,
+   "acres": 297.7,
+   "sb79_homes": 31597,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bay Fair",
+   "lots": 626,
+   "acres": 208.7,
+   "sb79_homes": 22294,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Georgia Way",
+   "lots": 908,
+   "acres": 139.5,
+   "sb79_homes": 12721,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Leandro Civic Center",
+   "lots": 638,
+   "acres": 100.8,
+   "sb79_homes": 9304,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Durant Avenue",
+   "lots": 693,
+   "acres": 94.9,
+   "sb79_homes": 8677,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Downtown San Leandro",
+   "lots": 359,
+   "acres": 67.2,
+   "sb79_homes": 6012,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 4094,
+   "acres": 662.1,
+   "sb79_homes": 63754,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 347,
+   "acres": 186.8,
+   "sb79_homes": 20575,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 94,
+   "acres": 60.0,
+   "sb79_homes": 6277,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 1937,
+  "T2": 2598
+ }
+}

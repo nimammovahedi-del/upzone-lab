@@ -1,0 +1,70 @@
+{
+ "slug": "unincorporated-san-mateo-county",
+ "name": "Unincorporated San Mateo County",
+ "county": "San Mateo",
+ "population": 65000,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 376,
+  "acres": 99.2,
+  "sb79_homes": 10688,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 42,
+  "acres": 2425.1,
+  "sb79_homes": 319535,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Belmont",
+   "lots": 48,
+   "acres": 46.6,
+   "sb79_homes": 4824,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Colma",
+   "lots": 325,
+   "acres": 42.3,
+   "sb79_homes": 4751,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "SFO",
+   "lots": 2,
+   "acres": 8.1,
+   "sb79_homes": 892,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "San Bruno Caltrain Station",
+   "lots": 1,
+   "acres": 2.2,
+   "sb79_homes": 221,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 376,
+   "acres": 99.2,
+   "sb79_homes": 10688,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 376
+ }
+}

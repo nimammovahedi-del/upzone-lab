@@ -1,0 +1,14 @@
+apn,address,land_use,use_code,lot_sq_ft,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+11618012,,"Unknown, very large",,55954341,0,0,2,Bayshore Nasa Station,,0,85,140,4.0,179834.9,no (public or institutional)
+14204036,616 JANE STANFORD WY,"Unknown, very large",,24742298,0,0,1,Palo Alto Station,,509,75,120,3.5,68160.6,no (public or institutional)
+11618011,,"Unknown, very large",,1730050,0,0,2,Bayshore Nasa Station,,2549,55,80,2.5,3177.3,no (public or institutional)
+15324021,,Government,,728836,0,0,1,Mountain View Station,,2366,65,100,3.0,1673.2,no (public or institutional)
+45510020,2700 CAROL DR,Unknown,,261158,0,0,2,Curtner Station,,2363,55,80,2.5,479.6,yes
+45511011,,Government,,211596,0,0,2,Curtner Station,,2364,55,80,2.5,388.6,no (public or institutional)
+45626009,2420 CAROL DR,Unknown,,115025,0,0,2,Curtner Station,,778,65,100,3.0,264.1,yes
+45626010,2440 CAROL DR,Unknown,,111972,0,0,2,Curtner Station,,609,65,100,3.0,257.1,yes
+45626011,2601 CAROL DR,Unknown,,56443,0,0,2,Curtner Station,,1372,55,80,2.5,103.7,yes
+45626012,2625 CAROL DR,Unknown,,31631,0,0,2,Curtner Station,,1710,55,80,2.5,58.1,yes
+45510021,,Government,,4970,0,0,2,Curtner Station,,2390,55,80,2.5,9.1,no (public or institutional)
+15324020,750 MIDDLEFIELD RD,Unknown,,3537,0,0,1,Mountain View Station,,2366,65,100,3.0,8.1,yes
+15324012,,Government,,2927,0,0,1,Mountain View Station,,2341,65,100,3.0,6.7,no (public or institutional)

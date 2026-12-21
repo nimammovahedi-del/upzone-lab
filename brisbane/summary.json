@@ -1,0 +1,53 @@
+{
+ "slug": "brisbane",
+ "name": "Brisbane",
+ "county": "San Mateo",
+ "population": 4851,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 9,
+  "acres": 16.7,
+  "sb79_homes": 2009,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 18,
+  "acres": 1636.6,
+  "sb79_homes": 171330,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Bayshore",
+   "lots": 8,
+   "acres": 16.6,
+   "sb79_homes": 1992,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bayshore Blvd & Sunnydale Ave",
+   "lots": 1,
+   "acres": 0.1,
+   "sb79_homes": 17,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 9,
+   "acres": 16.7,
+   "sb79_homes": 2009,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 8,
+  "T2": 1
+ }
+}

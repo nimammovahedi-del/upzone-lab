@@ -1,0 +1,70 @@
+{
+ "slug": "san-mateo",
+ "name": "San Mateo",
+ "county": "San Mateo",
+ "population": 105661,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 8316,
+  "acres": 1223.1,
+  "sb79_homes": 123426,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 295,
+  "acres": 262.3,
+  "sb79_homes": 30961,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "San Mateo",
+   "lots": 3090,
+   "acres": 420.2,
+   "sb79_homes": 42258,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Hayward Park",
+   "lots": 2283,
+   "acres": 389.7,
+   "sb79_homes": 40246,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Hillsdale",
+   "lots": 2450,
+   "acres": 342.4,
+   "sb79_homes": 34198,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Burlingame",
+   "lots": 493,
+   "acres": 70.9,
+   "sb79_homes": 6724,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 8316,
+   "acres": 1223.1,
+   "sb79_homes": 123426,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 8316
+ }
+}

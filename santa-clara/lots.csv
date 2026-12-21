@@ -1,0 +1,1543 @@
+apn,address,land_use,use_code,lot_sq_ft,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+10442019,1 GREAT AMERICA PY,"Unknown, very large",,4692998,0,0,2,Great America Station,,1533,55,80,2.5,8618.9,no (public or institutional)
+10403036,2351 STARS & STRIPES DR,"Unknown, very large",,3677307,0,0,2,Great America Station,,895,65,100,3.0,8441.9,no (public or institutional)
+09701039,,"Unknown, very large",,2600523,0,0,2,Lick Mill Station,,1100,65,100,3.0,5970.0,no (public or institutional)
+10443052,,"Unknown, very large",,1765974,0,0,2,Great America Station,,68,85,140,4.0,5675.8,no (public or institutional)
+09705106,,"Unknown, very large",,1392485,0,0,2,Lick Mill Station,,138,85,140,4.0,4475.4,no (public or institutional)
+20539029,3725 KIFER RD,"Unknown, very large",,1188242,0,0,1,Lawrence,,1272,75,120,3.5,3273.4,no (public or institutional)
+10401102,,"Unknown, very large",,1521567,0,0,2,Lick Mill Station,,2360,55,80,2.5,2794.4,no (public or institutional)
+10455016,,Government,,840565,0,0,2,Great America Station,,95,85,140,4.0,2701.5,no (public or institutional)
+10449030,2962 BUNKER HILL LN,Unknown,,827464,0,0,2,Old Ironsides Station,,150,85,140,4.0,2659.4,yes
+23010003,500 EL CAMINO REAL,"Unknown, very large",,939706,0,0,1,Santa Clara Caltrain,,693,75,120,3.5,2588.7,no (public or institutional)
+10443055,4900 MARIE P DEBARTOLO WY,"Unknown, very large",,976035,0,0,2,Great America Station,,913,65,100,3.0,2240.7,no (public or institutional)
+26923073,500 EL CAMINO REAL,"Unknown, very large",,969438,0,0,1,Santa Clara Caltrain,,1362,65,100,3.0,2225.5,no (public or institutional)
+23013023,500 EL CAMINO REAL,"Unknown, very large",,944783,0,0,1,Santa Clara Caltrain,,1659,65,100,3.0,2168.9,no (public or institutional)
+23011043,867 SHERMAN ST,Unknown,,759399,0,0,1,Santa Clara Caltrain,,787,75,120,3.5,2092.0,yes
+23006042,335 BROKAW RD,Unknown,,533500,0,0,1,Future BART Santa Clara Station,,69,95,160,4.5,1959.6,yes
+23006054,1115 CHAMPIONS WY,Unknown,,495779,0,0,1,Future BART Santa Clara Station,,0,95,160,4.5,1821.0,yes
+09705097,1661 HOGAN DR,"Unknown, very large",,989201,0,0,2,Champion Station,,2159,55,80,2.5,1816.7,no (public or institutional)
+10401100,5453 GREAT AMERICA PY,"Unknown, very large",,896423,0,0,2,Great America Station,,2292,55,80,2.5,1646.3,no (public or institutional)
+23006033,1601 COLEMAN AV,Unknown,,554076,0,0,1,Future BART Santa Clara Station,,618,75,120,3.5,1526.4,yes
+23008079,514 FRANKLIN ST,Unknown,,508051,0,0,1,Santa Clara Caltrain,,501,75,120,3.5,1399.6,yes
+23005116,1600 COLEMAN AV,Unknown,,494533,0,0,1,Future BART Santa Clara Station,,1310,75,120,3.5,1362.4,yes
+10443051,,Government,,423611,0,0,2,Great America Station,,153,85,140,4.0,1361.5,no (public or institutional)
+20539028,3859 KIFER RD,Unknown,,569807,0,0,1,Lawrence,,2033,65,100,3.0,1308.1,yes
+23006041,,Government,,352441,0,0,1,Future BART Santa Clara Station,,47,95,160,4.5,1294.6,no (public or institutional)
+23009020,451 EL CAMINO REAL,Unknown,,433810,0,0,1,Santa Clara Caltrain,,287,75,120,3.5,1195.1,yes
+10443053,,Government,,462078,0,0,2,Great America Station,,635,65,100,3.0,1060.8,no (public or institutional)
+21625004,3421 MONROE ST,Unknown,,376587,0,0,1,Lawrence,,1210,75,120,3.5,1037.4,yes
+10443062,,Government,,445323,0,0,2,Lick Mill Station,,1024,65,100,3.0,1022.3,no (public or institutional)
+09708097,400 RIVER SIDE CT,Unknown,,541787,0,0,2,River Oaks Station,,1342,55,80,2.5,995.0,yes
+21625008,3549 MONROE ST,Unknown,,358068,0,0,1,Lawrence,,780,75,120,3.5,986.4,yes
+10449009,,Government,,531683,0,0,2,Old Ironsides Station,,1620,55,80,2.5,976.5,no (public or institutional)
+10449018,2903 BUNKER HILL LN,Unknown,,415689,0,0,2,Old Ironsides Station,,914,65,100,3.0,954.3,yes
+09705056,2101 TASMAN DR,Unknown,,289016,0,0,2,Lick Mill Station,,75,85,140,4.0,928.9,yes
+10443057,4929 MARIE P DEBARTOLO WY,Unknown,,397729,0,0,2,Lick Mill Station,,1186,65,100,3.0,913.1,yes
+09783001,4501 CARLYLE CT,Unknown,,493138,0,0,2,Champion Station,,2022,55,80,2.5,905.7,yes
+21625007,3585 MONROE ST,Unknown,,322118,0,0,1,Lawrence,,552,75,120,3.5,887.4,yes
+22402025,780 REED ST,Unknown,,386341,0,0,1,Future BART Santa Clara Station,,2348,65,100,3.0,886.9,yes
+09743001,4949 CALLE DE ESCUELA,Unknown,,385624,0,0,2,Lick Mill Station,,434,65,100,3.0,885.3,yes
+22405117,,Government,,383432,0,0,1,Future BART Santa Clara Station,,2300,65,100,3.0,880.2,no (public or institutional)
+10404111,4805 PATRICK HENRY DR,Unknown,,381055,0,0,2,Old Ironsides Station,,1297,65,100,3.0,874.8,yes
+10450016,5440 PATRICK HENRY DR,Unknown,,472762,0,0,2,Reamwood Station,,1477,55,80,2.5,868.3,yes
+21634083,3400 CENTRAL EX,Unknown,,370169,0,0,1,Lawrence,,2401,65,100,3.0,849.8,yes
+10128008,,Government,,458591,0,0,2,Orchard Station,,1659,55,80,2.5,842.2,no (public or institutional)
+10450025,5100 PATRICK HENRY DR,Unknown,,360381,0,0,2,Reamwood Station,,643,65,100,3.0,827.3,yes
+10404153,4988 GREAT AMERICA PY,Unknown,,257101,0,0,2,Old Ironsides Station,,68,85,140,4.0,826.3,yes
+09705105,1610 NANTUCKET CL,Unknown,,433299,0,0,2,Lick Mill Station,,1411,55,80,2.5,795.8,yes
+10118006,,Government,,398398,0,0,2,Bonaventura Station,,2064,55,80,2.5,731.7,no (public or institutional)
+10404064,4850 OLD IRONSIDES DR,Unknown,,316891,0,0,2,Old Ironsides Station,,953,65,100,3.0,727.5,yes
+10404065,2950 DEMOCRACY WY,Unknown,,311831,0,0,2,Old Ironsides Station,,422,65,100,3.0,715.9,yes
+10404113,3050 DEMOCRACY WY,Unknown,,311751,0,0,2,Old Ironsides Station,,747,65,100,3.0,715.7,yes
+10442014,,Government,,388092,0,0,2,Great America Station,,1401,55,80,2.5,712.7,no (public or institutional)
+10450004,5201 PATRICK HENRY DR,Unknown,,308115,0,0,2,Old Ironsides Station,,1123,65,100,3.0,707.3,yes
+09708098,500 MANSION CT,Unknown,,291286,0,0,2,River Oaks Station,,1143,65,100,3.0,668.7,yes
+09705086,,Government,,289450,0,0,2,Lick Mill Station,,542,65,100,3.0,664.5,no (public or institutional)
+10449026,2901 TASMAN DR,Unknown,,205777,0,0,2,Old Ironsides Station,,87,85,140,4.0,661.4,yes
+23006052,601 EL CAMINO REAL,Unknown,,239357,0,0,1,Future BART Santa Clara Station,,288,75,120,3.5,659.4,yes
+23060004,,Government,,173188,0,0,1,Future BART Santa Clara Station,,163,95,160,4.5,636.1,no (public or institutional)
+10404112,4855 PATRICK HENRY DR,Unknown,,275779,0,0,2,Old Ironsides Station,,1137,65,100,3.0,633.1,yes
+10455017,,Government,,269398,0,0,2,Great America Station,,217,65,100,3.0,618.5,no (public or institutional)
+10403030,,Government,,264065,0,0,2,Great America Station,,1015,65,100,3.0,606.2,no (public or institutional)
+09783002,,Government,,329632,0,0,2,Champion Station,,1616,55,80,2.5,605.4,no (public or institutional)
+09708093,,Government,,325242,0,0,2,River Oaks Station,,2194,55,80,2.5,597.3,no (public or institutional)
+10442018,4555 GREAT AMERICA PY,Unknown,,323689,0,0,2,Great America Station,,1935,55,80,2.5,594.5,yes
+10449019,5403 BETSY ROSS DR,Unknown,,319761,0,0,2,Old Ironsides Station,,1639,55,80,2.5,587.3,yes
+23013027,443 EL CAMINO REAL,Unknown,,255424,0,0,1,Santa Clara Caltrain,,1951,65,100,3.0,586.4,yes
+10403042,,Government,,247280,0,0,2,Lick Mill Station,,1087,65,100,3.0,567.7,no (public or institutional)
+10450011,5200 PATRICK HENRY DR,Unknown,,245391,0,0,2,Reamwood Station,,1047,65,100,3.0,563.3,yes
+10449022,3003 BUNKER HILL LN,Unknown,,240443,0,0,2,Old Ironsides Station,,941,65,100,3.0,552.0,yes
+10449025,5150 GREAT AMERICA PY,Unknown,,239642,0,0,2,Old Ironsides Station,,440,65,100,3.0,550.1,yes
+10450018,5301 PATRICK HENRY DR,Unknown,,299148,0,0,2,Old Ironsides Station,,1725,55,80,2.5,549.4,yes
+21634085,3420 KIFER RD,Unknown,,231696,0,0,1,Lawrence,,1865,65,100,3.0,531.9,yes
+10450021,,Government,,228904,0,0,2,Reamwood Station,,538,65,100,3.0,525.5,no (public or institutional)
+23013026,431 EL CAMINO REAL,Unknown,,228783,0,0,1,Santa Clara Caltrain,,2380,65,100,3.0,525.2,yes
+20538021,3689 KIFER RD,Unknown,,190147,0,0,1,Lawrence,,1214,75,120,3.5,523.8,yes
+10404076,4700 OLD IRONSIDES DR,Unknown,,284752,0,0,2,Old Ironsides Station,,1443,55,80,2.5,523.0,yes
+10404077,4650 OLD IRONSIDES DR,Unknown,,283234,0,0,2,Old Ironsides Station,,1901,55,80,2.5,520.2,yes
+10404078,2901 PATRICK HENRY DR,Unknown,,283204,0,0,2,Old Ironsides Station,,2275,55,80,2.5,520.1,yes
+10401077,,Government,,226477,0,0,2,Lick Mill Station,,902,65,100,3.0,519.9,no (public or institutional)
+09746033,5150 CALLE DEL SOL,Unknown,,158615,0,0,2,Lick Mill Station,,116,85,140,4.0,509.8,yes
+10442017,4655 GREAT AMERICA PY,Unknown,,277373,0,0,2,Great America Station,,1411,55,80,2.5,509.4,yes
+23060002,330 CHASTAIN PL,Unknown,,174346,0,0,1,Future BART Santa Clara Station,,776,75,120,3.5,480.3,yes
+09705002,,Government,,260463,0,0,2,Champion Station,,1540,55,80,2.5,478.4,no (public or institutional)
+23005021,1400 COLEMAN AV,Unknown,,165810,0,0,1,Future BART Santa Clara Station,,1021,75,120,3.5,456.8,yes
+09705096,4750 LICK MILL BL,Unknown,,248519,0,0,2,Lick Mill Station,,2000,55,80,2.5,456.4,yes
+09708100,554 MANSION PARK DR,Unknown,,198690,0,0,2,River Oaks Station,,1018,65,100,3.0,456.1,yes
+10443004,,Government,,196055,0,0,2,Great America Station,,1318,65,100,3.0,450.1,no (public or institutional)
+21634084,3410 CENTRAL EX,Unknown,,195776,0,0,1,Lawrence,,2232,65,100,3.0,449.4,yes
+10404117,4950 PATRICK HENRY DR,Unknown,,194849,0,0,2,Reamwood Station,,580,65,100,3.0,447.3,yes
+23060001,1200 RICKABAUGH WY,Unknown,,160092,0,0,1,Future BART Santa Clara Station,,813,75,120,3.5,441.0,yes
+23005105,1450 COLEMAN AV,Unknown,,159809,0,0,1,Future BART Santa Clara Station,,1092,75,120,3.5,440.2,yes
+09708094,641 MORELAND WY,Unknown,,237344,0,0,2,River Oaks Station,,2186,55,80,2.5,435.9,yes
+09708109,550 MORELAND WY,Unknown,,235935,0,0,2,River Oaks Station,,2378,55,80,2.5,433.3,yes
+10403044,5166 STARS & STRIPES DR,Unknown,,182472,0,0,2,Great America Station,,856,65,100,3.0,418.9,yes
+09708099,600 PARK VIEW DR,Unknown,,221798,0,0,2,River Oaks Station,,1676,55,80,2.5,407.3,yes
+10404118,4900 PATRICK HENRY DR,Unknown,,175888,0,0,2,Reamwood Station,,753,65,100,3.0,403.8,yes
+10404151,2945 TASMAN DR,Unknown,,125037,0,0,2,Old Ironsides Station,,136,85,140,4.0,401.9,yes
+09743002,,Government,,174365,0,0,2,Lick Mill Station,,916,65,100,3.0,400.3,no (public or institutional)
+23009022,455 EL CAMINO REAL,Unknown,,144134,0,0,1,Santa Clara Caltrain,,960,75,120,3.5,397.1,yes
+10443054,4949 GREAT AMERICA PY,Unknown,,168202,0,0,2,Great America Station,,314,65,100,3.0,386.1,yes
+21634052,3545 RYDER ST,Unknown,,165788,0,0,1,Lawrence,,2111,65,100,3.0,380.6,yes
+09705058,2200 CALLE DE LUNA,Unknown,,162585,0,0,2,Lick Mill Station,,764,65,100,3.0,373.2,yes
+10404124,3200 PATRICK HENRY DR,Unknown,,201736,0,0,2,Reamwood Station,,2610,55,80,2.5,370.5,yes
+26922088,900 LAFAYETTE ST,Unknown,,161080,0,0,1,Santa Clara Caltrain,,2348,65,100,3.0,369.8,yes
+09705108,2150 TASMAN DR,Unknown,,114477,0,0,2,Lick Mill Station,,163,85,140,4.0,367.9,yes
+10404119,4800 PATRICK HENRY DR,Unknown,,159866,0,0,2,Reamwood Station,,1105,65,100,3.0,367.0,yes
+23006049,1351 COLEMAN AV,Unknown,,132440,0,0,1,Future BART Santa Clara Station,,580,75,120,3.5,364.8,yes
+10449021,2953 BUNKER HILL LN,Unknown,,157277,0,0,2,Old Ironsides Station,,914,65,100,3.0,361.1,yes
+23005115,300 MARTIN AV,Unknown,,155484,0,0,1,Future BART Santa Clara Station,,1617,65,100,3.0,356.9,yes
+09708034,,Government,,154038,0,0,2,River Oaks Station,,1185,65,100,3.0,353.6,no (public or institutional)
+10449010,,Government,,192521,0,0,2,Old Ironsides Station,,1785,55,80,2.5,353.6,no (public or institutional)
+10403043,,Government,,153891,0,0,2,Great America Station,,885,65,100,3.0,353.3,no (public or institutional)
+21626075,,Government,,94929,0,0,1,Lawrence,,169,95,160,4.5,348.7,no (public or institutional)
+26938110,840 SANTA CLARA ST,Unknown,,150325,0,0,1,Santa Clara Caltrain,,2237,65,100,3.0,345.1,yes
+10404152,4980 GREAT AMERICA PARKWAY,Unknown,,149624,0,0,2,Old Ironsides Station,,492,65,100,3.0,343.5,yes
+09705084,,Government,,148878,0,0,2,Champion Station,,852,65,100,3.0,341.8,no (public or institutional)
+21634079,3450 CENTRAL EX,Unknown,,148116,0,0,1,Lawrence,,2366,65,100,3.0,340.0,yes
+22429033,1717 LAFAYETTE ST,Unknown,,146674,0,0,1,Future BART Santa Clara Station,,2270,65,100,3.0,336.7,yes
+26938111,820 ALVISO ST,Unknown,,146003,0,0,1,Santa Clara Caltrain,,1905,65,100,3.0,335.2,yes
+10404121,,Government,,182267,0,0,2,Old Ironsides Station,,1346,55,80,2.5,334.7,no (public or institutional)
+10116001,3255 VICTOR ST,Unknown,,181222,0,0,2,Bonaventura Station,,2198,55,80,2.5,332.8,yes
+23060003,,Government,,120267,0,0,1,Future BART Santa Clara Station,,446,75,120,3.5,331.3,no (public or institutional)
+23008078,,Government,,89548,0,0,1,Santa Clara Caltrain,,96,95,160,4.5,328.9,no (public or institutional)
+10116003,3405 VICTOR ST,Unknown,,174216,0,0,2,Bonaventura Station,,2185,55,80,2.5,320.0,yes
+10403041,5111 STARS & STRIPES DR,Unknown,,136842,0,0,2,Lick Mill Station,,985,65,100,3.0,314.1,yes
+23013024,425 EL CAMINO REAL,Unknown,,133125,0,0,1,Santa Clara Caltrain,,2622,65,100,3.0,305.6,yes
+10404136,3055 PATRICK HENRY DR,Unknown,,166377,0,0,2,Old Ironsides Station,,2314,55,80,2.5,305.6,yes
+10404120,4750 PATRICK HENRY DR,Unknown,,166290,0,0,2,Reamwood Station,,1485,55,80,2.5,305.4,yes
+10404131,3105 PATRICK HENRY DR,Unknown,,165347,0,0,2,Old Ironsides Station,,2451,55,80,2.5,303.7,yes
+09705109,5090 LICK MILL BL,Unknown,,93785,0,0,2,Lick Mill Station,,95,85,140,4.0,301.4,yes
+10450007,5451 PATRICK HENRY DR,Unknown,,163223,0,0,2,Reamwood Station,,2404,55,80,2.5,299.8,yes
+10404150,4995 PATRICK HENRY DR,Unknown,,130307,0,0,2,Old Ironsides Station,,929,65,100,3.0,299.1,yes
+10450027,5302 BETSY ROSS DR,Unknown,,162648,0,0,2,Old Ironsides Station,,1539,55,80,2.5,298.7,yes
+10450001,5452 BETSY ROSS DR,Unknown,,161646,0,0,2,Old Ironsides Station,,2311,55,80,2.5,296.9,yes
+23059009,,Government,,104922,0,0,1,Future BART Santa Clara Station,,788,75,120,3.5,289.0,no (public or institutional)
+23012071,2565 THE ALAMEDA,Unknown,,122812,0,0,1,Santa Clara Caltrain,,2638,65,100,3.0,281.9,yes
+10404115,4880 GREAT AMERICA PY,Unknown,,122023,0,0,2,Old Ironsides Station,,925,65,100,3.0,280.1,yes
+20539026,3885 KIFER RD,Unknown,,121160,0,0,1,Lawrence,,1978,65,100,3.0,278.1,yes
+09705082,,Government,,120580,0,0,2,Champion Station,,939,65,100,3.0,276.8,no (public or institutional)
+09708111,,Government,,149636,0,0,2,River Oaks Station,,1828,55,80,2.5,274.8,no (public or institutional)
+23006050,,Government,,73195,0,0,1,Santa Clara Caltrain,,0,95,160,4.5,268.9,no (public or institutional)
+10411082,,Government,,146099,0,0,2,Lick Mill Station,,1985,55,80,2.5,268.3,no (public or institutional)
+09708019,,Government,,145563,0,0,2,River Oaks Station,,1729,55,80,2.5,267.3,no (public or institutional)
+23061006,,Government,,96871,0,0,1,Future BART Santa Clara Station,,930,75,120,3.5,266.9,no (public or institutional)
+09705110,2333 CALLE DEL MUNDO,Unknown,,114957,0,0,2,Lick Mill Station,,1073,65,100,3.0,263.9,yes
+10450026,5400 BETSY ROSS DR,Unknown,,142550,0,0,2,Old Ironsides Station,,1945,55,80,2.5,261.8,yes
+21659001,3580 RAMBLA PL,Unknown,,112503,0,0,1,Lawrence,,1768,65,100,3.0,258.3,yes
+20539002,3671 ENOCHS ST,Unknown,,109916,0,0,1,Lawrence,,2110,65,100,3.0,252.3,yes
+23060006,360 BROKAW RD,Unknown,,88450,0,0,1,Future BART Santa Clara Station,,599,75,120,3.5,243.7,yes
+09705057,2220 CALLE DE LUNA,Unknown,,103942,0,0,2,Lick Mill Station,,554,65,100,3.0,238.6,yes
+10404122,4600 PATRICK HENRY DR,Unknown,,124815,0,0,2,Reamwood Station,,2017,55,80,2.5,229.2,yes
+23009018,481 EL CAMINO REAL,Unknown,,83057,0,0,1,Santa Clara Caltrain,,271,75,120,3.5,228.8,yes
+09702060,,Government,,123223,0,0,2,Lick Mill Station,,2303,55,80,2.5,226.3,no (public or institutional)
+23006055,,Government,,61125,0,0,1,Future BART Santa Clara Station,,157,95,160,4.5,224.5,no (public or institutional)
+10404123,4590 PATRICK HENRY DR,Unknown,,121774,0,0,2,Reamwood Station,,2296,55,80,2.5,223.6,yes
+10404140,4655 OLD IRONSIDES,Unknown,,117840,0,0,2,Old Ironsides Station,,1972,55,80,2.5,216.4,yes
+09701070,,Government,,92926,0,0,2,Lick Mill Station,,1085,65,100,3.0,213.3,no (public or institutional)
+10404141,4633 OLD IRONSIDES DR,Unknown,,113392,0,0,2,Old Ironsides Station,,2284,55,80,2.5,208.2,yes
+22401010,,Government,,89697,0,0,1,Future BART Santa Clara Station,,1662,65,100,3.0,205.9,no (public or institutional)
+22018046,2420 PACIFIC DR,Unknown,,88179,0,0,1,Lawrence,,1390,65,100,3.0,202.4,yes
+10404139,4677 OLD IRONSIDES DR,Unknown,,110207,0,0,2,Old Ironsides Station,,1655,55,80,2.5,202.4,yes
+10404142,3055 DEMOCRACY WY,Unknown,,86817,0,0,2,Old Ironsides Station,,682,65,100,3.0,199.3,yes
+23005117,1290 COLEMAN AV,Unknown,,72264,0,0,1,Future BART Santa Clara Station,,1203,75,120,3.5,199.1,yes
+22401012,1745 GRANT ST,Unknown,,86405,0,0,1,Future BART Santa Clara Station,,2150,65,100,3.0,198.4,yes
+23005058,282 BROKAW RD,Unknown,,85645,0,0,1,Future BART Santa Clara Station,,1416,65,100,3.0,196.6,yes
+10443058,5000 STARS AND STRIPES DR,Unknown,,85492,0,0,2,Lick Mill Station,,1095,65,100,3.0,196.3,yes
+26923084,,Government,,85466,0,0,1,Santa Clara Caltrain,,1379,65,100,3.0,196.2,no (public or institutional)
+10443024,,Government,,85396,0,0,2,Great America Station,,758,65,100,3.0,196.0,no (public or institutional)
+20538023,2945 SAN YSIDRO WY,Unknown,,85040,0,0,1,Lawrence,,1406,65,100,3.0,195.2,yes
+21624104,,Government,,84334,0,0,1,Lawrence,,2493,65,100,3.0,193.6,no (public or institutional)
+23005106,400 REED ST,Unknown,,84195,0,0,1,Future BART Santa Clara Station,,2113,65,100,3.0,193.3,yes
+23005054,280 MARTIN AV,Unknown,,83225,0,0,1,Future BART Santa Clara Station,,1526,65,100,3.0,191.1,yes
+20538024,2975 SAN YSIDRO WY,Unknown,,82758,0,0,1,Lawrence,,1620,65,100,3.0,190.0,yes
+09705015,,Government,,103448,0,0,2,Champion Station,,1607,55,80,2.5,190.0,no (public or institutional)
+09746019,2240 CALLE DE LUNA,Unknown,,81223,0,0,2,Lick Mill Station,,257,65,100,3.0,186.5,yes
+21659048,3560 RAMBLA PL,Unknown,,67173,0,0,1,Lawrence,,1258,75,120,3.5,185.0,yes
+22401013,620 REED ST,Unknown,,78056,0,0,1,Future BART Santa Clara Station,,2474,65,100,3.0,179.2,yes
+23060005,,Government,,64481,0,0,1,Future BART Santa Clara Station,,1223,75,120,3.5,177.6,no (public or institutional)
+10455012,5101 GREAT AMERICA PY,Unknown,,77041,0,0,2,Great America Station,,549,65,100,3.0,176.9,yes
+23006009,,Government,,63430,0,0,1,Future BART Santa Clara Station,,528,75,120,3.5,174.7,no (public or institutional)
+20538022,3755 TAHOE WY,Unknown,,75808,0,0,1,Lawrence,,1817,65,100,3.0,174.0,yes
+09705112,2301 CALLE DEL MUNDO,Unknown,,74075,0,0,2,Lick Mill Station,,1009,65,100,3.0,170.1,yes
+20538025,3655 KIFER RD,Unknown,,59263,0,0,1,Lawrence,,1218,75,120,3.5,163.3,yes
+10116004,3405 VICTOR ST,Unknown,,87597,0,0,2,Bonaventura Station,,2237,55,80,2.5,160.9,yes
+10404143,3005 DEMOCRACY WY,Unknown,,69574,0,0,2,Old Ironsides Station,,483,65,100,3.0,159.7,yes
+10455013,5201 GREAT AMERICA PY,Unknown,,69406,0,0,2,Great America Station,,969,65,100,3.0,159.3,yes
+10404030,,Government,,68962,0,0,2,Reamwood Station,,508,65,100,3.0,158.3,no (public or institutional)
+23013025,431 EL CAMINO REAL,Unknown,,66292,0,0,1,Santa Clara Caltrain,,2345,65,100,3.0,152.2,yes
+22018051,3536 MONROE ST,Unknown,,66092,0,0,1,Lawrence,,1453,65,100,3.0,151.7,yes
+23005037,317 BROKAW RD,Unknown,,52705,0,0,1,Future BART Santa Clara Station,,1172,75,120,3.5,145.2,yes
+10115018,3545 VICTOR ST,Unknown,,78549,0,0,2,Orchard Station,,2402,55,80,2.5,144.3,yes
+23009017,485 EL CAMINO REAL,Unknown,,51790,0,0,1,Santa Clara Caltrain,,306,75,120,3.5,142.7,yes
+09746015,5101 LAFAYETTE ST,Unknown,,60694,0,0,2,Lick Mill Station,,450,65,100,3.0,139.3,yes
+09746030,2203 TASMAN DR,Unknown,,43303,0,0,2,Lick Mill Station,,158,85,140,4.0,139.2,yes
+10404138,4699 OLD IRONSIDES DR,Unknown,,75602,0,0,2,Old Ironsides Station,,1424,55,80,2.5,138.8,yes
+10404104,,Government,,59963,0,0,2,Reamwood Station,,547,65,100,3.0,137.7,no (public or institutional)
+09746031,2350 CALLE DE LUNA,Unknown,,57928,0,0,2,Lick Mill Station,,625,65,100,3.0,133.0,yes
+10443008,,Government,,57743,0,0,2,Lick Mill Station,,894,65,100,3.0,132.6,no (public or institutional)
+22402021,1640 GRANT ST,Unknown,,57565,0,0,1,Future BART Santa Clara Station,,2134,65,100,3.0,132.2,yes
+26922089,,Government,,56672,0,0,1,Santa Clara Caltrain,,2318,65,100,3.0,130.1,no (public or institutional)
+09705088,,Government,,55063,0,0,2,Champion Station,,860,65,100,3.0,126.4,no (public or institutional)
+23005098,1500 COLEMAN AV,Unknown,,42962,0,0,1,Future BART Santa Clara Station,,1237,75,120,3.5,118.4,yes
+23047105,365 REED ST,Unknown,,50366,0,0,1,Future BART Santa Clara Station,,2462,65,100,3.0,115.6,yes
+23008061,500 BENTON ST,Unknown,,31260,0,0,1,Santa Clara Caltrain,,104,95,160,4.5,114.8,yes
+23005110,1678 COLEMAN AV,Unknown,,46874,0,0,1,Future BART Santa Clara Station,,1670,65,100,3.0,107.6,yes
+09746020,2223 CALLE DE LUNA,Unknown,,46468,0,0,2,Lick Mill Station,,568,65,100,3.0,106.7,yes
+09746027,2230 CALLE DEL MUNDO,Unknown,,46447,0,0,2,Lick Mill Station,,757,65,100,3.0,106.6,yes
+09746029,2221 TASMAN DR,Unknown,,32936,0,0,2,Lick Mill Station,,61,85,140,4.0,105.9,yes
+09705059,2231 CALLE DEL MUNDO,Unknown,,45862,0,0,2,Lick Mill Station,,1015,65,100,3.0,105.3,yes
+23005030,364 REED ST,Unknown,,45352,0,0,1,Future BART Santa Clara Station,,2228,65,100,3.0,104.1,yes
+23013028,443 EL CAMINO REAL,Unknown,,44501,0,0,1,Santa Clara Caltrain,,1646,65,100,3.0,102.2,yes
+21626070,3488 AGATE DR,Unknown,,36037,0,0,1,Lawrence,,824,75,120,3.5,99.3,yes
+23006048,1451 COLEMAN AV,Unknown,,35334,0,0,1,Future BART Santa Clara Station,,805,75,120,3.5,97.3,yes
+22401015,1719 GRANT ST,Unknown,,41474,0,0,1,Future BART Santa Clara Station,,1931,65,100,3.0,95.2,yes
+23005066,1210 COLEMAN AV,Unknown,,41302,0,0,1,Future BART Santa Clara Station,,1446,65,100,3.0,94.8,yes
+09746023,2281 CALLE DE LUNA,Unknown,,40932,0,0,2,Lick Mill Station,,561,65,100,3.0,94.0,yes
+21633033,2960 CORVIN DR,Unknown,,40767,0,0,1,Lawrence,,2479,65,100,3.0,93.6,yes
+20538008,2999 SAN YSIDRO WY,Unknown,,40588,0,0,1,Lawrence,,1817,65,100,3.0,93.2,yes
+10115011,3415 VICTOR ST,Unknown,,50658,0,0,2,Bonaventura Station,,2348,55,80,2.5,93.0,yes
+09746021,2271 CALLE DE LUNA,Unknown,,40466,0,0,2,Lick Mill Station,,549,65,100,3.0,92.9,yes
+23006051,,Government,,32619,0,0,1,Santa Clara Caltrain,,417,75,120,3.5,89.9,no (public or institutional)
+09746011,5185 LAFAYETTE ST,Unknown,,39026,0,0,2,Lick Mill Station,,871,65,100,3.0,89.6,yes
+23005100,390 REED ST,Unknown,,38804,0,0,1,Future BART Santa Clara Station,,2152,65,100,3.0,89.1,yes
+21659047,,Government,,31459,0,0,1,Lawrence,,1259,75,120,3.5,86.7,no (public or institutional)
+20538001,3016 LAWRENCE EX,Unknown,,37700,0,0,1,Lawrence,,1846,65,100,3.0,86.5,yes
+23005057,292 BROKAW RD,Unknown,,37501,0,0,1,Future BART Santa Clara Station,,1495,65,100,3.0,86.1,yes
+20538007,2989 SAN YSIDRO WY,Unknown,,37065,0,0,1,Lawrence,,1806,65,100,3.0,85.1,yes
+21626073,3518 AGATE DR,Unknown,,30067,0,0,1,Lawrence,,739,75,120,3.5,82.8,yes
+26922072,990 BENTON ST,Unknown,,35577,0,0,1,Santa Clara Caltrain,,2318,65,100,3.0,81.7,yes
+23005099,305 MATHEW ST,Unknown,,35392,0,0,1,Future BART Santa Clara Station,,2014,65,100,3.0,81.2,yes
+23005107,312 MARTIN AV,Unknown,,35000,0,0,1,Future BART Santa Clara Station,,2187,65,100,3.0,80.3,yes
+23005053,294 MARTIN AV,Unknown,,34799,0,0,1,Future BART Santa Clara Station,,1773,65,100,3.0,79.9,yes
+23005020,1348 COLEMAN AV,Unknown,,28268,0,0,1,Future BART Santa Clara Station,,1021,75,120,3.5,77.9,yes
+10115012,3425 VICTOR ST,Unknown,,42412,0,0,2,Bonaventura Station,,2450,55,80,2.5,77.9,yes
+21626036,3585 AGATE DR,Unknown,,28016,0,0,1,Lawrence,,206,75,120,3.5,77.2,yes
+21626039,3568 AGATE DR,Unknown,,28000,0,0,1,Lawrence,,430,75,120,3.5,77.1,yes
+26938108,2795 THE ALAMEDA,Unknown,,33187,0,0,1,Santa Clara Caltrain,,2236,65,100,3.0,76.2,yes
+23005075,316 MATHEW ST,Unknown,,32920,0,0,1,Future BART Santa Clara Station,,1996,65,100,3.0,75.6,yes
+10449027,5390 GREAT AMERICA PY,Unknown,,40694,0,0,2,Old Ironsides Station,,2391,55,80,2.5,74.7,yes
+22429041,859 EL CAMINO REAL,Unknown,,31917,0,0,1,Future BART Santa Clara Station,,2347,65,100,3.0,73.3,yes
+26938109,2705 THE ALAMEDA,Unknown,,31734,0,0,1,Santa Clara Caltrain,,2342,65,100,3.0,72.9,yes
+23005029,374 REED ST,Unknown,,31056,0,0,1,Future BART Santa Clara Station,,2159,65,100,3.0,71.3,yes
+09705046,,Government,,30987,0,0,2,Lick Mill Station,,511,65,100,3.0,71.1,no (public or institutional)
+10404147,,Government,,30722,0,0,2,Reamwood Station,,573,65,100,3.0,70.5,no (public or institutional)
+23005076,306 MATHEW ST,Unknown,,30670,0,0,1,Future BART Santa Clara Station,,1880,65,100,3.0,70.4,yes
+10115013,3465 VICTOR ST,Unknown,,37608,0,0,2,Bonaventura Station,,2556,55,80,2.5,69.1,yes
+20539024,,Government,,29737,0,0,1,Lawrence,,2156,65,100,3.0,68.3,no (public or institutional)
+23005061,320 MARTIN AV,Unknown,,29200,0,0,1,Future BART Santa Clara Station,,2345,65,100,3.0,67.0,yes
+23047079,326 MARTIN AV,Unknown,,29158,0,0,1,Future BART Santa Clara Station,,2565,65,100,3.0,66.9,yes
+23060007,,Government,,24251,0,0,1,Future BART Santa Clara Station,,380,75,120,3.5,66.8,no (public or institutional)
+23059008,,Government,,23916,0,0,1,Future BART Santa Clara Station,,952,75,120,3.5,65.9,no (public or institutional)
+10449028,5350 GREAT AMERICA PY,Unknown,,35534,0,0,2,Old Ironsides Station,,2064,55,80,2.5,65.3,yes
+09708017,,Government,,34406,0,0,2,River Oaks Station,,2553,55,80,2.5,63.2,no (public or institutional)
+26928065,958 HOMESTEAD RD,Unknown,,26818,0,0,1,Santa Clara Caltrain,,2515,65,100,3.0,61.6,yes
+23059003,,Government,,22159,0,0,1,Future BART Santa Clara Station,,1161,75,120,3.5,61.0,no (public or institutional)
+09708020,,Government,,32480,0,0,2,Tasman Station,,2566,55,80,2.5,59.7,no (public or institutional)
+21659049,3540 LA RAMBLA AV,Unknown,,21243,0,0,1,Lawrence,,1310,75,120,3.5,58.5,yes
+20538020,3000 SEMICONDUCTOR DR,Unknown,,25106,0,0,1,Lawrence,,1840,65,100,3.0,57.6,yes
+23005017,313 BROKAW RD,Unknown,,24999,0,0,1,Future BART Santa Clara Station,,1383,65,100,3.0,57.4,yes
+23005016,303 BROKAW RD,Unknown,,25001,0,0,1,Future BART Santa Clara Station,,1483,65,100,3.0,57.4,yes
+23005015,293 BROKAW RD,Unknown,,25000,0,0,1,Future BART Santa Clara Station,,1583,65,100,3.0,57.4,yes
+22401009,1725 GRANT ST,Unknown,,24841,0,0,1,Future BART Santa Clara Station,,2065,65,100,3.0,57.0,yes
+23047082,385 REED ST,Unknown,,24754,0,0,1,Future BART Santa Clara Station,,2433,65,100,3.0,56.8,yes
+10404028,,Government,,30586,0,0,2,Reamwood Station,,2013,55,80,2.5,56.2,no (public or institutional)
+23047104,331 MATHEW ST,Unknown,,24338,0,0,1,Future BART Santa Clara Station,,2580,65,100,3.0,55.9,yes
+09746032,2300 CALLE DE LUNA,Unknown,,23743,0,0,2,Lick Mill Station,,553,65,100,3.0,54.5,yes
+09705090,,Government,,22985,0,0,2,Champion Station,,1102,65,100,3.0,52.8,no (public or institutional)
+23005083,274 MARTIN AV,Unknown,,22963,0,0,1,Future BART Santa Clara Station,,1693,65,100,3.0,52.7,yes
+10404087,,Government,,28089,0,0,2,Reamwood Station,,2015,55,80,2.5,51.6,no (public or institutional)
+09746001,5191 LAFAYETTE ST,Unknown,,22338,0,0,2,Lick Mill Station,,1076,65,100,3.0,51.3,yes
+10442008,,Government,,26811,0,0,2,Great America Station,,1527,55,80,2.5,49.2,no (public or institutional)
+23005084,283 BROKAW RD,Unknown,,20989,0,0,1,Future BART Santa Clara Station,,1683,65,100,3.0,48.2,yes
+09746025,2272 CALLE DEL MUNDO,Unknown,,21000,0,0,2,Lick Mill Station,,749,65,100,3.0,48.2,yes
+09746026,2262 CALLE DEL MUNDO,Unknown,,21000,0,0,2,Lick Mill Station,,750,65,100,3.0,48.2,yes
+09746010,2325 CALLE DE LUNA,Unknown,,20570,0,0,2,Lick Mill Station,,797,65,100,3.0,47.2,yes
+23012012,2685 THE ALAMEDA,Unknown,,20212,0,0,1,Santa Clara Caltrain,,2482,65,100,3.0,46.4,yes
+09746009,2317 CALLE DE LUNA,Unknown,,20082,0,0,2,Lick Mill Station,,728,65,100,3.0,46.1,yes
+09746003,2346 CALLE DEL MUNDO,Unknown,,19985,0,0,2,Lick Mill Station,,946,65,100,3.0,45.9,yes
+09746007,2301 CALLE DE LUNA,Unknown,,19998,0,0,2,Lick Mill Station,,616,65,100,3.0,45.9,yes
+09746004,2338 CALLE DEL MUNDO,Unknown,,19975,0,0,2,Lick Mill Station,,889,65,100,3.0,45.9,yes
+09746008,2309 CALLE DE LUNA,Unknown,,20000,0,0,2,Lick Mill Station,,667,65,100,3.0,45.9,yes
+09746005,2330 CALLE DEL MUNDO,Unknown,,19998,0,0,2,Lick Mill Station,,839,65,100,3.0,45.9,yes
+09746002,2354 CALLE DEL MUNDO,Unknown,,19994,0,0,2,Lick Mill Station,,1012,65,100,3.0,45.9,yes
+09746006,2322 CALLE DEL MUNDO,Unknown,,19996,0,0,2,Lick Mill Station,,799,65,100,3.0,45.9,yes
+09746034,2302 CALLE DEL MUNDO,Unknown,,19925,0,0,2,Lick Mill Station,,785,65,100,3.0,45.7,yes
+23005060,324 MARTIN AV,Unknown,,19699,0,0,1,Future BART Santa Clara Station,,2455,65,100,3.0,45.2,yes
+21626037,2605 FRENCH ST,Unknown,,16038,0,0,1,Lawrence,,364,75,120,3.5,44.2,yes
+26944067,2991 PARK AV,Unknown,,18601,0,0,1,Santa Clara Caltrain,,2533,65,100,3.0,42.7,yes
+09705111,2323 CALLE DEL MUNDO,Unknown,,18200,0,0,2,Lick Mill Station,,1046,65,100,3.0,41.8,yes
+10115017,3535 VICTOR ST,Unknown,,22343,0,0,2,Orchard Station,,2512,55,80,2.5,41.0,yes
+09708027,,Government,,21076,0,0,2,River Oaks Station,,2284,55,80,2.5,38.7,no (public or institutional)
+21626029,3519 AGATE DR,Unknown,,13998,0,0,1,Lawrence,,622,75,120,3.5,38.6,yes
+21626031,3539 AGATE DR,Unknown,,14000,0,0,1,Lawrence,,496,75,120,3.5,38.6,yes
+21626043,3528 AGATE DR,Unknown,,14004,0,0,1,Lawrence,,686,75,120,3.5,38.6,yes
+21626033,3559 AGATE DR,Unknown,,13999,0,0,1,Lawrence,,374,75,120,3.5,38.6,yes
+21626041,3548 AGATE DR,Unknown,,14000,0,0,1,Lawrence,,582,75,120,3.5,38.6,yes
+21626032,3549 AGATE DR,Unknown,,14000,0,0,1,Lawrence,,434,75,120,3.5,38.6,yes
+21626034,3569 AGATE DR,Unknown,,14000,0,0,1,Lawrence,,317,75,120,3.5,38.6,yes
+21626040,3558 AGATE DR,Unknown,,14000,0,0,1,Lawrence,,527,75,120,3.5,38.6,yes
+21626038,3578 AGATE DR,Unknown,,14000,0,0,1,Lawrence,,391,75,120,3.5,38.6,yes
+21626035,3579 AGATE DR,Unknown,,13999,0,0,1,Lawrence,,265,75,120,3.5,38.6,yes
+21626030,3529 AGATE DR,Unknown,,13985,0,0,1,Lawrence,,558,75,120,3.5,38.5,yes
+21659042,2963 FELIZ RD,Unknown,,16509,0,0,1,Lawrence,,1741,65,100,3.0,37.9,yes
+21626053,2629 AGATE CT,Unknown,,13686,0,0,1,Lawrence,,1156,75,120,3.5,37.7,yes
+21626060,2624 KITSAP CT,Unknown,,13660,0,0,1,Lawrence,,1283,75,120,3.5,37.6,yes
+21626051,2630 AGATE CT,Unknown,,13642,0,0,1,Lawrence,,1011,75,120,3.5,37.6,yes
+21659044,,Government,,16393,0,0,1,Lawrence,,1620,65,100,3.0,37.6,no (public or institutional)
+10405113,2337 SILVERIA CT,Unknown,,20484,0,0,2,Great America Station,,2552,55,80,2.5,37.6,yes
+09705100,,Government,,19711,0,0,2,Champion Station,,1764,55,80,2.5,36.2,no (public or institutional)
+22429038,889 EL CAMINO REAL,Unknown,,15629,0,0,1,Future BART Santa Clara Station,,2548,65,100,3.0,35.9,yes
+22018052,3580 MONROE ST,Unknown,,15659,0,0,1,Lawrence,,1353,65,100,3.0,35.9,yes
+23008028,561 FRANKLIN ST,Unknown,,12175,0,0,1,Santa Clara Caltrain,,627,75,120,3.5,33.5,yes
+10115015,3485 VICTOR ST,Unknown,,18133,0,0,2,Orchard Station,,2572,55,80,2.5,33.3,yes
+21626042,3538 AGATE DR,Unknown,,12000,0,0,1,Lawrence,,640,75,120,3.5,33.1,yes
+21626028,3509 AGATE DR,Unknown,,12000,0,0,1,Lawrence,,693,75,120,3.5,33.1,yes
+21626027,3499 AGATE DR,Unknown,,12014,0,0,1,Lawrence,,767,75,120,3.5,33.1,yes
+23008027,553 FRANKLIN ST,Unknown,,11928,0,0,1,Santa Clara Caltrain,,560,75,120,3.5,32.9,yes
+22429007,1555 LAFAYETTE ST,Unknown,,13854,0,0,1,Future BART Santa Clara Station,,2611,65,100,3.0,31.8,yes
+21659015,,Government,,13870,0,0,1,Lawrence,,1684,65,100,3.0,31.8,no (public or institutional)
+23005065,,Government,,13358,0,0,1,Future BART Santa Clara Station,,1639,65,100,3.0,30.7,no (public or institutional)
+23008021,540 BENTON ST,Unknown,,10765,0,0,1,Santa Clara Caltrain,,578,75,120,3.5,29.7,yes
+10115016,3515 VICTOR ST,Unknown,,16045,0,0,2,Orchard Station,,2547,55,80,2.5,29.5,yes
+09743024,2119 CORTE PRIMAVERA,Unknown,,12804,0,0,2,Lick Mill Station,,1122,65,100,3.0,29.4,yes
+22402022,1750 GRANT ST,Unknown,,12750,0,0,1,Future BART Santa Clara Station,,2563,65,100,3.0,29.3,yes
+09708016,,Government,,15619,0,0,2,River Oaks Station,,2619,55,80,2.5,28.7,no (public or institutional)
+26923028,873 FRANKLIN ST,Unknown,,12256,0,0,1,Santa Clara Caltrain,,2084,65,100,3.0,28.1,yes
+10115014,3475 VICTOR ST,Unknown,,15183,0,0,2,Orchard Station,,2599,55,80,2.5,27.9,yes
+10406020,,Government,,15032,0,0,2,Lick Mill Station,,1727,55,80,2.5,27.6,no (public or institutional)
+10406019,,Government,,14952,0,0,2,Lick Mill Station,,1476,55,80,2.5,27.5,no (public or institutional)
+22429010,858 CIVIC CENTER DR,Unknown,,11680,0,0,1,Future BART Santa Clara Station,,2498,65,100,3.0,26.8,yes
+21626062,2623 KITSAP CT,Unknown,,11649,0,0,1,Lawrence,,1438,65,100,3.0,26.7,yes
+10126001,3875 EASTWOOD CL,Unknown,,13911,0,0,2,Orchard Station,,2392,55,80,2.5,25.5,yes
+21626052,2620 AGATE CT,Unknown,,9233,0,0,1,Lawrence,,1126,75,120,3.5,25.4,yes
+21624103,,Government,,10913,0,0,1,Lawrence,,2480,65,100,3.0,25.1,no (public or institutional)
+21626054,2637 AGATE CT,Unknown,,8878,0,0,1,Lawrence,,1129,75,120,3.5,24.5,yes
+21626059,2634 KITSAP CT,Unknown,,8877,0,0,1,Lawrence,,1248,75,120,3.5,24.5,yes
+21626050,2638 AGATE CT,Unknown,,8787,0,0,1,Lawrence,,966,75,120,3.5,24.2,yes
+09705113,2303 CALLE DEL MUNDO,Unknown,,10525,0,0,2,Lick Mill Station,,1013,65,100,3.0,24.2,yes
+26938059,832 MARKET ST,Unknown,,10500,0,0,1,Santa Clara Caltrain,,2584,65,100,3.0,24.1,yes
+10404130,,Government,,13022,0,0,2,Old Ironsides Station,,1483,55,80,2.5,23.9,no (public or institutional)
+21626071,3489 AGATE DR,Unknown,,8641,0,0,1,Lawrence,,861,75,120,3.5,23.8,yes
+20538026,,Government,,8638,0,0,1,Lawrence,,1239,75,120,3.5,23.8,no (public or institutional)
+21624049,3395 MONROE ST,Unknown,,10122,0,0,1,Lawrence,,2023,65,100,3.0,23.2,yes
+21624047,3385 MONROE ST,Unknown,,10000,0,0,1,Lawrence,,2154,65,100,3.0,23.0,yes
+21624043,3351 MONROE ST,Unknown,,10000,0,0,1,Lawrence,,2397,65,100,3.0,23.0,yes
+21624048,3391 MONROE ST,Unknown,,10000,0,0,1,Lawrence,,2089,65,100,3.0,23.0,yes
+21624041,3321 MONROE ST,Unknown,,9999,0,0,1,Lawrence,,2536,65,100,3.0,23.0,yes
+21624042,3341 MONROE ST,Unknown,,10000,0,0,1,Lawrence,,2466,65,100,3.0,23.0,yes
+22018016,2362 NOBILI AV,Unknown,,9902,0,0,1,Lawrence,,1977,65,100,3.0,22.7,yes
+10405052,2319 GIANERA ST,Unknown,,12137,0,0,2,Great America Station,,2443,55,80,2.5,22.3,yes
+22018022,3497 NOTRE DAME DR,Unknown,,9666,0,0,1,Lawrence,,2059,65,100,3.0,22.2,yes
+21659045,3510 LA RAMBLA AV,Unknown,,9610,0,0,1,Lawrence,,1376,65,100,3.0,22.1,yes
+22019009,2401 NOBILI AV,Unknown,,9582,0,0,1,Lawrence,,1740,65,100,3.0,22.0,yes
+10114070,422 BRASSWOOD CT,Unknown,,11867,0,0,2,Orchard Station,,2343,55,80,2.5,21.8,yes
+09742013,4974 AVENIDA DE LOS ARBOLES,Unknown,,9495,0,0,2,Lick Mill Station,,803,65,100,3.0,21.8,yes
+21624024,3356 CASHDAN CT,Unknown,,9439,0,0,1,Lawrence,,2060,65,100,3.0,21.7,yes
+21624033,3355 MARCHESE CT,Unknown,,9442,0,0,1,Lawrence,,2098,65,100,3.0,21.7,yes
+22019010,3484 MONROE ST,Unknown,,9301,0,0,1,Lawrence,,1640,65,100,3.0,21.4,yes
+09741006,2169 AVENIDA DE LAS FLORES,Unknown,,11651,0,0,2,Lick Mill Station,,1483,55,80,2.5,21.4,yes
+26938087,775 BELLOMY ST,Unknown,,9275,0,0,1,Santa Clara Caltrain,,2525,65,100,3.0,21.3,yes
+21626016,3409 AGATE DR,Unknown,,9184,0,0,1,Lawrence,,1490,65,100,3.0,21.1,yes
+21626061,2614 KITSAP CT,Unknown,,9098,0,0,1,Lawrence,,1406,65,100,3.0,20.9,yes
+22018023,3505 NOTRE DAME DR,Unknown,,9104,0,0,1,Lawrence,,2030,65,100,3.0,20.9,yes
+26938085,559 ALVISO ST,Unknown,,9068,0,0,1,Santa Clara Caltrain,,2425,65,100,3.0,20.8,yes
+10114065,3661 EASTWOOD CL,Unknown,,11167,0,0,2,Orchard Station,,2624,55,80,2.5,20.5,yes
+10443025,,Government,,8934,0,0,2,Great America Station,,730,65,100,3.0,20.5,no (public or institutional)
+09743010,2113 CORTE PRIMAVERA,Unknown,,8897,0,0,2,Lick Mill Station,,943,65,100,3.0,20.4,yes
+09742080,1904 AVENIDA DE LOS ROSAS,Unknown,,11084,0,0,2,Lick Mill Station,,1441,55,80,2.5,20.4,yes
+10114068,442 BRASSWOOD CT,Unknown,,11069,0,0,2,Orchard Station,,2491,55,80,2.5,20.3,yes
+09742026,4919 AVENIDA DE LOS ARBOLES,Unknown,,8832,0,0,2,Lick Mill Station,,1084,65,100,3.0,20.3,yes
+10443009,,Government,,8848,0,0,2,Lick Mill Station,,894,65,100,3.0,20.3,no (public or institutional)
+09742014,4968 AVENIDA DE LOS ARBOLES,Unknown,,8851,0,0,2,Lick Mill Station,,843,65,100,3.0,20.3,yes
+21626021,3449 AGATE DR,Unknown,,7301,0,0,1,Lawrence,,1193,75,120,3.5,20.1,yes
+21624044,3361 MONROE ST,Unknown,,8697,0,0,1,Lawrence,,2338,65,100,3.0,20.0,yes
+21624045,3371 MONROE ST,Unknown,,8697,0,0,1,Lawrence,,2279,65,100,3.0,20.0,yes
+21624046,3381 MONROE ST,Unknown,,8697,0,0,1,Lawrence,,2220,65,100,3.0,20.0,yes
+21626074,,Government,,5385,0,0,1,Lawrence,,120,95,160,4.5,19.8,no (public or institutional)
+09742059,4992 AVENIDA DE LAGO,Unknown,,8546,0,0,2,Lick Mill Station,,641,65,100,3.0,19.6,yes
+21659046,2935 COPPER RD,Unknown,,8406,0,0,1,Lawrence,,1590,65,100,3.0,19.3,yes
+21626025,3479 AGATE DR,Unknown,,6900,0,0,1,Lawrence,,956,75,120,3.5,19.0,yes
+21626022,3459 AGATE DR,Unknown,,6900,0,0,1,Lawrence,,1133,75,120,3.5,19.0,yes
+21626019,3435 AGATE DR,Unknown,,6900,0,0,1,Lawrence,,1311,75,120,3.5,19.0,yes
+21626023,3465 AGATE DR,Unknown,,6900,0,0,1,Lawrence,,1074,75,120,3.5,19.0,yes
+21626024,3469 AGATE DR,Unknown,,6900,0,0,1,Lawrence,,1015,75,120,3.5,19.0,yes
+10114074,3675 EASTWOOD CL,Unknown,,10334,0,0,2,Orchard Station,,2265,55,80,2.5,19.0,yes
+09743011,2115 CORTE PRIMAVERA,Unknown,,8276,0,0,2,Lick Mill Station,,992,65,100,3.0,19.0,yes
+22018024,3525 NOTRE DAME DR,Unknown,,8251,0,0,1,Lawrence,,2001,65,100,3.0,18.9,yes
+10126006,3857 EASTWOOD CL,Unknown,,10273,0,0,2,Orchard Station,,2157,55,80,2.5,18.9,yes
+10126010,407 HEMLOCK CT,Unknown,,10300,0,0,2,Orchard Station,,1937,55,80,2.5,18.9,yes
+21660044,3450 COPPER RD,Unknown,,8174,0,0,1,Lawrence,,2455,65,100,3.0,18.8,yes
+22018020,3487 NOTRE DAME DR,Unknown,,8144,0,0,1,Lawrence,,2211,65,100,3.0,18.7,yes
+21626058,2646 KITSAP CT,Unknown,,6713,0,0,1,Lawrence,,1273,75,120,3.5,18.5,yes
+21626055,2649 AGATE CT,Unknown,,6714,0,0,1,Lawrence,,1099,75,120,3.5,18.5,yes
+22017036,2270 CROCKER WY,Unknown,,8039,0,0,1,Lawrence,,2142,65,100,3.0,18.5,yes
+09742012,4978 AVENIDA DE LOS ARBOLES,Unknown,,8063,0,0,2,Lick Mill Station,,760,65,100,3.0,18.5,yes
+22429009,860 CIVIC CENTER DR,Unknown,,8031,0,0,1,Future BART Santa Clara Station,,2563,65,100,3.0,18.4,yes
+21626063,2633 KITSAP CT,Unknown,,8031,0,0,1,Lawrence,,1419,65,100,3.0,18.4,yes
+10126002,3871 EASTWOOD CL,Unknown,,10014,0,0,2,Orchard Station,,2355,55,80,2.5,18.4,yes
+09742045,4910 AVENIDA DE CARMEN,Unknown,,8034,0,0,2,Lick Mill Station,,1093,65,100,3.0,18.4,yes
+10114069,432 BRASSWOOD CT,Unknown,,9984,0,0,2,Orchard Station,,2451,55,80,2.5,18.3,yes
+10125027,451 BELLWOOD DR,Unknown,,9984,0,0,2,Orchard Station,,2575,55,80,2.5,18.3,yes
+21626049,2648 AGATE CT,Unknown,,6613,0,0,1,Lawrence,,980,75,120,3.5,18.2,yes
+09742037,4990 AVENIDA DE CARMEN,Unknown,,7927,0,0,2,Lick Mill Station,,648,65,100,3.0,18.2,yes
+23008020,550 BENTON ST,Unknown,,6561,0,0,1,Santa Clara Caltrain,,682,75,120,3.5,18.1,yes
+23005005,,Government,,6564,0,0,1,Future BART Santa Clara Station,,1066,75,120,3.5,18.1,no (public or institutional)
+21624034,3354 MARCHESE CT,Unknown,,7885,0,0,1,Lawrence,,2143,65,100,3.0,18.1,yes
+10126033,3835 EASTWOOD CL,Unknown,,9841,0,0,2,Orchard Station,,1826,55,80,2.5,18.1,yes
+21624023,3357 CASHDAN CT,Unknown,,7822,0,0,1,Lawrence,,2055,65,100,3.0,18.0,yes
+21626020,3439 AGATE DR,Unknown,,6499,0,0,1,Lawrence,,1255,75,120,3.5,17.9,yes
+22019018,3444 MONROE ST,Unknown,,7750,0,0,1,Lawrence,,1971,65,100,3.0,17.8,yes
+22019012,3474 MONROE ST,Unknown,,7750,0,0,1,Lawrence,,1716,65,100,3.0,17.8,yes
+22019020,3434 MONROE ST,Unknown,,7750,0,0,1,Lawrence,,2064,65,100,3.0,17.8,yes
+22019016,3454 MONROE ST,Unknown,,7750,0,0,1,Lawrence,,1882,65,100,3.0,17.8,yes
+22019014,3464 MONROE ST,Unknown,,7750,0,0,1,Lawrence,,1796,65,100,3.0,17.8,yes
+09742007,4967 AVENIDA DE ANGELINA,Unknown,,7752,0,0,2,Lick Mill Station,,956,65,100,3.0,17.8,yes
+21626064,3428 AGATE DR,Unknown,,7714,0,0,1,Lawrence,,1396,65,100,3.0,17.7,yes
+09742103,5049 AVENIDA DE LAGO,Unknown,,7692,0,0,2,Lick Mill Station,,433,65,100,3.0,17.7,yes
+22019006,2371 NOBILI AV,Unknown,,7679,0,0,1,Lawrence,,1972,65,100,3.0,17.6,yes
+09742022,4888 AVENIDA DE LOS ARBOLES,Unknown,,7679,0,0,2,Lick Mill Station,,1291,65,100,3.0,17.6,yes
+09741037,4879 AVENIDA DE LOS ARBOLES,Unknown,,9552,0,0,2,Lick Mill Station,,1412,55,80,2.5,17.5,yes
+21624050,2493 MONTICELLO WY,Unknown,,7558,0,0,1,Lawrence,,1969,65,100,3.0,17.4,yes
+09742001,4907 AVENIDA DE ANGELINA,Unknown,,7573,0,0,2,Lick Mill Station,,1295,65,100,3.0,17.4,yes
+09742008,4998 AVENIDA DE LOS ARBOLES,Unknown,,7577,0,0,2,Lick Mill Station,,542,65,100,3.0,17.4,yes
+21624088,2519 CASTELLO WY,Unknown,,7528,0,0,1,Lawrence,,2077,65,100,3.0,17.3,yes
+21624017,2637 MARCHESE WY,Unknown,,7544,0,0,1,Lawrence,,2399,65,100,3.0,17.3,yes
+23008029,575 FRANKLIN ST,Unknown,,6248,0,0,1,Santa Clara Caltrain,,705,75,120,3.5,17.2,yes
+10125026,461 BELLWOOD DR,Unknown,,9365,0,0,2,Orchard Station,,2635,55,80,2.5,17.2,yes
+21624095,2629 CASTELLO WY,Unknown,,7453,0,0,1,Lawrence,,1932,65,100,3.0,17.1,yes
+09716040,2006 FAIRWAY GLEN DR,Unknown,,9332,0,0,2,Lick Mill Station,,2024,55,80,2.5,17.1,yes
+09743006,2105 CORTE PRIMAVERA,Unknown,,7443,0,0,2,Lick Mill Station,,1074,65,100,3.0,17.1,yes
+22429030,1543 LAFAYETTE ST,Unknown,,7427,0,0,1,Future BART Santa Clara Station,,2589,65,100,3.0,17.0,yes
+09742070,1990 AVENIDA DE LOS ROSAS,Unknown,,7408,0,0,2,Lick Mill Station,,1312,65,100,3.0,17.0,yes
+10127021,453 GREENWOOD DR,Unknown,,9186,0,0,2,Orchard Station,,2131,55,80,2.5,16.9,yes
+09742057,5024 AVENIDA DE LAGO,Unknown,,7325,0,0,2,Lick Mill Station,,599,65,100,3.0,16.8,yes
+09743009,2111 CORTE PRIMAVERA,Unknown,,7302,0,0,2,Lick Mill Station,,934,65,100,3.0,16.8,yes
+09742085,4923 AVENIDA DE LAGO,Unknown,,7308,0,0,2,Lick Mill Station,,1170,65,100,3.0,16.8,yes
+21624032,3345 MARCHESE CT,Unknown,,7277,0,0,1,Lawrence,,2121,65,100,3.0,16.7,yes
+21624025,3346 CASHDAN CT,Unknown,,7278,0,0,1,Lawrence,,2121,65,100,3.0,16.7,yes
+09742036,4996 AVENIDA DE CARMEN,Unknown,,7231,0,0,2,Lick Mill Station,,582,65,100,3.0,16.6,yes
+22017026,2229 CROCKER WY,Unknown,,7174,0,0,1,Lawrence,,2486,65,100,3.0,16.5,yes
+21626057,3450 AGATE DR,Unknown,,6000,0,0,1,Lawrence,,1216,75,120,3.5,16.5,yes
+21626056,3458 AGATE DR,Unknown,,6000,0,0,1,Lawrence,,1158,75,120,3.5,16.5,yes
+21626048,3484 AGATE DR,Unknown,,6000,0,0,1,Lawrence,,924,75,120,3.5,16.5,yes
+22016017,2243 EMMETT CT,Unknown,,7198,0,0,1,Lawrence,,2575,65,100,3.0,16.5,yes
+21624022,3347 CASHDAN CT,Unknown,,7191,0,0,1,Lawrence,,2055,65,100,3.0,16.5,yes
+21624035,3344 MARCHESE CT,Unknown,,7185,0,0,1,Lawrence,,2218,65,100,3.0,16.5,yes
+09742027,4925 AVENIDA DE LOS ARBOLES,Unknown,,7186,0,0,2,Lick Mill Station,,1017,65,100,3.0,16.5,yes
+09742069,4902 AVENIDA DE LAGO,Unknown,,7166,0,0,2,Lick Mill Station,,1272,65,100,3.0,16.5,yes
+09742025,1981 AVENIDA DE LOS ROSAS,Unknown,,7124,0,0,2,Lick Mill Station,,1153,65,100,3.0,16.4,yes
+21624040,2496 MARCHESE WY,Unknown,,7107,0,0,1,Lawrence,,2499,65,100,3.0,16.3,yes
+09743023,4913 CALLE DE ESCUELA,Unknown,,7104,0,0,2,Lick Mill Station,,979,65,100,3.0,16.3,yes
+21626066,3408 AGATE DR,Unknown,,7056,0,0,1,Lawrence,,1530,65,100,3.0,16.2,yes
+10124058,3754 EDGEFIELD DR,Unknown,,8842,0,0,2,Orchard Station,,2632,55,80,2.5,16.2,yes
+10126009,411 HEMLOCK CT,Unknown,,8807,0,0,2,Orchard Station,,2027,55,80,2.5,16.2,yes
+10114071,421 BRASSWOOD CT,Unknown,,8768,0,0,2,Orchard Station,,2300,55,80,2.5,16.1,yes
+21624051,3395 VINCENT DR,Unknown,,6914,0,0,1,Lawrence,,1892,65,100,3.0,15.9,yes
+21624072,2510 CASTELLO WY,Unknown,,6913,0,0,1,Lawrence,,1978,65,100,3.0,15.9,yes
+10126005,3861 EASTWOOD CL,Unknown,,8634,0,0,2,Orchard Station,,2217,55,80,2.5,15.9,yes
+09742046,1951 AVENIDA DE LOS ROSAS,Unknown,,6908,0,0,2,Lick Mill Station,,1177,65,100,3.0,15.9,yes
+09742047,4901 AVENIDA DE CARMEN,Unknown,,6911,0,0,2,Lick Mill Station,,1239,65,100,3.0,15.9,yes
+09742035,4989 AVENIDA DE LOS ARBOLES,Unknown,,6915,0,0,2,Lick Mill Station,,587,65,100,3.0,15.9,yes
+21623050,3279 AGATE DR,Unknown,,6890,0,0,1,Lawrence,,2617,65,100,3.0,15.8,yes
+09742003,4927 AVENIDA DE ANGELINA,Unknown,,6895,0,0,2,Lick Mill Station,,1170,65,100,3.0,15.8,yes
+10127022,455 GREENWOOD DR,Unknown,,8602,0,0,2,Orchard Station,,2130,55,80,2.5,15.8,yes
+22018012,2402 NOBILI AV,Unknown,,6842,0,0,1,Lawrence,,1738,65,100,3.0,15.7,yes
+10405059,2389 GIANERA ST,Unknown,,8556,0,0,2,Great America Station,,2179,55,80,2.5,15.7,yes
+10126040,479 COLLINWOOD CT,Unknown,,8531,0,0,2,Orchard Station,,2169,55,80,2.5,15.7,yes
+22429023,1526 ALVISO ST,Unknown,,6797,0,0,1,Future BART Santa Clara Station,,2375,65,100,3.0,15.6,yes
+21624089,2539 CASTELLO WY,Unknown,,6816,0,0,1,Lawrence,,2051,65,100,3.0,15.6,yes
+10114075,3679 EASTWOOD CL,Unknown,,8496,0,0,2,Orchard Station,,2232,55,80,2.5,15.6,yes
+09708112,,Government,,8505,0,0,2,Orchard Station,,2061,55,80,2.5,15.6,no (public or institutional)
+26938060,826 MARKET ST,Unknown,,6751,0,0,1,Santa Clara Caltrain,,2551,65,100,3.0,15.5,yes
+22016012,2224 EMMETT CT,Unknown,,6741,0,0,1,Lawrence,,2597,65,100,3.0,15.5,yes
+21626018,3429 AGATE DR,Unknown,,6744,0,0,1,Lawrence,,1371,65,100,3.0,15.5,yes
+22017002,2296 CAPISTRANO DR,Unknown,,6755,0,0,1,Lawrence,,2080,65,100,3.0,15.5,yes
+22018026,3545 NOTRE DAME DR,Unknown,,6733,0,0,1,Lawrence,,1957,65,100,3.0,15.5,yes
+21624062,2640 CASTELLO WY,Unknown,,6745,0,0,1,Lawrence,,1757,65,100,3.0,15.5,yes
+09742034,4979 AVENIDA DE LOS ARBOLES,Unknown,,6731,0,0,2,Lick Mill Station,,656,65,100,3.0,15.5,yes
+09742084,4919 AVENIDA DE LAGO,Unknown,,6739,0,0,2,Lick Mill Station,,1226,65,100,3.0,15.5,yes
+21626015,3405 AGATE DR,Unknown,,6720,0,0,1,Lawrence,,1571,65,100,3.0,15.4,yes
+21626011,3387 AGATE DR,Unknown,,6720,0,0,1,Lawrence,,1810,65,100,3.0,15.4,yes
+21626010,3381 AGATE DR,Unknown,,6720,0,0,1,Lawrence,,1870,65,100,3.0,15.4,yes
+21626007,3349 AGATE DR,Unknown,,6720,0,0,1,Lawrence,,2049,65,100,3.0,15.4,yes
+21626008,3361 AGATE DR,Unknown,,6720,0,0,1,Lawrence,,1989,65,100,3.0,15.4,yes
+21626012,3391 AGATE DR,Unknown,,6709,0,0,1,Lawrence,,1750,65,100,3.0,15.4,yes
+21626014,3399 AGATE DR,Unknown,,6720,0,0,1,Lawrence,,1631,65,100,3.0,15.4,yes
+21624094,2619 CASTELLO WY,Unknown,,6703,0,0,1,Lawrence,,1947,65,100,3.0,15.4,yes
+21624019,3317 CASHDAN CT,Unknown,,6725,0,0,1,Lawrence,,2288,65,100,3.0,15.4,yes
+09742020,4908 AVENIDA DE LOS ARBOLES,Unknown,,6695,0,0,2,Lick Mill Station,,1174,65,100,3.0,15.4,yes
+09742004,4937 AVENIDA DE ANGELINA,Unknown,,6702,0,0,2,Lick Mill Station,,1098,65,100,3.0,15.4,yes
+09742019,4918 AVENIDA DE LOS ARBOLES,Unknown,,6695,0,0,2,Lick Mill Station,,1097,65,100,3.0,15.4,yes
+21626017,3419 AGATE DR,Unknown,,6648,0,0,1,Lawrence,,1431,65,100,3.0,15.3,yes
+21624038,3314 MARCHESE CT,Unknown,,6663,0,0,1,Lawrence,,2399,65,100,3.0,15.3,yes
+21624028,3316 CASHDAN CT,Unknown,,6664,0,0,1,Lawrence,,2322,65,100,3.0,15.3,yes
+21624018,3318 AGATE DR,Unknown,,6678,0,0,1,Lawrence,,2272,65,100,3.0,15.3,yes
+21624029,3315 MARCHESE CT,Unknown,,6664,0,0,1,Lawrence,,2350,65,100,3.0,15.3,yes
+21624061,2641 MONTICELLO WY,Unknown,,6683,0,0,1,Lawrence,,1663,65,100,3.0,15.3,yes
+09743005,2103 CORTE PRIMAVERA,Unknown,,6645,0,0,2,Lick Mill Station,,1149,65,100,3.0,15.3,yes
+10126008,417 HEMLOCK CT,Unknown,,8322,0,0,2,Orchard Station,,2048,55,80,2.5,15.3,yes
+10127042,461 GREENWOOD DR,Unknown,,8330,0,0,2,Orchard Station,,2302,55,80,2.5,15.3,yes
+09743007,2107 CORTE PRIMAVERA,Unknown,,6654,0,0,2,Lick Mill Station,,1018,65,100,3.0,15.3,yes
+09742021,4898 AVENIDA DE LOS ARBOLES,Unknown,,6675,0,0,2,Lick Mill Station,,1239,65,100,3.0,15.3,yes
+09742056,4971 AVENIDA DE CARMEN,Unknown,,6683,0,0,2,Lick Mill Station,,699,65,100,3.0,15.3,yes
+10126003,3867 EASTWOOD CL,Unknown,,8286,0,0,2,Orchard Station,,2313,55,80,2.5,15.2,yes
+09742086,4933 AVENIDA DE LAGO,Unknown,,6635,0,0,2,Lick Mill Station,,1113,65,100,3.0,15.2,yes
+09742018,4928 AVENIDA DE LOS ARBOLES,Unknown,,6604,0,0,2,Lick Mill Station,,1028,65,100,3.0,15.2,yes
+23008030,581 FRANKLIN ST,Unknown,,5470,0,0,1,Santa Clara Caltrain,,745,75,120,3.5,15.1,yes
+22016007,2245 CAPISTRANO DR,Unknown,,6596,0,0,1,Lawrence,,2428,65,100,3.0,15.1,yes
+22016006,2235 CAPISTRANO DR,Unknown,,6596,0,0,1,Lawrence,,2487,65,100,3.0,15.1,yes
+22016011,2234 EMMETT CT,Unknown,,6596,0,0,1,Lawrence,,2539,65,100,3.0,15.1,yes
+09742002,4917 AVENIDA DE ANGELINA,Unknown,,6596,0,0,2,Lick Mill Station,,1245,65,100,3.0,15.1,yes
+09743008,2109 CORTE PRIMAVERA,Unknown,,6598,0,0,2,Lick Mill Station,,970,65,100,3.0,15.1,yes
+22016001,3570 MARQUETTE ST,Unknown,,6527,0,0,1,Lawrence,,2621,65,100,3.0,15.0,yes
+22017046,3580 MARQUETTE ST,Unknown,,6514,0,0,1,Lawrence,,2613,65,100,3.0,15.0,yes
+09742011,4984 AVENIDA DE LOS ARBOLES,Unknown,,6555,0,0,2,Lick Mill Station,,708,65,100,3.0,15.0,yes
+21626065,3418 AGATE DR,Unknown,,6500,0,0,1,Lawrence,,1467,65,100,3.0,14.9,yes
+22017013,3493 EMMETT PL,Unknown,,6478,0,0,1,Lawrence,,2374,65,100,3.0,14.9,yes
+21624073,3392 VINCENT DR,Unknown,,6485,0,0,1,Lawrence,,2020,65,100,3.0,14.9,yes
+21624039,3313 VINCENT DR,Unknown,,6510,0,0,1,Lawrence,,2438,65,100,3.0,14.9,yes
+21624087,3373 VINCENT DR,Unknown,,6506,0,0,1,Lawrence,,2105,65,100,3.0,14.9,yes
+09742097,5019 AVENIDA DE LAGO,Unknown,,6500,0,0,2,Lick Mill Station,,468,65,100,3.0,14.9,yes
+09742095,5009 AVENIDA DE LAGO,Unknown,,6493,0,0,2,Lick Mill Station,,538,65,100,3.0,14.9,yes
+21624074,3388 VINCENT DR,Unknown,,6447,0,0,1,Lawrence,,2072,65,100,3.0,14.8,yes
+21624096,3378 AGATE DR,Unknown,,6436,0,0,1,Lawrence,,1916,65,100,3.0,14.8,yes
+09742049,4911 AVENIDA DE CARMEN,Unknown,,6443,0,0,2,Lick Mill Station,,1128,65,100,3.0,14.8,yes
+09742102,5043 AVENIDA DE LAGO,Unknown,,6444,0,0,2,Lick Mill Station,,423,65,100,3.0,14.8,yes
+21626069,2602 MONTICELLO WY,Unknown,,6411,0,0,1,Lawrence,,1569,65,100,3.0,14.7,yes
+21626068,2612 MONTICELLO WY,Unknown,,6397,0,0,1,Lawrence,,1548,65,100,3.0,14.7,yes
+21626067,2622 MONTICELLO WY,Unknown,,6395,0,0,1,Lawrence,,1528,65,100,3.0,14.7,yes
+21624093,2609 CASTELLO WY,Unknown,,6400,0,0,1,Lawrence,,1964,65,100,3.0,14.7,yes
+21624075,3382 VINCENT DR,Unknown,,6409,0,0,1,Lawrence,,2124,65,100,3.0,14.7,yes
+21624091,2579 CASTELLO WY,Unknown,,6400,0,0,1,Lawrence,,2004,65,100,3.0,14.7,yes
+10405057,2369 GIANERA ST,Unknown,,7979,0,0,2,Great America Station,,2237,55,80,2.5,14.7,yes
+10126011,404 HEMLOCK CT,Unknown,,8023,0,0,2,Orchard Station,,1883,55,80,2.5,14.7,yes
+09742094,5003 AVENIDA DE LAGO,Unknown,,6400,0,0,2,Lick Mill Station,,607,65,100,3.0,14.7,yes
+22017045,3590 MARQUETTE ST,Unknown,,6358,0,0,1,Lawrence,,2608,65,100,3.0,14.6,yes
+22017028,2249 CROCKER WY,Unknown,,6360,0,0,1,Lawrence,,2367,65,100,3.0,14.6,yes
+22017029,2259 CROCKER WY,Unknown,,6360,0,0,1,Lawrence,,2307,65,100,3.0,14.6,yes
+21626003,3317 AGATE DR,Unknown,,6379,0,0,1,Lawrence,,2288,65,100,3.0,14.6,yes
+21624076,3372 VINCENT DR,Unknown,,6371,0,0,1,Lawrence,,2176,65,100,3.0,14.6,yes
+10125029,431 BELLWOOD DR,Unknown,,7970,0,0,2,Orchard Station,,2420,55,80,2.5,14.6,yes
+09742096,5013 AVENIDA DE LAGO,Unknown,,6339,0,0,2,Lick Mill Station,,500,65,100,3.0,14.6,yes
+22017005,3524 NOTRE DAME DR,Unknown,,6298,0,0,1,Lawrence,,2159,65,100,3.0,14.5,yes
+22019030,3469 ST MARYS PL,Unknown,,6300,0,0,1,Lawrence,,2028,65,100,3.0,14.5,yes
+22019026,3429 ST MARYS PL,Unknown,,6300,0,0,1,Lawrence,,2201,65,100,3.0,14.5,yes
+21624054,2563 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1802,65,100,3.0,14.5,yes
+21624066,2600 CASTELLO WY,Unknown,,6298,0,0,1,Lawrence,,1823,65,100,3.0,14.5,yes
+21624078,3354 VINCENT DR,Unknown,,6295,0,0,1,Lawrence,,2282,65,100,3.0,14.5,yes
+21624053,2543 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1830,65,100,3.0,14.5,yes
+21624071,2520 CASTELLO WY,Unknown,,6300,0,0,1,Lawrence,,1948,65,100,3.0,14.5,yes
+21624065,2610 CASTELLO WY,Unknown,,6297,0,0,1,Lawrence,,1804,65,100,3.0,14.5,yes
+21624060,2631 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1674,65,100,3.0,14.5,yes
+21624052,2523 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1860,65,100,3.0,14.5,yes
+21624057,2601 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1729,65,100,3.0,14.5,yes
+21624090,2559 CASTELLO WY,Unknown,,6299,0,0,1,Lawrence,,2027,65,100,3.0,14.5,yes
+21624056,2591 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1751,65,100,3.0,14.5,yes
+21624077,3362 VINCENT DR,Unknown,,6333,0,0,1,Lawrence,,2229,65,100,3.0,14.5,yes
+21624070,2530 CASTELLO WY,Unknown,,6299,0,0,1,Lawrence,,1920,65,100,3.0,14.5,yes
+21624069,2550 CASTELLO WY,Unknown,,6299,0,0,1,Lawrence,,1893,65,100,3.0,14.5,yes
+21624067,2590 CASTELLO WY,Unknown,,6298,0,0,1,Lawrence,,1844,65,100,3.0,14.5,yes
+21624068,2570 CASTELLO WY,Unknown,,6298,0,0,1,Lawrence,,1868,65,100,3.0,14.5,yes
+21624055,2581 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1776,65,100,3.0,14.5,yes
+21624092,2599 CASTELLO WY,Unknown,,6300,0,0,1,Lawrence,,1983,65,100,3.0,14.5,yes
+21624058,2611 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1708,65,100,3.0,14.5,yes
+21624064,2620 CASTELLO WY,Unknown,,6297,0,0,1,Lawrence,,1786,65,100,3.0,14.5,yes
+21624059,2621 MONTICELLO WY,Unknown,,6300,0,0,1,Lawrence,,1690,65,100,3.0,14.5,yes
+21624063,2630 CASTELLO WY,Unknown,,6296,0,0,1,Lawrence,,1771,65,100,3.0,14.5,yes
+10126004,3865 EASTWOOD CL,Unknown,,7883,0,0,2,Orchard Station,,2266,55,80,2.5,14.5,yes
+09742028,4929 AVENIDA DE LOS ARBOLES,Unknown,,6326,0,0,2,Lick Mill Station,,954,65,100,3.0,14.5,yes
+09742066,4932 AVENIDA DE LAGO,Unknown,,6318,0,0,2,Lick Mill Station,,1106,65,100,3.0,14.5,yes
+09742101,5039 AVENIDA DE LAGO,Unknown,,6299,0,0,2,Lick Mill Station,,421,65,100,3.0,14.5,yes
+09742068,4912 AVENIDA DE LAGO,Unknown,,6322,0,0,2,Lick Mill Station,,1221,65,100,3.0,14.5,yes
+09742067,4922 AVENIDA DE LAGO,Unknown,,6320,0,0,2,Lick Mill Station,,1168,65,100,3.0,14.5,yes
+26938061,564 ALVISO ST,Unknown,,6292,0,0,1,Santa Clara Caltrain,,2518,65,100,3.0,14.4,yes
+21624079,3342 VINCENT DR,Unknown,,6258,0,0,1,Lawrence,,2336,65,100,3.0,14.4,yes
+09742006,4957 AVENIDA DE ANGELINA,Unknown,,6273,0,0,2,Lick Mill Station,,980,65,100,3.0,14.4,yes
+22017024,2238 CAPISTRANO DR,Unknown,,6249,0,0,1,Lawrence,,2442,65,100,3.0,14.3,yes
+22015025,2261 NOBILI AV,Unknown,,6250,0,0,1,Lawrence,,2581,65,100,3.0,14.3,yes
+22017023,2248 CAPISTRANO DR,Unknown,,6214,0,0,1,Lawrence,,2383,65,100,3.0,14.3,yes
+22015027,2281 NOBILI AV,Unknown,,6250,0,0,1,Lawrence,,2469,65,100,3.0,14.3,yes
+22015024,2251 NOBILI AV,Unknown,,6249,0,0,1,Lawrence,,2637,65,100,3.0,14.3,yes
+21624080,3334 VINCENT DR,Unknown,,6220,0,0,1,Lawrence,,2390,65,100,3.0,14.3,yes
+10124056,500 WOODSTOCK WY,Unknown,,7782,0,0,2,Orchard Station,,2607,55,80,2.5,14.3,yes
+10126032,3831 EASTWOOD CL,Unknown,,7804,0,0,2,Orchard Station,,1816,55,80,2.5,14.3,yes
+10125028,441 BELLWOOD DR,Unknown,,7779,0,0,2,Orchard Station,,2511,55,80,2.5,14.3,yes
+09742005,4947 AVENIDA DE ANGELINA,Unknown,,6225,0,0,2,Lick Mill Station,,1043,65,100,3.0,14.3,yes
+09742050,4917 AVENIDA DE CARMEN,Unknown,,6222,0,0,2,Lick Mill Station,,1063,65,100,3.0,14.3,yes
+09742038,4980 AVENIDA DE CARMEN,Unknown,,6244,0,0,2,Lick Mill Station,,704,65,100,3.0,14.3,yes
+22017022,2256 CAPISTRANO DR,Unknown,,6179,0,0,1,Lawrence,,2324,65,100,3.0,14.2,yes
+21624081,3324 VINCENT DR,Unknown,,6182,0,0,1,Lawrence,,2444,65,100,3.0,14.2,yes
+22017021,2268 CAPISTRANO DR,Unknown,,6144,0,0,1,Lawrence,,2265,65,100,3.0,14.1,yes
+09742087,4939 AVENIDA DE LAGO,Unknown,,6144,0,0,2,Lick Mill Station,,1054,65,100,3.0,14.1,yes
+09742100,5033 AVENIDA DE LAGO,Unknown,,6134,0,0,2,Lick Mill Station,,421,65,100,3.0,14.1,yes
+22429045,820 CIVIC CENTER DR,Unknown,,6083,0,0,1,Future BART Santa Clara Station,,2423,65,100,3.0,14.0,yes
+21624007,2527 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2549,65,100,3.0,14.0,yes
+21624006,2517 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2571,65,100,3.0,14.0,yes
+21624010,2557 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2490,65,100,3.0,14.0,yes
+21624004,2495 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2620,65,100,3.0,14.0,yes
+21624011,2567 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2472,65,100,3.0,14.0,yes
+21624005,2507 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2595,65,100,3.0,14.0,yes
+21624008,2537 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2528,65,100,3.0,14.0,yes
+21624014,2607 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2429,65,100,3.0,14.0,yes
+21624009,2547 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2508,65,100,3.0,14.0,yes
+21624012,2587 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2456,65,100,3.0,14.0,yes
+21624013,2597 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2442,65,100,3.0,14.0,yes
+21624015,2617 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2417,65,100,3.0,14.0,yes
+21624016,2627 MARCHESE WY,Unknown,,6120,0,0,1,Lawrence,,2407,65,100,3.0,14.0,yes
+09716025,2166 FAIRWAY GLEN DR,Unknown,,7600,0,0,2,Lick Mill Station,,1937,55,80,2.5,14.0,yes
+10126038,459 COLLINWOOD CT,Unknown,,7628,0,0,2,Orchard Station,,2077,55,80,2.5,14.0,yes
+09742083,4913 AVENIDA DE LAGO,Unknown,,6112,0,0,2,Lick Mill Station,,1280,65,100,3.0,14.0,yes
+09742065,4942 AVENIDA DE LAGO,Unknown,,6100,0,0,2,Lick Mill Station,,1044,65,100,3.0,14.0,yes
+09742009,4994 AVENIDA DE LOS ARBOLES,Unknown,,6049,0,0,2,Lick Mill Station,,596,65,100,3.0,13.9,yes
+09742048,4907 AVENIDA DE CARMEN,Unknown,,6068,0,0,2,Lick Mill Station,,1189,65,100,3.0,13.9,yes
+09742029,4939 AVENIDA DE LOS ARBOLES,Unknown,,6054,0,0,2,Lick Mill Station,,900,65,100,3.0,13.9,yes
+23060008,,Government,,5001,0,0,1,Future BART Santa Clara Station,,649,75,120,3.5,13.8,no (public or institutional)
+22017014,3503 EMMETT PL,Unknown,,6000,0,0,1,Lawrence,,2335,65,100,3.0,13.8,yes
+22019058,3448 ST MARYS PL,Unknown,,6000,0,0,1,Lawrence,,2227,65,100,3.0,13.8,yes
+22015034,3440 NOTRE DAME DR,Unknown,,6000,0,0,1,Lawrence,,2618,65,100,3.0,13.8,yes
+22017008,3484 NOTRE DAME DR,Unknown,,6000,0,0,1,Lawrence,,2275,65,100,3.0,13.8,yes
+22019036,3486 COOPER DR,Unknown,,6000,0,0,1,Lawrence,,2084,65,100,3.0,13.8,yes
+22019035,3492 COOPER DR,Unknown,,6004,0,0,1,Lawrence,,2030,65,100,3.0,13.8,yes
+22015032,3450 NOTRE DAME DR,Unknown,,6000,0,0,1,Lawrence,,2550,65,100,3.0,13.8,yes
+22015030,3460 NOTRE DAME DR,Unknown,,6000,0,0,1,Lawrence,,2486,65,100,3.0,13.8,yes
+22017015,3513 EMMETT PL,Unknown,,6000,0,0,1,Lawrence,,2298,65,100,3.0,13.8,yes
+22019069,3445 NOTRE DAME DR,Unknown,,5999,0,0,1,Lawrence,,2564,65,100,3.0,13.8,yes
+22019041,3462 COOPER DR,Unknown,,5999,0,0,1,Lawrence,,2350,65,100,3.0,13.8,yes
+22017007,3490 NOTRE DAME DR,Unknown,,6000,0,0,1,Lawrence,,2236,65,100,3.0,13.8,yes
+21624083,3333 VINCENT DR,Unknown,,6000,0,0,1,Lawrence,,2327,65,100,3.0,13.8,yes
+21624037,3324 MARCHESE CT,Unknown,,6000,0,0,1,Lawrence,,2343,65,100,3.0,13.8,yes
+21624100,3338 AGATE DR,Unknown,,6000,0,0,1,Lawrence,,2153,65,100,3.0,13.8,yes
+21624082,3323 VINCENT DR,Unknown,,6000,0,0,1,Lawrence,,2382,65,100,3.0,13.8,yes
+21624084,3343 VINCENT DR,Unknown,,6000,0,0,1,Lawrence,,2273,65,100,3.0,13.8,yes
+21624030,3325 MARCHESE CT,Unknown,,6000,0,0,1,Lawrence,,2292,65,100,3.0,13.8,yes
+21624020,3327 CASHDAN CT,Unknown,,6028,0,0,1,Lawrence,,2229,65,100,3.0,13.8,yes
+21624098,3358 AGATE DR,Unknown,,6000,0,0,1,Lawrence,,2035,65,100,3.0,13.8,yes
+21624097,3368 AGATE DR,Unknown,,6000,0,0,1,Lawrence,,1976,65,100,3.0,13.8,yes
+21624085,3353 VINCENT DR,Unknown,,6000,0,0,1,Lawrence,,2218,65,100,3.0,13.8,yes
+21624086,3363 VINCENT DR,Unknown,,6000,0,0,1,Lawrence,,2164,65,100,3.0,13.8,yes
+21624101,3328 AGATE DR,Unknown,,6002,0,0,1,Lawrence,,2213,65,100,3.0,13.8,yes
+21624099,3348 AGATE DR,Unknown,,6000,0,0,1,Lawrence,,2094,65,100,3.0,13.8,yes
+21624027,3326 CASHDAN CT,Unknown,,6000,0,0,1,Lawrence,,2264,65,100,3.0,13.8,yes
+10126046,430 COLLINWOOD CT,Unknown,,7504,0,0,2,Orchard Station,,2103,55,80,2.5,13.8,yes
+09742052,4931 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,944,65,100,3.0,13.8,yes
+09742055,4961 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,768,65,100,3.0,13.8,yes
+09742060,4986 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,745,65,100,3.0,13.8,yes
+09742091,4973 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,814,65,100,3.0,13.8,yes
+09742030,4945 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,847,65,100,3.0,13.8,yes
+09742031,4949 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,796,65,100,3.0,13.8,yes
+09742062,4972 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,864,65,100,3.0,13.8,yes
+09742058,5022 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,618,65,100,3.0,13.8,yes
+09742064,4952 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,984,65,100,3.0,13.8,yes
+09742061,4982 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,804,65,100,3.0,13.8,yes
+09742098,5023 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,445,65,100,3.0,13.8,yes
+09742071,1980 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1314,65,100,3.0,13.8,yes
+09742072,1970 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1319,65,100,3.0,13.8,yes
+09742053,4941 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,885,65,100,3.0,13.8,yes
+09742093,4993 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,694,65,100,3.0,13.8,yes
+09742041,4950 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,867,65,100,3.0,13.8,yes
+09742024,1971 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1158,65,100,3.0,13.8,yes
+09742023,1961 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1166,65,100,3.0,13.8,yes
+09742017,4938 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,980,65,100,3.0,13.8,yes
+09742016,4948 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,933,65,100,3.0,13.8,yes
+09742015,4958 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,887,65,100,3.0,13.8,yes
+09742044,4920 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,1035,65,100,3.0,13.8,yes
+09742043,4930 AVENIDA DE CARMEN,Unknown,,5992,0,0,2,Lick Mill Station,,979,65,100,3.0,13.8,yes
+09742042,4940 AVENIDA DE CARMEN,Unknown,,6008,0,0,2,Lick Mill Station,,922,65,100,3.0,13.8,yes
+09742032,4959 AVENIDA DE LOS ARBOLES,Unknown,,5995,0,0,2,Lick Mill Station,,746,65,100,3.0,13.8,yes
+09742040,4960 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,811,65,100,3.0,13.8,yes
+09742051,4921 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,1003,65,100,3.0,13.8,yes
+09742010,4988 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,652,65,100,3.0,13.8,yes
+09742039,4970 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,757,65,100,3.0,13.8,yes
+09742054,4951 AVENIDA DE CARMEN,Unknown,,6000,0,0,2,Lick Mill Station,,826,65,100,3.0,13.8,yes
+09742063,4962 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,924,65,100,3.0,13.8,yes
+09742088,4943 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,994,65,100,3.0,13.8,yes
+09742089,4953 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,934,65,100,3.0,13.8,yes
+09742090,4963 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,874,65,100,3.0,13.8,yes
+09742099,5029 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,429,65,100,3.0,13.8,yes
+09742092,4983 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,754,65,100,3.0,13.8,yes
+09742033,4969 AVENIDA DE LOS ARBOLES,Unknown,,5979,0,0,2,Lick Mill Station,,703,65,100,3.0,13.7,yes
+10405061,4798 GILLMOR ST,Unknown,,7419,0,0,2,Great America Station,,2189,55,80,2.5,13.6,yes
+10406045,2317 GIANERA ST,Unknown,,7392,0,0,2,Great America Station,,2493,55,80,2.5,13.6,yes
+10126012,410 HEMLOCK CT,Unknown,,7383,0,0,2,Orchard Station,,1846,55,80,2.5,13.6,yes
+10406043,2313 GIANERA ST,Unknown,,7364,0,0,2,Great America Station,,2556,55,80,2.5,13.5,yes
+21624026,3336 CASHDAN CT,Unknown,,5848,0,0,1,Lawrence,,2210,65,100,3.0,13.4,yes
+21624031,3335 MARCHESE CT,Unknown,,5847,0,0,1,Lawrence,,2235,65,100,3.0,13.4,yes
+21624036,3334 MARCHESE CT,Unknown,,5848,0,0,1,Lawrence,,2292,65,100,3.0,13.4,yes
+21624021,3337 CASHDAN CT,Unknown,,5850,0,0,1,Lawrence,,2171,65,100,3.0,13.4,yes
+21626002,3309 AGATE DR,Unknown,,5798,0,0,1,Lawrence,,2348,65,100,3.0,13.3,yes
+10125030,450 BELLWOOD DR,Unknown,,7225,0,0,2,Orchard Station,,2476,55,80,2.5,13.3,yes
+10126024,3896 EASTWOOD CL,Unknown,,7194,0,0,2,Orchard Station,,2372,55,80,2.5,13.2,yes
+21621001,2636 GLADE DR,Unknown,,5697,0,0,1,Lawrence,,2576,65,100,3.0,13.1,yes
+10114076,3681 EASTWOOD CL,Unknown,,7146,0,0,2,Orchard Station,,2200,55,80,2.5,13.1,yes
+10127046,3793 EDGEFIELD DR,Unknown,,7132,0,0,2,Orchard Station,,2440,55,80,2.5,13.1,yes
+09741023,2068 AVENIDA DE LAS FLORES,Unknown,,7018,0,0,2,Lick Mill Station,,1700,55,80,2.5,12.9,yes
+10125058,469 OAKWOOD DR,Unknown,,6999,0,0,2,Orchard Station,,2502,55,80,2.5,12.9,yes
+10127020,451 GREENWOOD DR,Unknown,,7016,0,0,2,Orchard Station,,2152,55,80,2.5,12.9,yes
+09742081,4903 AVENIDA DE LAGO,Unknown,,7049,0,0,2,Lick Mill Station,,1386,55,80,2.5,12.9,yes
+09741004,2149 AVENIDA DE LAS FLORES,Unknown,,6915,0,0,2,Lick Mill Station,,1576,55,80,2.5,12.7,yes
+09741052,2120 CALLE DE PRIMAVERA,Unknown,,6915,0,0,2,Lick Mill Station,,1450,55,80,2.5,12.7,yes
+10126041,480 COLLINWOOD CT,Unknown,,6914,0,0,2,Orchard Station,,2211,55,80,2.5,12.7,yes
+10114067,3669 EASTWOOD CL,Unknown,,6855,0,0,2,Orchard Station,,2503,55,80,2.5,12.6,yes
+10126045,440 COLLINWOOD CT,Unknown,,6872,0,0,2,Orchard Station,,2142,55,80,2.5,12.6,yes
+10126014,420 HEMLOCK CT,Unknown,,6779,0,0,2,Orchard Station,,1919,55,80,2.5,12.5,yes
+10127016,441 GREENWOOD DR,Unknown,,6813,0,0,2,Orchard Station,,2236,55,80,2.5,12.5,yes
+10127015,3706 EASTWOOD CL,Unknown,,6814,0,0,2,Orchard Station,,2144,55,80,2.5,12.5,yes
+10114072,431 BRASSWOOD CT,Unknown,,6725,0,0,2,Orchard Station,,2319,55,80,2.5,12.4,yes
+10114073,441 BRASSWOOD CT,Unknown,,6740,0,0,2,Orchard Station,,2360,55,80,2.5,12.4,yes
+09741009,2199 AVENIDA DE LAS FLORES,Unknown,,6767,0,0,2,Lick Mill Station,,1679,55,80,2.5,12.4,yes
+10127045,460 GREENWOOD DR,Unknown,,6726,0,0,2,Orchard Station,,2369,55,80,2.5,12.4,yes
+10127041,468 OAKWOOD DR,Unknown,,6759,0,0,2,Orchard Station,,2467,55,80,2.5,12.4,yes
+10126044,450 COLLINWOOD CT,Unknown,,6779,0,0,2,Orchard Station,,2178,55,80,2.5,12.4,yes
+10126013,416 HEMLOCK CT,Unknown,,6765,0,0,2,Orchard Station,,1846,55,80,2.5,12.4,yes
+09716029,2126 FAIRWAY GLEN DR,Unknown,,6718,0,0,2,Lick Mill Station,,1919,55,80,2.5,12.3,yes
+10126039,469 COLLINWOOD CT,Unknown,,6710,0,0,2,Orchard Station,,2092,55,80,2.5,12.3,yes
+10124041,507 WOODSTOCK WY,Unknown,,6679,0,0,2,Orchard Station,,2529,55,80,2.5,12.3,yes
+21621007,2586 GLADE DR,Unknown,,5300,0,0,1,Lawrence,,2634,65,100,3.0,12.2,yes
+21621002,2626 GLADE DR,Unknown,,5300,0,0,1,Lawrence,,2584,65,100,3.0,12.2,yes
+21621006,2592 GLADE DR,Unknown,,5300,0,0,1,Lawrence,,2622,65,100,3.0,12.2,yes
+21621005,2596 GLADE DR,Unknown,,5300,0,0,1,Lawrence,,2611,65,100,3.0,12.2,yes
+21621004,2606 GLADE DR,Unknown,,5300,0,0,1,Lawrence,,2601,65,100,3.0,12.2,yes
+21621003,2616 GLADE DR,Unknown,,5300,0,0,1,Lawrence,,2592,65,100,3.0,12.2,yes
+10124057,3764 EDGEFIELD DR,Unknown,,6609,0,0,2,Orchard Station,,2614,55,80,2.5,12.1,yes
+10126037,3806 EASTWOOD CL,Unknown,,6567,0,0,2,Orchard Station,,1980,55,80,2.5,12.1,yes
+10126031,3825 EASTWOOD CL,Unknown,,6570,0,0,2,Orchard Station,,1814,55,80,2.5,12.1,yes
+09741022,2078 AVENIDA DE LAS FLORES,Unknown,,6517,0,0,2,Lick Mill Station,,1700,55,80,2.5,12.0,yes
+09742079,1910 AVENIDA DE LOS ROSAS,Unknown,,6531,0,0,2,Lick Mill Station,,1428,55,80,2.5,12.0,yes
+10114026,426 WOODBRIDGE WY,Unknown,,6468,0,0,2,Orchard Station,,2255,55,80,2.5,11.9,yes
+10114027,416 WOODBRIDGE WY,Unknown,,6479,0,0,2,Orchard Station,,2201,55,80,2.5,11.9,yes
+10114025,436 WOODBRIDGE WY,Unknown,,6480,0,0,2,Orchard Station,,2315,55,80,2.5,11.9,yes
+10127019,449 GREENWOOD DR,Unknown,,6461,0,0,2,Orchard Station,,2173,55,80,2.5,11.9,yes
+10126017,3860 EASTWOOD CL,Unknown,,6492,0,0,2,Orchard Station,,2172,55,80,2.5,11.9,yes
+10126007,421 HEMLOCK CT,Unknown,,6488,0,0,2,Orchard Station,,2064,55,80,2.5,11.9,yes
+10114066,3665 EASTWOOD CL,Unknown,,6400,0,0,2,Orchard Station,,2569,55,80,2.5,11.8,yes
+10127043,459 GREENWOOD DR,Unknown,,6430,0,0,2,Orchard Station,,2260,55,80,2.5,11.8,yes
+10126047,3786 EASTWOOD CL,Unknown,,6417,0,0,2,Orchard Station,,2011,55,80,2.5,11.8,yes
+10114077,3685 EASTWOOD CL,Unknown,,6350,0,0,2,Orchard Station,,2168,55,80,2.5,11.7,yes
+09717001,4732 BURKE DR,Unknown,,6354,0,0,2,Lick Mill Station,,2251,55,80,2.5,11.7,yes
+10126042,470 COLLINWOOD CT,Unknown,,6351,0,0,2,Orchard Station,,2235,55,80,2.5,11.7,yes
+10126015,3846 EASTWOOD CL,Unknown,,6350,0,0,2,Orchard Station,,2040,55,80,2.5,11.7,yes
+10126018,3866 EASTWOOD CL,Unknown,,6396,0,0,2,Orchard Station,,2225,55,80,2.5,11.7,yes
+09717085,4728 DEMARET DR,Unknown,,6300,0,0,2,Lick Mill Station,,2254,55,80,2.5,11.6,yes
+09717110,4729 SNEAD DR,Unknown,,6300,0,0,2,Lick Mill Station,,2269,55,80,2.5,11.6,yes
+09717088,4698 DEMARET DR,Unknown,,6300,0,0,2,Lick Mill Station,,2442,55,80,2.5,11.6,yes
+09717087,4708 DEMARET DR,Unknown,,6300,0,0,2,Lick Mill Station,,2379,55,80,2.5,11.6,yes
+09717109,4719 SNEAD DR,Unknown,,6300,0,0,2,Lick Mill Station,,2331,55,80,2.5,11.6,yes
+09741050,2119 AVENIDA DE LAS FLORES,Unknown,,6320,0,0,2,Lick Mill Station,,1545,55,80,2.5,11.6,yes
+09717106,4689 SNEAD DR,Unknown,,6300,0,0,2,Lick Mill Station,,2518,55,80,2.5,11.6,yes
+10127025,450 GREENWOOD DR,Unknown,,6298,0,0,2,Orchard Station,,2338,55,80,2.5,11.6,yes
+10127024,454 GREENWOOD DR,Unknown,,6302,0,0,2,Orchard Station,,2333,55,80,2.5,11.6,yes
+10127023,458 GREENWOOD DR,Unknown,,6290,0,0,2,Orchard Station,,2337,55,80,2.5,11.6,yes
+10126043,460 COLLINWOOD CT,Unknown,,6324,0,0,2,Orchard Station,,2208,55,80,2.5,11.6,yes
+10126019,3870 EASTWOOD CL,Unknown,,6332,0,0,2,Orchard Station,,2257,55,80,2.5,11.6,yes
+10126016,3856 EASTWOOD CL,Unknown,,6342,0,0,2,Orchard Station,,2101,55,80,2.5,11.6,yes
+10114035,3666 EASTWOOD CL,Unknown,,6263,0,0,2,Orchard Station,,2538,55,80,2.5,11.5,yes
+10127035,430 GREENWOOD DR,Unknown,,6269,0,0,2,Orchard Station,,2603,55,80,2.5,11.5,yes
+10114033,3672 EASTWOOD CL,Unknown,,6263,0,0,2,Orchard Station,,2426,55,80,2.5,11.5,yes
+10114032,3676 EASTWOOD CL,Unknown,,6263,0,0,2,Orchard Station,,2376,55,80,2.5,11.5,yes
+10114031,3678 EASTWOOD CL,Unknown,,6263,0,0,2,Orchard Station,,2332,55,80,2.5,11.5,yes
+09741053,2110 CALLE DE PRIMAVERA,Unknown,,6259,0,0,2,Lick Mill Station,,1452,55,80,2.5,11.5,yes
+09716011,1975 HOGAN DR,Unknown,,6251,0,0,2,Lick Mill Station,,2030,55,80,2.5,11.5,yes
+09716031,2106 FAIRWAY GLEN DR,Unknown,,6277,0,0,2,Lick Mill Station,,1919,55,80,2.5,11.5,yes
+10127047,3783 EDGEFIELD DR,Unknown,,6236,0,0,2,Orchard Station,,2440,55,80,2.5,11.5,yes
+10126034,3836 EASTWOOD CL,Unknown,,6251,0,0,2,Orchard Station,,1997,55,80,2.5,11.5,yes
+10127034,432 GREENWOOD DR,Unknown,,6220,0,0,2,Orchard Station,,2555,55,80,2.5,11.4,yes
+10124040,511 WOODSTOCK WY,Unknown,,6183,0,0,2,Orchard Station,,2612,55,80,2.5,11.4,yes
+10405117,4777 GILLMOR ST,Unknown,,6152,0,0,2,Great America Station,,2440,55,80,2.5,11.3,yes
+10127044,457 GREENWOOD DR,Unknown,,6175,0,0,2,Orchard Station,,2215,55,80,2.5,11.3,yes
+09746035,,Government,,4909,0,0,2,Lick Mill Station,,785,65,100,3.0,11.3,no (public or institutional)
+10114022,435 GREENWOOD DR,Unknown,,6118,0,0,2,Orchard Station,,2384,55,80,2.5,11.2,yes
+10114078,3689 EASTWOOD CL,Unknown,,6113,0,0,2,Orchard Station,,2138,55,80,2.5,11.2,yes
+09717060,4696 ARMOUR DR,Unknown,,6100,0,0,2,Lick Mill Station,,2435,55,80,2.5,11.2,yes
+09717080,4707 DEMARET DR,Unknown,,6100,0,0,2,Lick Mill Station,,2378,55,80,2.5,11.2,yes
+09717061,4686 ARMOUR DR,Unknown,,6100,0,0,2,Lick Mill Station,,2496,55,80,2.5,11.2,yes
+09717079,4697 DEMARET DR,Unknown,,6100,0,0,2,Lick Mill Station,,2439,55,80,2.5,11.2,yes
+09741003,2145 AVENIDA DE LAS FLORES,Unknown,,6096,0,0,2,Lick Mill Station,,1515,55,80,2.5,11.2,yes
+09741054,2100 CALLE DE PRIMAVERA,Unknown,,6112,0,0,2,Lick Mill Station,,1446,55,80,2.5,11.2,yes
+10125057,479 OAKWOOD DR,Unknown,,6081,0,0,2,Orchard Station,,2582,55,80,2.5,11.2,yes
+10126020,3876 EASTWOOD CL,Unknown,,6076,0,0,2,Orchard Station,,2278,55,80,2.5,11.2,yes
+10114021,433 GREENWOOD DR,Unknown,,6045,0,0,2,Orchard Station,,2423,55,80,2.5,11.1,yes
+10114030,3682 EASTWOOD CL,Unknown,,6035,0,0,2,Orchard Station,,2297,55,80,2.5,11.1,yes
+10114018,427 GREENWOOD DR,Unknown,,6039,0,0,2,Orchard Station,,2581,55,80,2.5,11.1,yes
+10114019,429 GREENWOOD DR,Unknown,,6041,0,0,2,Orchard Station,,2522,55,80,2.5,11.1,yes
+10114020,431 GREENWOOD DR,Unknown,,6033,0,0,2,Orchard Station,,2469,55,80,2.5,11.1,yes
+10127033,434 GREENWOOD DR,Unknown,,6036,0,0,2,Orchard Station,,2521,55,80,2.5,11.1,yes
+09741018,2118 AVENIDA DE LAS FLORES,Unknown,,6033,0,0,2,Lick Mill Station,,1698,55,80,2.5,11.1,yes
+09716020,2125 HOGAN DR,Unknown,,6035,0,0,2,Lick Mill Station,,2049,55,80,2.5,11.1,yes
+09716032,2096 FAIRWAY GLEN DR,Unknown,,6057,0,0,2,Lick Mill Station,,1921,55,80,2.5,11.1,yes
+09716035,2056 FAIRWAY GLEN DR,Unknown,,6068,0,0,2,Lick Mill Station,,1939,55,80,2.5,11.1,yes
+10126035,3826 EASTWOOD CL,Unknown,,6045,0,0,2,Orchard Station,,1977,55,80,2.5,11.1,yes
+10125060,488 OAKWOOD DR,Unknown,,6046,0,0,2,Orchard Station,,2591,55,80,2.5,11.1,yes
+10125059,478 OAKWOOD DR,Unknown,,6025,0,0,2,Orchard Station,,2526,55,80,2.5,11.1,yes
+10126030,3821 EASTWOOD CL,Unknown,,6070,0,0,2,Orchard Station,,1814,55,80,2.5,11.1,yes
+10125032,470 BELLWOOD DR,Unknown,,6021,0,0,2,Orchard Station,,2618,55,80,2.5,11.1,yes
+10125031,460 BELLWOOD DR,Unknown,,6021,0,0,2,Orchard Station,,2553,55,80,2.5,11.1,yes
+09742078,1914 AVENIDA DE LOS ROSAS,Unknown,,6049,0,0,2,Lick Mill Station,,1405,55,80,2.5,11.1,yes
+10114023,437 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2355,55,80,2.5,11.0,yes
+10127054,3717 EDGEFIELD DR,Unknown,,5999,0,0,2,Orchard Station,,2580,55,80,2.5,11.0,yes
+10114029,3686 EASTWOOD CL,Unknown,,6001,0,0,2,Orchard Station,,2267,55,80,2.5,11.0,yes
+10127052,3733 EDGEFIELD DR,Unknown,,5999,0,0,2,Orchard Station,,2531,55,80,2.5,11.0,yes
+10127028,444 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2397,55,80,2.5,11.0,yes
+10127031,438 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2468,55,80,2.5,11.0,yes
+10127051,3743 EDGEFIELD DR,Unknown,,5999,0,0,2,Orchard Station,,2509,55,80,2.5,11.0,yes
+10127053,3723 EDGEFIELD DR,Unknown,,5999,0,0,2,Orchard Station,,2555,55,80,2.5,11.0,yes
+10127029,442 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2420,55,80,2.5,11.0,yes
+10114036,3662 EASTWOOD CL,Unknown,,5994,0,0,2,Orchard Station,,2600,55,80,2.5,11.0,yes
+10114034,3668 EASTWOOD CL,Unknown,,5995,0,0,2,Orchard Station,,2481,55,80,2.5,11.0,yes
+10127055,3713 EDGEFIELD DR,Unknown,,6014,0,0,2,Orchard Station,,2606,55,80,2.5,11.0,yes
+10127032,436 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2494,55,80,2.5,11.0,yes
+10114079,3691 EASTWOOD CL,Unknown,,6015,0,0,2,Orchard Station,,2108,55,80,2.5,11.0,yes
+10114024,439 GREENWOOD DR,Unknown,,5999,0,0,2,Orchard Station,,2327,55,80,2.5,11.0,yes
+10114028,3692 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,2238,55,80,2.5,11.0,yes
+10127030,440 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2443,55,80,2.5,11.0,yes
+10114081,3695 EASTWOOD CL,Unknown,,5993,0,0,2,Orchard Station,,2051,55,80,2.5,11.0,yes
+10127001,3699 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,2024,55,80,2.5,11.0,yes
+10127050,3753 EDGEFIELD DR,Unknown,,5999,0,0,2,Orchard Station,,2488,55,80,2.5,11.0,yes
+10114080,3693 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,2078,55,80,2.5,11.0,yes
+10405066,4748 GILLMOR ST,Unknown,,5999,0,0,2,Great America Station,,2522,55,80,2.5,11.0,yes
+09741055,2090 CALLE DE PRIMAVERA,Unknown,,6000,0,0,2,Lick Mill Station,,1441,55,80,2.5,11.0,yes
+09741056,2080 CALLE DE PRIMAVERA,Unknown,,6000,0,0,2,Lick Mill Station,,1440,55,80,2.5,11.0,yes
+09741033,4839 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,1784,55,80,2.5,11.0,yes
+09741060,2040 CALLE DE PRIMAVERA,Unknown,,6000,0,0,2,Lick Mill Station,,1450,55,80,2.5,11.0,yes
+09717053,4715 ARMOUR DR,Unknown,,6000,0,0,2,Lick Mill Station,,2329,55,80,2.5,11.0,yes
+09717029,4724 MANGRUM DR,Unknown,,6000,0,0,2,Lick Mill Station,,2273,55,80,2.5,11.0,yes
+09716016,2065 HOGAN DR,Unknown,,6000,0,0,2,Lick Mill Station,,2025,55,80,2.5,11.0,yes
+09716004,1845 HOGAN DR,Unknown,,6001,0,0,2,Lick Mill Station,,2089,55,80,2.5,11.0,yes
+09741044,2059 AVENIDA DE LAS FLORES,Unknown,,6000,0,0,2,Lick Mill Station,,1543,55,80,2.5,11.0,yes
+10405068,4728 GILLMOR ST,Unknown,,5999,0,0,2,Great America Station,,2632,55,80,2.5,11.0,yes
+10405063,4778 GILLMOR ST,Unknown,,5999,0,0,2,Great America Station,,2360,55,80,2.5,11.0,yes
+09717052,4705 ARMOUR DR,Unknown,,6000,0,0,2,Lick Mill Station,,2389,55,80,2.5,11.0,yes
+09718034,4671 BURKE DR,Unknown,,6001,0,0,2,Lick Mill Station,,2629,55,80,2.5,11.0,yes
+09717030,4714 MANGRUM DR,Unknown,,6000,0,0,2,Lick Mill Station,,2333,55,80,2.5,11.0,yes
+09718039,4721 BURKE DR,Unknown,,6001,0,0,2,Lick Mill Station,,2322,55,80,2.5,11.0,yes
+09741012,2178 AVENIDA DE LAS FLORES,Unknown,,6008,0,0,2,Lick Mill Station,,1731,55,80,2.5,11.0,yes
+09716005,1865 HOGAN DR,Unknown,,6000,0,0,2,Lick Mill Station,,2090,55,80,2.5,11.0,yes
+09741058,2060 CALLE DE PRIMAVERA,Unknown,,6000,0,0,2,Lick Mill Station,,1441,55,80,2.5,11.0,yes
+09741035,4859 AVENIDA DE LOS ARBOLES,Unknown,,6000,0,0,2,Lick Mill Station,,1664,55,80,2.5,11.0,yes
+09717049,4675 ARMOUR DR,Unknown,,6000,0,0,2,Lick Mill Station,,2569,55,80,2.5,11.0,yes
+09717021,4673 MANGRUM DR,Unknown,,6000,0,0,2,Lick Mill Station,,2610,55,80,2.5,11.0,yes
+09717054,4725 ARMOUR DR,Unknown,,6000,0,0,2,Lick Mill Station,,2269,55,80,2.5,11.0,yes
+09717003,4712 BURKE DR,Unknown,,6000,0,0,2,Lick Mill Station,,2371,55,80,2.5,11.0,yes
+09741014,2158 AVENIDA DE LAS FLORES,Unknown,,6000,0,0,2,Lick Mill Station,,1710,55,80,2.5,11.0,yes
+09716002,1805 HOGAN DR,Unknown,,5999,0,0,2,Lick Mill Station,,2089,55,80,2.5,11.0,yes
+09741062,2020 CALLE DE PRIMAVERA,Unknown,,6000,0,0,2,Lick Mill Station,,1469,55,80,2.5,11.0,yes
+10405065,4758 GILLMOR ST,Unknown,,5999,0,0,2,Great America Station,,2468,55,80,2.5,11.0,yes
+10405115,2357 SILVERIA CT,Unknown,,5999,0,0,2,Great America Station,,2501,55,80,2.5,11.0,yes
+09717031,4704 MANGRUM DR,Unknown,,6000,0,0,2,Lick Mill Station,,2393,55,80,2.5,11.0,yes
+09716007,1905 HOGAN DR,Unknown,,6000,0,0,2,Lick Mill Station,,2063,55,80,2.5,11.0,yes
+09741041,2029 AVENIDA DE LAS FLORES,Unknown,,6000,0,0,2,Lick Mill Station,,1565,55,80,2.5,11.0,yes
+10127026,448 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2357,55,80,2.5,11.0,yes
+10127013,3726 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,2100,55,80,2.5,11.0,yes
+10127011,3746 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,2063,55,80,2.5,11.0,yes
+10127003,3715 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1974,55,80,2.5,11.0,yes
+10126025,3775 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1864,55,80,2.5,11.0,yes
+10126027,3795 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1838,55,80,2.5,11.0,yes
+10126023,3890 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,2349,55,80,2.5,11.0,yes
+10127002,3705 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1998,55,80,2.5,11.0,yes
+10127027,446 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2376,55,80,2.5,11.0,yes
+10127049,3763 EDGEFIELD DR,Unknown,,5999,0,0,2,Orchard Station,,2468,55,80,2.5,11.0,yes
+10127017,445 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2215,55,80,2.5,11.0,yes
+10127014,3716 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,2121,55,80,2.5,11.0,yes
+10127048,3773 EDGEFIELD DR,Unknown,,6016,0,0,2,Orchard Station,,2449,55,80,2.5,11.0,yes
+10127018,447 GREENWOOD DR,Unknown,,6000,0,0,2,Orchard Station,,2195,55,80,2.5,11.0,yes
+10127004,3725 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1952,55,80,2.5,11.0,yes
+10127012,3736 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,2081,55,80,2.5,11.0,yes
+10127005,3735 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1931,55,80,2.5,11.0,yes
+10127006,3745 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1911,55,80,2.5,11.0,yes
+10127010,3756 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,2047,55,80,2.5,11.0,yes
+10127007,3755 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1894,55,80,2.5,11.0,yes
+10127009,3766 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,2032,55,80,2.5,11.0,yes
+10127008,3765 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1878,55,80,2.5,11.0,yes
+10126048,3776 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,2020,55,80,2.5,11.0,yes
+10126026,3785 EASTWOOD CL,Unknown,,6000,0,0,2,Orchard Station,,1852,55,80,2.5,11.0,yes
+10126022,3886 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,2327,55,80,2.5,11.0,yes
+10126028,3805 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,1825,55,80,2.5,11.0,yes
+10126021,3880 EASTWOOD CL,Unknown,,5999,0,0,2,Orchard Station,,2306,55,80,2.5,11.0,yes
+10126029,3815 EASTWOOD CL,Unknown,,6001,0,0,2,Orchard Station,,1817,55,80,2.5,11.0,yes
+10126036,3816 EASTWOOD CL,Unknown,,6001,0,0,2,Orchard Station,,1976,55,80,2.5,11.0,yes
+09742077,1920 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1384,55,80,2.5,11.0,yes
+09742082,4909 AVENIDA DE LAGO,Unknown,,6000,0,0,2,Lick Mill Station,,1332,55,80,2.5,11.0,yes
+09742076,1930 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1366,55,80,2.5,11.0,yes
+09742074,1950 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1338,55,80,2.5,11.0,yes
+09742073,1960 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1327,55,80,2.5,11.0,yes
+09742075,1940 AVENIDA DE LOS ROSAS,Unknown,,6000,0,0,2,Lick Mill Station,,1351,55,80,2.5,11.0,yes
+26923078,500 EL CAMINO REAL,Unknown,,4658,0,0,1,Santa Clara Caltrain,,1997,65,100,3.0,10.7,yes
+26923091,,Government,,4658,0,0,1,Santa Clara Caltrain,,2048,65,100,3.0,10.7,no (public or institutional)
+26923085,,Government,,4658,0,0,1,Santa Clara Caltrain,,1624,65,100,3.0,10.7,no (public or institutional)
+23013029,,Government,,4658,0,0,1,Santa Clara Caltrain,,2354,65,100,3.0,10.7,no (public or institutional)
+23011041,,Government,,4658,0,0,1,Santa Clara Caltrain,,1773,65,100,3.0,10.7,no (public or institutional)
+23011042,,Government,,4658,0,0,1,Santa Clara Caltrain,,1694,65,100,3.0,10.7,no (public or institutional)
+23011044,,Government,,4658,0,0,1,Santa Clara Caltrain,,1944,65,100,3.0,10.7,no (public or institutional)
+23011045,,Government,,4658,0,0,1,Santa Clara Caltrain,,1868,65,100,3.0,10.7,no (public or institutional)
+09736034,2229 AVENIDA DE LOS ALUMNOS,Unknown,,3200,0,0,2,Lick Mill Station,,155,85,140,4.0,10.3,yes
+09736035,2235 AVENIDA DE LOS ALUMNOS,Unknown,,3200,0,0,2,Lick Mill Station,,125,85,140,4.0,10.3,yes
+09736033,2225 AVENIDA DE LOS ALUMNOS,Unknown,,3200,0,0,2,Lick Mill Station,,188,85,140,4.0,10.3,yes
+10453002,4701 PATRICK HENRY DR,Unknown,,4983,0,0,2,Old Ironsides Station,,2144,55,80,2.5,9.2,yes
+10453025,4701 PATRICK HENRY DR,Unknown,,4983,0,0,2,Old Ironsides Station,,2393,55,80,2.5,9.2,yes
+10453021,4701 PATRICK HENRY DR,Unknown,,4983,0,0,2,Old Ironsides Station,,2200,55,80,2.5,9.2,yes
+10453024,4701 PATRICK HENRY DR,Unknown,,4983,0,0,2,Old Ironsides Station,,2297,55,80,2.5,9.2,yes
+10453005,4701 PATRICK HENRY DR,Unknown,,4983,0,0,2,Old Ironsides Station,,1942,55,80,2.5,9.2,yes
+09712148,2138 PAYNE PL,Unknown,,4705,0,0,2,Lick Mill Station,,2456,55,80,2.5,8.6,yes
+09746022,,Government,,3600,0,0,2,Lick Mill Station,,552,65,100,3.0,8.3,no (public or institutional)
+22429044,830 CIVIC CENTER DR,Unknown,,3382,0,0,1,Future BART Santa Clara Station,,2464,65,100,3.0,7.8,yes
+09708006,,Government,,4224,0,0,2,River Oaks Station,,1696,55,80,2.5,7.8,no (public or institutional)
+09716044,1888 FAIRWAY GLEN DR,Unknown,,4019,0,0,2,Lick Mill Station,,2049,55,80,2.5,7.4,yes
+09735030,5014 CALLE DE ESCUELA,Unknown,,3209,0,0,2,Lick Mill Station,,504,65,100,3.0,7.4,yes
+09735019,2276 AVENIDA DE LOS ALUMNOS,Unknown,,3205,0,0,2,Lick Mill Station,,343,65,100,3.0,7.4,yes
+09735020,2266 AVENIDA DE LOS ALUMNOS,Unknown,,3208,0,0,2,Lick Mill Station,,305,65,100,3.0,7.4,yes
+09735021,2256 AVENIDA DE LOS ALUMNOS,Unknown,,3209,0,0,2,Lick Mill Station,,267,65,100,3.0,7.4,yes
+09735025,5034 CALLE DE ESCUELA,Unknown,,3226,0,0,2,Lick Mill Station,,362,65,100,3.0,7.4,yes
+09736030,2209 AVENIDA DE LOS ALUMNOS,Unknown,,3202,0,0,2,Lick Mill Station,,299,65,100,3.0,7.4,yes
+10453022,4701 PATRICK HENRY DR,Unknown,,3965,0,0,2,Old Ironsides Station,,2251,55,80,2.5,7.3,yes
+10453026,4701 PATRICK HENRY DR,Unknown,,3965,0,0,2,Reamwood Station,,2382,55,80,2.5,7.3,yes
+10453006,4701 PATRICK HENRY DR,Unknown,,3965,0,0,2,Old Ironsides Station,,1862,55,80,2.5,7.3,yes
+10453001,4701 PATRICK HENRY DR,Unknown,,3965,0,0,2,Reamwood Station,,2174,55,80,2.5,7.3,yes
+10453003,4701 PATRICK HENRY DR,Unknown,,3965,0,0,2,Old Ironsides Station,,2055,55,80,2.5,7.3,yes
+09734037,2398 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,766,65,100,3.0,7.3,yes
+09735026,5030 CALLE DE ESCUELA,Unknown,,3200,0,0,2,Lick Mill Station,,386,65,100,3.0,7.3,yes
+09735015,2310 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,523,65,100,3.0,7.3,yes
+09735024,2220 AVENIDA DE LOS ALUMNOS,Unknown,,3200,0,0,2,Lick Mill Station,,299,65,100,3.0,7.3,yes
+09735023,2226 AVENIDA DE LOS ALUMNOS,Unknown,,3194,0,0,2,Lick Mill Station,,272,65,100,3.0,7.3,yes
+09735013,2320 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,598,65,100,3.0,7.3,yes
+09735028,5022 CALLE DE ESCUELA,Unknown,,3200,0,0,2,Lick Mill Station,,442,65,100,3.0,7.3,yes
+09736032,2219 AVENIDA DE LOS ALUMNOS,Unknown,,3200,0,0,2,Lick Mill Station,,224,65,100,3.0,7.3,yes
+09735006,2375 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,775,65,100,3.0,7.3,yes
+09735009,2359 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,726,65,100,3.0,7.3,yes
+09735040,2339 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,716,65,100,3.0,7.3,yes
+09735039,2335 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,676,65,100,3.0,7.3,yes
+09734032,2380 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,921,65,100,3.0,7.3,yes
+09735007,2369 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,757,65,100,3.0,7.3,yes
+09734033,2384 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,889,65,100,3.0,7.3,yes
+09735003,2389 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,764,65,100,3.0,7.3,yes
+09735008,2365 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,741,65,100,3.0,7.3,yes
+09736031,2215 AVENIDA DE LOS ALUMNOS,Unknown,,3200,0,0,2,Lick Mill Station,,261,65,100,3.0,7.3,yes
+09734034,2388 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,857,65,100,3.0,7.3,yes
+09734035,2390 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,825,65,100,3.0,7.3,yes
+09734036,2394 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,795,65,100,3.0,7.3,yes
+09735004,2385 AVENIDA DE GUADALUPE,Unknown,,3162,0,0,2,Lick Mill Station,,816,65,100,3.0,7.3,yes
+09735005,2379 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,795,65,100,3.0,7.3,yes
+09735002,2395 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,730,65,100,3.0,7.3,yes
+09735001,2399 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,698,65,100,3.0,7.3,yes
+09735033,5002 CALLE DE ESCUELA,Unknown,,3200,0,0,2,Lick Mill Station,,608,65,100,3.0,7.3,yes
+09735010,2355 AVENIDA DE GUADALUPE,Unknown,,3164,0,0,2,Lick Mill Station,,714,65,100,3.0,7.3,yes
+09735032,5006 CALLE DE ESCUELA,Unknown,,3200,0,0,2,Lick Mill Station,,573,65,100,3.0,7.3,yes
+09735011,2330 AVENIDA DE GUADALUPE,Unknown,,3192,0,0,2,Lick Mill Station,,674,65,100,3.0,7.3,yes
+09735031,5010 CALLE DE ESCUELA,Unknown,,3165,0,0,2,Lick Mill Station,,540,65,100,3.0,7.3,yes
+09735012,2326 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,636,65,100,3.0,7.3,yes
+09735029,5018 CALLE DE ESCUELA,Unknown,,3200,0,0,2,Lick Mill Station,,472,65,100,3.0,7.3,yes
+09735014,2316 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,560,65,100,3.0,7.3,yes
+09735041,2345 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,755,65,100,3.0,7.3,yes
+09735027,5026 CALLE DE ESCUELA,Unknown,,3200,0,0,2,Lick Mill Station,,413,65,100,3.0,7.3,yes
+09735016,2306 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,485,65,100,3.0,7.3,yes
+09735038,2329 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,636,65,100,3.0,7.3,yes
+09735017,2300 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,449,65,100,3.0,7.3,yes
+09735037,2325 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,597,65,100,3.0,7.3,yes
+09736029,2205 AVENIDA DE LOS ALUMNOS,Unknown,,3200,0,0,2,Lick Mill Station,,337,65,100,3.0,7.3,yes
+09735036,2319 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,557,65,100,3.0,7.3,yes
+09735035,2315 AVENIDA DE GUADALUPE,Unknown,,3200,0,0,2,Lick Mill Station,,518,65,100,3.0,7.3,yes
+09735034,2309 AVENIDA DE GUADALUPE,Unknown,,3164,0,0,2,Lick Mill Station,,478,65,100,3.0,7.3,yes
+09735018,2286 AVENIDA DE LOS ALUMNOS,Unknown,,3166,0,0,2,Lick Mill Station,,381,65,100,3.0,7.3,yes
+09735022,2246 AVENIDA DE LOS ALUMNOS,Unknown,,3177,0,0,2,Lick Mill Station,,234,65,100,3.0,7.3,yes
+10116002,,Government,,3912,0,0,2,Bonaventura Station,,2535,55,80,2.5,7.2,no (public or institutional)
+09712144,2122 PAYNE PL,Unknown,,3901,0,0,2,Lick Mill Station,,2626,55,80,2.5,7.2,yes
+09712131,4740 SNEAD DR,Unknown,,3827,0,0,2,Lick Mill Station,,2249,55,80,2.5,7.0,yes
+21626072,3489 AGATE DR,Unknown,,2464,0,0,1,Lawrence,,875,75,120,3.5,6.8,yes
+10447063,2304 GIANERA ST,Unknown,,3711,0,0,2,Lick Mill Station,,2578,55,80,2.5,6.8,yes
+10401107,,Government,,3591,0,0,2,Great America Station,,2290,55,80,2.5,6.6,no (public or institutional)
+22429043,840 CIVIC CENTER DR,Unknown,,2794,0,0,1,Future BART Santa Clara Station,,2503,65,100,3.0,6.4,yes
+10447062,2306 GIANERA ST,Unknown,,3500,0,0,2,Lick Mill Station,,2604,55,80,2.5,6.4,yes
+10453023,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2274,55,80,2.5,6.3,yes
+10453017,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2236,55,80,2.5,6.3,yes
+10453008,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,1999,55,80,2.5,6.3,yes
+10453011,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2076,55,80,2.5,6.3,yes
+10453016,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2349,55,80,2.5,6.3,yes
+10453014,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Reamwood Station,,2240,55,80,2.5,6.3,yes
+10453007,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,1928,55,80,2.5,6.3,yes
+10453018,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2212,55,80,2.5,6.3,yes
+10453020,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2146,55,80,2.5,6.3,yes
+10453004,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2005,55,80,2.5,6.3,yes
+10453015,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Reamwood Station,,2328,55,80,2.5,6.3,yes
+10453013,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2218,55,80,2.5,6.3,yes
+10453012,4701 PATRICK HENRY DR,Unknown,,3404,0,0,2,Old Ironsides Station,,2107,55,80,2.5,6.3,yes
+09736017,5064 PLAZA CORONA,Unknown,,1964,0,0,2,Lick Mill Station,,186,85,140,4.0,6.3,yes
+09712134,4712 SNEAD DR,Unknown,,3266,0,0,2,Lick Mill Station,,2387,55,80,2.5,6.0,yes
+23005064,,Government,,2582,0,0,1,Future BART Santa Clara Station,,1555,65,100,3.0,5.9,no (public or institutional)
+10456034,2287 LENOX PL,Unknown,,3230,0,0,2,Lick Mill Station,,2488,55,80,2.5,5.9,yes
+10459028,2225 DUVALL CT,Unknown,,3230,0,0,2,Lick Mill Station,,2373,55,80,2.5,5.9,yes
+10459025,2215 DUVALL CT,Unknown,,3230,0,0,2,Lick Mill Station,,2355,55,80,2.5,5.9,yes
+10456032,2283 LENOX PL,Unknown,,3230,0,0,2,Lick Mill Station,,2438,55,80,2.5,5.9,yes
+10459030,2233 DUVALL CT,Unknown,,3230,0,0,2,Lick Mill Station,,2419,55,80,2.5,5.9,yes
+10460007,2216 DUVALL CT,Unknown,,3232,0,0,2,Lick Mill Station,,2513,55,80,2.5,5.9,yes
+09798006,4376 LAIRD CL,Unknown,,3176,0,0,2,River Oaks Station,,2575,55,80,2.5,5.8,yes
+09798025,4367 LAIRD CL,Unknown,,3113,0,0,2,River Oaks Station,,2412,55,80,2.5,5.7,yes
+22429046,1530 ALVISO ST,Unknown,,2451,0,0,1,Future BART Santa Clara Station,,2406,65,100,3.0,5.6,yes
+09796040,4313 WATSON CL,Unknown,,3024,0,0,2,River Oaks Station,,2628,55,80,2.5,5.6,yes
+10453009,4701 PATRICK HENRY DR,Unknown,,3019,0,0,2,Old Ironsides Station,,2025,55,80,2.5,5.5,yes
+10453010,4701 PATRICK HENRY DR,Unknown,,3019,0,0,2,Old Ironsides Station,,2055,55,80,2.5,5.5,yes
+10453019,4701 PATRICK HENRY DR,Unknown,,3019,0,0,2,Old Ironsides Station,,2176,55,80,2.5,5.5,yes
+09796070,4325 WATSON CL,Unknown,,2992,0,0,2,River Oaks Station,,2614,55,80,2.5,5.5,yes
+09796066,4301 WATSON CL,Unknown,,2992,0,0,2,River Oaks Station,,2539,55,80,2.5,5.5,yes
+09798032,4371 LAIRD CL,Unknown,,3013,0,0,2,River Oaks Station,,2452,55,80,2.5,5.5,yes
+09798009,4386 LAIRD CL,Unknown,,2938,0,0,2,River Oaks Station,,2564,55,80,2.5,5.4,yes
+09798010,4392 LAIRD CL,Unknown,,2938,0,0,2,River Oaks Station,,2605,55,80,2.5,5.4,yes
+21660001,3502 TOOMEY PL,Unknown,,2304,0,0,1,Lawrence,,2188,65,100,3.0,5.3,yes
+10456059,2295 LENOX PL,Unknown,,2876,0,0,2,Lick Mill Station,,2531,55,80,2.5,5.3,yes
+10456039,2297 LENOX PL,Unknown,,2888,0,0,2,Lick Mill Station,,2562,55,80,2.5,5.3,yes
+10459034,2274 GIANERA ST,Unknown,,2888,0,0,2,Lick Mill Station,,2518,55,80,2.5,5.3,yes
+21660031,3487 TOOMEY PL,Unknown,,2205,0,0,1,Lawrence,,2362,65,100,3.0,5.1,yes
+21660032,3460 COPPER PL,Unknown,,2214,0,0,1,Lawrence,,2272,65,100,3.0,5.1,yes
+21660035,3468 COPPER PL,Unknown,,2228,0,0,1,Lawrence,,2380,65,100,3.0,5.1,yes
+10459019,2210 GIANERA ST,Unknown,,2775,0,0,2,Lick Mill Station,,2288,55,80,2.5,5.1,yes
+10459029,2229 DUVALL CT,Unknown,,2775,0,0,2,Lick Mill Station,,2391,55,80,2.5,5.1,yes
+22477018,1578 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2239,65,100,3.0,0.0,yes
+22477025,1579 PRATT PL,Unknown,,756,0,0,1,Future BART Santa Clara Station,,2186,65,100,3.0,0.0,yes
+22477030,1553 RUCKER PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2107,65,100,3.0,0.0,yes
+22477008,1599 ALVISO ST,Unknown,,772,0,0,1,Future BART Santa Clara Station,,2369,65,100,3.0,0.0,yes
+22477004,1583 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2307,65,100,3.0,0.0,yes
+22477015,1559 ALVISO ST,Unknown,,869,0,0,1,Future BART Santa Clara Station,,2251,65,100,3.0,0.0,yes
+22477033,1535 RUCKER PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2045,65,100,3.0,0.0,yes
+22477031,1551 RUCKER PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2087,65,100,3.0,0.0,yes
+22477023,1585 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2215,65,100,3.0,0.0,yes
+22477036,1549 PRATT PL,Unknown,,792,0,0,1,Future BART Santa Clara Station,,2041,65,100,3.0,0.0,yes
+22477037,1553 PRATT PL,Unknown,,792,0,0,1,Future BART Santa Clara Station,,2076,65,100,3.0,0.0,yes
+22477038,1557 PRATT PL,Unknown,,792,0,0,1,Future BART Santa Clara Station,,2111,65,100,3.0,0.0,yes
+22477001,1575 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2259,65,100,3.0,0.0,yes
+22477014,1561 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2279,65,100,3.0,0.0,yes
+22477016,1574 PRATT PL,Unknown,,869,0,0,1,Future BART Santa Clara Station,,2218,65,100,3.0,0.0,yes
+22477013,1565 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2289,65,100,3.0,0.0,yes
+22477017,1576 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2222,65,100,3.0,0.0,yes
+22477027,1571 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2159,65,100,3.0,0.0,yes
+22477012,1567 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2302,65,100,3.0,0.0,yes
+22477035,1531 RUCKER PL,Unknown,,777,0,0,1,Future BART Santa Clara Station,,1987,65,100,3.0,0.0,yes
+22477026,1577 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2174,65,100,3.0,0.0,yes
+22477034,1533 RUCKER PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2024,65,100,3.0,0.0,yes
+22477011,1571 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2315,65,100,3.0,0.0,yes
+22477019,1580 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2252,65,100,3.0,0.0,yes
+22477032,1543 RUCKER PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2065,65,100,3.0,0.0,yes
+22477010,1573 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2328,65,100,3.0,0.0,yes
+22477020,1584 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2266,65,100,3.0,0.0,yes
+22477024,1583 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2201,65,100,3.0,0.0,yes
+22477021,1586 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2279,65,100,3.0,0.0,yes
+22477029,1561 RUCKER PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2127,65,100,3.0,0.0,yes
+22477028,1563 RUCKER PL,Unknown,,792,0,0,1,Future BART Santa Clara Station,,2148,65,100,3.0,0.0,yes
+22477022,1587 PRATT PL,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2227,65,100,3.0,0.0,yes
+22477007,1595 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2354,65,100,3.0,0.0,yes
+22477006,1593 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2338,65,100,3.0,0.0,yes
+22477005,1587 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2323,65,100,3.0,0.0,yes
+22477039,1565 PRATT PL,Unknown,,792,0,0,1,Future BART Santa Clara Station,,2147,65,100,3.0,0.0,yes
+22477003,1581 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2291,65,100,3.0,0.0,yes
+22477002,1577 ALVISO ST,Unknown,,714,0,0,1,Future BART Santa Clara Station,,2276,65,100,3.0,0.0,yes
+22477040,1567 PRATT PL,Unknown,,792,0,0,1,Future BART Santa Clara Station,,2183,65,100,3.0,0.0,yes
+22477041,1569 PRATT PL,Unknown,,792,0,0,1,Future BART Santa Clara Station,,2218,65,100,3.0,0.0,yes
+23006031,,Government,,664,0,0,1,Santa Clara Caltrain,,107,95,160,4.5,0.0,no (public or institutional)
+23006032,,Government,,665,0,0,1,Santa Clara Caltrain,,213,75,120,3.5,0.0,no (public or institutional)
+21660021,3490 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2409,65,100,3.0,0.0,yes
+21660012,3503 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2250,65,100,3.0,0.0,yes
+21660016,3509 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2322,65,100,3.0,0.0,yes
+21660006,3516 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2380,65,100,3.0,0.0,yes
+21660025,3496 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2482,65,100,3.0,0.0,yes
+21660041,3081 TOOMEY PL,Unknown,,1862,0,0,1,Lawrence,,2563,65,100,3.0,0.0,yes
+21660019,3488 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2373,65,100,3.0,0.0,yes
+21660010,3501 TOOMEY PL,Unknown,,1992,0,0,1,Lawrence,,2211,65,100,3.0,0.0,yes
+21660036,3075 COPPER PL,Unknown,,2051,0,0,1,Lawrence,,2433,65,100,3.0,0.0,yes
+21660038,3088 TOOMEY PL,Unknown,,2051,0,0,1,Lawrence,,2478,65,100,3.0,0.0,yes
+21660009,3522 TOOMEY PL,Unknown,,1859,0,0,1,Lawrence,,2490,65,100,3.0,0.0,yes
+21660013,3480 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2265,65,100,3.0,0.0,yes
+21660004,3510 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2307,65,100,3.0,0.0,yes
+21660008,3520 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2453,65,100,3.0,0.0,yes
+21660028,3479 TOOMEY PL,Unknown,,2101,0,0,1,Lawrence,,2253,65,100,3.0,0.0,yes
+21660011,3478 TOOMEY PL,Unknown,,1992,0,0,1,Lawrence,,2226,65,100,3.0,0.0,yes
+21660033,3462 COPPER PL,Unknown,,2028,0,0,1,Lawrence,,2310,65,100,3.0,0.0,yes
+21660029,3481 TOOMEY PL,Unknown,,1924,0,0,1,Lawrence,,2291,65,100,3.0,0.0,yes
+21660002,3506 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2234,65,100,3.0,0.0,yes
+21660034,3466 COPPER PL,Unknown,,2028,0,0,1,Lawrence,,2345,65,100,3.0,0.0,yes
+21660030,3483 TOOMEY PL,Unknown,,1924,0,0,1,Lawrence,,2327,65,100,3.0,0.0,yes
+21660015,3482 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2301,65,100,3.0,0.0,yes
+21660014,3507 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2286,65,100,3.0,0.0,yes
+21660003,3508 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2270,65,100,3.0,0.0,yes
+21660017,3486 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2337,65,100,3.0,0.0,yes
+21660018,3511 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2358,65,100,3.0,0.0,yes
+21660005,3512 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2343,65,100,3.0,0.0,yes
+21660020,3515 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2395,65,100,3.0,0.0,yes
+21660037,3073 COPPER PL,Unknown,,1885,0,0,1,Lawrence,,2446,65,100,3.0,0.0,yes
+21660023,3492 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2445,65,100,3.0,0.0,yes
+21660022,3517 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2431,65,100,3.0,0.0,yes
+21660007,3518 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2417,65,100,3.0,0.0,yes
+21660039,3080 TOOMEY PL,Unknown,,1881,0,0,1,Lawrence,,2492,65,100,3.0,0.0,yes
+21660024,3519 TOOMEY PL,Unknown,,1824,0,0,1,Lawrence,,2467,65,100,3.0,0.0,yes
+21660027,3498 TOOMEY PL,Unknown,,1805,0,0,1,Lawrence,,2518,65,100,3.0,0.0,yes
+21660026,3523 TOOMEY PL,Unknown,,1805,0,0,1,Lawrence,,2504,65,100,3.0,0.0,yes
+21660040,3089 TOOMEY PL,Unknown,,2030,0,0,1,Lawrence,,2550,65,100,3.0,0.0,yes
+21662020,2900 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1786,65,100,3.0,0.0,yes
+21662031,2910 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1744,65,100,3.0,0.0,yes
+21661028,2960 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1431,65,100,3.0,0.0,yes
+21661007,2940 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1563,65,100,3.0,0.0,yes
+21662047,2930 SANOR PL,Unknown,,603,0,0,1,Lawrence,,1739,65,100,3.0,0.0,yes
+21662049,2930 SANOR PL,Unknown,,750,0,0,1,Lawrence,,1763,65,100,3.0,0.0,yes
+21662057,2930 SANOR PL,Unknown,,750,0,0,1,Lawrence,,1721,65,100,3.0,0.0,yes
+21661035,2960 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1535,65,100,3.0,0.0,yes
+21662012,2920 FELIZ RD,Unknown,,544,0,0,1,Lawrence,,1898,65,100,3.0,0.0,yes
+21662016,2908 FELIZ RD,Unknown,,599,0,0,1,Lawrence,,1961,65,100,3.0,0.0,yes
+21662006,2932 FELIZ RD,Unknown,,603,0,0,1,Lawrence,,1820,65,100,3.0,0.0,yes
+21661045,2972 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1633,65,100,3.0,0.0,yes
+21661040,2958 FELIZ RD,Unknown,,611,0,0,1,Lawrence,,1687,65,100,3.0,0.0,yes
+21664040,2910 LAMORY PL,Unknown,,734,0,0,1,Lawrence,,2124,65,100,3.0,0.0,yes
+21664043,2920 LAMORY PL,Unknown,,591,0,0,1,Lawrence,,2077,65,100,3.0,0.0,yes
+21665062,2964 LAMORY PL,Unknown,,582,0,0,1,Lawrence,,1836,65,100,3.0,0.0,yes
+21665046,2963 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,1912,65,100,3.0,0.0,yes
+21665047,2961 LAMORY PL,Unknown,,774,0,0,1,Lawrence,,1920,65,100,3.0,0.0,yes
+21665045,2965 LAMORY PL,Unknown,,646,0,0,1,Lawrence,,1907,65,100,3.0,0.0,yes
+21664065,2933 LAMORY PL,Unknown,,742,0,0,1,Lawrence,,2101,65,100,3.0,0.0,yes
+21664002,3370 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2246,65,100,3.0,0.0,yes
+21664008,3370 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2194,65,100,3.0,0.0,yes
+21664066,2933 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,2119,65,100,3.0,0.0,yes
+21665036,3028 LAMORY PL,Unknown,,647,0,0,1,Lawrence,,1961,65,100,3.0,0.0,yes
+21664019,3380 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2240,65,100,3.0,0.0,yes
+21664024,3380 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2249,65,100,3.0,0.0,yes
+21665027,3017 LAMORY PL,Unknown,,646,0,0,1,Lawrence,,2059,65,100,3.0,0.0,yes
+21664070,2930 BOYTER PL,Unknown,,604,0,0,1,Lawrence,,2234,65,100,3.0,0.0,yes
+21664091,3447 COPPER RD,Unknown,,604,0,0,1,Lawrence,,2170,65,100,3.0,0.0,yes
+21664029,3390 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2347,65,100,3.0,0.0,yes
+21664081,2930 BOYTER PL,Unknown,,651,0,0,1,Lawrence,,2265,65,100,3.0,0.0,yes
+21664034,3390 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2351,65,100,3.0,0.0,yes
+21664026,3390 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2405,65,100,3.0,0.0,yes
+21664075,2930 BOYTER PL,Unknown,,736,0,0,1,Lawrence,,2308,65,100,3.0,0.0,yes
+21664097,3033 BOYTER PL,Unknown,,720,0,0,1,Lawrence,,2475,65,100,3.0,0.0,yes
+21664101,3047 BOYTER PL,Unknown,,720,0,0,1,Lawrence,,2424,65,100,3.0,0.0,yes
+21664110,3065 BOYTER PL,Unknown,,591,0,0,1,Lawrence,,2338,65,100,3.0,0.0,yes
+21667106,3578 RAMBLA PL,Unknown,,1548,0,0,1,Lawrence,,1552,65,100,3.0,0.0,yes
+21667087,3578 RAMBLA PL,Unknown,,1408,0,0,1,Lawrence,,1507,65,100,3.0,0.0,yes
+21667101,3578 RAMBLA PL,Unknown,,1834,0,0,1,Lawrence,,1720,65,100,3.0,0.0,yes
+21667075,3578 RAMBLA PL,Unknown,,1417,0,0,1,Lawrence,,1725,65,100,3.0,0.0,yes
+21667038,3578 RAMBLA PL,Unknown,,1424,0,0,1,Lawrence,,1646,65,100,3.0,0.0,yes
+21667044,3578 RAMBLA PL,Unknown,,1043,0,0,1,Lawrence,,1687,65,100,3.0,0.0,yes
+21667016,3578 RAMBLA PL,Unknown,,1737,0,0,1,Lawrence,,1504,65,100,3.0,0.0,yes
+21662022,2900 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1802,65,100,3.0,0.0,yes
+21661015,2950 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1500,65,100,3.0,0.0,yes
+21662046,2930 SANOR PL,Unknown,,603,0,0,1,Lawrence,,1731,65,100,3.0,0.0,yes
+21662040,2910 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1800,65,100,3.0,0.0,yes
+21661022,2950 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1578,65,100,3.0,0.0,yes
+21662029,2900 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1906,65,100,3.0,0.0,yes
+21661001,2940 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1626,65,100,3.0,0.0,yes
+21662042,2910 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1821,65,100,3.0,0.0,yes
+21661037,2952 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1713,65,100,3.0,0.0,yes
+21661038,2954 FELIZ RD,Unknown,,750,0,0,1,Lawrence,,1703,65,100,3.0,0.0,yes
+21661041,2960 FELIZ RD,Unknown,,611,0,0,1,Lawrence,,1682,65,100,3.0,0.0,yes
+21664039,2908 LAMORY PL,Unknown,,591,0,0,1,Lawrence,,2133,65,100,3.0,0.0,yes
+21664041,2916 LAMORY PL,Unknown,,720,0,0,1,Lawrence,,2095,65,100,3.0,0.0,yes
+21665069,2950 LAMORY PL,Unknown,,582,0,0,1,Lawrence,,1898,65,100,3.0,0.0,yes
+21664005,3370 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2187,65,100,3.0,0.0,yes
+21664011,3370 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2136,65,100,3.0,0.0,yes
+21664087,3431 COPPER RD,Unknown,,547,0,0,1,Lawrence,,2087,65,100,3.0,0.0,yes
+21665052,3002 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,2031,65,100,3.0,0.0,yes
+21665050,3010 LAMORY PL,Unknown,,647,0,0,1,Lawrence,,2014,65,100,3.0,0.0,yes
+21664089,3435 COPPER RD,Unknown,,736,0,0,1,Lawrence,,2115,65,100,3.0,0.0,yes
+21664090,3445 COPPER RD,Unknown,,720,0,0,1,Lawrence,,2155,65,100,3.0,0.0,yes
+21665023,3031 LAMORY PL,Unknown,,612,0,0,1,Lawrence,,2023,65,100,3.0,0.0,yes
+21664072,2930 BOYTER PL,Unknown,,741,0,0,1,Lawrence,,2263,65,100,3.0,0.0,yes
+21665008,3030 BOYTER PL,Unknown,,796,0,0,1,Lawrence,,2111,65,100,3.0,0.0,yes
+21665002,3040 BOYTER PL,Unknown,,796,0,0,1,Lawrence,,2078,65,100,3.0,0.0,yes
+21664025,3390 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2371,65,100,3.0,0.0,yes
+21664036,3390 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2332,65,100,3.0,0.0,yes
+21664103,3051 BOYTER PL,Unknown,,591,0,0,1,Lawrence,,2409,65,100,3.0,0.0,yes
+21664106,3057 BOYTER PL,Unknown,,651,0,0,1,Lawrence,,2383,65,100,3.0,0.0,yes
+21667108,3578 RAMBLA PL,Unknown,,1548,0,0,1,Lawrence,,1558,65,100,3.0,0.0,yes
+21667121,3578 RAMBLA PL,Unknown,,1737,0,0,1,Lawrence,,1712,65,100,3.0,0.0,yes
+21667096,3578 RAMBLA PL,Unknown,,1416,0,0,1,Lawrence,,1672,65,100,3.0,0.0,yes
+21667068,3578 RAMBLA PL,Unknown,,1409,0,0,1,Lawrence,,1581,65,100,3.0,0.0,yes
+21667030,3578 RAMBLA PL,Unknown,,1745,0,0,1,Lawrence,,1568,65,100,3.0,0.0,yes
+21667040,3578 RAMBLA PL,Unknown,,1548,0,0,1,Lawrence,,1678,65,100,3.0,0.0,yes
+21667048,3578 RAMBLA PL,Unknown,,1409,0,0,1,Lawrence,,1716,65,100,3.0,0.0,yes
+21662019,2900 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1815,65,100,3.0,0.0,yes
+21662043,2930 SANOR PL,Unknown,,726,0,0,1,Lawrence,,1685,65,100,3.0,0.0,yes
+21662034,2910 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1733,65,100,3.0,0.0,yes
+21661017,2950 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1512,65,100,3.0,0.0,yes
+21661030,2960 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1454,65,100,3.0,0.0,yes
+21662055,2930 SANOR PL,Unknown,,603,0,0,1,Lawrence,,1694,65,100,3.0,0.0,yes
+21661020,2950 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1556,65,100,3.0,0.0,yes
+21661019,2950 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1536,65,100,3.0,0.0,yes
+21661032,2960 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1509,65,100,3.0,0.0,yes
+21662048,2930 SANOR PL,Unknown,,556,0,0,1,Lawrence,,1747,65,100,3.0,0.0,yes
+21662030,2900 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1887,65,100,3.0,0.0,yes
+21662018,2900 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1981,65,100,3.0,0.0,yes
+21662008,2928 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1854,65,100,3.0,0.0,yes
+21662004,2940 FELIZ RD,Unknown,,706,0,0,1,Lawrence,,1796,65,100,3.0,0.0,yes
+21662005,2938 FELIZ RD,Unknown,,553,0,0,1,Lawrence,,1808,65,100,3.0,0.0,yes
+21662001,2946 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1767,65,100,3.0,0.0,yes
+21662002,2944 FELIZ RD,Unknown,,611,0,0,1,Lawrence,,1779,65,100,3.0,0.0,yes
+21661044,2970 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1653,65,100,3.0,0.0,yes
+21664047,2928 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,2038,65,100,3.0,0.0,yes
+21664049,2936 LAMORY PL,Unknown,,604,0,0,1,Lawrence,,1999,65,100,3.0,0.0,yes
+21665070,2948 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,1908,65,100,3.0,0.0,yes
+21665064,2960 LAMORY PL,Unknown,,730,0,0,1,Lawrence,,1865,65,100,3.0,0.0,yes
+21665057,2978 LAMORY PL,Unknown,,730,0,0,1,Lawrence,,1807,65,100,3.0,0.0,yes
+21665041,2973 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,1880,65,100,3.0,0.0,yes
+21665042,2971 LAMORY PL,Unknown,,774,0,0,1,Lawrence,,1887,65,100,3.0,0.0,yes
+21664085,3425 COPPER RD,Unknown,,591,0,0,1,Lawrence,,2058,65,100,3.0,0.0,yes
+21664006,3370 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2218,65,100,3.0,0.0,yes
+21664058,2933 LAMORY PL,Unknown,,741,0,0,1,Lawrence,,2136,65,100,3.0,0.0,yes
+21664059,2933 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,2154,65,100,3.0,0.0,yes
+21665049,3012 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,2012,65,100,3.0,0.0,yes
+21665038,3022 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,1979,65,100,3.0,0.0,yes
+21665037,3026 LAMORY PL,Unknown,,646,0,0,1,Lawrence,,1967,65,100,3.0,0.0,yes
+21664060,2933 LAMORY PL,Unknown,,651,0,0,1,Lawrence,,2161,65,100,3.0,0.0,yes
+21664088,3433 COPPER RD,Unknown,,651,0,0,1,Lawrence,,2094,65,100,3.0,0.0,yes
+21664068,2933 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,2146,65,100,3.0,0.0,yes
+21664017,3380 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2267,65,100,3.0,0.0,yes
+21665020,3039 LAMORY PL,Unknown,,646,0,0,1,Lawrence,,2005,65,100,3.0,0.0,yes
+21664092,3449 COPPER RD,Unknown,,591,0,0,1,Lawrence,,2188,65,100,3.0,0.0,yes
+21664073,2930 BOYTER PL,Unknown,,547,0,0,1,Lawrence,,2281,65,100,3.0,0.0,yes
+21665015,3020 BOYTER PL,Unknown,,673,0,0,1,Lawrence,,2152,65,100,3.0,0.0,yes
+21664095,3455 COPPER RD,Unknown,,651,0,0,1,Lawrence,,2225,65,100,3.0,0.0,yes
+21665012,3030 BOYTER PL,Unknown,,906,0,0,1,Lawrence,,2148,65,100,3.0,0.0,yes
+21664114,3073 BOYTER PL,Unknown,,736,0,0,1,Lawrence,,2306,65,100,3.0,0.0,yes
+21667092,3578 RAMBLA PL,Unknown,,1332,0,0,1,Lawrence,,1679,65,100,3.0,0.0,yes
+21667060,3578 RAMBLA PL,Unknown,,1416,0,0,1,Lawrence,,1512,65,100,3.0,0.0,yes
+21667070,3578 RAMBLA PL,Unknown,,1408,0,0,1,Lawrence,,1631,65,100,3.0,0.0,yes
+21667077,3578 RAMBLA PL,Unknown,,1635,0,0,1,Lawrence,,1692,65,100,3.0,0.0,yes
+21667018,3578 RAMBLA PL,Unknown,,1409,0,0,1,Lawrence,,1540,65,100,3.0,0.0,yes
+21667006,3578 RAMBLA PL,Unknown,,1187,0,0,1,Lawrence,,1591,65,100,3.0,0.0,yes
+21661011,2940 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1531,65,100,3.0,0.0,yes
+21661012,2940 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1509,65,100,3.0,0.0,yes
+21661013,2950 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1479,65,100,3.0,0.0,yes
+21662032,2910 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1717,65,100,3.0,0.0,yes
+21661014,2950 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1458,65,100,3.0,0.0,yes
+21661025,2960 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1430,65,100,3.0,0.0,yes
+21661026,2960 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1411,65,100,3.0,0.0,yes
+21662051,2930 SANOR PL,Unknown,,726,0,0,1,Lawrence,,1643,65,100,3.0,0.0,yes
+21662021,2900 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1836,65,100,3.0,0.0,yes
+21661009,2940 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1553,65,100,3.0,0.0,yes
+21661010,2940 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1527,65,100,3.0,0.0,yes
+21662033,2910 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1766,65,100,3.0,0.0,yes
+21661016,2950 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1477,65,100,3.0,0.0,yes
+21661027,2960 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1452,65,100,3.0,0.0,yes
+21662044,2930 SANOR PL,Unknown,,750,0,0,1,Lawrence,,1700,65,100,3.0,0.0,yes
+21662052,2930 SANOR PL,Unknown,,750,0,0,1,Lawrence,,1656,65,100,3.0,0.0,yes
+21662023,2900 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1842,65,100,3.0,0.0,yes
+21662024,2900 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1822,65,100,3.0,0.0,yes
+21661008,2940 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1549,65,100,3.0,0.0,yes
+21662035,2910 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1773,65,100,3.0,0.0,yes
+21662036,2910 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1754,65,100,3.0,0.0,yes
+21661018,2950 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1500,65,100,3.0,0.0,yes
+21662045,2930 SANOR PL,Unknown,,556,0,0,1,Lawrence,,1716,65,100,3.0,0.0,yes
+21661029,2960 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1464,65,100,3.0,0.0,yes
+21662053,2930 SANOR PL,Unknown,,556,0,0,1,Lawrence,,1672,65,100,3.0,0.0,yes
+21662054,2930 SANOR PL,Unknown,,603,0,0,1,Lawrence,,1678,65,100,3.0,0.0,yes
+21662025,2900 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1878,65,100,3.0,0.0,yes
+21662026,2900 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1850,65,100,3.0,0.0,yes
+21662037,2910 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1810,65,100,3.0,0.0,yes
+21661006,2940 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1606,65,100,3.0,0.0,yes
+21662038,2910 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1783,65,100,3.0,0.0,yes
+21661005,2940 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1584,65,100,3.0,0.0,yes
+21661031,2960 SANOR PL,Unknown,,790,0,0,1,Lawrence,,1492,65,100,3.0,0.0,yes
+21662056,2930 SANOR PL,Unknown,,556,0,0,1,Lawrence,,1714,65,100,3.0,0.0,yes
+21662027,2900 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1899,65,100,3.0,0.0,yes
+21662028,2900 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1866,65,100,3.0,0.0,yes
+21661004,2940 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1628,65,100,3.0,0.0,yes
+21662039,2910 SANOR PL,Unknown,,661,0,0,1,Lawrence,,1831,65,100,3.0,0.0,yes
+21661003,2940 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1603,65,100,3.0,0.0,yes
+21661021,2950 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1555,65,100,3.0,0.0,yes
+21661034,2960 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1531,65,100,3.0,0.0,yes
+21661033,2960 SANOR PL,Unknown,,648,0,0,1,Lawrence,,1511,65,100,3.0,0.0,yes
+21662050,2930 SANOR PL,Unknown,,726,0,0,1,Lawrence,,1779,65,100,3.0,0.0,yes
+21662058,2930 SANOR PL,Unknown,,726,0,0,1,Lawrence,,1737,65,100,3.0,0.0,yes
+21661002,2940 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1639,65,100,3.0,0.0,yes
+21662041,2910 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1839,65,100,3.0,0.0,yes
+21661024,2950 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1589,65,100,3.0,0.0,yes
+21661023,2950 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1578,65,100,3.0,0.0,yes
+21661036,2960 SANOR PL,Unknown,,909,0,0,1,Lawrence,,1544,65,100,3.0,0.0,yes
+21662017,2902 FELIZ RD,Unknown,,547,0,0,1,Lawrence,,1968,65,100,3.0,0.0,yes
+21662015,2910 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1947,65,100,3.0,0.0,yes
+21662014,2912 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1917,65,100,3.0,0.0,yes
+21662011,2922 FELIZ RD,Unknown,,706,0,0,1,Lawrence,,1885,65,100,3.0,0.0,yes
+21662010,2924 FELIZ RD,Unknown,,547,0,0,1,Lawrence,,1873,65,100,3.0,0.0,yes
+21662007,2930 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1826,65,100,3.0,0.0,yes
+21662003,2942 FELIZ RD,Unknown,,547,0,0,1,Lawrence,,1785,65,100,3.0,0.0,yes
+21662013,2918 FELIZ RD,Unknown,,603,0,0,1,Lawrence,,1911,65,100,3.0,0.0,yes
+21662009,2926 FELIZ RD,Unknown,,599,0,0,1,Lawrence,,1866,65,100,3.0,0.0,yes
+21661039,2956 FELIZ RD,Unknown,,547,0,0,1,Lawrence,,1692,65,100,3.0,0.0,yes
+21661042,2962 FELIZ RD,Unknown,,547,0,0,1,Lawrence,,1672,65,100,3.0,0.0,yes
+21661043,2968 FELIZ RD,Unknown,,750,0,0,1,Lawrence,,1662,65,100,3.0,0.0,yes
+21661046,2974 FELIZ RD,Unknown,,547,0,0,1,Lawrence,,1624,65,100,3.0,0.0,yes
+21661048,2978 FELIZ RD,Unknown,,726,0,0,1,Lawrence,,1611,65,100,3.0,0.0,yes
+21661047,2976 FELIZ RD,Unknown,,595,0,0,1,Lawrence,,1620,65,100,3.0,0.0,yes
+21664037,2904 LAMORY PL,Unknown,,720,0,0,1,Lawrence,,2152,65,100,3.0,0.0,yes
+21664038,2906 LAMORY PL,Unknown,,604,0,0,1,Lawrence,,2138,65,100,3.0,0.0,yes
+21664042,2918 LAMORY PL,Unknown,,604,0,0,1,Lawrence,,2082,65,100,3.0,0.0,yes
+21664044,2922 LAMORY PL,Unknown,,741,0,0,1,Lawrence,,2067,65,100,3.0,0.0,yes
+21664045,2924 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,2060,65,100,3.0,0.0,yes
+21664046,2926 LAMORY PL,Unknown,,651,0,0,1,Lawrence,,2044,65,100,3.0,0.0,yes
+21664048,2934 LAMORY PL,Unknown,,720,0,0,1,Lawrence,,2011,65,100,3.0,0.0,yes
+21664050,2938 LAMORY PL,Unknown,,591,0,0,1,Lawrence,,1995,65,100,3.0,0.0,yes
+21664051,2940 LAMORY PL,Unknown,,741,0,0,1,Lawrence,,1986,65,100,3.0,0.0,yes
+21664052,2942 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,1979,65,100,3.0,0.0,yes
+21664053,2944 LAMORY PL,Unknown,,651,0,0,1,Lawrence,,1964,65,100,3.0,0.0,yes
+21664054,2946 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,1960,65,100,3.0,0.0,yes
+21665068,2952 LAMORY PL,Unknown,,612,0,0,1,Lawrence,,1894,65,100,3.0,0.0,yes
+21665067,2954 LAMORY PL,Unknown,,727,0,0,1,Lawrence,,1887,65,100,3.0,0.0,yes
+21665066,2956 LAMORY PL,Unknown,,549,0,0,1,Lawrence,,1881,65,100,3.0,0.0,yes
+21665065,2958 LAMORY PL,Unknown,,646,0,0,1,Lawrence,,1867,65,100,3.0,0.0,yes
+21665063,2962 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,1844,65,100,3.0,0.0,yes
+21665061,2968 LAMORY PL,Unknown,,612,0,0,1,Lawrence,,1832,65,100,3.0,0.0,yes
+21665060,2970 LAMORY PL,Unknown,,727,0,0,1,Lawrence,,1827,65,100,3.0,0.0,yes
+21665059,2972 LAMORY PL,Unknown,,549,0,0,1,Lawrence,,1821,65,100,3.0,0.0,yes
+21665058,2976 LAMORY PL,Unknown,,646,0,0,1,Lawrence,,1809,65,100,3.0,0.0,yes
+21664055,2933 LAMORY PL,Unknown,,720,0,0,1,Lawrence,,2095,65,100,3.0,0.0,yes
+21664062,2933 LAMORY PL,Unknown,,720,0,0,1,Lawrence,,2056,65,100,3.0,0.0,yes
+21664083,3421 COPPER RD,Unknown,,720,0,0,1,Lawrence,,2026,65,100,3.0,0.0,yes
+21664003,3370 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2203,65,100,3.0,0.0,yes
+21664009,3370 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2151,65,100,3.0,0.0,yes
+21665056,2943 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,1969,65,100,3.0,0.0,yes
+21665055,2949 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,1960,65,100,3.0,0.0,yes
+21665053,2953 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,1946,65,100,3.0,0.0,yes
+21665048,2957 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,1928,65,100,3.0,0.0,yes
+21665043,2969 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,1895,65,100,3.0,0.0,yes
+21664001,3370 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2213,65,100,3.0,0.0,yes
+21665054,2951 LAMORY PL,Unknown,,647,0,0,1,Lawrence,,1955,65,100,3.0,0.0,yes
+21664007,3370 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2160,65,100,3.0,0.0,yes
+21665044,2967 LAMORY PL,Unknown,,647,0,0,1,Lawrence,,1903,65,100,3.0,0.0,yes
+21664056,2933 LAMORY PL,Unknown,,604,0,0,1,Lawrence,,2108,65,100,3.0,0.0,yes
+21664063,2933 LAMORY PL,Unknown,,604,0,0,1,Lawrence,,2074,65,100,3.0,0.0,yes
+21664084,3423 COPPER RD,Unknown,,604,0,0,1,Lawrence,,2040,65,100,3.0,0.0,yes
+21664057,2933 LAMORY PL,Unknown,,591,0,0,1,Lawrence,,2127,65,100,3.0,0.0,yes
+21664064,2933 LAMORY PL,Unknown,,591,0,0,1,Lawrence,,2083,65,100,3.0,0.0,yes
+21664004,3370 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2238,65,100,3.0,0.0,yes
+21664012,3370 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2167,65,100,3.0,0.0,yes
+21664010,3370 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2187,65,100,3.0,0.0,yes
+21664086,3429 COPPER RD,Unknown,,741,0,0,1,Lawrence,,2069,65,100,3.0,0.0,yes
+21665051,3008 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,2028,65,100,3.0,0.0,yes
+21665040,3016 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,1990,65,100,3.0,0.0,yes
+21665039,3020 LAMORY PL,Unknown,,774,0,0,1,Lawrence,,1983,65,100,3.0,0.0,yes
+21665035,3030 LAMORY PL,Unknown,,547,0,0,1,Lawrence,,1958,65,100,3.0,0.0,yes
+21665034,3032 LAMORY PL,Unknown,,774,0,0,1,Lawrence,,1950,65,100,3.0,0.0,yes
+21665033,3036 LAMORY PL,Unknown,,729,0,0,1,Lawrence,,1946,65,100,3.0,0.0,yes
+21664067,2933 LAMORY PL,Unknown,,651,0,0,1,Lawrence,,2137,65,100,3.0,0.0,yes
+21664015,3380 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2282,65,100,3.0,0.0,yes
+21664021,3380 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2232,65,100,3.0,0.0,yes
+21664061,2933 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,2181,65,100,3.0,0.0,yes
+21664013,3380 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2291,65,100,3.0,0.0,yes
+21664023,3380 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2217,65,100,3.0,0.0,yes
+21664069,2930 BOYTER PL,Unknown,,720,0,0,1,Lawrence,,2220,65,100,3.0,0.0,yes
+21664076,2930 BOYTER PL,Unknown,,720,0,0,1,Lawrence,,2184,65,100,3.0,0.0,yes
+21664018,3380 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2298,65,100,3.0,0.0,yes
+21665029,3011 LAMORY PL,Unknown,,730,0,0,1,Lawrence,,2071,65,100,3.0,0.0,yes
+21664016,3380 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2318,65,100,3.0,0.0,yes
+21665032,3001 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,2093,65,100,3.0,0.0,yes
+21665030,3009 LAMORY PL,Unknown,,612,0,0,1,Lawrence,,2080,65,100,3.0,0.0,yes
+21665026,3019 LAMORY PL,Unknown,,730,0,0,1,Lawrence,,2051,65,100,3.0,0.0,yes
+21665025,3027 LAMORY PL,Unknown,,736,0,0,1,Lawrence,,2034,65,100,3.0,0.0,yes
+21664014,3380 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2324,65,100,3.0,0.0,yes
+21665031,3007 LAMORY PL,Unknown,,582,0,0,1,Lawrence,,2089,65,100,3.0,0.0,yes
+21664027,3390 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2362,65,100,3.0,0.0,yes
+21664079,2930 BOYTER PL,Unknown,,742,0,0,1,Lawrence,,2229,65,100,3.0,0.0,yes
+21664093,3451 COPPER RD,Unknown,,741,0,0,1,Lawrence,,2199,65,100,3.0,0.0,yes
+21665014,3020 BOYTER PL,Unknown,,796,0,0,1,Lawrence,,2149,65,100,3.0,0.0,yes
+21665013,3020 BOYTER PL,Unknown,,796,0,0,1,Lawrence,,2133,65,100,3.0,0.0,yes
+21664031,3390 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2322,65,100,3.0,0.0,yes
+21664094,3453 COPPER RD,Unknown,,547,0,0,1,Lawrence,,2218,65,100,3.0,0.0,yes
+21664074,2930 BOYTER PL,Unknown,,651,0,0,1,Lawrence,,2288,65,100,3.0,0.0,yes
+21664082,2930 BOYTER PL,Unknown,,736,0,0,1,Lawrence,,2275,65,100,3.0,0.0,yes
+21665017,3020 BOYTER PL,Unknown,,906,0,0,1,Lawrence,,2177,65,100,3.0,0.0,yes
+21665005,3040 BOYTER PL,Unknown,,906,0,0,1,Lawrence,,2110,65,100,3.0,0.0,yes
+21664100,3041 BOYTER PL,Unknown,,736,0,0,1,Lawrence,,2448,65,100,3.0,0.0,yes
+21664104,3053 BOYTER PL,Unknown,,742,0,0,1,Lawrence,,2398,65,100,3.0,0.0,yes
+21664105,3055 BOYTER PL,Unknown,,547,0,0,1,Lawrence,,2388,65,100,3.0,0.0,yes
+21664099,3039 BOYTER PL,Unknown,,651,0,0,1,Lawrence,,2459,65,100,3.0,0.0,yes
+21664109,3063 BOYTER PL,Unknown,,604,0,0,1,Lawrence,,2348,65,100,3.0,0.0,yes
+21667053,3578 RAMBLA PL,Unknown,,1409,0,0,1,Lawrence,,1564,65,100,3.0,0.0,yes
+21667049,3578 RAMBLA PL,Unknown,,1409,0,0,1,Lawrence,,1720,65,100,3.0,0.0,yes
+21667008,3578 RAMBLA PL,Unknown,,1477,0,0,1,Lawrence,,1528,65,100,3.0,0.0,yes
+21665028,3013 LAMORY PL,Unknown,,549,0,0,1,Lawrence,,2063,65,100,3.0,0.0,yes
+21664022,3380 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2268,65,100,3.0,0.0,yes
+21665022,3033 LAMORY PL,Unknown,,730,0,0,1,Lawrence,,2015,65,100,3.0,0.0,yes
+21665021,3037 LAMORY PL,Unknown,,549,0,0,1,Lawrence,,2008,65,100,3.0,0.0,yes
+21665019,3041 LAMORY PL,Unknown,,730,0,0,1,Lawrence,,1998,65,100,3.0,0.0,yes
+21664020,3380 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2274,65,100,3.0,0.0,yes
+21665024,3029 LAMORY PL,Unknown,,582,0,0,1,Lawrence,,2031,65,100,3.0,0.0,yes
+21664077,2930 BOYTER PL,Unknown,,604,0,0,1,Lawrence,,2202,65,100,3.0,0.0,yes
+21664071,2930 BOYTER PL,Unknown,,591,0,0,1,Lawrence,,2253,65,100,3.0,0.0,yes
+21664078,2930 BOYTER PL,Unknown,,591,0,0,1,Lawrence,,2211,65,100,3.0,0.0,yes
+21664033,3390 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2314,65,100,3.0,0.0,yes
+21665007,3030 BOYTER PL,Unknown,,796,0,0,1,Lawrence,,2097,65,100,3.0,0.0,yes
+21665001,3040 BOYTER PL,Unknown,,796,0,0,1,Lawrence,,2065,65,100,3.0,0.0,yes
+21664035,3390 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2300,65,100,3.0,0.0,yes
+21664080,2930 BOYTER PL,Unknown,,547,0,0,1,Lawrence,,2248,65,100,3.0,0.0,yes
+21665016,3020 BOYTER PL,Unknown,,674,0,0,1,Lawrence,,2171,65,100,3.0,0.0,yes
+21665010,3030 BOYTER PL,Unknown,,674,0,0,1,Lawrence,,2134,65,100,3.0,0.0,yes
+21665009,3030 BOYTER PL,Unknown,,673,0,0,1,Lawrence,,2116,65,100,3.0,0.0,yes
+21665004,3040 BOYTER PL,Unknown,,674,0,0,1,Lawrence,,2100,65,100,3.0,0.0,yes
+21665003,3040 BOYTER PL,Unknown,,674,0,0,1,Lawrence,,2084,65,100,3.0,0.0,yes
+21664030,3390 EICHERS PL,Unknown,,906,0,0,1,Lawrence,,2379,65,100,3.0,0.0,yes
+21664028,3390 EICHERS PL,Unknown,,674,0,0,1,Lawrence,,2398,65,100,3.0,0.0,yes
+21664032,3390 EICHERS PL,Unknown,,792,0,0,1,Lawrence,,2356,65,100,3.0,0.0,yes
+21665018,3020 BOYTER PL,Unknown,,906,0,0,1,Lawrence,,2185,65,100,3.0,0.0,yes
+21664096,3457 COPPER RD,Unknown,,736,0,0,1,Lawrence,,2246,65,100,3.0,0.0,yes
+21665011,3030 BOYTER PL,Unknown,,906,0,0,1,Lawrence,,2142,65,100,3.0,0.0,yes
+21665006,3040 BOYTER PL,Unknown,,906,0,0,1,Lawrence,,2115,65,100,3.0,0.0,yes
+21664098,3035 BOYTER PL,Unknown,,547,0,0,1,Lawrence,,2464,65,100,3.0,0.0,yes
+21664107,3059 BOYTER PL,Unknown,,736,0,0,1,Lawrence,,2373,65,100,3.0,0.0,yes
+21664108,3061 BOYTER PL,Unknown,,720,0,0,1,Lawrence,,2353,65,100,3.0,0.0,yes
+21664111,3067 BOYTER PL,Unknown,,742,0,0,1,Lawrence,,2329,65,100,3.0,0.0,yes
+21664112,3069 BOYTER PL,Unknown,,547,0,0,1,Lawrence,,2320,65,100,3.0,0.0,yes
+21664102,3049 BOYTER PL,Unknown,,604,0,0,1,Lawrence,,2419,65,100,3.0,0.0,yes
+21664113,3071 BOYTER PL,Unknown,,651,0,0,1,Lawrence,,2315,65,100,3.0,0.0,yes
+21667107,3578 RAMBLA PL,Unknown,,1460,0,0,1,Lawrence,,1518,65,100,3.0,0.0,yes
+21667104,3578 RAMBLA PL,Unknown,,1409,0,0,1,Lawrence,,1558,65,100,3.0,0.0,yes
+21667110,3578 RAMBLA PL,Unknown,,929,0,0,1,Lawrence,,1618,65,100,3.0,0.0,yes
+21667005,3578 RAMBLA PL,Unknown,,929,0,0,1,Lawrence,,1611,65,100,3.0,0.0,yes
+21667004,3578 RAMBLA PL,Unknown,,918,0,0,1,Lawrence,,1651,65,100,3.0,0.0,yes
+21667003,3578 RAMBLA PL,Unknown,,968,0,0,1,Lawrence,,1691,65,100,3.0,0.0,yes
+21667002,3578 RAMBLA PL,Unknown,,952,0,0,1,Lawrence,,1715,65,100,3.0,0.0,yes
+21667001,3578 RAMBLA PL,Unknown,,996,0,0,1,Lawrence,,1738,65,100,3.0,0.0,yes
+22018055,3568 MONROE ST,Unknown,,1495,0,0,1,Lawrence,,1474,65,100,3.0,0.0,yes
+22018062,2434 NOBILI AV,Unknown,,959,0,0,1,Lawrence,,1619,65,100,3.0,0.0,yes
+22018056,3566 MONROE ST,Unknown,,1671,0,0,1,Lawrence,,1483,65,100,3.0,0.0,yes
+22018057,2436 NOBILI AV,Unknown,,981,0,0,1,Lawrence,,1559,65,100,3.0,0.0,yes
+10115019,,Government,,1323,0,0,2,Orchard Station,,2387,55,80,2.5,0.0,no (public or institutional)
+10404074,,Government,,1572,0,0,2,Old Ironsides Station,,488,65,100,3.0,0.0,no (public or institutional)
+10404146,,Government,,100,0,0,2,Old Ironsides Station,,506,65,100,3.0,0.0,no (public or institutional)
+10404072,,Government,,1483,0,0,2,Old Ironsides Station,,1455,55,80,2.5,0.0,no (public or institutional)
+10456028,2275 LENOX PL,Unknown,,2208,0,0,2,Lick Mill Station,,2606,55,80,2.5,0.0,yes
+10460013,4712 WILCOX AV,Unknown,,2210,0,0,2,Lick Mill Station,,2575,55,80,2.5,0.0,yes
+10460005,2222 DUVALL CT,Unknown,,2016,0,0,2,Lick Mill Station,,2504,55,80,2.5,0.0,yes
+10406056,2315 VILLA PL,Unknown,,1891,0,0,2,Lick Mill Station,,2428,55,80,2.5,0.0,yes
+10459011,2242 GIANERA ST,Unknown,,2016,0,0,2,Lick Mill Station,,2341,55,80,2.5,0.0,yes
+10459012,2238 GIANERA ST,Unknown,,2016,0,0,2,Lick Mill Station,,2313,55,80,2.5,0.0,yes
+10406077,2225 GIANERA ST,Unknown,,2500,0,0,2,Lick Mill Station,,2234,55,80,2.5,0.0,yes
+09749002,2175 HOGAN DR,Unknown,,1121,0,0,2,Lick Mill Station,,2142,55,80,2.5,0.0,yes
+09734030,4906 CALLE DE ESCUELA,Unknown,,1089,0,0,2,Lick Mill Station,,1045,65,100,3.0,0.0,yes
+09734012,4928 PLAZA ESCUELA,Unknown,,1089,0,0,2,Lick Mill Station,,957,65,100,3.0,0.0,yes
+10460017,4704 WILCOX AV,Unknown,,1647,0,0,2,Lick Mill Station,,2635,55,80,2.5,0.0,yes
+10406068,2334 VILLA PL,Unknown,,1415,0,0,2,Lick Mill Station,,2585,55,80,2.5,0.0,yes
+10406078,2223 GIANERA ST,Unknown,,1993,0,0,2,Lick Mill Station,,2214,55,80,2.5,0.0,yes
+10406080,2219 GIANERA ST,Unknown,,2371,0,0,2,Lick Mill Station,,2146,55,80,2.5,0.0,yes
+09749013,2183 HOGAN DR,Unknown,,757,0,0,2,Lick Mill Station,,2075,55,80,2.5,0.0,yes
+09744019,2160 CALLE DE PRIMAVERA,Unknown,,1277,0,0,2,Lick Mill Station,,1411,55,80,2.5,0.0,yes
+09744016,2190 CALLE DE PRIMAVERA,Unknown,,1044,0,0,2,Lick Mill Station,,1363,55,80,2.5,0.0,yes
+09734025,2225 CALLE DE PRIMAVERA,Unknown,,1192,0,0,2,Lick Mill Station,,1134,65,100,3.0,0.0,yes
+09734020,4918 PLAZA ESCUELA,Unknown,,1236,0,0,2,Lick Mill Station,,1087,65,100,3.0,0.0,yes
+09734008,4950 CALLE DE ESCUELA,Unknown,,1089,0,0,2,Lick Mill Station,,825,65,100,3.0,0.0,yes
+10406053,2312 VILLA PL,Unknown,,1566,0,0,2,Lick Mill Station,,2483,55,80,2.5,0.0,yes
+10406057,2317 VILLA PL,Unknown,,1899,0,0,2,Lick Mill Station,,2454,55,80,2.5,0.0,yes
+09744005,4891 LAFAYETTE ST,Unknown,,1089,0,0,2,Lick Mill Station,,1404,55,80,2.5,0.0,yes
+09744006,4893 LAFAYETTE ST,Unknown,,945,0,0,2,Lick Mill Station,,1393,55,80,2.5,0.0,yes
+09744007,4895 LAFAYETTE ST,Unknown,,945,0,0,2,Lick Mill Station,,1378,55,80,2.5,0.0,yes
+09734028,4902 CALLE DE ESCUELA,Unknown,,1089,0,0,2,Lick Mill Station,,1080,65,100,3.0,0.0,yes
+09734015,4922 PLAZA ESCUELA,Unknown,,1148,0,0,2,Lick Mill Station,,992,65,100,3.0,0.0,yes
+09734014,4924 PLAZA ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,979,65,100,3.0,0.0,yes
+09734011,4930 PLAZA ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,953,65,100,3.0,0.0,yes
+10456029,2277 LENOX PL,Unknown,,1647,0,0,2,Lick Mill Station,,2639,55,80,2.5,0.0,yes
+10456027,2273 LENOX PL,Unknown,,1899,0,0,2,Lick Mill Station,,2632,55,80,2.5,0.0,yes
+10456036,2291 LENOX PL,Unknown,,2066,0,0,2,Lick Mill Station,,2573,55,80,2.5,0.0,yes
+10459027,2221 DUVALL CT,Unknown,,2016,0,0,2,Lick Mill Station,,2441,55,80,2.5,0.0,yes
+10459038,2275 GIANERA ST,Unknown,,2034,0,0,2,Lick Mill Station,,2259,55,80,2.5,0.0,yes
+10406076,2227 GIANERA ST,Unknown,,2505,0,0,2,Lick Mill Station,,2194,55,80,2.5,0.0,yes
+09744003,4887 LAFAYETTE ST,Unknown,,1923,0,0,2,Lick Mill Station,,1493,55,80,2.5,0.0,yes
+09744001,4883 LAFAYETTE ST,Unknown,,1192,0,0,2,Lick Mill Station,,1473,55,80,2.5,0.0,yes
+09744015,2200 CALLE DE PRIMAVERA,Unknown,,1924,0,0,2,Lick Mill Station,,1377,55,80,2.5,0.0,yes
+09734004,4942 CALLE DE ESCUELA,Unknown,,940,0,0,2,Lick Mill Station,,881,65,100,3.0,0.0,yes
+10406066,2309 GIANERA ST,Unknown,,1566,0,0,2,Lick Mill Station,,2616,55,80,2.5,0.0,yes
+10406067,2332 VILLA PL,Unknown,,1566,0,0,2,Lick Mill Station,,2596,55,80,2.5,0.0,yes
+10406054,2305 GIANERA ST,Unknown,,2166,0,0,2,Lick Mill Station,,2457,55,80,2.5,0.0,yes
+09744013,2208 CALLE DE PRIMAVERA,Unknown,,981,0,0,2,Lick Mill Station,,1340,55,80,2.5,0.0,yes
+09796036,757 EAST RIVER PY,Unknown,,2176,0,0,2,River Oaks Station,,2504,55,80,2.5,0.0,yes
+09798029,4377 LAIRD CL,Unknown,,2189,0,0,2,River Oaks Station,,2389,55,80,2.5,0.0,yes
+09798008,4384 LAIRD CL,Unknown,,1811,0,0,2,River Oaks Station,,2600,55,80,2.5,0.0,yes
+09798028,4361 LAIRD CL,Unknown,,2533,0,0,2,River Oaks Station,,2336,55,80,2.5,0.0,yes
+09796031,777 EAST RIVER PY,Unknown,,2592,0,0,2,River Oaks Station,,2623,55,80,2.5,0.0,yes
+09796034,765 EAST RIVER PY,Unknown,,2582,0,0,2,River Oaks Station,,2557,55,80,2.5,0.0,yes
+09798026,4365 LAIRD CL,Unknown,,1795,0,0,2,River Oaks Station,,2390,55,80,2.5,0.0,yes
+09798034,4385 LAIRD CL,Unknown,,1795,0,0,2,River Oaks Station,,2481,55,80,2.5,0.0,yes
+09796042,4321 WATSON CL,Unknown,,2256,0,0,2,River Oaks Station,,2576,55,80,2.5,0.0,yes
+09798002,4358 LAIRD CL,Unknown,,1781,0,0,2,River Oaks Station,,2522,55,80,2.5,0.0,yes
+09798007,4382 LAIRD CL,Unknown,,2515,0,0,2,River Oaks Station,,2622,55,80,2.5,0.0,yes
+09798027,4363 LAIRD CL,Unknown,,1764,0,0,2,River Oaks Station,,2368,55,80,2.5,0.0,yes
+09796039,4309 WATSON CL,Unknown,,2415,0,0,2,River Oaks Station,,2603,55,80,2.5,0.0,yes
+09798030,4375 LAIRD CL,Unknown,,1764,0,0,2,River Oaks Station,,2409,55,80,2.5,0.0,yes
+09796032,773 EAST RIVER PY,Unknown,,2303,0,0,2,River Oaks Station,,2604,55,80,2.5,0.0,yes
+09796033,769 EAST RIVER PY,Unknown,,2129,0,0,2,River Oaks Station,,2591,55,80,2.5,0.0,yes
+09796035,761 EAST RIVER PY,Unknown,,1795,0,0,2,River Oaks Station,,2533,55,80,2.5,0.0,yes
+09796069,,Government,,96,0,0,2,River Oaks Station,,2601,55,80,2.5,0.0,no (public or institutional)
+09796068,4305 WATSON CL,Unknown,,1728,0,0,2,River Oaks Station,,2579,55,80,2.5,0.0,yes
+09796067,,Government,,96,0,0,2,River Oaks Station,,2578,55,80,2.5,0.0,no (public or institutional)
+09796041,4317 WATSON CL,Unknown,,1824,0,0,2,River Oaks Station,,2605,55,80,2.5,0.0,yes
+09798001,4356 LAIRD CL,Unknown,,2396,0,0,2,River Oaks Station,,2545,55,80,2.5,0.0,yes
+09798003,4360 LAIRD CL,Unknown,,2680,0,0,2,River Oaks Station,,2499,55,80,2.5,0.0,yes
+09798005,4374 LAIRD CL,Unknown,,1780,0,0,2,River Oaks Station,,2553,55,80,2.5,0.0,yes
+09798004,4372 LAIRD CL,Unknown,,2308,0,0,2,River Oaks Station,,2524,55,80,2.5,0.0,yes
+09798031,4373 LAIRD CL,Unknown,,1796,0,0,2,River Oaks Station,,2430,55,80,2.5,0.0,yes
+09798033,4387 LAIRD CL,Unknown,,2257,0,0,2,River Oaks Station,,2502,55,80,2.5,0.0,yes
+09798040,4391 LAIRD CL,Unknown,,2288,0,0,2,River Oaks Station,,2544,55,80,2.5,0.0,yes
+09798036,4381 LAIRD CL,Unknown,,2538,0,0,2,River Oaks Station,,2429,55,80,2.5,0.0,yes
+09798038,4395 LAIRD CL,Unknown,,1796,0,0,2,River Oaks Station,,2503,55,80,2.5,0.0,yes
+09798044,4401 LAIRD CL,Unknown,,2199,0,0,2,River Oaks Station,,2519,55,80,2.5,0.0,yes
+09798035,4383 LAIRD CL,Unknown,,1764,0,0,2,River Oaks Station,,2460,55,80,2.5,0.0,yes
+09798039,4393 LAIRD CL,Unknown,,1764,0,0,2,River Oaks Station,,2524,55,80,2.5,0.0,yes
+09798041,4407 LAIRD CL,Unknown,,2383,0,0,2,River Oaks Station,,2586,55,80,2.5,0.0,yes
+09798042,4405 LAIRD CL,Unknown,,1796,0,0,2,River Oaks Station,,2565,55,80,2.5,0.0,yes
+09798048,4411 LAIRD CL,Unknown,,2383,0,0,2,River Oaks Station,,2630,55,80,2.5,0.0,yes
+09798037,4397 LAIRD CL,Unknown,,2506,0,0,2,River Oaks Station,,2479,55,80,2.5,0.0,yes
+09798043,4403 LAIRD CL,Unknown,,1795,0,0,2,River Oaks Station,,2545,55,80,2.5,0.0,yes
+09798047,4413 LAIRD CL,Unknown,,1764,0,0,2,River Oaks Station,,2610,55,80,2.5,0.0,yes
+09798046,4415 LAIRD CL,Unknown,,1795,0,0,2,River Oaks Station,,2590,55,80,2.5,0.0,yes
+09798045,4417 LAIRD CL,Unknown,,2124,0,0,2,River Oaks Station,,2570,55,80,2.5,0.0,yes
+09798051,4423 LAIRD CL,Unknown,,1764,0,0,2,River Oaks Station,,2636,55,80,2.5,0.0,yes
+09798052,4421 LAIRD CL,Unknown,,2143,0,0,2,River Oaks Station,,2612,55,80,2.5,0.0,yes
+09736019,5054 PLAZA CORONA,Unknown,,945,0,0,2,Lick Mill Station,,186,85,140,4.0,0.0,yes
+09736023,5040 CALLE DE ESCUELA,Unknown,,946,0,0,2,Lick Mill Station,,316,65,100,3.0,0.0,yes
+09736026,5046 CALLE DE ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,303,65,100,3.0,0.0,yes
+09736027,5048 CALLE DE ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,303,65,100,3.0,0.0,yes
+09736001,5096 PLAZA CORONA,Unknown,,1237,0,0,2,Lick Mill Station,,364,65,100,3.0,0.0,yes
+09736014,5070 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,128,85,140,4.0,0.0,yes
+09736006,5080 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,239,65,100,3.0,0.0,yes
+09736010,5088 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,172,85,140,4.0,0.0,yes
+09736025,5044 CALLE DE ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,305,65,100,3.0,0.0,yes
+09736018,5052 PLAZA CORONA,Unknown,,1148,0,0,2,Lick Mill Station,,186,85,140,4.0,0.0,yes
+09736016,5066 PLAZA CORONA,Unknown,,945,0,0,2,Lick Mill Station,,168,85,140,4.0,0.0,yes
+09736015,5068 PLAZA CORONA,Unknown,,945,0,0,2,Lick Mill Station,,150,85,140,4.0,0.0,yes
+09734002,4938 PLAZA ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,917,65,100,3.0,0.0,yes
+09734010,4932 PLAZA ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,941,65,100,3.0,0.0,yes
+09734007,4948 CALLE DE ESCUELA,Unknown,,1089,0,0,2,Lick Mill Station,,840,65,100,3.0,0.0,yes
+09736002,5094 PLAZA CORONA,Unknown,,945,0,0,2,Lick Mill Station,,347,65,100,3.0,0.0,yes
+09736021,5058 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,172,85,140,4.0,0.0,yes
+09734016,4910 PLAZA ESCUELA,Unknown,,1924,0,0,2,Lick Mill Station,,1019,65,100,3.0,0.0,yes
+09734013,4926 PLAZA ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,966,65,100,3.0,0.0,yes
+09734003,4936 PLAZA ESCUELA,Unknown,,940,0,0,2,Lick Mill Station,,929,65,100,3.0,0.0,yes
+09734001,4940 PLAZA ESCUELA,Unknown,,1148,0,0,2,Lick Mill Station,,903,65,100,3.0,0.0,yes
+09734009,4934 PLAZA ESCUELA,Unknown,,1130,0,0,2,Lick Mill Station,,928,65,100,3.0,0.0,yes
+09734005,4944 CALLE DE ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,867,65,100,3.0,0.0,yes
+09734006,4946 CALLE DE ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,853,65,100,3.0,0.0,yes
+09736024,5042 CALLE DE ESCUELA,Unknown,,945,0,0,2,Lick Mill Station,,312,65,100,3.0,0.0,yes
+09736028,5050 CALLE DE ESCUELA,Unknown,,1148,0,0,2,Lick Mill Station,,303,65,100,3.0,0.0,yes
+09736022,5060 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,179,85,140,4.0,0.0,yes
+09736020,5056 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,177,85,140,4.0,0.0,yes
+09736003,5092 PLAZA CORONA,Unknown,,1236,0,0,2,Lick Mill Station,,322,65,100,3.0,0.0,yes
+09736004,5076 PLAZA CORONA,Unknown,,1148,0,0,2,Lick Mill Station,,266,65,100,3.0,0.0,yes
+09736005,5078 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,249,65,100,3.0,0.0,yes
+09736013,5072 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,108,85,140,4.0,0.0,yes
+09736007,5082 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,224,65,100,3.0,0.0,yes
+09736012,5074 PLAZA CORONA,Unknown,,1192,0,0,2,Lick Mill Station,,87,85,140,4.0,0.0,yes
+09736008,5084 PLAZA CORONA,Unknown,,1089,0,0,2,Lick Mill Station,,209,65,100,3.0,0.0,yes
+09736009,5086 PLAZA CORONA,Unknown,,981,0,0,2,Lick Mill Station,,188,85,140,4.0,0.0,yes
+09736011,5090 PLAZA CORONA,Unknown,,1192,0,0,2,Lick Mill Station,,159,85,140,4.0,0.0,yes
+09705028,,Government,,1531,0,0,2,Lick Mill Station,,529,65,100,3.0,0.0,no (public or institutional)

@@ -1,0 +1,605 @@
+apn,address,land_use,use_code,lot_sq_ft,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+986-62-3,,Government,0300,702582,0,0,1,Dublin / Pleasanton BART,,2558,65,100,3.0,1612.9,no (public or institutional)
+986-34-14-2,,Government,0300,530946,0,0,1,Dublin/Pleasanton Valley Link,,742,75,120,3.5,1462.7,no (public or institutional)
+986-33-5-2,,Commercial,3000,591261,27837529,0,1,Dublin/Pleasanton Valley Link,,1384,65,100,3.0,1357.3,yes
+986-33-6,,Commercial,3000,558471,26394638,0,1,Dublin/Pleasanton Valley Link,,2079,65,100,3.0,1282.1,yes
+986-34-19,,Government,0300,344592,0,0,1,Dublin / Pleasanton BART,,185,95,160,4.5,1265.7,no (public or institutional)
+941-1500-44-5,7884 DUBLIN BLVD,Commercial,3700,445401,15583434,19255018,1,West Dublin / Pleasanton,,895,75,120,3.5,1227.0,yes
+986-14-10,,Industrial,4205,494970,28057938,183273960,1,Dublin / Pleasanton BART,,2328,65,100,3.0,1136.3,yes
+941-1401-23-2,200 CIVIC PLZ,Government,0300,432427,0,0,1,West Dublin / Pleasanton,,2387,65,100,3.0,992.7,no (public or institutional)
+986-65-5,,Government,0300,425244,0,0,1,Dublin / Pleasanton BART,,2009,65,100,3.0,976.2,no (public or institutional)
+941-305-29-2,7600 AMADOR VALLEY BLVD,Commercial,3700,421894,25325854,21371294,1,West Dublin / Pleasanton,,2324,65,100,3.0,968.5,yes
+941-2855-1,7688 SAINT PATRICK WAY,Residential,7700,331012,41824708,203459400,1,West Dublin / Pleasanton,,429,75,120,3.5,911.9,yes
+986-1-3-1,,Government,0300,244069,0,0,1,Dublin / Pleasanton BART,,156,95,160,4.5,896.5,no (public or institutional)
+986-34-12,,Government,0300,323832,0,0,1,Dublin / Pleasanton BART,,1298,75,120,3.5,892.1,no (public or institutional)
+941-305-17-2,7117 REGIONAL ST,Commercial,3701,363915,1326885,3507552,1,West Dublin / Pleasanton,,1544,65,100,3.0,835.4,yes
+941-40-6-10,7100 SAN RAMON RD,Residential,7700,360759,12871320,52740904,1,West Dublin / Pleasanton,,2619,65,100,3.0,828.2,yes
+941-305-43,7575 DUBLIN BLVD,Commercial,3700,339526,15100000,500000,1,West Dublin / Pleasanton,,1462,65,100,3.0,779.4,yes
+986-34-1,,Government,0300,327257,0,0,1,Dublin / Pleasanton BART,,1491,65,100,3.0,751.3,no (public or institutional)
+986-33-8,,Commercial,3700,325342,9402770,25381974,1,Dublin / Pleasanton BART,,1874,65,100,3.0,746.9,yes
+941-305-40,7050 AMADOR PLAZA RD,Commercial,3700,322626,15432939,25833643,1,West Dublin / Pleasanton,,1895,65,100,3.0,740.6,yes
+941-1401-13-1,,Government,0300,280683,0,0,1,West Dublin / Pleasanton,,1721,65,100,3.0,644.4,no (public or institutional)
+941-550-76-3,6300 DUBLIN BLVD,Commercial,8200,262393,8976947,11640520,1,Dublin / Pleasanton BART,,2532,65,100,3.0,602.4,yes
+941-550-77-1,5777 SCARLETT CT,Government,0300,162817,0,0,1,Dublin / Pleasanton BART,,197,95,160,4.5,598.0,no (public or institutional)
+941-1500-15-25,6775 GOLDEN GATE DR,Government,0300,206351,0,0,1,West Dublin / Pleasanton,,836,75,120,3.5,568.5,no (public or institutional)
+941-1401-12-7,,Government,0300,243903,0,0,1,West Dublin / Pleasanton,,2387,65,100,3.0,559.9,no (public or institutional)
+941-1500-54,6680 REGIONAL ST,Commercial,8900,202649,5090822,8448085,1,West Dublin / Pleasanton,,1200,75,120,3.5,558.3,yes
+941-305-16,7201 REGIONAL ST,Commercial,3500,238091,2125544,5678924,1,West Dublin / Pleasanton,,2088,65,100,3.0,546.6,yes
+941-1500-20-2,,Government,0300,145753,0,0,1,West Dublin / Pleasanton,,18,95,160,4.5,535.4,no (public or institutional)
+941-305-45,7499 DUBLIN BLVD,Commercial,3700,224018,23929200,38494800,1,West Dublin / Pleasanton,,1658,65,100,3.0,514.3,yes
+941-1500-42-6,6701 AMADOR PLAZA RD,Commercial,8200,185407,321106,6798522,1,West Dublin / Pleasanton,,895,75,120,3.5,510.8,yes
+986-65-4,,Residential,7000,215749,6045196,0,1,Dublin / Pleasanton BART,,2458,65,100,3.0,495.3,yes
+941-550-37-5,6265 SCARLETT CT,Industrial,4102,208008,3228320,8165939,1,Dublin / Pleasanton BART,,1792,65,100,3.0,477.5,yes
+941-1500-38-3,7450 DUBLIN BLVD,Commercial,3100,171804,2973061,6224002,1,West Dublin / Pleasanton,,1233,75,120,3.5,473.3,yes
+941-305-23,7180 REGIONAL ST,Commercial,3703,193382,7108250,15064141,1,West Dublin / Pleasanton,,2334,65,100,3.0,443.9,yes
+941-2842-1-1,6700 GOLDEN GATE DR,Residential,7700,160174,6574061,115227958,1,West Dublin / Pleasanton,,363,75,120,3.5,441.2,yes
+986-34-16,5286 IRON HORSE PKWY,Residential,7700,158030,20096000,114696717,1,Dublin / Pleasanton BART,,1022,75,120,3.5,435.3,yes
+941-550-50,6250 SIERRA LN,Industrial,4100,182993,3245973,7064379,1,Dublin / Pleasanton BART,,2526,65,100,3.0,420.1,yes
+941-2838-27,6300 CLARK AVE,Commercial,3990,181127,0,0,1,West Dublin / Pleasanton,,2211,65,100,3.0,415.8,yes
+941-2838-19,6378 CLARK AVE,Commercial,9401,181089,9219387,24461043,1,West Dublin / Pleasanton,,2211,65,100,3.0,415.7,yes
+941-2842-3,6501 GOLDEN GATE DR,Government,0300,112296,0,0,1,West Dublin / Pleasanton,,0,95,160,4.5,412.5,no (public or institutional)
+941-550-16-4,6301 SCARLETT CT,Commercial,8200,178873,3151401,2573459,1,Dublin / Pleasanton BART,,2040,65,100,3.0,410.6,yes
+941-550-34,6015 SCARLETT CT,Industrial,4100,147887,1938186,1705448,1,Dublin / Pleasanton BART,,1141,75,120,3.5,407.4,yes
+941-2850-3,7153 AMADOR PLAZA RD,Commercial,3700,175307,17224878,17167110,1,West Dublin / Pleasanton,,2423,65,100,3.0,402.4,yes
+941-550-33,6005 SCARLETT CT,Industrial,4102,142822,477211,1512469,1,Dublin / Pleasanton BART,,972,75,120,3.5,393.4,yes
+986-36-23,5425 DEMARCUS BLVD,Residential,7390,142269,44701028,105059249,1,Dublin / Pleasanton BART,,1037,75,120,3.5,391.9,yes
+986-33-9,,Commercial,3700,162794,7543640,18685016,1,Dublin / Pleasanton BART,,2507,65,100,3.0,373.7,yes
+941-1500-15-24,7600 DUBLIN BLVD,Government,0300,135150,0,0,1,West Dublin / Pleasanton,,869,75,120,3.5,372.3,no (public or institutional)
+986-34-23,5180 IRON HORSE PKWY,Residential,7700,130764,8564488,95560244,1,Dublin / Pleasanton BART,,390,75,120,3.5,360.2,yes
+941-1500-29-2,6750 REGIONAL ST,Commercial,9600,154067,2215740,2215740,1,West Dublin / Pleasanton,,1429,65,100,3.0,353.7,yes
+941-2842-2-2,6501 GOLDEN GATE DR,Government,0300,95271,0,0,1,West Dublin / Pleasanton,,66,95,160,4.5,349.9,no (public or institutional)
+986-34-22,5200 DEMARCUS BLVD,Residential,7700,126615,8292488,81159228,1,Dublin / Pleasanton BART,,405,75,120,3.5,348.8,yes
+986-34-4,,Government,0300,150916,0,0,1,Dublin / Pleasanton BART,,1490,65,100,3.0,346.5,no (public or institutional)
+941-550-76-4,6300 DUBLIN BLVD,Commercial,8200,138235,4929751,4965536,1,Dublin / Pleasanton BART,,2418,65,100,3.0,317.3,yes
+941-550-32-2,6015 SCARLETT CT,Commercial,8200,109336,5545332,4993920,1,Dublin / Pleasanton BART,,987,75,120,3.5,301.2,yes
+941-1401-22,7110 DUBLIN BLVD,Commercial,3703,129037,3239585,5557731,1,West Dublin / Pleasanton,,2214,65,100,3.0,296.2,yes
+941-210-24-6,7001 DUBLIN BLVD,Government,0300,128328,0,0,1,West Dublin / Pleasanton,,2616,65,100,3.0,294.6,no (public or institutional)
+941-1500-49-5,6694 AMADOR PLAZA RD,Commercial,3100,105713,1958612,4882620,1,West Dublin / Pleasanton,,655,75,120,3.5,291.2,yes
+941-305-28,7590 AMADOR VALLEY BLVD,Commercial,3700,126303,6987288,13116488,1,West Dublin / Pleasanton,,2508,65,100,3.0,290.0,yes
+986-75-1,,Residential,7700,102672,11245739,92085804,1,Dublin / Pleasanton BART,,1073,75,120,3.5,282.8,yes
+941-1500-53,6670 AMADOR PLAZA RD,Commercial,9400,102226,2386400,1326624,1,West Dublin / Pleasanton,,483,75,120,3.5,281.6,yes
+941-550-19-12,5600 SCARLETT DR,Institutional,6400,116921,4000000,7000000,1,Dublin / Pleasanton BART,,1564,65,100,3.0,268.4,no (public or institutional)
+941-1500-48-2,6770 AMADOR PLAZA RD,Commercial,3100,87556,1458150,4023618,1,West Dublin / Pleasanton,,1105,75,120,3.5,241.2,yes
+986-34-8,5450 DEMARCUS BLVD,Residential,7500,86288,4502867,15344385,1,Dublin / Pleasanton BART,,1317,75,120,3.5,237.7,yes
+941-1500-15-19,7704 DUBLIN BLVD,Commercial,3100,85866,412407,6064117,1,West Dublin / Pleasanton,,908,75,120,3.5,236.5,yes
+941-550-19-5,6055 SCARLETT DR,Commercial,8200,102880,5409894,3158914,1,Dublin / Pleasanton BART,,1429,65,100,3.0,236.2,yes
+941-305-39,6960 AMADOR PLAZA RD,Commercial,3700,102322,4900000,4000000,1,West Dublin / Pleasanton,,1548,65,100,3.0,234.9,yes
+986-42-111,5539 ESPRIT WAY,Residential,7390,101801,15039344,35086622,1,Dublin / Pleasanton BART,,1337,65,100,3.0,233.7,yes
+941-2842-4-1,6501 GOLDEN GATE DR,Government,0300,61863,0,0,1,West Dublin / Pleasanton,,48,95,160,4.5,227.2,no (public or institutional)
+941-1500-34,6401 GOLDEN GATE DR,Industrial,4200,82367,2415925,3323784,1,West Dublin / Pleasanton,,226,75,120,3.5,226.9,yes
+941-1500-33,6511 GOLDEN GATE DR,Industrial,4201,82343,3306318,8191290,1,West Dublin / Pleasanton,,410,75,120,3.5,226.8,yes
+986-42-55,,Residential,7390,80235,0,0,1,Dublin / Pleasanton BART,,1068,75,120,3.5,221.0,yes
+986-42-3,5339 IRON HORSE PKWY,Residential,7305,80214,13108290,30604823,1,Dublin / Pleasanton BART,,1068,75,120,3.5,221.0,yes
+941-550-28,5787 SCARLETT CT,Industrial,4100,79473,2132475,959613,1,Dublin / Pleasanton BART,,650,75,120,3.5,218.9,yes
+941-305-22-3,,Government,0300,95234,0,0,1,West Dublin / Pleasanton,,2073,65,100,3.0,218.6,no (public or institutional)
+941-550-19-10,6050 DUBLIN BLVD,Commercial,3300,92221,557012,5913556,1,Dublin / Pleasanton BART,,1791,65,100,3.0,211.7,yes
+941-1500-14-21,,Government,0300,74403,0,0,1,West Dublin / Pleasanton,,485,75,120,3.5,205.0,no (public or institutional)
+941-305-14-2,7337 AMADOR VALLEY BLVD,Commercial,3800,87738,540180,1352079,1,West Dublin / Pleasanton,,2490,65,100,3.0,201.4,yes
+941-550-23-4,,Government,0300,72707,0,0,1,Dublin / Pleasanton BART,,480,75,120,3.5,200.3,no (public or institutional)
+941-1401-10,6200 VILLAGE PKWY,Commercial,9400,86553,1569672,3676654,1,West Dublin / Pleasanton,,1836,65,100,3.0,198.7,yes
+986-34-17,,Residential,7090,70120,0,0,1,Dublin / Pleasanton BART,,940,75,120,3.5,193.2,yes
+941-1500-57,7940 DUBLIN BLVD,Commercial,9400,83351,4981456,8533560,1,West Dublin / Pleasanton,,1912,65,100,3.0,191.3,yes
+941-550-25-2,6085 SCARLETT CT,Commercial,8200,82954,4260438,4369680,1,Dublin / Pleasanton BART,,1358,65,100,3.0,190.4,yes
+941-305-26,7099 AMADOR PLAZA RD,Commercial,3100,82626,15650430,8711480,1,West Dublin / Pleasanton,,2066,65,100,3.0,189.7,yes
+941-305-38,,Commercial,3700,81379,4903360,19074070,1,West Dublin / Pleasanton,,1486,65,100,3.0,186.8,yes
+941-550-15-8,6355 SCARLETT CT,Industrial,4200,80830,150706,587206,1,Dublin / Pleasanton BART,,2400,65,100,3.0,185.6,yes
+941-550-32-3,6031 SCARLETT CT,Commercial,8300,65352,3381300,0,1,Dublin / Pleasanton BART,,837,75,120,3.5,180.0,yes
+941-1401-13-2,,Government,0300,76385,0,0,1,West Dublin / Pleasanton,,2249,65,100,3.0,175.4,no (public or institutional)
+941-1500-37-2,7950 DUBLIN BLVD,Commercial,8300,76238,4272365,0,1,West Dublin / Pleasanton,,1785,65,100,3.0,175.0,yes
+941-1500-32-2,7500 SAINT PATRICK WAY,Residential,7500,59678,7437830,14646268,1,West Dublin / Pleasanton,,612,75,120,3.5,164.4,yes
+986-34-2-5,,Residential,7090,71104,0,0,1,Dublin / Pleasanton BART,,2106,65,100,3.0,163.2,yes
+941-1500-25-2,7750 ST PATRICK WAY,Residential,7000,57657,6915600,1516000,1,West Dublin / Pleasanton,,1008,75,120,3.5,158.8,yes
+986-34-26-3,,Government,0300,56856,0,0,1,Dublin / Pleasanton BART,,742,75,120,3.5,156.6,no (public or institutional)
+941-1401-16,6375 CLARK AVE,Commercial,9400,65632,1130500,2835129,1,West Dublin / Pleasanton,,2091,65,100,3.0,150.7,yes
+941-1500-28-2,7922 DUBLIN BLVD,Commercial,3703,64667,3463744,4654406,1,West Dublin / Pleasanton,,1802,65,100,3.0,148.5,yes
+941-305-44,7575 DUBLIN BLVD,Commercial,3700,64331,2900000,75000,1,West Dublin / Pleasanton,,1467,65,100,3.0,147.7,yes
+986-34-26-2,,Government,0300,52221,0,0,1,Dublin / Pleasanton BART,,678,75,120,3.5,143.9,no (public or institutional)
+941-1500-51-2,6665 AMADOR PLAZA RD,Commercial,9400,52014,1004800,1369627,1,West Dublin / Pleasanton,,694,75,120,3.5,143.3,yes
+941-1500-30,6513 REGIONAL ST,Commercial,3600,50915,244895,1163256,1,West Dublin / Pleasanton,,1051,75,120,3.5,140.3,yes
+941-305-32,7123 AMADOR PLAZA RD,Commercial,3100,59257,7428400,6755598,1,West Dublin / Pleasanton,,2237,65,100,3.0,136.0,yes
+941-1401-17,6377 CLARK AVE,Commercial,9400,59103,1053555,2835129,1,West Dublin / Pleasanton,,2163,65,100,3.0,135.7,yes
+941-550-39-3,6080 DUBLIN BLVD,Commercial,8100,59112,1793540,2758050,1,Dublin / Pleasanton BART,,2150,65,100,3.0,135.7,yes
+941-1401-18,6379 CLARK AVE,Commercial,9400,57109,1148256,2835129,1,West Dublin / Pleasanton,,1987,65,100,3.0,131.1,yes
+941-305-34-2,2125 SAN RAMON RD,Commercial,3000,52056,1872720,0,1,West Dublin / Pleasanton,,2146,65,100,3.0,119.5,yes
+941-1500-52,6690 AMADOR PLAZA RD,Commercial,9400,43146,1130400,4270400,1,West Dublin / Pleasanton,,612,75,120,3.5,118.9,yes
+941-2815-15,,Government,0300,51607,0,0,1,Dublin / Pleasanton BART,,2228,65,100,3.0,118.5,no (public or institutional)
+941-550-18-6,,Government,0300,51430,0,0,1,Dublin / Pleasanton BART,,1700,65,100,3.0,118.1,no (public or institutional)
+941-550-15-5,6341 SCARLETT CT,Industrial,4200,50388,93933,430363,1,Dublin / Pleasanton BART,,2297,65,100,3.0,115.7,yes
+986-70-1,,Residential,7090,49594,0,0,1,Dublin / Pleasanton BART,,2051,65,100,3.0,113.9,yes
+941-305-6-3,7100 REGIONAL ST,Commercial,3100,49586,2604294,947016,1,West Dublin / Pleasanton,,1965,65,100,3.0,113.8,yes
+941-210-6,7000 VILLAGE PKWY,Commercial,9400,48680,1676760,3912440,1,West Dublin / Pleasanton,,2544,65,100,3.0,111.8,yes
+941-210-8,6900 VILLAGE PKWY,Commercial,3100,48112,635702,804359,1,West Dublin / Pleasanton,,2339,65,100,3.0,110.4,yes
+941-1500-55,6505 REGIONAL ST,Commercial,3600,39918,944982,1912266,1,West Dublin / Pleasanton,,976,75,120,3.5,110.0,yes
+941-1500-49-7,6698 AMADOR PLAZA RD,Commercial,3100,38854,697072,946865,1,West Dublin / Pleasanton,,958,75,120,3.5,107.0,yes
+941-1401-21-1,6568 VILLAGE PKWY,Commercial,3600,46308,627734,531587,1,West Dublin / Pleasanton,,1970,65,100,3.0,106.3,yes
+941-1401-9,6250 VILLAGE PKWY,Commercial,9400,46169,482898,1101347,1,West Dublin / Pleasanton,,1835,65,100,3.0,106.0,yes
+941-210-9,6894 VILLAGE PKWY,Commercial,3100,45834,1218241,1612608,1,West Dublin / Pleasanton,,2246,65,100,3.0,105.2,yes
+986-33-4,,Commercial,3000,45763,2053855,0,1,Dublin/Pleasanton Valley Link,,2046,65,100,3.0,105.1,yes
+941-1401-8-2,6400 VILLAGE PKWY,Commercial,9400,43852,1376481,2535624,1,West Dublin / Pleasanton,,1875,65,100,3.0,100.7,yes
+941-210-19,6891 VILLAGE PKWY,Commercial,3100,43732,4080000,6120000,1,West Dublin / Pleasanton,,2579,65,100,3.0,100.4,yes
+941-210-23-2,7121 DUBLIN BLVD,Commercial,3300,42605,1894032,1894032,1,West Dublin / Pleasanton,,2551,65,100,3.0,97.8,yes
+986-60-15,,Residential,7395,42414,0,0,1,Dublin / Pleasanton BART,,2285,65,100,3.0,97.4,yes
+941-1401-8-3,6300 VILLAGE PKWY,Commercial,9400,42024,1430816,2294136,1,West Dublin / Pleasanton,,1846,65,100,3.0,96.5,yes
+941-210-22-2,7127 DUBLIN BLVD,Commercial,3100,42013,904044,1560474,1,West Dublin / Pleasanton,,2486,65,100,3.0,96.4,yes
+941-210-7-1,6966 VILLAGE PKWY,Commercial,9400,41872,4178016,4178016,1,West Dublin / Pleasanton,,2438,65,100,3.0,96.1,yes
+941-1500-16-33,6680 REGIONAL ST,Government,0300,34176,0,0,1,West Dublin / Pleasanton,,1200,75,120,3.5,94.1,no (public or institutional)
+941-2849-4-1,,Residential,1890,40161,0,0,1,West Dublin / Pleasanton,,2361,65,100,3.0,92.2,yes
+941-305-21,7209 REGIONAL ST,Commercial,3100,39508,2826745,2933921,1,West Dublin / Pleasanton,,2389,65,100,3.0,90.7,yes
+941-550-15-4,6331 SCARLETT CT,Industrial,4200,39216,54750,269660,1,Dublin / Pleasanton BART,,2222,65,100,3.0,90.0,yes
+941-210-11,7145 DUBLIN BLVD,Commercial,3600,37868,594551,1566032,1,West Dublin / Pleasanton,,2138,65,100,3.0,86.9,yes
+941-1500-56,7940 DUBLIN BLVD,Commercial,3703,37272,2273082,8496997,1,West Dublin / Pleasanton,,2069,65,100,3.0,85.6,yes
+986-60-5,5801 STERLING ST,Residential,1890,37014,0,0,1,Dublin / Pleasanton BART,,2327,65,100,3.0,85.0,yes
+941-1500-17-6,7900 DUBLIN BLVD,Commercial,3703,36981,908758,2999881,1,West Dublin / Pleasanton,,1737,65,100,3.0,84.9,yes
+941-210-34-2,7143 DUBLIN BLVD,Commercial,3600,35755,891760,976665,1,West Dublin / Pleasanton,,2419,65,100,3.0,82.1,yes
+941-1500-45-2,7623 SAINT PATRICK WAY,Commercial,3700,29573,526571,207022,1,West Dublin / Pleasanton,,818,75,120,3.5,81.5,yes
+941-210-33,6797 VILLAGE PKWY,Commercial,3600,35522,443678,477894,1,West Dublin / Pleasanton,,2423,65,100,3.0,81.5,yes
+941-1550-3-2,11891 DUBLIN BLVD,Commercial,3600,35090,1379560,955080,1,West Dublin / Pleasanton,,2558,65,100,3.0,80.6,yes
+986-34-25,,Residential,7090,29181,0,0,1,Dublin / Pleasanton BART,,886,75,120,3.5,80.4,yes
+941-40-6-16,11976 DUBLIN BLVD,Commercial,3100,33462,2321120,3307596,1,West Dublin / Pleasanton,,2531,65,100,3.0,76.8,yes
+941-1500-43-2,6921 DUBLIN BLVD,Commercial,3700,33273,1022119,1162865,1,West Dublin / Pleasanton,,1565,65,100,3.0,76.4,yes
+986-34-24,,Residential,7090,27240,0,0,1,Dublin / Pleasanton BART,,374,75,120,3.5,75.0,yes
+941-210-30,6841 VILLAGE PKWY,Commercial,3100,30934,656418,806580,1,West Dublin / Pleasanton,,2489,65,100,3.0,71.0,yes
+941-1401-6-3,6500 VILLAGE PKWY,Government,0300,30137,0,0,1,West Dublin / Pleasanton,,1930,65,100,3.0,69.2,no (public or institutional)
+941-1500-24,6850 REGIONAL ST,Commercial,9400,30003,664464,1573942,1,West Dublin / Pleasanton,,1641,65,100,3.0,68.9,yes
+941-1550-1-10,,Government,0300,29868,0,0,1,West Dublin / Pleasanton,,2365,65,100,3.0,68.6,no (public or institutional)
+941-305-46,6851 AMADOR PLAZA RD,Commercial,3700,29306,3121200,7282800,1,West Dublin / Pleasanton,,1822,65,100,3.0,67.3,yes
+986-34-18,,Residential,7090,24361,0,0,1,Dublin / Pleasanton BART,,1055,75,120,3.5,67.1,yes
+941-305-17-1,7151 REGIONAL ST,Recreational,9900,28722,171338,570408,1,West Dublin / Pleasanton,,2013,65,100,3.0,65.9,no (public or institutional)
+986-60-16,,Residential,7395,28508,0,0,1,Dublin / Pleasanton BART,,2291,65,100,3.0,65.4,yes
+941-305-33,7159 AMADOR PLAZA RD,Commercial,9301,28412,9180000,23868000,1,West Dublin / Pleasanton,,2382,65,100,3.0,65.2,yes
+941-305-35,7122 REGIONAL ST,Commercial,3600,28200,590864,886296,1,West Dublin / Pleasanton,,2085,65,100,3.0,64.7,yes
+941-1500-49-1,,Government,0300,23095,0,0,1,West Dublin / Pleasanton,,897,75,120,3.5,63.6,no (public or institutional)
+941-550-59-4,6091 DUBLIN BLVD,Commercial,8100,27226,522532,1536860,1,Dublin / Pleasanton BART,,2484,65,100,3.0,62.5,yes
+986-56-1,,Residential,7090,26922,0,0,1,Dublin / Pleasanton BART,,1761,65,100,3.0,61.8,yes
+986-66-12,,Residential,7090,26859,0,0,1,Dublin / Pleasanton BART,,2518,65,100,3.0,61.7,yes
+941-1550-6-1,6701 DONLON WAY,Commercial,9400,26786,1377000,3955560,1,West Dublin / Pleasanton,,2581,65,100,3.0,61.5,yes
+941-1401-19,6602 VILLAGE PKWY,Commercial,8500,26296,581920,216199,1,West Dublin / Pleasanton,,2052,65,100,3.0,60.4,yes
+986-66-8,,Residential,7090,25812,0,0,1,Dublin / Pleasanton BART,,2432,65,100,3.0,59.3,yes
+941-1500-31,,Commercial,3000,21440,100233,0,1,West Dublin / Pleasanton,,938,75,120,3.5,59.1,yes
+941-210-10-1,6842 VILLAGE PKWY,Commercial,3100,25701,969000,2524500,1,West Dublin / Pleasanton,,2207,65,100,3.0,59.0,yes
+986-65-2,,Residential,0800,25255,0,0,1,Dublin / Pleasanton BART,,2371,65,100,3.0,58.0,yes
+941-550-60-2,6077 DUBLIN BLVD,Commercial,8100,24255,513381,1320886,1,Dublin / Pleasanton BART,,2384,65,100,3.0,55.7,yes
+941-305-18,7889 DUBLIN BLVD,Commercial,9200,23806,1669177,3104544,1,West Dublin / Pleasanton,,1813,65,100,3.0,54.7,yes
+941-305-19,7181 REGIONAL ST,Commercial,9200,23798,799485,1119279,1,West Dublin / Pleasanton,,2223,65,100,3.0,54.6,yes
+941-305-7-2,7007 SAN RAMON RD,Commercial,8500,22951,1099206,336432,1,West Dublin / Pleasanton,,2247,65,100,3.0,52.7,yes
+941-550-23-3,,Government,0300,14241,0,0,1,Dublin / Pleasanton BART,,156,95,160,4.5,52.3,no (public or institutional)
+986-59-10,,Residential,1890,22762,0,0,1,Dublin / Pleasanton BART,,2626,65,100,3.0,52.3,yes
+941-1550-1-12,11989 DUBLIN BLVD,Commercial,8500,22629,1182078,394026,1,West Dublin / Pleasanton,,2413,65,100,3.0,51.9,yes
+986-57-7,,Residential,1190,22027,0,0,1,Dublin / Pleasanton BART,,2016,65,100,3.0,50.6,yes
+941-550-58-6,6129 DUBLIN BLVD,Commercial,9300,20420,387443,1812565,1,Dublin / Pleasanton BART,,2609,65,100,3.0,46.9,yes
+986-33-12,,Commercial,3701,19670,568529,1774936,1,Dublin / Pleasanton BART,,2426,65,100,3.0,45.2,yes
+986-54-86,,Residential,7395,19027,0,0,1,Dublin / Pleasanton BART,,1840,65,100,3.0,43.7,yes
+986-54-77,5527 APEX DR,Residential,7305,19024,2958826,5447727,1,Dublin / Pleasanton BART,,1840,65,100,3.0,43.7,yes
+941-2852-57,7144 REGIONAL ST,Residential,7395,18312,0,0,1,West Dublin / Pleasanton,,2271,65,100,3.0,42.0,yes
+941-2852-44,7942 REGIONAL CMN,Residential,7305,18314,3217861,9844594,1,West Dublin / Pleasanton,,2271,65,100,3.0,42.0,yes
+986-70-131,5482 MELISSA LN,Residential,7395,18088,0,0,1,Dublin / Pleasanton BART,,2440,65,100,3.0,41.5,yes
+986-70-121,5498 MELISSA LN,Residential,7305,18090,6721924,15686086,1,Dublin / Pleasanton BART,,2440,65,100,3.0,41.5,yes
+941-305-4-2,7232 REGIONAL ST,Commercial,3100,17896,282857,676524,1,West Dublin / Pleasanton,,2623,65,100,3.0,41.1,yes
+941-2849-47,11887 DUBLIN BLVD,Residential,1890,17796,0,0,1,West Dublin / Pleasanton,,2530,65,100,3.0,40.9,yes
+986-54-125,,Residential,7395,16772,0,0,1,Dublin / Pleasanton BART,,1650,65,100,3.0,38.5,yes
+986-54-116,5645 APEX DR,Residential,7305,16788,2509736,5865924,1,Dublin / Pleasanton BART,,1650,65,100,3.0,38.5,yes
+941-210-29,6851 VILLAGE PKWY,Commercial,9301,16379,550000,580000,1,West Dublin / Pleasanton,,2544,65,100,3.0,37.6,yes
+986-54-95,,Residential,7395,16346,0,0,1,Dublin / Pleasanton BART,,1717,65,100,3.0,37.5,yes
+986-54-87,5510 IRON HORSE PKWY,Residential,7305,16337,2486728,5135654,1,Dublin / Pleasanton BART,,1717,65,100,3.0,37.5,yes
+941-2852-34,7144 REGIONAL ST,Residential,7395,16281,0,0,1,West Dublin / Pleasanton,,2424,65,100,3.0,37.4,yes
+941-2852-20,7983 REGIONAL CMN,Residential,7305,16284,3126161,10519192,1,West Dublin / Pleasanton,,2424,65,100,3.0,37.4,yes
+986-54-57,5500 EL DORADO LN,Residential,7395,16132,5005270,10805300,1,Dublin / Pleasanton BART,,2187,65,100,3.0,37.0,yes
+941-2852-5,7144 REGIONAL ST,Residential,7390,16057,0,0,1,West Dublin / Pleasanton,,2306,65,100,3.0,36.9,yes
+986-54-76,5501 APEX DR,Residential,7395,16095,2701488,6033612,1,Dublin / Pleasanton BART,,2007,65,100,3.0,36.9,yes
+986-54-106,5617 APEX DR,Residential,7305,15663,2622561,6453544,1,Dublin / Pleasanton BART,,1651,65,100,3.0,36.0,yes
+986-54-105,,Residential,7395,15635,0,0,1,Dublin / Pleasanton BART,,1673,65,100,3.0,35.9,yes
+986-54-115,,Residential,7395,15658,0,0,1,Dublin / Pleasanton BART,,1651,65,100,3.0,35.9,yes
+986-54-101,5599 APEX DR,Residential,7305,15633,2530767,6074803,1,Dublin / Pleasanton BART,,1673,65,100,3.0,35.9,yes
+986-54-66,5516 EL DORADO LN,Residential,7395,15357,4771028,10532146,1,Dublin / Pleasanton BART,,2191,65,100,3.0,35.3,yes
+941-2852-71,7144 REGIONAL ST,Residential,7395,15350,0,0,1,West Dublin / Pleasanton,,2198,65,100,3.0,35.2,yes
+941-2852-58,7910 REGIONAL CMN,Residential,7305,15355,2493501,10503338,1,West Dublin / Pleasanton,,2198,65,100,3.0,35.2,yes
+941-210-10-2,6830 VILLAGE PKWY,Commercial,3600,15281,612000,433500,1,West Dublin / Pleasanton,,2250,65,100,3.0,35.1,yes
+986-57-93,,Residential,1890,15159,0,0,1,Dublin / Pleasanton BART,,2251,65,100,3.0,34.8,yes
+986-54-135,,Residential,7395,15065,0,0,1,Dublin / Pleasanton BART,,1783,65,100,3.0,34.6,yes
+986-54-133,5671 STERLING ST,Residential,7305,15060,2667111,6191293,1,Dublin / Pleasanton BART,,1783,65,100,3.0,34.6,yes
+941-210-12,,Government,0300,14622,0,0,1,West Dublin / Pleasanton,,2087,65,100,3.0,33.6,no (public or institutional)
+986-61-15,5540 BARREL CT,Residential,7090,14599,0,0,1,Dublin / Pleasanton BART,,2148,65,100,3.0,33.5,yes
+986-54-8,,Residential,7395,14452,0,0,1,Dublin / Pleasanton BART,,1744,65,100,3.0,33.2,yes
+986-54-13,,Residential,7395,14425,0,0,1,Dublin / Pleasanton BART,,2151,65,100,3.0,33.1,yes
+986-54-186,5521 EL DORADO LN,Residential,7395,13662,4247906,8719898,1,Dublin / Pleasanton BART,,2200,65,100,3.0,31.4,yes
+986-54-213,5509 EL DORADO LN,Residential,7395,13630,4050282,7931640,1,Dublin / Pleasanton BART,,2207,65,100,3.0,31.3,yes
+986-56-29,5820 CADENCE AVE,Residential,7395,13641,2386320,6057115,1,Dublin / Pleasanton BART,,1725,65,100,3.0,31.3,yes
+986-46-2,,Residential,7090,13612,0,0,1,Dublin / Pleasanton BART,,1414,65,100,3.0,31.2,yes
+986-56-88,5802 CADENCE AVE,Residential,7395,13495,2229204,5195592,1,Dublin / Pleasanton BART,,1689,65,100,3.0,31.0,yes
+986-56-37,,Residential,7395,13226,0,0,1,Dublin / Pleasanton BART,,1913,65,100,3.0,30.4,yes
+986-56-54,,Residential,7395,13226,0,0,1,Dublin / Pleasanton BART,,1950,65,100,3.0,30.4,yes
+986-56-30,5857 CADENCE AVE,Residential,7305,13227,2100268,5330876,1,Dublin / Pleasanton BART,,1913,65,100,3.0,30.4,yes
+986-56-47,5875 CADENCE AVE,Residential,7305,13227,2205107,5100736,1,Dublin / Pleasanton BART,,1950,65,100,3.0,30.4,yes
+986-56-63,,Residential,7395,13101,0,0,1,Dublin / Pleasanton BART,,1832,65,100,3.0,30.1,yes
+986-56-80,5783 COLUMBUS ST,Residential,7395,13121,2258290,5269566,1,Dublin / Pleasanton BART,,2031,65,100,3.0,30.1,yes
+986-56-55,5876 CADENCE AVE,Residential,7305,13103,2657385,6196887,1,Dublin / Pleasanton BART,,1832,65,100,3.0,30.1,yes
+986-61-121,5501 STOUT ST,Residential,7305,13094,3316268,7751633,1,Dublin / Pleasanton BART,,1967,65,100,3.0,30.1,yes
+986-61-131,5519H STOUT ST,Residential,7090,13087,0,0,1,Dublin / Pleasanton BART,,1967,65,100,3.0,30.0,yes
+986-70-54,5402 ARNOLD RD,Residential,7090,13069,0,0,1,Dublin / Pleasanton BART,,2413,65,100,3.0,30.0,yes
+986-70-44,5402 ARNOLD RD,Residential,7305,13070,3443045,8044002,1,Dublin / Pleasanton BART,,2413,65,100,3.0,30.0,yes
+986-70-34,5398 ARNOLD RD,Residential,7090,13028,3169037,7404382,1,Dublin / Pleasanton BART,,2273,65,100,3.0,29.9,yes
+986-70-111,5472 MELISSA LN,Residential,7395,12994,2924738,6584188,1,Dublin / Pleasanton BART,,2272,65,100,3.0,29.8,yes
+986-56-46,,Residential,7395,12942,0,0,1,Dublin / Pleasanton BART,,1774,65,100,3.0,29.7,yes
+986-56-40,5848 CADENCE AVE,Residential,7305,12943,2423078,5653662,1,Dublin / Pleasanton BART,,1774,65,100,3.0,29.7,yes
+986-54-16,,Residential,7395,12862,0,0,1,Dublin / Pleasanton BART,,1971,65,100,3.0,29.5,yes
+986-66-10,,Residential,7090,12812,0,0,1,Dublin / Pleasanton BART,,2613,65,100,3.0,29.4,yes
+986-56-97,,Residential,7395,12721,0,0,1,Dublin / Pleasanton BART,,1809,65,100,3.0,29.2,yes
+986-56-89,5701 BRIO RD,Residential,7305,12722,2697122,6301503,1,Dublin / Pleasanton BART,,1809,65,100,3.0,29.2,yes
+986-54-7,,Residential,7395,12678,0,0,1,Dublin / Pleasanton BART,,1741,65,100,3.0,29.1,yes
+986-56-72,,Residential,7395,12621,0,0,1,Dublin / Pleasanton BART,,1899,65,100,3.0,29.0,yes
+986-56-64,5771 COLUMBUS ST,Residential,7305,12626,2477288,5780301,1,Dublin / Pleasanton BART,,1899,65,100,3.0,29.0,yes
+986-54-229,,Residential,7395,12336,0,0,1,Dublin / Pleasanton BART,,1783,65,100,3.0,28.3,yes
+986-54-221,5672 EL DORADO LN,Residential,7305,12329,2382474,5725039,1,Dublin / Pleasanton BART,,1783,65,100,3.0,28.3,yes
+986-54-155,5582 EL DORADO LN,Residential,7395,12267,2234142,6304224,1,Dublin / Pleasanton BART,,2030,65,100,3.0,28.2,yes
+986-56-20,,Residential,7395,12226,0,0,1,Dublin / Pleasanton BART,,1853,65,100,3.0,28.1,yes
+986-56-13,5702 BRIO RD,Residential,7305,12227,2019379,5620580,1,Dublin / Pleasanton BART,,1853,65,100,3.0,28.1,yes
+986-61-13,5641 IRON HORSE PKWY,Residential,7090,12140,0,0,1,Dublin / Pleasanton BART,,2272,65,100,3.0,27.9,yes
+986-70-74,5433 MELISSA LN,Residential,7090,12086,2919282,6825519,1,Dublin / Pleasanton BART,,2163,65,100,3.0,27.7,yes
+986-54-165,,Residential,7395,11777,0,0,1,Dublin / Pleasanton BART,,1807,65,100,3.0,27.0,yes
+986-70-147,5438 MELISSA LN,Residential,7090,11763,0,0,1,Dublin / Pleasanton BART,,2111,65,100,3.0,27.0,yes
+986-54-162,5666 EL DORADO LN,Residential,7305,11765,2074547,6661479,1,Dublin / Pleasanton BART,,1807,65,100,3.0,27.0,yes
+986-70-146,5438 MELISSA LN,Residential,7305,11765,3303824,7710147,1,Dublin / Pleasanton BART,,2111,65,100,3.0,27.0,yes
+986-57-14,,Residential,1190,11652,0,0,1,Dublin / Pleasanton BART,,2244,65,100,3.0,26.8,yes
+986-61-120,5589H DUBLIN BLVD,Residential,7090,11615,0,0,1,Dublin / Pleasanton BART,,1806,65,100,3.0,26.7,yes
+986-61-119,5577 DUBLIN BLVD,Residential,7305,11614,2730941,6389413,1,Dublin / Pleasanton BART,,1806,65,100,3.0,26.7,yes
+986-66-14,,Residential,7090,11585,0,0,1,Dublin / Pleasanton BART,,2415,65,100,3.0,26.6,yes
+986-54-48,5576 EL DORADO LN,Residential,7395,11556,1897696,5946204,1,Dublin / Pleasanton BART,,2099,65,100,3.0,26.5,yes
+986-54-145,5598 EL DORADO LN,Residential,7395,11556,2170353,6803030,1,Dublin / Pleasanton BART,,1938,65,100,3.0,26.5,yes
+986-61-5,,Residential,7090,11553,0,0,1,Dublin / Pleasanton BART,,1873,65,100,3.0,26.5,yes
+986-61-93,5521H STOUT ST,Residential,7090,11494,2967467,6938382,1,Dublin / Pleasanton BART,,2043,65,100,3.0,26.4,yes
+986-70-120,5450 ARNOLD RD,Residential,7090,11508,0,0,1,Dublin / Pleasanton BART,,2590,65,100,3.0,26.4,yes
+986-70-112,5450 ARNOLD RD,Residential,7305,11509,5484262,12797550,1,Dublin / Pleasanton BART,,2590,65,100,3.0,26.4,yes
+986-61-111,5518 STOUT ST,Residential,7090,11459,0,0,1,Dublin / Pleasanton BART,,1899,65,100,3.0,26.3,yes
+986-61-103,5518 STOUT ST,Residential,7305,11460,2522163,5924458,1,Dublin / Pleasanton BART,,1899,65,100,3.0,26.3,yes
+986-70-63,5473 MELISSA LN,Residential,7090,11355,0,0,1,Dublin / Pleasanton BART,,2369,65,100,3.0,26.1,yes
+986-70-55,5487 MELISSA LN,Residential,7305,11357,2801204,6536765,1,Dublin / Pleasanton BART,,2369,65,100,3.0,26.1,yes
+986-46-9,,Residential,7090,11313,0,0,1,Dublin / Pleasanton BART,,1466,65,100,3.0,26.0,yes
+986-61-82,5550H BARREL CT,Residential,7090,11027,2997764,6832445,1,Dublin / Pleasanton BART,,2123,65,100,3.0,25.3,yes
+986-61-102,5520 STOUT ST,Residential,7090,10979,2400327,5629202,1,Dublin / Pleasanton BART,,1987,65,100,3.0,25.2,yes
+986-61-140,5569H DUBLIN BLVD,Residential,7090,10842,0,0,1,Dublin / Pleasanton BART,,1863,65,100,3.0,24.9,yes
+986-61-132,5569 DUBLIN BLVD,Residential,7305,10844,2708162,6324351,1,Dublin / Pleasanton BART,,1863,65,100,3.0,24.9,yes
+986-61-6,,Residential,7090,10753,0,0,1,Dublin / Pleasanton BART,,2002,65,100,3.0,24.7,yes
+986-46-42,,Residential,7090,10651,0,0,1,Dublin / Pleasanton BART,,1785,65,100,3.0,24.5,yes
+986-46-35,5900 DUBLIN BLVD,Residential,7305,10650,1882784,4392418,1,Dublin / Pleasanton BART,,1785,65,100,3.0,24.4,yes
+986-57-92,,Residential,1890,10528,0,0,1,Dublin / Pleasanton BART,,2451,65,100,3.0,24.2,yes
+986-70-92,5471 DUBLIN BLVD,Residential,7090,10542,0,0,1,Dublin / Pleasanton BART,,2067,65,100,3.0,24.2,yes
+986-70-84,5485 DUBLIN BLVD,Residential,7305,10544,2383453,5572510,1,Dublin / Pleasanton BART,,2067,65,100,3.0,24.2,yes
+986-70-43,5416 SAFFRON WAY,Residential,7090,10480,2681188,6037164,1,Dublin / Pleasanton BART,,2242,65,100,3.0,24.1,yes
+986-66-114,5862 SILVER PL,Residential,7090,10412,2399825,5571270,1,Dublin / Pleasanton BART,,2450,65,100,3.0,23.9,yes
+986-61-42,5598H BARREL AVE,Residential,7090,10385,0,0,1,Dublin / Pleasanton BART,,2081,65,100,3.0,23.8,yes
+986-61-34,5598 BARREL AVE,Residential,7305,10388,2444990,5704982,1,Dublin / Pleasanton BART,,2081,65,100,3.0,23.8,yes
+986-46-87,,Residential,7090,10298,0,0,1,Dublin / Pleasanton BART,,1533,65,100,3.0,23.6,yes
+986-46-85,5668 CAMPBELL LN,Residential,7305,10300,2138922,5123366,1,Dublin / Pleasanton BART,,1533,65,100,3.0,23.6,yes
+986-66-85,,Residential,7090,10174,0,0,1,Dublin / Pleasanton BART,,2560,65,100,3.0,23.4,yes
+986-66-82,5517 HOLLY BAY AVE,Residential,7305,10173,2305525,5351502,1,Dublin / Pleasanton BART,,2560,65,100,3.0,23.4,yes
+986-61-149,5539H DUBLIN BLVD,Residential,7090,10151,2771845,6475873,1,Dublin / Pleasanton BART,,1930,65,100,3.0,23.3,yes
+986-66-57,5571 HOLLY BAY AVE,Residential,7090,10130,1873372,4373114,1,Dublin / Pleasanton BART,,2480,65,100,3.0,23.3,yes
+986-66-50,5587 HOLLY BAY AVE,Residential,7090,10105,2276272,5309181,1,Dublin / Pleasanton BART,,2464,65,100,3.0,23.2,yes
+986-66-64,,Residential,7395,10104,0,0,1,Dublin / Pleasanton BART,,2498,65,100,3.0,23.2,yes
+986-66-71,5547 HOLLY BAY AVE,Residential,7090,10109,2268069,5291264,1,Dublin / Pleasanton BART,,2511,65,100,3.0,23.2,yes
+986-66-63,5526 SILVER WAY,Residential,7305,10103,2238632,5227086,1,Dublin / Pleasanton BART,,2498,65,100,3.0,23.2,yes
+986-66-78,5537 HOLLY BAY AVE,Residential,7090,10050,2294141,5352096,1,Dublin / Pleasanton BART,,2538,65,100,3.0,23.1,yes
+986-46-34,,Residential,7090,10015,0,0,1,Dublin / Pleasanton BART,,1691,65,100,3.0,23.0,yes
+986-46-27,5850 DUBLIN BLVD,Residential,7305,10017,1951408,4258371,1,Dublin / Pleasanton BART,,1691,65,100,3.0,23.0,yes
+941-2852-1,7144 REGIONAL ST,Residential,7390,9910,0,0,1,West Dublin / Pleasanton,,2328,65,100,3.0,22.7,yes
+986-61-2,,Residential,7090,9910,0,0,1,Dublin / Pleasanton BART,,2148,65,100,3.0,22.7,yes
+986-61-3,,Residential,7090,9909,0,0,1,Dublin / Pleasanton BART,,2183,65,100,3.0,22.7,yes
+986-61-163,5501H DUBLIN BLVD,Residential,7090,9815,2568370,6000011,1,Dublin / Pleasanton BART,,1992,65,100,3.0,22.5,yes
+986-70-83,5465 DUBLIN BLVD,Residential,7090,9821,2478278,5793836,1,Dublin / Pleasanton BART,,2140,65,100,3.0,22.5,yes
+986-66-92,5612 GLASS RD,Residential,7090,9789,2278061,5297861,1,Dublin / Pleasanton BART,,2591,65,100,3.0,22.5,yes
+986-46-60,,Residential,7090,9744,0,0,1,Dublin / Pleasanton BART,,1567,65,100,3.0,22.4,yes
+986-46-53,5675 MELODIA CIR,Residential,7305,9745,2066741,4821729,1,Dublin / Pleasanton BART,,1567,65,100,3.0,22.4,yes
+986-66-205,,Residential,7395,9693,0,0,1,Dublin / Pleasanton BART,,2398,65,100,3.0,22.3,yes
+986-66-199,5538 HOLLY BAY AVE,Residential,7305,9692,4055718,9463354,1,Dublin / Pleasanton BART,,2398,65,100,3.0,22.3,yes
+986-66-198,5552 HOLLY BAY AVE,Residential,7395,9618,4049172,9448074,1,Dublin / Pleasanton BART,,2368,65,100,3.0,22.1,yes
+986-60-14,,Residential,7395,9581,0,0,1,Dublin / Pleasanton BART,,2432,65,100,3.0,22.0,yes
+986-66-15,,Residential,7090,9493,0,0,1,Dublin / Pleasanton BART,,2384,65,100,3.0,21.8,yes
+986-61-4,,Residential,7090,9436,0,0,1,Dublin / Pleasanton BART,,1947,65,100,3.0,21.7,yes
+986-57-65,,Residential,1890,9460,0,0,1,Dublin / Pleasanton BART,,2406,65,100,3.0,21.7,yes
+941-2852-43,7144 REGIONAL ST,Residential,7395,9407,0,0,1,West Dublin / Pleasanton,,2358,65,100,3.0,21.6,yes
+941-2852-35,7985 REGIONAL CMN,Residential,7305,9408,1276612,6423695,1,West Dublin / Pleasanton,,2358,65,100,3.0,21.6,yes
+986-54-220,,Residential,7395,9412,0,0,1,Dublin / Pleasanton BART,,1928,65,100,3.0,21.6,yes
+986-54-214,5739 EL DORADO LN,Residential,7305,9413,1964445,4583706,1,Dublin / Pleasanton BART,,1928,65,100,3.0,21.6,yes
+986-60-210,,Residential,7090,9400,0,0,1,Dublin / Pleasanton BART,,2472,65,100,3.0,21.6,yes
+986-60-204,5690 METROSE CT,Residential,7305,9402,2396935,5593098,1,Dublin / Pleasanton BART,,2472,65,100,3.0,21.6,yes
+986-66-121,,Residential,7090,9362,0,0,1,Dublin / Pleasanton BART,,2618,65,100,3.0,21.5,yes
+986-66-212,,Residential,7395,9379,0,0,1,Dublin / Pleasanton BART,,2427,65,100,3.0,21.5,yes
+986-66-118,5767 IRON HORSE PKWY,Residential,7305,9363,1969474,4595444,1,Dublin / Pleasanton BART,,2618,65,100,3.0,21.5,yes
+986-66-207,5709 IRON HORSE PKWY,Residential,7305,9378,1903444,4441369,1,Dublin / Pleasanton BART,,2427,65,100,3.0,21.5,yes
+986-54-193,,Residential,7395,9084,0,0,1,Dublin / Pleasanton BART,,1922,65,100,3.0,20.9,yes
+986-54-187,5707 EL DORADO LN,Residential,7305,9086,1809923,4782239,1,Dublin / Pleasanton BART,,1922,65,100,3.0,20.9,yes
+986-60-231,5825 STERLING ST,Residential,7090,9068,2211705,5362850,1,Dublin / Pleasanton BART,,2558,65,100,3.0,20.8,yes
+986-60-252,,Residential,7090,8928,0,0,1,Dublin / Pleasanton BART,,2292,65,100,3.0,20.5,yes
+986-60-246,5710 IRON HORSE PKWY,Residential,7305,8929,4460522,10412834,1,Dublin / Pleasanton BART,,2292,65,100,3.0,20.5,yes
+986-66-191,5562 HOLLY BAY AVE,Residential,7395,8865,3981104,8622578,1,Dublin / Pleasanton BART,,2353,65,100,3.0,20.4,yes
+986-60-238,,Residential,7090,8756,0,0,1,Dublin / Pleasanton BART,,2326,65,100,3.0,20.1,yes
+986-60-232,5695 VANGUARD WAY,Residential,7305,8757,2446487,5714735,1,Dublin / Pleasanton BART,,2326,65,100,3.0,20.1,yes
+986-54-9,,Residential,7395,8729,0,0,1,Dublin / Pleasanton BART,,1855,65,100,3.0,20.0,yes
+986-66-128,5580 CENTRAL PKWY,Residential,7090,8712,1969475,4590347,1,Dublin / Pleasanton BART,,2632,65,100,3.0,20.0,yes
+986-54-179,,Residential,7395,8670,0,0,1,Dublin / Pleasanton BART,,2013,65,100,3.0,19.9,yes
+986-60-189,5728 KEMPER PL,Residential,7090,8666,4342742,10150240,1,Dublin / Pleasanton BART,,2285,65,100,3.0,19.9,yes
+986-54-173,5699 CARNABY WAY,Residential,7305,8672,1441243,4659856,1,Dublin / Pleasanton BART,,2013,65,100,3.0,19.9,yes
+986-60-154,,Residential,7090,8672,0,0,1,Dublin / Pleasanton BART,,2637,65,100,3.0,19.9,yes
+986-60-175,,Residential,7090,8680,0,0,1,Dublin / Pleasanton BART,,2636,65,100,3.0,19.9,yes
+986-60-148,5610 CENTRAL PKWY,Residential,7305,8674,2154740,5030931,1,Dublin / Pleasanton BART,,2637,65,100,3.0,19.9,yes
+986-60-169,5630 CENTRAL PKWY,Residential,7305,8682,2028993,4735477,1,Dublin / Pleasanton BART,,2636,65,100,3.0,19.9,yes
+986-54-6,,Residential,7395,8614,0,0,1,Dublin / Pleasanton BART,,1870,65,100,3.0,19.8,yes
+986-54-12,,Residential,7395,8600,0,0,1,Dublin / Pleasanton BART,,2164,65,100,3.0,19.7,yes
+986-54-206,,Residential,7395,8546,0,0,1,Dublin / Pleasanton BART,,2020,65,100,3.0,19.6,yes
+986-54-200,5737 STERLING ST,Residential,7305,8547,2000638,4667920,1,Dublin / Pleasanton BART,,2020,65,100,3.0,19.6,yes
+986-60-196,5720 EL DORADO LN,Residential,7090,8394,4078846,9532516,1,Dublin / Pleasanton BART,,2286,65,100,3.0,19.3,yes
+986-60-245,,Residential,7090,8410,0,0,1,Dublin / Pleasanton BART,,2291,65,100,3.0,19.3,yes
+986-60-239,5721 EL DORADO LN,Residential,7305,8411,4444848,10368912,1,Dublin / Pleasanton BART,,2291,65,100,3.0,19.3,yes
+941-1500-15-26,6775 GOLDEN GATE DR,Residential,7000,6976,812640,0,1,West Dublin / Pleasanton,,879,75,120,3.5,19.2,yes
+986-54-172,,Residential,7395,8361,0,0,1,Dublin / Pleasanton BART,,2034,65,100,3.0,19.2,yes
+986-61-16,5534 SAFFRON WAY,Residential,7090,8349,0,0,1,Dublin / Pleasanton BART,,2025,65,100,3.0,19.2,yes
+986-61-71,5510H BARREL CT,Residential,7090,8364,4699478,10963844,1,Dublin / Pleasanton BART,,2229,65,100,3.0,19.2,yes
+986-54-166,5597 EL DORADO LN,Residential,7305,8363,2077220,5193128,1,Dublin / Pleasanton BART,,2034,65,100,3.0,19.2,yes
+986-66-233,5592 HOLLY BAY AVE,Residential,7090,8305,3723240,8721160,1,Dublin / Pleasanton BART,,2315,65,100,3.0,19.1,yes
+986-66-219,5582 HOLLY BAY AVE,Residential,7395,8278,3735326,8715764,1,Dublin / Pleasanton BART,,2334,65,100,3.0,19.0,yes
+986-66-226,5699 IRON HORSE PKWY,Residential,7395,8141,3799500,8865500,1,Dublin / Pleasanton BART,,2301,65,100,3.0,18.7,yes
+986-60-147,,Residential,7090,8061,0,0,1,Dublin / Pleasanton BART,,2465,65,100,3.0,18.5,yes
+986-60-141,5650 LEXINGTON AVE,Residential,7305,8062,2115074,4937853,1,Dublin / Pleasanton BART,,2465,65,100,3.0,18.5,yes
+941-1401-6-1,,Commercial,3000,7993,114158,0,1,West Dublin / Pleasanton,,1959,65,100,3.0,18.3,yes
+986-60-161,,Residential,7090,7969,0,0,1,Dublin / Pleasanton BART,,2468,65,100,3.0,18.3,yes
+986-60-182,,Residential,7090,7970,0,0,1,Dublin / Pleasanton BART,,2375,65,100,3.0,18.3,yes
+986-60-155,5652 LEXINGTON AVE,Residential,7305,7970,2105645,4608257,1,Dublin / Pleasanton BART,,2468,65,100,3.0,18.3,yes
+986-60-176,5730 KEMPER PL,Residential,7305,7971,2079651,4865367,1,Dublin / Pleasanton BART,,2375,65,100,3.0,18.3,yes
+986-46-1,,Residential,7090,7871,0,0,1,Dublin / Pleasanton BART,,1469,65,100,3.0,18.1,yes
+986-57-94,,Residential,1890,7878,0,0,1,Dublin / Pleasanton BART,,2168,65,100,3.0,18.1,yes
+986-60-140,,Residential,7090,7898,0,0,1,Dublin / Pleasanton BART,,2479,65,100,3.0,18.1,yes
+986-60-135,5750 IRON HORSE PKWY,Residential,7305,7899,1980062,4623720,1,Dublin / Pleasanton BART,,2479,65,100,3.0,18.1,yes
+986-54-199,5685 CARNABY WAY,Residential,7395,7845,1401313,3786565,1,Dublin / Pleasanton BART,,2040,65,100,3.0,18.0,yes
+941-2852-79,7144 REGIONAL ST,Residential,7395,7805,1578366,5192960,1,West Dublin / Pleasanton,,2164,65,100,3.0,17.9,yes
+986-60-168,,Residential,7090,7581,0,0,1,Dublin / Pleasanton BART,,2479,65,100,3.0,17.4,yes
+986-60-203,,Residential,7090,7579,0,0,1,Dublin / Pleasanton BART,,2483,65,100,3.0,17.4,yes
+986-60-162,5780 EL DORADO LN,Residential,7305,7582,2010156,4699188,1,Dublin / Pleasanton BART,,2479,65,100,3.0,17.4,yes
+986-60-197,5781 EL DORADO LN,Residential,7305,7581,2081721,4866537,1,Dublin / Pleasanton BART,,2483,65,100,3.0,17.4,yes
+986-46-78,,Residential,7090,7500,0,0,1,Dublin / Pleasanton BART,,1383,65,100,3.0,17.2,yes
+986-46-72,5550 CAMPBELL LN,Residential,7305,7502,1727984,4031746,1,Dublin / Pleasanton BART,,1383,65,100,3.0,17.2,yes
+986-54-10,,Residential,7395,7254,0,0,1,Dublin / Pleasanton BART,,2031,65,100,3.0,16.7,yes
+986-57-8,,Residential,1190,7210,0,0,1,Dublin / Pleasanton BART,,2173,65,100,3.0,16.6,yes
+986-66-107,5723 IRON HORSE PKWY,Residential,7090,7152,1598340,3718512,1,Dublin / Pleasanton BART,,2519,65,100,3.0,16.4,yes
+986-70-102,5457 MELISSA LN,Residential,7090,6964,1452629,3394385,1,Dublin / Pleasanton BART,,2229,65,100,3.0,16.0,yes
+986-66-2,,Residential,7090,6943,0,0,1,Dublin / Pleasanton BART,,2587,65,100,3.0,15.9,yes
+986-66-13,,Residential,7090,6918,0,0,1,Dublin / Pleasanton BART,,2469,65,100,3.0,15.9,yes
+941-1560-10-1,6558 DONLON WAY,Government,0300,6891,0,0,1,West Dublin / Pleasanton,,2630,65,100,3.0,15.8,no (public or institutional)
+986-66-102,5502 HOLLY BAY AVE,Residential,7090,6720,3218994,7510434,1,Dublin / Pleasanton BART,,2468,65,100,3.0,15.4,yes
+986-46-66,5613 MELODIA CIR,Residential,7090,6303,1508584,3536964,1,Dublin / Pleasanton BART,,1562,65,100,3.0,14.5,yes
+986-46-5,,Residential,7090,6220,0,0,1,Dublin / Pleasanton BART,,1852,65,100,3.0,14.3,yes
+941-1401-6-2,,Commercial,3000,6116,12074,0,1,West Dublin / Pleasanton,,1919,65,100,3.0,14.0,yes
+986-70-136,5520 SAFFRON WAY,Residential,7395,6038,1411030,3292566,1,Dublin / Pleasanton BART,,2092,65,100,3.0,13.9,yes
+986-57-2,,Residential,1190,5818,0,0,1,Dublin / Pleasanton BART,,1966,65,100,3.0,13.4,yes
+986-61-154,5593 BARREL AVE,Residential,7090,5807,2897342,6747908,1,Dublin / Pleasanton BART,,2199,65,100,3.0,13.3,yes
+986-46-8,,Residential,7090,4747,0,0,1,Dublin / Pleasanton BART,,1308,75,120,3.5,13.1,yes
+941-2852-19,7144 REGIONAL ST,Residential,7395,5538,0,0,1,West Dublin / Pleasanton,,2523,65,100,3.0,12.7,yes
+941-2852-14,7947 REGIONAL CMN,Residential,7305,5539,1453504,4420966,1,West Dublin / Pleasanton,,2523,65,100,3.0,12.7,yes
+986-46-4,,Residential,7090,5545,0,0,1,Dublin / Pleasanton BART,,1651,65,100,3.0,12.7,yes
+986-56-2,,Residential,7090,5514,0,0,1,Dublin / Pleasanton BART,,1976,65,100,3.0,12.7,yes
+986-61-9,,Residential,7090,5534,0,0,1,Dublin / Pleasanton BART,,2263,65,100,3.0,12.7,yes
+986-57-13,,Residential,1190,5497,0,0,1,Dublin / Pleasanton BART,,2038,65,100,3.0,12.6,yes
+986-70-5,5446 MELISSA LN,Residential,7090,5471,0,0,1,Dublin / Pleasanton BART,,2251,65,100,3.0,12.6,yes
+986-61-62,5553 BARREL CT,Residential,7090,5435,0,0,1,Dublin / Pleasanton BART,,2262,65,100,3.0,12.5,yes
+986-61-58,5559 BARREL CT,Residential,7305,5434,2594708,6054394,1,Dublin / Pleasanton BART,,2262,65,100,3.0,12.5,yes
+986-70-97,5463 MELISSA LN,Residential,7090,5399,1399370,3268521,1,Dublin / Pleasanton BART,,2330,65,100,3.0,12.4,yes
+941-1550-2-2,,Government,0300,5338,0,0,1,West Dublin / Pleasanton,,2520,65,100,3.0,12.3,no (public or institutional)
+941-2849-18,11960 CARSTEN CT,Residential,1800,5247,540000,1260000,1,West Dublin / Pleasanton,,2474,65,100,3.0,12.0,yes
+986-61-47,5589 BARREL AVE,Residential,7090,5154,2183280,5094254,1,Dublin / Pleasanton BART,,2213,65,100,3.0,11.8,yes
+986-61-52,5573 BARREL AVE,Residential,7090,5155,2364712,5517142,1,Dublin / Pleasanton BART,,2226,65,100,3.0,11.8,yes
+986-61-57,5569H BARREL AVE,Residential,7090,5133,2223830,5188496,1,Dublin / Pleasanton BART,,2247,65,100,3.0,11.8,yes
+986-59-44,5835 BEECHWOOD LOOP,Residential,1800,5117,425228,992348,1,Dublin / Pleasanton BART,,2599,65,100,3.0,11.7,yes
+941-2849-7,11887 DUBLIN BLVD,Residential,1190,5011,0,0,1,West Dublin / Pleasanton,,2312,65,100,3.0,11.5,yes
+986-46-52,5631 MELODIA CIR,Residential,7090,5015,1271580,2969370,1,Dublin / Pleasanton BART,,1659,65,100,3.0,11.5,yes
+986-46-71,5609 MELODIA CIR,Residential,7090,4914,1094274,2776649,1,Dublin / Pleasanton BART,,1483,65,100,3.0,11.3,yes
+941-2852-2,7144 REGIONAL ST,Residential,7390,4852,0,0,1,West Dublin / Pleasanton,,2482,65,100,3.0,11.1,yes
+941-2849-48,11887 DUBLIN BLVD,Residential,1890,4771,0,0,1,West Dublin / Pleasanton,,2435,65,100,3.0,11.0,yes
+986-54-11,,Residential,7395,4800,0,0,1,Dublin / Pleasanton BART,,2003,65,100,3.0,11.0,yes
+941-2849-56,6591 DONLON WAY,Residential,1800,4738,488546,1139941,1,West Dublin / Pleasanton,,2629,65,100,3.0,10.9,yes
+941-550-24,6085 SCARLETT CT,Commercial,8200,4696,270504,0,1,Dublin / Pleasanton BART,,1353,65,100,3.0,10.8,yes
+986-46-47,5651 MELODIA CIR,Residential,7090,4665,1174935,2741066,1,Dublin / Pleasanton BART,,1724,65,100,3.0,10.7,yes
+986-57-66,,Residential,1890,4596,0,0,1,Dublin / Pleasanton BART,,2327,65,100,3.0,10.6,yes
+941-2849-38,6890 ALAMILLA DR,Residential,1800,4513,457863,1068348,1,West Dublin / Pleasanton,,2532,65,100,3.0,10.4,yes
+986-70-2,,Residential,7090,4463,0,0,1,Dublin / Pleasanton BART,,2102,65,100,3.0,10.2,yes
+941-2849-35-1,6899 ALAMILLA DR,Residential,1800,4389,427271,996966,1,West Dublin / Pleasanton,,2385,65,100,3.0,10.1,yes
+986-70-6,5444 DUBLIN BLVD,Residential,7090,4416,0,0,1,Dublin / Pleasanton BART,,2219,65,100,3.0,10.1,yes
+941-2852-3,7144 REGIONAL ST,Residential,7390,4335,0,0,1,West Dublin / Pleasanton,,2412,65,100,3.0,10.0,yes
+986-59-55,5789 NUGGET WAY,Residential,1800,4348,496062,1157665,1,Dublin / Pleasanton BART,,2540,65,100,3.0,10.0,yes
+986-57-60,,Residential,1890,4218,0,0,1,Dublin / Pleasanton BART,,2408,65,100,3.0,9.7,yes
+941-2849-41-1,6922 ALAMILLA DR,Residential,1800,4166,424855,991407,1,West Dublin / Pleasanton,,2540,65,100,3.0,9.6,yes
+941-2852-4,7144 REGIONAL ST,Residential,7390,4193,0,0,1,West Dublin / Pleasanton,,2356,65,100,3.0,9.6,yes
+986-61-10,,Residential,7090,4050,0,0,1,Dublin / Pleasanton BART,,2101,65,100,3.0,9.3,yes
+986-59-45,5829 BEECHWOOD LOOP,Residential,1800,4036,437487,1020956,1,Dublin / Pleasanton BART,,2607,65,100,3.0,9.3,yes
+986-59-50,5869 NUGGET WAY,Residential,1800,4009,452995,1057027,1,Dublin / Pleasanton BART,,2608,65,100,3.0,9.2,yes
+941-2849-17-1,11936 FRASER WAY,Residential,1800,3956,399696,932626,1,West Dublin / Pleasanton,,2570,65,100,3.0,9.1,yes
+941-2849-44,11923 FRASER WAY,Residential,1800,3934,533700,1245300,1,West Dublin / Pleasanton,,2591,65,100,3.0,9.0,yes
+986-59-51,5855 NUGGET WAY,Residential,1800,3900,422854,986477,1,Dublin / Pleasanton BART,,2591,65,100,3.0,9.0,yes
+986-59-52,5837 NUGGET WAY,Residential,1800,3900,641070,1495830,1,Dublin / Pleasanton BART,,2575,65,100,3.0,9.0,yes
+986-59-53,5821 NUGGET WAY,Residential,1800,3900,453327,1057799,1,Dublin / Pleasanton BART,,2561,65,100,3.0,9.0,yes
+986-59-54,5807 NUGGET WAY,Residential,1800,3900,497401,1160677,1,Dublin / Pleasanton BART,,2548,65,100,3.0,9.0,yes
+941-2849-73,6879 BAIRD ST,Residential,1800,3874,380700,888182,1,West Dublin / Pleasanton,,2510,65,100,3.0,8.9,yes
+941-2849-74,6871 BAIRD ST,Residential,1800,3838,401298,936362,1,West Dublin / Pleasanton,,2491,65,100,3.0,8.8,yes
+986-57-11,,Residential,1190,3847,0,0,1,Dublin / Pleasanton BART,,2115,65,100,3.0,8.8,yes
+941-2849-26,11952 GLASKIN PL,Residential,1800,3772,381792,890728,1,West Dublin / Pleasanton,,2454,65,100,3.0,8.7,yes
+986-59-46,5823 BEECHWOOD LOOP,Residential,1800,3770,414162,967138,1,Dublin / Pleasanton BART,,2620,65,100,3.0,8.7,yes
+986-59-47,5815 BEECHWOOD LOOP,Residential,1800,3770,423890,987217,1,Dublin / Pleasanton BART,,2634,65,100,3.0,8.7,yes
+941-1550-1-2,11991 DUBLIN BLVD,Government,0500,3725,0,0,1,West Dublin / Pleasanton,,2392,65,100,3.0,8.6,no (public or institutional)
+941-2849-43-1,11937 FRASER WAY,Residential,1800,3758,410057,956841,1,West Dublin / Pleasanton,,2544,65,100,3.0,8.6,yes
+941-2849-37-1,6895 ALAMILLA DR,Residential,1800,3710,571169,696056,1,West Dublin / Pleasanton,,2412,65,100,3.0,8.5,yes
+941-2849-33,11951 GLASKIN PL,Residential,1800,3661,396681,925471,1,West Dublin / Pleasanton,,2444,65,100,3.0,8.4,yes
+986-57-12,,Residential,1190,3577,0,0,1,Dublin / Pleasanton BART,,2064,65,100,3.0,8.2,yes
+941-2849-71,6876 ALAMILLA DR,Residential,1800,3492,489600,1142400,1,West Dublin / Pleasanton,,2577,65,100,3.0,8.0,yes
+941-2849-28,11966 GLASKIN PL,Residential,1800,3456,422302,985373,1,West Dublin / Pleasanton,,2334,65,100,3.0,7.9,yes
+986-61-11,,Residential,7090,3435,0,0,1,Dublin / Pleasanton BART,,2058,65,100,3.0,7.9,yes
+941-2849-15-1,11928 FRASER WAY,Residential,1800,3400,377762,881445,1,West Dublin / Pleasanton,,2618,65,100,3.0,7.8,yes
+941-2849-23,11985 CARSTEN CT,Residential,1800,3300,526056,1227464,1,West Dublin / Pleasanton,,2383,65,100,3.0,7.6,yes
+941-2849-24,11967 CARSTEN CT,Residential,1800,3300,386380,901716,1,West Dublin / Pleasanton,,2426,65,100,3.0,7.6,yes
+941-2849-31,11965 GLASKIN PL,Residential,1800,3299,394229,919948,1,West Dublin / Pleasanton,,2311,65,100,3.0,7.6,yes
+941-2849-32,11957 GLASKIN PL,Residential,1800,3296,375151,875273,1,West Dublin / Pleasanton,,2400,65,100,3.0,7.6,yes
+941-2849-58,6870 BAIRD ST,Residential,1800,3300,411478,959919,1,West Dublin / Pleasanton,,2580,65,100,3.0,7.6,yes
+941-2849-59,6878 BAIRD ST,Residential,1800,3300,387566,878594,1,West Dublin / Pleasanton,,2601,65,100,3.0,7.6,yes
+941-2849-68,6927 BAIRD ST,Residential,1800,3300,409584,955775,1,West Dublin / Pleasanton,,2624,65,100,3.0,7.6,yes
+941-2849-69,6913 BAIRD ST,Residential,1800,3300,415148,968797,1,West Dublin / Pleasanton,,2605,65,100,3.0,7.6,yes
+986-46-7,,Residential,7090,3262,0,0,1,Dublin / Pleasanton BART,,1431,65,100,3.0,7.5,yes
+941-2849-21,11992 CARSTEN CT,Residential,1800,3205,459000,1071000,1,West Dublin / Pleasanton,,2367,65,100,3.0,7.4,yes
+941-2852-7,7144 REGIONAL ST,Residential,7390,3204,0,0,1,West Dublin / Pleasanton,,2197,65,100,3.0,7.4,yes
+986-57-75,5772 BARLEY RD,Residential,1800,3223,796466,1866234,1,Dublin / Pleasanton BART,,2363,65,100,3.0,7.4,yes
+941-2852-6,7144 REGIONAL ST,Residential,7390,3191,0,0,1,West Dublin / Pleasanton,,2270,65,100,3.0,7.3,yes
+941-2849-22,11991 CARSTEN CT,Residential,1800,3150,345086,805362,1,West Dublin / Pleasanton,,2342,65,100,3.0,7.2,yes
+986-54-14,,Residential,7395,3123,0,0,1,Dublin / Pleasanton BART,,2035,65,100,3.0,7.2,yes
+986-54-15,,Residential,7395,3123,0,0,1,Dublin / Pleasanton BART,,2046,65,100,3.0,7.2,yes
+941-2849-25,11959 CARSTEN CT,Residential,1800,3093,347621,810916,1,West Dublin / Pleasanton,,2468,65,100,3.0,7.1,yes
+941-2849-19,11968 CARSTEN CT,Residential,1800,3037,340256,794012,1,West Dublin / Pleasanton,,2439,65,100,3.0,7.0,yes
+941-2849-39,6916 ALAMILLA DR,Residential,1800,3031,379154,884694,1,West Dublin / Pleasanton,,2537,65,100,3.0,7.0,yes
+941-2849-70,6907 BAIRD ST,Residential,1800,2984,435000,1015000,1,West Dublin / Pleasanton,,2583,65,100,3.0,6.9,yes
+986-57-76,5852 NOBA RD,Residential,1800,3000,691610,1614128,1,Dublin / Pleasanton BART,,2395,65,100,3.0,6.9,yes
+986-66-5,,Residential,7090,2947,0,0,1,Dublin / Pleasanton BART,,2531,65,100,3.0,6.8,yes
+986-57-27,5819 EL DORADO LN,Residential,1800,2907,395253,922442,1,Dublin / Pleasanton BART,,2019,65,100,3.0,6.7,yes
+986-66-3,,Residential,7090,2926,0,0,1,Dublin / Pleasanton BART,,2470,65,100,3.0,6.7,yes
+986-66-4,,Residential,7090,2919,0,0,1,Dublin / Pleasanton BART,,2504,65,100,3.0,6.7,yes
+986-66-6,,Residential,7090,2939,0,0,1,Dublin / Pleasanton BART,,2583,65,100,3.0,6.7,yes
+941-2849-27,11958 GLASKIN PL,Residential,1800,2860,505205,1178812,1,West Dublin / Pleasanton,,2420,65,100,3.0,6.6,yes
+986-46-3,,Residential,7090,2856,0,0,1,Dublin / Pleasanton BART,,1813,65,100,3.0,6.6,yes
+941-2849-57,6862 BAIRD ST,Residential,1800,2792,305412,712629,1,West Dublin / Pleasanton,,2562,65,100,3.0,6.4,yes
+986-57-28,5835 EL DORADO LN,Residential,1800,2797,393261,917533,1,Dublin / Pleasanton BART,,2050,65,100,3.0,6.4,yes
+986-57-54,5810 NOBA RD,Residential,1800,2778,761800,1777536,1,Dublin / Pleasanton BART,,2328,65,100,3.0,6.4,yes
+986-57-55,5770 BARLEY RD,Residential,1800,2793,747400,1744320,1,Dublin / Pleasanton BART,,2306,65,100,3.0,6.4,yes
+941-2849-20,11986 CARSTEN CT,Residential,1800,2761,343637,801619,1,West Dublin / Pleasanton,,2404,65,100,3.0,6.3,yes
+941-2849-29,11972 GLASKIN PL,Residential,1800,2700,347778,811484,1,West Dublin / Pleasanton,,2326,65,100,3.0,6.2,yes
+941-2849-30,11971 GLASKIN PL,Residential,1800,2700,312654,729411,1,West Dublin / Pleasanton,,2319,65,100,3.0,6.2,yes
+941-2849-45,11915 FRASER WAY,Residential,1800,2705,338913,790876,1,West Dublin / Pleasanton,,2633,65,100,3.0,6.2,yes
+941-2849-60,6886 BAIRD ST,Residential,1800,2700,335598,783182,1,West Dublin / Pleasanton,,2623,65,100,3.0,6.2,yes
+941-2849-72,6882 ALAMILLA DR,Residential,1800,2713,348169,812396,1,West Dublin / Pleasanton,,2547,65,100,3.0,6.2,yes
+986-57-23,5793 EL DORADO LN,Residential,1800,2699,430583,1004694,1,Dublin / Pleasanton BART,,1982,65,100,3.0,6.2,yes
+986-57-101,,Residential,1890,2707,0,0,1,Dublin / Pleasanton BART,,2583,65,100,3.0,6.2,yes
+986-57-105,5859 COLUMBUS ST,Residential,1800,2595,800990,1866740,1,Dublin / Pleasanton BART,,2435,65,100,3.0,6.0,yes
+986-57-36,5788 HUNTLEY AVE,Residential,1800,2591,348882,813692,1,Dublin / Pleasanton BART,,2118,65,100,3.0,5.9,yes
+986-57-117,5865 EL DORADO LN,Residential,1800,2575,395253,922773,1,Dublin / Pleasanton BART,,2110,65,100,3.0,5.9,yes
+986-57-141,5867 COLUMBUS ST,Residential,1800,2578,738014,1722108,1,Dublin / Pleasanton BART,,2516,65,100,3.0,5.9,yes
+986-57-40,5762 HUNTLEY AVE,Residential,1800,2507,379134,884683,1,Dublin / Pleasanton BART,,2068,65,100,3.0,5.8,yes
+986-57-126,5821 CORBIN ST,Residential,1800,2526,746344,1740440,1,Dublin / Pleasanton BART,,2370,65,100,3.0,5.8,yes
+986-57-67,5796 STERLING ST,Residential,1800,2522,378890,883850,1,Dublin / Pleasanton BART,,2372,65,100,3.0,5.8,yes
+986-57-35,5800 HUNTLEY AVE,Residential,1800,2489,377414,880632,1,Dublin / Pleasanton BART,,2140,65,100,3.0,5.7,yes
+986-57-133,5827 CORBIN ST,Residential,1800,2491,684516,1589846,1,Dublin / Pleasanton BART,,2443,65,100,3.0,5.7,yes
+986-57-80,5876 NUGGET WAY,Residential,1800,2471,459000,1071000,1,Dublin / Pleasanton BART,,2518,65,100,3.0,5.7,yes
+986-57-85,5836 NUGGET WAY,Residential,1800,2481,351047,819111,1,Dublin / Pleasanton BART,,2467,65,100,3.0,5.7,yes
+986-57-113,5801 COLUMBUS ST,Residential,1800,2431,425932,993661,1,Dublin / Pleasanton BART,,2198,65,100,3.0,5.6,yes
+986-57-118,5822 HUNTLEY AVE,Residential,1800,2438,384764,896938,1,Dublin / Pleasanton BART,,2192,65,100,3.0,5.6,yes
+986-57-64,,Residential,1890,2415,0,0,1,Dublin / Pleasanton BART,,2381,65,100,3.0,5.5,yes
+986-57-134,5880 NUGGET WAY,Residential,1800,2391,347478,810633,1,Dublin / Pleasanton BART,,2530,65,100,3.0,5.5,yes
+941-2849-6,11887 DUBLIN BLVD,Government,0500,2365,0,0,1,West Dublin / Pleasanton,,2460,65,100,3.0,5.4,no (public or institutional)
+986-57-72,5792 BARLEY RD,Residential,1800,2335,785088,1837334,1,Dublin / Pleasanton BART,,2339,65,100,3.0,5.4,yes
+986-57-73,5786 BARLEY RD,Residential,1800,2341,729536,1702252,1,Dublin / Pleasanton BART,,2347,65,100,3.0,5.4,yes
+986-57-74,5780 BARLEY RD,Residential,1800,2341,750954,1756778,1,Dublin / Pleasanton BART,,2355,65,100,3.0,5.4,yes
+986-57-78,5838 NOBA RD,Residential,1800,2341,687148,1603418,1,Dublin / Pleasanton BART,,2420,65,100,3.0,5.4,yes
+986-57-79-1,5832 NOBA RD,Residential,1800,2338,680454,1584010,1,Dublin / Pleasanton BART,,2431,65,100,3.0,5.4,yes
+986-57-131,5835 CORBIN ST,Residential,1800,2341,699418,1631976,1,Dublin / Pleasanton BART,,2468,65,100,3.0,5.4,yes
+986-57-132,5831 CORBIN ST,Residential,1800,2344,902700,2106300,1,Dublin / Pleasanton BART,,2455,65,100,3.0,5.4,yes
+986-57-136,5892 NUGGET WAY,Residential,1800,2357,351382,814315,1,Dublin / Pleasanton BART,,2554,65,100,3.0,5.4,yes
+986-57-137,5898 NUGGET WAY,Residential,1800,2368,357517,834394,1,Dublin / Pleasanton BART,,2566,65,100,3.0,5.4,yes
+986-57-138,5885 COLUMBUS ST,Residential,1800,2370,480420,1120980,1,Dublin / Pleasanton BART,,2608,65,100,3.0,5.4,yes
+986-57-77,5846 NOBA RD,Residential,1800,2317,785998,1834148,1,Dublin / Pleasanton BART,,2409,65,100,3.0,5.3,yes
+986-57-125,5819 HUNTLEY AVE,Residential,1800,2327,352084,821531,1,Dublin / Pleasanton BART,,2282,65,100,3.0,5.3,yes
+986-57-15,5762 STERLING ST,Residential,1800,2258,850680,1984920,1,Dublin / Pleasanton BART,,2232,65,100,3.0,5.2,yes
+986-57-16,5750 STERLING ST,Residential,1800,2258,437081,1019856,1,Dublin / Pleasanton BART,,2200,65,100,3.0,5.2,yes
+986-57-17,5738 STERLING ST,Residential,1800,2258,368477,859626,1,Dublin / Pleasanton BART,,2167,65,100,3.0,5.2,yes
+986-57-18,5732 STERLING ST,Residential,1800,2258,358264,835835,1,Dublin / Pleasanton BART,,2135,65,100,3.0,5.2,yes
+986-57-19,5720 STERLING ST,Residential,1800,2258,358410,830601,1,Dublin / Pleasanton BART,,2103,65,100,3.0,5.2,yes
+986-57-20,5716 STERLING ST,Residential,1800,2258,348482,813199,1,Dublin / Pleasanton BART,,2071,65,100,3.0,5.2,yes
+986-57-21,5708 STERLING ST,Residential,1800,2258,555000,1295000,1,Dublin / Pleasanton BART,,2039,65,100,3.0,5.2,yes
+986-57-22,5700 STERLING ST,Residential,1800,2256,432969,1010262,1,Dublin / Pleasanton BART,,2007,65,100,3.0,5.2,yes
+986-57-24,5799 EL DORADO LN,Residential,1800,2258,446022,1040718,1,Dublin / Pleasanton BART,,1991,65,100,3.0,5.2,yes
+986-57-25,5811 EL DORADO LN,Residential,1800,2258,458184,1066411,1,Dublin / Pleasanton BART,,2000,65,100,3.0,5.2,yes
+986-57-26,5815 EL DORADO LN,Residential,1800,2258,358819,839085,1,Dublin / Pleasanton BART,,2009,65,100,3.0,5.2,yes
+986-57-29,5839 EL DORADO LN,Residential,1800,2258,371263,866358,1,Dublin / Pleasanton BART,,2071,65,100,3.0,5.2,yes
+986-57-30,5851 EL DORADO LN,Residential,1800,2258,366853,856029,1,Dublin / Pleasanton BART,,2084,65,100,3.0,5.2,yes
+986-57-69,5782 STERLING ST,Residential,1800,2264,883904,2062442,1,Dublin / Pleasanton BART,,2308,65,100,3.0,5.2,yes
+986-57-96,,Residential,1890,2274,0,0,1,Dublin / Pleasanton BART,,2169,65,100,3.0,5.2,yes
+986-57-106,5853 COLUMBUS ST,Residential,1800,2274,397248,927200,1,Dublin / Pleasanton BART,,2405,65,100,3.0,5.2,yes
+986-57-107,5837 COLUMBUS ST,Residential,1800,2266,366940,855111,1,Dublin / Pleasanton BART,,2376,65,100,3.0,5.2,yes
+986-57-108,5833 COLUMBUS ST,Residential,1800,2282,381011,888775,1,Dublin / Pleasanton BART,,2346,65,100,3.0,5.2,yes
+986-57-109,5825 COLUMBUS ST,Residential,1800,2273,391836,914428,1,Dublin / Pleasanton BART,,2317,65,100,3.0,5.2,yes
+986-57-110,5819 COLUMBUS ST,Residential,1800,2266,386423,900898,1,Dublin / Pleasanton BART,,2288,65,100,3.0,5.2,yes
+986-57-111,5813 COLUMBUS ST,Residential,1800,2274,384800,897434,1,Dublin / Pleasanton BART,,2259,65,100,3.0,5.2,yes
+986-57-112,5807 COLUMBUS ST,Residential,1800,2282,374517,874920,1,Dublin / Pleasanton BART,,2230,65,100,3.0,5.2,yes
+986-57-115,5877 EL DORADO LN,Residential,1500,2255,390285,910628,1,Dublin / Pleasanton BART,,2141,65,100,3.0,5.2,yes
+986-57-116,5871 EL DORADO LN,Residential,1800,2258,382004,892522,1,Dublin / Pleasanton BART,,2127,65,100,3.0,5.2,yes
+986-57-130,5839 CORBIN ST,Residential,1800,2275,822792,1920220,1,Dublin / Pleasanton BART,,2480,65,100,3.0,5.2,yes
+986-57-68,5788 STERLING ST,Residential,1800,2258,375477,881120,1,Dublin / Pleasanton BART,,2340,65,100,3.0,5.2,yes
+986-57-81,5868 NUGGET WAY,Residential,1800,2257,366330,854807,1,Dublin / Pleasanton BART,,2507,65,100,3.0,5.2,yes
+986-57-82,5862 NUGGET WAY,Residential,1800,2249,419738,979540,1,Dublin / Pleasanton BART,,2497,65,100,3.0,5.2,yes
+986-57-83,5856 NUGGET WAY,Residential,1800,2267,386421,905329,1,Dublin / Pleasanton BART,,2487,65,100,3.0,5.2,yes
+986-57-86,5830 NUGGET WAY,Residential,1800,2265,370047,863343,1,Dublin / Pleasanton BART,,2458,65,100,3.0,5.2,yes
+986-57-87,5826 NUGGET WAY,Residential,1800,2258,396754,925608,1,Dublin / Pleasanton BART,,2450,65,100,3.0,5.2,yes
+986-57-88,5820 NUGGET WAY,Residential,1800,2251,384124,896366,1,Dublin / Pleasanton BART,,2442,65,100,3.0,5.2,yes
+986-57-89,5816 NUGGET WAY,Residential,1800,2265,429786,1002834,1,Dublin / Pleasanton BART,,2435,65,100,3.0,5.2,yes
+986-57-135,5886 NUGGET WAY,Residential,1800,2280,400663,935028,1,Dublin / Pleasanton BART,,2542,65,100,3.0,5.2,yes
+986-57-139,5879 COLUMBUS ST,Residential,1800,2283,562858,1307563,1,Dublin / Pleasanton BART,,2578,65,100,3.0,5.2,yes
+986-57-140,5873 COLUMBUS ST,Residential,1800,2266,369788,864512,1,Dublin / Pleasanton BART,,2548,65,100,3.0,5.2,yes
+941-2849-5,11887 DUBLIN BLVD,Residential,1190,2223,0,0,1,West Dublin / Pleasanton,,2516,65,100,3.0,5.1,yes
+986-57-31-2,5859 EL DORADO LN,Residential,1800,2218,438380,1022886,1,Dublin / Pleasanton BART,,2097,65,100,3.0,5.1,yes
+986-57-70,5776 STERLING ST,Residential,1800,2233,780536,1822316,1,Dublin / Pleasanton BART,,2275,65,100,3.0,5.1,yes
+986-57-122,5833 HUNTLEY AVE,Residential,1800,2208,374497,873863,1,Dublin / Pleasanton BART,,2322,65,100,3.0,5.1,yes
+986-57-127,5817 CORBIN ST,Residential,1800,2210,702182,1638424,1,Dublin / Pleasanton BART,,2384,65,100,3.0,5.1,yes
+986-57-84,5850 NUGGET WAY,Residential,1800,2232,352498,822681,1,Dublin / Pleasanton BART,,2478,65,100,3.0,5.1,yes
+986-57-90,5808 NUGGET WAY,Residential,1800,2209,438056,1020729,1,Dublin / Pleasanton BART,,2429,65,100,3.0,5.1,yes
+986-57-52,5820 NOBA RD,Residential,1800,2196,876760,2045772,1,Dublin / Pleasanton BART,,2348,65,100,3.0,5.0,yes
+986-57-53,5816 NOBA RD,Residential,1800,2196,752092,1754958,1,Dublin / Pleasanton BART,,2337,65,100,3.0,5.0,yes
+986-57-56,5766 BARLEY RD,Residential,1800,2195,728016,1698706,1,Dublin / Pleasanton BART,,2297,65,100,3.0,5.0,yes
+986-57-57,5760 BARLEY RD,Residential,1800,2195,843590,1968376,1,Dublin / Pleasanton BART,,2289,65,100,3.0,5.0,yes
+986-57-58,5756 BARLEY RD,Residential,1800,2195,722564,1686292,1,Dublin / Pleasanton BART,,2280,65,100,3.0,5.0,yes
+986-57-128,5809 CORBIN ST,Residential,1800,2190,728900,1700472,1,Dublin / Pleasanton BART,,2397,65,100,3.0,5.0,yes
+941-40-6-15,,Government,0300,859,0,0,1,West Dublin / Pleasanton,,2581,65,100,3.0,0.0,no (public or institutional)
+941-305-6-1,,Government,0300,51,0,0,1,West Dublin / Pleasanton,,1965,65,100,3.0,0.0,no (public or institutional)
+941-2849-9-1,11875 DUBLIN BLVD,Residential,1190,141,0,0,1,West Dublin / Pleasanton,,2478,65,100,3.0,0.0,yes
+941-2849-49,11887 DUBLIN BLVD,Residential,1890,721,0,0,1,West Dublin / Pleasanton,,2521,65,100,3.0,0.0,yes
+941-210-21-1,,Government,0300,53,0,0,1,West Dublin / Pleasanton,,2420,65,100,3.0,0.0,no (public or institutional)
+941-550-30,6015 SCARLETT CT,Commercial,8200,1205,67626,0,1,Dublin / Pleasanton BART,,1275,75,120,3.5,0.0,yes
+986-46-6,,Residential,7090,424,0,0,1,Dublin / Pleasanton BART,,1710,65,100,3.0,0.0,yes
+986-57-9,,Residential,1190,796,0,0,1,Dublin / Pleasanton BART,,2264,65,100,3.0,0.0,yes
+986-57-10,,Residential,1190,640,0,0,1,Dublin / Pleasanton BART,,2224,65,100,3.0,0.0,yes
+986-57-32-2,5818 HUNTLEY AVE,Residential,1800,2065,384579,897504,1,Dublin / Pleasanton BART,,2175,65,100,3.0,0.0,yes
+986-57-33,5812 HUNTLEY AVE,Residential,1800,2094,349676,816105,1,Dublin / Pleasanton BART,,2163,65,100,3.0,0.0,yes
+986-57-34,5806 HUNTLEY AVE,Residential,1800,2094,364072,849608,1,Dublin / Pleasanton BART,,2152,65,100,3.0,0.0,yes
+986-57-37,5782 HUNTLEY AVE,Residential,1800,2094,400221,934034,1,Dublin / Pleasanton BART,,2108,65,100,3.0,0.0,yes
+986-57-38,5776 HUNTLEY AVE,Residential,1800,2094,363566,848359,1,Dublin / Pleasanton BART,,2099,65,100,3.0,0.0,yes
+986-57-39,5768 HUNTLEY AVE,Residential,1800,2094,414186,966434,1,Dublin / Pleasanton BART,,2090,65,100,3.0,0.0,yes
+986-57-41,5761 HUNTLEY AVE,Residential,1800,2094,371379,866590,1,Dublin / Pleasanton BART,,2180,65,100,3.0,0.0,yes
+986-57-42,5769 HUNTLEY AVE,Residential,1800,2094,379154,884578,1,Dublin / Pleasanton BART,,2188,65,100,3.0,0.0,yes
+986-57-43,5775 HUNTLEY AVE,Residential,1800,2094,372655,869375,1,Dublin / Pleasanton BART,,2196,65,100,3.0,0.0,yes
+986-57-44,5781 HUNTLEY AVE,Residential,1800,2094,386234,901406,1,Dublin / Pleasanton BART,,2205,65,100,3.0,0.0,yes
+986-57-45,5787 HUNTLEY AVE,Residential,1800,2094,381476,890033,1,Dublin / Pleasanton BART,,2214,65,100,3.0,0.0,yes
+986-57-46,5793 HUNTLEY AVE,Residential,1800,2094,377065,879704,1,Dublin / Pleasanton BART,,2227,65,100,3.0,0.0,yes
+986-57-47,5797 HUNTLEY AVE,Residential,1800,2094,466650,1088850,1,Dublin / Pleasanton BART,,2237,65,100,3.0,0.0,yes
+986-57-48,5801 HUNTLEY AVE,Residential,1800,2094,386002,900826,1,Dublin / Pleasanton BART,,2247,65,100,3.0,0.0,yes
+986-57-49,5807 HUNTLEY AVE,Residential,1800,2094,413347,964477,1,Dublin / Pleasanton BART,,2258,65,100,3.0,0.0,yes
+986-57-50,5813 HUNTLEY AVE,Residential,1800,2110,344689,804275,1,Dublin / Pleasanton BART,,2270,65,100,3.0,0.0,yes
+986-57-51-2,5826 NOBA RD,Residential,1800,2169,891000,2079000,1,Dublin / Pleasanton BART,,2359,65,100,3.0,0.0,yes
+986-57-59,5752 BARLEY RD,Residential,1800,2020,960000,2240000,1,Dublin / Pleasanton BART,,2273,65,100,3.0,0.0,yes
+986-57-71,5798 BARLEY RD,Residential,1800,2102,754140,1759964,1,Dublin / Pleasanton BART,,2337,65,100,3.0,0.0,yes
+986-57-95,,Residential,1890,847,0,0,1,Dublin / Pleasanton BART,,2468,65,100,3.0,0.0,yes
+986-57-97,,Residential,1890,739,0,0,1,Dublin / Pleasanton BART,,2245,65,100,3.0,0.0,yes
+986-57-98,,Residential,1890,1003,0,0,1,Dublin / Pleasanton BART,,2335,65,100,3.0,0.0,yes
+986-57-99,,Residential,1890,966,0,0,1,Dublin / Pleasanton BART,,2422,65,100,3.0,0.0,yes
+986-57-100,,Residential,1890,1131,0,0,1,Dublin / Pleasanton BART,,2496,65,100,3.0,0.0,yes
+986-57-102,,Residential,1890,1220,0,0,1,Dublin / Pleasanton BART,,2509,65,100,3.0,0.0,yes
+986-57-103,,Residential,1890,172,0,0,1,Dublin / Pleasanton BART,,2146,65,100,3.0,0.0,yes
+986-57-104,,Residential,1890,172,0,0,1,Dublin / Pleasanton BART,,2187,65,100,3.0,0.0,yes
+986-57-114,5883 EL DORADO LN,Residential,1500,2177,391941,913388,1,Dublin / Pleasanton BART,,2156,65,100,3.0,0.0,yes
+986-57-119,5828 HUNTLEY AVE,Residential,1800,2094,388629,905991,1,Dublin / Pleasanton BART,,2204,65,100,3.0,0.0,yes
+986-57-120,5832 HUNTLEY AVE,Residential,1800,2102,390285,909745,1,Dublin / Pleasanton BART,,2218,65,100,3.0,0.0,yes
+986-57-121,5838 HUNTLEY AVE,Residential,1800,2029,395805,924319,1,Dublin / Pleasanton BART,,2232,65,100,3.0,0.0,yes
+986-57-123,5829 HUNTLEY AVE,Residential,1800,2094,392493,915707,1,Dublin / Pleasanton BART,,2308,65,100,3.0,0.0,yes
+986-57-124,5823 HUNTLEY AVE,Residential,1800,2086,352857,823187,1,Dublin / Pleasanton BART,,2296,65,100,3.0,0.0,yes
+986-57-129,5803 CORBIN ST,Residential,1800,2146,939000,2191000,1,Dublin / Pleasanton BART,,2410,65,100,3.0,0.0,yes
+986-61-7,,Residential,7090,1707,0,0,1,Dublin / Pleasanton BART,,2209,65,100,3.0,0.0,yes
+986-61-8,,Residential,7090,1707,0,0,1,Dublin / Pleasanton BART,,2241,65,100,3.0,0.0,yes
+986-61-12,,Residential,7090,1522,0,0,1,Dublin / Pleasanton BART,,1983,65,100,3.0,0.0,yes
+986-61-14,,Residential,7090,684,0,0,1,Dublin / Pleasanton BART,,2319,65,100,3.0,0.0,yes
+986-61-17,,Residential,7090,703,0,0,1,Dublin / Pleasanton BART,,1761,65,100,3.0,0.0,yes
+986-70-3,,Residential,7090,1878,0,0,1,Dublin / Pleasanton BART,,2308,65,100,3.0,0.0,yes
+986-70-4,,Residential,7090,2053,0,0,1,Dublin / Pleasanton BART,,2166,65,100,3.0,0.0,yes
+986-70-7,,Residential,7090,1771,0,0,1,Dublin / Pleasanton BART,,2258,65,100,3.0,0.0,yes
+986-70-9,,Residential,7090,1290,0,0,1,Dublin / Pleasanton BART,,2392,65,100,3.0,0.0,yes
+986-75-2,,Residential,7000,308,27060,0,1,Dublin / Pleasanton BART,,1146,75,120,3.5,0.0,yes
+986-57-61,,Residential,1890,345,0,0,1,Dublin / Pleasanton BART,,2476,65,100,3.0,0.0,yes
+986-57-91,,Residential,1890,1678,0,0,1,Dublin / Pleasanton BART,,2504,65,100,3.0,0.0,yes

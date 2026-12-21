@@ -1,0 +1,134 @@
+{
+ "slug": "santa-clara",
+ "name": "Santa Clara",
+ "county": "Santa Clara",
+ "population": 127647,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 1424,
+  "acres": 821.9,
+  "sb79_homes": 82921,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 118,
+  "acres": 781.0,
+  "sb79_homes": 79006,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Old Ironsides Station",
+   "lots": 57,
+   "acres": 178.5,
+   "sb79_homes": 17849,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Future BART Santa Clara Station",
+   "lots": 101,
+   "acres": 126.7,
+   "sb79_homes": 15120,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Lawrence",
+   "lots": 616,
+   "acres": 140.1,
+   "sb79_homes": 14140,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Lick Mill Station",
+   "lots": 364,
+   "acres": 117.4,
+   "sb79_homes": 11632,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Santa Clara Caltrain",
+   "lots": 35,
+   "acres": 82.6,
+   "sb79_homes": 9237,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Reamwood Station",
+   "lots": 15,
+   "acres": 55.1,
+   "sb79_homes": 4933,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "River Oaks Station",
+   "lots": 55,
+   "acres": 42.2,
+   "sb79_homes": 3441,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Great America Station",
+   "lots": 19,
+   "acres": 27.7,
+   "sb79_homes": 2442,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Orchard Station",
+   "lots": 155,
+   "acres": 27.1,
+   "sb79_homes": 2168,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Bonaventura Station",
+   "lots": 6,
+   "acres": 13.2,
+   "sb79_homes": 1054,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Champion Station",
+   "lots": 1,
+   "acres": 11.3,
+   "sb79_homes": 906,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 1424,
+   "acres": 821.9,
+   "sb79_homes": 82921,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 672,
+  "T1": 752
+ }
+}

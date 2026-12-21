@@ -1,0 +1,70 @@
+{
+ "slug": "south-san-francisco",
+ "name": "South San Francisco",
+ "county": "San Mateo",
+ "population": 66105,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 3070,
+  "acres": 893.3,
+  "sb79_homes": 93710,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 206,
+  "acres": 248.7,
+  "sb79_homes": 28030,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "South San Francisco Caltrain Station",
+   "lots": 1342,
+   "acres": 410.3,
+   "sb79_homes": 43444,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "South San Francisco",
+   "lots": 1581,
+   "acres": 293.7,
+   "sb79_homes": 30906,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "San Bruno",
+   "lots": 142,
+   "acres": 178.0,
+   "sb79_homes": 18232,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "San Bruno Caltrain Station",
+   "lots": 5,
+   "acres": 11.3,
+   "sb79_homes": 1128,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 3070,
+   "acres": 893.3,
+   "sb79_homes": 93710,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 3070
+ }
+}

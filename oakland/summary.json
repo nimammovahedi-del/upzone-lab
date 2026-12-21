@@ -1,0 +1,499 @@
+{
+ "slug": "oakland",
+ "name": "Oakland",
+ "county": "Alameda",
+ "population": 440646,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 28151,
+  "acres": 3928.6,
+  "sb79_homes": 379229,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 1447,
+  "acres": 1979.6,
+  "sb79_homes": 209728,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Rockridge",
+   "lots": 2860,
+   "acres": 315.4,
+   "sb79_homes": 32940,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "MacArthur BART",
+   "lots": 2305,
+   "acres": 262.6,
+   "sb79_homes": 27228,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Fruitvale",
+   "lots": 1012,
+   "acres": 219.6,
+   "sb79_homes": 23314,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Oakland Coliseum BART",
+   "lots": 496,
+   "acres": 191.0,
+   "sb79_homes": 20094,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "West Oakland",
+   "lots": 1271,
+   "acres": 173.5,
+   "sb79_homes": 17965,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "19TH St Oakland BART",
+   "lots": 703,
+   "acres": 156.3,
+   "sb79_homes": 17254,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "12th St Oakland City Center BART",
+   "lots": 549,
+   "acres": 119.9,
+   "sb79_homes": 13555,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "103rd Avenue",
+   "lots": 1191,
+   "acres": 138.5,
+   "sb79_homes": 12194,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "54th Avenue",
+   "lots": 655,
+   "acres": 126.2,
+   "sb79_homes": 11440,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "High Street",
+   "lots": 574,
+   "acres": 119.9,
+   "sb79_homes": 10900,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Seminary",
+   "lots": 1002,
+   "acres": 119.9,
+   "sb79_homes": 10798,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "24th Avenue",
+   "lots": 687,
+   "acres": 122.0,
+   "sb79_homes": 10702,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "90th Avenue",
+   "lots": 1009,
+   "acres": 119.8,
+   "sb79_homes": 10560,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Lake Merritt",
+   "lots": 312,
+   "acres": 95.0,
+   "sb79_homes": 10208,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "82nd Avenue",
+   "lots": 1026,
+   "acres": 110.2,
+   "sb79_homes": 9941,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "77th Avenue",
+   "lots": 974,
+   "acres": 106.3,
+   "sb79_homes": 9560,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Ashby",
+   "lots": 896,
+   "acres": 91.3,
+   "sb79_homes": 9352,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "86th Avenue",
+   "lots": 948,
+   "acres": 105.3,
+   "sb79_homes": 9291,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "95th Avenue",
+   "lots": 885,
+   "acres": 104.1,
+   "sb79_homes": 9138,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "48th Avenue",
+   "lots": 689,
+   "acres": 100.9,
+   "sb79_homes": 9090,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "98th Avenue",
+   "lots": 619,
+   "acres": 90.1,
+   "sb79_homes": 8119,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "20th Avenue",
+   "lots": 680,
+   "acres": 86.3,
+   "sb79_homes": 7765,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "39th Avenue",
+   "lots": 675,
+   "acres": 83.2,
+   "sb79_homes": 7673,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "28th Avenue",
+   "lots": 651,
+   "acres": 87.6,
+   "sb79_homes": 7436,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "73rd Avenue",
+   "lots": 782,
+   "acres": 75.9,
+   "sb79_homes": 6855,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "63rd Avenue",
+   "lots": 706,
+   "acres": 74.2,
+   "sb79_homes": 6682,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "67th Avenue",
+   "lots": 743,
+   "acres": 67.6,
+   "sb79_homes": 6083,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Durant Avenue",
+   "lots": 503,
+   "acres": 64.3,
+   "sb79_homes": 5782,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "5th Avenue NB",
+   "lots": 467,
+   "acres": 59.7,
+   "sb79_homes": 5492,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "10th Avenue NB",
+   "lots": 528,
+   "acres": 60.6,
+   "sb79_homes": 5308,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "14th Avenue NB",
+   "lots": 515,
+   "acres": 56.0,
+   "sb79_homes": 4763,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "2nd Avenue NB",
+   "lots": 313,
+   "acres": 50.1,
+   "sb79_homes": 4520,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "5th Avenue SB",
+   "lots": 230,
+   "acres": 46.1,
+   "sb79_homes": 4295,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "31st  Avenue",
+   "lots": 195,
+   "acres": 36.5,
+   "sb79_homes": 3423,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Uptown Transit Center",
+   "lots": 212,
+   "acres": 30.4,
+   "sb79_homes": 2578,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "10th Avenue SB",
+   "lots": 114,
+   "acres": 17.5,
+   "sb79_homes": 1796,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Madison NB",
+   "lots": 31,
+   "acres": 10.4,
+   "sb79_homes": 1045,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "2nd Avenue SB",
+   "lots": 15,
+   "acres": 6.7,
+   "sb79_homes": 796,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "14th Avenue SB",
+   "lots": 23,
+   "acres": 4.4,
+   "sb79_homes": 541,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "12th & Harrison Street",
+   "lots": 16,
+   "acres": 4.5,
+   "sb79_homes": 528,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "11th & Franklin Street",
+   "lots": 19,
+   "acres": 4.1,
+   "sb79_homes": 522,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Harrison NB",
+   "lots": 8,
+   "acres": 2.9,
+   "sb79_homes": 411,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "12th & Oak Street",
+   "lots": 14,
+   "acres": 3.7,
+   "sb79_homes": 381,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Harrison SB",
+   "lots": 15,
+   "acres": 2.4,
+   "sb79_homes": 275,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Madison SB",
+   "lots": 13,
+   "acres": 1.6,
+   "sb79_homes": 219,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "City Center SB",
+   "lots": 6,
+   "acres": 2.2,
+   "sb79_homes": 179,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "11th & Jackson Street",
+   "lots": 8,
+   "acres": 0.7,
+   "sb79_homes": 94,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "12th & Franklin Street",
+   "lots": 3,
+   "acres": 0.4,
+   "sb79_homes": 59,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "14th Street",
+   "lots": 2,
+   "acres": 0.4,
+   "sb79_homes": 52,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Uptown Oakland SB",
+   "lots": 1,
+   "acres": 0.2,
+   "sb79_homes": 34,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 24559,
+   "acres": 2720.3,
+   "sb79_homes": 255331,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 2578,
+   "acres": 609.1,
+   "sb79_homes": 65952,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 1014,
+   "acres": 599.2,
+   "sb79_homes": 57945,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 10239,
+  "T2": 17912
+ }
+}

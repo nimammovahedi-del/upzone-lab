@@ -1,0 +1,157 @@
+{
+ "slug": "berkeley",
+ "name": "Berkeley",
+ "county": "Alameda",
+ "population": 124321,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 7802,
+  "acres": 1021.9,
+  "sb79_homes": 104008,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 308,
+  "acres": 692.4,
+  "sb79_homes": 87085,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "North Berkeley",
+   "lots": 2882,
+   "acres": 332.7,
+   "sb79_homes": 34918,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Ashby",
+   "lots": 2222,
+   "acres": 262.3,
+   "sb79_homes": 27697,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Downtown Berkeley",
+   "lots": 1291,
+   "acres": 202.3,
+   "sb79_homes": 21495,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Durant Ave & College Ave",
+   "lots": 591,
+   "acres": 104.0,
+   "sb79_homes": 8934,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Durant Ave & Ellsworth St",
+   "lots": 424,
+   "acres": 60.7,
+   "sb79_homes": 5410,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Durant Ave & Telegraph Ave",
+   "lots": 168,
+   "acres": 28.3,
+   "sb79_homes": 2648,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Durant Ave & Dana St",
+   "lots": 152,
+   "acres": 21.1,
+   "sb79_homes": 1827,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Rockridge",
+   "lots": 40,
+   "acres": 3.9,
+   "sb79_homes": 370,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bancroft Way & Telegraph Ave",
+   "lots": 20,
+   "acres": 3.5,
+   "sb79_homes": 367,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Bancroft Way & College Ave",
+   "lots": 8,
+   "acres": 2.1,
+   "sb79_homes": 207,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Bancroft Way & Dana St",
+   "lots": 3,
+   "acres": 0.7,
+   "sb79_homes": 84,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Bancroft Way & Ellsworth St",
+   "lots": 1,
+   "acres": 0.4,
+   "sb79_homes": 51,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 7204,
+   "acres": 893.0,
+   "sb79_homes": 89699,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 594,
+   "acres": 127.1,
+   "sb79_homes": 14124,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 4,
+   "acres": 1.9,
+   "sb79_homes": 185,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 6435,
+  "T2": 1367
+ }
+}
