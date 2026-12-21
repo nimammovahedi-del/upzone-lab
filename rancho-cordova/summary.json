@@ -1,0 +1,116 @@
+{
+ "slug": "rancho-cordova",
+ "name": "Rancho Cordova",
+ "county": "Sacramento",
+ "population": 79332,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 3932,
+  "acres": 2982.3,
+  "sb79_homes": 254795,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 76,
+  "acres": 326.4,
+  "sb79_homes": 29317,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Sunrise",
+   "lots": 360,
+   "acres": 1538.0,
+   "sb79_homes": 126496,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Mather Field/Mills",
+   "lots": 1313,
+   "acres": 412.8,
+   "sb79_homes": 36112,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Zinfandel",
+   "lots": 1254,
+   "acres": 327.0,
+   "sb79_homes": 29309,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Cordova Town Center",
+   "lots": 672,
+   "acres": 324.8,
+   "sb79_homes": 29178,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Unnamed stop (planned)",
+   "lots": 313,
+   "acres": 273.4,
+   "sb79_homes": 25002,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Hazel",
+   "lots": 20,
+   "acres": 106.3,
+   "sb79_homes": 8697,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Folsom"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Vacant",
+   "lots": 70,
+   "acres": 1241.2,
+   "sb79_homes": 101008,
+   "existing": 0
+  },
+  {
+   "use": "Residential",
+   "lots": 3425,
+   "acres": 751.9,
+   "sb79_homes": 64302,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 221,
+   "acres": 453.0,
+   "sb79_homes": 42413,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 174,
+   "acres": 390.5,
+   "sb79_homes": 35229,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 42,
+   "acres": 145.6,
+   "sb79_homes": 11844,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 3932
+ }
+}

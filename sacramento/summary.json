@@ -1,0 +1,465 @@
+{
+ "slug": "sacramento",
+ "name": "Sacramento",
+ "county": "Sacramento",
+ "population": 524943,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 41247,
+  "acres": 11592.2,
+  "sb79_homes": 1052505,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 987,
+  "acres": 4476.8,
+  "sb79_homes": 439625,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Unnamed stop (planned)",
+   "lots": 10322,
+   "acres": 3424.5,
+   "sb79_homes": 322322,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Meadowview",
+   "lots": 1830,
+   "acres": 480.8,
+   "sb79_homes": 43248,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Fruitridge",
+   "lots": 1801,
+   "acres": 458.1,
+   "sb79_homes": 38996,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "College Greens",
+   "lots": 728,
+   "acres": 432.8,
+   "sb79_homes": 38558,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Unnamed stop",
+   "lots": 999,
+   "acres": 406.3,
+   "sb79_homes": 37796,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Power Inn",
+   "lots": 267,
+   "acres": 368.6,
+   "sb79_homes": 33301,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Florin",
+   "lots": 920,
+   "acres": 333.9,
+   "sb79_homes": 29661,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Marconi/Arcade",
+   "lots": 1091,
+   "acres": 345.9,
+   "sb79_homes": 29482,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "47th Avenue",
+   "lots": 828,
+   "acres": 328.9,
+   "sb79_homes": 28128,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Swanston",
+   "lots": 613,
+   "acres": 305.4,
+   "sb79_homes": 26659,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Globe",
+   "lots": 412,
+   "acres": 284.6,
+   "sb79_homes": 25422,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Center Parkway",
+   "lots": 1649,
+   "acres": 291.2,
+   "sb79_homes": 25253,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Township 9",
+   "lots": 92,
+   "acres": 253.2,
+   "sb79_homes": 24813,
+   "existing": 0,
+   "tier": 2,
+   "line": " "
+  },
+  {
+   "station": "59th Street",
+   "lots": 1169,
+   "acres": 261.2,
+   "sb79_homes": 24504,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Arden/Del Paso",
+   "lots": 1062,
+   "acres": 259.6,
+   "sb79_homes": 23345,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Cosumnes River College",
+   "lots": 792,
+   "acres": 269.6,
+   "sb79_homes": 23028,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Franklin",
+   "lots": 1669,
+   "acres": 264.0,
+   "sb79_homes": 22505,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "City College",
+   "lots": 1568,
+   "acres": 255.6,
+   "sb79_homes": 22212,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "University/65th Street",
+   "lots": 647,
+   "acres": 239.4,
+   "sb79_homes": 21663,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "39th Street",
+   "lots": 1509,
+   "acres": 237.0,
+   "sb79_homes": 20754,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "4th Ave/Wayne Hultgren",
+   "lots": 1760,
+   "acres": 235.6,
+   "sb79_homes": 20649,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Royal Oaks",
+   "lots": 642,
+   "acres": 201.1,
+   "sb79_homes": 18299,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "48th Street",
+   "lots": 1224,
+   "acres": 201.0,
+   "sb79_homes": 17632,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Broadway",
+   "lots": 1166,
+   "acres": 195.2,
+   "sb79_homes": 17136,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "29th Street",
+   "lots": 1077,
+   "acres": 190.6,
+   "sb79_homes": 17118,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "23rd Street",
+   "lots": 1386,
+   "acres": 165.3,
+   "sb79_homes": 14605,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Alkali Flat/La Valentina",
+   "lots": 782,
+   "acres": 131.6,
+   "sb79_homes": 11513,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Sacramento Valley Station",
+   "lots": 67,
+   "acres": 106.8,
+   "sb79_homes": 11452,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "16th Street",
+   "lots": 841,
+   "acres": 119.5,
+   "sb79_homes": 10641,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "13th Street",
+   "lots": 695,
+   "acres": 86.3,
+   "sb79_homes": 7608,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Watt/Manlove",
+   "lots": 286,
+   "acres": 88.7,
+   "sb79_homes": 7381,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "12th & I",
+   "lots": 362,
+   "acres": 69.3,
+   "sb79_homes": 6490,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "8th & O",
+   "lots": 414,
+   "acres": 67.6,
+   "sb79_homes": 6418,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Roseville Road",
+   "lots": 77,
+   "acres": 63.1,
+   "sb79_homes": 5348,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Cathedral Square",
+   "lots": 126,
+   "acres": 37.0,
+   "sb79_homes": 3684,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "8th & H",
+   "lots": 68,
+   "acres": 26.6,
+   "sb79_homes": 3045,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "7th & I",
+   "lots": 86,
+   "acres": 26.7,
+   "sb79_homes": 2842,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Archives Plaza",
+   "lots": 136,
+   "acres": 24.8,
+   "sb79_homes": 2748,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "7th & Capitol",
+   "lots": 23,
+   "acres": 18.2,
+   "sb79_homes": 2137,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "8th & K",
+   "lots": 23,
+   "acres": 14.1,
+   "sb79_homes": 1556,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "8th & Capitol",
+   "lots": 8,
+   "acres": 6.7,
+   "sb79_homes": 900,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "St. Rose of Lima Park",
+   "lots": 27,
+   "acres": 6.4,
+   "sb79_homes": 811,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Watt/I-80 West",
+   "lots": 1,
+   "acres": 4.4,
+   "sb79_homes": 441,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Watt/I-80",
+   "lots": 2,
+   "acres": 5.0,
+   "sb79_homes": 403,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 35375,
+   "acres": 5672.0,
+   "sb79_homes": 484118,
+   "existing": 0
+  },
+  {
+   "use": "Vacant",
+   "lots": 1918,
+   "acres": 2098.1,
+   "sb79_homes": 208158,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 2499,
+   "acres": 2002.5,
+   "sb79_homes": 198356,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 804,
+   "acres": 1281.0,
+   "sb79_homes": 114665,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 649,
+   "acres": 507.7,
+   "sb79_homes": 44148,
+   "existing": 0
+  },
+  {
+   "use": "Rural",
+   "lots": 2,
+   "acres": 30.8,
+   "sb79_homes": 3060,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 41247
+ }
+}

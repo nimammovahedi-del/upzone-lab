@@ -1,0 +1,49 @@
+{
+ "cities": [
+  {
+   "slug": "sacramento",
+   "name": "Sacramento",
+   "county": "Sacramento",
+   "population": 524943,
+   "lots": 41247,
+   "acres": 11592.2,
+   "sb79_homes": 1052505,
+   "existing": 0,
+   "stations": 44
+  },
+  {
+   "slug": "unincorporated-sacramento-county",
+   "name": "Unincorporated Sacramento County",
+   "county": "Sacramento",
+   "population": 600000,
+   "lots": 5321,
+   "acres": 4749.3,
+   "sb79_homes": 419062,
+   "existing": 0,
+   "stations": 19
+  },
+  {
+   "slug": "rancho-cordova",
+   "name": "Rancho Cordova",
+   "county": "Sacramento",
+   "population": 79332,
+   "lots": 3932,
+   "acres": 2982.3,
+   "sb79_homes": 254795,
+   "existing": 0,
+   "stations": 6
+  },
+  {
+   "slug": "folsom",
+   "name": "Folsom",
+   "county": "Sacramento",
+   "population": 80454,
+   "lots": 1779,
+   "acres": 859.0,
+   "sb79_homes": 82342,
+   "existing": 0,
+   "stations": 4
+  }
+ ],
+ "missing_population": []
+}
