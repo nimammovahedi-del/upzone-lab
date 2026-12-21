@@ -1,0 +1,108 @@
+{
+ "slug": "unincorporated-san-diego-county",
+ "name": "Unincorporated San Diego County",
+ "county": "San Diego",
+ "population": 500000,
+ "half_mile": true,
+ "totals": {
+  "lots": 774,
+  "acres": 528.0,
+  "sb79_homes": 45850,
+  "existing": 1946
+ },
+ "excluded": {
+  "lots": 27,
+  "acres": 27.4,
+  "sb79_homes": 2690,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Buena Creek Station",
+   "lots": 718,
+   "acres": 429.8,
+   "sb79_homes": 37496,
+   "existing": 1828,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Nordahl Rd Station",
+   "lots": 43,
+   "acres": 68.8,
+   "sb79_homes": 5552,
+   "existing": 35,
+   "tier": 2,
+   "line": "Commuter Rail"
+  },
+  {
+   "station": "Encanto/62nd St Station",
+   "lots": 1,
+   "acres": 22.3,
+   "sb79_homes": 2233,
+   "existing": 2,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Spring Street Station",
+   "lots": 8,
+   "acres": 5.9,
+   "sb79_homes": 469,
+   "existing": 76,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "Amaya Drive Station",
+   "lots": 3,
+   "acres": 0.9,
+   "sb79_homes": 69,
+   "existing": 3,
+   "tier": 2,
+   "line": "Light Rail"
+  },
+  {
+   "station": "70th Street Station",
+   "lots": 1,
+   "acres": 0.3,
+   "sb79_homes": 31,
+   "existing": 2,
+   "tier": 2,
+   "line": "Light Rail"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 728,
+   "acres": 478.4,
+   "sb79_homes": 41486,
+   "existing": 1183
+  },
+  {
+   "use": "Industrial",
+   "lots": 22,
+   "acres": 20.8,
+   "sb79_homes": 1721,
+   "existing": 554
+  },
+  {
+   "use": "Commercial",
+   "lots": 21,
+   "acres": 16.0,
+   "sb79_homes": 1618,
+   "existing": 208
+  },
+  {
+   "use": "Irrigated Farm",
+   "lots": 3,
+   "acres": 12.8,
+   "sb79_homes": 1026,
+   "existing": 1
+  }
+ ],
+ "tiers": {
+  "T2": 774
+ }
+}
