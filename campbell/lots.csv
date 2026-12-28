@@ -1,0 +1,1344 @@
+apn,address,land_use,use_code,lot_sq_ft,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+41201008,870 CAMDEN AV,Unknown,,726030,0,0,2,Winchester Station,,266,65,100,3.0,1666.7,yes
+30529002,295 CHERRY LN,"Unknown, very large",,872271,0,0,2,Winchester Station,,2053,55,80,2.5,1602.0,no (public or institutional)
+41203009,500 RAILWAY AV,Unknown,,465341,0,0,2,Winchester Station,,66,85,140,4.0,1495.6,yes
+41201023,,Government,,604703,0,0,2,Winchester Station,,517,65,100,3.0,1388.2,no (public or institutional)
+30529001,540 RINCON AV,Unknown,,721283,0,0,2,Winchester Station,,2428,55,80,2.5,1324.7,yes
+41229001,295 UNION AV,Unknown,,566055,0,0,2,Campbell Station,,1358,55,80,2.5,1039.6,yes
+41216003,275 UNION AV,Unknown,,398482,0,0,2,Campbell Station,,1203,65,100,3.0,914.8,yes
+41216002,215 UNION AV,Unknown,,366989,0,0,2,Campbell Station,,1211,65,100,3.0,842.5,yes
+41207045,175 RAILWAY AV,Unknown,,258891,0,0,2,Campbell Station,,0,85,140,4.0,832.1,yes
+27933043,480 HAMILTON AV,Unknown,,441032,0,0,2,Hamilton Station,,1438,55,80,2.5,810.0,yes
+40427020,347 WALDO RD,Unknown,,412160,0,0,2,Winchester Station,,2184,55,80,2.5,757.0,yes
+30537002,350 BUDD AV,Unknown,,390972,0,0,2,Winchester Station,,1535,55,80,2.5,718.0,yes
+41203001,,Government,,251737,0,0,2,Winchester Station,,685,65,100,3.0,577.9,no (public or institutional)
+27931006,525 HAMILTON AV,Unknown,,249406,0,0,2,Hamilton Station,,1262,65,100,3.0,572.6,yes
+41202035,2350 WINCHESTER BL,Unknown,,170665,0,0,2,Winchester Station,,19,85,140,4.0,548.5,yes
+41229002,325 UNION AV,Unknown,,285751,0,0,2,Campbell Station,,1774,55,80,2.5,524.8,yes
+27930043,601 ALMARIDA DR,Unknown,,282816,0,0,2,Hamilton Station,,1599,55,80,2.5,519.4,yes
+42441018,743 CAMDEN AV,Unknown,,187330,0,0,2,Winchester Station,,953,65,100,3.0,430.1,yes
+41201014,738 CAMDEN AV,Unknown,,133089,0,0,2,Winchester Station,,182,85,140,4.0,427.7,yes
+41202025,2330 WINCHESTER BL,Unknown,,180497,0,0,2,Winchester Station,,354,65,100,3.0,414.4,yes
+27932010,600 HAMILTON AV,Unknown,,168637,0,0,2,Hamilton Station,,915,65,100,3.0,387.1,yes
+27932012,600 HAMILTON AV,Unknown,,148413,0,0,2,Hamilton Station,,773,65,100,3.0,340.7,yes
+41202032,2460 WINCHESTER BL,Unknown,,103859,0,0,2,Winchester Station,,10,85,140,4.0,333.8,yes
+41210046,2105 BASCOM AV,Unknown,,180732,0,0,2,Campbell Station,,2547,55,80,2.5,331.9,yes
+27946004,,Government,,164643,0,0,2,Campbell Station,,1445,55,80,2.5,302.4,no (public or institutional)
+27941067,70 1ST ST,Unknown,,128691,0,0,2,Campbell Station,,724,65,100,3.0,295.4,yes
+27938075,51 CAMPBELL AV,Unknown,,158113,0,0,2,Campbell Station,,1454,55,80,2.5,290.4,yes
+27935002,262 HAMILTON AV,Unknown,,155846,0,0,2,Hamilton Station,,2585,55,80,2.5,286.2,yes
+27933047,509 SALMAR AV,Unknown,,145048,0,0,2,Hamilton Station,,1335,55,80,2.5,266.4,yes
+41203002,,Government,,109787,0,0,2,Winchester Station,,635,65,100,3.0,252.0,no (public or institutional)
+41235024,580 MCGLINCY LN,Unknown,,136936,0,0,2,Winchester Station,,2288,55,80,2.5,251.5,yes
+27931007,501 HAMILTON AV,Unknown,,102170,0,0,2,Hamilton Station,,1212,65,100,3.0,234.6,yes
+41202003,2400 WINCHESTER BL,Unknown,,69631,0,0,2,Winchester Station,,0,85,140,4.0,223.8,yes
+42441001,,Government,,96817,0,0,2,Winchester Station,,1111,65,100,3.0,222.3,no (public or institutional)
+27933049,557 SALMAR AV,Unknown,,94411,0,0,2,Hamilton Station,,1207,65,100,3.0,216.7,yes
+41201026,530 RAILWAY AV,Unknown,,66994,0,0,2,Winchester Station,,65,85,140,4.0,215.3,yes
+41201018,,Government,,58699,0,0,2,Winchester Station,,8,85,140,4.0,188.7,no (public or institutional)
+27933052,500 HAMILTON AV,Unknown,,81292,0,0,2,Hamilton Station,,1133,65,100,3.0,186.6,yes
+41234018,,Government,,97178,0,0,2,Winchester Station,,1824,55,80,2.5,178.5,no (public or institutional)
+28225004,851 HAMILTON AV,Unknown,,53985,0,0,2,Hamilton Station,,174,85,140,4.0,173.5,yes
+41235068,680 MCGLINCY LN,Unknown,,93095,0,0,2,Winchester Station,,2553,55,80,2.5,171.0,yes
+41216001,157 UNION AV,Unknown,,91545,0,0,2,Campbell Station,,1430,55,80,2.5,168.1,yes
+42441015,900 DELL AV,Unknown,,91274,0,0,2,Winchester Station,,1876,55,80,2.5,167.6,yes
+41201020,730 CAMDEN AV,Unknown,,68759,0,0,2,Winchester Station,,731,65,100,3.0,157.8,yes
+27941063,77 HARRISON AV,Unknown,,66940,0,0,2,Campbell Station,,695,65,100,3.0,153.7,yes
+30539049,2605 WINCHESTER BL,Unknown,,81403,0,0,2,Winchester Station,,1627,55,80,2.5,149.5,yes
+30535017,,Government,,81116,0,0,2,Winchester Station,,2214,55,80,2.5,149.0,no (public or institutional)
+27943020,56 FOOTE ST,Unknown,,61557,0,0,2,Campbell Station,,682,65,100,3.0,141.3,yes
+30537003,250 BUDD AV,Unknown,,76797,0,0,2,Winchester Station,,1585,55,80,2.5,141.0,yes
+41201025,720 CAMDEN AV,Unknown,,41075,0,0,2,Winchester Station,,175,85,140,4.0,132.0,yes
+41210004,35 UNION AV,Unknown,,66248,0,0,2,Campbell Station,,1719,55,80,2.5,121.7,yes
+41201003,960 CAMDEN AV,Unknown,,61229,0,0,2,Winchester Station,,1973,55,80,2.5,112.4,yes
+41235003,520 MCGLINCY LN,Unknown,,60296,0,0,2,Winchester Station,,2163,55,80,2.5,110.7,yes
+27942016,500 SALMAR AV,Unknown,,47216,0,0,2,Campbell Station,,1220,65,100,3.0,108.4,yes
+27938019,,Government,,56532,0,0,2,Campbell Station,,1577,55,80,2.5,103.8,no (public or institutional)
+27941068,400 GRANT ST,Unknown,,44592,0,0,2,Campbell Station,,935,65,100,3.0,102.4,yes
+41228049,316 UNION AV,Unknown,,54680,0,0,2,Campbell Station,,2494,55,80,2.5,100.4,yes
+27930051,499 HAMILTON AV,Unknown,,53707,0,0,2,Hamilton Station,,1560,55,80,2.5,98.6,yes
+30539001,240 HOLLIS AV,Unknown,,53285,0,0,2,Winchester Station,,1820,55,80,2.5,97.9,yes
+27946012,621 CAMPBELL AV,Unknown,,41256,0,0,2,Campbell Station,,1043,65,100,3.0,94.7,yes
+41234014,864 MCGLINCY LN,Unknown,,50549,0,0,2,Winchester Station,,1817,55,80,2.5,92.8,yes
+27935031,330 HAMILTON AV,Unknown,,49810,0,0,2,Hamilton Station,,2415,55,80,2.5,91.5,yes
+27933041,577 SALMAR AV,Unknown,,39553,0,0,2,Hamilton Station,,1165,65,100,3.0,90.8,yes
+41212027,201 MICHAEL DR,Unknown,,48657,0,0,2,Campbell Station,,2200,55,80,2.5,89.4,yes
+41232019,163 CRISTICH LN,Unknown,,38920,0,0,2,Winchester Station,,1010,65,100,3.0,89.3,yes
+42441013,901 DELL AV,Unknown,,48389,0,0,2,Winchester Station,,1600,55,80,2.5,88.9,yes
+42441014,907 DELL AV,Unknown,,47657,0,0,2,Winchester Station,,1684,55,80,2.5,87.5,yes
+41212026,100 UNION AV,Unknown,,47450,0,0,2,Campbell Station,,2216,55,80,2.5,87.1,yes
+41210031,52 MICHAEL DR,Unknown,,46823,0,0,2,Campbell Station,,2516,55,80,2.5,86.0,yes
+41201012,782 CAMDEN AV,Unknown,,37290,0,0,2,Winchester Station,,1109,65,100,3.0,85.6,yes
+27939072,41 SECOND ST,Unknown,,37244,0,0,2,Campbell Station,,1051,65,100,3.0,85.5,yes
+27946002,,Government,,46415,0,0,2,Hamilton Station,,1385,55,80,2.5,85.2,no (public or institutional)
+41210020,40 UNION AV,Unknown,,45342,0,0,2,Campbell Station,,2198,55,80,2.5,83.3,yes
+27932008,,Government,,35757,0,0,2,Hamilton Station,,792,65,100,3.0,82.1,no (public or institutional)
+41232015,244 CRISTICH LN,Unknown,,34365,0,0,2,Winchester Station,,1219,65,100,3.0,78.9,yes
+42441010,861 CAMDEN AV,Unknown,,42396,0,0,2,Winchester Station,,1565,55,80,2.5,77.9,yes
+27946001,675 CAMPBELL AV,Unknown,,41187,0,0,2,Campbell Station,,1583,55,80,2.5,75.6,yes
+27933007,479 SALMAR AV,Unknown,,41062,0,0,2,Campbell Station,,1561,55,80,2.5,75.4,yes
+41235004,520 MCGLINCY LN,Unknown,,39709,0,0,2,Winchester Station,,2254,55,80,2.5,72.9,yes
+41210062,980 CAMPBELL AV,Unknown,,39557,0,0,2,Hamilton Station,,2631,55,80,2.5,72.6,yes
+27946052,653 CAMPBELL AV,Unknown,,38304,0,0,2,Campbell Station,,1351,55,80,2.5,70.3,yes
+27942011,494 SALMAR AV,Unknown,,30305,0,0,2,Campbell Station,,1295,65,100,3.0,69.6,yes
+27946006,,Government,,36950,0,0,2,Campbell Station,,1596,55,80,2.5,67.9,no (public or institutional)
+27943055,471 CAMPBELL AV,Unknown,,29139,0,0,2,Campbell Station,,543,65,100,3.0,66.9,yes
+41235002,500 MCGLINCY LN,Unknown,,35716,0,0,2,Winchester Station,,2105,55,80,2.5,65.6,yes
+27946007,182 POPLAR AV,Unknown,,35295,0,0,2,Hamilton Station,,1389,55,80,2.5,64.8,yes
+27946011,621 CAMPBELL AV,Unknown,,27867,0,0,2,Campbell Station,,1213,65,100,3.0,64.0,yes
+27938087,45 THIRD ST,Unknown,,27808,0,0,2,Campbell Station,,1304,65,100,3.0,63.8,yes
+27932006,535 SALMAR AV,Unknown,,34467,0,0,2,Hamilton Station,,1597,55,80,2.5,63.3,yes
+41202030,470 INDUSTRIAL ST,Unknown,,19388,0,0,2,Winchester Station,,42,85,140,4.0,62.3,yes
+41202006,2290 WINCHESTER BL,Unknown,,27011,0,0,2,Winchester Station,,697,65,100,3.0,62.0,yes
+41201011,804 CAMDEN AV,Unknown,,26899,0,0,2,Winchester Station,,1281,65,100,3.0,61.8,yes
+27933008,423 SALMAR AV,Unknown,,33662,0,0,2,Campbell Station,,1501,55,80,2.5,61.8,yes
+41202001,2470 WINCHESTER BL,Unknown,,26729,0,0,2,Winchester Station,,322,65,100,3.0,61.4,yes
+27929041,295 HAMILTON AV,Unknown,,33079,0,0,2,Hamilton Station,,2554,55,80,2.5,60.8,yes
+27933040,570 HAMILTON AV,Unknown,,25626,0,0,2,Hamilton Station,,1128,65,100,3.0,58.8,yes
+42441011,901 CAMDEN AV,Unknown,,31687,0,0,2,Winchester Station,,1755,55,80,2.5,58.2,yes
+41235001,480 MCGLINCY LN,Unknown,,30955,0,0,2,Winchester Station,,2058,55,80,2.5,56.8,yes
+28802011,1661 BASCOM AV,Unknown,,24640,0,0,2,Hamilton Station,,853,65,100,3.0,56.6,yes
+27941060,51 CENTRAL AV,Unknown,,24521,0,0,2,Campbell Station,,597,65,100,3.0,56.3,yes
+27941073,109 1ST ST,Unknown,,23376,0,0,2,Campbell Station,,1056,65,100,3.0,53.7,yes
+27933009,210 HARRISON AV,Unknown,,28860,0,0,2,Campbell Station,,1588,55,80,2.5,53.0,yes
+27930045,423 HAMILTON AV,Unknown,,28826,0,0,2,Hamilton Station,,1778,55,80,2.5,52.9,yes
+27937005,1 GARRISON DR,Unknown,,28743,0,0,2,Campbell Station,,2563,55,80,2.5,52.8,yes
+42441005,753 CAMDEN AV,Unknown,,21954,0,0,2,Winchester Station,,1138,65,100,3.0,50.4,yes
+27929035,301 HAMILTON AV,Unknown,,27131,0,0,2,Hamilton Station,,2396,55,80,2.5,49.8,yes
+41210021,20 UNION AV,Unknown,,25755,0,0,2,Campbell Station,,2210,55,80,2.5,47.3,yes
+41210025,880 CAMPBELL AV,Unknown,,25389,0,0,2,Campbell Station,,2494,55,80,2.5,46.6,yes
+41202022,180 KENNEDY AV,Unknown,,20021,0,0,2,Winchester Station,,617,65,100,3.0,46.0,yes
+41231013,356 MCGLINCY LN,Unknown,,24775,0,0,2,Winchester Station,,1961,55,80,2.5,45.5,yes
+41234002,950 MCGLINCY LN,Unknown,,24534,0,0,2,Winchester Station,,2269,55,80,2.5,45.1,yes
+41234003,946 MCGLINCY LN,Unknown,,24452,0,0,2,Winchester Station,,2186,55,80,2.5,44.9,yes
+40429007,771 OLD ORCHARD RD,Unknown,,24261,0,0,2,Winchester Station,,2475,55,80,2.5,44.6,yes
+41202012,400 INDUSTRIAL ST,Unknown,,19067,0,0,2,Winchester Station,,468,65,100,3.0,43.8,yes
+41201024,980 CAMDEN AV,Unknown,,23401,0,0,2,Winchester Station,,2261,55,80,2.5,43.0,yes
+27937001,49 LATIMER AV,Unknown,,23075,0,0,2,Campbell Station,,2415,55,80,2.5,42.4,yes
+41201010,834 CAMDEN AV,Unknown,,22425,0,0,2,Winchester Station,,1409,55,80,2.5,41.2,yes
+40429006,753 OLD ORCHARD RD,Unknown,,22373,0,0,2,Winchester Station,,2449,55,80,2.5,41.1,yes
+41212004,240 UNION AV,Unknown,,22199,0,0,2,Campbell Station,,2289,55,80,2.5,40.8,yes
+41201004,920 CAMDEN AV,Unknown,,22137,0,0,2,Winchester Station,,1906,55,80,2.5,40.7,yes
+27941044,231 CAMPBELL AV,Unknown,,17650,0,0,2,Campbell Station,,866,65,100,3.0,40.5,yes
+41234001,970 MCGLINCY LN,Unknown,,21982,0,0,2,Winchester Station,,2382,55,80,2.5,40.4,yes
+27938085,1820 WINCHESTER BL,Unknown,,21978,0,0,2,Campbell Station,,2354,55,80,2.5,40.4,yes
+41201009,854 CAMDEN AV,Unknown,,21875,0,0,2,Winchester Station,,1512,55,80,2.5,40.2,yes
+41234013,866 MCGLINCY LN,Unknown,,21893,0,0,2,Winchester Station,,2063,55,80,2.5,40.2,yes
+41201007,882 CAMDEN AV,Unknown,,21550,0,0,2,Winchester Station,,1658,55,80,2.5,39.6,yes
+41202036,442 INDUSTRIAL ST,Unknown,,17239,0,0,2,Winchester Station,,396,65,100,3.0,39.6,yes
+27929043,337 HAMILTON AV,Unknown,,21233,0,0,2,Hamilton Station,,2262,55,80,2.5,39.0,yes
+40428026,842 OLD ORCHARD RD,Unknown,,20700,0,0,2,Winchester Station,,2428,55,80,2.5,38.0,yes
+27935030,441 CENTRAL AV,Unknown,,20338,0,0,2,Hamilton Station,,2283,55,80,2.5,37.4,yes
+41202018,152 KENNEDY AV,Unknown,,16247,0,0,2,Winchester Station,,559,65,100,3.0,37.3,yes
+27935004,336 HAMILTON AV,Unknown,,20284,0,0,2,Hamilton Station,,2280,55,80,2.5,37.3,yes
+27934001,402 HAMILTON AV,Unknown,,20138,0,0,2,Hamilton Station,,1970,55,80,2.5,37.0,yes
+40429044,863 ROBIN LN,Unknown,,19910,0,0,2,Winchester Station,,2618,55,80,2.5,36.6,yes
+41210064,900 CAMPBELL AV,Unknown,,19948,0,0,2,Hamilton Station,,2568,55,80,2.5,36.6,yes
+41210007,125 UNION AV,Unknown,,19939,0,0,2,Campbell Station,,1971,55,80,2.5,36.6,yes
+27945003,705 EL PATIO DR,Unknown,,15576,0,0,2,Hamilton Station,,1238,65,100,3.0,35.8,yes
+27930027,532 CENTRAL AV,Unknown,,19486,0,0,2,Hamilton Station,,2082,55,80,2.5,35.8,yes
+27933051,456 HARRISON AV,Unknown,,19377,0,0,2,Hamilton Station,,1781,55,80,2.5,35.6,yes
+41231015,390 MCGLINCY LN,Unknown,,19117,0,0,2,Winchester Station,,1984,55,80,2.5,35.1,yes
+27938011,1870 WINCHESTER BL,Unknown,,19121,0,0,2,Campbell Station,,2200,55,80,2.5,35.1,yes
+28802009,1645 BASCOM AV,Unknown,,15235,0,0,2,Hamilton Station,,880,65,100,3.0,35.0,yes
+41202019,166 KENNEDY AV,Unknown,,15066,0,0,2,Winchester Station,,587,65,100,3.0,34.6,yes
+41401035,210 CURTNER AV,Unknown,,18706,0,0,2,Winchester Station,,2576,55,80,2.5,34.4,yes
+27939044,156 2ND ST,Unknown,,18709,0,0,2,Campbell Station,,1347,55,80,2.5,34.4,yes
+41210024,866 CAMPBELL AV,Unknown,,18695,0,0,2,Campbell Station,,2423,55,80,2.5,34.3,yes
+30535015,333 BUDD AV,Unknown,,18636,0,0,2,Winchester Station,,2069,55,80,2.5,34.2,yes
+30535016,345 BUDD AV,Unknown,,18626,0,0,2,Winchester Station,,2141,55,80,2.5,34.2,yes
+41401036,238 CURTNER AV,Unknown,,18510,0,0,2,Winchester Station,,2607,55,80,2.5,34.0,yes
+41209061,700 CAMPBELL AV,Unknown,,18370,0,0,2,Campbell Station,,1493,55,80,2.5,33.7,yes
+41202017,142 KENNEDY AV,Unknown,,14565,0,0,2,Winchester Station,,540,65,100,3.0,33.4,yes
+41210005,47 UNION AV,Unknown,,18157,0,0,2,Campbell Station,,2006,55,80,2.5,33.3,yes
+30535018,301 BUDD AV,Unknown,,18091,0,0,2,Winchester Station,,1978,55,80,2.5,33.2,yes
+41234004,920 MCGLINCY LN,Unknown,,17951,0,0,2,Winchester Station,,2133,55,80,2.5,33.0,yes
+41230029,661 MCGLINCY LN,Unknown,,17961,0,0,2,Campbell Station,,2484,55,80,2.5,33.0,yes
+27934029,370 HAMILTON AV,Unknown,,17426,0,0,2,Hamilton Station,,2099,55,80,2.5,32.0,yes
+40428006,872 OLD ORCHARD RD,Unknown,,17100,0,0,2,Winchester Station,,2581,55,80,2.5,31.4,yes
+40428007,860 OLD ORCHARD RD,Unknown,,17100,0,0,2,Winchester Station,,2508,55,80,2.5,31.4,yes
+28802012,1667 BASCOM AV,Unknown,,13654,0,0,2,Hamilton Station,,913,65,100,3.0,31.3,yes
+27941052,126 2ND ST,Unknown,,13602,0,0,2,Campbell Station,,1224,65,100,3.0,31.2,yes
+41201006,888 CAMDEN AV,Unknown,,16853,0,0,2,Winchester Station,,1761,55,80,2.5,31.0,yes
+41202008,442 INDUSTRIAL ST,Unknown,,13515,0,0,2,Winchester Station,,278,65,100,3.0,31.0,yes
+41238040,2302 HIGHLAND PARK LN,Unknown,,16893,0,0,2,Winchester Station,,2229,55,80,2.5,31.0,yes
+41401034,196 CURTNER AV,Unknown,,16195,0,0,2,Winchester Station,,2564,55,80,2.5,29.7,yes
+41231019,456 MCGLINCY LN,Unknown,,16053,0,0,2,Winchester Station,,2014,55,80,2.5,29.5,yes
+40428009,851 OLD ORCHARD RD,Unknown,,15744,0,0,2,Winchester Station,,2611,55,80,2.5,28.9,yes
+27937002,1790 WINCHESTER BL,Unknown,,15738,0,0,2,Campbell Station,,2497,55,80,2.5,28.9,yes
+27941051,112 2ND ST,Unknown,,12562,0,0,2,Campbell Station,,1147,65,100,3.0,28.8,yes
+41201013,774 CAMDEN AV,Unknown,,12327,0,0,2,Winchester Station,,1051,65,100,3.0,28.3,yes
+27940049,203 HARRISON AV,Unknown,,15299,0,0,2,Campbell Station,,1454,55,80,2.5,28.1,yes
+41233022,799 CRISTICH LN,Unknown,,15122,0,0,2,Winchester Station,,1361,55,80,2.5,27.8,yes
+27929032,531 CENTRAL AV,Unknown,,15112,0,0,2,Hamilton Station,,2262,55,80,2.5,27.8,yes
+41234016,260 MCGLINCY LN,Unknown,,15098,0,0,2,Winchester Station,,1767,55,80,2.5,27.7,yes
+40429047,810 OLD ORCHARD RD,Unknown,,15009,0,0,2,Winchester Station,,2376,55,80,2.5,27.6,yes
+41210001,760 CAMPBELL AV,Unknown,,15053,0,0,2,Campbell Station,,1837,55,80,2.5,27.6,yes
+27940048,227 HARRISON AV,Unknown,,14988,0,0,2,Campbell Station,,1568,55,80,2.5,27.5,yes
+41234017,266 MCGLINCY LN,Unknown,,14816,0,0,2,Winchester Station,,1798,55,80,2.5,27.2,yes
+41201005,892 CAMDEN AV,Unknown,,14758,0,0,2,Winchester Station,,1838,55,80,2.5,27.1,yes
+41239019,321 DALLAS DR,Unknown,,14698,0,0,2,Winchester Station,,2244,55,80,2.5,27.0,yes
+41210022,824 CAMPBELL AV,Unknown,,14551,0,0,2,Campbell Station,,2226,55,80,2.5,26.7,yes
+41230039,615 MCGLINCY LN,Unknown,,14248,0,0,2,Winchester Station,,2313,55,80,2.5,26.2,yes
+41231017,420 MCGLINCY LN,Unknown,,14155,0,0,2,Winchester Station,,2002,55,80,2.5,26.0,yes
+40427022,430 BUDD AV,Unknown,,14091,0,0,2,Winchester Station,,2579,55,80,2.5,25.9,yes
+27939032,113 2ND ST,Unknown,,11182,0,0,2,Campbell Station,,1312,65,100,3.0,25.7,yes
+27939029,169 2ND ST,Unknown,,13968,0,0,2,Campbell Station,,1511,55,80,2.5,25.7,yes
+42441016,951 CAMDEN AV,Unknown,,13834,0,0,2,Winchester Station,,2094,55,80,2.5,25.4,yes
+27938024,99 4TH ST,Unknown,,13685,0,0,2,Campbell Station,,1470,55,80,2.5,25.1,yes
+41210061,790 CAMPBELL AV,Unknown,,13587,0,0,2,Campbell Station,,2028,55,80,2.5,25.0,yes
+40429048,734 OLD ORCHARD RD,Unknown,,13568,0,0,2,Winchester Station,,2254,55,80,2.5,24.9,yes
+27930047,393 HAMILTON AV,Unknown,,13443,0,0,2,Hamilton Station,,2005,55,80,2.5,24.7,yes
+40427007,662 EMORY AV,Unknown,,13364,0,0,2,Winchester Station,,2631,55,80,2.5,24.5,yes
+40427009,630 EMORY AV,Unknown,,13364,0,0,2,Winchester Station,,2635,55,80,2.5,24.5,yes
+40427006,680 EMORY AV,Unknown,,13364,0,0,2,Winchester Station,,2632,55,80,2.5,24.5,yes
+40427008,646 EMORY AV,Unknown,,13364,0,0,2,Winchester Station,,2632,55,80,2.5,24.5,yes
+40429009,809 OLD ORCHARD RD,Unknown,,13331,0,0,2,Winchester Station,,2539,55,80,2.5,24.5,yes
+40427004,710 EMORY AV,Unknown,,13364,0,0,2,Winchester Station,,2639,55,80,2.5,24.5,yes
+40427005,696 EMORY AV,Unknown,,13364,0,0,2,Winchester Station,,2634,55,80,2.5,24.5,yes
+42441012,921 CAMDEN AV,Unknown,,13354,0,0,2,Winchester Station,,1954,55,80,2.5,24.5,yes
+30538059,590 NELLO DR,Unknown,,13213,0,0,2,Winchester Station,,1788,55,80,2.5,24.3,yes
+27930030,546 HARRISON AV,Unknown,,13222,0,0,2,Hamilton Station,,1858,55,80,2.5,24.3,yes
+27934031,440 CENTRAL AV,Unknown,,12978,0,0,2,Hamilton Station,,2103,55,80,2.5,23.8,yes
+27940042,179 HARRISON AV,Unknown,,10311,0,0,2,Campbell Station,,1291,65,100,3.0,23.7,yes
+27937003,1800 WINCHESTER BL,Unknown,,12865,0,0,2,Campbell Station,,2529,55,80,2.5,23.6,yes
+27941025,295 CAMPBELL AV,Unknown,,10272,0,0,2,Campbell Station,,520,65,100,3.0,23.6,yes
+41239018,329 DALLAS DR,Unknown,,12799,0,0,2,Winchester Station,,2255,55,80,2.5,23.5,yes
+27938003,207 3RD ST,Unknown,,12773,0,0,2,Campbell Station,,1936,55,80,2.5,23.5,yes
+27946008,662 HAWTHORNE AV,Unknown,,12819,0,0,2,Campbell Station,,1619,55,80,2.5,23.5,yes
+40429002,782 OLD ORCHARD RD,Unknown,,12720,0,0,2,Winchester Station,,2336,55,80,2.5,23.4,yes
+40429040,733 OLD ORCHARD RD,Unknown,,12719,0,0,2,Winchester Station,,2431,55,80,2.5,23.4,yes
+41239022,291 DALLAS DR,Unknown,,12562,0,0,2,Winchester Station,,2351,55,80,2.5,23.1,yes
+30535013,271 BUDD AV,Unknown,,12462,0,0,2,Winchester Station,,1833,55,80,2.5,22.9,yes
+41212003,845 APRICOT AV,Unknown,,12471,0,0,2,Campbell Station,,2448,55,80,2.5,22.9,yes
+27944031,578 EL PATIO DR,Unknown,,12394,0,0,2,Campbell Station,,1483,55,80,2.5,22.8,yes
+41234012,210 VEITENHIEMER LN,Unknown,,12271,0,0,2,Winchester Station,,2106,55,80,2.5,22.5,yes
+41239020,311 DALLAS DR,Unknown,,12234,0,0,2,Winchester Station,,2269,55,80,2.5,22.5,yes
+41231012,354 MCGLINCY LN,Unknown,,12133,0,0,2,Winchester Station,,1939,55,80,2.5,22.3,yes
+41401033,130 CURTNER,Unknown,,12139,0,0,2,Winchester Station,,2624,55,80,2.5,22.3,yes
+40427024,347 WALDO RD,Unknown,,12110,0,0,2,Winchester Station,,2218,55,80,2.5,22.2,yes
+27946051,,Government,,9666,0,0,2,Hamilton Station,,1319,65,100,3.0,22.2,no (public or institutional)
+41239023,281 DALLAS DR,Unknown,,12060,0,0,2,Winchester Station,,2403,55,80,2.5,22.1,yes
+40429008,781 OLD ORCHARD RD,Unknown,,11757,0,0,2,Winchester Station,,2505,55,80,2.5,21.6,yes
+27922006,815 ALMARIDA DR,Unknown,,11737,0,0,2,Hamilton Station,,2399,55,80,2.5,21.6,yes
+27938004,195 3RD ST,Unknown,,11717,0,0,2,Campbell Station,,1893,55,80,2.5,21.5,yes
+27938089,165 3RD ST,Unknown,,11654,0,0,2,Campbell Station,,1779,55,80,2.5,21.4,yes
+27922042,842 HARRISON AV,Unknown,,11625,0,0,2,Hamilton Station,,2592,55,80,2.5,21.4,yes
+27929002,552 MONICA LN,Unknown,,11593,0,0,2,Hamilton Station,,2405,55,80,2.5,21.3,yes
+30538035,245 ECHO AV,Unknown,,11495,0,0,2,Winchester Station,,1695,55,80,2.5,21.1,yes
+30539028,310 FRIAR WY,Unknown,,11502,0,0,2,Winchester Station,,2040,55,80,2.5,21.1,yes
+41239021,299 DALLAS DR,Unknown,,11493,0,0,2,Winchester Station,,2307,55,80,2.5,21.1,yes
+41238041,2303 CENTRAL PARK DR,Unknown,,11466,0,0,2,Winchester Station,,2201,55,80,2.5,21.1,yes
+27939065,125 2ND ST,Unknown,,11494,0,0,2,Campbell Station,,1367,55,80,2.5,21.1,yes
+27940047,236 CENTRAL AV,Unknown,,11408,0,0,2,Campbell Station,,1604,55,80,2.5,21.0,yes
+41210032,892 MICHAEL DR,Unknown,,11455,0,0,2,Campbell Station,,2513,55,80,2.5,21.0,yes
+41211061,164 MICHAEL DR,Unknown,,11390,0,0,2,Campbell Station,,2595,55,80,2.5,20.9,yes
+27945027,723 EL PATIO DR,Unknown,,9076,0,0,2,Hamilton Station,,1209,65,100,3.0,20.8,yes
+27944005,648 EL PATIO DR,Unknown,,11341,0,0,2,Hamilton Station,,1601,55,80,2.5,20.8,yes
+41211062,160 MICHAEL DR,Unknown,,11280,0,0,2,Campbell Station,,2580,55,80,2.5,20.7,yes
+27941023,29 CENTRAL AV,Unknown,,8972,0,0,2,Campbell Station,,442,65,100,3.0,20.6,yes
+41239028,280 DALLAS DR,Unknown,,11185,0,0,2,Winchester Station,,2593,55,80,2.5,20.5,yes
+41210033,910 MICHAEL DR,Unknown,,11069,0,0,2,Campbell Station,,2603,55,80,2.5,20.3,yes
+40429039,380 WALDO RD,Unknown,,10950,0,0,2,Winchester Station,,2535,55,80,2.5,20.1,yes
+42441006,811 CAMDEN AV,Unknown,,10890,0,0,2,Winchester Station,,1330,55,80,2.5,20.0,yes
+27923015,761 HARRISON AV,Unknown,,10878,0,0,2,Hamilton Station,,2440,55,80,2.5,20.0,yes
+27946024,600 MAPLE AV,Unknown,,8658,0,0,2,Campbell Station,,1171,65,100,3.0,19.9,yes
+41231014,374 MCGLINCY LN,Unknown,,10777,0,0,2,Winchester Station,,1976,55,80,2.5,19.8,yes
+27922001,760 HARRISON AV,Unknown,,10713,0,0,2,Hamilton Station,,2288,55,80,2.5,19.7,yes
+27922005,814 HARRISON AV,Unknown,,10718,0,0,2,Hamilton Station,,2496,55,80,2.5,19.7,yes
+40427023,400 BUDD AV,Unknown,,10664,0,0,2,Winchester Station,,2477,55,80,2.5,19.6,yes
+27938006,177 3RD ST,Unknown,,10651,0,0,2,Campbell Station,,1820,55,80,2.5,19.6,yes
+41210027,15 BARBANO AV,Unknown,,10668,0,0,2,Hamilton Station,,2582,55,80,2.5,19.6,yes
+27923016,385 DAVID AV,Unknown,,10672,0,0,2,Hamilton Station,,2536,55,80,2.5,19.6,yes
+28809056,1960 BASCOM AV,Unknown,,10643,0,0,2,Hamilton Station,,2463,55,80,2.5,19.5,yes
+41238020,2280 CENTRAL PARK DR,Unknown,,10589,0,0,2,Winchester Station,,2463,55,80,2.5,19.4,yes
+27940045,149 HARRISON AV,Unknown,,8395,0,0,2,Campbell Station,,1135,65,100,3.0,19.3,yes
+41239024,271 DALLAS DR,Unknown,,10481,0,0,2,Winchester Station,,2488,55,80,2.5,19.2,yes
+27941039,267 CAMPBELL AV,Unknown,,8370,0,0,2,Campbell Station,,704,65,100,3.0,19.2,yes
+27945029,599 EL PATIO DR,Unknown,,10439,0,0,2,Campbell Station,,1679,55,80,2.5,19.2,yes
+41239031,348 DALLAS DR,Unknown,,10412,0,0,2,Winchester Station,,2493,55,80,2.5,19.1,yes
+30535002,267 CALIFORNIA ST,Unknown,,10377,0,0,2,Winchester Station,,2233,55,80,2.5,19.1,yes
+27939023,235 2ND ST,Unknown,,10423,0,0,2,Campbell Station,,1838,55,80,2.5,19.1,yes
+30535009,377 CALIFORNIA ST,Unknown,,10334,0,0,2,Winchester Station,,1942,55,80,2.5,19.0,yes
+30535010,391 CALIFORNIA ST,Unknown,,10322,0,0,2,Winchester Station,,1911,55,80,2.5,19.0,yes
+41239017,341 DALLAS DR,Unknown,,10368,0,0,2,Winchester Station,,2322,55,80,2.5,19.0,yes
+27929003,570 MONICA LN,Unknown,,10333,0,0,2,Hamilton Station,,2422,55,80,2.5,19.0,yes
+27922010,761 ALMARIDA DR,Unknown,,10325,0,0,2,Hamilton Station,,2197,55,80,2.5,19.0,yes
+30535011,403 CALIFORNIA ST,Unknown,,10306,0,0,2,Winchester Station,,1882,55,80,2.5,18.9,yes
+30535012,419 CALIFORNIA ST,Unknown,,10289,0,0,2,Winchester Station,,1855,55,80,2.5,18.9,yes
+41239029,300 DALLAS DR,Unknown,,10286,0,0,2,Winchester Station,,2522,55,80,2.5,18.9,yes
+27939036,75 2ND ST,Unknown,,8237,0,0,2,Campbell Station,,1176,65,100,3.0,18.9,yes
+27946009,653 MAPLE AV,Unknown,,10247,0,0,2,Campbell Station,,1538,55,80,2.5,18.8,yes
+40429004,756 OLD ORCHARD RD,Unknown,,10200,0,0,2,Winchester Station,,2282,55,80,2.5,18.7,yes
+41234015,854 MCGLINCY LN,Unknown,,10199,0,0,2,Winchester Station,,1823,55,80,2.5,18.7,yes
+41238059,2245 CENTRAL PARK DR,Unknown,,10198,0,0,2,Winchester Station,,2490,55,80,2.5,18.7,yes
+27931008,,Government,,8162,0,0,2,Hamilton Station,,1204,65,100,3.0,18.7,no (public or institutional)
+28810028,1166 RIDGELEY DR,Unknown,,10201,0,0,2,Hamilton Station,,2408,55,80,2.5,18.7,yes
+28810026,1144 RIDGELEY DR,Unknown,,10150,0,0,2,Hamilton Station,,2311,55,80,2.5,18.6,yes
+27929018,721 CENTRAL AV,Unknown,,10109,0,0,2,Hamilton Station,,2570,55,80,2.5,18.6,yes
+41239030,320 DALLAS DR,Unknown,,10076,0,0,2,Winchester Station,,2493,55,80,2.5,18.5,yes
+27938005,189 3RD ST,Unknown,,10054,0,0,2,Campbell Station,,1857,55,80,2.5,18.5,yes
+27929020,693 CENTRAL AV,Unknown,,10083,0,0,2,Hamilton Station,,2501,55,80,2.5,18.5,yes
+27929021,677 CENTRAL AV,Unknown,,10083,0,0,2,Hamilton Station,,2469,55,80,2.5,18.5,yes
+41234005,,Government,,10044,0,0,2,Winchester Station,,2164,55,80,2.5,18.4,no (public or institutional)
+28810048,1121 RIDGELEY DR,Unknown,,9998,0,0,2,Hamilton Station,,2086,55,80,2.5,18.4,yes
+27922009,775 ALMARIDA DR,Unknown,,10012,0,0,2,Hamilton Station,,2239,55,80,2.5,18.4,yes
+30539032,270 FRIAR WY,Unknown,,9984,0,0,2,Winchester Station,,2048,55,80,2.5,18.3,yes
+30538041,260 ADLER AV,Unknown,,9977,0,0,2,Winchester Station,,1725,55,80,2.5,18.3,yes
+30538042,250 ADLER AV,Unknown,,9954,0,0,2,Winchester Station,,1662,55,80,2.5,18.3,yes
+41234011,200 VEITENHIEMER LN,Unknown,,9955,0,0,2,Winchester Station,,2068,55,80,2.5,18.3,yes
+27930014,386 DAVID AV,Unknown,,9962,0,0,2,Hamilton Station,,2451,55,80,2.5,18.3,yes
+30538016,670 NELLO DR,Unknown,,9910,0,0,2,Winchester Station,,1795,55,80,2.5,18.2,yes
+27933024,408 HARRISON AV,Unknown,,9932,0,0,2,Hamilton Station,,1813,55,80,2.5,18.2,yes
+27939006,84 3RD ST,Unknown,,7949,0,0,2,Campbell Station,,1301,65,100,3.0,18.2,yes
+27930010,676 CENTRAL AV,Unknown,,9934,0,0,2,Hamilton Station,,2302,55,80,2.5,18.2,yes
+27930012,706 CENTRAL AV,Unknown,,9935,0,0,2,Hamilton Station,,2372,55,80,2.5,18.2,yes
+30538036,642 NELLO DR,Unknown,,9879,0,0,2,Winchester Station,,1771,55,80,2.5,18.1,yes
+27922020,836 ALMARIDA DR,Unknown,,9847,0,0,2,Hamilton Station,,2411,55,80,2.5,18.1,yes
+41239053,261 DALLAS DR,Unknown,,9811,0,0,2,Winchester Station,,2588,55,80,2.5,18.0,yes
+41238050,2275 CENTRAL PARK DR,Unknown,,9796,0,0,2,Winchester Station,,2096,55,80,2.5,18.0,yes
+41239032,933 NORIN CT,Unknown,,9818,0,0,2,Winchester Station,,2524,55,80,2.5,18.0,yes
+27923012,801 HARRISON AV,Unknown,,9825,0,0,2,Hamilton Station,,2577,55,80,2.5,18.0,yes
+41231016,404 MCGLINCY LN,Unknown,,9741,0,0,2,Winchester Station,,1997,55,80,2.5,17.9,yes
+41238021,2282 CENTRAL PARK DR,Unknown,,9756,0,0,2,Winchester Station,,2416,55,80,2.5,17.9,yes
+27939050,234 2ND ST,Unknown,,9748,0,0,2,Campbell Station,,1747,55,80,2.5,17.9,yes
+27944010,665 HAWTHORNE AV,Unknown,,9735,0,0,2,Campbell Station,,1740,55,80,2.5,17.9,yes
+27922003,788 HARRISON AV,Unknown,,9749,0,0,2,Hamilton Station,,2392,55,80,2.5,17.9,yes
+27922039,863 ALMARIDA DR,Unknown,,9734,0,0,2,Hamilton Station,,2622,55,80,2.5,17.9,yes
+41238072,681 PARKDALE DR,Unknown,,9621,0,0,2,Winchester Station,,2507,55,80,2.5,17.7,yes
+27939034,91 2ND ST,Unknown,,7704,0,0,2,Campbell Station,,1242,65,100,3.0,17.7,yes
+27941033,81 1ST ST,Unknown,,7728,0,0,2,Campbell Station,,975,65,100,3.0,17.7,yes
+27941034,75 1ST ST,Unknown,,7709,0,0,2,Campbell Station,,935,65,100,3.0,17.7,yes
+27923018,788 CENTRAL AV,Unknown,,9622,0,0,2,Hamilton Station,,2631,55,80,2.5,17.7,yes
+30538037,620 NELLO DR,Unknown,,9610,0,0,2,Winchester Station,,1763,55,80,2.5,17.6,yes
+27939033,101 2ND ST,Unknown,,7670,0,0,2,Campbell Station,,1276,65,100,3.0,17.6,yes
+27923017,774 CENTRAL AV,Unknown,,9584,0,0,2,Hamilton Station,,2586,55,80,2.5,17.6,yes
+30535019,275 BUDD AV,Unknown,,9523,0,0,2,Winchester Station,,1963,55,80,2.5,17.5,yes
+41239014,385 DALLAS DR,Unknown,,9555,0,0,2,Winchester Station,,2487,55,80,2.5,17.5,yes
+41238049,2279 CENTRAL PARK DR,Unknown,,9512,0,0,2,Winchester Station,,2077,55,80,2.5,17.5,yes
+27934017,328 CENTRAL AV,Unknown,,9549,0,0,2,Campbell Station,,2093,55,80,2.5,17.5,yes
+27940024,180 CENTRAL AV,Unknown,,7605,0,0,2,Campbell Station,,1292,65,100,3.0,17.5,yes
+27941055,63 1ST ST,Unknown,,7611,0,0,2,Campbell Station,,905,65,100,3.0,17.5,yes
+28809061,1052 MCBAIN AV,Unknown,,9510,0,0,2,Hamilton Station,,2205,55,80,2.5,17.5,yes
+40429003,774 OLD ORCHARD RD,Unknown,,9480,0,0,2,Winchester Station,,2308,55,80,2.5,17.4,yes
+41234007,898 MCGLINCY LN,Unknown,,9475,0,0,2,Winchester Station,,2012,55,80,2.5,17.4,yes
+27940001,150 1ST ST,Unknown,,7593,0,0,2,Campbell Station,,1212,65,100,3.0,17.4,yes
+41401002,1013 SHAMROCK DR,Unknown,,9403,0,0,2,Winchester Station,,2640,55,80,2.5,17.3,yes
+41239033,945 NORIN CT,Unknown,,9425,0,0,2,Winchester Station,,2585,55,80,2.5,17.3,yes
+27933023,392 HARRISON AV,Unknown,,9417,0,0,2,Hamilton Station,,1828,55,80,2.5,17.3,yes
+27939062,63 2ND ST,Unknown,,7550,0,0,2,Campbell Station,,1156,65,100,3.0,17.3,yes
+27941032,91 1ST ST,Unknown,,7540,0,0,2,Campbell Station,,1016,65,100,3.0,17.3,yes
+28810019,1060 RIDGELEY DR,Unknown,,9406,0,0,2,Hamilton Station,,1990,55,80,2.5,17.3,yes
+42441007,825 CAMDEN AV,Unknown,,9374,0,0,2,Winchester Station,,1415,55,80,2.5,17.2,yes
+41239012,415 DALLAS DR,Unknown,,9363,0,0,2,Winchester Station,,2592,55,80,2.5,17.2,yes
+41239016,351 DALLAS DR,Unknown,,9342,0,0,2,Winchester Station,,2384,55,80,2.5,17.2,yes
+42441008,837 CAMDEN AV,Unknown,,9375,0,0,2,Winchester Station,,1489,55,80,2.5,17.2,yes
+27940033,290 CENTRAL AV,Unknown,,9340,0,0,2,Campbell Station,,1868,55,80,2.5,17.2,yes
+27941024,345 CAMPBELL AV,Unknown,,7489,0,0,2,Campbell Station,,481,65,100,3.0,17.2,yes
+28810013,1087 MCBAIN AV,Unknown,,9368,0,0,2,Hamilton Station,,2207,55,80,2.5,17.2,yes
+28810012,1101 MCBAIN AV,Unknown,,9367,0,0,2,Hamilton Station,,2262,55,80,2.5,17.2,yes
+28810009,1149 MCBAIN AV,Unknown,,9371,0,0,2,Hamilton Station,,2432,55,80,2.5,17.2,yes
+41239015,367 DALLAS DR,Unknown,,9334,0,0,2,Winchester Station,,2436,55,80,2.5,17.1,yes
+41231018,440 MCGLINCY LN,Unknown,,9298,0,0,2,Winchester Station,,2006,55,80,2.5,17.1,yes
+27938018,108 LATIMER AV,Unknown,,9294,0,0,2,Campbell Station,,2075,55,80,2.5,17.1,yes
+27939035,83 2ND ST,Unknown,,7428,0,0,2,Campbell Station,,1210,65,100,3.0,17.1,yes
+27940043,167 HARRISON AV,Unknown,,7408,0,0,2,Campbell Station,,1241,65,100,3.0,17.0,yes
+27938002,223 3RD ST,Unknown,,9236,0,0,2,Campbell Station,,1983,55,80,2.5,17.0,yes
+27939025,213 2ND ST,Unknown,,9245,0,0,2,Campbell Station,,1734,55,80,2.5,17.0,yes
+27939046,188 2ND ST,Unknown,,9255,0,0,2,Campbell Station,,1519,55,80,2.5,17.0,yes
+27940044,157 HARRISON AV,Unknown,,7420,0,0,2,Campbell Station,,1191,65,100,3.0,17.0,yes
+27939048,210 2ND ST,Unknown,,9226,0,0,2,Campbell Station,,1633,55,80,2.5,16.9,yes
+27945028,727 EL PATIO DR,Unknown,,7361,0,0,2,Hamilton Station,,1276,65,100,3.0,16.9,yes
+27939059,151 1ST ST,Unknown,,7334,0,0,2,Campbell Station,,1283,65,100,3.0,16.8,yes
+27941022,39 CENTRAL AV,Unknown,,7306,0,0,2,Campbell Station,,549,65,100,3.0,16.8,yes
+27939045,174 2ND ST,Unknown,,9101,0,0,2,Campbell Station,,1462,55,80,2.5,16.7,yes
+27939063,70 3RD ST,Unknown,,7276,0,0,2,Campbell Station,,1274,65,100,3.0,16.7,yes
+27940046,224 CENTRAL AV,Unknown,,9118,0,0,2,Campbell Station,,1546,55,80,2.5,16.7,yes
+41234008,882 MCGLINCY LN,Unknown,,9057,0,0,2,Winchester Station,,1946,55,80,2.5,16.6,yes
+41234019,910 MCGLINCY LN,Unknown,,9059,0,0,2,Winchester Station,,2080,55,80,2.5,16.6,yes
+27940050,142 CENTRAL AV,Unknown,,7237,0,0,2,Campbell Station,,1139,65,100,3.0,16.6,yes
+27939068,149 2ND ST,Unknown,,9038,0,0,2,Campbell Station,,1473,55,80,2.5,16.6,yes
+41239013,401 DALLAS DR,Unknown,,9009,0,0,2,Winchester Station,,2540,55,80,2.5,16.5,yes
+27939028,175 2ND ST,Unknown,,8968,0,0,2,Campbell Station,,1586,55,80,2.5,16.5,yes
+28810021,1086 RIDGELEY DR,Unknown,,9002,0,0,2,Hamilton Station,,2102,55,80,2.5,16.5,yes
+41239054,281 CURTNER AV,Unknown,,8920,0,0,2,Winchester Station,,2554,55,80,2.5,16.4,yes
+27939026,201 2ND ST,Unknown,,8955,0,0,2,Campbell Station,,1684,55,80,2.5,16.4,yes
+27930050,371 HAMILTON AV,Unknown,,8876,0,0,2,Hamilton Station,,2100,55,80,2.5,16.3,yes
+27945031,663 EL PATIO DR,Unknown,,8861,0,0,2,Hamilton Station,,1338,55,80,2.5,16.3,yes
+41238001,2293 HIGHLAND PARK LN,Unknown,,8828,0,0,2,Winchester Station,,2320,55,80,2.5,16.2,yes
+27937035,315 ESTHER AV,Unknown,,8812,0,0,2,Campbell Station,,2552,55,80,2.5,16.2,yes
+27937034,325 ESTHER AV,Unknown,,8815,0,0,2,Campbell Station,,2596,55,80,2.5,16.2,yes
+27937038,285 ESTHER AV,Unknown,,8806,0,0,2,Campbell Station,,2423,55,80,2.5,16.2,yes
+27937093,293 ESTHER AV,Unknown,,8810,0,0,2,Campbell Station,,2466,55,80,2.5,16.2,yes
+27939024,223 2ND ST,Unknown,,8813,0,0,2,Campbell Station,,1787,55,80,2.5,16.2,yes
+41228056,816 APRICOT AV,Unknown,,8804,0,0,2,Campbell Station,,2353,55,80,2.5,16.2,yes
+27939070,155 CAMPBELL AV,Unknown,,7019,0,0,2,Campbell Station,,1197,65,100,3.0,16.1,yes
+27940022,156 CENTRAL AV,Unknown,,7015,0,0,2,Campbell Station,,1192,65,100,3.0,16.1,yes
+27941027,275 CAMPBELL AV,Unknown,,7026,0,0,2,Campbell Station,,607,65,100,3.0,16.1,yes
+27930002,576 CENTRAL AV,Unknown,,8762,0,0,2,Hamilton Station,,2120,55,80,2.5,16.1,yes
+30538038,600 NELLO DR,Unknown,,8640,0,0,2,Winchester Station,,1796,55,80,2.5,15.9,yes
+27939027,189 2ND ST,Unknown,,8661,0,0,2,Campbell Station,,1635,55,80,2.5,15.9,yes
+41238046,2287 CENTRAL PARK DR,Unknown,,8577,0,0,2,Winchester Station,,2113,55,80,2.5,15.8,yes
+41238071,680 PARKDALE DR,Unknown,,8577,0,0,2,Winchester Station,,2592,55,80,2.5,15.8,yes
+27944021,620 EL PATIO DR,Unknown,,8600,0,0,2,Campbell Station,,1649,55,80,2.5,15.8,yes
+30538057,661 NELLO DR,Unknown,,8555,0,0,2,Winchester Station,,1945,55,80,2.5,15.7,yes
+27939047,200 2ND ST,Unknown,,8528,0,0,2,Campbell Station,,1578,55,80,2.5,15.7,yes
+27941072,46 2ND ST,Unknown,,6832,0,0,2,Campbell Station,,932,65,100,3.0,15.7,yes
+27944022,628 EL PATIO DR,Unknown,,8575,0,0,2,Hamilton Station,,1680,55,80,2.5,15.7,yes
+41238060,2540 OAK PARK LN,Unknown,,8509,0,0,2,Winchester Station,,2566,55,80,2.5,15.6,yes
+41238052,2269 CENTRAL PARK DR,Unknown,,8488,0,0,2,Winchester Station,,2176,55,80,2.5,15.6,yes
+27933013,286 HARRISON AV,Unknown,,8517,0,0,2,Campbell Station,,1879,55,80,2.5,15.6,yes
+27929029,577 CENTRAL AV,Unknown,,8483,0,0,2,Hamilton Station,,2300,55,80,2.5,15.6,yes
+27929028,589 CENTRAL AV,Unknown,,8481,0,0,2,Hamilton Station,,2315,55,80,2.5,15.6,yes
+27929031,555 CENTRAL AV,Unknown,,8479,0,0,2,Hamilton Station,,2276,55,80,2.5,15.6,yes
+27937036,303 ESTHER AV,Unknown,,8490,0,0,2,Campbell Station,,2509,55,80,2.5,15.6,yes
+27929027,601 CENTRAL AV,Unknown,,8481,0,0,2,Hamilton Station,,2331,55,80,2.5,15.6,yes
+27929024,637 CENTRAL AV,Unknown,,8482,0,0,2,Hamilton Station,,2389,55,80,2.5,15.6,yes
+41234009,184 VEITENHIEMER LN,Unknown,,8396,0,0,2,Winchester Station,,2007,55,80,2.5,15.4,yes
+41234010,192 VEITENHIEMER LN,Unknown,,8410,0,0,2,Winchester Station,,2037,55,80,2.5,15.4,yes
+27946010,63 POPLAR AV,Unknown,,8388,0,0,2,Campbell Station,,1416,55,80,2.5,15.4,yes
+27939052,225 1ST ST,Unknown,,8385,0,0,2,Campbell Station,,1649,55,80,2.5,15.4,yes
+27939053,215 1ST ST,Unknown,,8381,0,0,2,Campbell Station,,1595,55,80,2.5,15.4,yes
+27930003,588 CENTRAL AV,Unknown,,8358,0,0,2,Hamilton Station,,2136,55,80,2.5,15.4,yes
+27939049,222 2ND ST,Unknown,,8389,0,0,2,Campbell Station,,1692,55,80,2.5,15.4,yes
+27939054,203 1ST ST,Unknown,,8377,0,0,2,Campbell Station,,1541,55,80,2.5,15.4,yes
+27939055,193 1ST ST,Unknown,,8374,0,0,2,Campbell Station,,1487,55,80,2.5,15.4,yes
+27939056,181 1ST ST,Unknown,,8371,0,0,2,Campbell Station,,1434,55,80,2.5,15.4,yes
+30539024,265 FRIAR WY,Unknown,,8318,0,0,2,Winchester Station,,1900,55,80,2.5,15.3,yes
+41238018,2276 CENTRAL PARK DR,Unknown,,8305,0,0,2,Winchester Station,,2424,55,80,2.5,15.3,yes
+27939051,235 1ST ST,Unknown,,8355,0,0,2,Campbell Station,,1703,55,80,2.5,15.3,yes
+27930001,566 CENTRAL AV,Unknown,,8320,0,0,2,Hamilton Station,,2106,55,80,2.5,15.3,yes
+41210030,61 MICHAEL DR,Unknown,,8356,0,0,2,Campbell Station,,2366,55,80,2.5,15.3,yes
+27930005,612 CENTRAL AV,Unknown,,8358,0,0,2,Hamilton Station,,2173,55,80,2.5,15.3,yes
+41238019,2278 CENTRAL PARK DR,Unknown,,8266,0,0,2,Winchester Station,,2466,55,80,2.5,15.2,yes
+27941010,393 CAMPBELL AV,Unknown,,6603,0,0,2,Campbell Station,,388,65,100,3.0,15.2,yes
+27938013,1850 WINCHESTER BL,Unknown,,8262,0,0,2,Campbell Station,,2315,55,80,2.5,15.2,yes
+27944006,197 POPLAR AV,Unknown,,8292,0,0,2,Hamilton Station,,1548,55,80,2.5,15.2,yes
+41202010,430 INDUSTRIAL ST,Unknown,,6585,0,0,2,Winchester Station,,359,65,100,3.0,15.1,yes
+27929030,565 CENTRAL AV,Unknown,,8209,0,0,2,Hamilton Station,,2288,55,80,2.5,15.1,yes
+27941037,45 1ST ST,Unknown,,6557,0,0,2,Campbell Station,,827,65,100,3.0,15.1,yes
+27944009,165 POPLAR AV,Unknown,,8222,0,0,2,Hamilton Station,,1699,55,80,2.5,15.1,yes
+41210029,51 MICHAEL DR,Unknown,,8209,0,0,2,Campbell Station,,2352,55,80,2.5,15.1,yes
+28810060,1126 ROBWAY AV,Unknown,,8207,0,0,2,Hamilton Station,,2020,55,80,2.5,15.1,yes
+28810059,1108 ROBWAY AV,Unknown,,8234,0,0,2,Hamilton Station,,1959,55,80,2.5,15.1,yes
+27941070,90 2ND ST,Unknown,,6553,0,0,2,Campbell Station,,1109,65,100,3.0,15.0,yes
+28809052,1089 FEWTRELL DR,Unknown,,8183,0,0,2,Hamilton Station,,2575,55,80,2.5,15.0,yes
+30538015,237 HOLLIS AV,Unknown,,8127,0,0,2,Winchester Station,,1733,55,80,2.5,14.9,yes
+30538058,671 NELLO DR,Unknown,,8097,0,0,2,Winchester Station,,1953,55,80,2.5,14.9,yes
+30538055,641 NELLO DR,Unknown,,8120,0,0,2,Winchester Station,,1937,55,80,2.5,14.9,yes
+27937044,280 ESTHER AV,Unknown,,8102,0,0,2,Campbell Station,,2289,55,80,2.5,14.9,yes
+27930049,409 HAMILTON AV,Unknown,,8101,0,0,2,Hamilton Station,,1937,55,80,2.5,14.9,yes
+27934015,319 HARRISON AV,Unknown,,8109,0,0,2,Campbell Station,,2042,55,80,2.5,14.9,yes
+27929004,592 MONICA LN,Unknown,,8118,0,0,2,Hamilton Station,,2448,55,80,2.5,14.9,yes
+27937045,292 ESTHER AV,Unknown,,8101,0,0,2,Campbell Station,,2334,55,80,2.5,14.9,yes
+27937046,302 ESTHER AV,Unknown,,8103,0,0,2,Campbell Station,,2379,55,80,2.5,14.9,yes
+27937047,314 ESTHER AV,Unknown,,8102,0,0,2,Campbell Station,,2425,55,80,2.5,14.9,yes
+27937048,324 ESTHER AV,Unknown,,8102,0,0,2,Campbell Station,,2471,55,80,2.5,14.9,yes
+27937049,336 ESTHER AV,Unknown,,8102,0,0,2,Campbell Station,,2518,55,80,2.5,14.9,yes
+27937050,346 ESTHER AV,Unknown,,8103,0,0,2,Campbell Station,,2565,55,80,2.5,14.9,yes
+27937051,356 ESTHER AV,Unknown,,8101,0,0,2,Campbell Station,,2612,55,80,2.5,14.9,yes
+41212025,166 MICHAEL DR,Unknown,,8122,0,0,2,Campbell Station,,2564,55,80,2.5,14.9,yes
+27929001,540 MONICA LN,Unknown,,8080,0,0,2,Hamilton Station,,2487,55,80,2.5,14.8,yes
+27941071,86 2ND ST,Unknown,,6451,0,0,2,Campbell Station,,1072,65,100,3.0,14.8,yes
+28809051,1101 FEWTRELL DR,Unknown,,8071,0,0,2,Hamilton Station,,2613,55,80,2.5,14.8,yes
+30538049,581 NELLO DR,Unknown,,8009,0,0,2,Winchester Station,,2002,55,80,2.5,14.7,yes
+27933011,260 HARRISON AV,Unknown,,8004,0,0,2,Campbell Station,,1757,55,80,2.5,14.7,yes
+27941048,74 2ND ST,Unknown,,6398,0,0,2,Campbell Station,,1036,65,100,3.0,14.7,yes
+30538017,256 ECHO AV,Unknown,,7942,0,0,2,Winchester Station,,1809,55,80,2.5,14.6,yes
+30538056,651 NELLO DR,Unknown,,7925,0,0,2,Winchester Station,,1940,55,80,2.5,14.6,yes
+27944007,187 POPLAR AV,Unknown,,7946,0,0,2,Hamilton Station,,1594,55,80,2.5,14.6,yes
+27945020,649 EL PATIO DR,Unknown,,7964,0,0,2,Hamilton Station,,1460,55,80,2.5,14.6,yes
+27941008,415 CAMPBELL AV,Unknown,,6365,0,0,2,Campbell Station,,390,65,100,3.0,14.6,yes
+27930029,528 HARRISON AV,Unknown,,7974,0,0,2,Hamilton Station,,1952,55,80,2.5,14.6,yes
+27944008,175 POPLAR AV,Unknown,,7945,0,0,2,Hamilton Station,,1646,55,80,2.5,14.6,yes
+30538054,631 NELLO DR,Unknown,,7895,0,0,2,Winchester Station,,1937,55,80,2.5,14.5,yes
+27940015,207 CENTRAL AV,Unknown,,7873,0,0,2,Campbell Station,,1474,55,80,2.5,14.5,yes
+27944011,649 HAWTHORNE AV,Unknown,,7871,0,0,2,Campbell Station,,1688,55,80,2.5,14.5,yes
+27946034,597 MAPLE AV,Unknown,,6317,0,0,2,Campbell Station,,1297,65,100,3.0,14.5,yes
+27946035,587 MAPLE AV,Unknown,,6318,0,0,2,Campbell Station,,1259,65,100,3.0,14.5,yes
+27946036,575 MAPLE AV,Unknown,,6317,0,0,2,Campbell Station,,1222,65,100,3.0,14.5,yes
+30539027,303 FRIAR WY,Unknown,,7826,0,0,2,Winchester Station,,1968,55,80,2.5,14.4,yes
+27946025,610 MAPLE AV,Unknown,,6269,0,0,2,Campbell Station,,1241,65,100,3.0,14.4,yes
+27946026,620 MAPLE AV,Unknown,,6267,0,0,2,Campbell Station,,1284,65,100,3.0,14.4,yes
+27929008,636 MONICA LN,Unknown,,7842,0,0,2,Hamilton Station,,2521,55,80,2.5,14.4,yes
+30538018,246 ECHO AV,Unknown,,7774,0,0,2,Winchester Station,,1736,55,80,2.5,14.3,yes
+41238047,2285 CENTRAL PARK DR,Unknown,,7762,0,0,2,Winchester Station,,2111,55,80,2.5,14.3,yes
+27940039,251 HARRISON AV,Unknown,,7770,0,0,2,Campbell Station,,1692,55,80,2.5,14.3,yes
+27946037,571 MAPLE AV,Unknown,,6250,0,0,2,Campbell Station,,1195,65,100,3.0,14.3,yes
+27929012,700 MONICA LN,Unknown,,7811,0,0,2,Hamilton Station,,2618,55,80,2.5,14.3,yes
+41238058,2249 CENTRAL PARK DR,Unknown,,7747,0,0,2,Winchester Station,,2444,55,80,2.5,14.2,yes
+27940037,275 HARRISON AV,Unknown,,7747,0,0,2,Campbell Station,,1812,55,80,2.5,14.2,yes
+27933016,318 HARRISON AV,Unknown,,7741,0,0,2,Hamilton Station,,1959,55,80,2.5,14.2,yes
+27933017,330 HARRISON AV,Unknown,,7740,0,0,2,Hamilton Station,,1935,55,80,2.5,14.2,yes
+27940036,287 HARRISON AV,Unknown,,7746,0,0,2,Campbell Station,,1872,55,80,2.5,14.2,yes
+27933010,250 HARRISON AV,Unknown,,7721,0,0,2,Campbell Station,,1698,55,80,2.5,14.2,yes
+27933012,274 HARRISON AV,Unknown,,7744,0,0,2,Campbell Station,,1819,55,80,2.5,14.2,yes
+27940038,261 HARRISON AV,Unknown,,7747,0,0,2,Campbell Station,,1752,55,80,2.5,14.2,yes
+30538052,611 NELLO DR,Unknown,,7674,0,0,2,Winchester Station,,1950,55,80,2.5,14.1,yes
+30538051,601 NELLO DR,Unknown,,7679,0,0,2,Winchester Station,,1963,55,80,2.5,14.1,yes
+30538053,621 NELLO DR,Unknown,,7660,0,0,2,Winchester Station,,1942,55,80,2.5,14.1,yes
+27934022,386 CENTRAL AV,Unknown,,7690,0,0,2,Hamilton Station,,2153,55,80,2.5,14.1,yes
+41238014,2535 OAK PARK LN,Unknown,,7602,0,0,2,Winchester Station,,2437,55,80,2.5,14.0,yes
+41238057,2253 CENTRAL PARK DR,Unknown,,7615,0,0,2,Winchester Station,,2385,55,80,2.5,14.0,yes
+42441009,849 CAMDEN AV,Unknown,,7606,0,0,2,Winchester Station,,1564,55,80,2.5,14.0,yes
+27930026,571 HARRISON AV,Unknown,,7615,0,0,2,Hamilton Station,,2026,55,80,2.5,14.0,yes
+27946039,576 HAWTHORNE AV,Unknown,,6103,0,0,2,Campbell Station,,1310,65,100,3.0,14.0,yes
+27940035,299 HARRISON AV,Unknown,,7564,0,0,2,Campbell Station,,1932,55,80,2.5,13.9,yes
+27939021,222 3RD ST,Unknown,,7557,0,0,2,Campbell Station,,1874,55,80,2.5,13.9,yes
+27941057,62 2ND ST,Unknown,,6046,0,0,2,Campbell Station,,1001,65,100,3.0,13.9,yes
+30538050,591 NELLO DR,Unknown,,7515,0,0,2,Winchester Station,,1982,55,80,2.5,13.8,yes
+27945024,677 EL PATIO DR,Unknown,,7491,0,0,2,Hamilton Station,,1404,55,80,2.5,13.8,yes
+27939010,110 3RD ST,Unknown,,7501,0,0,2,Campbell Station,,1423,55,80,2.5,13.8,yes
+27939077,120 3RD ST,Unknown,,7501,0,0,2,Campbell Station,,1457,55,80,2.5,13.8,yes
+27939009,106 3RD ST,Unknown,,7500,0,0,2,Campbell Station,,1391,55,80,2.5,13.8,yes
+27939008,100 3RD ST,Unknown,,7500,0,0,2,Campbell Station,,1360,55,80,2.5,13.8,yes
+27939017,188 3RD ST,Unknown,,7506,0,0,2,Campbell Station,,1712,55,80,2.5,13.8,yes
+27944032,580 EL PATIO DR,Unknown,,7541,0,0,2,Campbell Station,,1555,55,80,2.5,13.8,yes
+41202016,132 KENNEDY AV,Unknown,,5938,0,0,2,Winchester Station,,675,65,100,3.0,13.6,yes
+27939064,161 GRANT ST,Unknown,,7407,0,0,2,Campbell Station,,1562,55,80,2.5,13.6,yes
+30539026,289 FRIAR WY,Unknown,,7367,0,0,2,Winchester Station,,1862,55,80,2.5,13.5,yes
+41238015,2264 CENTRAL PARK DR,Unknown,,7352,0,0,2,Winchester Station,,2380,55,80,2.5,13.5,yes
+41238022,2284 CENTRAL PARK DR,Unknown,,7343,0,0,2,Winchester Station,,2316,55,80,2.5,13.5,yes
+27934014,331 HARRISON AV,Unknown,,7361,0,0,2,Campbell Station,,2105,55,80,2.5,13.5,yes
+27939078,130 3RD ST,Unknown,,7355,0,0,2,Campbell Station,,1491,55,80,2.5,13.5,yes
+27946020,62 PAGE ST,Unknown,,5885,0,0,2,Campbell Station,,1091,65,100,3.0,13.5,yes
+27946046,648 HAWTHORNE AV,Unknown,,7325,0,0,2,Campbell Station,,1570,55,80,2.5,13.5,yes
+27935021,301 CENTRAL AV,Unknown,,7281,0,0,2,Campbell Station,,1954,55,80,2.5,13.4,yes
+27946050,565 CAMPBELL AV,Unknown,,5820,0,0,2,Campbell Station,,931,65,100,3.0,13.4,yes
+27930016,715 HARRISON AV,Unknown,,7296,0,0,2,Hamilton Station,,2328,55,80,2.5,13.4,yes
+41238053,2265 CENTRAL PARK DR,Unknown,,7232,0,0,2,Winchester Station,,2201,55,80,2.5,13.3,yes
+41238051,2273 CENTRAL PARK DR,Unknown,,7228,0,0,2,Winchester Station,,2168,55,80,2.5,13.3,yes
+27939016,176 3RD ST,Unknown,,7225,0,0,2,Campbell Station,,1673,55,80,2.5,13.3,yes
+27939019,204 3RD ST,Unknown,,7223,0,0,2,Campbell Station,,1792,55,80,2.5,13.3,yes
+27939020,214 3RD ST,Unknown,,7256,0,0,2,Campbell Station,,1833,55,80,2.5,13.3,yes
+27939075,156 3RD ST,Unknown,,7239,0,0,2,Campbell Station,,1600,55,80,2.5,13.3,yes
+41238073,691 PARKDALE DR,Unknown,,7166,0,0,2,Winchester Station,,2526,55,80,2.5,13.2,yes
+27939007,90 3RD ST,Unknown,,7201,0,0,2,Campbell Station,,1331,55,80,2.5,13.2,yes
+27941026,287 CAMPBELL AV,Unknown,,5743,0,0,2,Campbell Station,,571,65,100,3.0,13.2,yes
+27939018,194 3RD ST,Unknown,,7210,0,0,2,Campbell Station,,1753,55,80,2.5,13.2,yes
+27939057,171 1ST ST,Unknown,,7213,0,0,2,Campbell Station,,1388,55,80,2.5,13.2,yes
+27939058,159 1ST ST,Unknown,,7210,0,0,2,Campbell Station,,1343,55,80,2.5,13.2,yes
+27940004,176 1ST ST,Unknown,,7200,0,0,2,Campbell Station,,1344,55,80,2.5,13.2,yes
+27945026,207 POPLAR AV,Unknown,,5748,0,0,2,Hamilton Station,,1293,65,100,3.0,13.2,yes
+28813059,471 NOTTINGHAM WY,Unknown,,7161,0,0,2,Bascom Station,,2519,55,80,2.5,13.2,yes
+41238024,2288 CENTRAL PARK DR,Unknown,,7159,0,0,2,Winchester Station,,2312,55,80,2.5,13.1,yes
+27944019,569 HAWTHORNE AV,Unknown,,7114,0,0,2,Campbell Station,,1411,55,80,2.5,13.1,yes
+27934011,363 HARRISON AV,Unknown,,7103,0,0,2,Hamilton Station,,2057,55,80,2.5,13.0,yes
+27933018,340 HARRISON AV,Unknown,,7095,0,0,2,Hamilton Station,,1914,55,80,2.5,13.0,yes
+27933019,350 HARRISON AV,Unknown,,7095,0,0,2,Hamilton Station,,1895,55,80,2.5,13.0,yes
+27933020,362 HARRISON AV,Unknown,,7095,0,0,2,Hamilton Station,,1877,55,80,2.5,13.0,yes
+27934012,351 HARRISON AV,Unknown,,7102,0,0,2,Hamilton Station,,2074,55,80,2.5,13.0,yes
+27934013,341 HARRISON AV,Unknown,,7102,0,0,2,Hamilton Station,,2091,55,80,2.5,13.0,yes
+27940041,191 HARRISON AV,Unknown,,7059,0,0,2,Campbell Station,,1361,55,80,2.5,13.0,yes
+41210023,850 CAMPBELL AV,Unknown,,7086,0,0,2,Campbell Station,,2364,55,80,2.5,13.0,yes
+41202029,2420 WINCHESTER BL,Unknown,,4024,0,0,2,Winchester Station,,0,85,140,4.0,12.9,yes
+41238048,2281 CENTRAL PARK DR,Unknown,,7044,0,0,2,Winchester Station,,2148,55,80,2.5,12.9,yes
+27935017,337 CENTRAL AV,Unknown,,7032,0,0,2,Campbell Station,,2153,55,80,2.5,12.9,yes
+27935012,387 CENTRAL AV,Unknown,,7028,0,0,2,Hamilton Station,,2323,55,80,2.5,12.9,yes
+27935013,377 CENTRAL AV,Unknown,,7029,0,0,2,Hamilton Station,,2334,55,80,2.5,12.9,yes
+27935014,367 CENTRAL AV,Unknown,,7030,0,0,2,Campbell Station,,2303,55,80,2.5,12.9,yes
+27935018,329 CENTRAL AV,Unknown,,7032,0,0,2,Campbell Station,,2103,55,80,2.5,12.9,yes
+27935024,271 CENTRAL AV,Unknown,,7001,0,0,2,Campbell Station,,1805,55,80,2.5,12.9,yes
+27935023,281 CENTRAL AV,Unknown,,7000,0,0,2,Campbell Station,,1855,55,80,2.5,12.9,yes
+27935011,399 CENTRAL AV,Unknown,,7028,0,0,2,Hamilton Station,,2314,55,80,2.5,12.9,yes
+27935008,421 CENTRAL AV,Unknown,,7031,0,0,2,Hamilton Station,,2291,55,80,2.5,12.9,yes
+27935009,413 CENTRAL AV,Unknown,,7025,0,0,2,Hamilton Station,,2297,55,80,2.5,12.9,yes
+27935010,405 CENTRAL AV,Unknown,,7026,0,0,2,Hamilton Station,,2305,55,80,2.5,12.9,yes
+27935015,357 CENTRAL AV,Unknown,,7030,0,0,2,Campbell Station,,2253,55,80,2.5,12.9,yes
+27935016,347 CENTRAL AV,Unknown,,7031,0,0,2,Campbell Station,,2203,55,80,2.5,12.9,yes
+27935020,309 CENTRAL AV,Unknown,,7017,0,0,2,Campbell Station,,2006,55,80,2.5,12.9,yes
+27935022,291 CENTRAL AV,Unknown,,7002,0,0,2,Campbell Station,,1904,55,80,2.5,12.9,yes
+27935025,261 CENTRAL AV,Unknown,,7001,0,0,2,Campbell Station,,1755,55,80,2.5,12.9,yes
+27940025,186 CENTRAL AV,Unknown,,7013,0,0,2,Campbell Station,,1346,55,80,2.5,12.9,yes
+27940026,196 CENTRAL AV,Unknown,,7013,0,0,2,Campbell Station,,1396,55,80,2.5,12.9,yes
+27940027,206 CENTRAL AV,Unknown,,7014,0,0,2,Campbell Station,,1446,55,80,2.5,12.9,yes
+27940028,214 CENTRAL AV,Unknown,,7013,0,0,2,Campbell Station,,1496,55,80,2.5,12.9,yes
+30539031,280 FRIAR WY,Unknown,,6977,0,0,2,Winchester Station,,2071,55,80,2.5,12.8,yes
+41238039,2298 HIGHLAND PARK LN,Unknown,,6954,0,0,2,Winchester Station,,2351,55,80,2.5,12.8,yes
+41238016,2268 CENTRAL PARK DR,Unknown,,6986,0,0,2,Winchester Station,,2342,55,80,2.5,12.8,yes
+27930031,560 HARRISON AV,Unknown,,6987,0,0,2,Hamilton Station,,1884,55,80,2.5,12.8,yes
+27933021,372 HARRISON AV,Unknown,,6966,0,0,2,Hamilton Station,,1860,55,80,2.5,12.8,yes
+27933014,298 HARRISON AV,Unknown,,6968,0,0,2,Campbell Station,,1945,55,80,2.5,12.8,yes
+27934010,373 HARRISON AV,Unknown,,6971,0,0,2,Hamilton Station,,2042,55,80,2.5,12.8,yes
+30539025,277 FRIAR WY,Unknown,,6909,0,0,2,Winchester Station,,1862,55,80,2.5,12.7,yes
+27930032,574 HARRISON AV,Unknown,,6917,0,0,2,Hamilton Station,,1904,55,80,2.5,12.7,yes
+27944025,586 EL PATIO DR,Unknown,,6931,0,0,2,Campbell Station,,1591,55,80,2.5,12.7,yes
+28810067,1202 ROBWAY AV,Unknown,,6929,0,0,2,Hamilton Station,,2411,55,80,2.5,12.7,yes
+41238074,701 PARKDALE DR,Unknown,,6865,0,0,2,Winchester Station,,2577,55,80,2.5,12.6,yes
+41238054,2263 CENTRAL PARK DR,Unknown,,6853,0,0,2,Winchester Station,,2253,55,80,2.5,12.6,yes
+27930023,611 HARRISON AV,Unknown,,6858,0,0,2,Hamilton Station,,2089,55,80,2.5,12.6,yes
+27930025,581 HARRISON AV,Unknown,,6810,0,0,2,Hamilton Station,,2043,55,80,2.5,12.5,yes
+27939015,164 3RD ST,Unknown,,6798,0,0,2,Campbell Station,,1637,55,80,2.5,12.5,yes
+27938088,55 3RD ST,Unknown,,6776,0,0,2,Campbell Station,,1371,55,80,2.5,12.4,yes
+27935019,317 CENTRAL AV,Unknown,,6752,0,0,2,Campbell Station,,2056,55,80,2.5,12.4,yes
+27935026,251 CENTRAL AV,Unknown,,6760,0,0,2,Campbell Station,,1707,55,80,2.5,12.4,yes
+27941028,,Government,,5400,0,0,2,Campbell Station,,656,65,100,3.0,12.4,no (public or institutional)
+27941040,257 CAMPBELL AV,Unknown,,5410,0,0,2,Campbell Station,,748,65,100,3.0,12.4,yes
+28812064,483 MANCHESTER AV,Unknown,,6727,0,0,2,Bascom Station,,2305,55,80,2.5,12.4,yes
+41202013,390 INDUSTRIAL ST,Unknown,,5349,0,0,2,Winchester Station,,569,65,100,3.0,12.3,yes
+41202015,120 KENNEDY AV,Unknown,,5346,0,0,2,Winchester Station,,669,65,100,3.0,12.3,yes
+27941042,247 CAMPBELL AV,Unknown,,5376,0,0,2,Campbell Station,,803,65,100,3.0,12.3,yes
+27938012,1860 WINCHESTER BL,Unknown,,6671,0,0,2,Campbell Station,,2284,55,80,2.5,12.3,yes
+41217005,300 UNION AV,Unknown,,6698,0,0,2,Campbell Station,,2491,55,80,2.5,12.3,yes
+41238023,2286 CENTRAL PARK DR,Unknown,,6638,0,0,2,Winchester Station,,2310,55,80,2.5,12.2,yes
+41238056,2257 CENTRAL PARK DR,Unknown,,6635,0,0,2,Winchester Station,,2341,55,80,2.5,12.2,yes
+27941014,369 CAMPBELL AV,Unknown,,5293,0,0,2,Campbell Station,,398,65,100,3.0,12.2,yes
+27941043,241 CAMPBELL AV,Unknown,,5325,0,0,2,Campbell Station,,834,65,100,3.0,12.2,yes
+27946048,579 CAMPBELL AV,Unknown,,5335,0,0,2,Campbell Station,,1003,65,100,3.0,12.2,yes
+28812035,315 APRIL WY,Unknown,,6616,0,0,2,Hamilton Station,,2362,55,80,2.5,12.2,yes
+28812004,336 RICHLEE DR,Unknown,,6616,0,0,2,Hamilton Station,,2217,55,80,2.5,12.2,yes
+28811051,349 RICHLEE DR,Unknown,,6616,0,0,2,Hamilton Station,,2039,55,80,2.5,12.2,yes
+28811046,417 RICHLEE DR,Unknown,,6616,0,0,2,Hamilton Station,,1960,55,80,2.5,12.2,yes
+28811040,473 RICHLEE DR,Unknown,,6616,0,0,2,Hamilton Station,,1924,55,80,2.5,12.2,yes
+28812002,314 RICHLEE DR,Unknown,,6617,0,0,2,Hamilton Station,,2260,55,80,2.5,12.2,yes
+28812033,337 APRIL WY,Unknown,,6616,0,0,2,Hamilton Station,,2321,55,80,2.5,12.2,yes
+28812044,382 APRIL WY,Unknown,,6616,0,0,2,Hamilton Station,,2423,55,80,2.5,12.2,yes
+28812045,394 APRIL WY,Unknown,,6616,0,0,2,Hamilton Station,,2411,55,80,2.5,12.2,yes
+28812013,440 RICHLEE DR,Unknown,,6616,0,0,2,Hamilton Station,,2101,55,80,2.5,12.2,yes
+28812031,361 APRIL WY,Unknown,,6616,0,0,2,Hamilton Station,,2286,55,80,2.5,12.2,yes
+28812007,372 RICHLEE DR,Unknown,,6616,0,0,2,Hamilton Station,,2164,55,80,2.5,12.2,yes
+28812009,394 RICHLEE DR,Unknown,,6616,0,0,2,Hamilton Station,,2137,55,80,2.5,12.2,yes
+28812048,438 APRIL WY,Unknown,,6616,0,0,2,Bascom Station,,2348,55,80,2.5,12.2,yes
+28812020,487 APRIL WY,Unknown,,6616,0,0,2,Bascom Station,,2011,55,80,2.5,12.2,yes
+27930040,700 HARRISON AV,Unknown,,6644,0,0,2,Hamilton Station,,2165,55,80,2.5,12.2,yes
+41238055,2261 CENTRAL PARK DR,Unknown,,6595,0,0,2,Winchester Station,,2298,55,80,2.5,12.1,yes
+27940040,199 HARRISON AV,Unknown,,6575,0,0,2,Campbell Station,,1409,55,80,2.5,12.1,yes
+27940010,236 1ST ST,Unknown,,6608,0,0,2,Campbell Station,,1653,55,80,2.5,12.1,yes
+28812036,1211 ROBWAY AV,Unknown,,6531,0,0,2,Hamilton Station,,2384,55,80,2.5,12.0,yes
+30539033,260 FRIAR WY,Unknown,,6466,0,0,2,Winchester Station,,2023,55,80,2.5,11.9,yes
+41238061,2550 OAK PARK LN,Unknown,,6490,0,0,2,Winchester Station,,2607,55,80,2.5,11.9,yes
+41238044,2293 CENTRAL PARK DR,Unknown,,6470,0,0,2,Winchester Station,,2151,55,80,2.5,11.9,yes
+27934004,431 HARRISON AV,Unknown,,6457,0,0,2,Hamilton Station,,1984,55,80,2.5,11.9,yes
+27934002,449 HARRISON AV,Unknown,,6457,0,0,2,Hamilton Station,,1975,55,80,2.5,11.9,yes
+27940030,250 CENTRAL AV,Unknown,,6498,0,0,2,Campbell Station,,1693,55,80,2.5,11.9,yes
+27934005,421 HARRISON AV,Unknown,,6455,0,0,2,Hamilton Station,,1991,55,80,2.5,11.9,yes
+27934008,393 HARRISON AV,Unknown,,6457,0,0,2,Hamilton Station,,2018,55,80,2.5,11.9,yes
+27934003,439 HARRISON AV,Unknown,,6457,0,0,2,Hamilton Station,,1979,55,80,2.5,11.9,yes
+27934006,411 HARRISON AV,Unknown,,6457,0,0,2,Hamilton Station,,1999,55,80,2.5,11.9,yes
+27934007,401 HARRISON AV,Unknown,,6456,0,0,2,Hamilton Station,,2008,55,80,2.5,11.9,yes
+27934009,383 HARRISON AV,Unknown,,6457,0,0,2,Hamilton Station,,2030,55,80,2.5,11.9,yes
+27943054,57 PAGE ST,Unknown,,5201,0,0,2,Campbell Station,,929,65,100,3.0,11.9,yes
+41202014,380 INDUSTRIAL ST,Unknown,,5150,0,0,2,Winchester Station,,620,65,100,3.0,11.8,yes
+41238045,2291 CENTRAL PARK DR,Unknown,,6409,0,0,2,Winchester Station,,2141,55,80,2.5,11.8,yes
+27933022,382 HARRISON AV,Unknown,,6450,0,0,2,Hamilton Station,,1846,55,80,2.5,11.8,yes
+27944023,632 EL PATIO DR,Unknown,,6451,0,0,2,Hamilton Station,,1630,55,80,2.5,11.8,yes
+27933028,448 HARRISON AV,Unknown,,6450,0,0,2,Hamilton Station,,1786,55,80,2.5,11.8,yes
+27930028,514 HARRISON AV,Unknown,,6446,0,0,2,Hamilton Station,,2022,55,80,2.5,11.8,yes
+27933015,310 HARRISON AV,Unknown,,6449,0,0,2,Hamilton Station,,1985,55,80,2.5,11.8,yes
+27933025,420 HARRISON AV,Unknown,,6450,0,0,2,Hamilton Station,,1804,55,80,2.5,11.8,yes
+27933027,438 HARRISON AV,Unknown,,6451,0,0,2,Hamilton Station,,1791,55,80,2.5,11.8,yes
+27946038,564 HAWTHORNE AV,Unknown,,5135,0,0,2,Campbell Station,,1276,65,100,3.0,11.8,yes
+27945030,661 EL PATIO DR,Unknown,,6396,0,0,2,Hamilton Station,,1429,55,80,2.5,11.7,yes
+27941041,253 CAMPBELL AV,Unknown,,5092,0,0,2,Campbell Station,,777,65,100,3.0,11.7,yes
+30539030,290 FRIAR WY,Unknown,,6289,0,0,2,Winchester Station,,2069,55,80,2.5,11.6,yes
+40429042,392 WALDO RD,Unknown,,6300,0,0,2,Winchester Station,,2616,55,80,2.5,11.6,yes
+41238017,2274 CENTRAL PARK DR,Unknown,,6339,0,0,2,Winchester Station,,2338,55,80,2.5,11.6,yes
+27944018,577 HAWTHORNE AV,Unknown,,6336,0,0,2,Campbell Station,,1446,55,80,2.5,11.6,yes
+27944017,589 HAWTHORNE AV,Unknown,,6334,0,0,2,Campbell Station,,1478,55,80,2.5,11.6,yes
+27941065,131 1ST ST,Unknown,,5071,0,0,2,Campbell Station,,1186,65,100,3.0,11.6,yes
+27944012,639 HAWTHORNE AV,Unknown,,6322,0,0,2,Campbell Station,,1651,55,80,2.5,11.6,yes
+27944013,629 HAWTHORNE AV,Unknown,,6324,0,0,2,Campbell Station,,1615,55,80,2.5,11.6,yes
+27944014,619 HAWTHORNE AV,Unknown,,6327,0,0,2,Campbell Station,,1579,55,80,2.5,11.6,yes
+27944015,607 HAWTHORNE AV,Unknown,,6328,0,0,2,Campbell Station,,1545,55,80,2.5,11.6,yes
+27944016,597 HAWTHORNE AV,Unknown,,6331,0,0,2,Campbell Station,,1511,55,80,2.5,11.6,yes
+27946029,647 MAPLE AV,Unknown,,6318,0,0,2,Campbell Station,,1496,55,80,2.5,11.6,yes
+27946030,637 MAPLE AV,Unknown,,6317,0,0,2,Campbell Station,,1455,55,80,2.5,11.6,yes
+27946031,627 MAPLE AV,Unknown,,6318,0,0,2,Campbell Station,,1414,55,80,2.5,11.6,yes
+27946032,617 MAPLE AV,Unknown,,6318,0,0,2,Campbell Station,,1374,55,80,2.5,11.6,yes
+41238009,2585 OAK PARK LN,Unknown,,6262,0,0,2,Winchester Station,,2598,55,80,2.5,11.5,yes
+41238075,2243 CENTRAL PARK DR,Unknown,,6255,0,0,2,Winchester Station,,2607,55,80,2.5,11.5,yes
+42441017,963 CAMDEN AV,Unknown,,6284,0,0,2,Winchester Station,,2196,55,80,2.5,11.5,yes
+27940005,186 1ST ST,Unknown,,6240,0,0,2,Campbell Station,,1402,55,80,2.5,11.5,yes
+27940006,198 1ST ST,Unknown,,6241,0,0,2,Campbell Station,,1452,55,80,2.5,11.5,yes
+27940007,204 1ST ST,Unknown,,6236,0,0,2,Campbell Station,,1502,55,80,2.5,11.5,yes
+27940008,216 1ST ST,Unknown,,6244,0,0,2,Campbell Station,,1552,55,80,2.5,11.5,yes
+27940009,226 1ST ST,Unknown,,6240,0,0,2,Campbell Station,,1602,55,80,2.5,11.5,yes
+27940031,260 CENTRAL AV,Unknown,,6241,0,0,2,Campbell Station,,1745,55,80,2.5,11.5,yes
+27946027,630 MAPLE AV,Unknown,,6268,0,0,2,Campbell Station,,1328,55,80,2.5,11.5,yes
+27946028,640 MAPLE AV,Unknown,,6269,0,0,2,Campbell Station,,1371,55,80,2.5,11.5,yes
+27946049,573 CAMPBELL AV,Unknown,,5015,0,0,2,Campbell Station,,968,65,100,3.0,11.5,yes
+27934026,420 CENTRAL AV,Unknown,,6234,0,0,2,Hamilton Station,,2117,55,80,2.5,11.4,yes
+27934023,398 CENTRAL AV,Unknown,,6214,0,0,2,Hamilton Station,,2142,55,80,2.5,11.4,yes
+27934024,404 CENTRAL AV,Unknown,,6209,0,0,2,Hamilton Station,,2133,55,80,2.5,11.4,yes
+27934025,412 CENTRAL AV,Unknown,,6204,0,0,2,Hamilton Station,,2124,55,80,2.5,11.4,yes
+27946016,32 PAGE ST,Unknown,,4904,0,0,2,Campbell Station,,995,65,100,3.0,11.3,yes
+27946017,40 PAGE ST,Unknown,,4904,0,0,2,Campbell Station,,1017,65,100,3.0,11.3,yes
+27946018,48 PAGE ST,Unknown,,4905,0,0,2,Campbell Station,,1041,65,100,3.0,11.3,yes
+27946019,56 PAGE ST,Unknown,,4905,0,0,2,Campbell Station,,1066,65,100,3.0,11.3,yes
+27934016,318 CENTRAL AV,Unknown,,6164,0,0,2,Campbell Station,,2043,55,80,2.5,11.3,yes
+27940034,300 CENTRAL AV,Unknown,,6163,0,0,2,Campbell Station,,1943,55,80,2.5,11.3,yes
+30539029,300 FRIAR WY,Unknown,,6094,0,0,2,Winchester Station,,2061,55,80,2.5,11.2,yes
+41238003,2281 HIGHLAND PARK LN,Unknown,,6084,0,0,2,Winchester Station,,2412,55,80,2.5,11.2,yes
+41238011,2567 OAK PARK LN,Unknown,,6094,0,0,2,Winchester Station,,2532,55,80,2.5,11.2,yes
+41238033,2272 HIGHLAND PARK LN,Unknown,,6090,0,0,2,Winchester Station,,2599,55,80,2.5,11.2,yes
+41238038,2294 HIGHLAND PARK LN,Unknown,,6106,0,0,2,Winchester Station,,2385,55,80,2.5,11.2,yes
+27946033,607 MAPLE AV,Unknown,,6077,0,0,2,Campbell Station,,1336,55,80,2.5,11.2,yes
+27946040,588 HAWTHORNE AV,Unknown,,6103,0,0,2,Campbell Station,,1345,55,80,2.5,11.2,yes
+27946041,596 HAWTHORNE AV,Unknown,,6103,0,0,2,Campbell Station,,1381,55,80,2.5,11.2,yes
+27946042,606 HAWTHORNE AV,Unknown,,6071,0,0,2,Campbell Station,,1417,55,80,2.5,11.2,yes
+27946043,618 HAWTHORNE AV,Unknown,,6104,0,0,2,Campbell Station,,1454,55,80,2.5,11.2,yes
+27946044,628 HAWTHORNE AV,Unknown,,6104,0,0,2,Campbell Station,,1492,55,80,2.5,11.2,yes
+27946045,638 HAWTHORNE AV,Unknown,,6104,0,0,2,Campbell Station,,1531,55,80,2.5,11.2,yes
+41238006,2267 HIGHLAND PARK LN,Unknown,,6048,0,0,2,Winchester Station,,2558,55,80,2.5,11.1,yes
+41238004,2275 HIGHLAND PARK LN,Unknown,,6054,0,0,2,Winchester Station,,2460,55,80,2.5,11.1,yes
+41238034,2276 HIGHLAND PARK LN,Unknown,,6064,0,0,2,Winchester Station,,2553,55,80,2.5,11.1,yes
+41238002,2285 HIGHLAND PARK LN,Unknown,,6018,0,0,2,Winchester Station,,2365,55,80,2.5,11.1,yes
+41238005,2271 HIGHLAND PARK LN,Unknown,,6030,0,0,2,Winchester Station,,2509,55,80,2.5,11.1,yes
+41238010,2575 OAK PARK LN,Unknown,,6048,0,0,2,Winchester Station,,2564,55,80,2.5,11.1,yes
+41238012,2555 OAK PARK LN,Unknown,,6070,0,0,2,Winchester Station,,2500,55,80,2.5,11.1,yes
+41238035,2282 HIGHLAND PARK LN,Unknown,,6049,0,0,2,Winchester Station,,2507,55,80,2.5,11.1,yes
+27933026,430 HARRISON AV,Unknown,,6063,0,0,2,Hamilton Station,,1797,55,80,2.5,11.1,yes
+41238007,2261 HIGHLAND PARK LN,Unknown,,5967,0,0,2,Winchester Station,,2608,55,80,2.5,11.0,yes
+41238013,2545 OAK PARK LN,Unknown,,6003,0,0,2,Winchester Station,,2470,55,80,2.5,11.0,yes
+28811030,426 KUEHNIS DR,Unknown,,5998,0,0,2,Hamilton Station,,1851,55,80,2.5,11.0,yes
+28811024,348 KUEHNIS DR,Unknown,,5998,0,0,2,Hamilton Station,,1945,55,80,2.5,11.0,yes
+28811025,360 KUEHNIS DR,Unknown,,5998,0,0,2,Hamilton Station,,1925,55,80,2.5,11.0,yes
+28811016,337 KUEHNIS DR,Unknown,,5998,0,0,2,Hamilton Station,,1818,55,80,2.5,11.0,yes
+28811014,361 KUEHNIS DR,Unknown,,5998,0,0,2,Hamilton Station,,1772,55,80,2.5,11.0,yes
+28811036,488 KUEHNIS DR,Unknown,,5998,0,0,2,Hamilton Station,,1824,55,80,2.5,11.0,yes
+41238036,2286 HIGHLAND PARK LN,Unknown,,5923,0,0,2,Winchester Station,,2463,55,80,2.5,10.9,yes
+41238042,2301 CENTRAL PARK DR,Unknown,,5887,0,0,2,Winchester Station,,2177,55,80,2.5,10.8,yes
+27944020,616 EL PATIO DR,Unknown,,5817,0,0,2,Hamilton Station,,1704,55,80,2.5,10.7,yes
+27940002,158 1ST ST,Unknown,,4620,0,0,2,Campbell Station,,1273,65,100,3.0,10.6,yes
+27941038,33 1ST ST,Unknown,,4575,0,0,2,Campbell Station,,805,65,100,3.0,10.5,yes
+27944024,598 EL PATIO DR,Unknown,,5690,0,0,2,Campbell Station,,1670,55,80,2.5,10.5,yes
+27945025,203 POPLAR,Unknown,,5731,0,0,2,Hamilton Station,,1348,55,80,2.5,10.5,yes
+41238043,2297 CENTRAL PARK DR,Unknown,,5562,0,0,2,Winchester Station,,2164,55,80,2.5,10.2,yes
+27940003,166 1ST ST,Unknown,,4380,0,0,2,Campbell Station,,1310,65,100,3.0,10.1,yes
+41238037,2290 HIGHLAND PARK LN,Unknown,,5357,0,0,2,Winchester Station,,2424,55,80,2.5,9.8,yes
+27945011,,Government,,4267,0,0,2,Hamilton Station,,1203,65,100,3.0,9.8,no (public or institutional)
+27934027,430 CENTRAL AV,Unknown,,5261,0,0,2,Hamilton Station,,2112,55,80,2.5,9.7,yes
+27934037,346 NORTH CENTRAL AV,Unknown,,5232,0,0,2,Campbell Station,,2170,55,80,2.5,9.6,yes
+27923069,779 HARRISON AV,Unknown,,5120,0,0,2,Hamilton Station,,2521,55,80,2.5,9.4,yes
+27945016,601 EL PATIO DR,Unknown,,4424,0,0,2,Hamilton Station,,1622,55,80,2.5,8.1,yes
+27946021,68 PAGE ST,Unknown,,3463,0,0,2,Campbell Station,,1123,65,100,3.0,8.0,yes
+27940072,275 GRANT ST,Unknown,,3391,0,0,2,Campbell Station,,1198,65,100,3.0,7.8,yes
+27945018,605 EL PATIO DR,Unknown,,4266,0,0,2,Hamilton Station,,1552,55,80,2.5,7.8,yes
+27940071,271 GRANT ST,Unknown,,3390,0,0,2,Campbell Station,,1185,65,100,3.0,7.8,yes
+41210002,,Government,,4208,0,0,2,Campbell Station,,1993,55,80,2.5,7.7,no (public or institutional)
+30537001,,Government,,3894,0,0,2,Winchester Station,,2235,55,80,2.5,7.2,no (public or institutional)
+27938084,235 3RD ST,Unknown,,3926,0,0,2,Campbell Station,,2033,55,80,2.5,7.2,yes
+27934033,360 CENTRAL AV,Unknown,,3923,0,0,2,Hamilton Station,,2187,55,80,2.5,7.2,yes
+27945012,107 EL PATIO CT,Unknown,,3914,0,0,2,Hamilton Station,,1451,55,80,2.5,7.2,yes
+27949024,708 BIRCH DR,Unknown,,3073,0,0,2,Hamilton Station,,1012,65,100,3.0,7.1,yes
+27934034,370 CENTRAL AV,Unknown,,3823,0,0,2,Hamilton Station,,2167,55,80,2.5,7.0,yes
+27945015,101 EL PATIO CT,Unknown,,3796,0,0,2,Hamilton Station,,1612,55,80,2.5,7.0,yes
+27945017,603 EL PATIO DR,Unknown,,3830,0,0,2,Hamilton Station,,1591,55,80,2.5,7.0,yes
+27945022,104 EL PATIO CT,Unknown,,3750,0,0,2,Hamilton Station,,1418,55,80,2.5,6.9,yes
+27945014,103 EL PATIO CT,Unknown,,3710,0,0,2,Hamilton Station,,1616,55,80,2.5,6.8,yes
+27949025,705 CYPRESS LN,Unknown,,2953,0,0,2,Hamilton Station,,1061,65,100,3.0,6.8,yes
+27949002,648 ASH CT,Unknown,,2917,0,0,2,Hamilton Station,,980,65,100,3.0,6.7,yes
+27945023,106 EL PATIO CT,Unknown,,3539,0,0,2,Hamilton Station,,1378,55,80,2.5,6.5,yes
+27938082,110 LATIMER AV,Unknown,,3511,0,0,2,Campbell Station,,2094,55,80,2.5,6.4,yes
+27949013,635 BIRCH DR,Unknown,,2751,0,0,2,Hamilton Station,,1068,65,100,3.0,6.3,yes
+27949014,620 BIRCH DR,Unknown,,2657,0,0,2,Hamilton Station,,1211,65,100,3.0,6.1,yes
+27934032,350 CENTRAL AV,Unknown,,3240,0,0,2,Campbell Station,,2237,55,80,2.5,6.0,yes
+27943045,137 ORCHARD OAK CL,Unknown,,2594,0,0,2,Campbell Station,,940,65,100,3.0,6.0,yes
+27945013,105 EL PATIO CT,Unknown,,3256,0,0,2,Hamilton Station,,1486,55,80,2.5,6.0,yes
+27949007,697 BIRCH DR,Unknown,,2581,0,0,2,Hamilton Station,,944,65,100,3.0,5.9,yes
+27939060,251 GRANT ST,Unknown,,3154,0,0,2,Campbell Station,,1328,55,80,2.5,5.8,yes
+27938083,120 LATIMER AV,Unknown,,3133,0,0,2,Campbell Station,,2067,55,80,2.5,5.8,yes
+27949006,684 ASH CT,Unknown,,2512,0,0,2,Hamilton Station,,908,65,100,3.0,5.8,yes
+27949020,660 BIRCH DR,Unknown,,2515,0,0,2,Hamilton Station,,1081,65,100,3.0,5.8,yes
+27934035,380 CENTRAL AV,Unknown,,3099,0,0,2,Hamilton Station,,2227,55,80,2.5,5.7,yes
+27941053,250 GRANT ST,Unknown,,2475,0,0,2,Campbell Station,,1240,65,100,3.0,5.7,yes
+27949015,624 BIRCH DR,Unknown,,2443,0,0,2,Hamilton Station,,1188,65,100,3.0,5.6,yes
+27949016,632 BIRCH DR,Unknown,,2443,0,0,2,Hamilton Station,,1165,65,100,3.0,5.6,yes
+27949017,644 BIRCH DR,Unknown,,2443,0,0,2,Hamilton Station,,1144,65,100,3.0,5.6,yes
+27949018,650 BIRCH DR,Unknown,,2443,0,0,2,Hamilton Station,,1122,65,100,3.0,5.6,yes
+27949019,658 BIRCH DR,Unknown,,2443,0,0,2,Hamilton Station,,1102,65,100,3.0,5.6,yes
+27949030,673 CYPRESS LN,Unknown,,2385,0,0,2,Hamilton Station,,1141,65,100,3.0,5.5,yes
+27949039,592 CYPRESS LN,Unknown,,3006,0,0,2,Hamilton Station,,1432,55,80,2.5,5.5,yes
+27949057,710 CYPRESS LN,Unknown,,2371,0,0,2,Hamilton Station,,1150,65,100,3.0,5.4,yes
+27949005,680 ASH CT,Unknown,,2291,0,0,2,Hamilton Station,,921,65,100,3.0,5.3,yes
+27949009,667 BIRCH DR,Unknown,,2291,0,0,2,Hamilton Station,,975,65,100,3.0,5.3,yes
+27949010,659 BIRCH DR,Unknown,,2310,0,0,2,Hamilton Station,,1002,65,100,3.0,5.3,yes
+27949011,653 BIRCH DR,Unknown,,2309,0,0,2,Hamilton Station,,1023,65,100,3.0,5.3,yes
+27949012,647 BIRCH DR,Unknown,,2310,0,0,2,Hamilton Station,,1045,65,100,3.0,5.3,yes
+27949022,694 BIRCH DR,Unknown,,2300,0,0,2,Hamilton Station,,1042,65,100,3.0,5.3,yes
+27949023,702 BIRCH DR,Unknown,,2299,0,0,2,Hamilton Station,,1025,65,100,3.0,5.3,yes
+27949001,675 ASH CT,Unknown,,2252,0,0,2,Hamilton Station,,866,65,100,3.0,5.2,yes
+27949038,597 CYPRESS LN,Unknown,,2248,0,0,2,Hamilton Station,,1300,65,100,3.0,5.2,yes
+27943035,183 ORCHARD OAK CL,Unknown,,2779,0,0,2,Campbell Station,,1417,55,80,2.5,5.1,yes
+27949008,681 BIRCH DR,Unknown,,2240,0,0,2,Hamilton Station,,956,65,100,3.0,5.1,yes
+27932009,,Government,,2743,0,0,2,Hamilton Station,,1573,55,80,2.5,5.0,no (public or institutional)
+27949026,703 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1073,65,100,3.0,5.0,yes
+27949027,701 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1088,65,100,3.0,5.0,yes
+27949028,695 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1103,65,100,3.0,5.0,yes
+27949031,659 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1160,65,100,3.0,5.0,yes
+27949032,651 CYPRESS LN,Unknown,,2180,0,0,2,Hamilton Station,,1179,65,100,3.0,5.0,yes
+27949033,645 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1198,65,100,3.0,5.0,yes
+27949034,633 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1217,65,100,3.0,5.0,yes
+27949035,627 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1237,65,100,3.0,5.0,yes
+27949036,621 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1258,65,100,3.0,5.0,yes
+27949037,619 CYPRESS LN,Unknown,,2181,0,0,2,Hamilton Station,,1279,65,100,3.0,5.0,yes
+41202031,460 INDUSTRIAL ST,Unknown,,928,0,0,2,Winchester Station,,26,85,140,4.0,0.0,yes
+41202026,,Government,,143,0,0,2,Winchester Station,,16,85,140,4.0,0.0,no (public or institutional)
+41202033,,Government,,229,0,0,2,Winchester Station,,9,85,140,4.0,0.0,no (public or institutional)
+41202034,,Government,,126,0,0,2,Winchester Station,,14,85,140,4.0,0.0,no (public or institutional)
+41238087,,Government,,619,0,0,2,Winchester Station,,2214,55,80,2.5,0.0,no (public or institutional)
+41234020,,Government,,1049,0,0,2,Winchester Station,,2098,55,80,2.5,0.0,no (public or institutional)
+30555011,258 RINCON AV,Unknown,,1544,0,0,2,Winchester Station,,2523,55,80,2.5,0.0,yes
+30555013,264 RINCON AV,Unknown,,1496,0,0,2,Winchester Station,,2466,55,80,2.5,0.0,yes
+27936047,380 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2444,55,80,2.5,0.0,yes
+27936123,345 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2592,55,80,2.5,0.0,yes
+27936153,323 2ND ST,Unknown,,715,0,0,2,Campbell Station,,2184,55,80,2.5,0.0,yes
+27936169,263 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,2003,55,80,2.5,0.0,yes
+27936188,308 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2198,55,80,2.5,0.0,yes
+27936215,285 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2315,55,80,2.5,0.0,yes
+27936257,226 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2590,55,80,2.5,0.0,yes
+27936280,381 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2475,55,80,2.5,0.0,yes
+27936285,361 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2341,55,80,2.5,0.0,yes
+27936320,363 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,1901,55,80,2.5,0.0,yes
+27936331,302 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2022,55,80,2.5,0.0,yes
+27938034,44 PUFFIN CT,Unknown,,912,0,0,2,Campbell Station,,2244,55,80,2.5,0.0,yes
+27938042,41 SANDERLING CT,Unknown,,760,0,0,2,Campbell Station,,2215,55,80,2.5,0.0,yes
+27938052,42 SANDERLING CT,Unknown,,798,0,0,2,Campbell Station,,2154,55,80,2.5,0.0,yes
+27938059,43 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2059,55,80,2.5,0.0,yes
+27940051,161 CENTRAL AV,Unknown,,1377,0,0,2,Campbell Station,,1264,65,100,3.0,0.0,yes
+27940055,153 CENTRAL AV,Unknown,,1434,0,0,2,Campbell Station,,1276,65,100,3.0,0.0,yes
+27940057,149 CENTRAL AV,Unknown,,1266,0,0,2,Campbell Station,,1176,65,100,3.0,0.0,yes
+27940063,221 CENTRAL AV,Unknown,,873,0,0,2,Campbell Station,,1552,55,80,2.5,0.0,yes
+27936043,370 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2378,55,80,2.5,0.0,yes
+27936044,370 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2354,55,80,2.5,0.0,yes
+27936156,323 2ND ST,Unknown,,765,0,0,2,Campbell Station,,2198,55,80,2.5,0.0,yes
+27936164,305 2ND ST,Unknown,,765,0,0,2,Campbell Station,,2086,55,80,2.5,0.0,yes
+27936180,223 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,2108,55,80,2.5,0.0,yes
+27936209,292 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2235,55,80,2.5,0.0,yes
+27936255,220 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2591,55,80,2.5,0.0,yes
+27937083,117 LATIMER AV,Unknown,,942,0,0,2,Campbell Station,,2228,55,80,2.5,0.0,yes
+27938040,45 SANDERLING CT,Unknown,,874,0,0,2,Campbell Station,,2181,55,80,2.5,0.0,yes
+27938051,40 SANDERLING CT,Unknown,,874,0,0,2,Campbell Station,,2170,55,80,2.5,0.0,yes
+27941011,381 CAMPBELL AV,Unknown,,1710,0,0,2,Campbell Station,,390,65,100,3.0,0.0,yes
+27943043,141 ORCHARD OAK CL,Unknown,,1629,0,0,2,Campbell Station,,965,65,100,3.0,0.0,yes
+27936005,443 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1790,55,80,2.5,0.0,yes
+27936017,310 1ST ST,Unknown,,715,0,0,2,Campbell Station,,1995,55,80,2.5,0.0,yes
+27936033,350 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2240,55,80,2.5,0.0,yes
+27936067,267 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2634,55,80,2.5,0.0,yes
+27936157,311 2ND ST,Unknown,,715,0,0,2,Campbell Station,,2132,55,80,2.5,0.0,yes
+27936203,234 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2307,55,80,2.5,0.0,yes
+27936287,361 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2340,55,80,2.5,0.0,yes
+27938032,46 LATIMER AV,Unknown,,930,0,0,2,Campbell Station,,2268,55,80,2.5,0.0,yes
+27938062,49 ALBATROSS CT,Unknown,,873,0,0,2,Campbell Station,,2010,55,80,2.5,0.0,yes
+27943037,153 ORCHARD OAK CL,Unknown,,1924,0,0,2,Campbell Station,,1129,65,100,3.0,0.0,yes
+27936014,300 1ST ST,Unknown,,450,0,0,2,Campbell Station,,1927,55,80,2.5,0.0,yes
+27936048,380 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2420,55,80,2.5,0.0,yes
+27936065,267 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2606,55,80,2.5,0.0,yes
+27936126,335 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2552,55,80,2.5,0.0,yes
+27936250,216 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2626,55,80,2.5,0.0,yes
+27936260,226 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2550,55,80,2.5,0.0,yes
+27936264,230 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2528,55,80,2.5,0.0,yes
+27936284,371 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2407,55,80,2.5,0.0,yes
+27936301,321 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2060,55,80,2.5,0.0,yes
+27936327,323 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1942,55,80,2.5,0.0,yes
+27938031,44 LATIMER AV,Unknown,,900,0,0,2,Campbell Station,,2292,55,80,2.5,0.0,yes
+27938036,40 PUFFIN CT,Unknown,,858,0,0,2,Campbell Station,,2278,55,80,2.5,0.0,yes
+27938064,46 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2015,55,80,2.5,0.0,yes
+27940062,219 CENTRAL AV,Unknown,,887,0,0,2,Campbell Station,,1545,55,80,2.5,0.0,yes
+27940065,225 CENTRAL AV,Unknown,,899,0,0,2,Campbell Station,,1638,55,80,2.5,0.0,yes
+27943024,157 ORCHARD OAK CL,Unknown,,1764,0,0,2,Campbell Station,,1064,65,100,3.0,0.0,yes
+27943030,173 ORCHARD OAK CL,Unknown,,1680,0,0,2,Campbell Station,,1251,65,100,3.0,0.0,yes
+27943047,133 ORCHARD OAK CL,Unknown,,1898,0,0,2,Campbell Station,,871,65,100,3.0,0.0,yes
+27936002,463 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1795,55,80,2.5,0.0,yes
+27936059,287 WATSON DR,Unknown,,450,0,0,2,Hamilton Station,,2557,55,80,2.5,0.0,yes
+27936143,309 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2307,55,80,2.5,0.0,yes
+27936160,311 2ND ST,Unknown,,765,0,0,2,Campbell Station,,2146,55,80,2.5,0.0,yes
+27936162,305 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2077,55,80,2.5,0.0,yes
+27936183,304 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2170,55,80,2.5,0.0,yes
+27936225,255 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2391,55,80,2.5,0.0,yes
+27936231,245 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2442,55,80,2.5,0.0,yes
+27936252,216 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2617,55,80,2.5,0.0,yes
+27936306,311 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2022,55,80,2.5,0.0,yes
+27936334,312 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2055,55,80,2.5,0.0,yes
+27937080,111 LATIMER AV,Unknown,,962,0,0,2,Campbell Station,,2194,55,80,2.5,0.0,yes
+27938045,35 SANDERLING CT,Unknown,,912,0,0,2,Campbell Station,,2289,55,80,2.5,0.0,yes
+27938053,44 SANDERLING CT,Unknown,,874,0,0,2,Campbell Station,,2137,55,80,2.5,0.0,yes
+27938068,38 ALBATROSS CT,Unknown,,874,0,0,2,Campbell Station,,2104,55,80,2.5,0.0,yes
+27938071,32 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2156,55,80,2.5,0.0,yes
+27940068,270 CENTRAL AV,Unknown,,973,0,0,2,Campbell Station,,1808,55,80,2.5,0.0,yes
+27943048,131 ORCHARD OAK CL,Unknown,,1952,0,0,2,Campbell Station,,887,65,100,3.0,0.0,yes
+27943049,129 ORCHARD OAK CL,Unknown,,2169,0,0,2,Campbell Station,,904,65,100,3.0,0.0,yes
+27936001,463 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1768,55,80,2.5,0.0,yes
+27936006,443 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1818,55,80,2.5,0.0,yes
+27936056,297 WATSON DR,Unknown,,765,0,0,2,Hamilton Station,,2486,55,80,2.5,0.0,yes
+27936124,345 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2602,55,80,2.5,0.0,yes
+27936139,313 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2365,55,80,2.5,0.0,yes
+27936177,223 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,2072,55,80,2.5,0.0,yes
+27936208,244 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2264,55,80,2.5,0.0,yes
+27936236,235 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2479,55,80,2.5,0.0,yes
+27936272,240 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2487,55,80,2.5,0.0,yes
+27936312,301 1ST ST,Unknown,,765,0,0,2,Campbell Station,,1957,55,80,2.5,0.0,yes
+27938046,33 SANDERLING CT,Unknown,,1008,0,0,2,Campbell Station,,2294,55,80,2.5,0.0,yes
+27940059,213 CENTRAL AV,Unknown,,967,0,0,2,Campbell Station,,1531,55,80,2.5,0.0,yes
+27941013,373 CAMPBELL AV,Unknown,,1530,0,0,2,Campbell Station,,405,65,100,3.0,0.0,yes
+27943044,139 ORCHARD OAK CL,Unknown,,2016,0,0,2,Campbell Station,,951,65,100,3.0,0.0,yes
+27943052,123 ORCHARD OAK CL,Unknown,,1925,0,0,2,Campbell Station,,1003,65,100,3.0,0.0,yes
+27936020,310 1ST ST,Unknown,,765,0,0,2,Campbell Station,,1981,55,80,2.5,0.0,yes
+27936024,320 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2033,55,80,2.5,0.0,yes
+27936028,330 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2100,55,80,2.5,0.0,yes
+27936053,297 WATSON DR,Unknown,,715,0,0,2,Hamilton Station,,2524,55,80,2.5,0.0,yes
+27936163,305 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2095,55,80,2.5,0.0,yes
+27936175,243 LATIMER AV,Unknown,,449,0,0,2,Campbell Station,,2056,55,80,2.5,0.0,yes
+27936176,243 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,2074,55,80,2.5,0.0,yes
+27936191,314 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2280,55,80,2.5,0.0,yes
+27936214,285 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2295,55,80,2.5,0.0,yes
+27936232,245 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2454,55,80,2.5,0.0,yes
+27936239,225 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2494,55,80,2.5,0.0,yes
+27936254,220 WATSON DR,Unknown,,449,0,0,2,Campbell Station,,2599,55,80,2.5,0.0,yes
+27936258,226 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2575,55,80,2.5,0.0,yes
+27936270,240 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2511,55,80,2.5,0.0,yes
+27936324,343 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,1925,55,80,2.5,0.0,yes
+27938044,37 SANDERLING CT,Unknown,,912,0,0,2,Campbell Station,,2271,55,80,2.5,0.0,yes
+27938050,38 SANDERLING CT,Unknown,,874,0,0,2,Campbell Station,,2214,55,80,2.5,0.0,yes
+27943042,143 ORCHARD OAK CL,Unknown,,1781,0,0,2,Campbell Station,,982,65,100,3.0,0.0,yes
+27943051,125 ORCHARD OAK CL,Unknown,,1909,0,0,2,Campbell Station,,985,65,100,3.0,0.0,yes
+27943053,121 ORCHARD OAK CL,Unknown,,2099,0,0,2,Campbell Station,,1021,65,100,3.0,0.0,yes
+27946003,,Government,,173,0,0,2,Campbell Station,,1647,55,80,2.5,0.0,no (public or institutional)
+27936046,380 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2423,55,80,2.5,0.0,yes
+27936050,390 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2487,55,80,2.5,0.0,yes
+27936147,307 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2261,55,80,2.5,0.0,yes
+27936166,283 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1998,55,80,2.5,0.0,yes
+27936189,314 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2278,55,80,2.5,0.0,yes
+27936234,235 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2459,55,80,2.5,0.0,yes
+27936317,363 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1859,55,80,2.5,0.0,yes
+27937082,115 LATIMER AV,Unknown,,907,0,0,2,Campbell Station,,2233,55,80,2.5,0.0,yes
+27938056,37 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2181,55,80,2.5,0.0,yes
+27938058,41 ALBATROSS CT,Unknown,,874,0,0,2,Campbell Station,,2075,55,80,2.5,0.0,yes
+27938061,47 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2026,55,80,2.5,0.0,yes
+27940052,159 CENTRAL AV,Unknown,,1382,0,0,2,Campbell Station,,1267,65,100,3.0,0.0,yes
+27943033,179 ORCHARD OAK CL,Unknown,,2323,0,0,2,Campbell Station,,1398,55,80,2.5,0.0,yes
+27943039,149 ORCHARD OAK CL,Unknown,,1919,0,0,2,Campbell Station,,1080,65,100,3.0,0.0,yes
+27936018,310 1ST ST,Unknown,,450,0,0,2,Campbell Station,,1984,55,80,2.5,0.0,yes
+27936029,340 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2177,55,80,2.5,0.0,yes
+27936041,370 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2368,55,80,2.5,0.0,yes
+27936051,390 1ST ST,Unknown,,450,0,0,2,Hamilton Station,,2506,55,80,2.5,0.0,yes
+27936182,304 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2152,55,80,2.5,0.0,yes
+27936219,275 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2370,55,80,2.5,0.0,yes
+27936237,225 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2465,55,80,2.5,0.0,yes
+27936242,215 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2513,55,80,2.5,0.0,yes
+27936267,236 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2525,55,80,2.5,0.0,yes
+27936268,236 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2507,55,80,2.5,0.0,yes
+27936271,240 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2505,55,80,2.5,0.0,yes
+27936273,250 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2510,55,80,2.5,0.0,yes
+27936294,341 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2221,55,80,2.5,0.0,yes
+27936300,331 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2142,55,80,2.5,0.0,yes
+27936313,383 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1837,55,80,2.5,0.0,yes
+27936315,383 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1865,55,80,2.5,0.0,yes
+27936329,302 2ND ST,Unknown,,715,0,0,2,Campbell Station,,2017,55,80,2.5,0.0,yes
+27938065,44 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2031,55,80,2.5,0.0,yes
+27938072,30 ALBATROSS CT,Unknown,,874,0,0,2,Campbell Station,,2173,55,80,2.5,0.0,yes
+27940053,157 CENTRAL AV,Unknown,,1585,0,0,2,Campbell Station,,1275,65,100,3.0,0.0,yes
+27940056,151 CENTRAL AV,Unknown,,1318,0,0,2,Campbell Station,,1182,65,100,3.0,0.0,yes
+27940067,229 CENTRAL AV,Unknown,,936,0,0,2,Campbell Station,,1600,55,80,2.5,0.0,yes
+27940070,274 CENTRAL AV,Unknown,,968,0,0,2,Campbell Station,,1804,55,80,2.5,0.0,yes
+27943025,163 PAGE ST,Unknown,,1880,0,0,2,Campbell Station,,1123,65,100,3.0,0.0,yes
+27932011,,Government,,593,0,0,2,Hamilton Station,,789,65,100,3.0,0.0,no (public or institutional)
+27934036,346 CENTRAL AV,Unknown,,2598,0,0,2,Campbell Station,,2194,55,80,2.5,0.0,yes
+27936003,463 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1791,55,80,2.5,0.0,yes
+27936004,463 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,1813,55,80,2.5,0.0,yes
+27936007,443 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1813,55,80,2.5,0.0,yes
+27936008,443 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,1834,55,80,2.5,0.0,yes
+27936009,423 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1805,55,80,2.5,0.0,yes
+27936010,423 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1833,55,80,2.5,0.0,yes
+27936011,423 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1828,55,80,2.5,0.0,yes
+27936012,423 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,1849,55,80,2.5,0.0,yes
+27936013,300 1ST ST,Unknown,,715,0,0,2,Campbell Station,,1937,55,80,2.5,0.0,yes
+27936015,300 1ST ST,Unknown,,449,0,0,2,Campbell Station,,1947,55,80,2.5,0.0,yes
+27936016,300 1ST ST,Unknown,,765,0,0,2,Campbell Station,,1923,55,80,2.5,0.0,yes
+27936019,310 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2005,55,80,2.5,0.0,yes
+27936021,320 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2047,55,80,2.5,0.0,yes
+27936022,320 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2036,55,80,2.5,0.0,yes
+27936023,320 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2057,55,80,2.5,0.0,yes
+27936025,330 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2114,55,80,2.5,0.0,yes
+27936026,330 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2103,55,80,2.5,0.0,yes
+27936027,330 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2123,55,80,2.5,0.0,yes
+27936030,340 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2167,55,80,2.5,0.0,yes
+27936031,340 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2187,55,80,2.5,0.0,yes
+27936032,340 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2163,55,80,2.5,0.0,yes
+27936034,350 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2230,55,80,2.5,0.0,yes
+27936035,350 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2250,55,80,2.5,0.0,yes
+27936036,350 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2226,55,80,2.5,0.0,yes
+27936037,360 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2305,55,80,2.5,0.0,yes
+27936038,360 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2295,55,80,2.5,0.0,yes
+27936039,360 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2315,55,80,2.5,0.0,yes
+27936040,360 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2292,55,80,2.5,0.0,yes
+27936042,370 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2357,55,80,2.5,0.0,yes
+27936045,380 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2433,55,80,2.5,0.0,yes
+27936049,390 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2494,55,80,2.5,0.0,yes
+27936052,390 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2487,55,80,2.5,0.0,yes
+27936054,297 WATSON DR,Unknown,,450,0,0,2,Hamilton Station,,2502,55,80,2.5,0.0,yes
+27936055,297 WATSON DR,Unknown,,450,0,0,2,Hamilton Station,,2513,55,80,2.5,0.0,yes
+27936057,287 WATSON DR,Unknown,,715,0,0,2,Hamilton Station,,2558,55,80,2.5,0.0,yes
+27936058,287 WATSON DR,Unknown,,450,0,0,2,Hamilton Station,,2540,55,80,2.5,0.0,yes
+27936060,287 WATSON DR,Unknown,,765,0,0,2,Hamilton Station,,2530,55,80,2.5,0.0,yes
+27936061,277 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2594,55,80,2.5,0.0,yes
+27936062,277 WATSON DR,Unknown,,450,0,0,2,Hamilton Station,,2605,55,80,2.5,0.0,yes
+27936063,277 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2622,55,80,2.5,0.0,yes
+27936064,277 WATSON DR,Unknown,,765,0,0,2,Hamilton Station,,2603,55,80,2.5,0.0,yes
+27936066,267 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2629,55,80,2.5,0.0,yes
+27936069,257 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2623,55,80,2.5,0.0,yes
+27936073,247 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2639,55,80,2.5,0.0,yes
+27936121,345 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2585,55,80,2.5,0.0,yes
+27936122,345 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2610,55,80,2.5,0.0,yes
+27936125,335 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2528,55,80,2.5,0.0,yes
+27936127,335 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2534,55,80,2.5,0.0,yes
+27936128,335 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2545,55,80,2.5,0.0,yes
+27936129,325 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2469,55,80,2.5,0.0,yes
+27936130,325 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2494,55,80,2.5,0.0,yes
+27936131,325 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2476,55,80,2.5,0.0,yes
+27936132,325 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2487,55,80,2.5,0.0,yes
+27936133,315 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2414,55,80,2.5,0.0,yes
+27936134,315 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2439,55,80,2.5,0.0,yes
+27936135,315 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2421,55,80,2.5,0.0,yes
+27936136,315 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2432,55,80,2.5,0.0,yes
+27936137,313 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2357,55,80,2.5,0.0,yes
+27936138,313 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2383,55,80,2.5,0.0,yes
+27936140,313 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2376,55,80,2.5,0.0,yes
+27936141,309 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2299,55,80,2.5,0.0,yes
+27936142,309 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2325,55,80,2.5,0.0,yes
+27936144,309 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2319,55,80,2.5,0.0,yes
+27936145,307 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2253,55,80,2.5,0.0,yes
+27936146,307 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2278,55,80,2.5,0.0,yes
+27936148,307 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2273,55,80,2.5,0.0,yes
+27936149,129 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,2161,55,80,2.5,0.0,yes
+27936150,129 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,2178,55,80,2.5,0.0,yes
+27936151,129 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,2190,55,80,2.5,0.0,yes
+27936152,129 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,2195,55,80,2.5,0.0,yes
+27936154,323 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2189,55,80,2.5,0.0,yes
+27936155,323 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2208,55,80,2.5,0.0,yes
+27936158,311 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2137,55,80,2.5,0.0,yes
+27936159,311 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2155,55,80,2.5,0.0,yes
+27936161,305 2ND ST,Unknown,,715,0,0,2,Campbell Station,,2072,55,80,2.5,0.0,yes
+27936165,283 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1969,55,80,2.5,0.0,yes
+27936167,283 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1989,55,80,2.5,0.0,yes
+27936168,283 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,2008,55,80,2.5,0.0,yes
+27936170,263 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,2032,55,80,2.5,0.0,yes
+27936171,263 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,2022,55,80,2.5,0.0,yes
+27936172,263 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,2041,55,80,2.5,0.0,yes
+27936173,243 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,2037,55,80,2.5,0.0,yes
+27936174,243 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,2066,55,80,2.5,0.0,yes
+27936178,223 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,2100,55,80,2.5,0.0,yes
+27936179,223 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,2089,55,80,2.5,0.0,yes
+27936181,304 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2168,55,80,2.5,0.0,yes
+27936184,304 3RD ST,Unknown,,765,0,0,2,Campbell Station,,2142,55,80,2.5,0.0,yes
+27936185,308 3RD ST,Unknown,,715,0,0,2,Campbell Station,,2223,55,80,2.5,0.0,yes
+27936186,308 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2207,55,80,2.5,0.0,yes
+27936187,308 3RD ST,Unknown,,450,0,0,2,Campbell Station,,2225,55,80,2.5,0.0,yes
+27936190,314 3RD ST,Unknown,,449,0,0,2,Campbell Station,,2262,55,80,2.5,0.0,yes
+27936192,314 3RD ST,Unknown,,764,0,0,2,Campbell Station,,2253,55,80,2.5,0.0,yes
+27936193,210 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2387,55,80,2.5,0.0,yes
+27936194,210 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2374,55,80,2.5,0.0,yes
+27936195,210 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2365,55,80,2.5,0.0,yes
+27936196,210 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2348,55,80,2.5,0.0,yes
+27936197,214 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2358,55,80,2.5,0.0,yes
+27936198,214 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2344,55,80,2.5,0.0,yes
+27936199,214 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2335,55,80,2.5,0.0,yes
+27936200,214 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2319,55,80,2.5,0.0,yes
+27936201,234 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2330,55,80,2.5,0.0,yes
+27936202,234 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2316,55,80,2.5,0.0,yes
+27936204,234 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2290,55,80,2.5,0.0,yes
+27936205,244 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2303,55,80,2.5,0.0,yes
+27936206,244 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2289,55,80,2.5,0.0,yes
+27936207,244 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2281,55,80,2.5,0.0,yes
+27936210,292 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2219,55,80,2.5,0.0,yes
+27936211,292 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2237,55,80,2.5,0.0,yes
+27936212,292 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2210,55,80,2.5,0.0,yes
+27936213,285 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2299,55,80,2.5,0.0,yes
+27936216,285 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2297,55,80,2.5,0.0,yes
+27936217,275 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2344,55,80,2.5,0.0,yes
+27936218,275 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2353,55,80,2.5,0.0,yes
+27936220,275 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2365,55,80,2.5,0.0,yes
+27936221,265 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2367,55,80,2.5,0.0,yes
+27936222,265 GOMES CT,Unknown,,449,0,0,2,Campbell Station,,2389,55,80,2.5,0.0,yes
+27936223,265 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2396,55,80,2.5,0.0,yes
+27936224,265 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2409,55,80,2.5,0.0,yes
+27936226,255 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2412,55,80,2.5,0.0,yes
+27936227,255 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2420,55,80,2.5,0.0,yes
+27936228,255 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2432,55,80,2.5,0.0,yes
+27936229,245 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2413,55,80,2.5,0.0,yes
+27936230,245 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2433,55,80,2.5,0.0,yes
+27936233,235 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2439,55,80,2.5,0.0,yes
+27936235,235 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2468,55,80,2.5,0.0,yes
+27936238,225 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2485,55,80,2.5,0.0,yes
+27936240,225 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2504,55,80,2.5,0.0,yes
+27936241,215 GOMES CT,Unknown,,715,0,0,2,Campbell Station,,2494,55,80,2.5,0.0,yes
+27936243,215 GOMES CT,Unknown,,450,0,0,2,Campbell Station,,2523,55,80,2.5,0.0,yes
+27936244,215 GOMES CT,Unknown,,765,0,0,2,Campbell Station,,2533,55,80,2.5,0.0,yes
+27936248,208 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2626,55,80,2.5,0.0,yes
+27936251,216 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2600,55,80,2.5,0.0,yes
+27936253,220 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2614,55,80,2.5,0.0,yes
+27936256,220 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2574,55,80,2.5,0.0,yes
+27936259,226 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2568,55,80,2.5,0.0,yes
+27936261,230 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2568,55,80,2.5,0.0,yes
+27936262,230 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2552,55,80,2.5,0.0,yes
+27936263,230 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2546,55,80,2.5,0.0,yes
+27936265,236 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2547,55,80,2.5,0.0,yes
+27936266,236 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2531,55,80,2.5,0.0,yes
+27936269,240 WATSON DR,Unknown,,715,0,0,2,Campbell Station,,2528,55,80,2.5,0.0,yes
+27936274,250 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2492,55,80,2.5,0.0,yes
+27936275,250 WATSON DR,Unknown,,450,0,0,2,Campbell Station,,2487,55,80,2.5,0.0,yes
+27936276,250 WATSON DR,Unknown,,765,0,0,2,Campbell Station,,2469,55,80,2.5,0.0,yes
+27936277,381 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2471,55,80,2.5,0.0,yes
+27936278,381 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2490,55,80,2.5,0.0,yes
+27936279,381 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2470,55,80,2.5,0.0,yes
+27936281,371 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2403,55,80,2.5,0.0,yes
+27936282,371 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2423,55,80,2.5,0.0,yes
+27936283,371 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2402,55,80,2.5,0.0,yes
+27936286,361 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2360,55,80,2.5,0.0,yes
+27936288,361 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2345,55,80,2.5,0.0,yes
+27936289,351 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2271,55,80,2.5,0.0,yes
+27936290,351 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2290,55,80,2.5,0.0,yes
+27936291,351 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2270,55,80,2.5,0.0,yes
+27936292,351 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2276,55,80,2.5,0.0,yes
+27936293,341 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2201,55,80,2.5,0.0,yes
+27936295,341 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2201,55,80,2.5,0.0,yes
+27936296,341 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2207,55,80,2.5,0.0,yes
+27936297,331 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2135,55,80,2.5,0.0,yes
+27936298,331 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2156,55,80,2.5,0.0,yes
+27936299,331 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2136,55,80,2.5,0.0,yes
+27936302,321 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2080,55,80,2.5,0.0,yes
+27936303,321 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2060,55,80,2.5,0.0,yes
+27936304,321 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2066,55,80,2.5,0.0,yes
+27936305,311 1ST ST,Unknown,,715,0,0,2,Campbell Station,,2001,55,80,2.5,0.0,yes
+27936307,311 1ST ST,Unknown,,450,0,0,2,Campbell Station,,2002,55,80,2.5,0.0,yes
+27936308,311 1ST ST,Unknown,,765,0,0,2,Campbell Station,,2008,55,80,2.5,0.0,yes
+27936309,301 1ST ST,Unknown,,715,0,0,2,Campbell Station,,1949,55,80,2.5,0.0,yes
+27936310,301 1ST ST,Unknown,,450,0,0,2,Campbell Station,,1970,55,80,2.5,0.0,yes
+27936311,301 1ST ST,Unknown,,450,0,0,2,Campbell Station,,1950,55,80,2.5,0.0,yes
+27936314,383 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1858,55,80,2.5,0.0,yes
+27936316,383 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,1879,55,80,2.5,0.0,yes
+27936318,363 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1881,55,80,2.5,0.0,yes
+27936319,363 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1888,55,80,2.5,0.0,yes
+27936321,343 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1884,55,80,2.5,0.0,yes
+27936322,343 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1905,55,80,2.5,0.0,yes
+27936323,343 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1913,55,80,2.5,0.0,yes
+27936325,323 LATIMER AV,Unknown,,715,0,0,2,Campbell Station,,1913,55,80,2.5,0.0,yes
+27936326,323 LATIMER AV,Unknown,,450,0,0,2,Campbell Station,,1933,55,80,2.5,0.0,yes
+27936328,323 LATIMER AV,Unknown,,765,0,0,2,Campbell Station,,1953,55,80,2.5,0.0,yes
+27936330,302 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2003,55,80,2.5,0.0,yes
+27936332,302 2ND ST,Unknown,,765,0,0,2,Campbell Station,,1996,55,80,2.5,0.0,yes
+27936333,312 2ND ST,Unknown,,715,0,0,2,Campbell Station,,2069,55,80,2.5,0.0,yes
+27936335,312 2ND ST,Unknown,,450,0,0,2,Campbell Station,,2074,55,80,2.5,0.0,yes
+27936336,312 2ND ST,Unknown,,765,0,0,2,Campbell Station,,2049,55,80,2.5,0.0,yes
+27937079,109 LATIMER AV,Unknown,,830,0,0,2,Campbell Station,,2215,55,80,2.5,0.0,yes
+27937084,119 LATIMER AV,Unknown,,774,0,0,2,Campbell Station,,2254,55,80,2.5,0.0,yes
+27937085,121 LATIMER AV,Unknown,,745,0,0,2,Campbell Station,,2272,55,80,2.5,0.0,yes
+27937086,123 LATIMER AV,Unknown,,949,0,0,2,Campbell Station,,2289,55,80,2.5,0.0,yes
+27938026,34 LATIMER AV,Unknown,,874,0,0,2,Campbell Station,,2394,55,80,2.5,0.0,yes
+27938027,36 LATIMER AV,Unknown,,912,0,0,2,Campbell Station,,2377,55,80,2.5,0.0,yes
+27938028,38 LATIMER AV,Unknown,,760,0,0,2,Campbell Station,,2362,55,80,2.5,0.0,yes
+27938029,40 LATIMER AV,Unknown,,739,0,0,2,Campbell Station,,2325,55,80,2.5,0.0,yes
+27938030,42 LATIMER AV,Unknown,,912,0,0,2,Campbell Station,,2308,55,80,2.5,0.0,yes
+27938033,46 PUFFIN CT,Unknown,,838,0,0,2,Campbell Station,,2239,55,80,2.5,0.0,yes
+27938035,42 PUFFIN CT,Unknown,,798,0,0,2,Campbell Station,,2261,55,80,2.5,0.0,yes
+27938037,34 PUFFIN CT,Unknown,,873,0,0,2,Campbell Station,,2320,55,80,2.5,0.0,yes
+27938038,36 PUFFIN CT,Unknown,,797,0,0,2,Campbell Station,,2337,55,80,2.5,0.0,yes
+27938039,38 PUFFIN CT,Unknown,,873,0,0,2,Campbell Station,,2352,55,80,2.5,0.0,yes
+27938041,43 SANDERLING CT,Unknown,,912,0,0,2,Campbell Station,,2198,55,80,2.5,0.0,yes
+27938043,39 SANDERLING CT,Unknown,,801,0,0,2,Campbell Station,,2255,55,80,2.5,0.0,yes
+27938047,32 SANDERLING CT,Unknown,,1010,0,0,2,Campbell Station,,2269,55,80,2.5,0.0,yes
+27938048,34 SANDERLING CT,Unknown,,912,0,0,2,Campbell Station,,2246,55,80,2.5,0.0,yes
+27938049,36 SANDERLING CT,Unknown,,798,0,0,2,Campbell Station,,2230,55,80,2.5,0.0,yes
+27938054,33 ALBATROSS CT,Unknown,,874,0,0,2,Campbell Station,,2213,55,80,2.5,0.0,yes
+27938055,35 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2196,55,80,2.5,0.0,yes
+27938057,39 ALBATROSS CT,Unknown,,874,0,0,2,Campbell Station,,2163,55,80,2.5,0.0,yes
+27938060,45 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2042,55,80,2.5,0.0,yes
+27938063,48 ALBATROSS CT,Unknown,,874,0,0,2,Campbell Station,,1999,55,80,2.5,0.0,yes
+27938066,42 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2049,55,80,2.5,0.0,yes
+27938067,40 ALBATROSS CT,Unknown,,874,0,0,2,Campbell Station,,2065,55,80,2.5,0.0,yes
+27938069,36 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2121,55,80,2.5,0.0,yes
+27938070,34 ALBATROSS CT,Unknown,,798,0,0,2,Campbell Station,,2138,55,80,2.5,0.0,yes
+27940069,272 CENTRAL AV,Unknown,,981,0,0,2,Campbell Station,,1804,55,80,2.5,0.0,yes
+27941015,365 CAMPBELL AV,Unknown,,1061,0,0,2,Campbell Station,,409,65,100,3.0,0.0,yes
+27943027,167 ORCHARD OAK CL,Unknown,,1854,0,0,2,Campbell Station,,1175,65,100,3.0,0.0,yes
+27940054,155 CENTRAL AV,Unknown,,1702,0,0,2,Campbell Station,,1308,65,100,3.0,0.0,yes
+27940058,147 CENTRAL AV,Unknown,,1247,0,0,2,Campbell Station,,1172,65,100,3.0,0.0,yes
+27940060,215 CENTRAL AV,Unknown,,884,0,0,2,Campbell Station,,1536,55,80,2.5,0.0,yes
+27940061,217 CENTRAL AV,Unknown,,996,0,0,2,Campbell Station,,1538,55,80,2.5,0.0,yes
+27940064,223 CENTRAL AV,Unknown,,916,0,0,2,Campbell Station,,1606,55,80,2.5,0.0,yes
+27940066,227 CENTRAL AV,Unknown,,842,0,0,2,Campbell Station,,1602,55,80,2.5,0.0,yes
+27941009,401 CAMPBELL AV,Unknown,,1900,0,0,2,Campbell Station,,388,65,100,3.0,0.0,yes
+27941012,379 CAMPBELL AV,Unknown,,1869,0,0,2,Campbell Station,,402,65,100,3.0,0.0,yes
+27943022,161 ORCHARD OAK CL,Unknown,,1905,0,0,2,Campbell Station,,1105,65,100,3.0,0.0,yes
+27943023,159 ORCHARD OAK CL,Unknown,,1836,0,0,2,Campbell Station,,1080,65,100,3.0,0.0,yes
+27943026,165 ORCHARD OAK CL,Unknown,,1833,0,0,2,Campbell Station,,1153,65,100,3.0,0.0,yes
+27943028,169 PAGE ST,Unknown,,1721,0,0,2,Campbell Station,,1200,65,100,3.0,0.0,yes
+27943029,171 PAGE ST,Unknown,,1692,0,0,2,Campbell Station,,1224,65,100,3.0,0.0,yes
+27943031,177 ORCHARD OAK CL,Unknown,,1819,0,0,2,Campbell Station,,1283,65,100,3.0,0.0,yes
+27943032,175 ORCHARD OAK CL,Unknown,,1887,0,0,2,Campbell Station,,1298,65,100,3.0,0.0,yes
+27943034,181 ORCHARD OAK CL,Unknown,,2301,0,0,2,Campbell Station,,1418,55,80,2.5,0.0,yes
+27943036,155 ORCHARD OAK CL,Unknown,,1882,0,0,2,Campbell Station,,1155,65,100,3.0,0.0,yes
+27943038,151 ORCHARD OAK CL,Unknown,,1799,0,0,2,Campbell Station,,1104,65,100,3.0,0.0,yes
+27943040,147 ORCHARD OAK CL,Unknown,,2026,0,0,2,Campbell Station,,1054,65,100,3.0,0.0,yes
+27943041,145 ORCHARD OAK CL,Unknown,,2053,0,0,2,Campbell Station,,1025,65,100,3.0,0.0,yes
+27943046,135 ORCHARD OAK CL,Unknown,,1773,0,0,2,Campbell Station,,853,65,100,3.0,0.0,yes
+27943050,127 ORCHARD OAK CL,Unknown,,1598,0,0,2,Campbell Station,,967,65,100,3.0,0.0,yes
+27949003,656 ASH CT,Unknown,,1610,0,0,2,Hamilton Station,,964,65,100,3.0,0.0,yes
+27949004,662 ASH CT,Unknown,,1559,0,0,2,Hamilton Station,,949,65,100,3.0,0.0,yes
+27949021,680 BIRCH DR,Unknown,,1766,0,0,2,Hamilton Station,,1059,65,100,3.0,0.0,yes
+27949029,681 CYPRESS LN,Unknown,,1674,0,0,2,Hamilton Station,,1120,65,100,3.0,0.0,yes
+27949040,594 CYPRESS LN,Unknown,,2073,0,0,2,Hamilton Station,,1415,55,80,2.5,0.0,yes
+27946047,,Government,,1245,0,0,2,Hamilton Station,,1463,55,80,2.5,0.0,no (public or institutional)
+27949055,704 CYPRESS LN,Unknown,,1913,0,0,2,Hamilton Station,,1169,65,100,3.0,0.0,yes
+27949056,706 CYPRESS LN,Unknown,,1913,0,0,2,Hamilton Station,,1159,65,100,3.0,0.0,yes
+41213017,717 DUNCANVILLE CT,Unknown,,1102,0,0,2,Campbell Station,,1685,55,80,2.5,0.0,yes
+41215015,185 UNION AV,Unknown,,777,0,0,2,Campbell Station,,2032,55,80,2.5,0.0,yes
+41215018,185 UNION AV,Unknown,,756,0,0,2,Campbell Station,,2010,55,80,2.5,0.0,yes
+41217027,300 UNION AV,Unknown,,1157,0,0,2,Campbell Station,,2598,55,80,2.5,0.0,yes
+41210019,46 UNION PL,Unknown,,1503,0,0,2,Campbell Station,,2203,55,80,2.5,0.0,yes
+41210048,75 UNION AV,Unknown,,912,0,0,2,Campbell Station,,1991,55,80,2.5,0.0,yes
+41210057,75 UNION AV,Unknown,,908,0,0,2,Campbell Station,,2009,55,80,2.5,0.0,yes
+41212008,202 MICHAEL DR,Unknown,,1080,0,0,2,Campbell Station,,2354,55,80,2.5,0.0,yes
+41212009,200 MICHAEL DR,Unknown,,1620,0,0,2,Campbell Station,,2375,55,80,2.5,0.0,yes
+41212014,198 MICHAEL DR,Unknown,,2030,0,0,2,Campbell Station,,2261,55,80,2.5,0.0,yes
+41212017,184 MICHAEL DR,Unknown,,1078,0,0,2,Campbell Station,,2497,55,80,2.5,0.0,yes
+41212028,871 APRICOT AV,Unknown,,1263,0,0,2,Campbell Station,,2630,55,80,2.5,0.0,yes
+41213009,711 DUNCANVILLE CT,Unknown,,1033,0,0,2,Campbell Station,,1740,55,80,2.5,0.0,yes
+41213019,728 DUNCANVILLE CT,Unknown,,1277,0,0,2,Campbell Station,,1615,55,80,2.5,0.0,yes
+41213022,725 DUNCANVILLE CT,Unknown,,1057,0,0,2,Campbell Station,,1690,55,80,2.5,0.0,yes
+41213027,720 DUNCANVILLE CT,Unknown,,963,0,0,2,Campbell Station,,1833,55,80,2.5,0.0,yes
+41215013,185 UNION AV,Unknown,,757,0,0,2,Campbell Station,,2052,55,80,2.5,0.0,yes
+41215039,185 UNION AV,Unknown,,747,0,0,2,Campbell Station,,1896,55,80,2.5,0.0,yes
+41215042,185 UNION AV,Unknown,,776,0,0,2,Campbell Station,,1900,55,80,2.5,0.0,yes
+41215045,185 UNION AV,Unknown,,750,0,0,2,Campbell Station,,1856,55,80,2.5,0.0,yes
+41215047,185 UNION AV,Unknown,,725,0,0,2,Campbell Station,,1836,55,80,2.5,0.0,yes
+41217038,300 UNION AV,Unknown,,1369,0,0,2,Campbell Station,,2492,55,80,2.5,0.0,yes
+41248001,262 UNION AV,Unknown,,1418,0,0,2,Campbell Station,,2390,55,80,2.5,0.0,yes
+41248005,278 UNION AV,Unknown,,1258,0,0,2,Campbell Station,,2471,55,80,2.5,0.0,yes
+41210011,78 UNION PL,Unknown,,1327,0,0,2,Campbell Station,,2286,55,80,2.5,0.0,yes
+41210014,66 UNION PL,Unknown,,1403,0,0,2,Campbell Station,,2317,55,80,2.5,0.0,yes
+41210050,75 UNION AV,Unknown,,1028,0,0,2,Campbell Station,,2030,55,80,2.5,0.0,yes
+41212016,186 MICHAEL DR,Unknown,,1078,0,0,2,Campbell Station,,2476,55,80,2.5,0.0,yes
+41212024,178 MICHAEL DR,Unknown,,2249,0,0,2,Campbell Station,,2425,55,80,2.5,0.0,yes
+41212029,873 APRICOT AV,Unknown,,1263,0,0,2,Campbell Station,,2620,55,80,2.5,0.0,yes
+41213001,701 DUNCANVILLE CT,Unknown,,1127,0,0,2,Campbell Station,,1866,55,80,2.5,0.0,yes
+41213006,706 DUNCANVILLE CT,Unknown,,1214,0,0,2,Campbell Station,,1774,55,80,2.5,0.0,yes
+41213012,708 DUNCANVILLE CT,Unknown,,1482,0,0,2,Campbell Station,,1806,55,80,2.5,0.0,yes
+41213015,715 DUNCANVILLE CT,Unknown,,1126,0,0,2,Campbell Station,,1750,55,80,2.5,0.0,yes
+41213025,722 DUNCANVILLE CT,Unknown,,1105,0,0,2,Campbell Station,,1782,55,80,2.5,0.0,yes
+41214006,131 UNION AV,Unknown,,669,0,0,2,Campbell Station,,2064,55,80,2.5,0.0,yes
+41214009,131 UNION AV,Unknown,,712,0,0,2,Campbell Station,,2010,55,80,2.5,0.0,yes
+41214024,137 UNION AV,Unknown,,651,0,0,2,Campbell Station,,1628,55,80,2.5,0.0,yes
+41215053,185 UNION AV,Unknown,,756,0,0,2,Campbell Station,,1774,55,80,2.5,0.0,yes
+41217042,300 UNION AV,Unknown,,1446,0,0,2,Campbell Station,,2442,55,80,2.5,0.0,yes
+41218056,850 APRICOT AV,Unknown,,843,0,0,2,Campbell Station,,2623,55,80,2.5,0.0,yes
+41210008,90 UNION PL,Unknown,,1598,0,0,2,Campbell Station,,2217,55,80,2.5,0.0,yes
+41210017,54 UNION PL,Unknown,,1114,0,0,2,Campbell Station,,2253,55,80,2.5,0.0,yes
+41212033,863 APRICOT AV,Unknown,,1358,0,0,2,Campbell Station,,2555,55,80,2.5,0.0,yes
+41213007,707 DUNCANVILLE CT,Unknown,,1145,0,0,2,Campbell Station,,1747,55,80,2.5,0.0,yes
+41214010,133 UNION AV,Unknown,,681,0,0,2,Campbell Station,,1909,55,80,2.5,0.0,yes
+41214013,133 UNION AV,Unknown,,715,0,0,2,Campbell Station,,1913,55,80,2.5,0.0,yes
+41215020,185 UNION AV,Unknown,,747,0,0,2,Campbell Station,,1968,55,80,2.5,0.0,yes
+41217029,300 UNION AV,Unknown,,1165,0,0,2,Campbell Station,,2587,55,80,2.5,0.0,yes
+41217030,300 UNION AV,Unknown,,988,0,0,2,Campbell Station,,2573,55,80,2.5,0.0,yes
+41210016,58 UNION PL,Unknown,,1470,0,0,2,Campbell Station,,2272,55,80,2.5,0.0,yes
+41210060,75 UNION AV,Unknown,,1056,0,0,2,Campbell Station,,1945,55,80,2.5,0.0,yes
+41212012,194 MICHAEL DR,Unknown,,1164,0,0,2,Campbell Station,,2318,55,80,2.5,0.0,yes
+41212015,188 MICHAEL DR,Unknown,,1683,0,0,2,Campbell Station,,2445,55,80,2.5,0.0,yes
+41213032,762 DUNCANVILLE CT,Unknown,,1522,0,0,2,Campbell Station,,1889,55,80,2.5,0.0,yes
+41213033,768 DUNCANVILLE CT,Unknown,,1414,0,0,2,Campbell Station,,1880,55,80,2.5,0.0,yes
+41214018,133 UNION AV,Unknown,,692,0,0,2,Campbell Station,,1840,55,80,2.5,0.0,yes
+41215004,185 UNION AV,Unknown,,742,0,0,2,Campbell Station,,2150,55,80,2.5,0.0,yes
+41215025,185 UNION AV,Unknown,,710,0,0,2,Campbell Station,,2008,55,80,2.5,0.0,yes
+41215051,185 UNION AV,Unknown,,752,0,0,2,Campbell Station,,1795,55,80,2.5,0.0,yes
+41218059,850 APRICOT AV,Unknown,,1019,0,0,2,Campbell Station,,2576,55,80,2.5,0.0,yes
+41218066,848 APRICOT AV,Unknown,,1019,0,0,2,Campbell Station,,2506,55,80,2.5,0.0,yes
+41244032,101 CHALET WOODS CL,Unknown,,1834,0,0,2,Campbell Station,,2583,55,80,2.5,0.0,yes
+41210047,75 UNION AV,Unknown,,1109,0,0,2,Campbell Station,,1967,55,80,2.5,0.0,yes
+41210054,75 UNION AV,Unknown,,881,0,0,2,Campbell Station,,2081,55,80,2.5,0.0,yes
+41213011,709 DUNCANVILLE CT,Unknown,,908,0,0,2,Campbell Station,,1786,55,80,2.5,0.0,yes
+41214015,133 UNION AV,Unknown,,652,0,0,2,Campbell Station,,1889,55,80,2.5,0.0,yes
+41214023,135 UNION AV,Unknown,,626,0,0,2,Campbell Station,,1726,55,80,2.5,0.0,yes
+41215006,185 UNION AV,Unknown,,738,0,0,2,Campbell Station,,2153,55,80,2.5,0.0,yes
+41215008,185 UNION AV,Unknown,,776,0,0,2,Campbell Station,,2117,55,80,2.5,0.0,yes
+41215011,185 UNION AV,Unknown,,763,0,0,2,Campbell Station,,2074,55,80,2.5,0.0,yes
+41215032,185 UNION AV,Unknown,,760,0,0,2,Campbell Station,,2072,55,80,2.5,0.0,yes
+41215043,185 UNION AV,Unknown,,756,0,0,2,Campbell Station,,1879,55,80,2.5,0.0,yes
+41217033,300 UNION AV,Unknown,,1150,0,0,2,Campbell Station,,2561,55,80,2.5,0.0,yes
+41217034,300 UNION AV,Unknown,,1074,0,0,2,Campbell Station,,2538,55,80,2.5,0.0,yes
+41217043,300 UNION AV,Unknown,,1413,0,0,2,Campbell Station,,2467,55,80,2.5,0.0,yes
+41210013,70 UNION PL,Unknown,,1397,0,0,2,Campbell Station,,2331,55,80,2.5,0.0,yes
+41210051,75 UNION AV,Unknown,,1058,0,0,2,Campbell Station,,2076,55,80,2.5,0.0,yes
+41212013,196 MICHAEL DR,Unknown,,1164,0,0,2,Campbell Station,,2296,55,80,2.5,0.0,yes
+41212023,176 MICHAEL DR,Unknown,,1474,0,0,2,Campbell Station,,2458,55,80,2.5,0.0,yes
+41213016,716 DUNCANVILLE CT,Unknown,,1267,0,0,2,Campbell Station,,1707,55,80,2.5,0.0,yes
+41213018,718 DUNCANVILLE CT,Unknown,,1104,0,0,2,Campbell Station,,1663,55,80,2.5,0.0,yes
+41213030,760 DUNCANVILLE CT,Unknown,,1394,0,0,2,Campbell Station,,1934,55,80,2.5,0.0,yes
+41214001,131 UNION AV,Unknown,,705,0,0,2,Campbell Station,,2083,55,80,2.5,0.0,yes
+41214007,131 UNION AV,Unknown,,660,0,0,2,Campbell Station,,2042,55,80,2.5,0.0,yes
+41214012,133 UNION AV,Unknown,,694,0,0,2,Campbell Station,,1842,55,80,2.5,0.0,yes
+41215027,185 UNION AV,Unknown,,756,0,0,2,Campbell Station,,2029,55,80,2.5,0.0,yes
+41215057,185 UNION AV,Unknown,,747,0,0,2,Campbell Station,,1741,55,80,2.5,0.0,yes
+41210009,86 UNION PL,Unknown,,1300,0,0,2,Campbell Station,,2243,55,80,2.5,0.0,yes
+41210010,82 UNION PL,Unknown,,1216,0,0,2,Campbell Station,,2264,55,80,2.5,0.0,yes
+41210012,74 UNION PL,Unknown,,1304,0,0,2,Campbell Station,,2309,55,80,2.5,0.0,yes
+41210015,62 UNION PL,Unknown,,1194,0,0,2,Campbell Station,,2298,55,80,2.5,0.0,yes
+41210018,50 UNION PL,Unknown,,1425,0,0,2,Campbell Station,,2230,55,80,2.5,0.0,yes
+41210049,75 UNION AV,Unknown,,912,0,0,2,Campbell Station,,2011,55,80,2.5,0.0,yes
+41210052,75 UNION AV,Unknown,,913,0,0,2,Campbell Station,,2077,55,80,2.5,0.0,yes
+41210053,75 UNION AV,Unknown,,887,0,0,2,Campbell Station,,2079,55,80,2.5,0.0,yes
+41210055,75 UNION AV,Unknown,,1015,0,0,2,Campbell Station,,2083,55,80,2.5,0.0,yes
+41210056,75 UNION AV,Unknown,,999,0,0,2,Campbell Station,,2029,55,80,2.5,0.0,yes
+41210058,75 UNION AV,Unknown,,909,0,0,2,Campbell Station,,1989,55,80,2.5,0.0,yes
+41210059,75 UNION AV,Unknown,,942,0,0,2,Campbell Station,,1968,55,80,2.5,0.0,yes
+41212005,208 MICHAEL DR,Unknown,,2040,0,0,2,Campbell Station,,2274,55,80,2.5,0.0,yes
+41212006,206 MICHAEL DR,Unknown,,1080,0,0,2,Campbell Station,,2312,55,80,2.5,0.0,yes
+41212007,204 MICHAEL DR,Unknown,,1080,0,0,2,Campbell Station,,2333,55,80,2.5,0.0,yes
+41212010,190 MICHAEL DR,Unknown,,1747,0,0,2,Campbell Station,,2360,55,80,2.5,0.0,yes
+41212011,192 MICHAEL DR,Unknown,,1164,0,0,2,Campbell Station,,2339,55,80,2.5,0.0,yes
+41212018,182 MICHAEL DR,Unknown,,1046,0,0,2,Campbell Station,,2518,55,80,2.5,0.0,yes
+41212019,180 MICHAEL DR,Unknown,,1921,0,0,2,Campbell Station,,2539,55,80,2.5,0.0,yes
+41212020,170 MICHAEL DR,Unknown,,2388,0,0,2,Campbell Station,,2521,55,80,2.5,0.0,yes
+41212021,172 MICHAEL DR,Unknown,,1425,0,0,2,Campbell Station,,2501,55,80,2.5,0.0,yes
+41212022,174 MICHAEL DR,Unknown,,1471,0,0,2,Campbell Station,,2479,55,80,2.5,0.0,yes
+41212030,875 APRICOT AV,Unknown,,1649,0,0,2,Campbell Station,,2594,55,80,2.5,0.0,yes
+41212031,877 APRICOT AV,Unknown,,1620,0,0,2,Campbell Station,,2628,55,80,2.5,0.0,yes
+41212032,861 APRICOT AV,Unknown,,1379,0,0,2,Campbell Station,,2564,55,80,2.5,0.0,yes
+41212034,865 APRICOT AV,Unknown,,1590,0,0,2,Campbell Station,,2528,55,80,2.5,0.0,yes
+41212035,867 APRICOT AV,Unknown,,1792,0,0,2,Campbell Station,,2561,55,80,2.5,0.0,yes
+41213002,702 DUNCANVILLE CT,Unknown,,1053,0,0,2,Campbell Station,,1865,55,80,2.5,0.0,yes
+41213003,703 DUNCANVILLE CT,Unknown,,1201,0,0,2,Campbell Station,,1871,55,80,2.5,0.0,yes
+41213004,704 DUNCANVILLE CT,Unknown,,1068,0,0,2,Campbell Station,,1824,55,80,2.5,0.0,yes
+41213005,705 DUNCANVILLE CT,Unknown,,1354,0,0,2,Campbell Station,,1797,55,80,2.5,0.0,yes
+41213008,712 DUNCANVILLE CT,Unknown,,1215,0,0,2,Campbell Station,,1710,55,80,2.5,0.0,yes
+41213010,710 DUNCANVILLE CT,Unknown,,1131,0,0,2,Campbell Station,,1762,55,80,2.5,0.0,yes
+41213013,713 DUNCANVILLE CT,Unknown,,1223,0,0,2,Campbell Station,,1799,55,80,2.5,0.0,yes
+41213014,714 DUNCANVILLE CT,Unknown,,1211,0,0,2,Campbell Station,,1774,55,80,2.5,0.0,yes
+41213020,727 DUNCANVILLE CT,Unknown,,868,0,0,2,Campbell Station,,1645,55,80,2.5,0.0,yes
+41213021,726 DUNCANVILLE CT,Unknown,,1045,0,0,2,Campbell Station,,1665,55,80,2.5,0.0,yes
+41213023,724 DUNCANVILLE CT,Unknown,,981,0,0,2,Campbell Station,,1714,55,80,2.5,0.0,yes
+41213024,723 DUNCANVILLE CT,Unknown,,924,0,0,2,Campbell Station,,1757,55,80,2.5,0.0,yes
+41213026,721 DUNCANVILLE CT,Unknown,,1140,0,0,2,Campbell Station,,1807,55,80,2.5,0.0,yes
+41213028,719 DUNCANVILLE CT,Unknown,,856,0,0,2,Campbell Station,,1858,55,80,2.5,0.0,yes
+41213031,766 DUNCANVILLE CT,Unknown,,1560,0,0,2,Campbell Station,,1933,55,80,2.5,0.0,yes
+41214003,131 UNION AV,Unknown,,684,0,0,2,Campbell Station,,2011,55,80,2.5,0.0,yes
+41214004,131 UNION AV,Unknown,,701,0,0,2,Campbell Station,,2079,55,80,2.5,0.0,yes
+41214016,133 UNION AV,Unknown,,657,0,0,2,Campbell Station,,1870,55,80,2.5,0.0,yes
+41214019,135 UNION AV,Unknown,,672,0,0,2,Campbell Station,,1753,55,80,2.5,0.0,yes
+41214020,135 UNION AV,Unknown,,588,0,0,2,Campbell Station,,1748,55,80,2.5,0.0,yes
+41214021,135 UNION AV,Unknown,,731,0,0,2,Campbell Station,,1730,55,80,2.5,0.0,yes
+41214025,137 UNION AV,Unknown,,656,0,0,2,Campbell Station,,1622,55,80,2.5,0.0,yes
+41214026,137 UNION AV,Unknown,,722,0,0,2,Campbell Station,,1604,55,80,2.5,0.0,yes
+41214028,137 UNION AV,Unknown,,628,0,0,2,Campbell Station,,1600,55,80,2.5,0.0,yes
+41215001,185 UNION AV,Unknown,,747,0,0,2,Campbell Station,,2144,55,80,2.5,0.0,yes
+41215009,185 UNION AV,Unknown,,744,0,0,2,Campbell Station,,2097,55,80,2.5,0.0,yes
+41215021,185 UNION AV,Unknown,,743,0,0,2,Campbell Station,,1961,55,80,2.5,0.0,yes
+41215023,185 UNION AV,Unknown,,738,0,0,2,Campbell Station,,1958,55,80,2.5,0.0,yes
+41215029,185 UNION AV,Unknown,,753,0,0,2,Campbell Station,,2050,55,80,2.5,0.0,yes
+41215033,185 UNION AV,Unknown,,738,0,0,2,Campbell Station,,1879,55,80,2.5,0.0,yes
+41215035,185 UNION AV,Unknown,,738,0,0,2,Campbell Station,,1886,55,80,2.5,0.0,yes
+41215037,185 UNION AV,Unknown,,743,0,0,2,Campbell Station,,1889,55,80,2.5,0.0,yes
+41215049,185 UNION AV,Unknown,,759,0,0,2,Campbell Station,,1816,55,80,2.5,0.0,yes
+41215055,185 UNION AV,Unknown,,709,0,0,2,Campbell Station,,1754,55,80,2.5,0.0,yes
+41215058,185 UNION AV,Unknown,,743,0,0,2,Campbell Station,,1733,55,80,2.5,0.0,yes
+41215060,185 UNION AV,Unknown,,738,0,0,2,Campbell Station,,1722,55,80,2.5,0.0,yes
+41215062,185 UNION AV,Unknown,,738,0,0,2,Campbell Station,,1715,55,80,2.5,0.0,yes
+41217037,300 UNION AV,Unknown,,1385,0,0,2,Campbell Station,,2516,55,80,2.5,0.0,yes
+41218057,850 APRICOT AV,Unknown,,1014,0,0,2,Campbell Station,,2600,55,80,2.5,0.0,yes
+41218061,848 APRICOT AV,Unknown,,843,0,0,2,Campbell Station,,2526,55,80,2.5,0.0,yes
+41218063,848 APRICOT AV,Unknown,,1014,0,0,2,Campbell Station,,2516,55,80,2.5,0.0,yes
+41218067,848 APRICOT AV,Unknown,,864,0,0,2,Campbell Station,,2498,55,80,2.5,0.0,yes
+41244033,103 CHALET WOODS CL,Unknown,,1484,0,0,2,Campbell Station,,2618,55,80,2.5,0.0,yes
+41248002,266 UNION AV,Unknown,,1081,0,0,2,Campbell Station,,2419,55,80,2.5,0.0,yes
+41248003,270 UNION AV,Unknown,,1081,0,0,2,Campbell Station,,2435,55,80,2.5,0.0,yes
+41248004,274 UNION AV,Unknown,,1081,0,0,2,Campbell Station,,2452,55,80,2.5,0.0,yes

@@ -1,0 +1,75 @@
+{
+ "slug": "pleasanton",
+ "name": "Pleasanton",
+ "county": "Alameda",
+ "population": 79871,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 161,
+  "acres": 510.6,
+  "sb79_homes": 54631,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 27,
+  "acres": 68.1,
+  "sb79_homes": 8479,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "West Dublin / Pleasanton",
+   "lots": 55,
+   "acres": 239.9,
+   "sb79_homes": 26116,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Dublin/Pleasanton Valley Link",
+   "lots": 70,
+   "acres": 202.5,
+   "sb79_homes": 21326,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Dublin / Pleasanton BART",
+   "lots": 36,
+   "acres": 68.2,
+   "sb79_homes": 7189,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Commercial",
+   "lots": 101,
+   "acres": 406.8,
+   "sb79_homes": 44208,
+   "existing": 0
+  },
+  {
+   "use": "Residential",
+   "lots": 52,
+   "acres": 59.8,
+   "sb79_homes": 6014,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 8,
+   "acres": 44.1,
+   "sb79_homes": 4409,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 161
+ }
+}

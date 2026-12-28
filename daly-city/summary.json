@@ -1,0 +1,98 @@
+{
+ "slug": "daly-city",
+ "name": "Daly City",
+ "county": "San Mateo",
+ "population": 104901,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 3961,
+  "acres": 422.1,
+  "sb79_homes": 39004,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 152,
+  "acres": 260.7,
+  "sb79_homes": 27777,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Daly City BART",
+   "lots": 1846,
+   "acres": 173.6,
+   "sb79_homes": 17506,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Colma",
+   "lots": 1342,
+   "acres": 170.6,
+   "sb79_homes": 16560,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bayshore",
+   "lots": 51,
+   "acres": 26.4,
+   "sb79_homes": 2873,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bayshore Blvd & Sunnydale Ave",
+   "lots": 143,
+   "acres": 14.9,
+   "sb79_homes": 1042,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Broad St & Plymouth Ave",
+   "lots": 311,
+   "acres": 19.6,
+   "sb79_homes": 483,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "San Jose Ave & Farallones St",
+   "lots": 173,
+   "acres": 10.5,
+   "sb79_homes": 317,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Broad St & Capitol Ave",
+   "lots": 95,
+   "acres": 6.5,
+   "sb79_homes": 223,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 3961,
+   "acres": 422.1,
+   "sb79_homes": 39004,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 3239,
+  "T2": 722
+ }
+}

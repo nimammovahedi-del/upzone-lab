@@ -1,0 +1,52 @@
+{
+ "slug": "colma",
+ "name": "Colma",
+ "county": "San Mateo",
+ "population": 1507,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 198,
+  "acres": 36.6,
+  "sb79_homes": 4222,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 19,
+  "acres": 296.3,
+  "sb79_homes": 35555,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Colma",
+   "lots": 132,
+   "acres": 29.0,
+   "sb79_homes": 3443,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "South San Francisco",
+   "lots": 66,
+   "acres": 7.6,
+   "sb79_homes": 779,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 198,
+   "acres": 36.6,
+   "sb79_homes": 4222,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 198
+ }
+}

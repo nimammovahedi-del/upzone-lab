@@ -1,0 +1,91 @@
+{
+ "slug": "unincorporated-alameda-county",
+ "name": "Unincorporated Alameda County",
+ "county": "Alameda",
+ "population": 150000,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 2882,
+  "acres": 705.7,
+  "sb79_homes": 73414,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 129,
+  "acres": 199.0,
+  "sb79_homes": 21675,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Castro Valley",
+   "lots": 1774,
+   "acres": 378.0,
+   "sb79_homes": 39232,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Bay Fair",
+   "lots": 1076,
+   "acres": 174.0,
+   "sb79_homes": 18389,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Isabel Valley Link Station",
+   "lots": 2,
+   "acres": 144.8,
+   "sb79_homes": 14901,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Hayward",
+   "lots": 30,
+   "acres": 8.9,
+   "sb79_homes": 892,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 2649,
+   "acres": 427.3,
+   "sb79_homes": 44761,
+   "existing": 0
+  },
+  {
+   "use": "Rural",
+   "lots": 2,
+   "acres": 144.8,
+   "sb79_homes": 14901,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 220,
+   "acres": 117.2,
+   "sb79_homes": 12046,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 11,
+   "acres": 16.4,
+   "sb79_homes": 1706,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 2882
+ }
+}

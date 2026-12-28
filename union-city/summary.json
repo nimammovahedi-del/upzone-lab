@@ -1,0 +1,57 @@
+{
+ "slug": "union-city",
+ "name": "Union City",
+ "county": "Alameda",
+ "population": 70143,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 897,
+  "acres": 262.5,
+  "sb79_homes": 27507,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 125,
+  "acres": 224.7,
+  "sb79_homes": 25223,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Union City BART",
+   "lots": 897,
+   "acres": 262.5,
+   "sb79_homes": 27507,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 848,
+   "acres": 167.7,
+   "sb79_homes": 17316,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 19,
+   "acres": 53.6,
+   "sb79_homes": 5568,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 30,
+   "acres": 41.3,
+   "sb79_homes": 4624,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 897
+ }
+}

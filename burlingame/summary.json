@@ -1,0 +1,52 @@
+{
+ "slug": "burlingame",
+ "name": "Burlingame",
+ "county": "San Mateo",
+ "population": 31386,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 637,
+  "acres": 135.8,
+  "sb79_homes": 17008,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 45,
+  "acres": 62.4,
+  "sb79_homes": 7772,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Burlingame",
+   "lots": 623,
+   "acres": 120.5,
+   "sb79_homes": 15172,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Millbrae BART",
+   "lots": 14,
+   "acres": 15.3,
+   "sb79_homes": 1835,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 637,
+   "acres": 135.8,
+   "sb79_homes": 17008,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 637
+ }
+}

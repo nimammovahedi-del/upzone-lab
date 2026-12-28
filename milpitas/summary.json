@@ -1,0 +1,71 @@
+{
+ "slug": "milpitas",
+ "name": "Milpitas",
+ "county": "Santa Clara",
+ "population": 80273,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 2614,
+  "acres": 713.4,
+  "sb79_homes": 65765,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 83,
+  "acres": 483.3,
+  "sb79_homes": 49357,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Alder Station",
+   "lots": 160,
+   "acres": 328.7,
+   "sb79_homes": 28943,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Great Mall/Milpitas BART",
+   "lots": 1171,
+   "acres": 178.8,
+   "sb79_homes": 19392,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Great Mall Station",
+   "lots": 988,
+   "acres": 128.0,
+   "sb79_homes": 11235,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Cisco Station",
+   "lots": 295,
+   "acres": 77.8,
+   "sb79_homes": 6195,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 2614,
+   "acres": 713.4,
+   "sb79_homes": 65765,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 1171,
+  "T2": 1443
+ }
+}

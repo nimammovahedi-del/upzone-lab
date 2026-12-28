@@ -1,0 +1,2259 @@
+apn,address,land_use,use_code,lot_sq_ft,land_value,building_value,tier,station,line,feet_to_station,sb79_height_ft,sb79_homes_per_acre,sb79_far,sb79_homes,counted
+11015071,1231 LAWRENCE EX,"Unknown, very large",,3470926,0,0,2,Vienna Station,,41,85,140,4.0,11155.4,no (public or institutional)
+11001056,1111 LOCKHEED MARTIN WY,"Unknown, very large",,5070446,0,0,2,Lockheed Martin Station,,1448,55,80,2.5,9312.1,no (public or institutional)
+11002075,1081 INNOVATION WY,"Unknown, very large",,2849963,0,0,2,Lockheed Martin Station,,53,85,140,4.0,9159.7,no (public or institutional)
+10444004,1220 LAWRENCE EX,"Unknown, very large",,2727139,0,0,2,Reamwood Station,,49,85,140,4.0,8764.9,no (public or institutional)
+11006023,,"Unknown, very large",,4082217,0,0,2,Vienna Station,,2590,55,80,2.5,7497.2,no (public or institutional)
+11002015,1233 MATHILDA AV,"Unknown, very large",,2092665,0,0,2,Lockheed Martin Station,,168,85,140,4.0,6725.7,no (public or institutional)
+20447001,401 HENDY AV,"Unknown, very large",,2417888,0,0,1,Sunnyvale,,1312,75,120,3.5,6660.8,no (public or institutional)
+16056002,,"Unknown, very large",,1835483,0,0,2,Moffett Park Station,,876,65,100,3.0,4213.7,no (public or institutional)
+16056004,,"Unknown, very large",,1696621,0,0,2,Bayshore Nasa Station,,813,65,100,3.0,3894.9,no (public or institutional)
+11001054,,"Unknown, very large",,1581892,0,0,2,Moffett Park Station,,1034,65,100,3.0,3631.5,no (public or institutional)
+11001026,1111 LOCKHEED MARTIN WY,"Unknown, very large",,1883405,0,0,2,Lockheed Martin Station,,2614,55,80,2.5,3459.0,no (public or institutional)
+11002070,,"Unknown, very large",,1717412,0,0,2,Borregas Station,,2147,55,80,2.5,3154.1,no (public or institutional)
+20550047,1090 KIFER RD,"Unknown, very large",,946806,0,0,1,Lawrence,,871,75,120,3.5,2608.3,no (public or institutional)
+11003001,,"Unknown, very large",,1388140,0,0,2,Borregas Station,,2334,55,80,2.5,2549.4,no (public or institutional)
+16539015,605 MACARA AV,"Unknown, very large",,1342783,0,0,2,Moffett Park Station,,1489,55,80,2.5,2466.1,no (public or institutional)
+20904055,401 EVELYN AV,Unknown,,667691,0,0,1,Sunnyvale,,0,95,160,4.5,2452.5,yes
+11026055,200 CARIBBEAN DR,"Unknown, very large",,1009800,0,0,2,Borregas Station,,1122,65,100,3.0,2318.2,no (public or institutional)
+11032036,1350 GENEVA DR,Unknown,,706024,0,0,2,Crossman Station,,132,85,140,4.0,2269.1,yes
+11013061,1111 MORSE AV,"Unknown, very large",,1208873,0,0,2,Fair Oaks Station,,1556,55,80,2.5,2220.2,no (public or institutional)
+11015070,290 PERSIAN DR,"Unknown, very large",,897967,0,0,2,Fair Oaks Station,,755,65,100,3.0,2061.4,no (public or institutional)
+21627052,150 LAWRENCE STATION RD,Unknown,,560240,0,0,1,Lawrence,,93,95,160,4.5,2057.8,yes
+11044007,1111 LOCKHEED MARTIN WY,"Unknown, very large",,1109764,0,0,2,Lockheed Martin Station,,1724,55,80,2.5,2038.1,no (public or institutional)
+20550043,1195 WILLOW AV,Unknown,,537563,0,0,1,Lawrence,,0,95,160,4.5,1974.5,yes
+11044008,701 FIRST AV,"Unknown, very large",,1046659,0,0,2,Lockheed Martin Station,,2287,55,80,2.5,1922.2,no (public or institutional)
+20537007,1130 ARQUES AV,Unknown,,759897,0,0,1,Lawrence,,2587,65,100,3.0,1744.5,yes
+11026054,100 CARIBBEAN DR,Unknown,,751376,0,0,2,Borregas Station,,866,65,100,3.0,1724.9,yes
+16540001,,Government,,726668,0,0,2,Moffett Park Station,,1197,65,100,3.0,1668.2,no (public or institutional)
+20549027,932 KIFER RD,Unknown,,723437,0,0,1,Lawrence,,2449,65,100,3.0,1660.8,yes
+11026056,589 JAVA DR,Unknown,,640760,0,0,2,Borregas Station,,1256,65,100,3.0,1471.0,yes
+21627037,1360 KIFER RD,Unknown,,635162,0,0,1,Lawrence,,1978,65,100,3.0,1458.1,yes
+20540002,945 KIFER RD,Unknown,,627699,0,0,1,Lawrence,,2381,65,100,3.0,1441.0,yes
+20537009,1050 ARQUES AV,Unknown,,622178,0,0,1,Lawrence,,2630,65,100,3.0,1428.3,yes
+11032037,,Government,,611538,0,0,2,Crossman Station,,583,65,100,3.0,1403.9,no (public or institutional)
+11036020,1240 CROSSMAN AV,Unknown,,428205,0,0,2,Crossman Station,,107,85,140,4.0,1376.2,yes
+21627059,106 LAWRENCE STATION RD,Unknown,,367709,0,0,1,Lawrence,,29,95,160,4.5,1350.6,yes
+11025051,1260 MATHILDA AV,Unknown,,579754,0,0,2,Lockheed Martin Station,,541,65,100,3.0,1330.9,yes
+11002076,,Government,,576727,0,0,2,Lockheed Martin Station,,690,65,100,3.0,1324.0,no (public or institutional)
+21627043,1272 KIFER RD,Unknown,,428285,0,0,1,Lawrence,,922,75,120,3.5,1179.8,yes
+11029020,690 PERSIAN DR,Unknown,,510035,0,0,2,Fair Oaks Station,,810,65,100,3.0,1170.9,yes
+11031001,1225 VIENNA DR,Unknown,,509280,0,0,2,Fair Oaks Station,,826,65,100,3.0,1169.1,yes
+16511001,255 PASTORIA AV,Unknown,,503312,0,0,1,Sunnyvale,,1796,65,100,3.0,1155.4,yes
+10458006,1245 HAMMERWOOD AV,Unknown,,503106,0,0,2,Reamwood Station,,267,65,100,3.0,1155.0,yes
+11034028,225 HUMBOLDT CT,Unknown,,498167,0,0,2,Crossman Station,,803,65,100,3.0,1143.6,yes
+20431025,450 MATHILDA AV,Unknown,,467155,0,0,1,Sunnyvale,,2363,65,100,3.0,1072.4,yes
+16541040,690 MARY AV,Unknown,,549583,0,0,2,Moffett Park Station,,1561,55,80,2.5,1009.3,yes
+11025049,1220 MATHILDA AV,Unknown,,295521,0,0,2,Lockheed Martin Station,,156,85,140,4.0,949.8,yes
+11036016,,Government,,412022,0,0,2,Crossman Station,,1303,65,100,3.0,945.9,no (public or institutional)
+11027040,1050 INNOVATION WY,Unknown,,398516,0,0,2,Moffett Park Station,,1240,65,100,3.0,914.9,yes
+20443029,211 CALIFORNIA AV,Unknown,,327175,0,0,1,Sunnyvale,,1079,75,120,3.5,901.3,yes
+11029038,1180 FAIR OAKS AV,Unknown,,277829,0,0,2,Fair Oaks Station,,97,85,140,4.0,892.9,yes
+11036015,641 BALTIC WY,Unknown,,465662,0,0,2,Crossman Station,,1963,55,80,2.5,855.2,yes
+11035011,350 JAVA DR,Unknown,,263794,0,0,2,Borregas Station,,62,85,140,4.0,847.8,yes
+21627067,1242 KIFER RD,Unknown,,295358,0,0,1,Lawrence,,741,75,120,3.5,813.7,yes
+10444002,,Government,,250726,0,0,2,Reamwood Station,,135,85,140,4.0,805.8,no (public or institutional)
+16540004,900 ALMANOR AV,Unknown,,340872,0,0,2,Moffett Park Station,,872,65,100,3.0,782.5,yes
+11037016,1310 CHESAPEAKE TR,Unknown,,421786,0,0,2,Vienna Station,,2080,55,80,2.5,774.6,yes
+16511007,820 MCKINLEY AV,Unknown,,335788,0,0,1,Sunnyvale,,2239,65,100,3.0,770.9,yes
+11034006,217 MOFFETT PARK DR,Unknown,,415526,0,0,2,Borregas Station,,1718,55,80,2.5,763.1,yes
+11044001,700 FIRST AV,Unknown,,395047,0,0,2,Lockheed Martin Station,,1620,55,80,2.5,725.5,yes
+10428001,,Government,,394914,0,0,2,Reamwood Station,,2170,55,80,2.5,725.3,no (public or institutional)
+20448028,501 HENDY AV,Unknown,,259996,0,0,1,Sunnyvale,,687,75,120,3.5,716.2,yes
+11033033,1272 BORREGAS AV,Unknown,,221917,0,0,2,Borregas Station,,58,85,140,4.0,713.2,yes
+11003143,,Government,,384285,0,0,2,Borregas Station,,2031,55,80,2.5,705.8,no (public or institutional)
+11024038,,Government,,380154,0,0,2,Vienna Station,,1779,55,80,2.5,698.2,no (public or institutional)
+11025056,1184 MATHILDA AV,Unknown,,215715,0,0,2,Lockheed Martin Station,,142,85,140,4.0,693.3,yes
+11035031,1265 BORREGAS AV,Unknown,,301816,0,0,2,Borregas Station,,715,65,100,3.0,692.9,yes
+11003047,,Government,,368903,0,0,2,Borregas Station,,2036,55,80,2.5,677.5,no (public or institutional)
+10424018,1145 TASMAN DR,Unknown,,293144,0,0,2,Vienna Station,,1122,65,100,3.0,673.0,yes
+20447002,401 HENDY AV,Unknown,,238802,0,0,1,Sunnyvale,,1128,75,120,3.5,657.9,yes
+11003064,,Government,,357102,0,0,2,Borregas Station,,2577,55,80,2.5,655.8,no (public or institutional)
+11033038,255 CASPIAN DR,Unknown,,282731,0,0,2,Borregas Station,,1001,65,100,3.0,649.1,yes
+11003144,301 CARL RD,Unknown,,348523,0,0,2,Borregas Station,,2556,55,80,2.5,640.1,yes
+11036014,551 CARIBBEAN DR,Unknown,,339505,0,0,2,Crossman Station,,1976,55,80,2.5,623.5,yes
+10450022,,Government,,271221,0,0,2,Reamwood Station,,445,65,100,3.0,622.6,no (public or institutional)
+11007036,888 ROSS DR,Unknown,,265952,0,0,2,Moffett Park Station,,494,65,100,3.0,610.5,yes
+11026052,140 CASPIAN CT,Unknown,,257177,0,0,2,Borregas Station,,471,65,100,3.0,590.4,yes
+11037001,904 CARIBBEAN DR,Unknown,,320845,0,0,2,Crossman Station,,2493,55,80,2.5,589.2,yes
+16533006,395 ANO NUEVO AV,Unknown,,319631,0,0,2,Middlefield Station,,2263,55,80,2.5,587.0,yes
+21301009,1059 REED AV,Unknown,,207020,0,0,1,Lawrence,,1222,75,120,3.5,570.3,yes
+11037014,1315 CHESAPEAKE TR,Unknown,,302870,0,0,2,Crossman Station,,2127,55,80,2.5,556.2,yes
+16533002,1022 MAUDE AV,Unknown,,295957,0,0,2,Middlefield Station,,2294,55,80,2.5,543.5,yes
+20550045,1120 KIFER RD,Unknown,,195021,0,0,1,Lawrence,,651,75,120,3.5,537.2,yes
+11015072,1271 LAWRENCE STATION RD,Unknown,,288730,0,0,2,Vienna Station,,1376,55,80,2.5,530.3,yes
+11033005,222 CASPIAN DR,Unknown,,230523,0,0,2,Borregas Station,,305,65,100,3.0,529.2,yes
+11026057,,Government,,225687,0,0,2,Borregas Station,,692,65,100,3.0,518.1,no (public or institutional)
+20430016,330 MATHILDA AV,Unknown,,224426,0,0,1,Sunnyvale,,1896,65,100,3.0,515.2,yes
+11027025,1060 MATHILDA AV,Unknown,,279563,0,0,2,Lockheed Martin Station,,1561,55,80,2.5,513.4,yes
+11025057,1194 MATHILDA AV,Unknown,,158963,0,0,2,Lockheed Martin Station,,118,85,140,4.0,510.9,yes
+20444043,250 SUNNYVALE AV,Unknown,,222173,0,0,1,Sunnyvale,,1372,65,100,3.0,510.0,yes
+11026053,1245 BORREGAS AV,Unknown,,157013,0,0,2,Borregas Station,,55,85,140,4.0,504.6,yes
+21627042,1256 KIFER RD,Unknown,,182477,0,0,1,Lawrence,,1063,75,120,3.5,502.7,yes
+20443023,260 MATHILDA AV,Unknown,,178980,0,0,1,Sunnyvale,,1198,75,120,3.5,493.1,yes
+20549025,960 KIFER RD,Unknown,,213217,0,0,1,Lawrence,,2132,65,100,3.0,489.5,yes
+20935030,200 WASHINGTON AV,Unknown,,174365,0,0,1,Sunnyvale,,894,75,120,3.5,480.3,yes
+16544002,529 ALMANOR AV,Unknown,,253694,0,0,2,Moffett Park Station,,1549,55,80,2.5,465.9,yes
+11025040,1212 BORDEAUX DR,Unknown,,200183,0,0,2,Borregas Station,,1015,65,100,3.0,459.6,yes
+20549009,,Government,,199745,0,0,1,Lawrence,,2124,65,100,3.0,458.6,no (public or institutional)
+11037008,1308 MOFFETT PARK DR,Unknown,,247507,0,0,2,Crossman Station,,1885,55,80,2.5,454.6,yes
+11029025,1220 FAIR OAKS AV,Unknown,,195070,0,0,2,Fair Oaks Station,,509,65,100,3.0,447.8,yes
+11036004,526 BALTIC WY,Unknown,,243251,0,0,2,Crossman Station,,1378,55,80,2.5,446.7,yes
+16540024,725 MARY AV,Unknown,,242978,0,0,2,Moffett Park Station,,1894,55,80,2.5,446.2,yes
+11027039,1080 INNOVATION WY,Unknown,,192190,0,0,2,Lockheed Martin Station,,1084,65,100,3.0,441.2,yes
+16527001,601 CALIFORNIA AV,Unknown,,189190,0,0,1,Sunnyvale,,1446,65,100,3.0,434.3,yes
+11014202,1010 MORSE AV,Unknown,,232845,0,0,2,Fair Oaks Station,,1950,55,80,2.5,427.6,yes
+20550032,,Government,,116396,0,0,1,Lawrence,,0,95,160,4.5,427.5,no (public or institutional)
+11034012,217 HUMBOLDT CT,Unknown,,184185,0,0,2,Borregas Station,,826,65,100,3.0,422.8,yes
+20550046,1130 KIFER RD,Unknown,,153176,0,0,1,Lawrence,,555,75,120,3.5,422.0,yes
+21309005,1060 REED AV,Unknown,,180368,0,0,1,Lawrence,,1643,65,100,3.0,414.1,yes
+11029040,1161 FAIR OAKS AV,Unknown,,128354,0,0,2,Fair Oaks Station,,145,85,140,4.0,412.5,yes
+11025059,,Government,,174967,0,0,2,Borregas Station,,696,65,100,3.0,401.7,no (public or institutional)
+11034005,385 MOFFETT PARK DR,Unknown,,217797,0,0,2,Crossman Station,,1426,55,80,2.5,400.0,yes
+11036010,1252 ORLEANS DR,Unknown,,173576,0,0,2,Crossman Station,,1002,65,100,3.0,398.5,yes
+11026024,1320 BORDEAUX DR,Unknown,,171776,0,0,2,Borregas Station,,859,65,100,3.0,394.3,yes
+16540003,785 MARY AV,Unknown,,171011,0,0,2,Moffett Park Station,,1031,65,100,3.0,392.6,yes
+20550035,1170 KIFER RD,Unknown,,140312,0,0,1,Lawrence,,549,75,120,3.5,386.5,yes
+11036006,1311 ORLEANS DR,Unknown,,167474,0,0,2,Crossman Station,,980,65,100,3.0,384.5,yes
+11015067,,Government,,164873,0,0,2,Fair Oaks Station,,665,65,100,3.0,378.5,no (public or institutional)
+16527011,263 MATHILDA AV,Unknown,,164828,0,0,1,Sunnyvale,,1459,65,100,3.0,378.4,yes
+11036002,1312 CROSSMAN AV,Unknown,,163764,0,0,2,Crossman Station,,700,65,100,3.0,376.0,yes
+11008021,900 HAMLIN CT,Unknown,,162312,0,0,2,Moffett Park Station,,1191,65,100,3.0,372.6,yes
+11025046,390 JAVA DR,Unknown,,158483,0,0,2,Borregas Station,,776,65,100,3.0,363.8,yes
+10432048,1175 ELKO DR,Unknown,,195580,0,0,2,Reamwood Station,,1467,55,80,2.5,359.2,yes
+11025058,1194 MATHILDA AV,Unknown,,156439,0,0,2,Lockheed Martin Station,,476,65,100,3.0,359.1,yes
+11034009,220 HUMBOLDT CT,Unknown,,154733,0,0,2,Borregas Station,,1311,65,100,3.0,355.2,yes
+11033031,1313 GENEVA DR,Unknown,,150167,0,0,2,Borregas Station,,715,65,100,3.0,344.7,yes
+11036003,1322 CROSSMAN AV,Unknown,,149499,0,0,2,Crossman Station,,1054,65,100,3.0,343.2,yes
+16541037,655 PALOMAR AV,Unknown,,186285,0,0,2,Moffett Park Station,,1690,55,80,2.5,342.1,yes
+11033007,1325 GENEVA DR,Unknown,,145983,0,0,2,Borregas Station,,829,65,100,3.0,335.1,yes
+10432028,1273 HAMMERWOOD AV,Unknown,,181404,0,0,2,Reamwood Station,,1604,55,80,2.5,333.2,yes
+16539006,975 BENECIA AV,Unknown,,180228,0,0,2,Moffett Park Station,,2613,55,80,2.5,331.0,yes
+20446008,,Government,,143537,0,0,1,Sunnyvale,,2469,65,100,3.0,329.5,no (public or institutional)
+11027041,1060 INNOVATION WY,Unknown,,143464,0,0,2,Moffett Park Station,,1054,65,100,3.0,329.3,yes
+11036011,1310 ORLEANS DR,Unknown,,142548,0,0,2,Crossman Station,,1121,65,100,3.0,327.2,yes
+10430007,1250 ELKO DR,Unknown,,141585,0,0,2,Reamwood Station,,594,65,100,3.0,325.0,yes
+11033034,207 JAVA DR,Unknown,,100882,0,0,2,Borregas Station,,71,85,140,4.0,324.2,yes
+16544004,645 ALMANOR AV,Unknown,,172002,0,0,2,Moffett Park Station,,1445,55,80,2.5,315.9,yes
+16541041,625 PALOMAR AV,Unknown,,171831,0,0,2,Moffett Park Station,,2443,55,80,2.5,315.6,yes
+20550034,1150 KIFER RD,Unknown,,114387,0,0,1,Lawrence,,546,75,120,3.5,315.1,yes
+11029008,420 PERSIAN DR,Unknown,,137179,0,0,2,Fair Oaks Station,,884,65,100,3.0,314.9,yes
+10430038,1228 REAMWOOD AV,Unknown,,97314,0,0,2,Reamwood Station,,79,85,140,4.0,312.8,yes
+11001041,1150 DISCOVERY WY,Unknown,,167541,0,0,2,Lockheed Martin Station,,1611,55,80,2.5,307.7,yes
+11025044,1235 BORDEAUX DR,Unknown,,133625,0,0,2,Lockheed Martin Station,,1141,65,100,3.0,306.8,yes
+10458008,1257 TASMAN DR,Unknown,,94980,0,0,2,Reamwood Station,,44,85,140,4.0,305.3,yes
+20935032,200 TAAFFE ST,Unknown,,110740,0,0,1,Sunnyvale,,1197,75,120,3.5,305.1,yes
+11026042,169 JAVA DR,Unknown,,132544,0,0,2,Borregas Station,,342,65,100,3.0,304.3,yes
+11033035,241 JAVA DR,Unknown,,132183,0,0,2,Borregas Station,,372,65,100,3.0,303.4,yes
+11036007,1299 ORLEANS DR,Unknown,,131890,0,0,2,Crossman Station,,737,65,100,3.0,302.8,yes
+11033037,245 CASPIAN DR,Unknown,,131692,0,0,2,Borregas Station,,927,65,100,3.0,302.3,yes
+11025036,1185 BORDEAUX DR,Unknown,,131131,0,0,2,Lockheed Martin Station,,732,65,100,3.0,301.0,yes
+11036009,1255 ORLEANS DR,Unknown,,130689,0,0,2,Crossman Station,,591,65,100,3.0,300.0,yes
+11036008,1277 ORLEANS DR,Unknown,,130409,0,0,2,Crossman Station,,594,65,100,3.0,299.4,yes
+10432029,1195 ELKO DR,Unknown,,130071,0,0,2,Reamwood Station,,1199,65,100,3.0,298.6,yes
+11007035,894 ROSS DR,Unknown,,126311,0,0,2,Moffett Park Station,,385,65,100,3.0,290.0,yes
+11037011,1300 CHESAPEAKE TR,Unknown,,154668,0,0,2,Vienna Station,,2076,55,80,2.5,284.1,yes
+11034001,328 GIBRALTAR DR,Unknown,,122735,0,0,2,Crossman Station,,698,65,100,3.0,281.8,yes
+11034013,1250 BORREGAS AV,Unknown,,121520,0,0,2,Borregas Station,,787,65,100,3.0,279.0,yes
+11032011,400 CARIBBEAN DR,Unknown,,151810,0,0,2,Borregas Station,,2105,55,80,2.5,278.8,yes
+11008029,930 HAMLIN CT,Unknown,,120856,0,0,2,Moffett Park Station,,1159,65,100,3.0,277.4,yes
+16543021,767 MATHILDA AV,Unknown,,149702,0,0,2,Moffett Park Station,,2571,55,80,2.5,274.9,yes
+11037003,1345 MOFFETT PARK DR,Unknown,,147388,0,0,2,Crossman Station,,2270,55,80,2.5,270.7,yes
+16528010,305 SOQUEL WY,Unknown,,116775,0,0,1,Sunnyvale,,2188,65,100,3.0,268.1,yes
+10444003,,Government,,116480,0,0,2,Reamwood Station,,341,65,100,3.0,267.4,no (public or institutional)
+11034008,1196 BORREGAS AV,Unknown,,116037,0,0,2,Borregas Station,,1271,65,100,3.0,266.4,yes
+11015064,,Government,,114081,0,0,2,Fair Oaks Station,,779,65,100,3.0,261.9,no (public or institutional)
+10404029,,Government,,113384,0,0,2,Reamwood Station,,443,65,100,3.0,260.3,no (public or institutional)
+11014176,1105 FAIR OAKS AV,Unknown,,111722,0,0,2,Fair Oaks Station,,602,65,100,3.0,256.5,yes
+11033011,1362 BORREGAS AV,Unknown,,111561,0,0,2,Borregas Station,,877,65,100,3.0,256.1,yes
+20537005,1180 MIRALOMA WY,Unknown,,110627,0,0,1,Lawrence,,2592,65,100,3.0,254.0,yes
+11025034,1221 BORDEAUX DR,Unknown,,109006,0,0,2,Lockheed Martin Station,,906,65,100,3.0,250.2,yes
+11037006,1319 MOFFETT PARK DR,Unknown,,135002,0,0,2,Crossman Station,,1626,55,80,2.5,247.9,yes
+11002071,,Government,,77108,0,0,2,Moffett Park Station,,71,85,140,4.0,247.8,no (public or institutional)
+20928055,440 MATHILDA AV,Unknown,,105988,0,0,1,Sunnyvale,,2433,65,100,3.0,243.3,yes
+11008028,1000 HAMLIN CT,Unknown,,105905,0,0,2,Moffett Park Station,,1155,65,100,3.0,243.1,yes
+11026048,395 JAVA DR,Unknown,,105586,0,0,2,Borregas Station,,792,65,100,3.0,242.4,yes
+11025035,1195 BORDEAUX DR,Unknown,,104880,0,0,2,Lockheed Martin Station,,781,65,100,3.0,240.8,yes
+11033003,232 JAVA DR,Unknown,,104702,0,0,2,Borregas Station,,456,65,100,3.0,240.4,yes
+11036017,,Government,,130297,0,0,2,Crossman Station,,1460,55,80,2.5,239.3,no (public or institutional)
+11032032,,Government,,130071,0,0,2,Borregas Station,,1887,55,80,2.5,238.9,no (public or institutional)
+11036019,1327 ORLEANS DR,Unknown,,128147,0,0,2,Crossman Station,,1362,55,80,2.5,235.3,yes
+10430020,1244 REAMWOOD AV,Unknown,,100795,0,0,2,Reamwood Station,,313,65,100,3.0,231.4,yes
+11036018,1341 ORLEANS DR,Unknown,,125691,0,0,2,Crossman Station,,1671,55,80,2.5,230.8,yes
+11034014,212 GIBRALTAR DR,Unknown,,100177,0,0,2,Borregas Station,,558,65,100,3.0,230.0,yes
+11026050,1376 BORDEAUX DR,Unknown,,125252,0,0,2,Borregas Station,,1884,55,80,2.5,230.0,yes
+10458001,1234 ELKO DR,Unknown,,99686,0,0,2,Reamwood Station,,617,65,100,3.0,228.8,yes
+20443022,220 MATHILDA AV,Unknown,,82570,0,0,1,Sunnyvale,,1031,75,120,3.5,227.5,yes
+20904080,475 EVELYN AV,Unknown,,98789,0,0,1,Sunnyvale,,1466,65,100,3.0,226.8,yes
+11033002,275 GIBRALTAR DR,Unknown,,98657,0,0,2,Borregas Station,,727,65,100,3.0,226.5,yes
+20550016,1154 SONORA CT,Unknown,,82180,0,0,1,Lawrence,,431,75,120,3.5,226.4,yes
+11034004,1213 INNSBRUCK DR,Unknown,,97565,0,0,2,Crossman Station,,1141,65,100,3.0,224.0,yes
+11035004,165 GIBRALTAR CT,Unknown,,97374,0,0,2,Borregas Station,,537,65,100,3.0,223.5,yes
+10431020,1277 REAMWOOD DR,Unknown,,120591,0,0,2,Reamwood Station,,1761,55,80,2.5,221.5,yes
+11036012,1320 ORLEANS DR,Unknown,,120563,0,0,2,Crossman Station,,1408,55,80,2.5,221.4,yes
+11033006,246 CASPIAN DR,Unknown,,95890,0,0,2,Borregas Station,,629,65,100,3.0,220.1,yes
+16543008,650 ALMANOR AV,Unknown,,119376,0,0,2,Moffett Park Station,,1844,55,80,2.5,219.2,yes
+11029035,1240 FAIR OAKS WY,Unknown,,93452,0,0,2,Fair Oaks Station,,802,65,100,3.0,214.5,yes
+11025038,1210 BORDEAUX DR,Unknown,,90016,0,0,2,Lockheed Martin Station,,1109,65,100,3.0,206.6,yes
+11037007,1309 MOFFETT PARK DR,Unknown,,111106,0,0,2,Crossman Station,,1511,55,80,2.5,204.1,yes
+20905057,395 EVELYN AV,Unknown,,74053,0,0,1,Sunnyvale,,1024,75,120,3.5,204.0,yes
+10431003,1276 REAMWOOD AV,Unknown,,110988,0,0,2,Reamwood Station,,1401,55,80,2.5,203.8,yes
+11026051,1380 BORDEAUX DR,Unknown,,110834,0,0,2,Borregas Station,,2172,55,80,2.5,203.6,yes
+11028003,,Government,,110440,0,0,2,Fair Oaks Station,,1898,55,80,2.5,202.8,no (public or institutional)
+11025017,1215 BORDEAUX DR,Unknown,,88170,0,0,2,Lockheed Martin Station,,840,65,100,3.0,202.4,yes
+20550013,1178 SONORA CT,Unknown,,54712,0,0,1,Lawrence,,58,95,160,4.5,201.0,yes
+16543017,520 ALMANOR AV,Unknown,,109402,0,0,2,Moffett Park Station,,2051,55,80,2.5,200.9,yes
+11034007,1190 BORREGAS AV,Unknown,,107876,0,0,2,Borregas Station,,1593,55,80,2.5,198.1,yes
+11034024,352 JAVA DR,Unknown,,85907,0,0,2,Crossman Station,,654,65,100,3.0,197.2,yes
+11033027,1355 GENEVA DR,Unknown,,85779,0,0,2,Borregas Station,,1222,65,100,3.0,196.9,yes
+11033030,250 JAVA DR,Unknown,,85726,0,0,2,Borregas Station,,684,65,100,3.0,196.8,yes
+11003051,,Government,,107071,0,0,2,Borregas Station,,2175,55,80,2.5,196.6,no (public or institutional)
+20907025,200 EVELYN AV,Unknown,,70565,0,0,1,Sunnyvale,,210,75,120,3.5,194.4,yes
+16056003,,Government,,105683,0,0,2,Middlefield Station,,2134,55,80,2.5,194.1,no (public or institutional)
+11034023,1200 CROSSMAN AV,Unknown,,84507,0,0,2,Crossman Station,,242,65,100,3.0,194.0,yes
+11008024,504 ROSS DR,Unknown,,105357,0,0,2,Moffett Park Station,,1447,55,80,2.5,193.5,yes
+11033016,250 CARIBBEAN DR,Unknown,,104973,0,0,2,Borregas Station,,1630,55,80,2.5,192.8,yes
+11012066,,Government,,104857,0,0,2,Moffett Park Station,,2064,55,80,2.5,192.6,no (public or institutional)
+10431028,1271 REAMWOOD DR,Unknown,,104552,0,0,2,Reamwood Station,,1361,55,80,2.5,192.0,yes
+21627053,1210 KIFER RD,Unknown,,69615,0,0,1,Lawrence,,984,75,120,3.5,191.8,yes
+20935015,150 MCKINLEY AV,Unknown,,83472,0,0,1,Sunnyvale,,1553,65,100,3.0,191.6,yes
+10433005,1286 LAWRENCE STATION RD,Unknown,,103700,0,0,2,Vienna Station,,1958,55,80,2.5,190.4,yes
+20934019,300 MATHILDA AV,Unknown,,82885,0,0,1,Sunnyvale,,1644,65,100,3.0,190.3,yes
+10424017,1109 TASMAN DR,Unknown,,82723,0,0,2,Vienna Station,,1097,65,100,3.0,189.9,yes
+11014189,,Government,,103366,0,0,2,Fair Oaks Station,,2180,55,80,2.5,189.8,no (public or institutional)
+11025027,1230 BORDEAUX DR,Unknown,,82667,0,0,2,Borregas Station,,895,65,100,3.0,189.8,yes
+20550015,1162 SONORA CT,Unknown,,51619,0,0,1,Lawrence,,192,95,160,4.5,189.6,yes
+20402004,869 SAN ALESO AV,Unknown,,102982,0,0,2,Moffett Park Station,,2316,55,80,2.5,189.1,yes
+11025050,,Government,,82071,0,0,2,Lockheed Martin Station,,642,65,100,3.0,188.4,no (public or institutional)
+20402007,872 SAN ALESO AV,Unknown,,100011,0,0,2,Moffett Park Station,,2581,55,80,2.5,183.7,yes
+20907026,145 FRANCES ST,Unknown,,66324,0,0,1,Sunnyvale,,600,75,120,3.5,182.7,yes
+20934030,200 MATHILDA AV,Unknown,,66177,0,0,1,Sunnyvale,,980,75,120,3.5,182.3,yes
+11014200,438 TOYAMA DR,Unknown,,98804,0,0,2,Fair Oaks Station,,1493,55,80,2.5,181.5,yes
+10425042,,Government,,97562,0,0,2,Reamwood Station,,2220,55,80,2.5,179.2,no (public or institutional)
+10431047,1247 ELKO DR,Unknown,,77898,0,0,2,Reamwood Station,,1065,65,100,3.0,178.8,yes
+10431029,1235 ELKO DR,Unknown,,77701,0,0,2,Reamwood Station,,1065,65,100,3.0,178.4,yes
+20906068,295 EVELYN AV,Unknown,,48464,0,0,1,Sunnyvale,,5,95,160,4.5,178.0,yes
+20550028,1135 SONORA CT,Unknown,,64219,0,0,1,Lawrence,,1041,75,120,3.5,176.9,yes
+20906083,111 EVELYN AV,Unknown,,63583,0,0,1,Sunnyvale,,210,75,120,3.5,175.2,yes
+20550014,1170 SONORA CT,Unknown,,47398,0,0,1,Lawrence,,63,95,160,4.5,174.1,yes
+16544010,645 ALMANOR AV,Unknown,,75387,0,0,2,Moffett Park Station,,1034,65,100,3.0,173.1,yes
+11027049,,Government,,75382,0,0,2,Lockheed Martin Station,,953,65,100,3.0,173.1,no (public or institutional)
+11027042,1050 INNOVATION WY,Unknown,,75238,0,0,2,Moffett Park Station,,896,65,100,3.0,172.7,yes
+20906073,130 FRANCES ST,Unknown,,61650,0,0,1,Sunnyvale,,239,75,120,3.5,169.8,yes
+11034016,292 GIBRALTAR DR,Unknown,,73904,0,0,2,Borregas Station,,910,65,100,3.0,169.7,yes
+11034015,256 GIBRALTAR DR,Unknown,,73904,0,0,2,Borregas Station,,685,65,100,3.0,169.7,yes
+11033028,1365 GENEVA DR,Unknown,,91771,0,0,2,Borregas Station,,1484,55,80,2.5,168.5,yes
+16544006,675 ALMANOR AV,Unknown,,91265,0,0,2,Moffett Park Station,,1447,55,80,2.5,167.6,yes
+11027047,1120 INNOVATION WY,Unknown,,71817,0,0,2,Lockheed Martin Station,,844,65,100,3.0,164.9,yes
+20550019,1175 SONORA CT,Unknown,,57302,0,0,1,Lawrence,,335,75,120,3.5,157.9,yes
+20550024,1171 SONORA CT,Unknown,,56730,0,0,1,Lawrence,,337,75,120,3.5,156.3,yes
+20905056,102 SUNNYVALE AV,Unknown,,56512,0,0,1,Sunnyvale,,680,75,120,3.5,155.7,yes
+11034017,343 GIBRALTAR DR,Unknown,,67402,0,0,2,Crossman Station,,627,65,100,3.0,154.7,yes
+10402124,1283 OLD MTN VIEW-ALVISO RD,Unknown,,84244,0,0,2,Reamwood Station,,2614,55,80,2.5,154.7,yes
+11032031,420 CARIBBEAN DR,Unknown,,84151,0,0,2,Crossman Station,,2164,55,80,2.5,154.5,yes
+11015048,1280 PERSIAN DR,Unknown,,67220,0,0,2,Vienna Station,,1220,65,100,3.0,154.3,yes
+20550022,1151 SONORA CT,Unknown,,55888,0,0,1,Lawrence,,571,75,120,3.5,154.0,yes
+11033036,1376 BORREGAS AV,Unknown,,66488,0,0,2,Borregas Station,,1300,65,100,3.0,152.6,yes
+16543015,775 MATHILDA AV,Unknown,,82479,0,0,2,Moffett Park Station,,2324,55,80,2.5,151.5,yes
+11033014,1390 BORREGAS AV,Unknown,,82276,0,0,2,Borregas Station,,1554,55,80,2.5,151.1,yes
+20550026,1145 SONORA CT,Unknown,,54624,0,0,1,Lawrence,,800,75,120,3.5,150.5,yes
+10433019,1111 ELKO DR,Unknown,,81802,0,0,2,Vienna Station,,1669,55,80,2.5,150.2,yes
+10428070,,Government,,81208,0,0,2,Reamwood Station,,1938,55,80,2.5,149.1,no (public or institutional)
+10432047,1274 ANVILWOOD AV,Unknown,,81171,0,0,2,Reamwood Station,,1796,55,80,2.5,149.1,yes
+20907027,331 WASHINGTON AV,Unknown,,53619,0,0,1,Sunnyvale,,653,75,120,3.5,147.7,yes
+20928051,410 MATHILDA AV,Unknown,,64245,0,0,1,Sunnyvale,,2217,65,100,3.0,147.5,yes
+10431072,1225 ELKO DR,Unknown,,64266,0,0,2,Reamwood Station,,1092,65,100,3.0,147.5,yes
+20907024,100 MATHILDA PL,Unknown,,39604,0,0,1,Sunnyvale,,137,95,160,4.5,145.5,yes
+20402010,814 AHWANEE AV,Unknown,,79000,0,0,2,Moffett Park Station,,2578,55,80,2.5,145.1,yes
+11037004,1339 MOFFETT PARK DR,Unknown,,78546,0,0,2,Crossman Station,,2059,55,80,2.5,144.3,yes
+11037005,1329 MOFFETT PARK DR,Unknown,,78408,0,0,2,Crossman Station,,1873,55,80,2.5,144.0,yes
+20906071,,Government,,51793,0,0,1,Sunnyvale,,530,75,120,3.5,142.7,no (public or institutional)
+11036013,1330 ORLEANS DR,Unknown,,77304,0,0,2,Crossman Station,,1734,55,80,2.5,142.0,yes
+11034026,1265 CROSSMAN AV,Unknown,,43622,0,0,2,Crossman Station,,181,85,140,4.0,140.2,yes
+16544012,675 ALMANOR AV,Unknown,,60648,0,0,2,Moffett Park Station,,1103,65,100,3.0,139.2,yes
+11012093,245 WEDDELL DR,Unknown,,74886,0,0,2,Moffett Park Station,,2551,55,80,2.5,137.5,yes
+20906082,295 EVELYN AV,Unknown,,37300,0,0,1,Sunnyvale,,9,95,160,4.5,137.0,yes
+20550025,1159 SONORA CT,Unknown,,49663,0,0,1,Lawrence,,406,75,120,3.5,136.8,yes
+20448003,158 SUNNYVALE AV,Unknown,,49660,0,0,1,Sunnyvale,,776,75,120,3.5,136.8,yes
+20905047,,Government,,49526,0,0,1,Sunnyvale,,807,75,120,3.5,136.4,no (public or institutional)
+11033015,230 CARIBBEAN DR,Unknown,,74096,0,0,2,Borregas Station,,1584,55,80,2.5,136.1,yes
+11057002,1080 ENTERPRISE WY,Unknown,,73449,0,0,2,Moffett Park Station,,1440,55,80,2.5,134.9,yes
+11045003,805 ELEVENTH AV,Unknown,,41404,0,0,2,Moffett Park Station,,121,85,140,4.0,133.1,yes
+11029028,460 PERSIAN DR,Unknown,,57654,0,0,2,Fair Oaks Station,,1104,65,100,3.0,132.4,yes
+11033017,270 CARIBBEAN DR,Unknown,,72007,0,0,2,Borregas Station,,1717,55,80,2.5,132.2,yes
+11020012,,Government,,71951,0,0,2,Vienna Station,,2476,55,80,2.5,132.1,no (public or institutional)
+10458002,1249 REAMWOOD AV,Unknown,,56361,0,0,2,Reamwood Station,,401,65,100,3.0,129.4,yes
+11032021,1305 CROSSMAN AV,Unknown,,56307,0,0,2,Crossman Station,,1207,65,100,3.0,129.3,yes
+10431070,1282 REAMWOOD AV,Unknown,,69355,0,0,2,Reamwood Station,,1887,55,80,2.5,127.4,yes
+11012078,940 WEDDELL DR,Unknown,,68766,0,0,2,Moffett Park Station,,2154,55,80,2.5,126.3,yes
+11033018,310 CARIBBEAN DR,Unknown,,68614,0,0,2,Borregas Station,,1910,55,80,2.5,126.0,yes
+11029006,415 TASMAN DR,Unknown,,52755,0,0,2,Fair Oaks Station,,1012,65,100,3.0,121.1,yes
+11029005,425 TASMAN DR,Unknown,,52773,0,0,2,Fair Oaks Station,,828,65,100,3.0,121.1,yes
+16528003,430 INDIO WY,Unknown,,51620,0,0,1,Sunnyvale,,2364,65,100,3.0,118.5,yes
+20905068,394 EVELYN AV,Unknown,,42861,0,0,1,Sunnyvale,,1291,75,120,3.5,118.1,yes
+10431033,1294 HAMMERWOOD AV,Unknown,,64243,0,0,2,Reamwood Station,,2254,55,80,2.5,118.0,yes
+11032023,475 JAVA DR,Unknown,,51243,0,0,2,Crossman Station,,885,65,100,3.0,117.6,yes
+11032020,1275 CROSSMAN AV,Unknown,,51205,0,0,2,Crossman Station,,939,65,100,3.0,117.6,yes
+20540001,955 KIFER RD,Unknown,,50859,0,0,1,Lawrence,,2286,65,100,3.0,116.8,yes
+20402009,828 AHWANEE AV,Unknown,,63573,0,0,2,Moffett Park Station,,2452,55,80,2.5,116.8,yes
+11007039,999 HAMLIN CT,Unknown,,50839,0,0,2,Moffett Park Station,,904,65,100,3.0,116.7,yes
+11007022,,Government,,50126,0,0,2,Moffett Park Station,,928,65,100,3.0,115.1,no (public or institutional)
+10432034,1206 OLD MTN VIEW-ALVISO RD,Unknown,,62556,0,0,2,Reamwood Station,,2416,55,80,2.5,114.9,yes
+21301002,1165 REED AV,Unknown,,41579,0,0,1,Lawrence,,975,75,120,3.5,114.5,yes
+10431071,1276 HAMMERWOOD AV,Unknown,,61868,0,0,2,Reamwood Station,,1386,55,80,2.5,113.6,yes
+16543020,771 MATHILDA AV,Unknown,,61779,0,0,2,Moffett Park Station,,2488,55,80,2.5,113.5,yes
+10432017,1284 FORGEWOOD AV,Unknown,,61797,0,0,2,Reamwood Station,,1719,55,80,2.5,113.5,yes
+10458005,1245 HAMMERWOOD AV,Unknown,,49138,0,0,2,Reamwood Station,,815,65,100,3.0,112.8,yes
+10431040,1230 MOUNTAIN VIEW-ALVISO RD,Unknown,,60964,0,0,2,Reamwood Station,,2322,55,80,2.5,112.0,yes
+10429021,1210 ELKO DR,Unknown,,47412,0,0,2,Reamwood Station,,1158,65,100,3.0,108.8,yes
+11014158,537 WEDDELL DR,Unknown,,59100,0,0,2,Fair Oaks Station,,2407,55,80,2.5,108.5,yes
+16540006,,Government,,58689,0,0,2,Moffett Park Station,,1457,55,80,2.5,107.8,no (public or institutional)
+11032024,1330 GENEVA DR,Unknown,,46749,0,0,2,Crossman Station,,1319,65,100,3.0,107.3,yes
+16543004,716 PASTORIA AV,Unknown,,57969,0,0,2,Moffett Park Station,,2551,55,80,2.5,106.5,yes
+21301001,1170 WILLOW AV,Unknown,,38463,0,0,1,Lawrence,,808,75,120,3.5,106.0,yes
+20443033,267 CALIFORNIA AV,Unknown,,38407,0,0,1,Sunnyvale,,1032,75,120,3.5,105.8,yes
+10428072,,Government,,57326,0,0,2,Reamwood Station,,2018,55,80,2.5,105.3,no (public or institutional)
+10431059,1290 HAMMERWOOD AV,Unknown,,57306,0,0,2,Reamwood Station,,1978,55,80,2.5,105.2,yes
+11035013,151 GIBRALTAR CT,Unknown,,44974,0,0,2,Borregas Station,,440,65,100,3.0,103.2,yes
+10433015,1289 ANVILWOOD AV,Unknown,,55832,0,0,2,Vienna Station,,2275,55,80,2.5,102.5,yes
+10424009,1150 ELKO DR,Unknown,,55773,0,0,2,Reamwood Station,,1497,55,80,2.5,102.4,yes
+11007040,919 HAMLIN CT,Unknown,,44296,0,0,2,Moffett Park Station,,1049,65,100,3.0,101.7,yes
+11001050,1180 DISCOVERY WY,Unknown,,55352,0,0,2,Lockheed Martin Station,,1688,55,80,2.5,101.7,yes
+11001049,1190 DISCOVERY WY,Unknown,,55352,0,0,2,Lockheed Martin Station,,1544,55,80,2.5,101.7,yes
+11001048,920 FIFTH AV,Unknown,,55353,0,0,2,Lockheed Martin Station,,1952,55,80,2.5,101.7,yes
+11001053,,Government,,55368,0,0,2,Lockheed Martin Station,,1527,55,80,2.5,101.7,no (public or institutional)
+16539010,,Government,,55201,0,0,2,Moffett Park Station,,1994,55,80,2.5,101.4,no (public or institutional)
+16543018,520 ALMANOR AV,Unknown,,55184,0,0,2,Moffett Park Station,,2238,55,80,2.5,101.3,yes
+10433006,,Government,,54756,0,0,2,Vienna Station,,1926,55,80,2.5,100.6,no (public or institutional)
+11034027,1225 CROSSMAN AV,Unknown,,43586,0,0,2,Crossman Station,,433,65,100,3.0,100.1,yes
+20435030,125 ARQUES AV,Unknown,,43179,0,0,1,Sunnyvale,,2047,65,100,3.0,99.1,yes
+10433011,1290 LAWRENCE STATION RD,Unknown,,53187,0,0,2,Vienna Station,,2128,55,80,2.5,97.7,yes
+20448036,174 SUNNYVALE AV,Unknown,,35328,0,0,1,Sunnyvale,,909,75,120,3.5,97.3,yes
+11035014,1277 BORREGAS AV,Unknown,,42137,0,0,2,Borregas Station,,403,65,100,3.0,96.7,yes
+11014186,531 WEDDELL DR,Unknown,,52503,0,0,2,Fair Oaks Station,,2484,55,80,2.5,96.4,yes
+10431048,1257 ELKO DR,Unknown,,41633,0,0,2,Reamwood Station,,1105,65,100,3.0,95.6,yes
+11045004,809 ELEVENTH AV,Unknown,,41404,0,0,2,Moffett Park Station,,207,65,100,3.0,95.1,yes
+11045002,807 ELEVENTH AV,Unknown,,41404,0,0,2,Moffett Park Station,,509,65,100,3.0,95.1,yes
+11045001,803 ELEVENTH AV,Unknown,,41405,0,0,2,Moffett Park Station,,492,65,100,3.0,95.1,yes
+11020013,,Government,,51703,0,0,2,Vienna Station,,2473,55,80,2.5,95.0,no (public or institutional)
+11045009,815 ELEVENTH AV,Unknown,,41039,0,0,2,Moffett Park Station,,609,65,100,3.0,94.2,yes
+11045006,1000 ENTERPRISE WY,Unknown,,40930,0,0,2,Moffett Park Station,,392,65,100,3.0,94.0,yes
+16514045,,Government,,34008,0,0,1,Sunnyvale,,454,75,120,3.5,93.7,no (public or institutional)
+16528008,331 SOQUEL WY,Unknown,,40653,0,0,1,Sunnyvale,,2540,65,100,3.0,93.3,yes
+10430031,1250 ELKO DR,Unknown,,40494,0,0,2,Reamwood Station,,721,65,100,3.0,93.0,yes
+16544008,,Government,,40174,0,0,2,Moffett Park Station,,1269,65,100,3.0,92.2,no (public or institutional)
+11045007,1050 ENTERPRISE WY,Unknown,,39669,0,0,2,Moffett Park Station,,742,65,100,3.0,91.1,yes
+11027046,1160 MATHILDA AV,Unknown,,39453,0,0,2,Lockheed Martin Station,,1000,65,100,3.0,90.6,yes
+11045008,1020 ENTERPRISE WY,Unknown,,39441,0,0,2,Moffett Park Station,,441,65,100,3.0,90.5,yes
+20550017,1146 SONORA CT,Unknown,,32758,0,0,1,Lawrence,,852,75,120,3.5,90.2,yes
+11032033,,Government,,48681,0,0,2,Crossman Station,,1823,55,80,2.5,89.4,no (public or institutional)
+16543009,771 VAQUEROS AV,Unknown,,48566,0,0,2,Moffett Park Station,,2326,55,80,2.5,89.2,yes
+10433012,1296 LAWRENCE STATION RD,Unknown,,48244,0,0,2,Vienna Station,,2304,55,80,2.5,88.6,yes
+16544011,645 ALMANOR AV,Unknown,,38490,0,0,2,Moffett Park Station,,934,65,100,3.0,88.4,yes
+11032027,1375 CROSSMAN AV,Unknown,,48061,0,0,2,Crossman Station,,1818,55,80,2.5,88.3,yes
+20907022,190 MATHILDA PL,Unknown,,31478,0,0,1,Sunnyvale,,671,75,120,3.5,86.7,yes
+11001042,1100 DISCOVERY WY,Unknown,,46859,0,0,2,Moffett Park Station,,1379,55,80,2.5,86.1,yes
+11001043,905 ELEVENTH AV,Unknown,,46827,0,0,2,Moffett Park Station,,1582,55,80,2.5,86.0,yes
+10404027,,Government,,46663,0,0,2,Reamwood Station,,2012,55,80,2.5,85.7,no (public or institutional)
+16544001,505 ALMANOR AV,Unknown,,45939,0,0,2,Moffett Park Station,,2068,55,80,2.5,84.4,yes
+11032025,495 JAVA DR,Unknown,,36619,0,0,2,Crossman Station,,415,65,100,3.0,84.1,yes
+11057007,1100 ENTERPRISE WY,Unknown,,45655,0,0,2,Moffett Park Station,,2103,55,80,2.5,83.8,yes
+21627056,,Government,,22756,0,0,1,Lawrence,,6,95,160,4.5,83.6,no (public or institutional)
+20451001,280 CALIFORNIA AV,Unknown,,30072,0,0,1,Sunnyvale,,784,75,120,3.5,82.8,yes
+11028002,,Government,,44933,0,0,2,Fair Oaks Station,,2191,55,80,2.5,82.5,no (public or institutional)
+10432035,1289 HAMMERWOOD AV,Unknown,,44798,0,0,2,Reamwood Station,,2198,55,80,2.5,82.3,yes
+11032034,,Government,,44451,0,0,2,Crossman Station,,1571,55,80,2.5,81.6,no (public or institutional)
+11016040,640 LAKEHAVEN DR,Unknown,,43946,0,0,2,Fair Oaks Station,,2553,55,80,2.5,80.7,yes
+10431001,1257 ELKO DR,Unknown,,34975,0,0,2,Reamwood Station,,1146,65,100,3.0,80.3,yes
+20935033,273 MURPHY AV,Unknown,,34808,0,0,1,Sunnyvale,,1339,65,100,3.0,79.9,yes
+11032022,1345 CROSSMAN AV,Unknown,,43180,0,0,2,Crossman Station,,1451,55,80,2.5,79.3,yes
+11032028,1395 CROSSMAN AV,Unknown,,43180,0,0,2,Crossman Station,,2151,55,80,2.5,79.3,yes
+10427067,,Government,,34465,0,0,2,Reamwood Station,,1292,65,100,3.0,79.1,no (public or institutional)
+20907028,235 OLSON WY,Unknown,,28646,0,0,1,Sunnyvale,,438,75,120,3.5,78.9,yes
+20941001,320 WASHINGTON AV,Unknown,,28372,0,0,1,Sunnyvale,,964,75,120,3.5,78.2,yes
+16540002,,Government,,42010,0,0,2,Moffett Park Station,,1859,55,80,2.5,77.2,no (public or institutional)
+11035029,1195 BORREGAS AV,Unknown,,42042,0,0,2,Borregas Station,,1435,55,80,2.5,77.2,yes
+11035020,1175 BORREGAS AV,Unknown,,41183,0,0,2,Lockheed Martin Station,,2137,55,80,2.5,75.6,yes
+11035026,1190 BORDEAUX DR,Unknown,,41067,0,0,2,Lockheed Martin Station,,1505,55,80,2.5,75.4,yes
+11035019,1155 BORREGAS AV,Unknown,,40760,0,0,2,Lockheed Martin Station,,2177,55,80,2.5,74.9,yes
+11035024,1170 BORDEAUX DR,Unknown,,40758,0,0,2,Lockheed Martin Station,,1559,55,80,2.5,74.9,yes
+20907023,150 MATHILDA PL,Unknown,,27084,0,0,1,Sunnyvale,,410,75,120,3.5,74.6,yes
+16535003,1000 ESCALON AV,Unknown,,40348,0,0,2,Middlefield Station,,2630,55,80,2.5,74.1,yes
+10432023,1289 FORGEWOOD AV,Unknown,,40260,0,0,2,Reamwood Station,,2431,55,80,2.5,73.9,yes
+11029034,,Government,,31528,0,0,2,Fair Oaks Station,,744,65,100,3.0,72.4,no (public or institutional)
+11008025,502 ROSS DR,Unknown,,39391,0,0,2,Moffett Park Station,,1575,55,80,2.5,72.3,yes
+10433014,1293 ANVILWOOD AV,Unknown,,38744,0,0,2,Reamwood Station,,2504,55,80,2.5,71.2,yes
+10433013,1130 MOUNTAIN VIEW ALVISO RD,Unknown,,38707,0,0,2,Vienna Station,,2401,55,80,2.5,71.1,yes
+10431061,,Government,,38332,0,0,2,Reamwood Station,,1490,55,80,2.5,70.4,no (public or institutional)
+16526018,840 CALIFORNIA AV,Unknown,,30441,0,0,1,Sunnyvale,,1606,65,100,3.0,69.9,yes
+11015053,1260 PERSIAN DR,Unknown,,30171,0,0,2,Vienna Station,,1035,65,100,3.0,69.3,yes
+10431058,1288 HAMMERWOOD AV,Unknown,,37080,0,0,2,Reamwood Station,,1800,55,80,2.5,68.1,yes
+16543019,773 MATHILDA AV,Unknown,,35892,0,0,2,Moffett Park Station,,2600,55,80,2.5,65.9,yes
+10431034,1278 REAMWOOD AV,Unknown,,35699,0,0,2,Reamwood Station,,1718,55,80,2.5,65.6,yes
+20905039,104 SUNNYVALE AV,Unknown,,23526,0,0,1,Sunnyvale,,714,75,120,3.5,64.8,yes
+21627018,1202 KIFER RD,Unknown,,23355,0,0,1,Lawrence,,971,75,120,3.5,64.3,yes
+20907032,100 ALTAIR WY,Unknown,,23294,0,0,1,Sunnyvale,,395,75,120,3.5,64.2,yes
+20905036,116 CARROLL ST,Unknown,,22723,0,0,1,Sunnyvale,,1003,75,120,3.5,62.6,yes
+20924073,460 CARROLL ST,Unknown,,27196,0,0,1,Sunnyvale,,2619,65,100,3.0,62.4,yes
+11007013,,Government,,27174,0,0,2,Moffett Park Station,,864,65,100,3.0,62.4,no (public or institutional)
+16544009,,Government,,27009,0,0,2,Moffett Park Station,,1239,65,100,3.0,62.0,no (public or institutional)
+16543005,730 PASTORIA AV,Unknown,,33201,0,0,2,Moffett Park Station,,2384,55,80,2.5,61.0,yes
+20443030,245 CALIFORNIA AV,Unknown,,22111,0,0,1,Sunnyvale,,1033,75,120,3.5,60.9,yes
+16541021,777 PASTORIA AV,Unknown,,32928,0,0,2,Moffett Park Station,,1908,55,80,2.5,60.5,yes
+11015030,1265 LAWRENCE EX,Unknown,,26276,0,0,2,Vienna Station,,1201,65,100,3.0,60.3,yes
+16544007,,Government,,32773,0,0,2,Moffett Park Station,,1378,55,80,2.5,60.2,no (public or institutional)
+20906067,,Government,,16299,0,0,1,Sunnyvale,,4,95,160,4.5,59.9,no (public or institutional)
+11012061,962 WEDDELL DR,Unknown,,31585,0,0,2,Moffett Park Station,,2011,55,80,2.5,58.0,yes
+20448026,186 SUNNYVALE AV,Unknown,,20983,0,0,1,Sunnyvale,,1068,75,120,3.5,57.8,yes
+11015047,1270 PERSIAN DR,Unknown,,24912,0,0,2,Vienna Station,,1131,65,100,3.0,57.2,yes
+10430032,1248 REAMWOOD AV,Unknown,,24547,0,0,2,Reamwood Station,,487,65,100,3.0,56.4,yes
+10432039,1286 ANVILWOOD AV,Unknown,,30546,0,0,2,Reamwood Station,,2061,55,80,2.5,56.1,yes
+10428053,,Government,,30148,0,0,2,Reamwood Station,,2197,55,80,2.5,55.4,no (public or institutional)
+10429009,1237 BIRCHWOOD DR,Unknown,,23916,0,0,2,Reamwood Station,,1151,65,100,3.0,54.9,yes
+10429006,1249 BIRCHWOOD DR,Unknown,,23916,0,0,2,Reamwood Station,,1205,65,100,3.0,54.9,yes
+10429015,1250 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,931,65,100,3.0,54.9,yes
+10429012,1240 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,856,65,100,3.0,54.9,yes
+10429008,1237 BIRCHWOOD DR,Unknown,,23916,0,0,2,Reamwood Station,,1160,65,100,3.0,54.9,yes
+10429013,1244 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,869,65,100,3.0,54.9,yes
+10429007,1245 BIRCHWOOD DR,Unknown,,23916,0,0,2,Reamwood Station,,1179,65,100,3.0,54.9,yes
+10429014,1246 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,895,65,100,3.0,54.9,yes
+10429004,1255 BIRCHWOOD DR,Unknown,,23916,0,0,2,Reamwood Station,,1282,65,100,3.0,54.9,yes
+10429018,1260 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,1091,65,100,3.0,54.9,yes
+10429005,1253 BIRCHWOOD DR,Unknown,,23916,0,0,2,Reamwood Station,,1240,65,100,3.0,54.9,yes
+10429016,1254 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,976,65,100,3.0,54.9,yes
+10429017,1256 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,1030,65,100,3.0,54.9,yes
+20935013,379 SUNNYVALE AV,Unknown,,23732,0,0,1,Sunnyvale,,1992,65,100,3.0,54.5,yes
+20905017,360 EVELYN AV,Unknown,,19748,0,0,1,Sunnyvale,,1143,75,120,3.5,54.4,yes
+16514046,101 MATHILDA AV,Unknown,,19730,0,0,1,Sunnyvale,,366,75,120,3.5,54.4,yes
+10429024,1238 BIRCHWOOD DR,Unknown,,23657,0,0,2,Reamwood Station,,853,65,100,3.0,54.3,yes
+10433016,1271 ANVILWOOD AV,Unknown,,29144,0,0,2,Vienna Station,,1926,55,80,2.5,53.5,yes
+21627057,,Government,,14313,0,0,1,Lawrence,,49,95,160,4.5,52.6,no (public or institutional)
+20926063,438 MURPHY AV,Unknown,,22842,0,0,1,Sunnyvale,,2325,65,100,3.0,52.4,yes
+20907031,315 OLSON WY,Unknown,,18995,0,0,1,Sunnyvale,,497,75,120,3.5,52.3,yes
+16541023,743 PASTORIA AV,Unknown,,28498,0,0,2,Moffett Park Station,,2217,55,80,2.5,52.3,yes
+16541024,733 PASTORIA AV,Unknown,,28499,0,0,2,Moffett Park Station,,2361,55,80,2.5,52.3,yes
+16541025,715 PASTORIA AV,Unknown,,28501,0,0,2,Moffett Park Station,,2506,55,80,2.5,52.3,yes
+16541022,755 PASTORIA AV,Unknown,,28497,0,0,2,Moffett Park Station,,2073,55,80,2.5,52.3,yes
+20448025,184 SUNNYVALE AV,Unknown,,18949,0,0,1,Sunnyvale,,999,75,120,3.5,52.2,yes
+20451010,220 CALIFORNIA AV,Unknown,,18794,0,0,1,Sunnyvale,,811,75,120,3.5,51.8,yes
+16543007,754 PASTORIA AV,Unknown,,28209,0,0,2,Moffett Park Station,,2115,55,80,2.5,51.8,yes
+11057006,1160 ENTERPRISE WY,Unknown,,27808,0,0,2,Lockheed Martin Station,,2517,55,80,2.5,51.1,yes
+11033019,1391 GENEVA DR,Unknown,,27529,0,0,2,Borregas Station,,1797,55,80,2.5,50.6,yes
+20924059,322 MCKINLEY AV,Unknown,,22015,0,0,1,Sunnyvale,,1827,65,100,3.0,50.5,yes
+20449009,161 SUNNYVALE AV,Unknown,,18220,0,0,1,Sunnyvale,,660,75,120,3.5,50.2,yes
+11057004,1120 ENTERPRISE WY,Unknown,,27009,0,0,2,Moffett Park Station,,2464,55,80,2.5,49.6,yes
+10424004,1252 LAWRENCE EX,Unknown,,21598,0,0,2,Vienna Station,,1271,65,100,3.0,49.6,yes
+16543006,746 PASTORIA AV,Unknown,,26692,0,0,2,Moffett Park Station,,2252,55,80,2.5,49.0,yes
+10431041,1285 REAMWOOD AV,Unknown,,26131,0,0,2,Reamwood Station,,2222,55,80,2.5,48.0,yes
+20449044,116 FRANCES ST,Unknown,,13000,0,0,1,Sunnyvale,,156,95,160,4.5,47.7,yes
+10432038,1269 FORGEWOOD AV,Unknown,,25672,0,0,2,Reamwood Station,,1947,55,80,2.5,47.1,yes
+11029037,,Government,,20304,0,0,2,Fair Oaks Station,,820,65,100,3.0,46.6,no (public or institutional)
+16543016,520 ALMANOR AV,Unknown,,25321,0,0,2,Moffett Park Station,,2277,55,80,2.5,46.5,yes
+10431037,1296 REAMWOOD AV,Unknown,,24997,0,0,2,Reamwood Station,,2439,55,80,2.5,45.9,yes
+10432042,1292 ANVILWOOD CT,Unknown,,24727,0,0,2,Reamwood Station,,2302,55,80,2.5,45.4,yes
+10431023,1282 HAMMERWOOD AV,Unknown,,24714,0,0,2,Reamwood Station,,1681,55,80,2.5,45.4,yes
+10429002,1261 BIRCHWOOD DR,Unknown,,23915,0,0,2,Reamwood Station,,1386,55,80,2.5,43.9,yes
+10429003,1257 BIRCHWOOD DR,Unknown,,23916,0,0,2,Reamwood Station,,1331,55,80,2.5,43.9,yes
+11016041,,Government,,23869,0,0,2,Fair Oaks Station,,2541,55,80,2.5,43.8,no (public or institutional)
+16516034,840 MUENDER AV,Unknown,,19051,0,0,1,Sunnyvale,,1908,65,100,3.0,43.7,yes
+10431036,1292 REAMWOOD AV,Unknown,,23755,0,0,2,Reamwood Station,,2326,55,80,2.5,43.6,yes
+10432041,1290 ANVILWOOD CT,Unknown,,23687,0,0,2,Reamwood Station,,2132,55,80,2.5,43.5,yes
+10429001,1188 ELKO DR,Unknown,,23486,0,0,2,Reamwood Station,,1446,55,80,2.5,43.1,yes
+10432044,1160 OLD MTN VIEW-ALVISO RD,Unknown,,23280,0,0,2,Reamwood Station,,2540,55,80,2.5,42.8,yes
+10431060,,Government,,23257,0,0,2,Reamwood Station,,1466,55,80,2.5,42.7,no (public or institutional)
+10432012,1288 FORGEWOOD AV,Unknown,,23071,0,0,2,Reamwood Station,,2255,55,80,2.5,42.4,yes
+10432013,1292 FORGEWOOD AV,Unknown,,23085,0,0,2,Reamwood Station,,2361,55,80,2.5,42.4,yes
+16544005,645 ALMANOR AV,Unknown,,23056,0,0,2,Moffett Park Station,,1332,55,80,2.5,42.3,yes
+20924090,420 CARROLL ST,Unknown,,18401,0,0,1,Sunnyvale,,2350,65,100,3.0,42.2,yes
+10433002,1282 LAWRENCE STATION RD,Unknown,,22949,0,0,2,Vienna Station,,1833,55,80,2.5,42.1,yes
+10433018,1121 ELKO DR,Unknown,,22821,0,0,2,Vienna Station,,1782,55,80,2.5,41.9,yes
+10432037,1273 FORGEWOOD AV,Unknown,,22791,0,0,2,Reamwood Station,,2056,55,80,2.5,41.9,yes
+10432036,1281 FORGEWOOD AV,Unknown,,22791,0,0,2,Reamwood Station,,2191,55,80,2.5,41.9,yes
+10433017,1131 ELKO DR,Unknown,,22766,0,0,2,Vienna Station,,1867,55,80,2.5,41.8,yes
+20905024,183 BAYVIEW AV,Unknown,,18181,0,0,1,Sunnyvale,,1334,65,100,3.0,41.7,yes
+10432040,1288 ANVILWOOD CT,Unknown,,22634,0,0,2,Reamwood Station,,2200,55,80,2.5,41.6,yes
+10432043,1294 ANVILWOOD CT,Unknown,,22639,0,0,2,Reamwood Station,,2416,55,80,2.5,41.6,yes
+10432045,1170 OLD MTN VIEW-ALVISO RD,Unknown,,22615,0,0,2,Reamwood Station,,2484,55,80,2.5,41.5,yes
+10402122,1245 OLD MTN VIEW-ALVISO RD,Unknown,,22527,0,0,2,Reamwood Station,,2617,55,80,2.5,41.4,yes
+20450055,343 ANGEL AV,Unknown,,15000,0,0,1,Sunnyvale,,235,75,120,3.5,41.3,yes
+10432024,1285 FORGEWOOD AV,Unknown,,22501,0,0,2,Reamwood Station,,2329,55,80,2.5,41.3,yes
+10429023,1195 TASMAN DR,Unknown,,17889,0,0,2,Reamwood Station,,1150,65,100,3.0,41.1,yes
+10433010,1101 ELKO DR,Unknown,,22300,0,0,2,Vienna Station,,1575,55,80,2.5,41.0,yes
+10424002,1262 LAWRENCE EX,Unknown,,21598,0,0,2,Vienna Station,,1386,55,80,2.5,39.7,yes
+10424005,1248 ALDERWOOD AV,Unknown,,21598,0,0,2,Vienna Station,,1517,55,80,2.5,39.7,yes
+10424006,1252 ALDERWOOD AV,Unknown,,21598,0,0,2,Vienna Station,,1563,55,80,2.5,39.7,yes
+10424003,1256 LAWRENCE EX,Unknown,,21598,0,0,2,Vienna Station,,1326,55,80,2.5,39.7,yes
+10424007,1260 ALDERWOOD AV,Unknown,,21598,0,0,2,Vienna Station,,1615,55,80,2.5,39.7,yes
+10424008,1110 ELKO DR,Unknown,,21409,0,0,2,Vienna Station,,1671,55,80,2.5,39.3,yes
+20449024,182 MURPHY AV,Unknown,,14040,0,0,1,Sunnyvale,,715,75,120,3.5,38.7,yes
+10424001,1266 LAWRENCE EX,Unknown,,21060,0,0,2,Vienna Station,,1450,55,80,2.5,38.7,yes
+10432004,1274 FORGEWOOD AV,Unknown,,20599,0,0,2,Reamwood Station,,1540,55,80,2.5,37.8,yes
+10432003,1272 FORGEWOOD AV,Unknown,,20599,0,0,2,Reamwood Station,,1453,55,80,2.5,37.8,yes
+10432005,1276 FORGEWOOD AV,Unknown,,20599,0,0,2,Reamwood Station,,1629,55,80,2.5,37.8,yes
+10430039,,Government,,16220,0,0,2,Reamwood Station,,342,65,100,3.0,37.2,no (public or institutional)
+11029039,,Government,,11541,0,0,2,Fair Oaks Station,,128,85,140,4.0,37.1,no (public or institutional)
+20448031,6 OAK CT,Unknown,,13408,0,0,1,Sunnyvale,,1259,75,120,3.5,36.9,yes
+20449020,148 MURPHY AV,Unknown,,13300,0,0,1,Sunnyvale,,515,75,120,3.5,36.6,yes
+20449052,101 HENDY AV,Unknown,,13246,0,0,1,Sunnyvale,,281,75,120,3.5,36.5,yes
+20906018,151 WASHINGTON AV,Unknown,,13198,0,0,1,Sunnyvale,,713,75,120,3.5,36.4,yes
+20905013,205 WASHINGTON AV,Unknown,,13063,0,0,1,Sunnyvale,,947,75,120,3.5,36.0,yes
+20451044,183 MURPHY AV,Unknown,,13000,0,0,1,Sunnyvale,,731,75,120,3.5,35.8,yes
+20905014,170 SUNNYVALE AV,Unknown,,13000,0,0,1,Sunnyvale,,872,75,120,3.5,35.8,yes
+20449010,155 SUNNYVALE AV,Unknown,,12927,0,0,1,Sunnyvale,,608,75,120,3.5,35.6,yes
+21635018,333 COBALT WY,Unknown,,14959,0,0,1,Lawrence,,2631,65,100,3.0,34.3,yes
+20911040,464 BRYAN AV,Unknown,,14902,0,0,1,Sunnyvale,,2382,65,100,3.0,34.2,yes
+20905040,130 SUNNYVALE AV,Unknown,,12412,0,0,1,Sunnyvale,,807,75,120,3.5,34.2,yes
+20449053,149 HENDY AV,Unknown,,11935,0,0,1,Sunnyvale,,378,75,120,3.5,32.9,yes
+20907030,155 TAAFFE ST,Unknown,,11950,0,0,1,Sunnyvale,,496,75,120,3.5,32.9,yes
+20450031,295 HENDY AV,Unknown,,8871,0,0,1,Sunnyvale,,148,95,160,4.5,32.6,yes
+20448020,5 OAK CT,Unknown,,14046,0,0,1,Sunnyvale,,1331,65,100,3.0,32.2,yes
+20445030,208 BAYVIEW AV,Unknown,,14004,0,0,1,Sunnyvale,,1951,65,100,3.0,32.1,yes
+16544003,,Government,,17493,0,0,2,Moffett Park Station,,1458,55,80,2.5,32.1,no (public or institutional)
+10428074,,Government,,17259,0,0,2,Reamwood Station,,1935,55,80,2.5,31.7,no (public or institutional)
+20905018,380 EVELYN AV,Unknown,,11446,0,0,1,Sunnyvale,,1241,75,120,3.5,31.5,yes
+10431069,1288 REAMWOOD AV,Unknown,,17043,0,0,2,Reamwood Station,,1751,55,80,2.5,31.3,yes
+10431065,1290 REAMWOOD AV,Unknown,,16906,0,0,2,Reamwood Station,,2168,55,80,2.5,31.0,yes
+20451030,393 BEEMER AV,Unknown,,11147,0,0,1,Sunnyvale,,618,75,120,3.5,30.7,yes
+20448027,110 SUNNYVALE AV,Unknown,,11011,0,0,1,Sunnyvale,,683,75,120,3.5,30.3,yes
+10431068,1288 REAMWOOD AV,Unknown,,16262,0,0,2,Reamwood Station,,1766,55,80,2.5,29.9,yes
+20926002,415 MURPHY AV,Unknown,,12994,0,0,1,Sunnyvale,,2210,65,100,3.0,29.8,yes
+20926066,150 IOWA AV,Unknown,,12795,0,0,1,Sunnyvale,,2159,65,100,3.0,29.4,yes
+11002072,,Government,,9097,0,0,2,Moffett Park Station,,117,85,140,4.0,29.2,no (public or institutional)
+20448018,7 OAK CT,Unknown,,10581,0,0,1,Sunnyvale,,1198,75,120,3.5,29.1,yes
+21627058,,Government,,10517,0,0,1,Lawrence,,448,75,120,3.5,29.0,no (public or institutional)
+20449013,111 SUNNYVALE AV,Unknown,,10532,0,0,1,Sunnyvale,,508,75,120,3.5,29.0,yes
+10431063,1290 REAMWOOD AV,Unknown,,15768,0,0,2,Reamwood Station,,2368,55,80,2.5,29.0,yes
+20911068,270 BAYVIEW AV,Unknown,,12501,0,0,1,Sunnyvale,,1916,65,100,3.0,28.7,yes
+20450007,320 ANGEL AV,Unknown,,7801,0,0,1,Sunnyvale,,59,95,160,4.5,28.7,yes
+20451009,232 CALIFORNIA AV,Unknown,,10337,0,0,1,Sunnyvale,,795,75,120,3.5,28.5,yes
+10427078,1198 MANZANO WY,Unknown,,12399,0,0,2,Reamwood Station,,1276,65,100,3.0,28.5,yes
+20449008,167 SUNNYVALE AV,Unknown,,10155,0,0,1,Sunnyvale,,738,75,120,3.5,28.0,yes
+20449030,120 CALIFORNIA AV,Unknown,,10074,0,0,1,Sunnyvale,,969,75,120,3.5,27.8,yes
+10431067,1290 REAMWOOD AV,Unknown,,15000,0,0,2,Reamwood Station,,1989,55,80,2.5,27.5,yes
+20450056,326 ANGEL AV,Unknown,,7467,0,0,1,Sunnyvale,,39,95,160,4.5,27.4,yes
+20445047,205 BAYVIEW AV,Unknown,,11915,0,0,1,Sunnyvale,,1791,65,100,3.0,27.4,yes
+20939002,301 MCKINLEY AV,Unknown,,11870,0,0,1,Sunnyvale,,1412,65,100,3.0,27.3,yes
+10430036,,Government,,11814,0,0,2,Reamwood Station,,374,65,100,3.0,27.1,no (public or institutional)
+20907029,,Government,,9727,0,0,1,Sunnyvale,,538,75,120,3.5,26.8,no (public or institutional)
+20904052,404 EVELYN AV,Unknown,,11450,0,0,1,Sunnyvale,,1562,65,100,3.0,26.3,yes
+20450057,330 ANGEL AV,Unknown,,7133,0,0,1,Sunnyvale,,39,95,160,4.5,26.2,yes
+20906075,100 MURPHY AV,Unknown,,9515,0,0,1,Sunnyvale,,413,75,120,3.5,26.2,yes
+21308046,1061 AZALEA DR,Unknown,,11372,0,0,1,Lawrence,,2115,65,100,3.0,26.1,yes
+20448017,8 OAK CT,Unknown,,9478,0,0,1,Sunnyvale,,1227,75,120,3.5,26.1,yes
+20451006,252 CALIFORNIA AV,Unknown,,9397,0,0,1,Sunnyvale,,771,75,120,3.5,25.9,yes
+20451005,258 CALIFORNIA AV,Unknown,,9397,0,0,1,Sunnyvale,,769,75,120,3.5,25.9,yes
+20451002,274 CALIFORNIA AV,Unknown,,9397,0,0,1,Sunnyvale,,776,75,120,3.5,25.9,yes
+20451003,268 CALIFORNIA AV,Unknown,,9397,0,0,1,Sunnyvale,,771,75,120,3.5,25.9,yes
+20451011,214 CALIFORNIA AV,Unknown,,9397,0,0,1,Sunnyvale,,832,75,120,3.5,25.9,yes
+20451008,238 CALIFORNIA AV,Unknown,,9397,0,0,1,Sunnyvale,,784,75,120,3.5,25.9,yes
+20451007,244 CALIFORNIA AV,Unknown,,9397,0,0,1,Sunnyvale,,776,75,120,3.5,25.9,yes
+10431064,1290 REAMWOOD AV,Unknown,,14114,0,0,2,Reamwood Station,,2183,55,80,2.5,25.9,yes
+20906077,111 MURPHY AV,Unknown,,9373,0,0,1,Sunnyvale,,320,75,120,3.5,25.8,yes
+20444033,272 MURPHY AV,Unknown,,11179,0,0,1,Sunnyvale,,1726,65,100,3.0,25.7,yes
+20444012,273 SUNNYVALE AV,Unknown,,11179,0,0,1,Sunnyvale,,1762,65,100,3.0,25.7,yes
+20926064,499 SUNNYVALE AV,Unknown,,11044,0,0,1,Sunnyvale,,2542,65,100,3.0,25.4,yes
+10431062,1290 REAMWOOD AV,Unknown,,13837,0,0,2,Reamwood Station,,2381,55,80,2.5,25.4,yes
+21311059,1150 REED AV,Unknown,,11000,0,0,1,Lawrence,,1389,65,100,3.0,25.3,yes
+20451018,241 BEEMER AV,Unknown,,9200,0,0,1,Sunnyvale,,649,75,120,3.5,25.3,yes
+20451019,265 BEEMER AV,Unknown,,9199,0,0,1,Sunnyvale,,656,75,120,3.5,25.3,yes
+20451023,315 BEEMER AV,Unknown,,9200,0,0,1,Sunnyvale,,594,75,120,3.5,25.3,yes
+20451029,387 BEEMER AV,Unknown,,9200,0,0,1,Sunnyvale,,604,75,120,3.5,25.3,yes
+11013004,304 PERSIAN DR,Unknown,,13716,0,0,2,Fair Oaks Station,,2171,55,80,2.5,25.2,yes
+20450005,340 ANGEL AV,Unknown,,6799,0,0,1,Sunnyvale,,68,95,160,4.5,25.0,yes
+10431066,1290 REAMWOOD AV,Unknown,,13610,0,0,2,Reamwood Station,,1993,55,80,2.5,25.0,yes
+20904023,468 WASHINGTON AV,Unknown,,10800,0,0,1,Sunnyvale,,2011,65,100,3.0,24.8,yes
+20450047,306 BEEMER AV,Unknown,,9000,0,0,1,Sunnyvale,,456,75,120,3.5,24.8,yes
+21312034,1092 FUCHSIA DR,Unknown,,10645,0,0,1,Lawrence,,2502,65,100,3.0,24.4,yes
+20443017,227 CALIFORNIA AV,Unknown,,8781,0,0,1,Sunnyvale,,1050,75,120,3.5,24.2,yes
+20444016,237 SUNNYVALE AV,Unknown,,10499,0,0,1,Sunnyvale,,1522,65,100,3.0,24.1,yes
+20444015,255 SUNNYVALE AV,Unknown,,10499,0,0,1,Sunnyvale,,1594,65,100,3.0,24.1,yes
+20444030,252 MURPHY AV,Unknown,,10500,0,0,1,Sunnyvale,,1556,65,100,3.0,24.1,yes
+20444029,238 MURPHY AV,Unknown,,10442,0,0,1,Sunnyvale,,1484,65,100,3.0,24.0,yes
+20449040,109 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,147,95,160,4.5,23.9,yes
+20449039,115 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,191,95,160,4.5,23.9,yes
+20906034,146 MURPHY AV,Unknown,,8660,0,0,1,Sunnyvale,,580,75,120,3.5,23.9,yes
+20450004,348 ANGEL AV,Unknown,,6465,0,0,1,Sunnyvale,,110,95,160,4.5,23.7,yes
+20444022,209 SUNNYVALE AV,Unknown,,8531,0,0,1,Sunnyvale,,1210,75,120,3.5,23.5,yes
+20450028,117 FRANCES ST,Unknown,,6375,0,0,1,Sunnyvale,,187,95,160,4.5,23.4,yes
+20450003,354 ANGEL AV,Unknown,,6370,0,0,1,Sunnyvale,,143,95,160,4.5,23.4,yes
+20449005,185 SUNNYVALE AV,Unknown,,8366,0,0,1,Sunnyvale,,865,75,120,3.5,23.0,yes
+20925016,345 CARROLL ST,Unknown,,9787,0,0,1,Sunnyvale,,1895,65,100,3.0,22.5,yes
+20450029,109 FRANCES ST,Unknown,,6120,0,0,1,Sunnyvale,,139,95,160,4.5,22.5,yes
+11012084,970 WEDDELL DR,Unknown,,12244,0,0,2,Moffett Park Station,,1989,55,80,2.5,22.5,yes
+20926050,451 CARROLL ST,Unknown,,9749,0,0,1,Sunnyvale,,2492,65,100,3.0,22.4,yes
+20926049,433 CARROLL ST,Unknown,,9749,0,0,1,Sunnyvale,,2420,65,100,3.0,22.4,yes
+21307050,1029 BLUEBONNET DR,Unknown,,9767,0,0,1,Lawrence,,2231,65,100,3.0,22.4,yes
+20448009,190 SUNNYVALE AV,Unknown,,8125,0,0,1,Sunnyvale,,1147,75,120,3.5,22.4,yes
+20448010,192 SUNNYVALE AV,Unknown,,8124,0,0,1,Sunnyvale,,1198,75,120,3.5,22.4,yes
+20449017,130 MURPHY AV,Unknown,,8087,0,0,1,Sunnyvale,,399,75,120,3.5,22.3,yes
+20449018,136 MURPHY AV,Unknown,,8087,0,0,1,Sunnyvale,,436,75,120,3.5,22.3,yes
+20449019,142 MURPHY AV,Unknown,,8087,0,0,1,Sunnyvale,,475,75,120,3.5,22.3,yes
+20449043,195 HENDY AV,Unknown,,6033,0,0,1,Sunnyvale,,95,95,160,4.5,22.2,yes
+20450002,360 ANGEL AV,Unknown,,6009,0,0,1,Sunnyvale,,185,95,160,4.5,22.1,yes
+21311007,1148 CROCUS CT,Unknown,,9585,0,0,1,Lawrence,,2052,65,100,3.0,22.0,yes
+21309039,1075 CORNFLOWER CT,Unknown,,9522,0,0,1,Lawrence,,2375,65,100,3.0,21.9,yes
+20906016,195 MURPHY AV,Unknown,,7873,0,0,1,Sunnyvale,,763,75,120,3.5,21.7,yes
+20451043,189 MURPHY AV,Unknown,,7800,0,0,1,Sunnyvale,,829,75,120,3.5,21.5,yes
+20451034,288 FRANCES ST,Unknown,,7800,0,0,1,Sunnyvale,,810,75,120,3.5,21.5,yes
+20450041,384 BEEMER AV,Unknown,,7725,0,0,1,Sunnyvale,,413,75,120,3.5,21.3,yes
+10426027,1122 BREEZEWOOD CT,Unknown,,11603,0,0,2,Vienna Station,,2189,55,80,2.5,21.3,yes
+20924077,430 CARROLL ST,Unknown,,9007,0,0,1,Sunnyvale,,2477,65,100,3.0,20.7,yes
+20450033,321 ANGEL AV,Unknown,,7500,0,0,1,Sunnyvale,,240,75,120,3.5,20.7,yes
+20450046,322 BEEMER AV,Unknown,,7500,0,0,1,Sunnyvale,,388,75,120,3.5,20.7,yes
+20450039,363 ANGEL AV,Unknown,,7500,0,0,1,Sunnyvale,,309,75,120,3.5,20.7,yes
+20450034,329 ANGEL AV,Unknown,,7500,0,0,1,Sunnyvale,,235,75,120,3.5,20.7,yes
+20450045,336 BEEMER AV,Unknown,,7500,0,0,1,Sunnyvale,,385,75,120,3.5,20.7,yes
+20450043,356 BEEMER AV,Unknown,,7500,0,0,1,Sunnyvale,,388,75,120,3.5,20.7,yes
+20450040,398 BEEMER AV,Unknown,,7500,0,0,1,Sunnyvale,,434,75,120,3.5,20.7,yes
+20448016,9 OAK CT,Unknown,,7459,0,0,1,Sunnyvale,,1305,75,120,3.5,20.5,yes
+20450037,347 ANGEL AV,Unknown,,7428,0,0,1,Sunnyvale,,256,75,120,3.5,20.5,yes
+20450021,195 FRANCES ST,Unknown,,7395,0,0,1,Sunnyvale,,537,75,120,3.5,20.4,yes
+11026040,111 JAVA DR,Unknown,,6297,0,0,2,Borregas Station,,35,85,140,4.0,20.2,yes
+20450054,355 ANGEL AV,Unknown,,7272,0,0,1,Sunnyvale,,284,75,120,3.5,20.0,yes
+20450042,364 BEEMER AV,Unknown,,7275,0,0,1,Sunnyvale,,398,75,120,3.5,20.0,yes
+11009052,,Government,,10867,0,0,2,Moffett Park Station,,2131,55,80,2.5,20.0,no (public or institutional)
+10426035,1154 CHARMWOOD CT,Unknown,,10907,0,0,2,Reamwood Station,,2151,55,80,2.5,20.0,yes
+16515075,633 WASHINGTON AV,Unknown,,7210,0,0,1,Sunnyvale,,1279,75,120,3.5,19.9,yes
+11016055,631 LAKEHAVEN DR,Unknown,,10843,0,0,2,Fair Oaks Station,,2358,55,80,2.5,19.9,yes
+20451031,152 SAN ANDREAS CT,Unknown,,7166,0,0,1,Sunnyvale,,725,75,120,3.5,19.7,yes
+21311002,1151 DAHLIA CT,Unknown,,8484,0,0,1,Lawrence,,2167,65,100,3.0,19.5,yes
+10427022,1270 ORTIZ CT,Unknown,,10622,0,0,2,Reamwood Station,,1589,55,80,2.5,19.5,yes
+21307015,1017 ASTER AV,Unknown,,8466,0,0,1,Lawrence,,2317,65,100,3.0,19.4,yes
+11016043,301 GREENLAKE DR,Unknown,,10563,0,0,2,Fair Oaks Station,,2149,55,80,2.5,19.4,yes
+20444025,218 MURPHY AV,Unknown,,6999,0,0,1,Sunnyvale,,1243,75,120,3.5,19.3,yes
+20449007,175 SUNNYVALE AV,Unknown,,7019,0,0,1,Sunnyvale,,794,75,120,3.5,19.3,yes
+20448032,188 SUNNYVALE AV,Unknown,,7017,0,0,1,Sunnyvale,,1108,75,120,3.5,19.3,yes
+20444024,210 MURPHY AV,Unknown,,6999,0,0,1,Sunnyvale,,1195,75,120,3.5,19.3,yes
+20444026,222 MURPHY AV,Unknown,,7011,0,0,1,Sunnyvale,,1292,75,120,3.5,19.3,yes
+20449006,183 SUNNYVALE AV,Unknown,,7019,0,0,1,Sunnyvale,,829,75,120,3.5,19.3,yes
+20444021,215 SUNNYVALE AV,Unknown,,6999,0,0,1,Sunnyvale,,1286,75,120,3.5,19.3,yes
+20443002,227 MURPHY AV,Unknown,,6999,0,0,1,Sunnyvale,,1280,75,120,3.5,19.3,yes
+20449074,199 SUNNYVALE AV,Unknown,,6964,0,0,1,Sunnyvale,,1121,75,120,3.5,19.2,yes
+20443032,219 CALIFORNIA AV,Unknown,,6843,0,0,1,Sunnyvale,,1079,75,120,3.5,18.9,yes
+10426042,1182 DRIFTWOOD CT,Unknown,,10312,0,0,2,Reamwood Station,,1941,55,80,2.5,18.9,yes
+20443004,203 MURPHY AV,Unknown,,6821,0,0,1,Sunnyvale,,1116,75,120,3.5,18.8,yes
+20448033,194 SUNNYVALE AV,Unknown,,6773,0,0,1,Sunnyvale,,1250,75,120,3.5,18.7,yes
+16517090,821 LEWIS AV,Unknown,,8149,0,0,1,Sunnyvale,,1726,65,100,3.0,18.7,yes
+20449023,172 MURPHY AV,Unknown,,6750,0,0,1,Sunnyvale,,673,75,120,3.5,18.6,yes
+20449022,164 MURPHY AV,Unknown,,6750,0,0,1,Sunnyvale,,632,75,120,3.5,18.6,yes
+20449021,160 MURPHY AV,Unknown,,6750,0,0,1,Sunnyvale,,592,75,120,3.5,18.6,yes
+16517028,837 LEWIS AV,Unknown,,8108,0,0,1,Sunnyvale,,1840,65,100,3.0,18.6,yes
+21312033,1090 FUCHSIA DR,Unknown,,8057,0,0,1,Lawrence,,2563,65,100,3.0,18.5,yes
+20443031,219 MURPHY AV,Unknown,,6700,0,0,1,Sunnyvale,,1230,75,120,3.5,18.5,yes
+20444023,202 MURPHY AV,Unknown,,6733,0,0,1,Sunnyvale,,1145,75,120,3.5,18.5,yes
+21309093,617 TIMBERPINE AV,Unknown,,8000,0,0,1,Lawrence,,1630,65,100,3.0,18.4,yes
+20450009,306 ANGEL AV,Unknown,,5000,0,0,1,Sunnyvale,,165,95,160,4.5,18.4,yes
+20450008,312 ANGEL AV,Unknown,,5000,0,0,1,Sunnyvale,,131,95,160,4.5,18.4,yes
+10428073,,Government,,9972,0,0,2,Reamwood Station,,2012,55,80,2.5,18.3,no (public or institutional)
+20450030,201 HENDY AV,Unknown,,4912,0,0,1,Sunnyvale,,94,95,160,4.5,18.0,yes
+21309057,1073 FUCHSIA DR,Unknown,,7810,0,0,1,Lawrence,,2582,65,100,3.0,17.9,yes
+20449034,147 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,430,75,120,3.5,17.9,yes
+20449036,137 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,333,75,120,3.5,17.9,yes
+20449051,162 BEEMER AV,Unknown,,6500,0,0,1,Sunnyvale,,551,75,120,3.5,17.9,yes
+20449033,149 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,477,75,120,3.5,17.9,yes
+20449035,143 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,381,75,120,3.5,17.9,yes
+20451042,193 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,888,75,120,3.5,17.9,yes
+20449038,127 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,237,75,120,3.5,17.9,yes
+20449037,131 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,285,75,120,3.5,17.9,yes
+20449045,132 FRANCES ST,Unknown,,6500,0,0,1,Sunnyvale,,256,75,120,3.5,17.9,yes
+20449046,158 FRANCES ST,Unknown,,6500,0,0,1,Sunnyvale,,306,75,120,3.5,17.9,yes
+20449047,160 FRANCES ST,Unknown,,6500,0,0,1,Sunnyvale,,355,75,120,3.5,17.9,yes
+20449048,172 FRANCES ST,Unknown,,6500,0,0,1,Sunnyvale,,404,75,120,3.5,17.9,yes
+20449049,176 FRANCES ST,Unknown,,6500,0,0,1,Sunnyvale,,453,75,120,3.5,17.9,yes
+20449032,153 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,525,75,120,3.5,17.9,yes
+20449050,184 FRANCES ST,Unknown,,6500,0,0,1,Sunnyvale,,502,75,120,3.5,17.9,yes
+20449031,161 MURPHY AV,Unknown,,6500,0,0,1,Sunnyvale,,573,75,120,3.5,17.9,yes
+20451032,234 FRANCES ST,Unknown,,6499,0,0,1,Sunnyvale,,711,75,120,3.5,17.9,yes
+20451033,250 FRANCES ST,Unknown,,6501,0,0,1,Sunnyvale,,760,75,120,3.5,17.9,yes
+16514009,152 FLORENCE ST,Unknown,,6500,0,0,1,Sunnyvale,,870,75,120,3.5,17.9,yes
+16514028,155 CHARLES ST,Unknown,,6515,0,0,1,Sunnyvale,,789,75,120,3.5,17.9,yes
+16513058,214 CHARLES ST,Unknown,,6456,0,0,1,Sunnyvale,,1164,75,120,3.5,17.8,yes
+20444018,229 SUNNYVALE AV,Unknown,,7699,0,0,1,Sunnyvale,,1422,65,100,3.0,17.7,yes
+20449041,103 MURPHY AV,Unknown,,4814,0,0,1,Sunnyvale,,125,95,160,4.5,17.7,yes
+11016044,642 GREENLAKE DR,Unknown,,9619,0,0,2,Fair Oaks Station,,2179,55,80,2.5,17.7,yes
+20450014,130 TAAFFE ST,Unknown,,6375,0,0,1,Sunnyvale,,304,75,120,3.5,17.6,yes
+20450012,116 TAAFFE ST,Unknown,,6375,0,0,1,Sunnyvale,,212,75,120,3.5,17.6,yes
+20450027,131 FRANCES ST,Unknown,,6375,0,0,1,Sunnyvale,,237,75,120,3.5,17.6,yes
+20430081,148 WALNUT AV,Unknown,,7656,0,0,1,Sunnyvale,,2061,65,100,3.0,17.6,yes
+20450013,118 TAAFFE ST,Unknown,,6375,0,0,1,Sunnyvale,,257,75,120,3.5,17.6,yes
+20450026,149 FRANCES ST,Unknown,,6375,0,0,1,Sunnyvale,,287,75,120,3.5,17.6,yes
+20450025,161 FRANCES ST,Unknown,,6375,0,0,1,Sunnyvale,,337,75,120,3.5,17.6,yes
+20450015,150 TAAFFE ST,Unknown,,6375,0,0,1,Sunnyvale,,351,75,120,3.5,17.6,yes
+20450024,171 FRANCES ST,Unknown,,6375,0,0,1,Sunnyvale,,387,75,120,3.5,17.6,yes
+20450016,166 TAAFFE ST,Unknown,,6375,0,0,1,Sunnyvale,,400,75,120,3.5,17.6,yes
+20450023,175 FRANCES ST,Unknown,,6375,0,0,1,Sunnyvale,,437,75,120,3.5,17.6,yes
+20450017,174 TAAFFE ST,Unknown,,6375,0,0,1,Sunnyvale,,448,75,120,3.5,17.6,yes
+20450018,180 TAAFFE ST,Unknown,,6375,0,0,1,Sunnyvale,,495,75,120,3.5,17.6,yes
+20450022,183 FRANCES ST,Unknown,,6375,0,0,1,Sunnyvale,,487,75,120,3.5,17.6,yes
+20906027,188 MURPHY AV,Unknown,,6392,0,0,1,Sunnyvale,,785,75,120,3.5,17.6,yes
+20924072,394 FLORA VISTA AV,Unknown,,7602,0,0,1,Sunnyvale,,2378,65,100,3.0,17.5,yes
+20450001,,Government,,6359,0,0,1,Sunnyvale,,232,75,120,3.5,17.5,no (public or institutional)
+20444039,230 MURPHY AV,Unknown,,7589,0,0,1,Sunnyvale,,1361,65,100,3.0,17.4,yes
+10427079,1293 PALAMOS AV,Unknown,,7592,0,0,2,Reamwood Station,,1262,65,100,3.0,17.4,yes
+20451014,287 FRANCES ST,Unknown,,6267,0,0,1,Sunnyvale,,829,75,120,3.5,17.3,yes
+20451013,291 FRANCES ST,Unknown,,6265,0,0,1,Sunnyvale,,892,75,120,3.5,17.3,yes
+20451012,297 FRANCES ST,Unknown,,6262,0,0,1,Sunnyvale,,954,75,120,3.5,17.3,yes
+11036021,1230 CROSSMAN AV,Unknown,,5375,0,0,2,Crossman Station,,107,85,140,4.0,17.3,yes
+20924087,423 FLORA VISTA AV,Unknown,,7478,0,0,1,Sunnyvale,,2481,65,100,3.0,17.2,yes
+20911052,431 MCKINLEY AV,Unknown,,7504,0,0,1,Sunnyvale,,2281,65,100,3.0,17.2,yes
+20911039,456 BRYAN AV,Unknown,,7496,0,0,1,Sunnyvale,,2341,65,100,3.0,17.2,yes
+20911037,442 BRYAN AV,Unknown,,7497,0,0,1,Sunnyvale,,2261,65,100,3.0,17.2,yes
+20911060,465 MCKINLEY AV,Unknown,,7508,0,0,1,Sunnyvale,,2472,65,100,3.0,17.2,yes
+20911036,436 BRYAN AV,Unknown,,7510,0,0,1,Sunnyvale,,2222,65,100,3.0,17.2,yes
+21354008,1043 REED TR,Unknown,,6227,0,0,1,Lawrence,,1118,75,120,3.5,17.2,yes
+20906003,121 MURPHY AV,Unknown,,6248,0,0,1,Sunnyvale,,393,75,120,3.5,17.2,yes
+20906010,159 MURPHY AV,Unknown,,6248,0,0,1,Sunnyvale,,589,75,120,3.5,17.2,yes
+21312008,1103 TIMBERPINE CT,Unknown,,7457,0,0,1,Lawrence,,2623,65,100,3.0,17.1,yes
+20451041,197 MURPHY AV,Unknown,,6200,0,0,1,Sunnyvale,,938,75,120,3.5,17.1,yes
+16514020,119 CHARLES ST,Unknown,,6220,0,0,1,Sunnyvale,,631,75,120,3.5,17.1,yes
+20941003,,Government,,6154,0,0,1,Sunnyvale,,964,75,120,3.5,17.0,no (public or institutional)
+16517085,891 WASHINGTON AV,Unknown,,7416,0,0,1,Sunnyvale,,2586,65,100,3.0,17.0,yes
+16527003,260 PASTORIA AV,Unknown,,7410,0,0,1,Sunnyvale,,2058,65,100,3.0,17.0,yes
+11023074,1137 STONYLAKE CT,Unknown,,9246,0,0,2,Vienna Station,,2112,55,80,2.5,17.0,yes
+20443016,223 CALIFORNIA AV,Unknown,,6139,0,0,1,Sunnyvale,,1065,75,120,3.5,16.9,yes
+20451016,235 FRANCES ST,Unknown,,6133,0,0,1,Sunnyvale,,706,75,120,3.5,16.9,yes
+20451015,261 FRANCES ST,Unknown,,6133,0,0,1,Sunnyvale,,768,75,120,3.5,16.9,yes
+20451017,237 BEEMER AV,Unknown,,6133,0,0,1,Sunnyvale,,645,75,120,3.5,16.9,yes
+20443005,111 CALIFORNIA AV,Unknown,,6138,0,0,1,Sunnyvale,,1105,75,120,3.5,16.9,yes
+20443006,125 CALIFORNIA AV,Unknown,,6138,0,0,1,Sunnyvale,,1096,75,120,3.5,16.9,yes
+16517071,827 WASHINGTON AV,Unknown,,7342,0,0,1,Sunnyvale,,1930,65,100,3.0,16.9,yes
+16517074,839 WASHINGTON AV,Unknown,,7358,0,0,1,Sunnyvale,,2068,65,100,3.0,16.9,yes
+16517075,843 WASHINGTON AV,Unknown,,7362,0,0,1,Sunnyvale,,2115,65,100,3.0,16.9,yes
+16517077,853 WASHINGTON AV,Unknown,,7374,0,0,1,Sunnyvale,,2208,65,100,3.0,16.9,yes
+20906079,152 MURPHY AV,Unknown,,6080,0,0,1,Sunnyvale,,624,75,120,3.5,16.8,yes
+16517069,819 WASHINGTON AV,Unknown,,7331,0,0,1,Sunnyvale,,1839,65,100,3.0,16.8,yes
+20441020,301 BAYVIEW AV,Unknown,,7311,0,0,1,Sunnyvale,,2411,65,100,3.0,16.8,yes
+20441001,302 JACKSON ST,Unknown,,7313,0,0,1,Sunnyvale,,2357,65,100,3.0,16.8,yes
+20435035,322 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2413,65,100,3.0,16.7,yes
+20435034,318 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2361,65,100,3.0,16.7,yes
+20435039,334 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2618,65,100,3.0,16.7,yes
+20435023,329 SUNNYVALE AV,Unknown,,7254,0,0,1,Sunnyvale,,2541,65,100,3.0,16.7,yes
+20435037,328 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2515,65,100,3.0,16.7,yes
+20435022,333 SUNNYVALE AV,Unknown,,7255,0,0,1,Sunnyvale,,2592,65,100,3.0,16.7,yes
+20435024,325 SUNNYVALE AV,Unknown,,7253,0,0,1,Sunnyvale,,2490,65,100,3.0,16.7,yes
+20435028,313 SUNNYVALE AV,Unknown,,7259,0,0,1,Sunnyvale,,2287,65,100,3.0,16.7,yes
+20435032,312 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2259,65,100,3.0,16.7,yes
+20435033,314 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2310,65,100,3.0,16.7,yes
+20435036,324 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2464,65,100,3.0,16.7,yes
+20435038,332 MURPHY AV,Unknown,,7280,0,0,1,Sunnyvale,,2567,65,100,3.0,16.7,yes
+20435027,315 SUNNYVALE AV,Unknown,,7249,0,0,1,Sunnyvale,,2338,65,100,3.0,16.6,yes
+20435026,319 SUNNYVALE AV,Unknown,,7250,0,0,1,Sunnyvale,,2389,65,100,3.0,16.6,yes
+20435025,323 SUNNYVALE AV,Unknown,,7252,0,0,1,Sunnyvale,,2439,65,100,3.0,16.6,yes
+11015011,,Government,,9040,0,0,2,Fair Oaks Station,,2271,55,80,2.5,16.6,no (public or institutional)
+20450048,185 TAAFFE ST,Unknown,,6000,0,0,1,Sunnyvale,,398,75,120,3.5,16.5,yes
+16515051,124 WAVERLY ST,Unknown,,5988,0,0,1,Sunnyvale,,1062,75,120,3.5,16.5,yes
+16515073,185 FLORENCE ST,Unknown,,6000,0,0,1,Sunnyvale,,1209,75,120,3.5,16.5,yes
+16515071,173 FLORENCE ST,Unknown,,6000,0,0,1,Sunnyvale,,1148,75,120,3.5,16.5,yes
+16517030,847 LEWIS AV,Unknown,,7174,0,0,1,Sunnyvale,,1960,65,100,3.0,16.5,yes
+16517032,853 LEWIS AV,Unknown,,7127,0,0,1,Sunnyvale,,2077,65,100,3.0,16.4,yes
+16515021,107 WAVERLY ST,Unknown,,5964,0,0,1,Sunnyvale,,1226,75,120,3.5,16.4,yes
+10426037,1162 CHARMWOOD CT,Unknown,,8940,0,0,2,Reamwood Station,,2072,55,80,2.5,16.4,yes
+11021128,717 LOTUSLAKE CT,Unknown,,8927,0,0,2,Fair Oaks Station,,2225,55,80,2.5,16.4,yes
+10450024,,Government,,7161,0,0,2,Reamwood Station,,396,65,100,3.0,16.4,no (public or institutional)
+10427088,1255 PALAMOS AV,Unknown,,7109,0,0,2,Reamwood Station,,1294,65,100,3.0,16.3,yes
+20911025,451 BRYAN AV,Unknown,,7072,0,0,1,Sunnyvale,,2186,65,100,3.0,16.2,yes
+20911026,443 BRYAN AV,Unknown,,7072,0,0,1,Sunnyvale,,2144,65,100,3.0,16.2,yes
+20911028,431 BRYAN AV,Unknown,,7072,0,0,1,Sunnyvale,,2061,65,100,3.0,16.2,yes
+21312074,1158 DAHLIA DR,Unknown,,7045,0,0,1,Lawrence,,2379,65,100,3.0,16.2,yes
+20448021,4 OAK CT,Unknown,,7063,0,0,1,Sunnyvale,,1428,65,100,3.0,16.2,yes
+16517038,881 LEWIS AV,Unknown,,7039,0,0,1,Sunnyvale,,2404,65,100,3.0,16.2,yes
+16517039,885 LEWIS AV,Unknown,,7046,0,0,1,Sunnyvale,,2456,65,100,3.0,16.2,yes
+20444017,233 SUNNYVALE AV,Unknown,,7000,0,0,1,Sunnyvale,,1474,65,100,3.0,16.1,yes
+20444020,219 SUNNYVALE AV,Unknown,,6999,0,0,1,Sunnyvale,,1333,65,100,3.0,16.1,yes
+20444028,234 MURPHY AV,Unknown,,7000,0,0,1,Sunnyvale,,1436,65,100,3.0,16.1,yes
+20444014,261 SUNNYVALE AV,Unknown,,7000,0,0,1,Sunnyvale,,1665,65,100,3.0,16.1,yes
+20444031,260 MURPHY AV,Unknown,,7000,0,0,1,Sunnyvale,,1628,65,100,3.0,16.1,yes
+20444013,267 SUNNYVALE AV,Unknown,,7000,0,0,1,Sunnyvale,,1714,65,100,3.0,16.1,yes
+20444032,266 MURPHY AV,Unknown,,7000,0,0,1,Sunnyvale,,1677,65,100,3.0,16.1,yes
+16517014,848 COOLIDGE AV,Unknown,,7027,0,0,1,Sunnyvale,,2000,65,100,3.0,16.1,yes
+16517035,867 LEWIS AV,Unknown,,7024,0,0,1,Sunnyvale,,2250,65,100,3.0,16.1,yes
+20445011,214 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2239,65,100,3.0,16.1,yes
+20445023,231 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2188,65,100,3.0,16.1,yes
+20445002,267 ROOSEVELT AV,Unknown,,7000,0,0,1,Sunnyvale,,2535,65,100,3.0,16.1,yes
+20445025,221 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2122,65,100,3.0,16.1,yes
+20445031,216 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2018,65,100,3.0,16.1,yes
+20445021,255 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2258,65,100,3.0,16.1,yes
+20445013,228 MORSE AV,Unknown,,7001,0,0,1,Sunnyvale,,2300,65,100,3.0,16.1,yes
+20445038,280 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2272,65,100,3.0,16.1,yes
+20445035,250 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2160,65,100,3.0,16.1,yes
+20445024,227 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2155,65,100,3.0,16.1,yes
+20445032,220 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2053,65,100,3.0,16.1,yes
+20445015,238 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2364,65,100,3.0,16.1,yes
+20445003,253 ROOSEVELT AV,Unknown,,7001,0,0,1,Sunnyvale,,2503,65,100,3.0,16.1,yes
+20445004,243 ROOSEVELT AV,Unknown,,7001,0,0,1,Sunnyvale,,2472,65,100,3.0,16.1,yes
+20445034,230 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2124,65,100,3.0,16.1,yes
+20445005,227 ROOSEVELT AV,Unknown,,7001,0,0,1,Sunnyvale,,2441,65,100,3.0,16.1,yes
+20445016,242 MORSE AV,Unknown,,7001,0,0,1,Sunnyvale,,2397,65,100,3.0,16.1,yes
+20445022,245 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2223,65,100,3.0,16.1,yes
+20445027,209 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2058,65,100,3.0,16.1,yes
+20445012,222 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2269,65,100,3.0,16.1,yes
+20445014,232 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2332,65,100,3.0,16.1,yes
+20445033,224 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2088,65,100,3.0,16.1,yes
+20445020,267 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2293,65,100,3.0,16.1,yes
+20445036,260 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2197,65,100,3.0,16.1,yes
+20445019,271 MORSE AV,Unknown,,7002,0,0,1,Sunnyvale,,2329,65,100,3.0,16.1,yes
+20445037,278 BAYVIEW AV,Unknown,,7002,0,0,1,Sunnyvale,,2234,65,100,3.0,16.1,yes
+11012089,365 WEDDELL DR,Unknown,,8775,0,0,2,Moffett Park Station,,2489,55,80,2.5,16.1,yes
+10427063,1264 PECOS WY,Unknown,,8772,0,0,2,Reamwood Station,,1641,55,80,2.5,16.1,yes
+21311001,1155 DAHLIA CT,Unknown,,6966,0,0,1,Lawrence,,2205,65,100,3.0,16.0,yes
+20906081,140 MURPHY AV,Unknown,,5821,0,0,1,Sunnyvale,,537,75,120,3.5,16.0,yes
+16515013,136 PASTORIA AV,Unknown,,6950,0,0,1,Sunnyvale,,1359,65,100,3.0,16.0,yes
+11023021,1176 VALELAKE CT,Unknown,,8714,0,0,2,Vienna Station,,1771,55,80,2.5,16.0,yes
+16517042,897 LEWIS AV,Unknown,,6924,0,0,1,Sunnyvale,,2611,65,100,3.0,15.9,yes
+16515029,143 WAVERLY ST,Unknown,,5788,0,0,1,Sunnyvale,,1270,75,120,3.5,15.9,yes
+16515032,155 WAVERLY ST,Unknown,,5787,0,0,1,Sunnyvale,,1317,75,120,3.5,15.9,yes
+16516054,839 COOLIDGE AV,Unknown,,6934,0,0,1,Sunnyvale,,2004,65,100,3.0,15.9,yes
+20445028,371 CALIFORNIA AV,Unknown,,6915,0,0,1,Sunnyvale,,2027,65,100,3.0,15.9,yes
+20445029,307 CALIFORNIA AV,Unknown,,6917,0,0,1,Sunnyvale,,1926,65,100,3.0,15.9,yes
+20445001,275 ROOSEVELT AV,Unknown,,6915,0,0,1,Sunnyvale,,2568,65,100,3.0,15.9,yes
+20924068,367 FLORA VISTA AV,Unknown,,6872,0,0,1,Sunnyvale,,2209,65,100,3.0,15.8,yes
+20934001,,Government,,6872,0,0,1,Sunnyvale,,2074,65,100,3.0,15.8,no (public or institutional)
+20911029,423 BRYAN AV,Unknown,,6863,0,0,1,Sunnyvale,,2022,65,100,3.0,15.8,yes
+10425046,1193 REDROCK CT,Unknown,,8607,0,0,2,Reamwood Station,,2482,55,80,2.5,15.8,yes
+11016111,707 LAKEHAVEN DR,Unknown,,8603,0,0,2,Fair Oaks Station,,2621,55,80,2.5,15.8,yes
+21308019,1017 REED AV,Unknown,,6820,0,0,1,Lawrence,,2550,65,100,3.0,15.7,yes
+21308018,1019 REED AV,Unknown,,6820,0,0,1,Lawrence,,2496,65,100,3.0,15.7,yes
+21354012,1051 REED TR,Unknown,,5682,0,0,1,Lawrence,,1296,75,120,3.5,15.7,yes
+20906022,101 MURPHY AV,Unknown,,5713,0,0,1,Sunnyvale,,267,75,120,3.5,15.7,yes
+20441016,317 BAYVIEW AV,Unknown,,6821,0,0,1,Sunnyvale,,2617,65,100,3.0,15.7,yes
+20441006,322 JACKSON ST,Unknown,,6821,0,0,1,Sunnyvale,,2614,65,100,3.0,15.7,yes
+20441002,306 JACKSON ST,Unknown,,6821,0,0,1,Sunnyvale,,2406,65,100,3.0,15.7,yes
+10425119,,Government,,8552,0,0,2,Vienna Station,,2629,55,80,2.5,15.7,no (public or institutional)
+10428068,1208 OAK CREEK WY,Unknown,,8544,0,0,2,Reamwood Station,,2166,55,80,2.5,15.7,yes
+21313057,1086 FUCHSIA DR,Unknown,,6738,0,0,1,Lawrence,,2583,65,100,3.0,15.5,yes
+20441021,302 SCHROEDER ST,Unknown,,6742,0,0,1,Sunnyvale,,2235,65,100,3.0,15.5,yes
+20441040,301 JACKSON ST,Unknown,,6741,0,0,1,Sunnyvale,,2275,65,100,3.0,15.5,yes
+16516016,823 MUENDER AV,Unknown,,6751,0,0,1,Sunnyvale,,1757,65,100,3.0,15.5,yes
+10427080,1287 PALAMOS AV,Unknown,,6736,0,0,2,Reamwood Station,,1257,65,100,3.0,15.5,yes
+21310047,1098 CLEMATIS DR,Unknown,,6722,0,0,1,Lawrence,,2013,65,100,3.0,15.4,yes
+20442020,,Government,,6704,0,0,1,Sunnyvale,,2169,65,100,3.0,15.4,no (public or institutional)
+20442001,302 SUNNYVALE AV,Unknown,,6706,0,0,1,Sunnyvale,,2138,65,100,3.0,15.4,yes
+20445018,281 MORSE AV,Unknown,,6702,0,0,1,Sunnyvale,,2365,65,100,3.0,15.4,yes
+20445026,215 MORSE AV,Unknown,,6702,0,0,1,Sunnyvale,,2090,65,100,3.0,15.4,yes
+11022019,391 GREENLAKE DR,Unknown,,6716,0,0,2,Fair Oaks Station,,1302,65,100,3.0,15.4,yes
+20941002,300 WASHINGTON AV,Unknown,,5571,0,0,1,Sunnyvale,,980,75,120,3.5,15.3,yes
+10425001,1199 BLAZINGWOOD DR,Unknown,,8330,0,0,2,Vienna Station,,1847,55,80,2.5,15.3,yes
+21309021,1075 CLEMATIS DR,Unknown,,6627,0,0,1,Lawrence,,2186,65,100,3.0,15.2,yes
+20451036,298 FRANCES ST,Unknown,,5500,0,0,1,Sunnyvale,,909,75,120,3.5,15.2,yes
+16515024,121 WAVERLY ST,Unknown,,5527,0,0,1,Sunnyvale,,1233,75,120,3.5,15.2,yes
+11023056,997 LAKEHAVEN DR,Unknown,,8267,0,0,2,Vienna Station,,2496,55,80,2.5,15.2,yes
+11016119,655 LAKEHAVEN DR,Unknown,,8301,0,0,2,Fair Oaks Station,,2460,55,80,2.5,15.2,yes
+21310046,1096 CLEMATIS DR,Unknown,,6557,0,0,1,Lawrence,,2027,65,100,3.0,15.1,yes
+11021129,715 LOTUSLAKE CT,Unknown,,8244,0,0,2,Fair Oaks Station,,2156,55,80,2.5,15.1,yes
+10428067,,Government,,8197,0,0,2,Reamwood Station,,1935,55,80,2.5,15.1,no (public or institutional)
+10427024,1278 ORTIZ CT,Unknown,,8238,0,0,2,Reamwood Station,,1580,55,80,2.5,15.1,yes
+10428044,1225 MANZANO WY,Unknown,,8160,0,0,2,Reamwood Station,,2612,55,80,2.5,15.0,yes
+20926052,467 CARROLL ST,Unknown,,6499,0,0,1,Sunnyvale,,2612,65,100,3.0,14.9,yes
+20926057,464 SUNNYVALE AV,Unknown,,6499,0,0,1,Sunnyvale,,2579,65,100,3.0,14.9,yes
+20926060,440 SUNNYVALE AV,Unknown,,6499,0,0,1,Sunnyvale,,2433,65,100,3.0,14.9,yes
+20926016,454 FRANCES ST,Unknown,,6499,0,0,1,Sunnyvale,,2459,65,100,3.0,14.9,yes
+20925004,358 SUNNYVALE AV,Unknown,,6508,0,0,1,Sunnyvale,,1954,65,100,3.0,14.9,yes
+20925006,344 SUNNYVALE AV,Unknown,,6508,0,0,1,Sunnyvale,,1872,65,100,3.0,14.9,yes
+20926056,480 SUNNYVALE AV,Unknown,,6499,0,0,1,Sunnyvale,,2627,65,100,3.0,14.9,yes
+20926051,461 CARROLL ST,Unknown,,6499,0,0,1,Sunnyvale,,2564,65,100,3.0,14.9,yes
+20926059,450 SUNNYVALE AV,Unknown,,6499,0,0,1,Sunnyvale,,2482,65,100,3.0,14.9,yes
+20926041,422 MURPHY AV,Unknown,,6494,0,0,1,Sunnyvale,,2276,65,100,3.0,14.9,yes
+20925021,389 CARROLL ST,Unknown,,6507,0,0,1,Sunnyvale,,2138,65,100,3.0,14.9,yes
+20435031,310 MURPHY AV,Unknown,,6491,0,0,1,Sunnyvale,,2210,65,100,3.0,14.9,yes
+10426029,1130 BREEZEWOOD CT,Unknown,,8124,0,0,2,Vienna Station,,2238,55,80,2.5,14.9,yes
+11016134,708 LAKEFAIR DR,Unknown,,8090,0,0,2,Fair Oaks Station,,2491,55,80,2.5,14.9,yes
+11023052,1005 LAKEHAVEN DR,Unknown,,8105,0,0,2,Vienna Station,,2503,55,80,2.5,14.9,yes
+21314020,1064 CASSIA WY,Unknown,,6460,0,0,1,Lawrence,,2358,65,100,3.0,14.8,yes
+20451062,365 BEEMER AV,Unknown,,5366,0,0,1,Sunnyvale,,594,75,120,3.5,14.8,yes
+20444038,226 MURPHY AV,Unknown,,6399,0,0,1,Sunnyvale,,1340,65,100,3.0,14.7,yes
+21307056,1009 BLUEBONNET DR,Unknown,,6370,0,0,1,Lawrence,,2603,65,100,3.0,14.6,yes
+16516030,864 MUENDER AV,Unknown,,6350,0,0,1,Sunnyvale,,2207,65,100,3.0,14.6,yes
+16516035,830 MUENDER AV,Unknown,,6350,0,0,1,Sunnyvale,,1858,65,100,3.0,14.6,yes
+16517050,868 LEWIS AV,Unknown,,6345,0,0,1,Sunnyvale,,2315,65,100,3.0,14.6,yes
+16516033,850 MUENDER AV,Unknown,,6350,0,0,1,Sunnyvale,,2057,65,100,3.0,14.6,yes
+16517044,894 LEWIS AV,Unknown,,6345,0,0,1,Sunnyvale,,2605,65,100,3.0,14.6,yes
+16517058,836 LEWIS AV,Unknown,,6345,0,0,1,Sunnyvale,,1935,65,100,3.0,14.6,yes
+16517061,818 LEWIS AV,Unknown,,6344,0,0,1,Sunnyvale,,1794,65,100,3.0,14.6,yes
+16516037,824 MUENDER AV,Unknown,,6350,0,0,1,Sunnyvale,,1758,65,100,3.0,14.6,yes
+16516073,808 MUENDER AV,Unknown,,6350,0,0,1,Sunnyvale,,1608,65,100,3.0,14.6,yes
+11016056,625 LAKEHAVEN DR,Unknown,,7961,0,0,2,Fair Oaks Station,,2400,55,80,2.5,14.6,yes
+11022023,383 GREENLAKE DR,Unknown,,6355,0,0,2,Fair Oaks Station,,1210,65,100,3.0,14.6,yes
+20924052,378 CARROLL ST,Unknown,,6310,0,0,1,Sunnyvale,,2152,65,100,3.0,14.5,yes
+20926001,405 MURPHY AV,Unknown,,6308,0,0,1,Sunnyvale,,2160,65,100,3.0,14.5,yes
+21309030,661 THORNAPPLE DR,Unknown,,6329,0,0,1,Lawrence,,2091,65,100,3.0,14.5,yes
+21309018,1081 CLEMATIS DR,Unknown,,6300,0,0,1,Lawrence,,2082,65,100,3.0,14.5,yes
+21354010,1047 REED TR,Unknown,,5275,0,0,1,Lawrence,,1166,75,120,3.5,14.5,yes
+20441024,314 SCHROEDER ST,Unknown,,6295,0,0,1,Sunnyvale,,2396,65,100,3.0,14.5,yes
+20441039,305 JACKSON ST,Unknown,,6295,0,0,1,Sunnyvale,,2332,65,100,3.0,14.5,yes
+20441028,330 SCHROEDER ST,Unknown,,6295,0,0,1,Sunnyvale,,2616,65,100,3.0,14.5,yes
+20444019,225 SUNNYVALE AV,Unknown,,6299,0,0,1,Sunnyvale,,1380,65,100,3.0,14.5,yes
+20441022,306 SCHROEDER ST,Unknown,,6295,0,0,1,Sunnyvale,,2287,65,100,3.0,14.5,yes
+20441038,309 JACKSON ST,Unknown,,6295,0,0,1,Sunnyvale,,2386,65,100,3.0,14.5,yes
+20441023,310 SCHROEDER ST,Unknown,,6295,0,0,1,Sunnyvale,,2341,65,100,3.0,14.5,yes
+20441025,318 SCHROEDER ST,Unknown,,6295,0,0,1,Sunnyvale,,2451,65,100,3.0,14.5,yes
+20441026,322 SCHROEDER ST,Unknown,,6295,0,0,1,Sunnyvale,,2505,65,100,3.0,14.5,yes
+20441027,326 SCHROEDER ST,Unknown,,6295,0,0,1,Sunnyvale,,2560,65,100,3.0,14.5,yes
+20441036,317 JACKSON ST,Unknown,,6295,0,0,1,Sunnyvale,,2493,65,100,3.0,14.5,yes
+20441035,321 JACKSON ST,Unknown,,6295,0,0,1,Sunnyvale,,2547,65,100,3.0,14.5,yes
+21307044,1010 ASTER AV,Unknown,,6263,0,0,1,Lawrence,,2504,65,100,3.0,14.4,yes
+20442003,310 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2250,65,100,3.0,14.4,yes
+20442017,313 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2340,65,100,3.0,14.4,yes
+20442014,325 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2507,65,100,3.0,14.4,yes
+20442008,330 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2533,65,100,3.0,14.4,yes
+20442019,305 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2229,65,100,3.0,14.4,yes
+20442004,314 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2307,65,100,3.0,14.4,yes
+20442005,318 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2363,65,100,3.0,14.4,yes
+20451065,303 BEEMER AV,Unknown,,5241,0,0,1,Sunnyvale,,615,75,120,3.5,14.4,yes
+20442002,306 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2194,65,100,3.0,14.4,yes
+20442018,309 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2284,65,100,3.0,14.4,yes
+20442016,317 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2395,65,100,3.0,14.4,yes
+20442015,321 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2451,65,100,3.0,14.4,yes
+20442006,322 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2420,65,100,3.0,14.4,yes
+20442007,326 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2476,65,100,3.0,14.4,yes
+20442013,329 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2563,65,100,3.0,14.4,yes
+20442012,333 SCHROEDER ST,Unknown,,6261,0,0,1,Sunnyvale,,2620,65,100,3.0,14.4,yes
+20442009,334 SUNNYVALE AV,Unknown,,6261,0,0,1,Sunnyvale,,2590,65,100,3.0,14.4,yes
+10426036,1158 CHARMWOOD CT,Unknown,,7836,0,0,2,Reamwood Station,,2129,55,80,2.5,14.4,yes
+10426044,1190 DRIFTWOOD CT,Unknown,,7817,0,0,2,Reamwood Station,,1849,55,80,2.5,14.4,yes
+20911054,401 MCKINLEY AV,Unknown,,6250,0,0,1,Sunnyvale,,2201,65,100,3.0,14.3,yes
+20911058,290 BAYVIEW AV,Unknown,,6248,0,0,1,Sunnyvale,,2057,65,100,3.0,14.3,yes
+21312004,703 TIMBERPINE AV,Unknown,,6230,0,0,1,Lawrence,,2475,65,100,3.0,14.3,yes
+21310040,692 THORNAPPLE DR,Unknown,,6224,0,0,1,Lawrence,,2379,65,100,3.0,14.3,yes
+21310052,691 TIMBERPINE AV,Unknown,,6224,0,0,1,Lawrence,,2356,65,100,3.0,14.3,yes
+21310042,680 THORNAPPLE DR,Unknown,,6224,0,0,1,Lawrence,,2257,65,100,3.0,14.3,yes
+21310041,686 THORNAPPLE DR,Unknown,,6223,0,0,1,Lawrence,,2318,65,100,3.0,14.3,yes
+20448023,2 OAK CT,Unknown,,6250,0,0,1,Sunnyvale,,1475,65,100,3.0,14.3,yes
+20451035,290 FRANCES ST,Unknown,,5200,0,0,1,Sunnyvale,,869,75,120,3.5,14.3,yes
+16525040,822 SHIRLEY AV,Unknown,,6226,0,0,1,Sunnyvale,,2285,65,100,3.0,14.3,yes
+16525050,825 LORI AV,Unknown,,6218,0,0,1,Sunnyvale,,2244,65,100,3.0,14.3,yes
+16512031,253 WAVERLY ST,Unknown,,6241,0,0,1,Sunnyvale,,1770,65,100,3.0,14.3,yes
+11012082,382 GARNER DR,Unknown,,7778,0,0,2,Moffett Park Station,,2080,55,80,2.5,14.3,yes
+11022020,389 GREENLAKE DR,Unknown,,6246,0,0,2,Fair Oaks Station,,1242,65,100,3.0,14.3,yes
+10427023,1274 ORTIZ CT,Unknown,,7763,0,0,2,Reamwood Station,,1600,55,80,2.5,14.3,yes
+21314017,640 SPRUCE DR,Unknown,,6200,0,0,1,Lawrence,,2497,65,100,3.0,14.2,yes
+21307045,1012 ASTER AV,Unknown,,6200,0,0,1,Lawrence,,2447,65,100,3.0,14.2,yes
+21309066,663 STARBUSH DR,Unknown,,6200,0,0,1,Lawrence,,2629,65,100,3.0,14.2,yes
+21314025,639 SPRUCE DR,Unknown,,6200,0,0,1,Lawrence,,2589,65,100,3.0,14.2,yes
+21314019,632 SPRUCE DR,Unknown,,6201,0,0,1,Lawrence,,2405,65,100,3.0,14.2,yes
+21317004,1057 CASSIA WY,Unknown,,6200,0,0,1,Lawrence,,2365,65,100,3.0,14.2,yes
+21307051,1025 BLUEBONNET DR,Unknown,,6200,0,0,1,Lawrence,,2317,65,100,3.0,14.2,yes
+21307043,1008 ASTER AV,Unknown,,6178,0,0,1,Lawrence,,2563,65,100,3.0,14.2,yes
+21307047,1020 ASTER AV,Unknown,,6200,0,0,1,Lawrence,,2332,65,100,3.0,14.2,yes
+21309028,1086 CLEMATIS DR,Unknown,,6200,0,0,1,Lawrence,,2137,65,100,3.0,14.2,yes
+21309025,1080 CLEMATIS DR,Unknown,,6200,0,0,1,Lawrence,,2224,65,100,3.0,14.2,yes
+21314026,645 SPRUCE DR,Unknown,,6200,0,0,1,Lawrence,,2633,65,100,3.0,14.2,yes
+21309050,1087 FUCHSIA DR,Unknown,,6130,0,0,1,Lawrence,,2412,65,100,3.0,14.1,yes
+21310057,684 TIMBERPINE AV,Unknown,,6130,0,0,1,Lawrence,,2185,65,100,3.0,14.1,yes
+21309079,638 STARBUSH DR,Unknown,,6140,0,0,1,Lawrence,,2280,65,100,3.0,14.1,yes
+21310027,636 TORREYA AV,Unknown,,6154,0,0,1,Lawrence,,1691,65,100,3.0,14.1,yes
+21310016,695 TORREYA AV,Unknown,,6144,0,0,1,Lawrence,,2338,65,100,3.0,14.1,yes
+20448024,1 OAK CT,Unknown,,6162,0,0,1,Sunnyvale,,1512,65,100,3.0,14.1,yes
+10425047,1187 REDROCK CT,Unknown,,7677,0,0,2,Reamwood Station,,2515,55,80,2.5,14.1,yes
+21309086,1071 CASSIA WY,Unknown,,6100,0,0,1,Lawrence,,2174,65,100,3.0,14.0,yes
+21307040,1002 ASTER AV,Unknown,,6113,0,0,1,Lawrence,,2621,65,100,3.0,14.0,yes
+21309011,1095 CLEMATIS DR,Unknown,,6105,0,0,1,Lawrence,,1910,65,100,3.0,14.0,yes
+20449015,124 MURPHY AV,Unknown,,5088,0,0,1,Sunnyvale,,333,75,120,3.5,14.0,yes
+20449016,126 MURPHY AV,Unknown,,5087,0,0,1,Sunnyvale,,364,75,120,3.5,14.0,yes
+20451048,204 FRANCES ST,Unknown,,5079,0,0,1,Sunnyvale,,649,75,120,3.5,14.0,yes
+10427062,1256 PECOS WY,Unknown,,7598,0,0,2,Reamwood Station,,1675,55,80,2.5,14.0,yes
+20926026,415 SUNNYVALE AV,Unknown,,6049,0,0,1,Sunnyvale,,2246,65,100,3.0,13.9,yes
+20924028,372 MCKINLEY AV,Unknown,,6050,0,0,1,Sunnyvale,,1970,65,100,3.0,13.9,yes
+20926028,431 SUNNYVALE AV,Unknown,,6051,0,0,1,Sunnyvale,,2344,65,100,3.0,13.9,yes
+21309082,620 STARBUSH DR,Unknown,,6035,0,0,1,Lawrence,,2135,65,100,3.0,13.9,yes
+21310030,659 TOYON AV,Unknown,,6049,0,0,1,Lawrence,,1794,65,100,3.0,13.9,yes
+21310025,660 TORREYA AV,Unknown,,6049,0,0,1,Lawrence,,1813,65,100,3.0,13.9,yes
+11009023,1099 BRADFORD DR,Unknown,,7560,0,0,2,Moffett Park Station,,2078,55,80,2.5,13.9,yes
+11021125,727 LAKEFAIR DR,Unknown,,7583,0,0,2,Fair Oaks Station,,2315,55,80,2.5,13.9,yes
+21312057,715 TORREYA AV,Unknown,,6001,0,0,1,Lawrence,,2576,65,100,3.0,13.8,yes
+21312071,710 TORREYA AV,Unknown,,6001,0,0,1,Lawrence,,2489,65,100,3.0,13.8,yes
+21312069,718 TORREYA AV,Unknown,,6001,0,0,1,Lawrence,,2608,65,100,3.0,13.8,yes
+20924056,346 CARROLL ST,Unknown,,6010,0,0,1,Sunnyvale,,1978,65,100,3.0,13.8,yes
+20925013,264 MCKINLEY AV,Unknown,,6024,0,0,1,Sunnyvale,,1725,65,100,3.0,13.8,yes
+20924017,402 FLORA VISTA AV,Unknown,,6013,0,0,1,Sunnyvale,,2439,65,100,3.0,13.8,yes
+20911033,418 BRYAN AV,Unknown,,6001,0,0,1,Sunnyvale,,2115,65,100,3.0,13.8,yes
+20904013,230 BAYVIEW AV,Unknown,,6000,0,0,1,Sunnyvale,,1772,65,100,3.0,13.8,yes
+21309047,1084 CORNFLOWER CT,Unknown,,6000,0,0,1,Lawrence,,2361,65,100,3.0,13.8,yes
+21309037,1079 CORNFLOWER CT,Unknown,,6000,0,0,1,Lawrence,,2308,65,100,3.0,13.8,yes
+21309054,1079 FUCHSIA DR,Unknown,,6000,0,0,1,Lawrence,,2500,65,100,3.0,13.8,yes
+21309032,665 THORNAPPLE DR,Unknown,,6002,0,0,1,Lawrence,,2202,65,100,3.0,13.8,yes
+21309033,1087 CORNFLOWER CT,Unknown,,6026,0,0,1,Lawrence,,2204,65,100,3.0,13.8,yes
+21309044,1078 CORNFLOWER CT,Unknown,,6000,0,0,1,Lawrence,,2434,65,100,3.0,13.8,yes
+21309009,657 TIMBERPINE AV,Unknown,,6003,0,0,1,Lawrence,,1886,65,100,3.0,13.8,yes
+21312077,719 TOYON AV,Unknown,,6021,0,0,1,Lawrence,,2595,65,100,3.0,13.8,yes
+21309055,1077 FUCHSIA DR,Unknown,,6000,0,0,1,Lawrence,,2524,65,100,3.0,13.8,yes
+21312056,719 TORREYA AV,Unknown,,6001,0,0,1,Lawrence,,2635,65,100,3.0,13.8,yes
+20449028,196 MURPHY AV,Unknown,,5001,0,0,1,Sunnyvale,,983,75,120,3.5,13.8,yes
+20450053,311 ANGEL AV,Unknown,,5000,0,0,1,Sunnyvale,,255,75,120,3.5,13.8,yes
+20451058,323 BEEMER AV,Unknown,,5000,0,0,1,Sunnyvale,,588,75,120,3.5,13.8,yes
+20450052,305 ANGEL AV,Unknown,,5000,0,0,1,Sunnyvale,,279,75,120,3.5,13.8,yes
+20450049,167 TAAFFE ST,Unknown,,5000,0,0,1,Sunnyvale,,349,75,120,3.5,13.8,yes
+20449027,194 MURPHY AV,Unknown,,5001,0,0,1,Sunnyvale,,935,75,120,3.5,13.8,yes
+20451040,199 MURPHY AV,Unknown,,5000,0,0,1,Sunnyvale,,992,75,120,3.5,13.8,yes
+20449026,190 MURPHY AV,Unknown,,5000,0,0,1,Sunnyvale,,887,75,120,3.5,13.8,yes
+20449029,110 CALIFORNIA AV,Unknown,,5000,0,0,1,Sunnyvale,,1031,75,120,3.5,13.8,yes
+16512025,203 WAVERLY ST,Unknown,,6000,0,0,1,Sunnyvale,,1568,65,100,3.0,13.8,yes
+16512064,244 WAVERLY ST,Unknown,,5992,0,0,1,Sunnyvale,,1620,65,100,3.0,13.8,yes
+10426041,1178 DRIFTWOOD CT,Unknown,,7510,0,0,2,Reamwood Station,,1938,55,80,2.5,13.8,yes
+20924066,347 FLORA VISTA AV,Unknown,,5955,0,0,1,Sunnyvale,,2124,65,100,3.0,13.7,yes
+20924027,318 FLORA VISTA AV,Unknown,,5988,0,0,1,Sunnyvale,,2058,65,100,3.0,13.7,yes
+20449062,131 ANCHOR BAY TR,Unknown,,4984,0,0,1,Sunnyvale,,608,75,120,3.5,13.7,yes
+20451045,105 BEEMER AV,Unknown,,4955,0,0,1,Sunnyvale,,683,75,120,3.5,13.7,yes
+10425048,1181 REDROCK CT,Unknown,,7463,0,0,2,Reamwood Station,,2548,55,80,2.5,13.7,yes
+11016121,298 HIDDENLAKE DR,Unknown,,7433,0,0,2,Fair Oaks Station,,2433,55,80,2.5,13.7,yes
+10427064,1270 PECOS WY,Unknown,,7442,0,0,2,Reamwood Station,,1561,55,80,2.5,13.7,yes
+20904017,420 WASHINGTON AV,Unknown,,5912,0,0,1,Sunnyvale,,1692,65,100,3.0,13.6,yes
+11023046,1156 STONYLAKE CT,Unknown,,7421,0,0,2,Vienna Station,,1966,55,80,2.5,13.6,yes
+11023020,1177 VALELAKE CT,Unknown,,7431,0,0,2,Vienna Station,,1766,55,80,2.5,13.6,yes
+10427083,1275 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1256,65,100,3.0,13.6,yes
+10427084,1271 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1259,65,100,3.0,13.6,yes
+10427086,1263 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1272,65,100,3.0,13.6,yes
+10427089,1251 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1310,65,100,3.0,13.6,yes
+10427087,1259 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1282,65,100,3.0,13.6,yes
+10427085,1267 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1264,65,100,3.0,13.6,yes
+10427082,1279 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1255,65,100,3.0,13.6,yes
+10427081,1283 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1256,65,100,3.0,13.6,yes
+16514054,167 MATHILDA AV,Unknown,,4914,0,0,1,Sunnyvale,,708,75,120,3.5,13.5,yes
+10426066,1168 BLAZINGWOOD DR,Unknown,,7374,0,0,2,Vienna Station,,2223,55,80,2.5,13.5,yes
+11021131,711 LOTUSLAKE CT,Unknown,,7324,0,0,2,Fair Oaks Station,,2227,55,80,2.5,13.5,yes
+20924031,398 MCKINLEY AV,Unknown,,5851,0,0,1,Sunnyvale,,2075,65,100,3.0,13.4,yes
+21311035,1125 COLUMBINE AV,Unknown,,5850,0,0,1,Lawrence,,1548,65,100,3.0,13.4,yes
+21311044,1126 REED AV,Unknown,,5850,0,0,1,Lawrence,,1453,65,100,3.0,13.4,yes
+21311030,1157 COLUMBINE AV,Unknown,,5850,0,0,1,Lawrence,,1489,65,100,3.0,13.4,yes
+21311032,1145 COLUMBINE AV,Unknown,,5850,0,0,1,Lawrence,,1506,65,100,3.0,13.4,yes
+21311031,1151 COLUMBINE AV,Unknown,,5850,0,0,1,Lawrence,,1496,65,100,3.0,13.4,yes
+21311033,1139 COLUMBINE AV,Unknown,,5850,0,0,1,Lawrence,,1518,65,100,3.0,13.4,yes
+21311036,1119 COLUMBINE AV,Unknown,,5850,0,0,1,Lawrence,,1566,65,100,3.0,13.4,yes
+10426028,1126 BREEZEWOOD CT,Unknown,,7319,0,0,2,Vienna Station,,2221,55,80,2.5,13.4,yes
+10426026,1118 BREEZEWOOD CT,Unknown,,7315,0,0,2,Vienna Station,,2104,55,80,2.5,13.4,yes
+11023092,1181 SKYLAKE CT,Unknown,,7323,0,0,2,Vienna Station,,1632,55,80,2.5,13.4,yes
+21311014,673 VINEMAPLE AV,Unknown,,5785,0,0,1,Lawrence,,1966,65,100,3.0,13.3,yes
+21311016,681 VINEMAPLE AV,Unknown,,5785,0,0,1,Lawrence,,2096,65,100,3.0,13.3,yes
+20448022,3 OAK CT,Unknown,,5810,0,0,1,Sunnyvale,,1454,65,100,3.0,13.3,yes
+21310026,648 TORREYA AV,Unknown,,5761,0,0,1,Lawrence,,1754,65,100,3.0,13.2,yes
+21310003,648 TIMBERPINE AV,Unknown,,5761,0,0,1,Lawrence,,1828,65,100,3.0,13.2,yes
+20445053,238 JACKSON ST,Unknown,,5751,0,0,1,Sunnyvale,,1901,65,100,3.0,13.2,yes
+20445050,206 JACKSON ST,Unknown,,5750,0,0,1,Sunnyvale,,1787,65,100,3.0,13.2,yes
+20445051,218 JACKSON ST,Unknown,,5751,0,0,1,Sunnyvale,,1824,65,100,3.0,13.2,yes
+20445055,254 JACKSON ST,Unknown,,5751,0,0,1,Sunnyvale,,1980,65,100,3.0,13.2,yes
+20445052,226 JACKSON ST,Unknown,,5751,0,0,1,Sunnyvale,,1863,65,100,3.0,13.2,yes
+20445054,246 JACKSON ST,Unknown,,5751,0,0,1,Sunnyvale,,1941,65,100,3.0,13.2,yes
+20445043,225 BAYVIEW AV,Unknown,,5751,0,0,1,Sunnyvale,,1975,65,100,3.0,13.2,yes
+20445056,262 JACKSON ST,Unknown,,5751,0,0,1,Sunnyvale,,2021,65,100,3.0,13.2,yes
+20445042,231 BAYVIEW AV,Unknown,,5751,0,0,1,Sunnyvale,,2013,65,100,3.0,13.2,yes
+20445046,213 BAYVIEW AV,Unknown,,5751,0,0,1,Sunnyvale,,1865,65,100,3.0,13.2,yes
+20445045,217 BAYVIEW AV,Unknown,,5751,0,0,1,Sunnyvale,,1901,65,100,3.0,13.2,yes
+20445044,221 BAYVIEW AV,Unknown,,5751,0,0,1,Sunnyvale,,1938,65,100,3.0,13.2,yes
+20445041,251 BAYVIEW AV,Unknown,,5751,0,0,1,Sunnyvale,,2052,65,100,3.0,13.2,yes
+20445040,261 BAYVIEW AV,Unknown,,5751,0,0,1,Sunnyvale,,2090,65,100,3.0,13.2,yes
+10425049,1177 REDROCK CT,Unknown,,7206,0,0,2,Reamwood Station,,2602,55,80,2.5,13.2,yes
+11023060,1102 SILVERLAKE DR,Unknown,,7193,0,0,2,Vienna Station,,2546,55,80,2.5,13.2,yes
+20924006,320 IOWA AV,Unknown,,5688,0,0,1,Sunnyvale,,2396,65,100,3.0,13.1,yes
+16512066,228 WAVERLY ST,Unknown,,5698,0,0,1,Sunnyvale,,1545,65,100,3.0,13.1,yes
+10427015,1186 FAIRWOOD AV,Unknown,,7109,0,0,2,Reamwood Station,,1799,55,80,2.5,13.1,yes
+20924007,324 IOWA AV,Unknown,,5679,0,0,1,Sunnyvale,,2424,65,100,3.0,13.0,yes
+20911030,417 BRYAN AV,Unknown,,5658,0,0,1,Sunnyvale,,1989,65,100,3.0,13.0,yes
+20444007,219 JACKSON ST,Unknown,,5674,0,0,1,Sunnyvale,,1723,65,100,3.0,13.0,yes
+20444006,227 JACKSON ST,Unknown,,5673,0,0,1,Sunnyvale,,1763,65,100,3.0,13.0,yes
+20444005,239 JACKSON ST,Unknown,,5673,0,0,1,Sunnyvale,,1804,65,100,3.0,13.0,yes
+20444004,255 JACKSON ST,Unknown,,5673,0,0,1,Sunnyvale,,1887,65,100,3.0,13.0,yes
+20444042,263 JACKSON ST,Unknown,,5673,0,0,1,Sunnyvale,,1929,65,100,3.0,13.0,yes
+20444002,275 JACKSON ST,Unknown,,5673,0,0,1,Sunnyvale,,1972,65,100,3.0,13.0,yes
+20444040,279 JACKSON ST,Unknown,,5674,0,0,1,Sunnyvale,,2015,65,100,3.0,13.0,yes
+20445039,267 BAYVIEW AV,Unknown,,5665,0,0,1,Sunnyvale,,2130,65,100,3.0,13.0,yes
+20445057,274 JACKSON ST,Unknown,,5664,0,0,1,Sunnyvale,,2061,65,100,3.0,13.0,yes
+11009022,397 BRADFORD DR,Unknown,,7090,0,0,2,Moffett Park Station,,2130,55,80,2.5,13.0,yes
+11012083,1003 BRADFORD DR,Unknown,,7063,0,0,2,Moffett Park Station,,1988,55,80,2.5,13.0,yes
+11009036,1098 BRADFORD DR,Unknown,,7051,0,0,2,Moffett Park Station,,2209,55,80,2.5,13.0,yes
+16540022,,Government,,7095,0,0,2,Moffett Park Station,,1827,55,80,2.5,13.0,no (public or institutional)
+10427021,1266 ORTIZ CT,Unknown,,7056,0,0,2,Reamwood Station,,1548,55,80,2.5,13.0,yes
+21311009,672 VINEMAPLE AV,Unknown,,5640,0,0,1,Lawrence,,1941,65,100,3.0,12.9,yes
+20445068,446 BANNING AV,Unknown,,5601,0,0,1,Sunnyvale,,2493,65,100,3.0,12.9,yes
+11023016,1199 VALELAKE CT,Unknown,,7014,0,0,2,Vienna Station,,1576,55,80,2.5,12.9,yes
+21310032,667 TOYON AV,Unknown,,5569,0,0,1,Lawrence,,1913,65,100,3.0,12.8,yes
+21310018,688 TORREYA AV,Unknown,,5568,0,0,1,Lawrence,,2215,65,100,3.0,12.8,yes
+21310036,683 TOYON AV,Unknown,,5569,0,0,1,Lawrence,,2142,65,100,3.0,12.8,yes
+21310017,692 TORREYA AV,Unknown,,5562,0,0,1,Lawrence,,2272,65,100,3.0,12.8,yes
+21310024,664 TORREYA AV,Unknown,,5569,0,0,1,Lawrence,,1874,65,100,3.0,12.8,yes
+20449073,140 CALIFORNIA AV,Unknown,,4663,0,0,1,Sunnyvale,,1087,75,120,3.5,12.8,yes
+16512015,280 PASTORIA AV,Unknown,,5590,0,0,1,Sunnyvale,,1969,65,100,3.0,12.8,yes
+16512016,274 PASTORIA AV,Unknown,,5590,0,0,1,Sunnyvale,,1933,65,100,3.0,12.8,yes
+10426043,1186 DRIFTWOOD CT,Unknown,,6996,0,0,2,Reamwood Station,,1916,55,80,2.5,12.8,yes
+11023102,1170 SKYLAKE CT,Unknown,,6976,0,0,2,Vienna Station,,1688,55,80,2.5,12.8,yes
+11023090,1197 SKYLAKE CT,Unknown,,6996,0,0,2,Vienna Station,,1518,55,80,2.5,12.8,yes
+21311006,1144 CROCUS CT,Unknown,,5548,0,0,1,Lawrence,,2078,65,100,3.0,12.7,yes
+21311026,664 TOYON AV,Unknown,,5544,0,0,1,Lawrence,,1837,65,100,3.0,12.7,yes
+20451061,343 BEEMER AV,Unknown,,4600,0,0,1,Sunnyvale,,585,75,120,3.5,12.7,yes
+20448034,206 CALIFORNIA AV,Unknown,,4606,0,0,1,Sunnyvale,,1298,75,120,3.5,12.7,yes
+20451060,347 BEEMER AV,Unknown,,4600,0,0,1,Sunnyvale,,585,75,120,3.5,12.7,yes
+11021001,379 GREENLAKE DR,Unknown,,5537,0,0,2,Fair Oaks Station,,1278,65,100,3.0,12.7,yes
+11012039,,Government,,6912,0,0,2,Moffett Park Station,,2494,55,80,2.5,12.7,no (public or institutional)
+11021102,302 LAKECHIME DR,Unknown,,6921,0,0,2,Fair Oaks Station,,2258,55,80,2.5,12.7,yes
+11021051,302 HIDDENLAKE DR,Unknown,,6921,0,0,2,Fair Oaks Station,,2149,55,80,2.5,12.7,yes
+20924010,461 FLORA VISTA AV,Unknown,,5481,0,0,1,Sunnyvale,,2618,65,100,3.0,12.6,yes
+21310015,691 TORREYA AV,Unknown,,5501,0,0,1,Lawrence,,2285,65,100,3.0,12.6,yes
+21311021,684 TOYON AV,Unknown,,5510,0,0,1,Lawrence,,2125,65,100,3.0,12.6,yes
+21310012,679 TORREYA AV,Unknown,,5501,0,0,1,Lawrence,,2125,65,100,3.0,12.6,yes
+21310014,687 TORREYA AV,Unknown,,5501,0,0,1,Lawrence,,2231,65,100,3.0,12.6,yes
+21310009,667 TORREYA AV,Unknown,,5501,0,0,1,Lawrence,,1966,65,100,3.0,12.6,yes
+21311020,688 TOYON AV,Unknown,,5510,0,0,1,Lawrence,,2182,65,100,3.0,12.6,yes
+20445048,285 CALIFORNIA AV,Unknown,,5502,0,0,1,Sunnyvale,,1752,65,100,3.0,12.6,yes
+10425041,1198 PRESCOTT AV,Unknown,,6856,0,0,2,Reamwood Station,,2255,55,80,2.5,12.6,yes
+20904030,451 WASHINGTON AV,Unknown,,5434,0,0,1,Sunnyvale,,1859,65,100,3.0,12.5,yes
+20904035,190 BAYVIEW AV,Unknown,,5434,0,0,1,Sunnyvale,,1615,65,100,3.0,12.5,yes
+20451050,351 BEEMER AV,Unknown,,4546,0,0,1,Sunnyvale,,672,75,120,3.5,12.5,yes
+11009037,1099 COLTON AV,Unknown,,6812,0,0,2,Moffett Park Station,,2290,55,80,2.5,12.5,yes
+10425016,1119 BLAZINGWOOD DR,Unknown,,6815,0,0,2,Vienna Station,,2561,55,80,2.5,12.5,yes
+10426072,1198 BLAZINGWOOD DR,Unknown,,6820,0,0,2,Vienna Station,,1958,55,80,2.5,12.5,yes
+11016139,718 LYRELAKE CT,Unknown,,6821,0,0,2,Fair Oaks Station,,2637,55,80,2.5,12.5,yes
+11022026,685 LAKEBIRD DR,Unknown,,6820,0,0,2,Fair Oaks Station,,1457,55,80,2.5,12.5,yes
+20924094,397 BAYVIEW AV,Unknown,,5399,0,0,1,Sunnyvale,,2521,65,100,3.0,12.4,yes
+20911007,452 LINCOLN AV,Unknown,,5396,0,0,1,Sunnyvale,,2044,65,100,3.0,12.4,yes
+20911006,444 LINCOLN AV,Unknown,,5396,0,0,1,Sunnyvale,,2002,65,100,3.0,12.4,yes
+20904010,445 LINCOLN AV,Unknown,,5400,0,0,1,Sunnyvale,,1924,65,100,3.0,12.4,yes
+20924039,383 BAYVIEW AV,Unknown,,5389,0,0,1,Sunnyvale,,2434,65,100,3.0,12.4,yes
+20924037,367 BAYVIEW AV,Unknown,,5400,0,0,1,Sunnyvale,,2350,65,100,3.0,12.4,yes
+20904021,450 WASHINGTON AV,Unknown,,5400,0,0,1,Sunnyvale,,1920,65,100,3.0,12.4,yes
+21354014,1057 REED TR,Unknown,,5388,0,0,1,Lawrence,,1421,65,100,3.0,12.4,yes
+20451051,275 BEEMER AV,Unknown,,4508,0,0,1,Sunnyvale,,635,75,120,3.5,12.4,yes
+20445049,281 CALIFORNIA AV,Unknown,,5413,0,0,1,Sunnyvale,,1722,65,100,3.0,12.4,yes
+16514038,164 CHARLES ST,Unknown,,4498,0,0,1,Sunnyvale,,733,75,120,3.5,12.4,yes
+10425045,1127 FAIRWOOD AV,Unknown,,6738,0,0,2,Reamwood Station,,2537,55,80,2.5,12.4,yes
+11016123,658 LAKEFAIR DR,Unknown,,6756,0,0,2,Fair Oaks Station,,2274,55,80,2.5,12.4,yes
+20924098,414 FLORA VISTA AV,Unknown,,5351,0,0,1,Sunnyvale,,2599,65,100,3.0,12.3,yes
+20924021,368 FLORA VISTA AV,Unknown,,5350,0,0,1,Sunnyvale,,2292,65,100,3.0,12.3,yes
+16515003,180 PASTORIA AV,Unknown,,5358,0,0,1,Sunnyvale,,1526,65,100,3.0,12.3,yes
+11009024,1087 BRADFORD DR,Unknown,,6672,0,0,2,Moffett Park Station,,2056,55,80,2.5,12.3,yes
+11010015,1097 DUNCAN AV,Unknown,,6714,0,0,2,Moffett Park Station,,2598,55,80,2.5,12.3,yes
+10425023,1102 PRESCOTT AV,Unknown,,6696,0,0,2,Vienna Station,,2581,55,80,2.5,12.3,yes
+10425100,1199 PRESCOTT AV,Unknown,,6724,0,0,2,Reamwood Station,,2097,55,80,2.5,12.3,yes
+11023039,1118 STONYLAKE CT,Unknown,,6722,0,0,2,Vienna Station,,2330,55,80,2.5,12.3,yes
+11023041,1128 STONYLAKE CT,Unknown,,6724,0,0,2,Vienna Station,,2262,55,80,2.5,12.3,yes
+11024025,898 LAKEBIRD DR,Unknown,,6673,0,0,2,Vienna Station,,1509,55,80,2.5,12.3,yes
+10427014,1217 PECOS WY,Unknown,,6723,0,0,2,Reamwood Station,,1723,55,80,2.5,12.3,yes
+10427007,1248 PALAMOS AV,Unknown,,6707,0,0,2,Reamwood Station,,1491,55,80,2.5,12.3,yes
+20924062,321 FLORA VISTA AV,Unknown,,5301,0,0,1,Sunnyvale,,1976,65,100,3.0,12.2,yes
+20450010,111 TAAFFE ST,Unknown,,3325,0,0,1,Sunnyvale,,113,95,160,4.5,12.2,yes
+20433024,107 WALNUT AV,Unknown,,5334,0,0,1,Sunnyvale,,2231,65,100,3.0,12.2,yes
+10425081,1102 PECOS WY,Unknown,,6635,0,0,2,Vienna Station,,2346,55,80,2.5,12.2,yes
+10427027,1292 ORTIZ CT,Unknown,,6654,0,0,2,Reamwood Station,,1426,55,80,2.5,12.2,yes
+20904032,433 WASHINGTON AV,Unknown,,5273,0,0,1,Sunnyvale,,1767,65,100,3.0,12.1,yes
+20449059,143 ANCHOR BAY TR,Unknown,,4387,0,0,1,Sunnyvale,,583,75,120,3.5,12.1,yes
+20448015,10 OAK CT,Unknown,,5263,0,0,1,Sunnyvale,,1376,65,100,3.0,12.1,yes
+20451038,154 CALIFORNIA AV,Unknown,,4400,0,0,1,Sunnyvale,,922,75,120,3.5,12.1,yes
+20451037,174 CALIFORNIA AV,Unknown,,4400,0,0,1,Sunnyvale,,916,75,120,3.5,12.1,yes
+20430012,177 ARQUES AV,Unknown,,5273,0,0,1,Sunnyvale,,1969,65,100,3.0,12.1,yes
+10426034,1150 CHARMWOOD CT,Unknown,,6610,0,0,2,Reamwood Station,,2118,55,80,2.5,12.1,yes
+11022017,397 GREENLAKE DR,Unknown,,6600,0,0,2,Fair Oaks Station,,1405,55,80,2.5,12.1,yes
+11024037,805 LAKECHIME DR,Unknown,,6565,0,0,2,Vienna Station,,1715,55,80,2.5,12.1,yes
+10427068,1130 MANZANO WY,Unknown,,6568,0,0,2,Reamwood Station,,1867,55,80,2.5,12.1,yes
+10427077,1192 MANZANO WY,Unknown,,6597,0,0,2,Reamwood Station,,1372,55,80,2.5,12.1,yes
+20433023,315 STOWELL AV,Unknown,,5245,0,0,1,Sunnyvale,,2233,65,100,3.0,12.0,yes
+20431023,301 ORCHARD AV,Unknown,,5245,0,0,1,Sunnyvale,,2199,65,100,3.0,12.0,yes
+20450011,105 TAAFFE ST,Unknown,,3279,0,0,1,Sunnyvale,,97,95,160,4.5,12.0,yes
+20433025,300 ORCHARD AV,Unknown,,5248,0,0,1,Sunnyvale,,2221,65,100,3.0,12.0,yes
+11016048,654 GREENLAKE DR,Unknown,,6557,0,0,2,Fair Oaks Station,,2232,55,80,2.5,12.0,yes
+11024044,855 LAKEHAVEN DR,Unknown,,6509,0,0,2,Vienna Station,,2531,55,80,2.5,12.0,yes
+11021108,700 LAKECHIME DR,Unknown,,6534,0,0,2,Fair Oaks Station,,2008,55,80,2.5,12.0,yes
+10427034,1293 PRESCOTT AV,Unknown,,6549,0,0,2,Reamwood Station,,1685,55,80,2.5,12.0,yes
+20911069,252 BAYVIEW AV,Unknown,,5175,0,0,1,Sunnyvale,,1890,65,100,3.0,11.9,yes
+20434037,308 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2164,65,100,3.0,11.9,yes
+20434025,325 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2434,65,100,3.0,11.9,yes
+20434042,324 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2423,65,100,3.0,11.9,yes
+20434024,329 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2485,65,100,3.0,11.9,yes
+20434035,302 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2061,65,100,3.0,11.9,yes
+20433021,323 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2363,65,100,3.0,11.9,yes
+20434043,328 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2475,65,100,3.0,11.9,yes
+20434022,335 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2588,65,100,3.0,11.9,yes
+20433032,332 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2603,65,100,3.0,11.9,yes
+20433027,310 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2347,65,100,3.0,11.9,yes
+20434032,303 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2073,65,100,3.0,11.9,yes
+20434036,304 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2112,65,100,3.0,11.9,yes
+20434030,309 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2176,65,100,3.0,11.9,yes
+20434028,315 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2279,65,100,3.0,11.9,yes
+20434045,334 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2578,65,100,3.0,11.9,yes
+20433029,318 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2450,65,100,3.0,11.9,yes
+20434040,318 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2319,65,100,3.0,11.9,yes
+20433018,333 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2519,65,100,3.0,11.9,yes
+20431019,319 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2428,65,100,3.0,11.9,yes
+20434046,338 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2630,65,100,3.0,11.9,yes
+20433031,328 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2552,65,100,3.0,11.9,yes
+20434026,323 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2382,65,100,3.0,11.9,yes
+20431021,311 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2325,65,100,3.0,11.9,yes
+20433030,324 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2501,65,100,3.0,11.9,yes
+20431017,329 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2532,65,100,3.0,11.9,yes
+20434031,305 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2124,65,100,3.0,11.9,yes
+20434029,313 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2227,65,100,3.0,11.9,yes
+20434038,312 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2216,65,100,3.0,11.9,yes
+20434039,314 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2268,65,100,3.0,11.9,yes
+20434027,319 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2330,65,100,3.0,11.9,yes
+20433022,319 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2311,65,100,3.0,11.9,yes
+20434041,322 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2371,65,100,3.0,11.9,yes
+20433026,306 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2296,65,100,3.0,11.9,yes
+20431022,307 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2274,65,100,3.0,11.9,yes
+20433020,325 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2415,65,100,3.0,11.9,yes
+20433028,314 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2398,65,100,3.0,11.9,yes
+20434023,333 MURPHY AV,Unknown,,5200,0,0,1,Sunnyvale,,2537,65,100,3.0,11.9,yes
+20433019,329 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2467,65,100,3.0,11.9,yes
+20434044,332 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2527,65,100,3.0,11.9,yes
+20431020,315 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2377,65,100,3.0,11.9,yes
+20433017,335 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2571,65,100,3.0,11.9,yes
+20431018,325 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2480,65,100,3.0,11.9,yes
+20433016,339 STOWELL AV,Unknown,,5200,0,0,1,Sunnyvale,,2622,65,100,3.0,11.9,yes
+20431016,333 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2583,65,100,3.0,11.9,yes
+20431015,337 ORCHARD AV,Unknown,,5200,0,0,1,Sunnyvale,,2635,65,100,3.0,11.9,yes
+10428041,1224 MANZANO WY,Unknown,,6479,0,0,2,Reamwood Station,,2636,55,80,2.5,11.9,yes
+10428020,1298 PRESCOTT AV,Unknown,,6472,0,0,2,Reamwood Station,,1853,55,80,2.5,11.9,yes
+10427008,1241 PECOS WY,Unknown,,6461,0,0,2,Reamwood Station,,1569,55,80,2.5,11.9,yes
+20923023,400 SOUTHWOOD AV,Unknown,,5141,0,0,1,Sunnyvale,,2488,65,100,3.0,11.8,yes
+20448014,11 OAK CT,Unknown,,5125,0,0,1,Sunnyvale,,1415,65,100,3.0,11.8,yes
+10427052,1202 PECOS WY,Unknown,,6409,0,0,2,Reamwood Station,,1935,55,80,2.5,11.8,yes
+10426039,1170 CHARMWOOD CT,Unknown,,6420,0,0,2,Reamwood Station,,1957,55,80,2.5,11.8,yes
+10425118,1101 PRESCOTT AV,Unknown,,6439,0,0,2,Vienna Station,,2433,55,80,2.5,11.8,yes
+20449058,147 ANCHOR BAY TR,Unknown,,4253,0,0,1,Sunnyvale,,654,75,120,3.5,11.7,yes
+20434033,103 ARQUES AV,Unknown,,5112,0,0,1,Sunnyvale,,2022,65,100,3.0,11.7,yes
+20434034,111 ARQUES AV,Unknown,,5114,0,0,1,Sunnyvale,,2011,65,100,3.0,11.7,yes
+10428002,1202 PRESCOTT AV,Unknown,,6390,0,0,2,Reamwood Station,,2181,55,80,2.5,11.7,yes
+11016142,728 LYRELAKE CT,Unknown,,6383,0,0,2,Fair Oaks Station,,2604,55,80,2.5,11.7,yes
+11022005,723 LAKEBIRD DR,Unknown,,6363,0,0,2,Fair Oaks Station,,1974,55,80,2.5,11.7,yes
+10427035,1287 PRESCOTT AV,Unknown,,6349,0,0,2,Reamwood Station,,1691,55,80,2.5,11.7,yes
+20451059,325 BEEMER AV,Unknown,,4200,0,0,1,Sunnyvale,,687,75,120,3.5,11.6,yes
+10426033,1146 CHARMWOOD CT,Unknown,,6298,0,0,2,Reamwood Station,,2077,55,80,2.5,11.6,yes
+10426065,1107 PECOS WY,Unknown,,6318,0,0,2,Vienna Station,,2238,55,80,2.5,11.6,yes
+10426049,1199 PECOS WY,Unknown,,6330,0,0,2,Reamwood Station,,1881,55,80,2.5,11.6,yes
+11023071,1157 STONYLAKE CT,Unknown,,6331,0,0,2,Vienna Station,,1952,55,80,2.5,11.6,yes
+11021065,700 LAKEBIRD DR,Unknown,,6341,0,0,2,Fair Oaks Station,,1684,55,80,2.5,11.6,yes
+11022013,701 LAKEBIRD DR,Unknown,,6313,0,0,2,Fair Oaks Station,,1612,55,80,2.5,11.6,yes
+20923026,355 VINE AV,Unknown,,5000,0,0,1,Sunnyvale,,2622,65,100,3.0,11.5,yes
+20923025,325 VINE AV,Unknown,,5000,0,0,1,Sunnyvale,,2582,65,100,3.0,11.5,yes
+20922020,428 MCKINLEY AV,Unknown,,5000,0,0,1,Sunnyvale,,2371,65,100,3.0,11.5,yes
+20922019,416 MCKINLEY AV,Unknown,,5000,0,0,1,Sunnyvale,,2337,65,100,3.0,11.5,yes
+20923022,382 BAYVIEW AV,Unknown,,5000,0,0,1,Sunnyvale,,2522,65,100,3.0,11.5,yes
+20922012,439 SOUTHWOOD AV,Unknown,,5000,0,0,1,Sunnyvale,,2512,65,100,3.0,11.5,yes
+20922025,462 MCKINLEY AV,Unknown,,5000,0,0,1,Sunnyvale,,2547,65,100,3.0,11.5,yes
+20910039,387 MCKINLEY AV,Unknown,,5000,0,0,1,Sunnyvale,,1888,65,100,3.0,11.5,yes
+20910040,375 MCKINLEY AV,Unknown,,5000,0,0,1,Sunnyvale,,1854,65,100,3.0,11.5,yes
+20904014,208 BAYVIEW AV,Unknown,,5000,0,0,1,Sunnyvale,,1750,65,100,3.0,11.5,yes
+20910021,316 WASHINGTON AV,Unknown,,4170,0,0,1,Sunnyvale,,1315,75,120,3.5,11.5,yes
+20430004,118 WALNUT AV,Unknown,,4990,0,0,1,Sunnyvale,,2095,65,100,3.0,11.5,yes
+20430002,138 WALNUT AV,Unknown,,4990,0,0,1,Sunnyvale,,2073,65,100,3.0,11.5,yes
+20430010,163 ARQUES AV,Unknown,,5021,0,0,1,Sunnyvale,,1990,65,100,3.0,11.5,yes
+20430008,149 ARQUES AV,Unknown,,5021,0,0,1,Sunnyvale,,1999,65,100,3.0,11.5,yes
+20430009,155 ARQUES AV,Unknown,,5021,0,0,1,Sunnyvale,,1999,65,100,3.0,11.5,yes
+20430011,171 ARQUES AV,Unknown,,5021,0,0,1,Sunnyvale,,1979,65,100,3.0,11.5,yes
+20430005,108 WALNUT AV,Unknown,,4990,0,0,1,Sunnyvale,,2095,65,100,3.0,11.5,yes
+20430003,128 WALNUT AV,Unknown,,4990,0,0,1,Sunnyvale,,2083,65,100,3.0,11.5,yes
+16525076,854 LORI AV,Unknown,,5000,0,0,1,Sunnyvale,,2444,65,100,3.0,11.5,yes
+16525078,846 LORI AV,Unknown,,5000,0,0,1,Sunnyvale,,2358,65,100,3.0,11.5,yes
+16525081,834 LORI AV,Unknown,,5000,0,0,1,Sunnyvale,,2231,65,100,3.0,11.5,yes
+20440045,389 ARQUES AV,Unknown,,5000,0,0,1,Sunnyvale,,2620,65,100,3.0,11.5,yes
+20440046,365 ARQUES AV,Unknown,,5000,0,0,1,Sunnyvale,,2589,65,100,3.0,11.5,yes
+20445069,449 CALIFORNIA AV,Unknown,,5001,0,0,1,Sunnyvale,,2256,65,100,3.0,11.5,yes
+11021035,379 HIDDENLAKE DR,Unknown,,6276,0,0,2,Fair Oaks Station,,1457,55,80,2.5,11.5,yes
+11022010,711 LAKEBIRD DR,Unknown,,6285,0,0,2,Fair Oaks Station,,1756,55,80,2.5,11.5,yes
+11023022,1184 VALELAKE CT,Unknown,,6267,0,0,2,Vienna Station,,1751,55,80,2.5,11.5,yes
+11016148,309 MEADOWLAKE DR,Unknown,,6240,0,0,2,Vienna Station,,2603,55,80,2.5,11.5,yes
+11022009,713 LAKEBIRD DR,Unknown,,6260,0,0,2,Fair Oaks Station,,1801,55,80,2.5,11.5,yes
+20450019,198 TAAFFE ST,Unknown,,4147,0,0,1,Sunnyvale,,538,75,120,3.5,11.4,yes
+20445065,469 CALIFORNIA AV,Unknown,,4978,0,0,1,Sunnyvale,,2298,65,100,3.0,11.4,yes
+10427018,1198 FAIRWOOD AV,Unknown,,6215,0,0,2,Reamwood Station,,1651,55,80,2.5,11.4,yes
+10426046,1199 FAIRWOOD AV,Unknown,,6214,0,0,2,Reamwood Station,,1741,55,80,2.5,11.4,yes
+10425043,1139 FAIRWOOD AV,Unknown,,6193,0,0,2,Reamwood Station,,2421,55,80,2.5,11.4,yes
+10426032,1142 BREEZEWOOD CT,Unknown,,6214,0,0,2,Vienna Station,,2132,55,80,2.5,11.4,yes
+10426024,1110 BREEZEWOOD CT,Unknown,,6211,0,0,2,Vienna Station,,2017,55,80,2.5,11.4,yes
+11023086,1176 SILVERLAKE DR,Unknown,,6189,0,0,2,Vienna Station,,1680,55,80,2.5,11.4,yes
+11022008,715 LAKEBIRD DR,Unknown,,6202,0,0,2,Fair Oaks Station,,1847,55,80,2.5,11.4,yes
+10427019,1258 ORTIZ CT,Unknown,,6213,0,0,2,Reamwood Station,,1435,55,80,2.5,11.4,yes
+10428032,1209 OAK CREEK WY,Unknown,,6187,0,0,2,Reamwood Station,,2209,55,80,2.5,11.4,yes
+10427066,1280 PECOS WY,Unknown,,6214,0,0,2,Reamwood Station,,1448,55,80,2.5,11.4,yes
+20911002,238 BAYVIEW AV,Unknown,,4917,0,0,1,Sunnyvale,,1825,65,100,3.0,11.3,yes
+20430007,301 STOWELL AV,Unknown,,4934,0,0,1,Sunnyvale,,2002,65,100,3.0,11.3,yes
+20430006,305 STOWELL AV,Unknown,,4914,0,0,1,Sunnyvale,,2098,65,100,3.0,11.3,yes
+11016051,297 HIDDENLAKE DR,Unknown,,6145,0,0,2,Fair Oaks Station,,2440,55,80,2.5,11.3,yes
+11021119,728 LAKECHIME DR,Unknown,,6153,0,0,2,Vienna Station,,2247,55,80,2.5,11.3,yes
+11021079,739 LAKECHIME DR,Unknown,,6154,0,0,2,Vienna Station,,2107,55,80,2.5,11.3,yes
+11023095,997 LAKEBIRD DR,Unknown,,6179,0,0,2,Vienna Station,,1362,55,80,2.5,11.3,yes
+10428019,1296 PRESCOTT AV,Unknown,,6146,0,0,2,Reamwood Station,,1853,55,80,2.5,11.3,yes
+21374013,701 VINEMAPLE TR,Unknown,,4884,0,0,1,Lawrence,,2349,65,100,3.0,11.2,yes
+10426068,1180 BLAZINGWOOD DR,Unknown,,6090,0,0,2,Vienna Station,,2129,55,80,2.5,11.2,yes
+10427051,1201 PRESCOTT AV,Unknown,,6113,0,0,2,Reamwood Station,,2031,55,80,2.5,11.2,yes
+10427025,1284 ORTIZ CT,Unknown,,6083,0,0,2,Reamwood Station,,1540,55,80,2.5,11.2,yes
+20926070,468 FRANCES ST,Unknown,,4837,0,0,1,Sunnyvale,,2559,65,100,3.0,11.1,yes
+20911005,436 LINCOLN AV,Unknown,,4854,0,0,1,Sunnyvale,,1964,65,100,3.0,11.1,yes
+20449042,165 HENDY AV,Unknown,,3028,0,0,1,Sunnyvale,,108,95,160,4.5,11.1,yes
+20906076,,Government,,4015,0,0,1,Sunnyvale,,486,75,120,3.5,11.1,no (public or institutional)
+16514018,,Government,,4039,0,0,1,Sunnyvale,,627,75,120,3.5,11.1,no (public or institutional)
+11016045,644 GREENLAKE DR,Unknown,,6065,0,0,2,Fair Oaks Station,,2202,55,80,2.5,11.1,yes
+11024005,863 LAKEBIRD DR,Unknown,,6050,0,0,2,Vienna Station,,1347,55,80,2.5,11.1,yes
+11024003,885 LAKEBIRD DR,Unknown,,6050,0,0,2,Vienna Station,,1338,55,80,2.5,11.1,yes
+11024001,907 LAKEBIRD DR,Unknown,,6050,0,0,2,Vienna Station,,1337,55,80,2.5,11.1,yes
+20451052,273 BEEMER AV,Unknown,,4002,0,0,1,Sunnyvale,,732,75,120,3.5,11.0,yes
+10426038,1166 CHARMWOOD CT,Unknown,,6003,0,0,2,Reamwood Station,,2005,55,80,2.5,11.0,yes
+10426067,1174 BLAZINGWOOD DR,Unknown,,5985,0,0,2,Vienna Station,,2176,55,80,2.5,11.0,yes
+10427001,1216 PALAMOS AV,Unknown,,6003,0,0,2,Reamwood Station,,1625,55,80,2.5,11.0,yes
+11021123,735 LAKEFAIR DR,Unknown,,6013,0,0,2,Fair Oaks Station,,2382,55,80,2.5,11.0,yes
+10402119,1241 OLD MTN VIEW-ALVISO RD,Unknown,,6016,0,0,2,Reamwood Station,,2614,55,80,2.5,11.0,yes
+20451064,305 BEEMER AV,Unknown,,3960,0,0,1,Sunnyvale,,605,75,120,3.5,10.9,yes
+16516068,132 SUNSET AV,Unknown,,4738,0,0,1,Sunnyvale,,2511,65,100,3.0,10.9,yes
+11012032,1055 BRADFORD DR,Unknown,,5938,0,0,2,Moffett Park Station,,2003,55,80,2.5,10.9,yes
+11009027,1067 BRADFORD DR,Unknown,,5936,0,0,2,Moffett Park Station,,2022,55,80,2.5,10.9,yes
+11010011,290 BRADFORD DR,Unknown,,5915,0,0,2,Moffett Park Station,,2430,55,80,2.5,10.9,yes
+11021018,303 GREENLAKE DR,Unknown,,5921,0,0,2,Fair Oaks Station,,2077,55,80,2.5,10.9,yes
+10426014,1147 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,2013,55,80,2.5,10.9,yes
+10426011,1159 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1893,55,80,2.5,10.9,yes
+10426003,1193 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1607,55,80,2.5,10.9,yes
+10426017,1131 PALAMOS AV,Unknown,,5938,0,0,2,Vienna Station,,1935,55,80,2.5,10.9,yes
+10426001,1201 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1546,55,80,2.5,10.9,yes
+10426016,1135 PALAMOS AV,Unknown,,5938,0,0,2,Vienna Station,,1974,55,80,2.5,10.9,yes
+10426018,1127 PALAMOS AV,Unknown,,5939,0,0,2,Vienna Station,,1898,55,80,2.5,10.9,yes
+10426015,1141 PALAMOS AV,Unknown,,5939,0,0,2,Vienna Station,,2012,55,80,2.5,10.9,yes
+10426008,1171 PALAMOS AV,Unknown,,5939,0,0,2,Reamwood Station,,1779,55,80,2.5,10.9,yes
+10426006,1179 PALAMOS AV,Unknown,,5939,0,0,2,Reamwood Station,,1707,55,80,2.5,10.9,yes
+10425099,1198 PECOS WY,Unknown,,5939,0,0,2,Reamwood Station,,2014,55,80,2.5,10.9,yes
+10426019,1123 PALAMOS AV,Unknown,,5939,0,0,2,Vienna Station,,1862,55,80,2.5,10.9,yes
+10426013,1151 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1972,55,80,2.5,10.9,yes
+10426012,1155 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1932,55,80,2.5,10.9,yes
+10426010,1163 PALAMOS AV,Unknown,,5939,0,0,2,Reamwood Station,,1854,55,80,2.5,10.9,yes
+10426009,1167 PALAMOS AV,Unknown,,5939,0,0,2,Reamwood Station,,1816,55,80,2.5,10.9,yes
+10426007,1175 PALAMOS AV,Unknown,,5939,0,0,2,Reamwood Station,,1742,55,80,2.5,10.9,yes
+10426005,1183 PALAMOS AV,Unknown,,5939,0,0,2,Reamwood Station,,1672,55,80,2.5,10.9,yes
+10426004,1187 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1639,55,80,2.5,10.9,yes
+10426002,1199 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1576,55,80,2.5,10.9,yes
+10427098,1207 PALAMOS AV,Unknown,,5959,0,0,2,Reamwood Station,,1518,55,80,2.5,10.9,yes
+10427097,1211 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1490,55,80,2.5,10.9,yes
+11024004,871 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1342,55,80,2.5,10.9,yes
+11020048,763 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1644,55,80,2.5,10.9,yes
+11020044,779 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1536,55,80,2.5,10.9,yes
+11020042,791 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1490,55,80,2.5,10.9,yes
+11023096,983 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1353,55,80,2.5,10.9,yes
+11020049,759 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1675,55,80,2.5,10.9,yes
+11021106,318 LAKECHIME DR,Unknown,,5909,0,0,2,Fair Oaks Station,,2101,55,80,2.5,10.9,yes
+11020046,771 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1587,55,80,2.5,10.9,yes
+11024010,827 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1405,55,80,2.5,10.9,yes
+11023097,965 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1346,55,80,2.5,10.9,yes
+11022003,731 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1956,55,80,2.5,10.9,yes
+11023035,1053 LAKEDALE WY,Unknown,,5930,0,0,2,Vienna Station,,1837,55,80,2.5,10.9,yes
+11023038,1005 LAKEDALE WY,Unknown,,5928,0,0,2,Vienna Station,,1794,55,80,2.5,10.9,yes
+11020054,743 LAKEBIRD DR,Unknown,,5940,0,0,2,Vienna Station,,1844,55,80,2.5,10.9,yes
+10427095,1223 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1438,55,80,2.5,10.9,yes
+10427090,1247 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1327,55,80,2.5,10.9,yes
+10427033,1299 PRESCOTT AV,Unknown,,5909,0,0,2,Reamwood Station,,1700,55,80,2.5,10.9,yes
+10427094,1227 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1412,55,80,2.5,10.9,yes
+10427096,1217 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1465,55,80,2.5,10.9,yes
+10427061,1250 PECOS WY,Unknown,,5954,0,0,2,Reamwood Station,,1699,55,80,2.5,10.9,yes
+10427093,1231 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1388,55,80,2.5,10.9,yes
+10427092,1235 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1366,55,80,2.5,10.9,yes
+10427091,1241 PALAMOS AV,Unknown,,5940,0,0,2,Reamwood Station,,1345,55,80,2.5,10.9,yes
+20925005,350 SUNNYVALE AV,Unknown,,4699,0,0,1,Sunnyvale,,1920,65,100,3.0,10.8,yes
+20925017,351 CARROLL ST,Unknown,,4699,0,0,1,Sunnyvale,,1964,65,100,3.0,10.8,yes
+20911004,430 LINCOLN AV,Unknown,,4709,0,0,1,Sunnyvale,,1927,65,100,3.0,10.8,yes
+20910027,376 WASHINGTON AV,Unknown,,4700,0,0,1,Sunnyvale,,1512,65,100,3.0,10.8,yes
+10426030,1134 BREEZEWOOD CT,Unknown,,5859,0,0,2,Vienna Station,,2218,55,80,2.5,10.8,yes
+10426047,1195 FAIRWOOD AV,Unknown,,5880,0,0,2,Reamwood Station,,1785,55,80,2.5,10.8,yes
+10426020,1117 PALAMOS AV,Unknown,,5862,0,0,2,Vienna Station,,1826,55,80,2.5,10.8,yes
+11021083,723 LAKECHIME DR,Unknown,,5871,0,0,2,Fair Oaks Station,,2146,55,80,2.5,10.8,yes
+11021116,716 LAKECHIME DR,Unknown,,5868,0,0,2,Fair Oaks Station,,2305,55,80,2.5,10.8,yes
+11021085,717 LAKECHIME DR,Unknown,,5873,0,0,2,Fair Oaks Station,,2068,55,80,2.5,10.8,yes
+11021084,719 LAKECHIME DR,Unknown,,5872,0,0,2,Fair Oaks Station,,2108,55,80,2.5,10.8,yes
+10427013,1223 PECOS WY,Unknown,,5862,0,0,2,Reamwood Station,,1694,55,80,2.5,10.8,yes
+21308005,1054 EVELYN AV,Unknown,,4642,0,0,1,Lawrence,,1962,65,100,3.0,10.7,yes
+21627051,,Government,,4658,0,0,1,Lawrence,,1628,65,100,3.0,10.7,no (public or institutional)
+11023081,983 LAKEDALE WY,Unknown,,5835,0,0,2,Vienna Station,,1785,55,80,2.5,10.7,yes
+11021062,352 HIDDENLAKE DR,Unknown,,5824,0,0,2,Fair Oaks Station,,1680,55,80,2.5,10.7,yes
+11021053,312 HIDDENLAKE DR,Unknown,,5824,0,0,2,Fair Oaks Station,,2058,55,80,2.5,10.7,yes
+11021061,346 HIDDENLAKE DR,Unknown,,5824,0,0,2,Fair Oaks Station,,1719,55,80,2.5,10.7,yes
+11021055,318 HIDDENLAKE DR,Unknown,,5824,0,0,2,Fair Oaks Station,,1969,55,80,2.5,10.7,yes
+21308015,1027 REED AV,Unknown,,4608,0,0,1,Lawrence,,2353,65,100,3.0,10.6,yes
+20450059,352 BEEMER AV,Unknown,,3852,0,0,1,Sunnyvale,,385,75,120,3.5,10.6,yes
+20451063,363 BEEMER AV,Unknown,,3834,0,0,1,Sunnyvale,,596,75,120,3.5,10.6,yes
+11021025,326 GREENLAKE DR,Unknown,,5775,0,0,2,Fair Oaks Station,,1782,55,80,2.5,10.6,yes
+11021022,314 GREENLAKE DR,Unknown,,5775,0,0,2,Fair Oaks Station,,1924,55,80,2.5,10.6,yes
+11021020,308 GREENLAKE DR,Unknown,,5775,0,0,2,Fair Oaks Station,,2020,55,80,2.5,10.6,yes
+11021026,330 GREENLAKE DR,Unknown,,5775,0,0,2,Fair Oaks Station,,1736,55,80,2.5,10.6,yes
+10425034,1164 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2498,55,80,2.5,10.6,yes
+10425105,1171 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2281,55,80,2.5,10.6,yes
+10425091,1156 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2301,55,80,2.5,10.6,yes
+10425037,1180 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2393,55,80,2.5,10.6,yes
+10425106,1165 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2318,55,80,2.5,10.6,yes
+10425096,1186 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2114,55,80,2.5,10.6,yes
+10425035,1170 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2463,55,80,2.5,10.6,yes
+10425110,1139 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2470,55,80,2.5,10.6,yes
+10425107,1157 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2355,55,80,2.5,10.6,yes
+10425025,1110 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2611,55,80,2.5,10.6,yes
+10425116,1107 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2469,55,80,2.5,10.6,yes
+10425115,1111 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2490,55,80,2.5,10.6,yes
+10425095,1180 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2150,55,80,2.5,10.6,yes
+10425113,1125 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2534,55,80,2.5,10.6,yes
+10425111,1133 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2510,55,80,2.5,10.6,yes
+10425103,1181 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2211,55,80,2.5,10.6,yes
+10425089,1142 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2381,55,80,2.5,10.6,yes
+10425090,1150 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2341,55,80,2.5,10.6,yes
+10425094,1176 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2187,55,80,2.5,10.6,yes
+10425097,1192 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2079,55,80,2.5,10.6,yes
+10425024,1106 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2593,55,80,2.5,10.6,yes
+10425026,1118 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2629,55,80,2.5,10.6,yes
+10425031,1142 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2610,55,80,2.5,10.6,yes
+10425032,1150 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2572,55,80,2.5,10.6,yes
+10425036,1176 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2428,55,80,2.5,10.6,yes
+10425039,1192 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2325,55,80,2.5,10.6,yes
+10425040,1196 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2291,55,80,2.5,10.6,yes
+10425114,1119 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2511,55,80,2.5,10.6,yes
+10425093,1170 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2224,55,80,2.5,10.6,yes
+10425098,1196 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2045,55,80,2.5,10.6,yes
+10425033,1156 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2535,55,80,2.5,10.6,yes
+10425038,1186 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2359,55,80,2.5,10.6,yes
+10425117,1103 PRESCOTT AV,Unknown,,5775,0,0,2,Vienna Station,,2450,55,80,2.5,10.6,yes
+10425112,1129 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2550,55,80,2.5,10.6,yes
+10425109,1143 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2431,55,80,2.5,10.6,yes
+10425108,1151 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2393,55,80,2.5,10.6,yes
+10425082,1106 PECOS WY,Unknown,,5775,0,0,2,Vienna Station,,2360,55,80,2.5,10.6,yes
+10425083,1110 PECOS WY,Unknown,,5775,0,0,2,Vienna Station,,2381,55,80,2.5,10.6,yes
+10425084,1118 PECOS WY,Unknown,,5775,0,0,2,Vienna Station,,2402,55,80,2.5,10.6,yes
+10425085,1124 PECOS WY,Unknown,,5775,0,0,2,Vienna Station,,2425,55,80,2.5,10.6,yes
+10425104,1177 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2245,55,80,2.5,10.6,yes
+10425086,1128 PECOS WY,Unknown,,5775,0,0,2,Vienna Station,,2449,55,80,2.5,10.6,yes
+10425087,1132 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2463,55,80,2.5,10.6,yes
+10425102,1187 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2177,55,80,2.5,10.6,yes
+10425088,1138 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2421,55,80,2.5,10.6,yes
+10425101,1193 PRESCOTT AV,Unknown,,5775,0,0,2,Reamwood Station,,2142,55,80,2.5,10.6,yes
+10425092,1164 PECOS WY,Unknown,,5775,0,0,2,Reamwood Station,,2262,55,80,2.5,10.6,yes
+11021070,710 LAKEBIRD DR,Unknown,,5748,0,0,2,Fair Oaks Station,,1910,55,80,2.5,10.6,yes
+11023068,1148 SILVERLAKE DR,Unknown,,5775,0,0,2,Vienna Station,,2010,55,80,2.5,10.6,yes
+11021069,708 LAKEBIRD DR,Unknown,,5775,0,0,2,Fair Oaks Station,,1868,55,80,2.5,10.6,yes
+11023065,1132 SILVERLAKE DR,Unknown,,5775,0,0,2,Vienna Station,,2175,55,80,2.5,10.6,yes
+11023088,1190 SILVERLAKE DR,Unknown,,5775,0,0,2,Vienna Station,,1570,55,80,2.5,10.6,yes
+11023064,1126 SILVERLAKE DR,Unknown,,5775,0,0,2,Vienna Station,,2230,55,80,2.5,10.6,yes
+11021032,368 GREENLAKE DR,Unknown,,5775,0,0,2,Fair Oaks Station,,1472,55,80,2.5,10.6,yes
+10427026,1286 ORTIZ CT,Unknown,,5769,0,0,2,Reamwood Station,,1486,55,80,2.5,10.6,yes
+21311058,1153 WHITE PINE TR,Unknown,,4595,0,0,1,Lawrence,,1817,65,100,3.0,10.5,yes
+11016052,293 HIDDENLAKE DR,Unknown,,5732,0,0,2,Fair Oaks Station,,2493,55,80,2.5,10.5,yes
+10426025,1114 BREEZEWOOD CT,Unknown,,5729,0,0,2,Vienna Station,,2062,55,80,2.5,10.5,yes
+11024047,831 LAKEHAVEN DR,Unknown,,5720,0,0,2,Vienna Station,,2575,55,80,2.5,10.5,yes
+11021100,307 LAKECHIME DR,Unknown,,5720,0,0,2,Fair Oaks Station,,2146,55,80,2.5,10.5,yes
+11024030,855 LAKECHIME DR,Unknown,,5720,0,0,2,Vienna Station,,1629,55,80,2.5,10.5,yes
+11024019,842 LAKEBIRD DR,Unknown,,5720,0,0,2,Vienna Station,,1546,55,80,2.5,10.5,yes
+11024032,841 LAKECHIME DR,Unknown,,5720,0,0,2,Vienna Station,,1648,55,80,2.5,10.5,yes
+11021071,712 LAKEBIRD DR,Unknown,,5744,0,0,2,Fair Oaks Station,,1952,55,80,2.5,10.5,yes
+11021094,329 LAKECHIME DR,Unknown,,5720,0,0,2,Fair Oaks Station,,1898,55,80,2.5,10.5,yes
+11021072,714 LAKEBIRD DR,Unknown,,5744,0,0,2,Fair Oaks Station,,1992,55,80,2.5,10.5,yes
+11024015,814 LAKEBIRD DR,Unknown,,5720,0,0,2,Vienna Station,,1600,55,80,2.5,10.5,yes
+11020001,797 LAKEHAVEN DR,Unknown,,5733,0,0,2,Vienna Station,,2615,55,80,2.5,10.5,yes
+11024034,827 LAKECHIME DR,Unknown,,5720,0,0,2,Vienna Station,,1674,55,80,2.5,10.5,yes
+11024031,849 LAKECHIME DR,Unknown,,5720,0,0,2,Vienna Station,,1637,55,80,2.5,10.5,yes
+11024018,836 LAKEBIRD DR,Unknown,,5720,0,0,2,Vienna Station,,1559,55,80,2.5,10.5,yes
+10427028,1199 MANZANO WY,Unknown,,5712,0,0,2,Reamwood Station,,1426,55,80,2.5,10.5,yes
+10427002,1222 PALAMOS AV,Unknown,,5712,0,0,2,Reamwood Station,,1600,55,80,2.5,10.5,yes
+10427012,1225 PECOS WY,Unknown,,5694,0,0,2,Reamwood Station,,1667,55,80,2.5,10.5,yes
+20449061,135 ANCHOR BAY TR,Unknown,,3772,0,0,1,Sunnyvale,,528,75,120,3.5,10.4,yes
+20451054,299 BEEMER AV,Unknown,,3782,0,0,1,Sunnyvale,,619,75,120,3.5,10.4,yes
+16516050,815 COOLIDGE AV,Unknown,,4543,0,0,1,Sunnyvale,,1825,65,100,3.0,10.4,yes
+20445058,223 ROOSEVELT AV,Unknown,,4527,0,0,1,Sunnyvale,,2423,65,100,3.0,10.4,yes
+20445067,248 MORSE AV,Unknown,,4533,0,0,1,Sunnyvale,,2460,65,100,3.0,10.4,yes
+11021048,311 HIDDENLAKE DR,Unknown,,5670,0,0,2,Fair Oaks Station,,2014,55,80,2.5,10.4,yes
+10426063,1119 PECOS WY,Unknown,,5670,0,0,2,Vienna Station,,2290,55,80,2.5,10.4,yes
+10425003,1191 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,1948,55,80,2.5,10.4,yes
+10426062,1125 PECOS WY,Unknown,,5670,0,0,2,Vienna Station,,2316,55,80,2.5,10.4,yes
+10426058,1143 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2217,55,80,2.5,10.4,yes
+10425015,1125 BLAZINGWOOD DR,Unknown,,5668,0,0,2,Vienna Station,,2512,55,80,2.5,10.4,yes
+10425012,1139 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2367,55,80,2.5,10.4,yes
+10425010,1151 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2272,55,80,2.5,10.4,yes
+10425009,1157 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2224,55,80,2.5,10.4,yes
+10426052,1181 PECOS WY,Unknown,,5669,0,0,2,Reamwood Station,,1985,55,80,2.5,10.4,yes
+10425007,1171 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2131,55,80,2.5,10.4,yes
+10426064,1111 PECOS WY,Unknown,,5670,0,0,2,Vienna Station,,2266,55,80,2.5,10.4,yes
+10426057,1151 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2177,55,80,2.5,10.4,yes
+10425044,1133 FAIRWOOD AV,Unknown,,5670,0,0,2,Reamwood Station,,2487,55,80,2.5,10.4,yes
+10425014,1129 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2464,55,80,2.5,10.4,yes
+10425013,1133 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2415,55,80,2.5,10.4,yes
+10425008,1165 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2177,55,80,2.5,10.4,yes
+10427050,1203 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2001,55,80,2.5,10.4,yes
+10426061,1129 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2342,55,80,2.5,10.4,yes
+10426054,1171 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2059,55,80,2.5,10.4,yes
+10425011,1143 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2319,55,80,2.5,10.4,yes
+10428003,1206 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2152,55,80,2.5,10.4,yes
+10425006,1177 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2085,55,80,2.5,10.4,yes
+10427053,1206 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1903,55,80,2.5,10.4,yes
+10426060,1133 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2300,55,80,2.5,10.4,yes
+10425005,1181 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2039,55,80,2.5,10.4,yes
+10426059,1139 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2258,55,80,2.5,10.4,yes
+10426056,1157 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2137,55,80,2.5,10.4,yes
+10426055,1165 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2098,55,80,2.5,10.4,yes
+10425004,1187 BLAZINGWOOD DR,Unknown,,5674,0,0,2,Vienna Station,,1993,55,80,2.5,10.4,yes
+10426069,1186 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2085,55,80,2.5,10.4,yes
+10426053,1177 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,2022,55,80,2.5,10.4,yes
+10426051,1187 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1948,55,80,2.5,10.4,yes
+10426070,1190 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2042,55,80,2.5,10.4,yes
+10425002,1195 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,1904,55,80,2.5,10.4,yes
+10427016,1190 FAIRWOOD AV,Unknown,,5670,0,0,2,Reamwood Station,,1751,55,80,2.5,10.4,yes
+10426071,1194 BLAZINGWOOD DR,Unknown,,5670,0,0,2,Vienna Station,,2000,55,80,2.5,10.4,yes
+10427017,1194 FAIRWOOD AV,Unknown,,5669,0,0,2,Reamwood Station,,1703,55,80,2.5,10.4,yes
+10426040,1174 DRIFTWOOD CT,Unknown,,5689,0,0,2,Reamwood Station,,1903,55,80,2.5,10.4,yes
+10426045,1194 DRIFTWOOD CT,Unknown,,5690,0,0,2,Reamwood Station,,1791,55,80,2.5,10.4,yes
+11021037,367 HIDDENLAKE DR,Unknown,,5670,0,0,2,Fair Oaks Station,,1541,55,80,2.5,10.4,yes
+11021044,325 HIDDENLAKE DR,Unknown,,5670,0,0,2,Fair Oaks Station,,1834,55,80,2.5,10.4,yes
+11021040,345 HIDDENLAKE DR,Unknown,,5670,0,0,2,Fair Oaks Station,,1663,55,80,2.5,10.4,yes
+11021075,724 LAKEBIRD DR,Unknown,,5669,0,0,2,Fair Oaks Station,,2109,55,80,2.5,10.4,yes
+11021036,371 HIDDENLAKE DR,Unknown,,5670,0,0,2,Fair Oaks Station,,1502,55,80,2.5,10.4,yes
+11021046,317 HIDDENLAKE DR,Unknown,,5670,0,0,2,Fair Oaks Station,,1923,55,80,2.5,10.4,yes
+10428006,1224 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2072,55,80,2.5,10.4,yes
+10427046,1225 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1890,55,80,2.5,10.4,yes
+10427076,1188 MANZANO WY,Unknown,,5659,0,0,2,Reamwood Station,,1443,55,80,2.5,10.4,yes
+10428011,1250 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1960,55,80,2.5,10.4,yes
+10427044,1233 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1841,55,80,2.5,10.4,yes
+10427041,1251 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1778,55,80,2.5,10.4,yes
+10428018,1292 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1858,55,80,2.5,10.4,yes
+10427045,1229 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1865,55,80,2.5,10.4,yes
+10427040,1257 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1760,55,80,2.5,10.4,yes
+10427059,1238 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1738,55,80,2.5,10.4,yes
+10428004,1210 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2124,55,80,2.5,10.4,yes
+10428008,1232 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2023,55,80,2.5,10.4,yes
+10428016,1280 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1880,55,80,2.5,10.4,yes
+10428017,1286 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1869,55,80,2.5,10.4,yes
+10427037,1277 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1715,55,80,2.5,10.4,yes
+10427057,1228 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1788,55,80,2.5,10.4,yes
+10427075,1180 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1495,55,80,2.5,10.4,yes
+10428007,1228 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2047,55,80,2.5,10.4,yes
+10428013,1264 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1924,55,80,2.5,10.4,yes
+10428014,1270 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1908,55,80,2.5,10.4,yes
+10427047,1219 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1916,55,80,2.5,10.4,yes
+10427042,1243 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1798,55,80,2.5,10.4,yes
+10428010,1242 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1980,55,80,2.5,10.4,yes
+10428015,1276 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1893,55,80,2.5,10.4,yes
+10427039,1265 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1743,55,80,2.5,10.4,yes
+10427065,1276 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1507,55,80,2.5,10.4,yes
+10428005,1218 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2098,55,80,2.5,10.4,yes
+10428009,1238 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,2001,55,80,2.5,10.4,yes
+10428012,1256 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1941,55,80,2.5,10.4,yes
+10427049,1207 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1971,55,80,2.5,10.4,yes
+10427048,1211 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1943,55,80,2.5,10.4,yes
+10427069,1138 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1814,55,80,2.5,10.4,yes
+10427043,1239 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1819,55,80,2.5,10.4,yes
+10427070,1146 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1761,55,80,2.5,10.4,yes
+10427054,1210 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1873,55,80,2.5,10.4,yes
+10427055,1218 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1844,55,80,2.5,10.4,yes
+10427038,1271 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1728,55,80,2.5,10.4,yes
+10427056,1224 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1815,55,80,2.5,10.4,yes
+10427036,1281 PRESCOTT AV,Unknown,,5670,0,0,2,Reamwood Station,,1703,55,80,2.5,10.4,yes
+10427058,1232 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1763,55,80,2.5,10.4,yes
+10427071,1154 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1707,55,80,2.5,10.4,yes
+10427060,1242 PECOS WY,Unknown,,5670,0,0,2,Reamwood Station,,1715,55,80,2.5,10.4,yes
+10427072,1160 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1654,55,80,2.5,10.4,yes
+10427031,1187 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1589,55,80,2.5,10.4,yes
+10427073,1166 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1601,55,80,2.5,10.4,yes
+10427030,1191 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1535,55,80,2.5,10.4,yes
+10427074,1172 MANZANO WY,Unknown,,5670,0,0,2,Reamwood Station,,1548,55,80,2.5,10.4,yes
+10427029,1195 MANZANO WY,Unknown,,5669,0,0,2,Reamwood Station,,1481,55,80,2.5,10.4,yes
+20926045,278 IOWA AV,Unknown,,4500,0,0,1,Sunnyvale,,2278,65,100,3.0,10.3,yes
+20910046,319 MCKINLEY AV,Unknown,,4501,0,0,1,Sunnyvale,,1693,65,100,3.0,10.3,yes
+20448013,210 CALIFORNIA AV,Unknown,,4485,0,0,1,Sunnyvale,,1345,65,100,3.0,10.3,yes
+20445010,208 MORSE AV,Unknown,,4501,0,0,1,Sunnyvale,,2210,65,100,3.0,10.3,yes
+11021003,367 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,1364,55,80,2.5,10.3,yes
+11016047,650 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,2219,55,80,2.5,10.3,yes
+11021011,321 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,1734,55,80,2.5,10.3,yes
+11021013,313 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,1831,55,80,2.5,10.3,yes
+11021010,325 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,1686,55,80,2.5,10.3,yes
+11021014,311 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,1879,55,80,2.5,10.3,yes
+11021007,339 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,1545,55,80,2.5,10.3,yes
+11021015,309 GREENLAKE DR,Unknown,,5617,0,0,2,Fair Oaks Station,,1929,55,80,2.5,10.3,yes
+10426048,1191 FAIRWOOD AV,Unknown,,5611,0,0,2,Reamwood Station,,1833,55,80,2.5,10.3,yes
+11020018,779 LAKECHIME DR,Unknown,,5616,0,0,2,Vienna Station,,1792,55,80,2.5,10.3,yes
+11020019,775 LAKECHIME DR,Unknown,,5616,0,0,2,Vienna Station,,1814,55,80,2.5,10.3,yes
+11020036,770 LAKEBIRD DR,Unknown,,5615,0,0,2,Vienna Station,,1720,55,80,2.5,10.3,yes
+11020022,763 LAKECHIME DR,Unknown,,5616,0,0,2,Vienna Station,,1887,55,80,2.5,10.3,yes
+11020037,774 LAKEBIRD DR,Unknown,,5615,0,0,2,Vienna Station,,1697,55,80,2.5,10.3,yes
+11016126,670 LAKEFAIR DR,Unknown,,5616,0,0,2,Fair Oaks Station,,2323,55,80,2.5,10.3,yes
+11020031,750 LAKEBIRD DR,Unknown,,5615,0,0,2,Vienna Station,,1855,55,80,2.5,10.3,yes
+11016130,696 LAKEFAIR DR,Unknown,,5616,0,0,2,Fair Oaks Station,,2410,55,80,2.5,10.3,yes
+11016124,662 LAKEFAIR DR,Unknown,,5616,0,0,2,Fair Oaks Station,,2286,55,80,2.5,10.3,yes
+10428027,1219 OAK CREEK WY,Unknown,,5616,0,0,2,Reamwood Station,,2494,55,80,2.5,10.3,yes
+10428028,1217 OAK CREEK WY,Unknown,,5616,0,0,2,Reamwood Station,,2440,55,80,2.5,10.3,yes
+10428030,1213 OAK CREEK WY,Unknown,,5616,0,0,2,Reamwood Station,,2332,55,80,2.5,10.3,yes
+10428025,1223 OAK CREEK WY,Unknown,,5616,0,0,2,Reamwood Station,,2602,55,80,2.5,10.3,yes
+10428026,1221 OAK CREEK WY,Unknown,,5616,0,0,2,Reamwood Station,,2548,55,80,2.5,10.3,yes
+10428029,1215 OAK CREEK WY,Unknown,,5616,0,0,2,Reamwood Station,,2386,55,80,2.5,10.3,yes
+10428031,1211 OAK CREEK WY,Unknown,,5616,0,0,2,Reamwood Station,,2278,55,80,2.5,10.3,yes
+10427009,1235 PECOS WY,Unknown,,5628,0,0,2,Reamwood Station,,1595,55,80,2.5,10.3,yes
+20449060,139 ANCHOR BAY TR,Unknown,,3720,0,0,1,Sunnyvale,,552,75,120,3.5,10.2,yes
+11016046,648 GREENLAKE DR,Unknown,,5572,0,0,2,Fair Oaks Station,,2213,55,80,2.5,10.2,yes
+10426050,1193 PECOS WY,Unknown,,5559,0,0,2,Reamwood Station,,1920,55,80,2.5,10.2,yes
+10426031,1138 BREEZEWOOD CT,Unknown,,5568,0,0,2,Vienna Station,,2168,55,80,2.5,10.2,yes
+10426021,1111 PALAMOS AV,Unknown,,5537,0,0,2,Vienna Station,,1791,55,80,2.5,10.2,yes
+10427020,1262 ORTIZ CT,Unknown,,5559,0,0,2,Reamwood Station,,1493,55,80,2.5,10.2,yes
+10428045,1223 MANZANO WY,Unknown,,5540,0,0,2,Reamwood Station,,2558,55,80,2.5,10.2,yes
+10428046,1221 MANZANO WY,Unknown,,5543,0,0,2,Reamwood Station,,2504,55,80,2.5,10.2,yes
+10427032,1181 MANZANO WY,Unknown,,5528,0,0,2,Reamwood Station,,1643,55,80,2.5,10.2,yes
+20445070,202 MORSE AV,Unknown,,4416,0,0,1,Sunnyvale,,2189,65,100,3.0,10.1,yes
+11009021,365 BRADFORD DR,Unknown,,5476,0,0,2,Moffett Park Station,,2206,55,80,2.5,10.1,yes
+11023017,1191 VALELAKE CT,Unknown,,5503,0,0,2,Vienna Station,,1636,55,80,2.5,10.1,yes
+10427011,1227 PECOS WY,Unknown,,5526,0,0,2,Reamwood Station,,1641,55,80,2.5,10.1,yes
+20450058,350 BEEMER AV,Unknown,,3648,0,0,1,Sunnyvale,,451,75,120,3.5,10.0,yes
+20445060,215 ROOSEVELT AV,Unknown,,4341,0,0,1,Sunnyvale,,2386,65,100,3.0,10.0,yes
+20445061,211 ROOSEVELT AV,Unknown,,4341,0,0,1,Sunnyvale,,2368,65,100,3.0,10.0,yes
+20445059,219 ROOSEVELT AV,Unknown,,4341,0,0,1,Sunnyvale,,2404,65,100,3.0,10.0,yes
+11010013,278 BRADFORD DR,Unknown,,5448,0,0,2,Moffett Park Station,,2531,55,80,2.5,10.0,yes
+10428033,1208 MANZANO WY,Unknown,,5451,0,0,2,Reamwood Station,,2204,55,80,2.5,10.0,yes
+11009047,319 GARNER DR,Unknown,,5412,0,0,2,Moffett Park Station,,2307,55,80,2.5,9.9,yes
+11009050,345 GARNER DR,Unknown,,5414,0,0,2,Moffett Park Station,,2152,55,80,2.5,9.9,yes
+10427003,1226 PALAMOS AV,Unknown,,5417,0,0,2,Reamwood Station,,1576,55,80,2.5,9.9,yes
+10428063,1222 OAK CREEK WY,Unknown,,5400,0,0,2,Reamwood Station,,2576,55,80,2.5,9.9,yes
+10428064,1224 OAK CREEK WY,Unknown,,5400,0,0,2,Reamwood Station,,2630,55,80,2.5,9.9,yes
+10428062,1220 OAK CREEK WY,Unknown,,5400,0,0,2,Reamwood Station,,2522,55,80,2.5,9.9,yes
+10428061,1218 OAK CREEK WY,Unknown,,5400,0,0,2,Reamwood Station,,2468,55,80,2.5,9.9,yes
+10428060,1216 OAK CREEK WY,Unknown,,5400,0,0,2,Reamwood Station,,2414,55,80,2.5,9.9,yes
+10428059,1214 OAK CREEK WY,Unknown,,5400,0,0,2,Reamwood Station,,2360,55,80,2.5,9.9,yes
+10428058,1212 OAK CREEK WY,Unknown,,5400,0,0,2,Reamwood Station,,2306,55,80,2.5,9.9,yes
+20924025,328 FLORA VISTA AV,Unknown,,4254,0,0,1,Sunnyvale,,2137,65,100,3.0,9.8,yes
+20451053,297 BEEMER AV,Unknown,,3559,0,0,1,Sunnyvale,,721,75,120,3.5,9.8,yes
+10427005,1234 PALAMOS AV,Unknown,,5343,0,0,2,Reamwood Station,,1531,55,80,2.5,9.8,yes
+10428057,1210 OAK CREEK WY,Unknown,,5363,0,0,2,Reamwood Station,,2252,55,80,2.5,9.8,yes
+10427010,1231 PECOS WY,Unknown,,5358,0,0,2,Reamwood Station,,1616,55,80,2.5,9.8,yes
+20445062,487 CALIFORNIA AV,Unknown,,4210,0,0,1,Sunnyvale,,2389,65,100,3.0,9.7,yes
+10428034,1210 MANZANO WY,Unknown,,5256,0,0,2,Reamwood Station,,2259,55,80,2.5,9.7,yes
+10428037,1216 MANZANO WY,Unknown,,5256,0,0,2,Reamwood Station,,2420,55,80,2.5,9.7,yes
+10428040,1222 MANZANO WY,Unknown,,5256,0,0,2,Reamwood Station,,2582,55,80,2.5,9.7,yes
+10428039,1220 MANZANO WY,Unknown,,5256,0,0,2,Reamwood Station,,2528,55,80,2.5,9.7,yes
+10428038,1218 MANZANO WY,Unknown,,5256,0,0,2,Reamwood Station,,2474,55,80,2.5,9.7,yes
+10428047,1219 MANZANO WY,Unknown,,5288,0,0,2,Reamwood Station,,2451,55,80,2.5,9.7,yes
+10428036,1214 MANZANO WY,Unknown,,5256,0,0,2,Reamwood Station,,2367,55,80,2.5,9.7,yes
+10428035,1212 MANZANO WY,Unknown,,5256,0,0,2,Reamwood Station,,2313,55,80,2.5,9.7,yes
+20910042,355 MCKINLEY AV,Unknown,,4194,0,0,1,Sunnyvale,,1795,65,100,3.0,9.6,yes
+20910024,346 WASHINGTON AV,Unknown,,4200,0,0,1,Sunnyvale,,1409,65,100,3.0,9.6,yes
+11009030,1038 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2161,55,80,2.5,9.6,yes
+11009031,1046 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2167,55,80,2.5,9.6,yes
+11009046,1003 COLTON AV,Unknown,,5250,0,0,2,Moffett Park Station,,2259,55,80,2.5,9.6,yes
+11009042,1059 COLTON AV,Unknown,,5250,0,0,2,Moffett Park Station,,2277,55,80,2.5,9.6,yes
+11009044,1037 COLTON AV,Unknown,,5250,0,0,2,Moffett Park Station,,2266,55,80,2.5,9.6,yes
+11009043,1043 COLTON AV,Unknown,,5250,0,0,2,Moffett Park Station,,2271,55,80,2.5,9.6,yes
+11009034,1086 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2189,55,80,2.5,9.6,yes
+11009028,1012 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2154,55,80,2.5,9.6,yes
+11009045,1013 COLTON AV,Unknown,,5250,0,0,2,Moffett Park Station,,2262,55,80,2.5,9.6,yes
+11009029,1024 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2157,55,80,2.5,9.6,yes
+11009032,1058 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2173,55,80,2.5,9.6,yes
+11009041,1061 COLTON AV,Unknown,,5250,0,0,2,Moffett Park Station,,2284,55,80,2.5,9.6,yes
+11009033,1074 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2180,55,80,2.5,9.6,yes
+11009035,1096 BRADFORD DR,Unknown,,5250,0,0,2,Moffett Park Station,,2199,55,80,2.5,9.6,yes
+11010026,1003 DUNCAN AV,Unknown,,5251,0,0,2,Moffett Park Station,,2516,55,80,2.5,9.6,yes
+11010021,1063 DUNCAN AV,Unknown,,5250,0,0,2,Moffett Park Station,,2539,55,80,2.5,9.6,yes
+11010017,1083 DUNCAN AV,Unknown,,5250,0,0,2,Moffett Park Station,,2575,55,80,2.5,9.6,yes
+11010001,1010 COLTON AV,Unknown,,5251,0,0,2,Moffett Park Station,,2411,55,80,2.5,9.6,yes
+11010008,1074 COLTON AV,Unknown,,5251,0,0,2,Moffett Park Station,,2452,55,80,2.5,9.6,yes
+11010020,1069 DUNCAN AV,Unknown,,5251,0,0,2,Moffett Park Station,,2547,55,80,2.5,9.6,yes
+11009039,1081 COLTON AV,Unknown,,5250,0,0,2,Moffett Park Station,,2302,55,80,2.5,9.6,yes
+10426023,1101 PALAMOS AV,Unknown,,5253,0,0,2,Vienna Station,,1720,55,80,2.5,9.6,yes
+20455001,101 BERKELEY TR,Unknown,,3454,0,0,1,Sunnyvale,,982,75,120,3.5,9.5,yes
+20445064,475 CALIFORNIA AV,Unknown,,4120,0,0,1,Sunnyvale,,2333,65,100,3.0,9.5,yes
+10426022,1107 PALAMOS AV,Unknown,,5149,0,0,2,Vienna Station,,1757,55,80,2.5,9.5,yes
+10428050,1213 MANZANO WY,Unknown,,5149,0,0,2,Reamwood Station,,2290,55,80,2.5,9.5,yes
+10428052,1209 MANZANO WY,Unknown,,5186,0,0,2,Reamwood Station,,2183,55,80,2.5,9.5,yes
+10428051,1211 MANZANO WY,Unknown,,5152,0,0,2,Reamwood Station,,2236,55,80,2.5,9.5,yes
+10428049,1215 MANZANO WY,Unknown,,5146,0,0,2,Reamwood Station,,2343,55,80,2.5,9.5,yes
+10427006,1240 PALAMOS AV,Unknown,,5160,0,0,2,Reamwood Station,,1511,55,80,2.5,9.5,yes
+20911075,429 MCKINLEY AV,Unknown,,4114,0,0,1,Sunnyvale,,2245,65,100,3.0,9.4,yes
+20910023,336 WASHINGTON AV,Unknown,,4100,0,0,1,Sunnyvale,,1377,65,100,3.0,9.4,yes
+20910022,324 WASHINGTON AV,Unknown,,4100,0,0,1,Sunnyvale,,1346,65,100,3.0,9.4,yes
+16516046,807 COOLIDGE AV,Unknown,,4107,0,0,1,Sunnyvale,,1658,65,100,3.0,9.4,yes
+10428048,1217 MANZANO WY,Unknown,,5143,0,0,2,Reamwood Station,,2397,55,80,2.5,9.4,yes
+10427004,1230 PALAMOS AV,Unknown,,5121,0,0,2,Reamwood Station,,1554,55,80,2.5,9.4,yes
+20926043,406 SUNNYVALE AV,Unknown,,4057,0,0,1,Sunnyvale,,2246,65,100,3.0,9.3,yes
+16516059,873 COOLIDGE AV,Unknown,,4059,0,0,1,Sunnyvale,,2274,65,100,3.0,9.3,yes
+20445063,481 CALIFORNIA AV,Unknown,,4060,0,0,1,Sunnyvale,,2361,65,100,3.0,9.3,yes
+20926047,401 CARROLL ST,Unknown,,4000,0,0,1,Sunnyvale,,2308,65,100,3.0,9.2,yes
+16512106,642 WASHINGTON AV,Unknown,,4000,0,0,1,Sunnyvale,,1389,65,100,3.0,9.2,yes
+16517005,886 COOLIDGE AV,Unknown,,4001,0,0,1,Sunnyvale,,2449,65,100,3.0,9.2,yes
+16517006,884 COOLIDGE AV,Unknown,,4000,0,0,1,Sunnyvale,,2410,65,100,3.0,9.2,yes
+16515080,729 WASHINGTON AV,Unknown,,4001,0,0,1,Sunnyvale,,1507,65,100,3.0,9.2,yes
+11012029,1027 BRADFORD DR,Unknown,,5020,0,0,2,Moffett Park Station,,1990,55,80,2.5,9.2,yes
+11012020,298 GARNER DR,Unknown,,5000,0,0,2,Moffett Park Station,,2359,55,80,2.5,9.2,yes
+11009026,1079 BRADFORD DR,Unknown,,5020,0,0,2,Moffett Park Station,,2033,55,80,2.5,9.2,yes
+11012021,302 GARNER DR,Unknown,,5000,0,0,2,Moffett Park Station,,2309,55,80,2.5,9.2,yes
+11009020,333 BRADFORD DR,Unknown,,5000,0,0,2,Moffett Park Station,,2266,55,80,2.5,9.2,yes
+11012024,368 GARNER DR,Unknown,,4998,0,0,2,Moffett Park Station,,2159,55,80,2.5,9.2,yes
+11009048,331 GARNER DR,Unknown,,5000,0,0,2,Moffett Park Station,,2257,55,80,2.5,9.2,yes
+11012028,1015 BRADFORD DR,Unknown,,5020,0,0,2,Moffett Park Station,,1989,55,80,2.5,9.2,yes
+11012031,1043 BRADFORD DR,Unknown,,5020,0,0,2,Moffett Park Station,,1997,55,80,2.5,9.2,yes
+11012019,286 GARNER DR,Unknown,,5000,0,0,2,Moffett Park Station,,2409,55,80,2.5,9.2,yes
+11012022,324 GARNER DR,Unknown,,5000,0,0,2,Moffett Park Station,,2259,55,80,2.5,9.2,yes
+11012023,346 GARNER DR,Unknown,,5000,0,0,2,Moffett Park Station,,2209,55,80,2.5,9.2,yes
+11009049,339 GARNER DR,Unknown,,5000,0,0,2,Moffett Park Station,,2207,55,80,2.5,9.2,yes
+11012030,1039 BRADFORD DR,Unknown,,5020,0,0,2,Moffett Park Station,,1993,55,80,2.5,9.2,yes
+11009025,1083 BRADFORD DR,Unknown,,5020,0,0,2,Moffett Park Station,,2044,55,80,2.5,9.2,yes
+11009015,275 BRADFORD DR,Unknown,,5000,0,0,2,Lockheed Martin Station,,2389,55,80,2.5,9.2,yes
+11009009,219 BRADFORD DR,Unknown,,5000,0,0,2,Lockheed Martin Station,,2414,55,80,2.5,9.2,yes
+11009005,167 BRADFORD DR,Unknown,,5000,0,0,2,Lockheed Martin Station,,2450,55,80,2.5,9.2,yes
+11009010,227 BRADFORD DR,Unknown,,5000,0,0,2,Lockheed Martin Station,,2407,55,80,2.5,9.2,yes
+11009006,199 BRADFORD DR,Unknown,,5000,0,0,2,Lockheed Martin Station,,2440,55,80,2.5,9.2,yes
+11009003,151 BRADFORD DR,Unknown,,5000,0,0,2,Lockheed Martin Station,,2475,55,80,2.5,9.2,yes
+11009008,207 BRADFORD DR,Unknown,,5000,0,0,2,Lockheed Martin Station,,2421,55,80,2.5,9.2,yes
+20450020,254 BEEMER AV,Unknown,,3248,0,0,1,Sunnyvale,,546,75,120,3.5,8.9,yes
+21374014,705 VINEMAPLE TR,Unknown,,3813,0,0,1,Lawrence,,2406,65,100,3.0,8.8,yes
+21374037,705 VALONIA OAK TR,Unknown,,3840,0,0,1,Lawrence,,2400,65,100,3.0,8.8,yes
+20906038,124 MURPHY AV,Unknown,,3196,0,0,1,Sunnyvale,,495,75,120,3.5,8.8,yes
+20906037,130 MURPHY AV,Unknown,,3196,0,0,1,Sunnyvale,,516,75,120,3.5,8.8,yes
+16516040,806 MUENDER AV,Unknown,,3851,0,0,1,Sunnyvale,,1558,65,100,3.0,8.8,yes
+20445066,246 MORSE AV,Unknown,,3780,0,0,1,Sunnyvale,,2430,65,100,3.0,8.7,yes
+21374008,716 TOYON AV,Unknown,,3744,0,0,1,Lawrence,,2557,65,100,3.0,8.6,yes
+21374010,708 TOYON AV,Unknown,,3744,0,0,1,Lawrence,,2461,65,100,3.0,8.6,yes
+21374016,713 VINEMAPLE TR,Unknown,,3744,0,0,1,Lawrence,,2502,65,100,3.0,8.6,yes
+21374007,720 TOYON AV,Unknown,,3744,0,0,1,Lawrence,,2605,65,100,3.0,8.6,yes
+20910066,390 WASHINGTON AV,Unknown,,3744,0,0,1,Sunnyvale,,1618,65,100,3.0,8.6,yes
+20906014,181 MURPHY AV,Unknown,,3124,0,0,1,Sunnyvale,,713,75,120,3.5,8.6,yes
+21374015,709 VINEMAPLE TR,Unknown,,3744,0,0,1,Lawrence,,2454,65,100,3.0,8.6,yes
+20455004,103 BRISBANE TR,Unknown,,3108,0,0,1,Sunnyvale,,927,75,120,3.5,8.6,yes
+20906005,135 MURPHY AV,Unknown,,3124,0,0,1,Sunnyvale,,466,75,120,3.5,8.6,yes
+20906013,175 MURPHY AV,Unknown,,3122,0,0,1,Sunnyvale,,689,75,120,3.5,8.6,yes
+20906008,151 MURPHY AV,Unknown,,3124,0,0,1,Sunnyvale,,540,75,120,3.5,8.6,yes
+20906012,171 MURPHY AV,Unknown,,3126,0,0,1,Sunnyvale,,664,75,120,3.5,8.6,yes
+20906009,155 MURPHY AV,Unknown,,3124,0,0,1,Sunnyvale,,565,75,120,3.5,8.6,yes
+20906007,141 MURPHY AV,Unknown,,3124,0,0,1,Sunnyvale,,515,75,120,3.5,8.6,yes
+20906006,139 MURPHY AV,Unknown,,3124,0,0,1,Sunnyvale,,491,75,120,3.5,8.6,yes
+20906004,133 MURPHY AV,Unknown,,3124,0,0,1,Sunnyvale,,441,75,120,3.5,8.6,yes
+21374033,708 VINEMAPLE TR,Unknown,,3711,0,0,1,Lawrence,,2453,65,100,3.0,8.5,yes
+21374041,721 VALONIA OAK TR,Unknown,,3710,0,0,1,Lawrence,,2592,65,100,3.0,8.5,yes
+21374032,712 VINEMAPLE TR,Unknown,,3710,0,0,1,Lawrence,,2501,65,100,3.0,8.5,yes
+20451046,147 BEEMER AV,Unknown,,3097,0,0,1,Sunnyvale,,670,75,120,3.5,8.5,yes
+21370003,1047 BOUGAINVILLEA TR,Unknown,,3645,0,0,1,Lawrence,,1899,65,100,3.0,8.4,yes
+20906080,187 MURPHY AV,Unknown,,2999,0,0,1,Sunnyvale,,738,75,120,3.5,8.3,yes
+20451047,163 BEEMER AV,Unknown,,2973,0,0,1,Sunnyvale,,662,75,120,3.5,8.2,yes
+20926072,496 MURPHY AV,Unknown,,3484,0,0,1,Sunnyvale,,2599,65,100,3.0,8.0,yes
+20449057,195 SUNNYVALE AV,Unknown,,2915,0,0,1,Sunnyvale,,997,75,120,3.5,8.0,yes
+20449054,197 SUNNYVALE AV,Unknown,,2914,0,0,1,Sunnyvale,,1060,75,120,3.5,8.0,yes
+11033032,,Government,,3494,0,0,2,Borregas Station,,711,65,100,3.0,8.0,no (public or institutional)
+20928080,405 FRANCES ST,Unknown,,3429,0,0,1,Sunnyvale,,2159,65,100,3.0,7.9,yes
+20906028,182 MURPHY AV,Unknown,,2871,0,0,1,Sunnyvale,,761,75,120,3.5,7.9,yes
+20906029,176 MURPHY AV,Unknown,,2871,0,0,1,Sunnyvale,,738,75,120,3.5,7.9,yes
+20906059,160 MURPHY AV,Unknown,,2871,0,0,1,Sunnyvale,,669,75,120,3.5,7.9,yes
+16546099,853 MARKHAM TR,Unknown,,3435,0,0,1,Sunnyvale,,2469,65,100,3.0,7.9,yes
+20928085,476 TAAFFE ST,Unknown,,3401,0,0,1,Sunnyvale,,2621,65,100,3.0,7.8,yes
+20928076,431 FRANCES ST,Unknown,,3400,0,0,1,Sunnyvale,,2363,65,100,3.0,7.8,yes
+20928059,438 TAAFFE ST,Unknown,,3401,0,0,1,Sunnyvale,,2372,65,100,3.0,7.8,yes
+20928074,451 FRANCES ST,Unknown,,3401,0,0,1,Sunnyvale,,2463,65,100,3.0,7.8,yes
+20448040,166 SUNNYVALE AV,Unknown,,2843,0,0,1,Sunnyvale,,1051,75,120,3.5,7.8,yes
+21374036,701 VALONIA OAK TR,Unknown,,3348,0,0,1,Lawrence,,2350,65,100,3.0,7.7,yes
+20451049,349 BEEMER AV,Unknown,,2778,0,0,1,Sunnyvale,,589,75,120,3.5,7.7,yes
+20928067,240 IOWA AV,Unknown,,3325,0,0,1,Sunnyvale,,2162,65,100,3.0,7.6,yes
+20550040,,Government,,2070,0,0,1,Lawrence,,68,95,160,4.5,7.6,no (public or institutional)
+20928094,479 FRANCES ST,Unknown,,3250,0,0,1,Sunnyvale,,2608,65,100,3.0,7.5,yes
+20928075,437 FRANCES ST,Unknown,,3250,0,0,1,Sunnyvale,,2413,65,100,3.0,7.5,yes
+20928072,441 FRANCES ST,Unknown,,3251,0,0,1,Sunnyvale,,2417,65,100,3.0,7.5,yes
+20928058,430 TAAFFE ST,Unknown,,3250,0,0,1,Sunnyvale,,2322,65,100,3.0,7.5,yes
+20911082,453 MCKINLEY AV,Unknown,,3208,0,0,1,Sunnyvale,,2394,65,100,3.0,7.4,yes
+20928066,250 IOWA AV,Unknown,,3170,0,0,1,Sunnyvale,,2167,65,100,3.0,7.3,yes
+20431024,149 WALNUT AV,Unknown,,3191,0,0,1,Sunnyvale,,2175,65,100,3.0,7.3,yes
+20455003,109 BERKELEY TR,Unknown,,2635,0,0,1,Sunnyvale,,943,75,120,3.5,7.3,yes
+16516041,123 PASTORIA AV,Unknown,,3201,0,0,1,Sunnyvale,,1516,65,100,3.0,7.3,yes
+20455002,105 BERKELEY TR,Unknown,,2622,0,0,1,Sunnyvale,,953,75,120,3.5,7.2,yes
+20906070,118 MURPHY AV,Unknown,,2625,0,0,1,Sunnyvale,,474,75,120,3.5,7.2,yes
+20928090,478 TAAFFE ST,Unknown,,3100,0,0,1,Sunnyvale,,2616,65,100,3.0,7.1,yes
+20928063,458 TAAFFE ST,Unknown,,3102,0,0,1,Sunnyvale,,2516,65,100,3.0,7.1,yes
+20928071,433 FRANCES ST,Unknown,,3102,0,0,1,Sunnyvale,,2367,65,100,3.0,7.1,yes
+20928082,426 TAAFFE ST,Unknown,,3104,0,0,1,Sunnyvale,,2267,65,100,3.0,7.1,yes
+20455008,186 MURPHY AV,Unknown,,2571,0,0,1,Sunnyvale,,804,75,120,3.5,7.1,yes
+20911083,449 MCKINLEY AV,Unknown,,3056,0,0,1,Sunnyvale,,2360,65,100,3.0,7.0,yes
+20943005,323 POLARIS TR,Unknown,,3001,0,0,1,Sunnyvale,,2308,65,100,3.0,6.9,yes
+21655075,1290 KIFER RD,Unknown,,3016,0,0,1,Lawrence,,1633,65,100,3.0,6.9,yes
+21655073,1290 KIFER RD,Unknown,,3016,0,0,1,Lawrence,,1616,65,100,3.0,6.9,yes
+21655071,1290 KIFER RD,Unknown,,3016,0,0,1,Lawrence,,1601,65,100,3.0,6.9,yes
+21655072,1290 KIFER RD,Unknown,,3016,0,0,1,Lawrence,,1608,65,100,3.0,6.9,yes
+21655074,1290 KIFER RD,Unknown,,3016,0,0,1,Lawrence,,1624,65,100,3.0,6.9,yes
+20455005,104 BRISBANE TR,Unknown,,2502,0,0,1,Sunnyvale,,845,75,120,3.5,6.9,yes
+10450023,,Government,,3004,0,0,2,Reamwood Station,,437,65,100,3.0,6.9,no (public or institutional)
+20943001,322 POLARIS TR,Unknown,,2963,0,0,1,Sunnyvale,,2382,65,100,3.0,6.8,yes
+20911081,457 MCKINLEY AV,Unknown,,2889,0,0,1,Sunnyvale,,2457,65,100,3.0,6.6,yes
+20924057,340 CARROLL ST,Unknown,,2882,0,0,1,Sunnyvale,,1931,65,100,3.0,6.6,yes
+20911080,445 MCKINLEY AV,Unknown,,2891,0,0,1,Sunnyvale,,2406,65,100,3.0,6.6,yes
+21655034,1288 KIFER RD,Unknown,,2872,0,0,1,Lawrence,,1684,65,100,3.0,6.6,yes
+21655035,1288 KIFER RD,Unknown,,2872,0,0,1,Lawrence,,1695,65,100,3.0,6.6,yes
+21655036,1288 KIFER RD,Unknown,,2872,0,0,1,Lawrence,,1707,65,100,3.0,6.6,yes
+21655037,1288 KIFER RD,Unknown,,2872,0,0,1,Lawrence,,1719,65,100,3.0,6.6,yes
+21655038,1288 KIFER RD,Unknown,,2872,0,0,1,Lawrence,,1732,65,100,3.0,6.6,yes
+20449066,192 ANAHEIM TR,Unknown,,2401,0,0,1,Sunnyvale,,398,75,120,3.5,6.6,yes
+20449069,193 ANAHEIM TR,Unknown,,2402,0,0,1,Sunnyvale,,451,75,120,3.5,6.6,yes
+20906030,172 MURPHY AV,Unknown,,2412,0,0,1,Sunnyvale,,719,75,120,3.5,6.6,yes
+20926073,135 OLIVE AV,Unknown,,2776,0,0,1,Sunnyvale,,2605,65,100,3.0,6.4,yes
+21308061,1047 SITKA TR,Unknown,,2808,0,0,1,Lawrence,,2188,65,100,3.0,6.4,yes
+20455006,102 BRISBANE TR,Unknown,,2311,0,0,1,Sunnyvale,,828,75,120,3.5,6.4,yes
+20455007,188 MURPHY AV,Unknown,,2315,0,0,1,Sunnyvale,,838,75,120,3.5,6.4,yes
+20926074,155 OLIVE AV,Unknown,,2762,0,0,1,Sunnyvale,,2611,65,100,3.0,6.3,yes
+20906031,168 MURPHY AV,Unknown,,2297,0,0,1,Sunnyvale,,700,75,120,3.5,6.3,yes
+20911078,468 BRYAN AV,Unknown,,2699,0,0,1,Sunnyvale,,2475,65,100,3.0,6.2,yes
+20449056,195 SUNNYVALE AV,Unknown,,2208,0,0,1,Sunnyvale,,1024,75,120,3.5,6.1,yes
+20943003,330 POLARIS TR,Unknown,,2604,0,0,1,Sunnyvale,,2396,65,100,3.0,6.0,yes
+20449063,198 ANAHEIM TR,Unknown,,2150,0,0,1,Sunnyvale,,556,75,120,3.5,5.9,yes
+20449072,199 ANAHEIM TR,Unknown,,2151,0,0,1,Sunnyvale,,586,75,120,3.5,5.9,yes
+20449067,190 ANAHEIM TR,Unknown,,2111,0,0,1,Sunnyvale,,413,75,120,3.5,5.8,yes
+20449068,191 ANAHEIM TR,Unknown,,2111,0,0,1,Sunnyvale,,431,75,120,3.5,5.8,yes
+20550039,,Government,,2070,0,0,1,Lawrence,,763,75,120,3.5,5.7,no (public or institutional)
+20449055,197 SUNNYVALE AV,Unknown,,2018,0,0,1,Sunnyvale,,1042,75,120,3.5,5.6,yes
+16540005,,Government,,2971,0,0,2,Moffett Park Station,,1551,55,80,2.5,5.5,no (public or institutional)
+11025052,,Government,,2998,0,0,2,Lockheed Martin Station,,1450,55,80,2.5,5.5,no (public or institutional)
+20906011,165 MURPHY AV,Unknown,,1875,0,0,1,Sunnyvale,,649,75,120,3.5,5.2,yes
+11025042,,Government,,2240,0,0,2,Lockheed Martin Station,,745,65,100,3.0,5.1,no (public or institutional)
+20926082,469 MURPHY AV,Unknown,,2097,0,0,1,Sunnyvale,,2581,65,100,3.0,0.0,yes
+20925083,311 SATURN TR,Unknown,,1712,0,0,1,Sunnyvale,,1800,65,100,3.0,0.0,yes
+20905048,134 CARROLL ST,Unknown,,1281,0,0,1,Sunnyvale,,1071,75,120,3.5,0.0,yes
+20904075,420 EVELYN AV,Unknown,,750,0,0,1,Sunnyvale,,1813,65,100,3.0,0.0,yes
+20904068,422 EVELYN AV,Unknown,,993,0,0,1,Sunnyvale,,1782,65,100,3.0,0.0,yes
+20936014,275 BAYVIEW AV,Unknown,,1111,0,0,1,Sunnyvale,,1889,65,100,3.0,0.0,yes
+20945004,238 CARROLL ST,Unknown,,409,0,0,1,Sunnyvale,,1650,65,100,3.0,0.0,yes
+20936004,255 BAYVIEW AV,Unknown,,1111,0,0,1,Sunnyvale,,1814,65,100,3.0,0.0,yes
+20945008,238 CARROLL ST,Unknown,,697,0,0,1,Sunnyvale,,1606,65,100,3.0,0.0,yes
+20949009,224 CARROLL ST,Unknown,,426,0,0,1,Sunnyvale,,1536,65,100,3.0,0.0,yes
+20949014,224 CARROLL ST,Unknown,,428,0,0,1,Sunnyvale,,1456,65,100,3.0,0.0,yes
+20949003,220 CARROLL ST,Unknown,,509,0,0,1,Sunnyvale,,1414,65,100,3.0,0.0,yes
+20911066,477 MCKINLEY AV,Unknown,,1358,0,0,1,Sunnyvale,,2531,65,100,3.0,0.0,yes
+20925085,308 SATURN TR,Unknown,,1152,0,0,1,Sunnyvale,,1805,65,100,3.0,0.0,yes
+20925080,305 SATURN TR,Unknown,,1712,0,0,1,Sunnyvale,,1721,65,100,3.0,0.0,yes
+20925088,302 SATURN TR,Unknown,,1707,0,0,1,Sunnyvale,,1728,65,100,3.0,0.0,yes
+20925089,300 SATURN TR,Unknown,,1925,0,0,1,Sunnyvale,,1699,65,100,3.0,0.0,yes
+20549020,,Government,,951,0,0,1,Lawrence,,2512,65,100,3.0,0.0,no (public or institutional)
+20550038,,Government,,2070,0,0,1,Lawrence,,2034,65,100,3.0,0.0,no (public or institutional)
+20549026,,Government,,971,0,0,1,Lawrence,,2151,65,100,3.0,0.0,no (public or institutional)
+20549014,,Government,,1615,0,0,1,Lawrence,,2549,65,100,3.0,0.0,no (public or institutional)
+21655063,1286 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1883,65,100,3.0,0.0,yes
+21655067,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1819,65,100,3.0,0.0,yes
+21655065,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1850,65,100,3.0,0.0,yes
+21655032,1288 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1716,65,100,3.0,0.0,yes
+21655060,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1891,65,100,3.0,0.0,yes
+21655077,1290 KIFER RD,Unknown,,1508,0,0,1,Lawrence,,1643,65,100,3.0,0.0,yes
+21655064,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1866,65,100,3.0,0.0,yes
+21655070,1290 KIFER RD,Unknown,,1508,0,0,1,Lawrence,,1594,65,100,3.0,0.0,yes
+21655033,1288 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1671,65,100,3.0,0.0,yes
+21655039,1288 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1788,65,100,3.0,0.0,yes
+21655040,1288 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1745,65,100,3.0,0.0,yes
+21655055,1286 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1828,65,100,3.0,0.0,yes
+21655056,1286 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1786,65,100,3.0,0.0,yes
+21655057,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1845,65,100,3.0,0.0,yes
+21655068,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1804,65,100,3.0,0.0,yes
+21655058,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1860,65,100,3.0,0.0,yes
+21655059,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1875,65,100,3.0,0.0,yes
+21655066,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1834,65,100,3.0,0.0,yes
+21655061,1286 KIFER RD,Unknown,,1436,0,0,1,Lawrence,,1907,65,100,3.0,0.0,yes
+21655062,1286 KIFER RD,Unknown,,1688,0,0,1,Lawrence,,1923,65,100,3.0,0.0,yes
+21365041,1060 BARBERRY TR,Unknown,,886,0,0,1,Lawrence,,1324,65,100,3.0,0.0,yes
+21371014,485 TAN OAK TR,Unknown,,976,0,0,1,Lawrence,,996,75,120,3.5,0.0,yes
+21371024,485 TEA TREE TR,Unknown,,976,0,0,1,Lawrence,,914,75,120,3.5,0.0,yes
+21365043,1064 BARBERRY TR,Unknown,,1146,0,0,1,Lawrence,,1259,75,120,3.5,0.0,yes
+21371002,483 SWEETWOOD TR,Unknown,,942,0,0,1,Lawrence,,1077,75,120,3.5,0.0,yes
+21365024,1036 BARBERRY TR,Unknown,,913,0,0,1,Lawrence,,1413,65,100,3.0,0.0,yes
+21301011,,Government,,1146,0,0,1,Lawrence,,1852,65,100,3.0,0.0,no (public or institutional)
+21365038,1048 BARBERRY TR,Unknown,,907,0,0,1,Lawrence,,1378,65,100,3.0,0.0,yes
+21365044,1066 BARBERRY TR,Unknown,,980,0,0,1,Lawrence,,1272,75,120,3.5,0.0,yes
+21371026,489 TEA TREE TR,Unknown,,1641,0,0,1,Lawrence,,945,75,120,3.5,0.0,yes
+21371008,486 SWEETWOOD TR,Unknown,,977,0,0,1,Lawrence,,1047,75,120,3.5,0.0,yes
+20443035,207 SAN ARDO TR,Unknown,,973,0,0,1,Sunnyvale,,1138,75,120,3.5,0.0,yes
+20448038,162 SUNNYVALE AV,Unknown,,1647,0,0,1,Sunnyvale,,940,75,120,3.5,0.0,yes
+20449064,196 ANAHEIM TR,Unknown,,1807,0,0,1,Sunnyvale,,528,75,120,3.5,0.0,yes
+20449065,194 ANAHEIM TR,Unknown,,1807,0,0,1,Sunnyvale,,501,75,120,3.5,0.0,yes
+20449071,197 ANAHEIM TR,Unknown,,1806,0,0,1,Sunnyvale,,555,75,120,3.5,0.0,yes
+20449070,195 ANAHEIM TR,Unknown,,1806,0,0,1,Sunnyvale,,529,75,120,3.5,0.0,yes
+20448039,164 SUNNYVALE AV,Unknown,,1651,0,0,1,Sunnyvale,,1004,75,120,3.5,0.0,yes
+20448037,160 SUNNYVALE AV,Unknown,,1731,0,0,1,Sunnyvale,,893,75,120,3.5,0.0,yes
+20451039,144 CALIFORNIA AV,Unknown,,1800,0,0,1,Sunnyvale,,977,75,120,3.5,0.0,yes
+20443038,202 SAN ARDO TR,Unknown,,1080,0,0,1,Sunnyvale,,1107,75,120,3.5,0.0,yes
+20443036,203 SAN ARDO TR,Unknown,,1084,0,0,1,Sunnyvale,,1100,75,120,3.5,0.0,yes
+20443037,206 SAN ARDO TR,Unknown,,1177,0,0,1,Sunnyvale,,1147,75,120,3.5,0.0,yes
+20443034,211 SAN ARDO TR,Unknown,,1202,0,0,1,Sunnyvale,,1168,75,120,3.5,0.0,yes
+20430075,346 DUNSMUIR TR,Unknown,,317,0,0,1,Sunnyvale,,1925,65,100,3.0,0.0,yes
+20430047,334 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1980,65,100,3.0,0.0,yes
+20430066,358 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2000,65,100,3.0,0.0,yes
+20430059,367 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2080,65,100,3.0,0.0,yes
+20430054,379 DUNSMUIR TR,Unknown,,562,0,0,1,Sunnyvale,,2137,65,100,3.0,0.0,yes
+20430030,321 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2161,65,100,3.0,0.0,yes
+20451055,264 CALIFORNIA AV,Unknown,,603,0,0,1,Sunnyvale,,844,75,120,3.5,0.0,yes
+20430076,346 DUNSMUIR TR,Unknown,,315,0,0,1,Sunnyvale,,1924,65,100,3.0,0.0,yes
+20430072,346 DUNSMUIR TR,Unknown,,315,0,0,1,Sunnyvale,,1947,65,100,3.0,0.0,yes
+20430039,322 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1967,65,100,3.0,0.0,yes
+20430021,310 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1992,65,100,3.0,0.0,yes
+20430063,367 DUNSMUIR TR,Unknown,,562,0,0,1,Sunnyvale,,2083,65,100,3.0,0.0,yes
+20430034,321 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2088,65,100,3.0,0.0,yes
+20430050,333 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2101,65,100,3.0,0.0,yes
+20430033,321 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2106,65,100,3.0,0.0,yes
+20430080,346 DUNSMUIR TR,Unknown,,316,0,0,1,Sunnyvale,,1922,65,100,3.0,0.0,yes
+20430043,334 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1906,65,100,3.0,0.0,yes
+20430069,346 DUNSMUIR TR,Unknown,,315,0,0,1,Sunnyvale,,1946,65,100,3.0,0.0,yes
+20430071,346 DUNSMUIR TR,Unknown,,315,0,0,1,Sunnyvale,,1946,65,100,3.0,0.0,yes
+20430074,346 DUNSMUIR TR,Unknown,,317,0,0,1,Sunnyvale,,1948,65,100,3.0,0.0,yes
+20430018,310 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1937,65,100,3.0,0.0,yes
+20430038,322 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1985,65,100,3.0,0.0,yes
+20430048,334 DUNSMUIR TR,Unknown,,559,0,0,1,Sunnyvale,,1999,65,100,3.0,0.0,yes
+20430037,322 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2004,65,100,3.0,0.0,yes
+20430022,310 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2010,65,100,3.0,0.0,yes
+20430035,321 DUNSMUIR TR,Unknown,,560,0,0,1,Sunnyvale,,2069,65,100,3.0,0.0,yes
+20430079,346 DUNSMUIR TR,Unknown,,316,0,0,1,Sunnyvale,,1923,65,100,3.0,0.0,yes
+20430078,346 DUNSMUIR TR,Unknown,,316,0,0,1,Sunnyvale,,1923,65,100,3.0,0.0,yes
+20430077,346 DUNSMUIR TR,Unknown,,316,0,0,1,Sunnyvale,,1924,65,100,3.0,0.0,yes
+20430070,346 DUNSMUIR TR,Unknown,,315,0,0,1,Sunnyvale,,1946,65,100,3.0,0.0,yes
+20430042,322 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1911,65,100,3.0,0.0,yes
+20430044,334 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1925,65,100,3.0,0.0,yes
+20430073,346 DUNSMUIR TR,Unknown,,315,0,0,1,Sunnyvale,,1947,65,100,3.0,0.0,yes
+20430017,310 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1918,65,100,3.0,0.0,yes
+20430041,322 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1930,65,100,3.0,0.0,yes
+20430045,334 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1943,65,100,3.0,0.0,yes
+20430040,322 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1948,65,100,3.0,0.0,yes
+20430046,334 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1962,65,100,3.0,0.0,yes
+20430019,310 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1955,65,100,3.0,0.0,yes
+20430068,358 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1999,65,100,3.0,0.0,yes
+20430067,358 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1999,65,100,3.0,0.0,yes
+20430020,310 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,1974,65,100,3.0,0.0,yes
+20430065,358 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2001,65,100,3.0,0.0,yes
+20430064,358 DUNSMUIR TR,Unknown,,562,0,0,1,Sunnyvale,,2002,65,100,3.0,0.0,yes
+20430036,322 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2022,65,100,3.0,0.0,yes
+20430023,310 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2029,65,100,3.0,0.0,yes
+20430060,367 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2081,65,100,3.0,0.0,yes
+20430061,367 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2081,65,100,3.0,0.0,yes
+20430062,367 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2082,65,100,3.0,0.0,yes
+20430049,333 DUNSMUIR TR,Unknown,,562,0,0,1,Sunnyvale,,2082,65,100,3.0,0.0,yes
+20430024,315 DUNSMUIR TR,Unknown,,559,0,0,1,Sunnyvale,,2075,65,100,3.0,0.0,yes
+20430058,379 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2134,65,100,3.0,0.0,yes
+20430025,315 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2094,65,100,3.0,0.0,yes
+20430057,379 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2135,65,100,3.0,0.0,yes
+20430051,333 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2120,65,100,3.0,0.0,yes
+20430056,379 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2135,65,100,3.0,0.0,yes
+20430055,379 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2136,65,100,3.0,0.0,yes
+20430026,315 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2112,65,100,3.0,0.0,yes
+20430032,321 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2124,65,100,3.0,0.0,yes
+20430052,333 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2138,65,100,3.0,0.0,yes
+20430027,315 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2131,65,100,3.0,0.0,yes
+20430031,321 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2143,65,100,3.0,0.0,yes
+20430053,333 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2157,65,100,3.0,0.0,yes
+20430028,315 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2149,65,100,3.0,0.0,yes
+20430029,315 DUNSMUIR TR,Unknown,,557,0,0,1,Sunnyvale,,2168,65,100,3.0,0.0,yes
+20451057,264 CALIFORNIA AV,Unknown,,944,0,0,1,Sunnyvale,,780,75,120,3.5,0.0,yes
+20451056,264 CALIFORNIA AV,Unknown,,615,0,0,1,Sunnyvale,,819,75,120,3.5,0.0,yes
+20904056,,Government,,518,0,0,1,Sunnyvale,,1350,65,100,3.0,0.0,no (public or institutional)
+20905054,134 CARROLL ST,Unknown,,1281,0,0,1,Sunnyvale,,1134,75,120,3.5,0.0,yes
+20905052,134 CARROLL ST,Unknown,,1175,0,0,1,Sunnyvale,,1094,75,120,3.5,0.0,yes
+16525120,853 CALIFORNIA AV,Unknown,,670,0,0,1,Sunnyvale,,2484,65,100,3.0,0.0,yes
+16525136,841 CALIFORNIA AV,Unknown,,700,0,0,1,Sunnyvale,,2304,65,100,3.0,0.0,yes
+16525141,831 CALIFORNIA AV,Unknown,,670,0,0,1,Sunnyvale,,2197,65,100,3.0,0.0,yes
+16525151,821 CALIFORNIA AV,Unknown,,670,0,0,1,Sunnyvale,,2133,65,100,3.0,0.0,yes
+16525111,863 CALIFORNIA AV,Unknown,,670,0,0,1,Sunnyvale,,2565,65,100,3.0,0.0,yes
+16525115,853 CALIFORNIA AV,Unknown,,670,0,0,1,Sunnyvale,,2510,65,100,3.0,0.0,yes
+16525145,831 CALIFORNIA AV,Unknown,,670,0,0,1,Sunnyvale,,2185,65,100,3.0,0.0,yes
+16534003,460 COSTA MESA TR,Unknown,,1072,0,0,2,Middlefield Station,,2161,55,80,2.5,0.0,yes
+16534010,454 COSTA MESA TR,Unknown,,1060,0,0,2,Middlefield Station,,2250,55,80,2.5,0.0,yes
+16534027,448 COSTA MESA TR,Unknown,,865,0,0,2,Middlefield Station,,2270,55,80,2.5,0.0,yes
+16534058,473 COSTA MESA TR,Unknown,,1062,0,0,2,Middlefield Station,,2241,55,80,2.5,0.0,yes
+16534072,479 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2359,55,80,2.5,0.0,yes
+16534091,443 COSTA MESA TR,Unknown,,992,0,0,2,Middlefield Station,,2481,55,80,2.5,0.0,yes
+16534097,431 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2485,55,80,2.5,0.0,yes
+16534116,449 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2580,55,80,2.5,0.0,yes
+16534120,449 COSTA MESA TR,Unknown,,1062,0,0,2,Middlefield Station,,2588,55,80,2.5,0.0,yes
+16534140,425 COSTA MESA TR,Unknown,,865,0,0,2,Middlefield Station,,2623,55,80,2.5,0.0,yes
+16534141,425 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2626,55,80,2.5,0.0,yes
+16534005,460 COSTA MESA TR,Unknown,,865,0,0,2,Middlefield Station,,2162,55,80,2.5,0.0,yes
+16534037,467 COSTA MESA TR,Unknown,,992,0,0,2,Middlefield Station,,2288,55,80,2.5,0.0,yes
+16534040,467 COSTA MESA TR,Unknown,,1062,0,0,2,Middlefield Station,,2308,55,80,2.5,0.0,yes
+16534051,455 COSTA MESA TR,Unknown,,865,0,0,2,Middlefield Station,,2471,55,80,2.5,0.0,yes
+16534082,437 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2357,55,80,2.5,0.0,yes
+16534093,443 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2502,55,80,2.5,0.0,yes
+16534102,431 COSTA MESA TR,Unknown,,992,0,0,2,Middlefield Station,,2530,55,80,2.5,0.0,yes
+16534017,466 COSTA MESA TR,Unknown,,907,0,0,2,Middlefield Station,,2169,55,80,2.5,0.0,yes
+16534026,448 COSTA MESA TR,Unknown,,907,0,0,2,Middlefield Station,,2267,55,80,2.5,0.0,yes
+16534030,448 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2267,55,80,2.5,0.0,yes
+16534032,448 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2270,55,80,2.5,0.0,yes
+16534049,455 COSTA MESA TR,Unknown,,907,0,0,2,Middlefield Station,,2449,55,80,2.5,0.0,yes
+16534056,455 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2513,55,80,2.5,0.0,yes
+16534067,479 COSTA MESA TR,Unknown,,992,0,0,2,Middlefield Station,,2316,55,80,2.5,0.0,yes
+16534022,466 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2176,55,80,2.5,0.0,yes
+16534048,461 COSTA MESA TR,Unknown,,907,0,0,2,Middlefield Station,,2418,55,80,2.5,0.0,yes
+16534063,473 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2257,55,80,2.5,0.0,yes
+16534066,479 COSTA MESA TR,Unknown,,1064,0,0,2,Middlefield Station,,2294,55,80,2.5,0.0,yes
+16534011,454 COSTA MESA TR,Unknown,,1072,0,0,2,Middlefield Station,,2252,55,80,2.5,0.0,yes
+16534023,466 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2182,55,80,2.5,0.0,yes
+16534054,455 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2491,55,80,2.5,0.0,yes
+16534060,473 COSTA MESA TR,Unknown,,992,0,0,2,Middlefield Station,,2247,55,80,2.5,0.0,yes
+16534062,473 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2252,55,80,2.5,0.0,yes
+16534100,431 COSTA MESA TR,Unknown,,1037,0,0,2,Middlefield Station,,2509,55,80,2.5,0.0,yes
+16534113,449 COSTA MESA TR,Unknown,,1118,0,0,2,Middlefield Station,,2577,55,80,2.5,0.0,yes
+11012088,940 WEDDELL DR,Unknown,,425,0,0,2,Moffett Park Station,,2488,55,80,2.5,0.0,yes
+11007038,,Government,,603,0,0,2,Moffett Park Station,,1038,65,100,3.0,0.0,no (public or institutional)
+11007021,,Government,,1200,0,0,2,Moffett Park Station,,978,65,100,3.0,0.0,no (public or institutional)
+11049004,1024 JENA TR,Unknown,,1289,0,0,2,Fair Oaks Station,,2293,55,80,2.5,0.0,yes
+11049020,1021 JENA TR,Unknown,,1055,0,0,2,Fair Oaks Station,,2179,55,80,2.5,0.0,yes
+11061009,513 SARDINIA TR,Unknown,,1068,0,0,2,Fair Oaks Station,,1442,55,80,2.5,0.0,yes
+11050060,514 SIRTE TR,Unknown,,1437,0,0,2,Fair Oaks Station,,1469,55,80,2.5,0.0,yes
+11048080,1025 LYON TR,Unknown,,1354,0,0,2,Fair Oaks Station,,1939,55,80,2.5,0.0,yes
+11048070,1030 MORSE AV,Unknown,,1157,0,0,2,Fair Oaks Station,,2125,55,80,2.5,0.0,yes
+11050043,1079 KONSTANZ TR,Unknown,,1010,0,0,2,Fair Oaks Station,,1429,55,80,2.5,0.0,yes
+11048077,415 TIMOR TR,Unknown,,1378,0,0,2,Fair Oaks Station,,1988,55,80,2.5,0.0,yes
+11050028,1084 KONSTANZ TR,Unknown,,1153,0,0,2,Fair Oaks Station,,1438,55,80,2.5,0.0,yes
+11059033,1083 INTERLAKEN TR,Unknown,,1124,0,0,2,Fair Oaks Station,,1698,55,80,2.5,0.0,yes
+11048111,422 TIMOR TR,Unknown,,1253,0,0,2,Fair Oaks Station,,2013,55,80,2.5,0.0,yes
+11050006,501 SOLOMON TR,Unknown,,1305,0,0,2,Fair Oaks Station,,1653,55,80,2.5,0.0,yes
+11050077,524 SALERNO TR,Unknown,,1360,0,0,2,Fair Oaks Station,,1312,65,100,3.0,0.0,yes
+11050030,1089 KONSTANZ TR,Unknown,,1514,0,0,2,Fair Oaks Station,,1407,55,80,2.5,0.0,yes
+11048053,1040 MORSE AV,Unknown,,1147,0,0,2,Fair Oaks Station,,2020,55,80,2.5,0.0,yes
+11048092,422 TOYAMA DR,Unknown,,1105,0,0,2,Fair Oaks Station,,1765,55,80,2.5,0.0,yes
+11048062,412 TOYAMA DR,Unknown,,1137,0,0,2,Fair Oaks Station,,1844,55,80,2.5,0.0,yes
+11048057,402 TOYAMA DR,Unknown,,1077,0,0,2,Fair Oaks Station,,1928,55,80,2.5,0.0,yes
+11059029,1105 INTERLAKEN TR,Unknown,,1327,0,0,2,Fair Oaks Station,,1623,55,80,2.5,0.0,yes
+11059034,1085 INTERLAKEN TR,Unknown,,1377,0,0,2,Fair Oaks Station,,1677,55,80,2.5,0.0,yes
+11062003,1127 GIANNITSA TR,Unknown,,1254,0,0,2,Lockheed Martin Station,,2588,55,80,2.5,0.0,yes
+11049001,1018 JENA TR,Unknown,,1257,0,0,2,Fair Oaks Station,,2354,55,80,2.5,0.0,yes
+11049008,1032 JENA TR,Unknown,,969,0,0,2,Fair Oaks Station,,2194,55,80,2.5,0.0,yes
+11049038,1039 JENA TR,Unknown,,1437,0,0,2,Fair Oaks Station,,2049,55,80,2.5,0.0,yes
+11061003,510 SARDINIA TR,Unknown,,1318,0,0,2,Fair Oaks Station,,1531,55,80,2.5,0.0,yes
+11061012,505 SARDINIA TR,Unknown,,1068,0,0,2,Fair Oaks Station,,1451,55,80,2.5,0.0,yes
+11050022,509 SAN JORGE TR,Unknown,,1035,0,0,2,Fair Oaks Station,,1497,55,80,2.5,0.0,yes
+11050018,501 SAN JORGE TR,Unknown,,1264,0,0,2,Fair Oaks Station,,1537,55,80,2.5,0.0,yes
+11048074,411 TIMOR TR,Unknown,,1212,0,0,2,Fair Oaks Station,,2004,55,80,2.5,0.0,yes
+11059028,1107 INTERLAKEN TR,Unknown,,1077,0,0,2,Fair Oaks Station,,1646,55,80,2.5,0.0,yes
+11059010,1091 LEUVEN TR,Unknown,,1127,0,0,2,Fair Oaks Station,,1779,55,80,2.5,0.0,yes
+11059011,1096 LIEGE TR,Unknown,,1127,0,0,2,Fair Oaks Station,,1776,55,80,2.5,0.0,yes
+11030006,611 LAKEHAVEN TR,Unknown,,904,0,0,2,Fair Oaks Station,,2630,55,80,2.5,0.0,yes
+11030011,618 LAKEHAVEN TR,Unknown,,919,0,0,2,Fair Oaks Station,,2562,55,80,2.5,0.0,yes
+11050057,521 SUEZ TR,Unknown,,1055,0,0,2,Fair Oaks Station,,1510,55,80,2.5,0.0,yes
+11050004,508 SOLOMON TR,Unknown,,1034,0,0,2,Fair Oaks Station,,1679,55,80,2.5,0.0,yes
+11050056,519 SUEZ TR,Unknown,,1035,0,0,2,Fair Oaks Station,,1515,55,80,2.5,0.0,yes
+11050009,507 SOLOMON TR,Unknown,,1055,0,0,2,Fair Oaks Station,,1625,55,80,2.5,0.0,yes
+11050008,505 SOLOMON TR,Unknown,,1035,0,0,2,Fair Oaks Station,,1634,55,80,2.5,0.0,yes
+11050016,508 SAN JORGE TR,Unknown,,1055,0,0,2,Fair Oaks Station,,1559,55,80,2.5,0.0,yes
+11048052,1038 MORSE AV,Unknown,,1209,0,0,2,Fair Oaks Station,,2044,55,80,2.5,0.0,yes
+11048086,1035 LYON TR,Unknown,,1150,0,0,2,Fair Oaks Station,,1860,55,80,2.5,0.0,yes
+11048096,430 TOYAMA DR,Unknown,,1224,0,0,2,Fair Oaks Station,,1691,55,80,2.5,0.0,yes
+11059022,1095 INTERLAKEN TR,Unknown,,1352,0,0,2,Fair Oaks Station,,1550,55,80,2.5,0.0,yes
+11059003,407 SPENCER TR,Unknown,,1139,0,0,2,Fair Oaks Station,,1753,55,80,2.5,0.0,yes
+11062001,1131 GIANNITSA TR,Unknown,,1546,0,0,2,Lockheed Martin Station,,2544,55,80,2.5,0.0,yes
+11030013,622 LAKEHAVEN TR,Unknown,,827,0,0,2,Fair Oaks Station,,2461,55,80,2.5,0.0,yes
+11030014,624 LAKEHAVEN TR,Unknown,,885,0,0,2,Fair Oaks Station,,2440,55,80,2.5,0.0,yes
+11050053,524 SUEZ TR,Unknown,,1312,0,0,2,Fair Oaks Station,,1569,55,80,2.5,0.0,yes
+11050036,1065 KONSTANZ TR,Unknown,,1031,0,0,2,Fair Oaks Station,,1586,55,80,2.5,0.0,yes
+11050012,500 SAN JORGE TR,Unknown,,1440,0,0,2,Fair Oaks Station,,1597,55,80,2.5,0.0,yes
+11048069,1028 MORSE AV,Unknown,,1077,0,0,2,Fair Oaks Station,,2141,55,80,2.5,0.0,yes
+11048115,406 TIMOR TR,Unknown,,1315,0,0,2,Fair Oaks Station,,2072,55,80,2.5,0.0,yes
+11050021,507 SAN JORGE TR,Unknown,,1055,0,0,2,Fair Oaks Station,,1507,55,80,2.5,0.0,yes
+11050020,505 SAN JORGE TR,Unknown,,1035,0,0,2,Fair Oaks Station,,1517,55,80,2.5,0.0,yes
+11050025,1090 KONSTANZ TR,Unknown,,1196,0,0,2,Fair Oaks Station,,1468,55,80,2.5,0.0,yes
+11050046,1085 KONSTANZ TR,Unknown,,1031,0,0,2,Fair Oaks Station,,1350,55,80,2.5,0.0,yes
+11048051,413 TIMOR TR,Unknown,,1448,0,0,2,Fair Oaks Station,,1990,55,80,2.5,0.0,yes
+11048091,420 TOYAMA DR,Unknown,,1077,0,0,2,Fair Oaks Station,,1779,55,80,2.5,0.0,yes
+11048056,400 TOYAMA DR,Unknown,,1204,0,0,2,Fair Oaks Station,,1943,55,80,2.5,0.0,yes
+11059005,411 SPENCER TR,Unknown,,1139,0,0,2,Fair Oaks Station,,1711,55,80,2.5,0.0,yes
+11062015,106 GAIA TR,Unknown,,1373,0,0,2,Lockheed Martin Station,,2637,55,80,2.5,0.0,yes
+11062010,109 GAIA TR,Unknown,,1761,0,0,2,Lockheed Martin Station,,2559,55,80,2.5,0.0,yes
+11030012,620 LAKEHAVEN TR,Unknown,,929,0,0,2,Fair Oaks Station,,2480,55,80,2.5,0.0,yes
+11049007,1030 JENA TR,Unknown,,969,0,0,2,Fair Oaks Station,,2213,55,80,2.5,0.0,yes
+11049035,1033 JENA TR,Unknown,,1150,0,0,2,Fair Oaks Station,,2080,55,80,2.5,0.0,yes
+11049041,1045 JENA TR,Unknown,,1055,0,0,2,Fair Oaks Station,,1998,55,80,2.5,0.0,yes
+11049045,1053 JENA TR,Unknown,,1082,0,0,2,Fair Oaks Station,,1943,55,80,2.5,0.0,yes
+11050066,515 SIRTE TR,Unknown,,1307,0,0,2,Fair Oaks Station,,1401,55,80,2.5,0.0,yes
+11048068,1026 MORSE AV,Unknown,,1147,0,0,2,Fair Oaks Station,,2156,55,80,2.5,0.0,yes
+11050073,516 SALERNO TR,Unknown,,1076,0,0,2,Fair Oaks Station,,1336,55,80,2.5,0.0,yes
+11050079,519 SALERNO TR,Unknown,,1034,0,0,2,Fair Oaks Station,,1260,65,100,3.0,0.0,yes
+11048100,1042 LYON TR,Unknown,,1209,0,0,2,Fair Oaks Station,,1786,55,80,2.5,0.0,yes
+11059026,1108 INTERLAKEN TR,Unknown,,1124,0,0,2,Fair Oaks Station,,1576,55,80,2.5,0.0,yes
+11062002,1129 GIANNITSA TR,Unknown,,1254,0,0,2,Lockheed Martin Station,,2568,55,80,2.5,0.0,yes
+11049010,1016 JENA TR,Unknown,,1119,0,0,2,Fair Oaks Station,,2315,55,80,2.5,0.0,yes
+11049015,1013 JENA TR,Unknown,,1055,0,0,2,Fair Oaks Station,,2238,55,80,2.5,0.0,yes
+11049037,1037 JENA TR,Unknown,,1059,0,0,2,Fair Oaks Station,,2062,55,80,2.5,0.0,yes
+11049027,1038 JENA TR,Unknown,,988,0,0,2,Fair Oaks Station,,2102,55,80,2.5,0.0,yes
+11050049,516 SUEZ TR,Unknown,,1031,0,0,2,Fair Oaks Station,,1590,55,80,2.5,0.0,yes
+11061011,509 SARDINIA TR,Unknown,,1068,0,0,2,Fair Oaks Station,,1448,55,80,2.5,0.0,yes
+11050005,510 SOLOMON TR,Unknown,,1533,0,0,2,Fair Oaks Station,,1670,55,80,2.5,0.0,yes
+11048071,1032 MORSE AV,Unknown,,1206,0,0,2,Fair Oaks Station,,2087,55,80,2.5,0.0,yes
+11048083,1031 LYON TR,Unknown,,1306,0,0,2,Fair Oaks Station,,1892,55,80,2.5,0.0,yes
+11048089,416 TOYAMA DR,Unknown,,1077,0,0,2,Fair Oaks Station,,1807,55,80,2.5,0.0,yes
+11048088,414 TOYAMA DR,Unknown,,1230,0,0,2,Fair Oaks Station,,1821,55,80,2.5,0.0,yes
+11048058,404 TOYAMA DR,Unknown,,1077,0,0,2,Fair Oaks Station,,1913,55,80,2.5,0.0,yes
+11049036,1035 JENA TR,Unknown,,1038,0,0,2,Fair Oaks Station,,2071,55,80,2.5,0.0,yes
+11049028,1040 JENA TR,Unknown,,969,0,0,2,Fair Oaks Station,,2084,55,80,2.5,0.0,yes
+11049032,1048 JENA TR,Unknown,,969,0,0,2,Fair Oaks Station,,1977,55,80,2.5,0.0,yes
+11049034,1052 JENA TR,Unknown,,1339,0,0,2,Fair Oaks Station,,1934,55,80,2.5,0.0,yes
+11050037,1067 KONSTANZ TR,Unknown,,1010,0,0,2,Fair Oaks Station,,1566,55,80,2.5,0.0,yes
+11050007,503 SOLOMON TR,Unknown,,1055,0,0,2,Fair Oaks Station,,1643,55,80,2.5,0.0,yes
+11050070,523 SIRTE TR,Unknown,,1035,0,0,2,Fair Oaks Station,,1378,55,80,2.5,0.0,yes
+11050040,1073 KONSTANZ TR,Unknown,,1031,0,0,2,Fair Oaks Station,,1487,55,80,2.5,0.0,yes
+11048099,1040 LYON TR,Unknown,,1077,0,0,2,Fair Oaks Station,,1774,55,80,2.5,0.0,yes
+11048060,408 TOYAMA DR,Unknown,,1154,0,0,2,Fair Oaks Station,,1874,55,80,2.5,0.0,yes
+11059031,1082 INTERLAKEN TR,Unknown,,1081,0,0,2,Fair Oaks Station,,1672,55,80,2.5,0.0,yes
+11059014,1091 LIEGE TR,Unknown,,1182,0,0,2,Fair Oaks Station,,1864,55,80,2.5,0.0,yes
+11049005,1026 JENA TR,Unknown,,1309,0,0,2,Fair Oaks Station,,2251,55,80,2.5,0.0,yes
+11049018,1017 JENA TR,Unknown,,1146,0,0,2,Fair Oaks Station,,2197,55,80,2.5,0.0,yes
+11050061,516 SIRTE TR,Unknown,,1059,0,0,2,Fair Oaks Station,,1462,55,80,2.5,0.0,yes
+11050041,1075 KONSTANZ TR,Unknown,,1010,0,0,2,Fair Oaks Station,,1468,55,80,2.5,0.0,yes
+11050075,520 SALERNO TR,Unknown,,1076,0,0,2,Fair Oaks Station,,1324,55,80,2.5,0.0,yes
+11050072,514 SALERNO TR,Unknown,,1461,0,0,2,Fair Oaks Station,,1343,55,80,2.5,0.0,yes
+11048076,407 TIMOR TR,Unknown,,1357,0,0,2,Fair Oaks Station,,2033,55,80,2.5,0.0,yes
+11050080,521 SALERNO TR,Unknown,,1549,0,0,2,Fair Oaks Station,,1230,65,100,3.0,0.0,yes
+11048065,1040 LINZ TR,Unknown,,1150,0,0,2,Fair Oaks Station,,1925,55,80,2.5,0.0,yes
+11048066,1042 LINZ TR,Unknown,,1289,0,0,2,Fair Oaks Station,,1939,55,80,2.5,0.0,yes
+11050032,1093 KONSTANZ TR,Unknown,,1527,0,0,2,Fair Oaks Station,,1362,55,80,2.5,0.0,yes
+11048090,418 TOYAMA DR,Unknown,,1077,0,0,2,Fair Oaks Station,,1793,55,80,2.5,0.0,yes
+11059015,1093 LIEGE TR,Unknown,,1190,0,0,2,Fair Oaks Station,,1851,55,80,2.5,0.0,yes
+11059018,1087 INTERLAKEN TR,Unknown,,2232,0,0,2,Fair Oaks Station,,1629,55,80,2.5,0.0,yes
+10430037,,Government,,54,0,0,2,Reamwood Station,,372,65,100,3.0,0.0,no (public or institutional)
+11025060,,Government,,987,0,0,2,Lockheed Martin Station,,868,65,100,3.0,0.0,no (public or institutional)
+11025061,,Government,,399,0,0,2,Lockheed Martin Station,,1198,65,100,3.0,0.0,no (public or institutional)
+11033029,,Government,,59,0,0,2,Borregas Station,,1040,65,100,3.0,0.0,no (public or institutional)
+11035012,,Government,,128,0,0,2,Borregas Station,,60,85,140,4.0,0.0,no (public or institutional)
+11025045,,Government,,1406,0,0,2,Borregas Station,,928,65,100,3.0,0.0,no (public or institutional)
+11041053,1167 LA ROCHELLE TR,Unknown,,524,0,0,2,Fair Oaks Station,,821,65,100,3.0,0.0,yes
+11041052,1167 LA ROCHELLE TR,Unknown,,844,0,0,2,Fair Oaks Station,,834,65,100,3.0,0.0,yes
+11041050,1167 LA ROCHELLE TR,Unknown,,818,0,0,2,Fair Oaks Station,,875,65,100,3.0,0.0,yes
+11041049,1167 LA ROCHELLE TR,Unknown,,816,0,0,2,Fair Oaks Station,,895,65,100,3.0,0.0,yes
+11041043,1171 LA ROCHELLE TR,Unknown,,844,0,0,2,Fair Oaks Station,,872,65,100,3.0,0.0,yes
+11041047,1171 LA ROCHELLE TR,Unknown,,895,0,0,2,Fair Oaks Station,,951,65,100,3.0,0.0,yes
+11041039,514 PORPOISE BAY TR,Unknown,,886,0,0,2,Fair Oaks Station,,906,65,100,3.0,0.0,yes
+11041038,514 PORPOISE BAY TR,Unknown,,837,0,0,2,Fair Oaks Station,,925,65,100,3.0,0.0,yes
+11041035,514 PORPOISE BAY TR,Unknown,,816,0,0,2,Fair Oaks Station,,981,65,100,3.0,0.0,yes
+11041029,510 PORPOISE BAY TR,Unknown,,844,0,0,2,Fair Oaks Station,,970,65,100,3.0,0.0,yes
+11041030,510 PORPOISE BAY TR,Unknown,,859,0,0,2,Fair Oaks Station,,987,65,100,3.0,0.0,yes
+11041003,513 PORPOISE BAY TR,Unknown,,860,0,0,2,Fair Oaks Station,,912,65,100,3.0,0.0,yes
+11041004,513 PORPOISE BAY TR,Unknown,,875,0,0,2,Fair Oaks Station,,921,65,100,3.0,0.0,yes
+11041014,509 PORPOISE BAY TR,Unknown,,781,0,0,2,Fair Oaks Station,,965,65,100,3.0,0.0,yes
+11041013,509 PORPOISE BAY TR,Unknown,,835,0,0,2,Fair Oaks Station,,969,65,100,3.0,0.0,yes
+11041006,513 PORPOISE BAY TR,Unknown,,877,0,0,2,Fair Oaks Station,,936,65,100,3.0,0.0,yes
+11041007,513 PORPOISE BAY TR,Unknown,,920,0,0,2,Fair Oaks Station,,941,65,100,3.0,0.0,yes
+11041025,506 PORPOISE BAY TR,Unknown,,818,0,0,2,Fair Oaks Station,,1088,65,100,3.0,0.0,yes
+11041010,509 PORPOISE BAY TR,Unknown,,878,0,0,2,Fair Oaks Station,,987,65,100,3.0,0.0,yes
+11041015,505 PORPOISE BAY TR,Unknown,,906,0,0,2,Fair Oaks Station,,1036,65,100,3.0,0.0,yes
+11041024,502 PORPOISE BAY TR,Unknown,,814,0,0,2,Fair Oaks Station,,1136,65,100,3.0,0.0,yes
+11041021,501 PORPOISE BAY TR,Unknown,,906,0,0,2,Fair Oaks Station,,1103,65,100,3.0,0.0,yes
+11054041,1188 MORSE AV,Unknown,,728,0,0,2,Fair Oaks Station,,1438,55,80,2.5,0.0,yes
+11054015,421 PARIA TR,Unknown,,743,0,0,2,Fair Oaks Station,,1277,65,100,3.0,0.0,yes
+11054016,419 PARIA TR,Unknown,,861,0,0,2,Fair Oaks Station,,1295,65,100,3.0,0.0,yes
+11054017,417 PARIA TR,Unknown,,728,0,0,2,Fair Oaks Station,,1316,65,100,3.0,0.0,yes
+11054021,409 PARIA TR,Unknown,,762,0,0,2,Fair Oaks Station,,1407,55,80,2.5,0.0,yes
+11054024,403 PARIA TR,Unknown,,762,0,0,2,Fair Oaks Station,,1463,55,80,2.5,0.0,yes
+11054025,401 PARIA TR,Unknown,,724,0,0,2,Fair Oaks Station,,1482,55,80,2.5,0.0,yes
+11054039,1184 MORSE AV,Unknown,,861,0,0,2,Fair Oaks Station,,1435,55,80,2.5,0.0,yes
+11060007,1110 KARBY TR,Unknown,,1180,0,0,2,Fair Oaks Station,,981,65,100,3.0,0.0,yes
+11060006,1110 KARBY TR,Unknown,,1391,0,0,2,Fair Oaks Station,,1041,65,100,3.0,0.0,yes
+11060016,1120 KARBY TR,Unknown,,1391,0,0,2,Fair Oaks Station,,1064,65,100,3.0,0.0,yes
+11060030,1130 KARBY TR,Unknown,,1116,0,0,2,Fair Oaks Station,,1099,65,100,3.0,0.0,yes
+11060026,1130 KARBY TR,Unknown,,1391,0,0,2,Fair Oaks Station,,1129,65,100,3.0,0.0,yes
+11060041,1140 KARBY TR,Unknown,,1156,0,0,2,Fair Oaks Station,,1123,65,100,3.0,0.0,yes
+11060036,1140 KARBY TR,Unknown,,1391,0,0,2,Fair Oaks Station,,1158,65,100,3.0,0.0,yes
+11060015,1110 KARBY TR,Unknown,,1156,0,0,2,Fair Oaks Station,,968,65,100,3.0,0.0,yes
+11060024,1120 KARBY TR,Unknown,,1116,0,0,2,Fair Oaks Station,,1069,65,100,3.0,0.0,yes
+11060051,1150 KARBY TR,Unknown,,950,0,0,2,Crossman Station,,1175,65,100,3.0,0.0,yes
+11043023,530 PORPOISE BAY TR,Unknown,,881,0,0,2,Fair Oaks Station,,535,65,100,3.0,0.0,yes
+11043015,518 PORPOISE BAY TR,Unknown,,797,0,0,2,Fair Oaks Station,,618,65,100,3.0,0.0,yes
+11043016,522 PORPOISE BAY TR,Unknown,,945,0,0,2,Fair Oaks Station,,616,65,100,3.0,0.0,yes
+11043002,1168 LA ROCHELLE TR,Unknown,,858,0,0,2,Fair Oaks Station,,720,65,100,3.0,0.0,yes
+11043001,1168 LA ROCHELLE TR,Unknown,,891,0,0,2,Fair Oaks Station,,736,65,100,3.0,0.0,yes
+11043011,1172 LA ROCHELLE TR,Unknown,,851,0,0,2,Fair Oaks Station,,714,65,100,3.0,0.0,yes
+11043007,1172 LA ROCHELLE TR,Unknown,,891,0,0,2,Fair Oaks Station,,782,65,100,3.0,0.0,yes
+11043027,525 PORPOISE BAY TR,Unknown,,767,0,0,2,Fair Oaks Station,,703,65,100,3.0,0.0,yes
+11043028,521 PORPOISE BAY TR,Unknown,,891,0,0,2,Fair Oaks Station,,739,65,100,3.0,0.0,yes
+11043029,521 PORPOISE BAY TR,Unknown,,831,0,0,2,Fair Oaks Station,,750,65,100,3.0,0.0,yes
+11043030,521 PORPOISE BAY TR,Unknown,,816,0,0,2,Fair Oaks Station,,758,65,100,3.0,0.0,yes
+11043033,517 PORPOISE BAY TR,Unknown,,826,0,0,2,Fair Oaks Station,,812,65,100,3.0,0.0,yes
+11042017,1155 LA ROCHELLE TR,Unknown,,859,0,0,2,Fair Oaks Station,,745,65,100,3.0,0.0,yes
+11042071,1160 LA ROCHELLE TR,Unknown,,784,0,0,2,Fair Oaks Station,,611,65,100,3.0,0.0,yes
+11042013,1159 LA ROCHELLE TR,Unknown,,820,0,0,2,Fair Oaks Station,,753,65,100,3.0,0.0,yes
+11042011,1159 LA ROCHELLE TR,Unknown,,801,0,0,2,Fair Oaks Station,,797,65,100,3.0,0.0,yes
+11042010,1159 LA ROCHELLE TR,Unknown,,862,0,0,2,Fair Oaks Station,,817,65,100,3.0,0.0,yes
+11042002,1163 LA ROCHELLE TR,Unknown,,841,0,0,2,Fair Oaks Station,,785,65,100,3.0,0.0,yes
+11042004,1163 LA ROCHELLE TR,Unknown,,864,0,0,2,Fair Oaks Station,,826,65,100,3.0,0.0,yes
+11042005,1163 LA ROCHELLE TR,Unknown,,853,0,0,2,Fair Oaks Station,,847,65,100,3.0,0.0,yes
+11042006,1163 LA ROCHELLE TR,Unknown,,860,0,0,2,Fair Oaks Station,,867,65,100,3.0,0.0,yes
+11041054,1167 LA ROCHELLE TR,Unknown,,702,0,0,2,Fair Oaks Station,,804,65,100,3.0,0.0,yes
+11041051,1167 LA ROCHELLE TR,Unknown,,859,0,0,2,Fair Oaks Station,,854,65,100,3.0,0.0,yes
+11041048,1167 LA ROCHELLE TR,Unknown,,896,0,0,2,Fair Oaks Station,,914,65,100,3.0,0.0,yes
+11041041,1171 LA ROCHELLE TR,Unknown,,695,0,0,2,Fair Oaks Station,,845,65,100,3.0,0.0,yes
+11041042,1171 LA ROCHELLE TR,Unknown,,480,0,0,2,Fair Oaks Station,,861,65,100,3.0,0.0,yes
+11041044,1171 LA ROCHELLE TR,Unknown,,859,0,0,2,Fair Oaks Station,,891,65,100,3.0,0.0,yes
+11041045,1171 LA ROCHELLE TR,Unknown,,818,0,0,2,Fair Oaks Station,,911,65,100,3.0,0.0,yes
+11041046,1171 LA ROCHELLE TR,Unknown,,816,0,0,2,Fair Oaks Station,,931,65,100,3.0,0.0,yes
+11041040,514 PORPOISE BAY TR,Unknown,,712,0,0,2,Fair Oaks Station,,891,65,100,3.0,0.0,yes
+11041037,514 PORPOISE BAY TR,Unknown,,859,0,0,2,Fair Oaks Station,,944,65,100,3.0,0.0,yes
+11041036,514 PORPOISE BAY TR,Unknown,,818,0,0,2,Fair Oaks Station,,962,65,100,3.0,0.0,yes
+11041034,514 PORPOISE BAY TR,Unknown,,895,0,0,2,Fair Oaks Station,,998,65,100,3.0,0.0,yes
+11041001,513 PORPOISE BAY TR,Unknown,,781,0,0,2,Fair Oaks Station,,903,65,100,3.0,0.0,yes
+11041028,510 PORPOISE BAY TR,Unknown,,894,0,0,2,Fair Oaks Station,,953,65,100,3.0,0.0,yes
+11041002,513 PORPOISE BAY TR,Unknown,,835,0,0,2,Fair Oaks Station,,908,65,100,3.0,0.0,yes
+11041031,510 PORPOISE BAY TR,Unknown,,818,0,0,2,Fair Oaks Station,,1005,65,100,3.0,0.0,yes
+11041032,510 PORPOISE BAY TR,Unknown,,816,0,0,2,Fair Oaks Station,,1023,65,100,3.0,0.0,yes
+11041033,510 PORPOISE BAY TR,Unknown,,895,0,0,2,Fair Oaks Station,,1041,65,100,3.0,0.0,yes
+11041005,513 PORPOISE BAY TR,Unknown,,878,0,0,2,Fair Oaks Station,,928,65,100,3.0,0.0,yes
+11041012,509 PORPOISE BAY TR,Unknown,,846,0,0,2,Fair Oaks Station,,975,65,100,3.0,0.0,yes
+11041027,506 PORPOISE BAY TR,Unknown,,906,0,0,2,Fair Oaks Station,,1051,65,100,3.0,0.0,yes
+11041011,509 PORPOISE BAY TR,Unknown,,884,0,0,2,Fair Oaks Station,,981,65,100,3.0,0.0,yes
+11041026,506 PORPOISE BAY TR,Unknown,,840,0,0,2,Fair Oaks Station,,1068,65,100,3.0,0.0,yes
+11041009,509 PORPOISE BAY TR,Unknown,,877,0,0,2,Fair Oaks Station,,995,65,100,3.0,0.0,yes
+11041008,509 PORPOISE BAY TR,Unknown,,920,0,0,2,Fair Oaks Station,,1003,65,100,3.0,0.0,yes
+11041016,505 PORPOISE BAY TR,Unknown,,839,0,0,2,Fair Oaks Station,,1044,65,100,3.0,0.0,yes
+11041022,502 PORPOISE BAY TR,Unknown,,900,0,0,2,Fair Oaks Station,,1103,65,100,3.0,0.0,yes
+11041017,505 PORPOISE BAY TR,Unknown,,818,0,0,2,Fair Oaks Station,,1055,65,100,3.0,0.0,yes
+11041023,502 PORPOISE BAY TR,Unknown,,855,0,0,2,Fair Oaks Station,,1119,65,100,3.0,0.0,yes
+11041018,505 PORPOISE BAY TR,Unknown,,899,0,0,2,Fair Oaks Station,,1061,65,100,3.0,0.0,yes
+11041020,501 PORPOISE BAY TR,Unknown,,839,0,0,2,Crossman Station,,1091,65,100,3.0,0.0,yes
+11041019,501 PORPOISE BAY TR,Unknown,,818,0,0,2,Crossman Station,,1072,65,100,3.0,0.0,yes
+11054010,1189 GLIN TR,Unknown,,723,0,0,2,Fair Oaks Station,,1254,65,100,3.0,0.0,yes
+11054036,1188 GLIESSEN TR,Unknown,,762,0,0,2,Fair Oaks Station,,1357,55,80,2.5,0.0,yes
+11054011,1191 GLIN TR,Unknown,,762,0,0,2,Fair Oaks Station,,1253,65,100,3.0,0.0,yes
+11054035,1190 GLIESSEN TR,Unknown,,723,0,0,2,Fair Oaks Station,,1358,55,80,2.5,0.0,yes
+11054040,1186 MORSE AV,Unknown,,743,0,0,2,Fair Oaks Station,,1436,55,80,2.5,0.0,yes
+11054012,1193 GLIN TR,Unknown,,716,0,0,2,Fair Oaks Station,,1255,65,100,3.0,0.0,yes
+11054034,1192 GLIESSEN TR,Unknown,,762,0,0,2,Fair Oaks Station,,1360,55,80,2.5,0.0,yes
+11054033,1194 GLIESSEN TR,Unknown,,716,0,0,2,Fair Oaks Station,,1362,55,80,2.5,0.0,yes
+11054042,1190 MORSE AV,Unknown,,861,0,0,2,Fair Oaks Station,,1438,55,80,2.5,0.0,yes
+11054043,1192 MORSE AV,Unknown,,743,0,0,2,Fair Oaks Station,,1440,55,80,2.5,0.0,yes
+11054026,422 PARIA TR,Unknown,,861,0,0,2,Fair Oaks Station,,1265,65,100,3.0,0.0,yes
+11054027,420 PARIA TR,Unknown,,730,0,0,2,Fair Oaks Station,,1286,65,100,3.0,0.0,yes
+11054028,418 PARIA TR,Unknown,,743,0,0,2,Fair Oaks Station,,1305,65,100,3.0,0.0,yes
+11054044,1194 MORSE AV,Unknown,,730,0,0,2,Fair Oaks Station,,1443,55,80,2.5,0.0,yes
+11054029,416 PARIA TR,Unknown,,861,0,0,2,Fair Oaks Station,,1323,55,80,2.5,0.0,yes
+11054030,414 PARIA TR,Unknown,,728,0,0,2,Fair Oaks Station,,1344,55,80,2.5,0.0,yes
+11054031,412 PARIA TR,Unknown,,743,0,0,2,Fair Oaks Station,,1363,55,80,2.5,0.0,yes
+11054032,410 PARIA TR,Unknown,,861,0,0,2,Fair Oaks Station,,1382,55,80,2.5,0.0,yes
+11054045,1196 MORSE AV,Unknown,,861,0,0,2,Fair Oaks Station,,1444,55,80,2.5,0.0,yes
+11054013,425 PARIA TR,Unknown,,861,0,0,2,Fair Oaks Station,,1237,65,100,3.0,0.0,yes
+11054014,423 PARIA TR,Unknown,,730,0,0,2,Fair Oaks Station,,1259,65,100,3.0,0.0,yes
+11054018,415 PARIA TR,Unknown,,743,0,0,2,Fair Oaks Station,,1335,55,80,2.5,0.0,yes
+11054019,413 PARIA TR,Unknown,,861,0,0,2,Fair Oaks Station,,1353,55,80,2.5,0.0,yes
+11054020,411 PARIA TR,Unknown,,716,0,0,2,Fair Oaks Station,,1390,55,80,2.5,0.0,yes
+11054022,407 PARIA TR,Unknown,,723,0,0,2,Fair Oaks Station,,1426,55,80,2.5,0.0,yes
+11054023,405 PARIA TR,Unknown,,762,0,0,2,Fair Oaks Station,,1444,55,80,2.5,0.0,yes
+11060010,1110 KARBY TR,Unknown,,1116,0,0,2,Fair Oaks Station,,1013,65,100,3.0,0.0,yes
+11060017,1120 KARBY TR,Unknown,,1180,0,0,2,Fair Oaks Station,,1008,65,100,3.0,0.0,yes
+11060025,1120 KARBY TR,Unknown,,1156,0,0,2,Fair Oaks Station,,1024,65,100,3.0,0.0,yes
+11060031,1130 KARBY TR,Unknown,,1156,0,0,2,Fair Oaks Station,,1058,65,100,3.0,0.0,yes
+11060027,1130 KARBY TR,Unknown,,1180,0,0,2,Fair Oaks Station,,1073,65,100,3.0,0.0,yes
+11060037,1140 KARBY TR,Unknown,,1180,0,0,2,Fair Oaks Station,,1105,65,100,3.0,0.0,yes
+11060040,1140 KARBY TR,Unknown,,1116,0,0,2,Fair Oaks Station,,1166,65,100,3.0,0.0,yes
+11060049,1150 KARBY TR,Unknown,,1156,0,0,2,Fair Oaks Station,,1158,65,100,3.0,0.0,yes
+11060046,1150 KARBY TR,Unknown,,1180,0,0,2,Crossman Station,,1140,65,100,3.0,0.0,yes
+11043024,530 PORPOISE BAY TR,Unknown,,797,0,0,2,Fair Oaks Station,,514,65,100,3.0,0.0,yes
+11043021,526 PORPOISE BAY TR,Unknown,,797,0,0,2,Fair Oaks Station,,542,65,100,3.0,0.0,yes
+11043018,522 PORPOISE BAY TR,Unknown,,797,0,0,2,Fair Oaks Station,,578,65,100,3.0,0.0,yes
+11043020,526 PORPOISE BAY TR,Unknown,,881,0,0,2,Fair Oaks Station,,562,65,100,3.0,0.0,yes
+11043022,530 PORPOISE BAY TR,Unknown,,945,0,0,2,Fair Oaks Station,,557,65,100,3.0,0.0,yes
+11043017,522 PORPOISE BAY TR,Unknown,,881,0,0,2,Fair Oaks Station,,597,65,100,3.0,0.0,yes
+11043019,526 PORPOISE BAY TR,Unknown,,945,0,0,2,Fair Oaks Station,,584,65,100,3.0,0.0,yes
+11043006,1168 LA ROCHELLE TR,Unknown,,907,0,0,2,Fair Oaks Station,,646,65,100,3.0,0.0,yes
+11043005,1168 LA ROCHELLE TR,Unknown,,851,0,0,2,Fair Oaks Station,,663,65,100,3.0,0.0,yes
+11043014,518 PORPOISE BAY TR,Unknown,,881,0,0,2,Fair Oaks Station,,636,65,100,3.0,0.0,yes
+11043004,1168 LA ROCHELLE TR,Unknown,,855,0,0,2,Fair Oaks Station,,682,65,100,3.0,0.0,yes
+11043003,1168 LA ROCHELLE TR,Unknown,,831,0,0,2,Fair Oaks Station,,701,65,100,3.0,0.0,yes
+11043013,518 PORPOISE BAY TR,Unknown,,945,0,0,2,Fair Oaks Station,,655,65,100,3.0,0.0,yes
+11043012,1172 LA ROCHELLE TR,Unknown,,907,0,0,2,Fair Oaks Station,,698,65,100,3.0,0.0,yes
+11043010,1172 LA ROCHELLE TR,Unknown,,855,0,0,2,Fair Oaks Station,,730,65,100,3.0,0.0,yes
+11043009,1172 LA ROCHELLE TR,Unknown,,831,0,0,2,Fair Oaks Station,,747,65,100,3.0,0.0,yes
+11043008,1172 LA ROCHELLE TR,Unknown,,858,0,0,2,Fair Oaks Station,,764,65,100,3.0,0.0,yes
+11043025,525 PORPOISE BAY TR,Unknown,,924,0,0,2,Fair Oaks Station,,682,65,100,3.0,0.0,yes
+11043026,525 PORPOISE BAY TR,Unknown,,855,0,0,2,Fair Oaks Station,,693,65,100,3.0,0.0,yes
+11043031,521 PORPOISE BAY TR,Unknown,,880,0,0,2,Fair Oaks Station,,765,65,100,3.0,0.0,yes
+11043032,517 PORPOISE BAY TR,Unknown,,891,0,0,2,Fair Oaks Station,,805,65,100,3.0,0.0,yes
+11043034,517 PORPOISE BAY TR,Unknown,,864,0,0,2,Fair Oaks Station,,819,65,100,3.0,0.0,yes
+11043035,517 PORPOISE BAY TR,Unknown,,925,0,0,2,Fair Oaks Station,,828,65,100,3.0,0.0,yes
+11042015,1155 LA ROCHELLE TR,Unknown,,687,0,0,2,Fair Oaks Station,,704,65,100,3.0,0.0,yes
+11042016,1155 LA ROCHELLE TR,Unknown,,913,0,0,2,Fair Oaks Station,,722,65,100,3.0,0.0,yes
+11042074,1160 LA ROCHELLE TR,Unknown,,891,0,0,2,Fair Oaks Station,,548,65,100,3.0,0.0,yes
+11042073,1160 LA ROCHELLE TR,Unknown,,881,0,0,2,Fair Oaks Station,,569,65,100,3.0,0.0,yes
+11042018,1155 LA ROCHELLE TR,Unknown,,898,0,0,2,Fair Oaks Station,,768,65,100,3.0,0.0,yes
+11042072,1160 LA ROCHELLE TR,Unknown,,876,0,0,2,Fair Oaks Station,,591,65,100,3.0,0.0,yes
+11042019,1155 LA ROCHELLE TR,Unknown,,854,0,0,2,Fair Oaks Station,,790,65,100,3.0,0.0,yes
+11042020,1155 LA ROCHELLE TR,Unknown,,863,0,0,2,Fair Oaks Station,,813,65,100,3.0,0.0,yes
+11042070,1160 LA ROCHELLE TR,Unknown,,821,0,0,2,Fair Oaks Station,,631,65,100,3.0,0.0,yes
+11042021,1155 LA ROCHELLE TR,Unknown,,952,0,0,2,Fair Oaks Station,,836,65,100,3.0,0.0,yes
+11042069,1160 LA ROCHELLE TR,Unknown,,825,0,0,2,Fair Oaks Station,,649,65,100,3.0,0.0,yes
+11042014,1159 LA ROCHELLE TR,Unknown,,659,0,0,2,Fair Oaks Station,,735,65,100,3.0,0.0,yes
+11042075,1164 LA ROCHELLE TR,Unknown,,936,0,0,2,Fair Oaks Station,,592,65,100,3.0,0.0,yes
+11042076,1164 LA ROCHELLE TR,Unknown,,841,0,0,2,Fair Oaks Station,,610,65,100,3.0,0.0,yes
+11042012,1159 LA ROCHELLE TR,Unknown,,830,0,0,2,Fair Oaks Station,,775,65,100,3.0,0.0,yes
+11042077,1164 LA ROCHELLE TR,Unknown,,836,0,0,2,Fair Oaks Station,,628,65,100,3.0,0.0,yes
+11042078,1164 LA ROCHELLE TR,Unknown,,849,0,0,2,Fair Oaks Station,,646,65,100,3.0,0.0,yes
+11042009,1159 LA ROCHELLE TR,Unknown,,832,0,0,2,Fair Oaks Station,,840,65,100,3.0,0.0,yes
+11042079,1164 LA ROCHELLE TR,Unknown,,896,0,0,2,Fair Oaks Station,,665,65,100,3.0,0.0,yes
+11042008,1159 LA ROCHELLE TR,Unknown,,858,0,0,2,Fair Oaks Station,,860,65,100,3.0,0.0,yes
+11042080,1164 LA ROCHELLE TR,Unknown,,856,0,0,2,Fair Oaks Station,,684,65,100,3.0,0.0,yes
+11042001,1163 LA ROCHELLE TR,Unknown,,693,0,0,2,Fair Oaks Station,,768,65,100,3.0,0.0,yes
+11042003,1163 LA ROCHELLE TR,Unknown,,817,0,0,2,Fair Oaks Station,,805,65,100,3.0,0.0,yes
+11042007,1163 LA ROCHELLE TR,Unknown,,931,0,0,2,Fair Oaks Station,,889,65,100,3.0,0.0,yes

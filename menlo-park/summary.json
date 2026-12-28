@@ -1,0 +1,43 @@
+{
+ "slug": "menlo-park",
+ "name": "Menlo Park",
+ "county": "San Mateo",
+ "population": 33780,
+ "half_mile": false,
+ "today": false,
+ "totals": {
+  "lots": 497,
+  "acres": 142.7,
+  "sb79_homes": 17156,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 59,
+  "acres": 89.1,
+  "sb79_homes": 10820,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Menlo Park",
+   "lots": 497,
+   "acres": 142.7,
+   "sb79_homes": 17156,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 497,
+   "acres": 142.7,
+   "sb79_homes": 17156,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 497
+ }
+}

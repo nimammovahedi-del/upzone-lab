@@ -1,0 +1,61 @@
+{
+ "slug": "san-bruno",
+ "name": "San Bruno",
+ "county": "San Mateo",
+ "population": 43908,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 2380,
+  "acres": 459.2,
+  "sb79_homes": 51915,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 133,
+  "acres": 223.8,
+  "sb79_homes": 24222,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "San Bruno Caltrain Station",
+   "lots": 2027,
+   "acres": 309.6,
+   "sb79_homes": 33985,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "San Bruno",
+   "lots": 335,
+   "acres": 147.4,
+   "sb79_homes": 17704,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "SFO",
+   "lots": 18,
+   "acres": 2.3,
+   "sb79_homes": 226,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 2380,
+   "acres": 459.2,
+   "sb79_homes": 51915,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 2380
+ }
+}

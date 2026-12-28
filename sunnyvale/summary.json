@@ -1,0 +1,125 @@
+{
+ "slug": "sunnyvale",
+ "name": "Sunnyvale",
+ "county": "Santa Clara",
+ "population": 155805,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 2132,
+  "acres": 1303.1,
+  "sb79_homes": 130338,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 126,
+  "acres": 1127.8,
+  "sb79_homes": 114794,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Sunnyvale",
+   "lots": 805,
+   "acres": 233.9,
+   "sb79_homes": 26232,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Lawrence",
+   "lots": 188,
+   "acres": 198.5,
+   "sb79_homes": 23072,
+   "existing": 0,
+   "tier": 1,
+   "line": ""
+  },
+  {
+   "station": "Borregas Station",
+   "lots": 52,
+   "acres": 186.1,
+   "sb79_homes": 18461,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Crossman Station",
+   "lots": 48,
+   "acres": 160.2,
+   "sb79_homes": 15553,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Moffett Park Station",
+   "lots": 119,
+   "acres": 151.8,
+   "sb79_homes": 13332,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Reamwood Station",
+   "lots": 323,
+   "acres": 131.7,
+   "sb79_homes": 11679,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Lockheed Martin Station",
+   "lots": 37,
+   "acres": 82.8,
+   "sb79_homes": 8316,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Fair Oaks Station",
+   "lots": 372,
+   "acres": 77.8,
+   "sb79_homes": 7076,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Vienna Station",
+   "lots": 149,
+   "acres": 64.5,
+   "sb79_homes": 5412,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Middlefield Station",
+   "lots": 39,
+   "acres": 15.9,
+   "sb79_homes": 1205,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Unknown",
+   "lots": 2132,
+   "acres": 1303.1,
+   "sb79_homes": 130338,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T1": 993,
+  "T2": 1139
+ }
+}
