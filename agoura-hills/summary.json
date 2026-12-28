@@ -1,0 +1,37 @@
+{
+ "slug": "agoura-hills",
+ "name": "Agoura Hills",
+ "county": "Los Angeles",
+ "population": 20299,
+ "half_mile": false,
+ "totals": {
+  "lots": 1,
+  "acres": 0.2,
+  "sb79_homes": 16,
+  "existing": 0
+ },
+ "excluded": null,
+ "by_station": [
+  {
+   "station": "Mariachi Plaza / Boyle Heights Station",
+   "lots": 1,
+   "acres": 0.2,
+   "sb79_homes": 16,
+   "existing": 0,
+   "tier": 2,
+   "line": "E"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1,
+   "acres": 0.2,
+   "sb79_homes": 16,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1
+ }
+}

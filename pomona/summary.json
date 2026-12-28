@@ -1,0 +1,79 @@
+{
+ "slug": "pomona",
+ "name": "Pomona",
+ "county": "Los Angeles",
+ "population": 151713,
+ "half_mile": true,
+ "totals": {
+  "lots": 993,
+  "acres": 338.8,
+  "sb79_homes": 31444,
+  "existing": 1648
+ },
+ "excluded": {
+  "lots": 45,
+  "acres": 391.1,
+  "sb79_homes": 36689,
+  "existing": 7
+ },
+ "by_station": [
+  {
+   "station": "Pomona North Station",
+   "lots": 965,
+   "acres": 326.5,
+   "sb79_homes": 30457,
+   "existing": 1441,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "La Verne / Fairplex Station",
+   "lots": 28,
+   "acres": 12.3,
+   "sb79_homes": 987,
+   "existing": 207,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 841,
+   "acres": 159.1,
+   "sb79_homes": 13313,
+   "existing": 1299
+  },
+  {
+   "use": "Industrial",
+   "lots": 93,
+   "acres": 127.1,
+   "sb79_homes": 12960,
+   "existing": 34
+  },
+  {
+   "use": "Commercial",
+   "lots": 50,
+   "acres": 36.5,
+   "sb79_homes": 3334,
+   "existing": 315
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 6,
+   "acres": 10.1,
+   "sb79_homes": 1249,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 3,
+   "acres": 5.9,
+   "sb79_homes": 588,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 993
+ }
+}

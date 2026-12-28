@@ -1,0 +1,63 @@
+{
+ "slug": "whittier",
+ "name": "Whittier",
+ "county": "Los Angeles",
+ "population": 87306,
+ "half_mile": true,
+ "totals": {
+  "lots": 921,
+  "acres": 347.4,
+  "sb79_homes": 30756,
+  "existing": 1632
+ },
+ "excluded": {
+  "lots": 17,
+  "acres": 42.7,
+  "sb79_homes": 4069,
+  "existing": 76
+ },
+ "by_station": [
+  {
+   "station": "Lambert/Washington",
+   "lots": 921,
+   "acres": 347.4,
+   "sb79_homes": 30756,
+   "existing": 1632,
+   "tier": 2,
+   "line": "Eastside Transit Corridor"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 769,
+   "acres": 157.0,
+   "sb79_homes": 13175,
+   "existing": 1569
+  },
+  {
+   "use": "Industrial",
+   "lots": 61,
+   "acres": 116.3,
+   "sb79_homes": 10248,
+   "existing": 10
+  },
+  {
+   "use": "Commercial",
+   "lots": 75,
+   "acres": 60.2,
+   "sb79_homes": 6186,
+   "existing": 53
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 16,
+   "acres": 13.9,
+   "sb79_homes": 1147,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 921
+ }
+}

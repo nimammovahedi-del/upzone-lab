@@ -1,0 +1,95 @@
+{
+ "slug": "azusa",
+ "name": "Azusa",
+ "county": "Los Angeles",
+ "population": 50000,
+ "half_mile": true,
+ "totals": {
+  "lots": 1951,
+  "acres": 688.1,
+  "sb79_homes": 58653,
+  "existing": 4520
+ },
+ "excluded": {
+  "lots": 64,
+  "acres": 190.6,
+  "sb79_homes": 16806,
+  "existing": 141
+ },
+ "by_station": [
+  {
+   "station": "Azusa Downtown Station",
+   "lots": 1457,
+   "acres": 355.6,
+   "sb79_homes": 30706,
+   "existing": 2969,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "APU / Citrus College Station",
+   "lots": 471,
+   "acres": 176.5,
+   "sb79_homes": 15194,
+   "existing": 1551,
+   "tier": 2,
+   "line": "A"
+  },
+  {
+   "station": "Irwindale Station",
+   "lots": 23,
+   "acres": 156.0,
+   "sb79_homes": 12753,
+   "existing": 0,
+   "tier": 2,
+   "line": "A"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1702,
+   "acres": 404.2,
+   "sb79_homes": 34225,
+   "existing": 4142
+  },
+  {
+   "use": "Industrial",
+   "lots": 52,
+   "acres": 129.7,
+   "sb79_homes": 10730,
+   "existing": 12
+  },
+  {
+   "use": "Commercial",
+   "lots": 162,
+   "acres": 85.7,
+   "sb79_homes": 7768,
+   "existing": 363
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 31,
+   "acres": 66.3,
+   "sb79_homes": 5747,
+   "existing": 2
+  },
+  {
+   "use": "Irrigated Farm",
+   "lots": 1,
+   "acres": 1.5,
+   "sb79_homes": 121,
+   "existing": 1
+  },
+  {
+   "use": "Unknown",
+   "lots": 3,
+   "acres": 0.6,
+   "sb79_homes": 62,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1951
+ }
+}

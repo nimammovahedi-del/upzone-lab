@@ -1,0 +1,88 @@
+{
+ "slug": "bellflower",
+ "name": "Bellflower",
+ "county": "Los Angeles",
+ "population": 79190,
+ "half_mile": true,
+ "totals": {
+  "lots": 1894,
+  "acres": 474.6,
+  "sb79_homes": 40437,
+  "existing": 6255
+ },
+ "excluded": {
+  "lots": 47,
+  "acres": 57.2,
+  "sb79_homes": 4767,
+  "existing": 14
+ },
+ "by_station": [
+  {
+   "station": "Bellflower",
+   "lots": 1477,
+   "acres": 396.2,
+   "sb79_homes": 34122,
+   "existing": 5807,
+   "tier": 2,
+   "line": "SE Gateway"
+  },
+  {
+   "station": "Lakewood Blvd Station",
+   "lots": 371,
+   "acres": 56.0,
+   "sb79_homes": 4529,
+   "existing": 405,
+   "tier": 2,
+   "line": "C"
+  },
+  {
+   "station": "Norwalk Station",
+   "lots": 46,
+   "acres": 22.4,
+   "sb79_homes": 1785,
+   "existing": 43,
+   "tier": 2,
+   "line": "C"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Residential",
+   "lots": 1622,
+   "acres": 358.7,
+   "sb79_homes": 30041,
+   "existing": 6034
+  },
+  {
+   "use": "Commercial",
+   "lots": 240,
+   "acres": 69.9,
+   "sb79_homes": 6284,
+   "existing": 220
+  },
+  {
+   "use": "Miscellaneous",
+   "lots": 15,
+   "acres": 27.3,
+   "sb79_homes": 2494,
+   "existing": 0
+  },
+  {
+   "use": "Industrial",
+   "lots": 12,
+   "acres": 15.5,
+   "sb79_homes": 1314,
+   "existing": 1
+  },
+  {
+   "use": "Unknown",
+   "lots": 5,
+   "acres": 3.1,
+   "sb79_homes": 303,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 1894
+ }
+}
