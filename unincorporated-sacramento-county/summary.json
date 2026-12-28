@@ -1,0 +1,233 @@
+{
+ "slug": "unincorporated-sacramento-county",
+ "name": "Unincorporated Sacramento County",
+ "county": "Sacramento",
+ "population": 600000,
+ "half_mile": true,
+ "today": false,
+ "totals": {
+  "lots": 5321,
+  "acres": 4749.3,
+  "sb79_homes": 419062,
+  "existing": 0
+ },
+ "excluded": {
+  "lots": 96,
+  "acres": 1277.9,
+  "sb79_homes": 110110,
+  "existing": 0
+ },
+ "by_station": [
+  {
+   "station": "Unnamed stop (planned)",
+   "lots": 437,
+   "acres": 1493.9,
+   "sb79_homes": 130975,
+   "existing": 0,
+   "tier": 2,
+   "line": ""
+  },
+  {
+   "station": "Iron Point",
+   "lots": 5,
+   "acres": 636.9,
+   "sb79_homes": 50948,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Folsom"
+  },
+  {
+   "station": "Watt/Manlove",
+   "lots": 949,
+   "acres": 353.8,
+   "sb79_homes": 31486,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Hazel",
+   "lots": 59,
+   "acres": 313.4,
+   "sb79_homes": 30247,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Folsom"
+  },
+  {
+   "station": "Butterfield",
+   "lots": 833,
+   "acres": 310.4,
+   "sb79_homes": 28772,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "47th Avenue",
+   "lots": 90,
+   "acres": 233.8,
+   "sb79_homes": 24934,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Watt/I-80",
+   "lots": 229,
+   "acres": 281.8,
+   "sb79_homes": 24422,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Starfire",
+   "lots": 1494,
+   "acres": 246.1,
+   "sb79_homes": 21385,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Tiber",
+   "lots": 990,
+   "acres": 207.4,
+   "sb79_homes": 18741,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Watt/I-80 West",
+   "lots": 52,
+   "acres": 194.0,
+   "sb79_homes": 17171,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Roseville Road",
+   "lots": 30,
+   "acres": 140.5,
+   "sb79_homes": 12373,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "College Greens",
+   "lots": 1,
+   "acres": 105.2,
+   "sb79_homes": 8413,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Florin",
+   "lots": 44,
+   "acres": 79.0,
+   "sb79_homes": 6952,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Glenn",
+   "lots": 7,
+   "acres": 83.1,
+   "sb79_homes": 6646,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Folsom"
+  },
+  {
+   "station": "Marconi/Arcade",
+   "lots": 77,
+   "acres": 24.8,
+   "sb79_homes": 1973,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Sunrise",
+   "lots": 8,
+   "acres": 20.1,
+   "sb79_homes": 1605,
+   "existing": 0,
+   "tier": 2,
+   "line": "Gold Downtown - Folsom"
+  },
+  {
+   "station": "Cosumnes River College",
+   "lots": 3,
+   "acres": 10.1,
+   "sb79_homes": 805,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Franklin",
+   "lots": 4,
+   "acres": 9.5,
+   "sb79_homes": 763,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  },
+  {
+   "station": "Fruitridge",
+   "lots": 9,
+   "acres": 5.6,
+   "sb79_homes": 449,
+   "existing": 0,
+   "tier": 2,
+   "line": "Blue Meadowview - Watt / I-80"
+  }
+ ],
+ "by_use": [
+  {
+   "use": "Industrial",
+   "lots": 189,
+   "acres": 1641.2,
+   "sb79_homes": 141008,
+   "existing": 0
+  },
+  {
+   "use": "Vacant",
+   "lots": 177,
+   "acres": 1396.1,
+   "sb79_homes": 125160,
+   "existing": 0
+  },
+  {
+   "use": "Residential",
+   "lots": 4709,
+   "acres": 900.6,
+   "sb79_homes": 78391,
+   "existing": 0
+  },
+  {
+   "use": "Unknown",
+   "lots": 65,
+   "acres": 477.7,
+   "sb79_homes": 43665,
+   "existing": 0
+  },
+  {
+   "use": "Commercial",
+   "lots": 181,
+   "acres": 333.7,
+   "sb79_homes": 30837,
+   "existing": 0
+  }
+ ],
+ "tiers": {
+  "T2": 5321
+ }
+}
